@@ -27,7 +27,7 @@
  ],
  "importance": 3,
  "published": "2026-11-28T13:07:04.591655+00:00",
- "updated": "2026-11-28T13:46:29.037668+00:00",
+ "updated": "2026-11-28T22:59:55.742374+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -46,12 +46,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4441536-najavljen-cetvorodnevni-strajk-pre-bozica-na-pariskim-aerodromima-sta-traze-radnici-i-zasto-je-eskaliralo",
    "title": "Najavljen četvorodnevni štrajk pre Božića na pariskim aerodromima: Šta traže radnici i zašto je eskaliralo?",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/301869/sindikati-najavili-strajk-na-aerodromima-u-parizu-od-17-do-20-decembra/vest",
+   "title": "Sindikati najavili štrajk na aerodromima u Parizu od 17. do 20. decembra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Najavljen četvorodnevni štrajk pre Božića na pariskim aerodromima",
   "RADNICI TRAŽE VEĆE PLATE, A RUKOVODSTVO DAJE MILIONE AKCIONARIMA! Zaposleni na pariskim aerodromima pozvani na višednevni štrajk tokom praznika",
-  "Najavljen četvorodnevni štrajk pre Božića na pariskim aerodromima: Šta traže radnici i zašto je eskaliralo?"
+  "Najavljen četvorodnevni štrajk pre Božića na pariskim aerodromima: Šta traže radnici i zašto je eskaliralo?",
+  "Sindikati najavili štrajk na aerodromima u Parizu od 17. do 20. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,6 +70,6 @@
   "local": true,
   "alt": "Sindikati najavili štrajk na pariskim aerodromima od 17. do 20. decembra"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
