@@ -26,7 +26,7 @@
  ],
  "importance": 3,
  "published": "2026-11-28T16:32:31.863684+00:00",
- "updated": "2026-11-28T18:37:14.082909+00:00",
+ "updated": "2026-11-28T18:57:47.184007+00:00",
  "sources": [
   {
    "name": "N1",
@@ -57,6 +57,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4441719-snazan-zemljotres-zatresao-podrucje-los-andjelesa-gradjani-upozoreni-na-nove-potrese",
    "title": "Snažan zemljotres pogodio područje Los Anđelesa: Građani upozoreni na nove potrese",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/254133/jak-potres-u-kaliforniji-ostecen-aerodrom-u-los-andelesu/vest",
+   "title": "Snažan zemljotres pogodio Los Anđeles: Popucala stakla i pao plafon na aerodromu, ljudi u panici istrčali na ulice",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -64,7 +70,8 @@
   "Zemljotres magnitude 6,2 na Kamčatki, građani iz kreveta bežali iz kuća",
   "SNAŽAN ZEMLJOTRES POGODIO KAMČATKU: Potres magnitude 6,2 probudio stanovnike, građani iz kreveta bežali iz kuća",
   "Snažan zemljotres pogodio Kamčatku: Ljudi istrčali na ulice VIDEO",
-  "Snažan zemljotres pogodio područje Los Anđelesa: Građani upozoreni na nove potrese"
+  "Snažan zemljotres pogodio područje Los Anđelesa: Građani upozoreni na nove potrese",
+  "Snažan zemljotres pogodio Los Anđeles: Popucala stakla i pao plafon na aerodromu, ljudi u panici istrčali na ulice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,6 +84,6 @@
   "alt": "a blurry image of a red and blue wave",
   "link": "https://unsplash.com/@aedrian"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

@@ -28,7 +28,7 @@
  ],
  "importance": 5,
  "published": "2026-11-28T18:05:20.770071+00:00",
- "updated": "2026-11-28T18:05:20.770071+00:00",
+ "updated": "2026-11-28T18:57:47.184007+00:00",
  "sources": [
   {
    "name": "N1",
@@ -41,11 +41,18 @@
    "url": "https://nova.rs/vesti/drustvo/kreni-promeni-tvrdi-da-je-voda-prodrla-u-ucionice-osme-beogradske-gimnazije-posto-je-dve-godine-ignorisan-nalog-inspekcije/",
    "title": "Kreni-Promeni tvrdi da je voda prodrla u učionice Osme beogradske gimnazije pošto je dve godine ignorisan nalog inspekcije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/kreni-promeni-voda-prodrla-u-ucionice-osme-beogradske-gimnazije/",
+   "title": "Kreni-Promeni: Voda prodrla u učionice Osme beogradske gimnazije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Kreni-Promeni: Voda prodrla u učionice Osme beogradske gimnazije",
-  "Kreni-Promeni tvrdi da je voda prodrla u učionice Osme beogradske gimnazije pošto je dve godine ignorisan nalog inspekcije"
+  "Kreni-Promeni tvrdi da je voda prodrla u učionice Osme beogradske gimnazije pošto je dve godine ignorisan nalog inspekcije",
+  "Kreni-Promeni: Voda prodrla u učionice Osme beogradske gimnazije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,5 +63,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Zatvoren treći sprat Osme beogradske gimnazije posle prodora vode u učionice"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
