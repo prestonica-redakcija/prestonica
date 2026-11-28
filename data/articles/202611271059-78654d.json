@@ -25,7 +25,7 @@
  ],
  "importance": 4,
  "published": "2026-11-27T09:59:26.049974+00:00",
- "updated": "2026-11-28T19:55:05.460290+00:00",
+ "updated": "2026-11-28T21:02:54.743935+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -50,13 +50,20 @@
    "url": "https://www.tanjug.rs/svet/politika/301828/britansko-ministarstvo-za-rad-i-penzije-meta-sajber-napada/vest",
    "title": "Britansko Ministarstvo za rad i penzije meta sajber napada",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/britansko-ministarstvo-za-rad-i-penzije-potvrdilo-da-su-isplate-bile-stopirane-zbog-hakerskog-napada/",
+   "title": "Britansko Ministarstvo za rad i penzije potvrdilo da su isplate bile stopirane zbog hakerskog napada",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Hakeri napali penzionere u ovoj zemlji: Ceo sistem na udaru - penzije na čekanju",
   "Sajber napad na penzioni sistem u Velikoj Britaniji, ograničen pristup uslugama",
   "Britansko Ministarstvo za rad i penzije potvrdilo da su isplate bile stopirane zbog hakerskog napada",
-  "Britansko Ministarstvo za rad i penzije meta sajber napada"
+  "Britansko Ministarstvo za rad i penzije meta sajber napada",
+  "Britansko Ministarstvo za rad i penzije potvrdilo da su isplate bile stopirane zbog hakerskog napada"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,6 +76,6 @@
   "alt": "Matrix movie still",
   "link": "https://unsplash.com/@markusspiske"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
