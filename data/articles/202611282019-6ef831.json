@@ -31,7 +31,7 @@
  ],
  "importance": 6,
  "published": "2026-11-28T19:19:29.872726+00:00",
- "updated": "2026-11-28T19:37:04.126290+00:00",
+ "updated": "2026-11-28T19:55:05.460290+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -44,11 +44,18 @@
    "url": "https://www.telegraf.rs/4441730-studenti-u-blokadi-objavili-vazne-informacije-za-predsednicke-izbore",
    "title": "Studenti u blokadi objavili važne informacije za predsedničke izbore",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/studenti-objavili-uputstvo-kako-da-glasas-na-predsednickim-izborima-a-zivis-u-inostranstvu/",
+   "title": "Studenti objavili uputstvo: Kako da glasaš na predsedničkim izborima a živiš u inostranstvu?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Studenti objavili uputstvo kako glasati na predsedničkim izborima iz inostranstva",
-  "Studenti u blokadi objavili važne informacije za predsedničke izbore"
+  "Studenti u blokadi objavili važne informacije za predsedničke izbore",
+  "Studenti objavili uputstvo: Kako da glasaš na predsedničkim izborima a živiš u inostranstvu?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,6 +68,6 @@
   "alt": "a sign on a sidewalk in front of a building",
   "link": "https://unsplash.com/@oksdesign"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
