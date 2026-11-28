@@ -29,7 +29,7 @@
  ],
  "importance": 4,
  "published": "2026-11-28T18:37:14.082909+00:00",
- "updated": "2026-11-28T21:02:54.743935+00:00",
+ "updated": "2026-11-28T21:38:35.787664+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -42,11 +42,18 @@
    "url": "https://www.tanjug.rs/svet/politika/301840/netanijahu-i-ajzenkot-sastaju-se-sutra-ujutru-razgovarace-o-formiranju-vlade/vest",
    "title": "Netanijahu i Ajzenkot sastaju se sutra ujutru, razgovaraće o formiranju vlade",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4441777-ajzenkot-prihvatio-netanjahuov-poziv-evo-kada-ce-razgovarati-o-formiranju-vlade-nacionalnog-jedinstva",
+   "title": "Ajzenkot prihvatio Netanjahuov poziv: Evo kada će razgovarati o formiranju vlade nacionalnog jedinstva",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Netanjahu pozvao Gadija Ajzenkota na jedinstvo pri formiranju nove Vlade Izraela",
-  "Netanijahu i Ajzenkot sastaju se sutra ujutru, razgovaraće o formiranju vlade"
+  "Netanijahu i Ajzenkot sastaju se sutra ujutru, razgovaraće o formiranju vlade",
+  "Ajzenkot prihvatio Netanjahuov poziv: Evo kada će razgovarati o formiranju vlade nacionalnog jedinstva"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,6 +65,6 @@
   "local": true,
   "alt": "Netanjahu spreman da prepusti vođstvo vlade nacionalnog jedinstva Gadiju Ajzenkotu"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

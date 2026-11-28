@@ -30,7 +30,7 @@
  ],
  "importance": 5,
  "published": "2026-11-28T06:12:24.619674+00:00",
- "updated": "2026-11-28T06:12:24.619674+00:00",
+ "updated": "2026-11-28T21:38:35.787664+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -43,11 +43,18 @@
    "url": "https://n1info.rs/vesti/vremenska-prognoza-za-28-novembar-2026/",
    "title": "Danas pravi zimski dan: U većem delu zemlje očekuje se sneg uz formiranje snežnog pokrivača",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4441770-ovde-je-napadalo-skoro-30-cm-snega-za-samo-1-dan-ovo-su-visine-sneznog-pokrivaca-veceras-u-srbiji",
+   "title": "Ovde je napadalo skoro 30 cm snega za SAMO 1 dan: Ovo su visine snežnog pokrivača večeras u Srbiji",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "U Srbiji danas oblačno i hladno s kišom i snegom uz formiranje snežnog pokrivača",
-  "Danas pravi zimski dan: U većem delu zemlje očekuje se sneg uz formiranje snežnog pokrivača"
+  "Danas pravi zimski dan: U većem delu zemlje očekuje se sneg uz formiranje snežnog pokrivača",
+  "Ovde je napadalo skoro 30 cm snega za SAMO 1 dan: Ovo su visine snežnog pokrivača večeras u Srbiji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "local": false,
   "alt": "Cars driving on a snow-covered street at night",
   "link": "https://unsplash.com/@sivc"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
