@@ -33,7 +33,7 @@
  ],
  "importance": 6,
  "published": "2026-11-28T07:31:50.604742+00:00",
- "updated": "2026-11-28T17:28:50.030107+00:00",
+ "updated": "2026-11-28T18:05:20.770071+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -46,11 +46,18 @@
    "url": "https://www.b92.net/info/svet/288942/napadi-na-jemen-15-ranjenih-u-sani/vest",
    "title": "Haos na Bliskom istoku: Napadnuta prestonica Jemena; Najmanje 15 ranjenih",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/najmanje-30-poginulih-u-napadu-na-skolu-u-mjanmaru/",
+   "title": "Najmanje 30 poginulih u napadu na školu u Mjanmaru",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "KRIZA NA BLISKOM ISTOKU: Jemenske vladine snage odbile napad Huta, oborena i raketu usmerenu ka Rijadu",
-  "Haos na Bliskom istoku: Napadnuta prestonica Jemena; Najmanje 15 ranjenih"
+  "Haos na Bliskom istoku: Napadnuta prestonica Jemena; Najmanje 15 ranjenih",
+  "Najmanje 30 poginulih u napadu na školu u Mjanmaru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,6 +70,6 @@
   "alt": "Row of buildings nestled in sand dunes",
   "link": "https://unsplash.com/@artmatters"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
