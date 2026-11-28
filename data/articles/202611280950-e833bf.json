@@ -37,7 +37,7 @@
  ],
  "importance": 4,
  "published": "2026-11-28T08:50:20.046041+00:00",
- "updated": "2026-11-28T08:50:20.046041+00:00",
+ "updated": "2026-11-28T23:16:21.532359+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,12 +56,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4441367-amerika-se-postepeno-oporavlja-nakon-snazne-oluje-na-dan-zahvalnosti-meteorolozi-kazu-da-ipak-nije-kraj",
    "title": "Amerika se postepeno oporavlja nakon snažne oluje na Dan zahvalnosti: Meteorolozi kažu da ipak nije kraj",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/planeta/254059/oluja-u-sad-stotine-hiljada-ljudi-i-dalje-bez-struje/vest",
+   "title": "Amerika se još oporavlja od snažne oluje, a stiže novi udar zime: Meteorolozi najavljuju do 45 centimetara snega",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Više od 23.000 ljudi ostalo bez struje u Donjecku",
   "STOTINE HILJADA LJUDI I DALJE BEZ STRUJE: Snažne oluje razorile Ameriku na Dan zahvalnosti, stižu snimci poplavljenih gradova, otkazani letovi (FOTO/VIDEO)",
-  "Amerika se postepeno oporavlja nakon snažne oluje na Dan zahvalnosti: Meteorolozi kažu da ipak nije kraj"
+  "Amerika se postepeno oporavlja nakon snažne oluje na Dan zahvalnosti: Meteorolozi kažu da ipak nije kraj",
+  "Amerika se još oporavlja od snažne oluje, a stiže novi udar zime: Meteorolozi najavljuju do 45 centimetara snega"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +79,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Posle oluje na istočnoj obali SAD stotine hiljada potrošača i dalje bez struje"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
