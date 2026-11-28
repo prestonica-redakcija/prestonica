@@ -31,17 +31,31 @@
  ],
  "importance": 5,
  "published": "2026-11-28T15:19:38.294097+00:00",
- "updated": "2026-11-28T15:19:38.294097+00:00",
+ "updated": "2026-11-28T19:37:04.126290+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/bbc-news-serbian/albanija-slavi-dan-nezavisnosti-uz-sukobe-demonstranata-i-policije/",
    "title": "Albanija slavi Dan nezavisnosti uz sukobe demonstranata i policije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/albanija-obelezila-dan-nezavisnosti-uz-sukobe-demonstranata-i-policije/",
+   "title": "Albanija obeležila Dan nezavisnosti uz sukobe demonstranata i policije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10175889/ZESTOKI-SUKOBI-U-TIRANI-U-sukobima-demonstranata-i-policije-povredjeno-35-privedeno-najmanje-10-ljudi",
+   "title": "ŽESTOKI SUKOBI U TIRANI: U sukobima demonstranata i policije povređeno 35, privedeno najmanje 10 ljudi",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Albanija slavi Dan nezavisnosti uz sukobe demonstranata i policije"
+  "Albanija slavi Dan nezavisnosti uz sukobe demonstranata i policije",
+  "Albanija obeležila Dan nezavisnosti uz sukobe demonstranata i policije",
+  "ŽESTOKI SUKOBI U TIRANI: U sukobima demonstranata i policije povređeno 35, privedeno najmanje 10 ljudi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -53,5 +67,7 @@
   "local": false,
   "alt": "A person walks in rain with an umbrella",
   "link": "https://unsplash.com/@zachwear"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
