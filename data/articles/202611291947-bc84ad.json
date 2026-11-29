@@ -27,7 +27,7 @@
  ],
  "importance": 6,
  "published": "2026-11-29T18:47:25.360864+00:00",
- "updated": "2026-11-29T19:08:16.644395+00:00",
+ "updated": "2026-11-29T19:26:59.139764+00:00",
  "sources": [
   {
    "name": "N1",
@@ -58,6 +58,18 @@
    "url": "https://nova.rs/vesti/drustvo/eps-nije-doslo-ni-do-kakve-havarije-niti-zastoji-termo-blokova-imaju-veze-sa-kvalitetom-uglja/",
    "title": "EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10176577/eps-o-tent-u-i-grejanju-u-obrenovcu-nema-havarije-normalizacija-nocas",
+   "title": "OGLASIO SE EPS: \"U TENT-u nije bilo havarije, redovno grejanje u Obrenovcu očekuje se tokom noći!\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1675919/eps-tent-obrenovac-havarija-radovi-blokovima-a1-a2",
+   "title": "EPS DEMANTUJE: Nije došlo do havarije u TENTu u Obrenovcu,na blokovima A1 i A2 u toku radovi, odvajamo blato od uglja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -65,7 +77,9 @@
   "EPS: Nije došlo do havarije u TENT-u u Obrenovcu, na blokovima A1 i A2 u toku radovi",
   "Oglasio se EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja",
   "EPS se hitno oglasio nakon navoda da je došlo do havarije u TE \"Nikola Tesla\"",
-  "EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja"
+  "EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja",
+  "OGLASIO SE EPS: \"U TENT-u nije bilo havarije, redovno grejanje u Obrenovcu očekuje se tokom noći!\"",
+  "EPS DEMANTUJE: Nije došlo do havarije u TENTu u Obrenovcu,na blokovima A1 i A2 u toku radovi, odvajamo blato od uglja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +92,6 @@
   "alt": "Industrial smoke plumes rise over a snowy town at dawn",
   "link": "https://unsplash.com/@nadin_nandin"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
