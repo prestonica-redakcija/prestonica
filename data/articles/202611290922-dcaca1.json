@@ -35,7 +35,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T08:22:12.550091+00:00",
- "updated": "2026-11-29T08:22:12.550091+00:00",
+ "updated": "2026-11-29T10:03:04.767183+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -54,12 +54,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4441865-alarmantno-stanje-u-grckoj-snazno-nevreme-argos-ulazi-u-svoju-najopasniju-fazu-na-snazi-crveni-meteo-alarm",
    "title": "Alarmantno stanje u Grčkoj! Snažno nevreme \"Argos\" ulazi u svoju najopasniju fazu, na snazi crveni meteo-alarm",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/crveno-meteo-alarm-u-grckoj-nevreme-argos-ulazi-u-najopasniju-fazu-na-udaru-i-sire-podrucje-atine",
+   "title": "Crveni meteo-alarm u Grčkoj: Nevreme \"Argos\" ulazi u najopasniju fazu, na udaru i šire područje Atine",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Grčka: Nevreme \"Argos\" ulazi u najopasniju fazu, crveni meteo-alarm na snazi",
   "Nevreme ulazi u najopasniju fazu; Na snazi je crveno upozorenje, uvedene vanredne mere FOTO/VIDEO",
-  "Alarmantno stanje u Grčkoj! Snažno nevreme \"Argos\" ulazi u svoju najopasniju fazu, na snazi crveni meteo-alarm"
+  "Alarmantno stanje u Grčkoj! Snažno nevreme \"Argos\" ulazi u svoju najopasniju fazu, na snazi crveni meteo-alarm",
+  "Crveni meteo-alarm u Grčkoj: Nevreme \"Argos\" ulazi u najopasniju fazu, na udaru i šire područje Atine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
   "local": false,
   "alt": "a view of a city with mountains in the background",
   "link": "https://unsplash.com/@savvas_kalimeris"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
