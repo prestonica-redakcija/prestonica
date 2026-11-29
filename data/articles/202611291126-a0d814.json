@@ -32,17 +32,24 @@
  ],
  "importance": 4,
  "published": "2026-11-29T10:26:45.198137+00:00",
- "updated": "2026-11-29T10:26:45.198137+00:00",
+ "updated": "2026-11-29T11:51:24.955233+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/ekonomija/otkazani-vozovi/",
    "title": "Problem između stanica Požega i Branešci: Više vozova otkazano",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/srbija/10176211/otkazani-vozovi-zbog-snega",
+   "title": "OTKAZANI VOZOVI: Problemi zbog snega na pruzi između stanica Požega i Branešci",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Problem između stanica Požega i Branešci: Više vozova otkazano"
+  "Problem između stanica Požega i Branešci: Više vozova otkazano",
+  "OTKAZANI VOZOVI: Problemi zbog snega na pruzi između stanica Požega i Branešci"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -54,5 +61,7 @@
   "local": false,
   "alt": "a train on a steel track",
   "link": "https://unsplash.com/@imkishorein"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
