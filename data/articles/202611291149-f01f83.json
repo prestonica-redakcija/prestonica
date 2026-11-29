@@ -28,7 +28,7 @@
  ],
  "importance": 3,
  "published": "2026-11-29T10:49:06.528664+00:00",
- "updated": "2026-11-29T10:49:06.528664+00:00",
+ "updated": "2026-11-29T11:31:47.795643+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -41,11 +41,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4441955-tragedija-kod-panceva-muskarac-50-poginuo-kada-je-izasao-iz-zaustavljenog-vozila-drugi-vozac-pobegao",
    "title": "Tragedija kod Pančeva! Muškarac (50) poginuo kada je izašao iz zaustavljenog vozila, drugi vozač pobegao",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/289067/saobracajna-nesreca-kod-panceva/vest",
+   "title": "Tragedija kod Pančeva: Muškarac poginuo kada je izašao iz zaustavljenog vozila",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "JEZIVA NESREĆA KOD PANČEVA, VOZAČ POGINUO NA MESTU: Stao nasred puta, izašao iz vozila, pa na njega naletela 2 automobila!",
-  "Tragedija kod Pančeva! Muškarac (50) poginuo kada je izašao iz zaustavljenog vozila, drugi vozač pobegao"
+  "Tragedija kod Pančeva! Muškarac (50) poginuo kada je izašao iz zaustavljenog vozila, drugi vozač pobegao",
+  "Tragedija kod Pančeva: Muškarac poginuo kada je izašao iz zaustavljenog vozila"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "local": false,
   "alt": "a car that is sitting in the street",
   "link": "https://unsplash.com/@polt_yaro"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

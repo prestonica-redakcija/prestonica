@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T10:26:45.198137+00:00",
- "updated": "2026-11-29T11:11:58.219494+00:00",
+ "updated": "2026-11-29T11:31:47.795643+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -47,12 +47,19 @@
    "url": "https://n1info.rs/svet/glasaci-u-svajcarskoj-razmatraju-ublazavanje-propisa-za-izvoz-oruzja-u-testu-za-neutralnost-zemlje/",
    "title": "Glasači u Švajcarskoj razmatraju ublažavanje propisa za izvoz oružja u testu za neutralnost zemlje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/svajcarska-izvoz-oruzja/",
+   "title": "Glasači u Švajcarskoj razmatraju ublažavanje propisa za izvoz oružja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Švajcarci glasaju na referendumu o izvozu oružja i povećanju PDV-a",
   "Švajcarci glasaju na referendumu o izvozu oružja i povećanju PDV-a",
-  "Glasači u Švajcarskoj razmatraju ublažavanje propisa za izvoz oružja u testu za neutralnost zemlje"
+  "Glasači u Švajcarskoj razmatraju ublažavanje propisa za izvoz oružja u testu za neutralnost zemlje",
+  "Glasači u Švajcarskoj razmatraju ublažavanje propisa za izvoz oružja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,6 +71,6 @@
   "local": true,
   "alt": "Švajcarci danas glasaju o izvozu oružja i povećanju PDV-a za penzije"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
