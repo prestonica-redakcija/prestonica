@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/biznis/biznis-vesti/253382/srednji-kurs-dinara-za-evro-1176503-dinara/vest": "2026-11-24T04:02:57.046225+00:00",
   "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-ujutru-slab-mraz-tokom-dana-suncano/": "2026-11-24T04:17:52.650439+00:00",
   "https://www.telegraf.rs/vesti/srbija/4438490-jutro-u-srbiji-uz-slab-mraz-najniza-temperatura-3c": "2026-11-24T04:17:52.650439+00:00",
   "https://www.kurir.rs/vesti/beograd/10170536/dobrovoljno-davanje-krvi-u-beogradu-i-valjevu-spisak-lokacija-i-satnica": "2026-11-24T04:17:52.650439+00:00",
@@ -6070,18 +6069,13 @@
   "https://www.telegraf.rs/vesti/srbija/4441699-putevi-srbije-uputili-apel-vozacima-da-koriste-zimske-pneumatike-i-opremu-zbog-snega": "2026-11-29T02:02:03.940757+00:00",
   "https://www.euronews.rs/svet/planeta/254060/tramp-trazi-istragu-zbog-podataka-o-rastu-americkog-bdp-a/vest": "2026-11-29T02:21:15.409386+00:00",
   "https://www.euronews.rs/biznis/agrobiznis/254088/africka-kuga-svinja-odnela-vise-od-100000-grla-za-3-godine/vest": "2026-11-29T03:13:00.744311+00:00",
-  "https://www.kurir.rs/vesti/beograd/10175682/dobrovoljno-davanje-krvi-spisak-lokacija-u-srbiji-za-danasnju-akciju": "2026-11-29T03:13:00.744311+00:00"
+  "https://www.kurir.rs/vesti/beograd/10175682/dobrovoljno-davanje-krvi-spisak-lokacija-u-srbiji-za-danasnju-akciju": "2026-11-29T03:13:00.744311+00:00",
+  "https://www.euronews.rs/biznis/novac/254069/kurs-evra-za-nedelju-i-ponedeljak-29-i-30-novembar/vest": "2026-11-29T04:06:39.145789+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-11-28T10:29+00:00",
-   "novih": 7,
-   "ukupno": 5545,
-   "sekundi": 1093.9
-  },
   {
    "vreme": "2026-11-28T10:45+00:00",
    "novih": 8,
@@ -6435,6 +6429,12 @@
    "novih": 0,
    "ukupno": 5750,
    "sekundi": 1057.5
+  },
+  {
+   "vreme": "2026-11-29T04:24+00:00",
+   "novih": 1,
+   "ukupno": 5751,
+   "sekundi": 1065.6
   }
  ],
  "licnosti_foto": {
@@ -6796,6 +6796,33 @@
    "skip": false,
    "viewers": null,
    "slug": "dolovac-nalozila-nenadicu-da-postupa-po-prijavi-protiv-ygufqvojsza"
+  },
+  {
+   "id": "p691vl6DWG8",
+   "title": "Security Sunday: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick",
+   "kanal": "POLITICO Europe",
+   "published": "2026-11-29T03:55:21+00:00",
+   "thumb": "https://i.ytimg.com/vi/p691vl6DWG8/hqdefault.jpg",
+   "live": "none",
+   "desc": "Europa gibt jährlich mehr als 500 Milliarden Euro für Verteidigung aus und belegt damit weltweit Platz zwei hinter den USA. Dennoch bleibt der Kontinent militärisch abhängig und ineffizient. Die zentrale Frage lautet, warum diese enormen Summen nicht in echte militärische Schlagkraft münden.\nIm Gespräch mit Rixa von Fürsen analysiert Moritz Schularick, Präsident des Kiel Instituts für Weltwirtschaft, die europäische Kleinstaaterei. Am Beispiel von Satellitenkommunikation à la Starlink zeigt er auf, wie nationale Alleingänge und fehlender politischer Wille Milliarden verschwenden.\n\nDie Episode ordnet ein, welche radikalen Schritte für einen echten europäischen Verteidigungsbinnenmarkt jetzt z",
+   "spektar": "centar",
+   "viewers": null,
+   "naslov": "Zašto evropska ulaganja u odbranu ne daju vojnu snagu: Moric Šularik u emisiji Security Sunday",
+   "opis": "U emisiji Security Sunday portala Politico Europe Moric Šularik, predsednik Instituta za svetsku ekonomiju u Kilu, razgovara sa Riksom fon Fürsen o evropskoj rascepkanosti u odbrani. Povod je podatak iz opisa da Evropa godišnje troši više od 500 milijardi evra na odbranu, ali ostaje vojno zavisna i neefikasna.",
+   "tekst": [
+    "U emisiji Security Sunday govori se o tome zašto Evropa, koja prema opisu snimka godišnje izdvaja više od 500 milijardi evra za odbranu i nalazi se na drugom mestu u svetu iza SAD, to ulaganje ne pretvara u stvarnu vojnu snagu.",
+    "Moric Šularik, predsednik Instituta za svetsku ekonomiju u Kilu, u razgovoru sa Riksom fon Fürsen analizira evropsku rascepkanost. Na primeru satelitske komunikacije po uzoru na Starlink, on u snimku tvrdi da nacionalni samostalni potezi i nedostatak političke volje dovode do rasipanja milijardi.",
+    "Epizoda se bavi i pitanjem koji bi radikalni koraci bili potrebni za stvaranje pravog evropskog unutrašnjeg tržišta odbrane."
+   ],
+   "rubrika": "ekonomija",
+   "oznake": [
+    "Moric Šularik",
+    "evropska odbrana",
+    "Institut za svetsku ekonomiju u Kilu",
+    "Starlink",
+    "Politico Europe"
+   ],
+   "slug": "zasto-evropska-ulaganja-u-odbranu-ne-daju-vojnu-snagu-moric-p691vl6dwg8"
   },
   {
    "id": "fSUZ-ukjKoU",
@@ -9278,33 +9305,6 @@
    "slug": "spor-u-afd-oko-pojma-remigracija-i-sukob-u-severnoj-rajni-id32t7qbrf4"
   },
   {
-   "id": "5RrwHyJxTME",
-   "title": "Der Kampf um die „Remigration“",
-   "kanal": "POLITICO Europe",
-   "published": "2026-11-25T14:06:00+00:00",
-   "thumb": "https://i.ytimg.com/vi/5RrwHyJxTME/hqdefault.jpg",
-   "live": "none",
-   "desc": "Der Begriff der Remigration spaltet die AfD in einem erbitterten Richtungsstreit. Während Maximilian Krah vor einem Radikalismus warnt, der ein Parteiverbot provozieren könnte, und sich von Martin Sellner distanziert, bringt Tino Chrupalla millionenfache Abschiebungen ins Spiel. Zeitgleich drängt das Lager um Björn Höcke beim neuen Grundsatzprogramm auf kollektive Ausweisungen jenseits individueller Rechtsgrundlagen.\n\nIn Nordrhein-Westfalen eskaliert parallel ein offener Machtkampf. Der gemäßigte Landeschef Martin Vincentz verliert seine Mehrheit an das radikale Lager um Matthias Helferich. Nun greift der Bundesvorstand um Alice Weidel mit einem Parteiausschlussverfahren gegen Helferich durc",
-   "spektar": "centar",
-   "viewers": null,
-   "naslov": "Spor u AfD oko pojma remigracija: Krah, Chrupalla, Höcke i Helferich",
-   "opis": "U snimku POLITICO Europe govori se o unutrašnjem sukobu u nemačkoj stranci AfD oko pojma remigracija. Navodi se da Maximilian Krah upozorava na radikalizam koji bi mogao izazvati zabranu stranke, dok Tino Chrupalla pominje masovne deportacije.",
-   "tekst": [
-    "Prema opisu snimka, pojam remigracija razdvaja AfD u oštrom sporu oko smera stranke. Maximilian Krah upozorava na radikalizam koji bi mogao izazvati zabranu stranke i distancira se od Martina Sellnera, dok Tino Chrupalla pominje deportacije u milionskim razmerama.",
-    "Tabor oko Björna Höckea u novom programu, kako se navodi, traži kolektivna proterivanja mimo individualnih pravnih osnova.",
-    "Opisuje se i otvoren sukob u Severnoj Rajni-Vestfaliji, gde umereni šef pokrajinske organizacije Martin Vincentz, prema opisu, gubi većinu u korist radikalnog krila oko Matthiasa Helfericha. Savezno rukovodstvo oko Alice Weidel, kako se navodi, pokreće postupak isključenja Helfericha iz stranke."
-   ],
-   "rubrika": "svet",
-   "oznake": [
-    "AfD",
-    "remigracija",
-    "Maximilian Krah",
-    "Alice Weidel",
-    "Nemačka"
-   ],
-   "slug": "spor-u-afd-oko-pojma-remigracija-krah-chrupalla-hocke-i-5rrwhyjxtme"
-  },
-  {
    "id": "c50szElvfNc",
    "title": "Teror se nastavlja",
    "kanal": "Vukša Dragović",
@@ -9523,7 +9523,7 @@
    "slug": "aleksandar-ivanovic-sedeo-sam-u-prostoriji-sa-covekom-koji-6vhn2aan3j8"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -42857,7 +42857,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-11-29T03:48:16.656374+00:00",
+  "provereno": "2026-11-29T04:07:35.116704+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
@@ -67654,6 +67654,29 @@
    ],
    "slug": "hapsenje-dragana-j-vucicevica-otvorilo-pitanje-slobode-8welduztwmq",
    "spektar": "vlast"
+  },
+  "p691vl6DWG8": {
+   "id": "p691vl6DWG8",
+   "title": "Security Sunday: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick",
+   "kanal": "POLITICO Europe",
+   "published": "2026-11-29T03:55:21+00:00",
+   "naslov": "Zašto evropska ulaganja u odbranu ne daju vojnu snagu: Moric Šularik u emisiji Security Sunday",
+   "opis": "U emisiji Security Sunday portala Politico Europe Moric Šularik, predsednik Instituta za svetsku ekonomiju u Kilu, razgovara sa Riksom fon Fürsen o evropskoj rascepkanosti u odbrani. Povod je podatak iz opisa da Evropa godišnje troši više od 500 milijardi evra na odbranu, ali ostaje vojno zavisna i neefikasna.",
+   "tekst": [
+    "U emisiji Security Sunday govori se o tome zašto Evropa, koja prema opisu snimka godišnje izdvaja više od 500 milijardi evra za odbranu i nalazi se na drugom mestu u svetu iza SAD, to ulaganje ne pretvara u stvarnu vojnu snagu.",
+    "Moric Šularik, predsednik Instituta za svetsku ekonomiju u Kilu, u razgovoru sa Riksom fon Fürsen analizira evropsku rascepkanost. Na primeru satelitske komunikacije po uzoru na Starlink, on u snimku tvrdi da nacionalni samostalni potezi i nedostatak političke volje dovode do rasipanja milijardi.",
+    "Epizoda se bavi i pitanjem koji bi radikalni koraci bili potrebni za stvaranje pravog evropskog unutrašnjeg tržišta odbrane."
+   ],
+   "rubrika": "ekonomija",
+   "oznake": [
+    "Moric Šularik",
+    "evropska odbrana",
+    "Institut za svetsku ekonomiju u Kilu",
+    "Starlink",
+    "Politico Europe"
+   ],
+   "slug": "zasto-evropska-ulaganja-u-odbranu-ne-daju-vojnu-snagu-moric-p691vl6dwg8",
+   "spektar": "centar"
   }
  }
 }
