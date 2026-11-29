@@ -30,7 +30,7 @@
  ],
  "importance": 5,
  "published": "2026-11-28T12:14:06.903798+00:00",
- "updated": "2026-11-29T02:02:03.940757+00:00",
+ "updated": "2026-11-29T12:36:07.875241+00:00",
  "sources": [
   {
    "name": "N1",
@@ -61,6 +61,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4441699-putevi-srbije-uputili-apel-vozacima-da-koriste-zimske-pneumatike-i-opremu-zbog-snega",
    "title": "\"Putevi Srbije\" uputili apel vozačima da koriste zimske pneumatike i opremu zbog snega",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4442012-putevi-srbije-uputili-apel-od-sutra-do-petka-ocekuju-se-jaki-jutarnji-mrazevi-bez-ovoga-ne-krecite-na-put",
+   "title": "Putevi Srbije uputili APEL! Od sutra do petka očekuju se jaki jutarnji mrazevi, bez OVOGA ne krećite na put",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -68,7 +74,8 @@
   "Upozorenje Puteva Srbije: Glavni putevi bez snega, ali bez zimske opreme ne krećite na put",
   "Putevi Srbije: Svi autoputevi u zemlji prohodni, ne polaziti na put bez zimske opreme",
   "Putevi Srbije uputili apel vozačima da koriste zimske pneumatike i opremu zbog snega",
-  "\"Putevi Srbije\" uputili apel vozačima da koriste zimske pneumatike i opremu zbog snega"
+  "\"Putevi Srbije\" uputili apel vozačima da koriste zimske pneumatike i opremu zbog snega",
+  "Putevi Srbije uputili APEL! Od sutra do petka očekuju se jaki jutarnji mrazevi, bez OVOGA ne krećite na put"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,8 +88,8 @@
   "alt": "road covered with snow",
   "link": "https://unsplash.com/@grundsteins"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-11-29T02:02:03.940757+00:00",
  "verzija": 2
 }
