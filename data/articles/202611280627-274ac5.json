@@ -28,17 +28,24 @@
  ],
  "importance": 3,
  "published": "2026-11-28T05:27:36.154991+00:00",
- "updated": "2026-11-28T05:27:36.154991+00:00",
+ "updated": "2026-11-29T05:27:35.910137+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10174848/iskljucenja-struje-u-paliluli-i-novom-beogradu",
    "title": "PLANIRANA ISKLJUČENJA STRUJE U BEOGRADU: Delovi Novog Beograda i Palilule danas privremeno bez napajanja, ovo je detaljan spisak ulica",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10175282/iskljucenja-struje-u-beogradu-palilula-i-grocka",
+   "title": "DELOVI BEOGRADA OSTAJU U MRAKU! Danas isključenja struje na Paliluli i u Grockoj, ovo je spisak ulica",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "PLANIRANA ISKLJUČENJA STRUJE U BEOGRADU: Delovi Novog Beograda i Palilule danas privremeno bez napajanja, ovo je detaljan spisak ulica"
+  "PLANIRANA ISKLJUČENJA STRUJE U BEOGRADU: Delovi Novog Beograda i Palilule danas privremeno bez napajanja, ovo je detaljan spisak ulica",
+  "DELOVI BEOGRADA OSTAJU U MRAKU! Danas isključenja struje na Paliluli i u Grockoj, ovo je spisak ulica"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -50,5 +57,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_(Blok_45,_44,_70,_71).jpg",
   "alt": "Delovi Novog Beograda i Palilule danas bez struje zbog planiranih radova"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
