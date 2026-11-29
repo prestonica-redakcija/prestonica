@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T15:31:55.598153+00:00",
- "updated": "2026-11-29T15:31:55.598153+00:00",
+ "updated": "2026-11-29T16:34:54.636703+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -41,11 +41,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4442060-broj-umrlih-od-ebole-u-kongu-premasio-6000-najgora-epidemija-u-istoriji-zemlje",
    "title": "Broj umrlih od ebole u Kongu premašio 6.000: Najgora epidemija u istoriji zemlje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/kongo-ebola/",
+   "title": "U Demokratskoj Republici Kongu više od 6.000 ljudi umrlo od ebole",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Broj umrlih od ebole u Kongu premašio 6.000",
-  "Broj umrlih od ebole u Kongu premašio 6.000: Najgora epidemija u istoriji zemlje"
+  "Broj umrlih od ebole u Kongu premašio 6.000: Najgora epidemija u istoriji zemlje",
+  "U Demokratskoj Republici Kongu više od 6.000 ljudi umrlo od ebole"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,5 +63,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Broj umrlih od ebole u Kongu premašio 6.000, epidemija i dalje raste"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

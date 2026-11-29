@@ -29,7 +29,7 @@
  ],
  "importance": 5,
  "published": "2026-11-28T10:31:00.995514+00:00",
- "updated": "2026-11-28T10:31:00.995514+00:00",
+ "updated": "2026-11-29T16:34:54.636703+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -42,11 +42,18 @@
    "url": "https://www.kurir.rs/planeta/10175400/rusija-napala-ukrajinski-ratni-brod-u-crnom-moru-juzno-od-odese",
    "title": "ŽESTOKA OSVETA PUTINA! Rusija napala ukrajinski ratni brod u Crnom moru južno od Odese!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4442152-putin-mora-da-vrati-otetu-ukrajinsku-decu",
+   "title": "Putin mora da vrati otetu ukrajinsku decu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Rusija napala teretni brod koji je prevozio vojnu opremu u Crnom moru južno od Odese",
-  "ŽESTOKA OSVETA PUTINA! Rusija napala ukrajinski ratni brod u Crnom moru južno od Odese!"
+  "ŽESTOKA OSVETA PUTINA! Rusija napala ukrajinski ratni brod u Crnom moru južno od Odese!",
+  "Putin mora da vrati otetu ukrajinsku decu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "local": false,
   "alt": "ocean near dock",
   "link": "https://unsplash.com/@obv_design"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
