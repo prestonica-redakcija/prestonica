@@ -26,7 +26,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T08:01:22.712221+00:00",
- "updated": "2026-11-29T09:02:22.665036+00:00",
+ "updated": "2026-11-29T17:15:42.842221+00:00",
  "sources": [
   {
    "name": "N1",
@@ -39,11 +39,18 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10176050/amss-moguca-poledica-i-sneg-posebno-u-brdsko-planinskim-predelima",
    "title": "AMSS: Moguća poledica i sneg posebno u brdsko-planinskim predelima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4442173-teretnjaci-cekaju-po-dva-sata-na-izlazu-iz-zemlje-na-kelebiji-i-sidu",
+   "title": "Teretnjaci čekaju po dva sata na izlazu iz zemlje na Kelebiji i Šidu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "AMSS: Promenljivi uslovi vožnje, moguća poledica i sneg posebno u brdsko-planinskim predelima",
-  "AMSS: Moguća poledica i sneg posebno u brdsko-planinskim predelima"
+  "AMSS: Moguća poledica i sneg posebno u brdsko-planinskim predelima",
+  "Teretnjaci čekaju po dva sata na izlazu iz zemlje na Kelebiji i Šidu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,6 +63,6 @@
   "alt": "land covered with snow",
   "link": "https://unsplash.com/@theoneofussocialclub"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
