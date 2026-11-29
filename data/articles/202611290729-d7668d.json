@@ -32,7 +32,7 @@
  ],
  "importance": 6,
  "published": "2026-11-29T06:29:13.031294+00:00",
- "updated": "2026-11-29T06:29:13.031294+00:00",
+ "updated": "2026-11-29T06:49:36.991467+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -45,11 +45,18 @@
    "url": "https://www.b92.net/info/svet/288996/wp-iran-koristio-starlink-za-napad-na-americke-snage-na-bliskom-istoku/vest",
    "title": "Amerikanci su napadnuti Starlinkom?",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4441834-vasington-post-iran-koristio-maskov-starlink-za-podrsku-napadima-na-americke-snage",
+   "title": "Vašington post: Iran koristio Maskov Starlink za podršku napadima na američke snage",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Vašington post otkrio: Iran koristio Maskov Starlink za podršku napadima na američke snage na Bliskom istoku",
-  "Amerikanci su napadnuti Starlinkom?"
+  "Amerikanci su napadnuti Starlinkom?",
+  "Vašington post: Iran koristio Maskov Starlink za podršku napadima na američke snage"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "local": false,
   "alt": "A satellite with solar panels against a black background",
   "link": "https://unsplash.com/@smithsonian"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
