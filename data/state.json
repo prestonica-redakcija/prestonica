@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-ujutru-slab-mraz-tokom-dana-suncano/": "2026-11-24T04:17:52.650439+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4438490-jutro-u-srbiji-uz-slab-mraz-najniza-temperatura-3c": "2026-11-24T04:17:52.650439+00:00",
-  "https://www.kurir.rs/vesti/beograd/10170536/dobrovoljno-davanje-krvi-u-beogradu-i-valjevu-spisak-lokacija-i-satnica": "2026-11-24T04:17:52.650439+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4438404-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-11-24T04:17:52.650439+00:00",
   "https://www.euronews.rs/svet/fokus/253330/iranski-sudovi-traze-od-sad-290-milijardi-dolara-odstete/vest": "2026-11-24T04:32:50.927083+00:00",
   "https://www.kurir.rs/planeta/10170532/iran-trazi-290-milijardi-dolara-odstete-od-amerike": "2026-11-24T04:32:50.927083+00:00",
   "https://www.kurir.rs/planeta/10170542/robot-dobio-ulogu-u-cuvenoj-predstavi": "2026-11-24T05:17:35.864813+00:00",
@@ -6077,12 +6073,6 @@
  "fokus": [],
  "runs": [
   {
-   "vreme": "2026-11-28T10:45+00:00",
-   "novih": 8,
-   "ukupno": 5553,
-   "sekundi": 879.8
-  },
-  {
    "vreme": "2026-11-28T11:02+00:00",
    "novih": 6,
    "ukupno": 5559,
@@ -6435,6 +6425,12 @@
    "novih": 1,
    "ukupno": 5751,
    "sekundi": 1065.6
+  },
+  {
+   "vreme": "2026-11-29T04:40+00:00",
+   "novih": 0,
+   "ukupno": 5751,
+   "sekundi": 873.1
   }
  ],
  "licnosti_foto": {
@@ -9523,7 +9519,7 @@
    "slug": "aleksandar-ivanovic-sedeo-sam-u-prostoriji-sa-covekom-koji-6vhn2aan3j8"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -9640,23 +9636,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "bibislav": {
     "since_id": "2126597444880265370",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "savomanojlovic": {
     "since_id": "2125708700589625615",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "zdravkoponos": {
     "since_id": "2123476746787860570",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "pavlegrbovic": {
     "since_id": "2126824376020635995",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "avucic": {
     "since_id": "2126603855529967886",
@@ -9744,11 +9740,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2126752391340941603",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "jeremic_vuk": {
     "since_id": "2126221366361821336",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "boristadic58": {
     "since_id": "2126405214248870256",
@@ -9756,51 +9752,51 @@
    },
    "srdjanmil037": {
     "since_id": "2126193920988045589",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "zoranlutovac": {
     "since_id": "2126770532154503363",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "pajticbojan": {
     "since_id": "2126768538786426982",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "n_zelenovic": {
     "since_id": "2126654141090971940",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "boskoobradovic": {
     "since_id": "2123742987129635150",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "sasaradulovich": {
     "since_id": "2126676705544737163",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "zaklina_prva": {
     "since_id": "2126794212284789082",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "stevanoccrp": {
     "since_id": "2126316885264191832",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "igorbrakus": {
     "since_id": "2126644921381654715",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "radoholicar": {
     "since_id": "2123165000919326944",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "borakonj": {
     "since_id": "2126650329479393486",
@@ -9808,7 +9804,7 @@
    },
    "narodnipokrets": {
     "since_id": "2126623260208955524",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "direktnors": {
     "since_id": "2126787654679167347",
@@ -9860,7 +9856,7 @@
    },
    "nastraninaroda": {
     "since_id": "2126756604070781328",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "bcenzure": {
     "since_id": "2126768305197232631",
@@ -9876,11 +9872,11 @@
    },
    "nedeljniknin": {
     "since_id": "2126752989901955276",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "trajkovic_rada": {
     "since_id": "2123775843264569788",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "stateinl": {
     "since_id": "2124882590389924146",
@@ -9896,31 +9892,31 @@
    },
    "zatrijebacki": {
     "since_id": "2126593947925438892",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "srbininfo": {
     "since_id": "2126754296901566733",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "mfaserbia": {
     "since_id": "2126771897555886370",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "izlaz_dot_com": {
     "since_id": "2126801736153084032",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "tihinavezi": {
     "since_id": "2126804837451153810",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "relativizacija": {
     "since_id": "2126759261015298335",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "seanmilanovic": {
     "since_id": "2126310539689099328",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "masinars": {
     "since_id": "2126745313327100310",
@@ -9928,7 +9924,7 @@
    },
    "claudedevs": {
     "since_id": "2125628717263372512",
-    "t": 1795922023.4422016
+    "t": 1795926348.4775147
    },
    "svimasamdavala": {
     "since_id": "2126802133659885631",
@@ -42857,7 +42853,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-11-29T04:07:35.116704+00:00",
+  "provereno": "2026-11-29T04:26:09.303570+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
