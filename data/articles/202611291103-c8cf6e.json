@@ -32,7 +32,7 @@
  ],
  "importance": 5,
  "published": "2026-11-29T10:03:04.767183+00:00",
- "updated": "2026-11-29T15:31:55.598153+00:00",
+ "updated": "2026-11-29T17:35:56.195088+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -51,12 +51,19 @@
    "url": "https://www.b92.net/info/svet/289128/propali-pregovori-netanjahua-i-ajzenkota-o-vladi-jedinstva/vest",
    "title": "Propali pregovori; Netanjahu nudio i premijersko mesto, ali uzalud",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4442093-nista-od-dogovora-o-novoj-vladi-izraela-netanjahu-i-ajzenkot-ostali-na-suprotnim-stranama",
+   "title": "Ništa od dogovora o novoj vladi Izraela: Netanjahu i Ajzenkot ostali na suprotnim stranama",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "KRIZA NA BLISKOM ISTOKU Pregovori o novoj vladi u Izraelu: Netanjahu ponudio Ajzenkotu rotaciju na mestu premijera",
   "Netanjahu i Ajzenkot počeli razgovore o vladi nacionalnog jedinstva",
-  "Propali pregovori; Netanjahu nudio i premijersko mesto, ali uzalud"
+  "Propali pregovori; Netanjahu nudio i premijersko mesto, ali uzalud",
+  "Ništa od dogovora o novoj vladi Izraela: Netanjahu i Ajzenkot ostali na suprotnim stranama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +77,6 @@
   "osoba": "Naftali Benet",
   "alt": "Netanjahu i Ajzenkot razgovaraju o vladi nacionalnog jedinstva i rotaciji premijera"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

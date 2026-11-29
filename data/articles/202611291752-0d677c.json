@@ -32,7 +32,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T16:52:20.757283+00:00",
- "updated": "2026-11-29T17:15:42.842221+00:00",
+ "updated": "2026-11-29T17:35:56.195088+00:00",
  "sources": [
   {
    "name": "N1",
@@ -51,12 +51,26 @@
    "url": "https://nova.rs/vesti/svet/na-protestu-u-tirani-poslanik-pogodjen-gumenim-metkom/",
    "title": "Na protestu u Tirani poslanik demokrata pogođen gumenim metkom",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/region/289159/novi-haos-u-tirani-policija-pucala-na-poslanika-video/vest",
+   "title": "Novi haos u Tirani: Policija pucala na poslanika VIDEO",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/povredjen-poslanik-na-protestu-u-tirani-policajac-na-njega-pucao-gumenim-mecima/",
+   "title": "Povređen poslanik na protestu u Tirani, policajac na njega pucao gumenim mecima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Povređen poslanik na protestu u Tirani: Policajac na njega pucao gumenim mecima",
   "Na protestu u Tirani poslanik upucan gumenim metkom",
-  "Na protestu u Tirani poslanik demokrata pogođen gumenim metkom"
+  "Na protestu u Tirani poslanik demokrata pogođen gumenim metkom",
+  "Novi haos u Tirani: Policija pucala na poslanika VIDEO",
+  "Povređen poslanik na protestu u Tirani, policajac na njega pucao gumenim mecima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,6 +82,6 @@
   "local": true,
   "alt": "Na protestu u Tirani povređen poslanik Kliti Hoti, Beriša optužuje premijera Ramu"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
