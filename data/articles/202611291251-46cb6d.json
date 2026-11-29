@@ -34,7 +34,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T11:51:24.955233+00:00",
- "updated": "2026-11-29T12:13:29.658683+00:00",
+ "updated": "2026-11-29T14:09:22.539361+00:00",
  "sources": [
   {
    "name": "B92",
@@ -53,12 +53,19 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4441977-mediji-cetvorica-iranskih-diplomata-proterana-iz-bosne-i-hercegovine",
    "title": "Mediji: Četvorica iranskih diplomata proterana iz Bosne i Hercegovine",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/region/bih-proterala-diplomate-iz-irana-iz-bezbednosnih-razloga/",
+   "title": "BiH proterala diplomate iz Irana iz \"bezbednosnih razloga\"",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Četvorica iranskih diplomata proterana iz Bosne i Hercegovine",
   "Četvorica Iranaca proterana iz BiH zbog sumnje na špijunažu, trojica imala diplomatski status",
-  "Mediji: Četvorica iranskih diplomata proterana iz Bosne i Hercegovine"
+  "Mediji: Četvorica iranskih diplomata proterana iz Bosne i Hercegovine",
+  "BiH proterala diplomate iz Irana iz \"bezbednosnih razloga\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +78,6 @@
   "alt": "a river running through a city with a bridge over it",
   "link": "https://unsplash.com/@hbsun2013"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
