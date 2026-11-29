@@ -29,7 +29,7 @@
  ],
  "importance": 6,
  "published": "2026-11-28T06:31:16.555396+00:00",
- "updated": "2026-11-28T06:31:16.555396+00:00",
+ "updated": "2026-11-29T11:11:58.219494+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -42,11 +42,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4441316-rhmz-nanizao-upozorenja-smenjivace-se-kisa-i-sneg-a-ceka-nas-i-opasna-pojava-evo-i-do-kad",
    "title": "RHMZ nanizao upozorenja! Smenjivaće se kiša i sneg, a čeka nas i OPASNA pojava: Evo i do kad",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4441966-rhmz-upozorio-do-petka-u-srbiji-na-snazi-ova-opasna-pojava",
+   "title": "RHMZ upozorio! Do petka u Srbiji na snazi ova OPASNA POJAVA",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "RHMZ: Upozorenje na kišu, snežnu vejavicu i stvaranje snežnih nanosa za danas i sutra",
-  "RHMZ nanizao upozorenja! Smenjivaće se kiša i sneg, a čeka nas i OPASNA pojava: Evo i do kad"
+  "RHMZ nanizao upozorenja! Smenjivaće se kiša i sneg, a čeka nas i OPASNA pojava: Evo i do kad",
+  "RHMZ upozorio! Do petka u Srbiji na snazi ova OPASNA POJAVA"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "local": false,
   "alt": "a dirt road with a mountain in the background",
   "link": "https://unsplash.com/@sdremthix"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
