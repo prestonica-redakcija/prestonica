@@ -35,7 +35,7 @@
  ],
  "importance": 5,
  "published": "2026-11-29T09:02:22.665036+00:00",
- "updated": "2026-11-29T09:02:22.665036+00:00",
+ "updated": "2026-11-29T09:21:28.708599+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -48,11 +48,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4441878-sneg-i-danas-veje-po-srbiji-oglasio-se-rhmz-temperatura-ovde-u-debelom-minusu",
    "title": "Sneg i danas veje po Srbiji! Oglasio se RHMZ, temperatura OVDE u debelom minusu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/rhmz-prognoza-danas-slab-sneg-a-uskoro-krecu-ledeni-dani/",
+   "title": "RHMZ prognoza: Danas slab sneg, a uskoro kreću ledeni dani",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Stiže ledeni talas, temperature idu u debeli minus! RHMZ najavio ledene dane, smrzavaćemo se na -15",
-  "Sneg i danas veje po Srbiji! Oglasio se RHMZ, temperatura OVDE u debelom minusu"
+  "Sneg i danas veje po Srbiji! Oglasio se RHMZ, temperatura OVDE u debelom minusu",
+  "RHMZ prognoza: Danas slab sneg, a uskoro kreću ledeni dani"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
   "local": false,
   "alt": "withered tree covered in snow",
   "link": "https://unsplash.com/@valentinsalja"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

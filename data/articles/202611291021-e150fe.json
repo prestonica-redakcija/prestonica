@@ -1,0 +1,54 @@
+{
+ "id": "202611291021-e150fe",
+ "slug": "aronson-glasine-o-ai-otkricima-u-kriptografiji-ali-nema-potvrde-da-su",
+ "kind": "vest",
+ "section": "svet",
+ "headline": "Aronson: glasine o AI otkrićima u kriptografiji, ali nema potvrde da su sistemi ugroženi",
+ "lead": "Teorijski informatičar Skot Aronson rekao je za Gardijan da postoje „dobro potkrepljene glasine“ o napretku AI modela u matematici šifrovanja. Kako prenosi Kurir, nema potvrde da su postojeći bankarski ili komunikacioni sistemi već ugroženi.",
+ "body": [
+  "Aronson, profesor računarskih nauka na Univerzitetu u Teksasu, naveo je da iz više pouzdanih izvora ima saznanja da AI laboratorije možda raspolažu jednim ili više značajnih otkrića iz oblasti kriptografije. U fokusu su kompanije OpenAI i Anthropic, navodi Kurir.",
+  "Aronson je kasnije pojasnio da ima informacije o velikom napretku u teorijskoj kriptoanalizi, ali da taj konkretni rezultat, prema njegovim saznanjima, ne predstavlja neposrednu opasnost za trenutno korišćene sisteme šifrovanja.",
+  "Šifrovanje je jedan od temelja bezbednosti na internetu i koristi se u bankarskim transakcijama, privatnim porukama i razmeni poverljivih dokumenata. Ako bi neko pronašao novu matematičku prečicu za zaobilaženje određene zaštite, na udaru bi potencijalno mogli da budu bankarski podaci, privatna pošta i komunikacija državnih institucija, piše Kurir.",
+  "Prema Kurirovom prenosu, Stiven Mardok sa Univerzitetskog koledža u Londonu ocenio je da se granice mogućnosti veštačke inteligencije brzo pomeraju. Matematičar Markus du Sotoj rekao je za BBC Radio 4 da još nije jasno kakve bi šire posledice otkrića imala po šifrovanje. Stručnjaci traže da se matematički dokazi detaljno prouče i provere pre zaključaka o praktičnoj primeni.",
+  "Kurir podseća da je ovo drugačije od opasnosti od kvantnih računara: kod njih se govori o budućoj računarskoj snazi, a kod AI o mogućnosti da pronađe nove matematičke postupke za analizu postojećih sistema. Banka Engleske je u izveštaju o finansijskoj stabilnosti upozorila da finansijske institucije treba da prate razvoj sajber-pretnji i ubrzaju prelazak na šifrovanje otporno na kvantne računare."
+ ],
+ "tags": [
+  "veštačka inteligencija",
+  "šifrovanje",
+  "kriptografija",
+  "sajber bezbednost",
+  "OpenAI",
+  "Anthropic"
+ ],
+ "people": [
+  "Skot Aronson",
+  "Stiven Mardok",
+  "Markus du Sotoj"
+ ],
+ "places": [],
+ "importance": 4,
+ "published": "2026-11-29T09:21:28.708599+00:00",
+ "updated": "2026-11-29T09:21:28.708599+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/ai/10175408/kako-ai-moze-ugroziti-zastitu-podataka-na-internetu",
+   "title": "Poznati informatičar apeluje: Centri za razvoj veštačke inteligencije kriju otkrića koja mogu da uzdrmaju svet",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Poznati informatičar apeluje: Centri za razvoj veštačke inteligencije kriju otkrića koja mogu da uzdrmaju svet"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 1.902,
+ "image": {
+  "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZW5jcnlwdGlvbiUyMGN5YmVyc2VjdXJpdHklMjBhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlfGVufDF8MHx8fDE3OTU5NDQyNjB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Igor Omilaev",
+  "ilustracija": true,
+  "local": false,
+  "alt": "a computer chip with the letter a on top of it",
+  "link": "https://unsplash.com/@omilaev"
+ }
+}
