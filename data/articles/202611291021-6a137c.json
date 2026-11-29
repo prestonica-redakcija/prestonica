@@ -28,7 +28,7 @@
  ],
  "importance": 7,
  "published": "2026-11-29T09:21:28.708599+00:00",
- "updated": "2026-11-29T09:21:28.708599+00:00",
+ "updated": "2026-11-29T09:41:14.380273+00:00",
  "sources": [
   {
    "name": "B92",
@@ -41,11 +41,32 @@
    "url": "https://www.telegraf.rs/4441897-vucic-u-cetvrtak-donosimo-odluku-o-ucescu-na-predsednicke-izbore",
    "title": "Vučić: U četvrtak donosimo odluku o učešću na predsedničkim izborima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1675756/sns-pred-velikom-odlukom-vucic-otkrio-tri-scenarija-predsednicke-izbore-jedan-najblizi",
+   "title": "SNS PRED VELIKOM ODLUKOM: Vučić otkrio tri scenarija za predsedničke izbore, jedan mu je najbliži",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/254184/vucic-u-cetvrtak-sednica-glavnog-odbora-sns-na-kojoj-cemo-doneti-odluku-o-predsednickim-izborima/vest",
+   "title": "Vučić: U četvrtak sednica Glavnog odbora SNS na kojoj ćemo doneti odluku o predsedničkim izborima",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/vucic-sns-izbori/",
+   "title": "Vučić najavio odluku SNS o predsedničkim izborima: U četvrtak sednica Glavnog odbora",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vučić: \"U četvrtak ćemo odlučiti da li izlazimo na predsedničke izbore\"; \"Postoje tri opcije\"",
-  "Vučić: U četvrtak donosimo odluku o učešću na predsedničkim izborima"
+  "Vučić: U četvrtak donosimo odluku o učešću na predsedničkim izborima",
+  "SNS PRED VELIKOM ODLUKOM: Vučić otkrio tri scenarija za predsedničke izbore, jedan mu je najbliži",
+  "Vučić: U četvrtak sednica Glavnog odbora SNS na kojoj ćemo doneti odluku o predsedničkim izborima",
+  "Vučić najavio odluku SNS o predsedničkim izborima: U četvrtak sednica Glavnog odbora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +79,7 @@
   "link": "https://commons.wikimedia.org/wiki/File:Ana_Brnabi%C4%87_2023.jpg",
   "osoba": "Ana Brnabić",
   "alt": "Vučić: SNS u četvrtak odlučuje o učešću na predsedničkim izborima"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
