@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T14:09:22.539361+00:00",
- "updated": "2026-11-29T18:10:23.429168+00:00",
+ "updated": "2026-11-29T18:32:31.859151+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -77,6 +77,12 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4442196-spreceno-tesko-ubistvo-na-kosovu-petorica-osumnjicena-policija-uhapsila-trojicu-i-zaplenila-oruzje",
    "title": "Sprečeno teško ubistvo na Kosovu: Petorica osumnjičena, policija uhapsila trojicu i zaplenila oružje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4442194-pretres-kuce-u-podgorici-otkrio-arsenal-oruzja-muskarac-uhapsen-pronadjeni-pistolj-i-puska",
+   "title": "Pretres kuće u Podgorici otkrio arsenal oružja: Muškarac uhapšen, pronađeni pištolj i puška",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -87,7 +93,8 @@
   "Policija u Požarevcu pronašla oružje i kokain u iznajmljenoj garaži, uhapšena jedna osoba",
   "Policija uhapsila muškarca u čijoj garaži je pronašla oružije i drogu",
   "Arsenal oružja i kokain pronađeni u garaži kod Požarevca: Uhapšen muškarac, policija zaplenila dve automatske puške i bombu",
-  "Sprečeno teško ubistvo na Kosovu: Petorica osumnjičena, policija uhapsila trojicu i zaplenila oružje"
+  "Sprečeno teško ubistvo na Kosovu: Petorica osumnjičena, policija uhapsila trojicu i zaplenila oružje",
+  "Pretres kuće u Podgorici otkrio arsenal oružja: Muškarac uhapšen, pronađeni pištolj i puška"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +106,6 @@
   "local": true,
   "alt": "U Požarevcu uhapšen osumnjičeni za oružje i drogu, u garaži nađen arsenal"
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
