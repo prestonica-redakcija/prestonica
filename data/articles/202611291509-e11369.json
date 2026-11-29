@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T14:09:22.539361+00:00",
- "updated": "2026-11-29T14:53:11.023612+00:00",
+ "updated": "2026-11-29T15:31:55.598153+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,13 +53,34 @@
    "url": "https://insajder.net/prenosimo/u-pozarevcu-uhapsen-osumnjiceni-za-proizvodnju-i-prodaju-oruzja-i-opojnih-droga",
    "title": "U Požarevcu uhapšen osumnjičeni za proizvodnju i prodaju oružja i opojnih droga",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/policija-u-pozarevcu-pronasla-oruzje-i-kokain-u-iznajmljenoj-garazi-uhapsena-jedna-osoba/",
+   "title": "Policija u Požarevcu pronašla oružje i kokain u iznajmljenoj garaži, uhapšena jedna osoba",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/policija-uhapsila-muskarca-u-cijoj-garazi-je-pronasla-oruzije-i-drogu/",
+   "title": "Policija uhapsila muškarca u čijoj garaži je pronašla oružije i drogu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/arsenal-oruzja-i-kokain-pronadjeni-u-garazi-kod-pozarevca-uhapsen-muskarac-policija-zaplenila-dve-automatske-puske-i-bombu/",
+   "title": "Arsenal oružja i kokain pronađeni u garaži kod Požarevca: Uhapšen muškarac, policija zaplenila dve automatske puške i bombu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Požarevcu uhapšen osumnjičeni za proizvodnju i prodaju oružja i opojnih droga",
   "UHAPŠEN MUŠKARAC IZ POŽAREVCA: U garaži mu nađena gomila oružja i droga!",
   "U Požarevcu uhapšen osumnjičeni za proizvodnju i prodaju oružja i opojnih droga",
-  "U Požarevcu uhapšen osumnjičeni za proizvodnju i prodaju oružja i opojnih droga"
+  "U Požarevcu uhapšen osumnjičeni za proizvodnju i prodaju oružja i opojnih droga",
+  "Policija u Požarevcu pronašla oružje i kokain u iznajmljenoj garaži, uhapšena jedna osoba",
+  "Policija uhapsila muškarca u čijoj garaži je pronašla oružije i drogu",
+  "Arsenal oružja i kokain pronađeni u garaži kod Požarevca: Uhapšen muškarac, policija zaplenila dve automatske puške i bombu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +92,6 @@
   "local": true,
   "alt": "U Požarevcu uhapšen osumnjičeni za oružje i drogu, u garaži nađen arsenal"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
