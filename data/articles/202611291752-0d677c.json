@@ -33,7 +33,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T16:52:20.757283+00:00",
- "updated": "2026-11-29T19:26:59.139764+00:00",
+ "updated": "2026-11-29T20:15:24.066364+00:00",
  "sources": [
   {
    "name": "N1",
@@ -70,6 +70,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4442232-protesti-u-albaniji-izmicu-kontroli-opozicioni-poslanik-pogodjen-gumenim-metkom-desetine-povredjenih",
    "title": "Protesti u Albaniji izmiču kontroli: Opozicioni poslanik pogođen gumenim metkom, desetine povređenih",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10176602/albanska-policija-ranila-opozicionog-poslanika-klitija-hotija",
+   "title": "POLICIJA RANILA OPOZICIONOG POSLANIKA TOKOM HAOSA U TIRANI! Pogođen gumenim metkom u leđa, strahuje se od moguće paralize",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -78,7 +84,8 @@
   "Na protestu u Tirani poslanik demokrata pogođen gumenim metkom",
   "Novi haos u Tirani: Policija pucala na poslanika VIDEO",
   "Povređen poslanik na protestu u Tirani, policajac na njega pucao gumenim mecima",
-  "Protesti u Albaniji izmiču kontroli: Opozicioni poslanik pogođen gumenim metkom, desetine povređenih"
+  "Protesti u Albaniji izmiču kontroli: Opozicioni poslanik pogođen gumenim metkom, desetine povređenih",
+  "POLICIJA RANILA OPOZICIONOG POSLANIKA TOKOM HAOSA U TIRANI! Pogođen gumenim metkom u leđa, strahuje se od moguće paralize"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,8 +97,8 @@
   "local": true,
   "alt": "Na protestu u Tirani povređen poslanik Kliti Hoti, Beriša optužuje premijera Ramu"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-11-29T19:26:59.139764+00:00",
  "verzija": 2
 }
