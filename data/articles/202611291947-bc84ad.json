@@ -27,16 +27,44 @@
  ],
  "importance": 6,
  "published": "2026-11-29T18:47:25.360864+00:00",
- "updated": "2026-11-29T18:47:25.360864+00:00",
+ "updated": "2026-11-29T19:08:16.644395+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/eps-nije-doslo-ni-do-kakve-havarije-niti-zastoji-termo-blokova-imaju-veze-sa-kvalitetom-uglja/",
    "title": "EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/302039/eps-nije-doslo-do-havarije-u-tent-u-u-obrenovcu-na-blokovima-a1-i-a2-u-toku-radovi/vest",
+   "title": "EPS: Nije došlo do havarije u TENT-u u Obrenovcu, na blokovima A1 i A2 u toku radovi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/oglasio-se-eps-eps-nije-doslo-ni-do-kakve-havarije-niti-zastoji-termo-blokova-imaju-veze-sa-kvalitetom-uglja/",
+   "title": "Oglasio se EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4442220-eps-se-hitno-oglasio-nakon-navoda-da-je-doslo-do-havarije-u-te-nikola-tesla",
+   "title": "EPS se hitno oglasio nakon navoda da je došlo do havarije u TE \"Nikola Tesla\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/eps-nije-doslo-ni-do-kakve-havarije-niti-zastoji-termo-blokova-imaju-veze-sa-kvalitetom-uglja/",
+   "title": "EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja",
+  "EPS: Nije došlo do havarije u TENT-u u Obrenovcu, na blokovima A1 i A2 u toku radovi",
+  "Oglasio se EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja",
+  "EPS se hitno oglasio nakon navoda da je došlo do havarije u TE \"Nikola Tesla\"",
   "EPS: Nije došlo ni do kakve havarije, niti zastoji termo blokova imaju veze sa kvalitetom uglja"
  ],
  "author": "Redakcija Prestonice",
@@ -49,5 +77,7 @@
   "local": false,
   "alt": "Industrial smoke plumes rise over a snowy town at dawn",
   "link": "https://unsplash.com/@nadin_nandin"
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
