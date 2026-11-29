@@ -34,7 +34,7 @@
  ],
  "importance": 6,
  "published": "2026-11-28T14:57:53.703020+00:00",
- "updated": "2026-11-29T12:36:07.875241+00:00",
+ "updated": "2026-11-29T14:53:11.023612+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,12 +53,19 @@
    "url": "https://www.kurir.rs/planeta/10176256/zelenski-naredio-potpuno-unistenje-krimskog-mosta",
    "title": "ZELENSKI IZDAO NAREĐENJE: Sprema se napad, Krimski most će biti potpuno uništen!",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/289121/zelenski-kijev-ne-priznaje-rusku-aneksiju-putin-sprema-veliki-napad/vest",
+   "title": "Ukrajina je spremna da zaustavi borbe, ipak, Putin ima drugačiji plan – sprema se veliki napad?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Telegraf: Zelenski planira da Ukrajina potpuno uništi Krimski most",
   "Zelenski je izdao naređenje, i Putinu se neće svideti; \"Uništite ga – potpuno\" FOTO/VIDEO",
-  "ZELENSKI IZDAO NAREĐENJE: Sprema se napad, Krimski most će biti potpuno uništen!"
+  "ZELENSKI IZDAO NAREĐENJE: Sprema se napad, Krimski most će biti potpuno uništen!",
+  "Ukrajina je spremna da zaustavi borbe, ipak, Putin ima drugačiji plan – sprema se veliki napad?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +77,6 @@
   "local": true,
   "alt": "Telegraf: Zelenski naredio da se Krimski most potpuno uništi"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

@@ -33,7 +33,7 @@
  ],
  "importance": 5,
  "published": "2026-11-29T10:03:04.767183+00:00",
- "updated": "2026-11-29T10:03:04.767183+00:00",
+ "updated": "2026-11-29T14:53:11.023612+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -46,11 +46,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4441908-sancez-ocekuje-istorijsku-izlaznost-na-vanrednim-izborima-u-spaniji-nova-vlada-ima-dva-meseca-za-formiranje",
    "title": "Sančez očekuje istorijsku izlaznost na vanrednim izborima u Španiji: Nova vlada ima dva meseca za formiranje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/rekordna-izlaznost-na-vanrednim-opstim-izborima-u-spaniji/",
+   "title": "Rekordna izlaznost na vanrednim opštim izborima u Španiji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Sančez: Očekujem istorijsku izlaznost na izborima, imam dobar osećaj",
-  "Sančez očekuje istorijsku izlaznost na vanrednim izborima u Španiji: Nova vlada ima dva meseca za formiranje"
+  "Sančez očekuje istorijsku izlaznost na vanrednim izborima u Španiji: Nova vlada ima dva meseca za formiranje",
+  "Rekordna izlaznost na vanrednim opštim izborima u Španiji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +69,7 @@
   "local": false,
   "alt": "A large group of people walking down a street",
   "link": "https://unsplash.com/@limamauro23"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
