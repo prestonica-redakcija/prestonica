@@ -26,7 +26,7 @@
  ],
  "importance": 4,
  "published": "2026-11-28T00:37:48.720459+00:00",
- "updated": "2026-11-28T23:33:11.450396+00:00",
+ "updated": "2026-11-29T07:28:47.800040+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -45,11 +45,18 @@
    "url": "https://nova.rs/magazin/vremenska-prognoza/danas-oblacno-hladno-sa-slabim-snegom/",
    "title": "Danas oblačno, hladno, sa slabim snegom",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-hladno/",
+   "title": "Danas oblačno, hladno, sa slabim snegom",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vreme danas oblačno i hladno, povremeno sa kišom",
   "Danas oblačno i hladno, povremeno sa kišom",
+  "Danas oblačno, hladno, sa slabim snegom",
   "Danas oblačno, hladno, sa slabim snegom"
  ],
  "author": "Redakcija Prestonice",
@@ -63,6 +70,6 @@
   "alt": "Cars driving on a snow-covered street at night",
   "link": "https://unsplash.com/@sivc"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
