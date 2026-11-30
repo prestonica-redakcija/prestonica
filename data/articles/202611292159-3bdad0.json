@@ -32,17 +32,24 @@
  ],
  "importance": 6,
  "published": "2026-11-29T20:59:23.630298+00:00",
- "updated": "2026-11-29T20:59:23.630298+00:00",
+ "updated": "2026-11-30T20:10:45.475872+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/politika/bakic-nisam-pristalica-raspustanja-sluzbi-zvezdanovic-moraju-da-se-raspuste/",
    "title": "Bakić: Nisam pristalica raspuštanja službi; Zvezdanović: Moraju da se raspuste",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/nova-pise-bia-izmedju-reforme-i-ukidanja/",
+   "title": "\"Nova\" piše: BIA između reforme i ukidanja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Bakić: Nisam pristalica raspuštanja službi; Zvezdanović: Moraju da se raspuste"
+  "Bakić: Nisam pristalica raspuštanja službi; Zvezdanović: Moraju da se raspuste",
+  "\"Nova\" piše: BIA između reforme i ukidanja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,5 +63,7 @@
   "osoba": "Aleksandar Vučić",
   "izvor_x": true,
   "alt": "Bakić protiv ukidanja službi, Zvezdanović traži gašenje BIA i formiranje nove agencije"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
