@@ -29,7 +29,7 @@
  ],
  "importance": 5,
  "published": "2026-11-30T13:33:45.514590+00:00",
- "updated": "2026-11-30T13:33:45.514590+00:00",
+ "updated": "2026-11-30T13:58:56.875781+00:00",
  "sources": [
   {
    "name": "N1",
@@ -48,12 +48,19 @@
    "url": "https://www.kurir.rs/vesti/politika/10177110/predrag-marsenic-o-predsednickim-izborima",
    "title": "MARSENIĆ (NDSS): Pobednik predsedničkih izbora se unapred zna, besmisleno je učestvovati",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/novi-dss-nece-ucestvovati-na-predsednickim-izborima/",
+   "title": "Novi DSS neće učestvovati na predsedničkim izborima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Novi DSS neće učestvovati na predsedničkim izborima",
   "Predrag Marsenić objasnio zašto Novi DSS neće učestvovati na predsedničkim izborima",
-  "MARSENIĆ (NDSS): Pobednik predsedničkih izbora se unapred zna, besmisleno je učestvovati"
+  "MARSENIĆ (NDSS): Pobednik predsedničkih izbora se unapred zna, besmisleno je učestvovati",
+  "Novi DSS neće učestvovati na predsedničkim izborima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Novi DSS neće izaći na predsedničke izbore: Marsenić tvrdi da se pobednik unapred zna"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
