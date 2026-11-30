@@ -25,7 +25,7 @@
  ],
  "importance": 5,
  "published": "2026-11-30T07:03:09.426267+00:00",
- "updated": "2026-11-30T07:52:42.273597+00:00",
+ "updated": "2026-11-30T08:53:42.356852+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -44,12 +44,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4442378-imate-zakupljen-sef-u-alta-banci-od-danas-krece-zakazivanje-termina-za-preuzimanje-sadrzaja",
    "title": "Imate zakupljen sef u Alta banci? Od danas kreće zakazivanje termina za preuzimanje sadržaja",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/klijenti-alta-banke-od-danas-mogu-da-se-prijave-za-preuzimanje-zakupljenih-sefova/",
+   "title": "Klijenti Alta banke od danas mogu da se prijave za preuzimanje zakupljenih sefova",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "AOD: Od danas prijava klijenata Alta banke za preuzimanje zakupljenih sefova",
   "HITAN POZIV KLIJENTIMA ALTA BANKE: Od danas zakazivanje termina za preuzimanje sefova na ove dve lokacije u Beogradu",
-  "Imate zakupljen sef u Alta banci? Od danas kreće zakazivanje termina za preuzimanje sadržaja"
+  "Imate zakupljen sef u Alta banci? Od danas kreće zakazivanje termina za preuzimanje sadržaja",
+  "Klijenti Alta banke od danas mogu da se prijave za preuzimanje zakupljenih sefova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,6 +68,6 @@
   "local": true,
   "alt": "Klijenti Alta banke od danas mogu da zakažu preuzimanje sadržaja iz sefova"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
