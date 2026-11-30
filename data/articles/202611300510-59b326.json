@@ -24,7 +24,7 @@
  ],
  "importance": 3,
  "published": "2026-11-30T04:10:49.596179+00:00",
- "updated": "2026-11-30T08:12:14.173527+00:00",
+ "updated": "2026-11-30T12:50:43.554373+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -55,6 +55,12 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1675981/zvanicni-kurs-dinara-danas-evo-koliko-vredi-evro-koliko-dolar",
    "title": "ZVANIČNI KURS DINARA ZA DANAS: Evo koliko vredi evro, a koliko dolar",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/tv-najava/letnji-insajderov-3d-tri-sata-nove-dimenzije-dana",
+   "title": "INSAJDEROV “3D” – TRI SATA NOVE DIMENZIJE DANA",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -62,7 +68,8 @@
   "Dinar danas promenio vrednost prema evru, evo koliki je srednji kurs",
   "Srednji kurs dinara za evro danas 117,6464 dinara, za dolar 107,7348",
   "Ovo je danas srednji kurs dinara: 30. novembar",
-  "ZVANIČNI KURS DINARA ZA DANAS: Evo koliko vredi evro, a koliko dolar"
+  "ZVANIČNI KURS DINARA ZA DANAS: Evo koliko vredi evro, a koliko dolar",
+  "INSAJDEROV “3D” – TRI SATA NOVE DIMENZIJE DANA"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,8 +81,8 @@
   "local": true,
   "alt": "Zvanični kurs dinara danas 117,6464 za evro, neznatno iznad petkovog nivoa"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-11-30T08:12:14.173527+00:00",
  "verzija": 2
 }
