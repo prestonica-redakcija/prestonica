@@ -26,7 +26,7 @@
  ],
  "importance": 7,
  "published": "2026-11-30T17:26:56.940321+00:00",
- "updated": "2026-11-30T17:26:56.940321+00:00",
+ "updated": "2026-11-30T17:56:38.306907+00:00",
  "sources": [
   {
    "name": "B92",
@@ -45,12 +45,26 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10177577/gak-u-visegradskoj-se-hitno-prazni-zbog-pukotina-na-zidovima-zgrade",
    "title": "Hitno pražnjenje GAK u Višegradskoj! Oglasilo se Ministarstvo zdravlja: Pojavile se pukotine na zidovima, pacijenti se premeštaju - evo i gde!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/302346/zbog-pukotina-na-zidovima-iseljenje-gak-visegradska-pacijente-premestaju-u-tri-bolnice/vest",
+   "title": "Zbog pukotina na zidovima iseljenje GAK Višegradska, pacijente premeštaju u tri bolnice",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4442867-pacijente-uz-gak-visegradska-premestaju-u-tri-bolnice",
+   "title": "Pacijente uz GAK Višegradska premeštaju u tri bolnice",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Hitna odluka Ministarstva zdravlja – iseljenje GAK u Višegradskoj zbog pukotina na zidovima",
   "Hitno iseljenje GAK u Višegradskoj zbog pukotina na zidovima, pacijenti se premeštaju u tri bolnice",
-  "Hitno pražnjenje GAK u Višegradskoj! Oglasilo se Ministarstvo zdravlja: Pojavile se pukotine na zidovima, pacijenti se premeštaju - evo i gde!"
+  "Hitno pražnjenje GAK u Višegradskoj! Oglasilo se Ministarstvo zdravlja: Pojavile se pukotine na zidovima, pacijenti se premeštaju - evo i gde!",
+  "Zbog pukotina na zidovima iseljenje GAK Višegradska, pacijente premeštaju u tri bolnice",
+  "Pacijente uz GAK Višegradska premeštaju u tri bolnice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +76,7 @@
   "local": false,
   "alt": "Victoria hospital emergency entrance sign with building",
   "link": "https://unsplash.com/@ledc"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

@@ -39,7 +39,7 @@
  ],
  "importance": 4,
  "published": "2026-11-30T16:57:08.055110+00:00",
- "updated": "2026-11-30T16:57:08.055110+00:00",
+ "updated": "2026-11-30T17:56:38.306907+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4442802-upozorenje-za-vozace-u-srbiji-na-vise-putnih-pravaca-obustava-saobracaja-cekanje-na-granici-duze-od-sat",
    "title": "Upozorenje za vozače u Srbiji: Na više putnih pravaca obustava saobraćaja, čekanje na granici duže od sat",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/289475/stanje-na-granicnim-prelazima-srbije-kamioni-cekaju-do-90-minuta/vest",
+   "title": "Oglasio se AMSS: Kamioni čekaju na granicama; Vozačima poslato upozorenje",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Na više putnih pravaca radovi i obustava saobraćaja, na granici se čeka do 90 minuta",
   "Upozorenje za vozače u Srbiji: Radovi i obustave saobraćaja na putevima, kamioni na granicama čekaju do 90 minuta",
-  "Upozorenje za vozače u Srbiji: Na više putnih pravaca obustava saobraćaja, čekanje na granici duže od sat"
+  "Upozorenje za vozače u Srbiji: Na više putnih pravaca obustava saobraćaja, čekanje na granici duže od sat",
+  "Oglasio se AMSS: Kamioni čekaju na granicama; Vozačima poslato upozorenje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +81,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Radovi i obustave saobraćaja na više pravaca, kamioni na granici čekaju do 90 minuta"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
