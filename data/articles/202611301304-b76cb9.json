@@ -33,7 +33,7 @@
  ],
  "importance": 5,
  "published": "2026-11-30T12:04:50.566082+00:00",
- "updated": "2026-11-30T12:04:50.566082+00:00",
+ "updated": "2026-11-30T12:25:36.308571+00:00",
  "sources": [
   {
    "name": "N1",
@@ -52,12 +52,26 @@
    "url": "https://www.kurir.rs/vesti/politika/10177116/skupstinski-odbor-usvojio-ostavke-dejana-bodiroge-slobodana-vukosavica-i-jos-dvojice-poslanika",
    "title": "DEJAN BODIROGA VIŠE NIJE NARODNI POSLANIK: Odbor usvojio ostavku, evo ko još odlazi iz Skupštine",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4442625-ostavke-bodiroge-i-jos-trojice-poslanika-usvojene-u-skupstini-izabran-i-sef-kabineta-predsednika-skupstine",
+   "title": "Ostavke Bodiroge i još trojice poslanika usvojene u Skupštini, izabran i šef kabineta predsednika Skupštine",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/ko-je-dejan-pavlovic-novi-sef-kabineta-aleksandra-cupica/",
+   "title": "Ko je Dejan Pavlović, novi šef kabineta Aleksandra Čupića",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Usvojene ostavke Bodiroge i još trojice poslanika, Dejan Pavlović šef kabineta predsednika Skupštine",
   "Usvojene ostavke Bodiroge i još trojice poslanika, Dejan Pavlović šef kabineta predsednika Skupštine",
-  "DEJAN BODIROGA VIŠE NIJE NARODNI POSLANIK: Odbor usvojio ostavku, evo ko još odlazi iz Skupštine"
+  "DEJAN BODIROGA VIŠE NIJE NARODNI POSLANIK: Odbor usvojio ostavku, evo ko još odlazi iz Skupštine",
+  "Ostavke Bodiroge i još trojice poslanika usvojene u Skupštini, izabran i šef kabineta predsednika Skupštine",
+  "Ko je Dejan Pavlović, novi šef kabineta Aleksandra Čupića"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +83,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Studentska_lista,_skup_ispred_rektorata.jpg",
   "alt": "Skupštinski odbor usvojio ostavke četvorice poslanika, među njima i Dejana Bodiroge"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
