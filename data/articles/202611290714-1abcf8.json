@@ -29,7 +29,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T06:14:17.195898+00:00",
- "updated": "2026-11-29T11:31:47.795643+00:00",
+ "updated": "2026-11-30T07:03:09.426267+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,6 +60,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4441967-sneg-do-pet-centimetara-i-mokar-kolovoz-u-kojim-delovima-srbije-treba-voziti-oprezno",
    "title": "Sneg do pet centimetara i mokar kolovoz: U kojim delovima Srbije treba voziti oprezno",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/amss-preporucuje-oprez-vozacima-putevi-ocisceni-od-snega-i-prohodni-paznja-zbog-mraza-i-leda-na-pojedinim-deonicama/",
+   "title": "AMSS preporučuje oprez vozačima: Putevi očišćeni od snega i prohodni, pažnja zbog mraza i leda na pojedinim deonicama",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/amss-stanje-na-putevima-30-novembar-2026/",
+   "title": "AMSS: Putevi očišćeni od snega i prohodni, pažnja zbog mraza i leda na pojedinim deonicama",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -67,7 +79,9 @@
   "Vozači, i danas potreban oprez! Oglasio se AMSS: Širom Srbije kolovoz vlažan, snega ima do 5 centimetara",
   "AMSS: Na brojnim putevima širom Srbije kolovoz vlažan, snega ima do pet centimetara",
   "Putevi Srbije preporučuju opreznu vožnju zbog vlažnih kolovoza",
-  "Sneg do pet centimetara i mokar kolovoz: U kojim delovima Srbije treba voziti oprezno"
+  "Sneg do pet centimetara i mokar kolovoz: U kojim delovima Srbije treba voziti oprezno",
+  "AMSS preporučuje oprez vozačima: Putevi očišćeni od snega i prohodni, pažnja zbog mraza i leda na pojedinim deonicama",
+  "AMSS: Putevi očišćeni od snega i prohodni, pažnja zbog mraza i leda na pojedinim deonicama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,8 +94,8 @@
   "alt": "road covered with snow",
   "link": "https://unsplash.com/@grundsteins"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2026-11-29T11:31:47.795643+00:00",
  "verzija": 2
 }

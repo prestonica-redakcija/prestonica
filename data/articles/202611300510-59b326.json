@@ -24,17 +24,24 @@
  ],
  "importance": 3,
  "published": "2026-11-30T04:10:49.596179+00:00",
- "updated": "2026-11-30T04:10:49.596179+00:00",
+ "updated": "2026-11-30T07:03:09.426267+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/srbija/politika/254198/kurs-evra-za-ponedeljak-30-novembar/vest",
    "title": "Posle tri dana stagnacije, objavljena nova kursna lista: Ovo je današnji zvanični srednji kurs dinara prema evru",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/dinar-danas-promenio-vrednost-prema-evru-evo-koliki-je-srednji-kurs/",
+   "title": "Dinar danas promenio vrednost prema evru, evo koliki je srednji kurs",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Posle tri dana stagnacije, objavljena nova kursna lista: Ovo je današnji zvanični srednji kurs dinara prema evru"
+  "Posle tri dana stagnacije, objavljena nova kursna lista: Ovo je današnji zvanični srednji kurs dinara prema evru",
+  "Dinar danas promenio vrednost prema evru, evo koliki je srednji kurs"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -45,5 +52,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Zvanični kurs dinara danas 117,6464 za evro, neznatno iznad petkovog nivoa"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
