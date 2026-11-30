@@ -33,7 +33,7 @@
  ],
  "importance": 6,
  "published": "2026-11-30T12:50:43.554373+00:00",
- "updated": "2026-11-30T13:33:45.514590+00:00",
+ "updated": "2026-11-30T14:45:56.299427+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -70,6 +70,12 @@
    "url": "https://nova.rs/vesti/hronika/marku-kricaku-i-bosku-sekulovicu-produzen-pritvor-za-30-dana/",
    "title": "Marku Kričaku i Bošku Sekuloviću produžen pritvor za 30 dana",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4442769-produzen-pritvor-za-jos-30-dana-kricku-i-sekulovicu",
+   "title": "Produžen pritvor za još 30 dana Kričku i Sekuloviću",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -78,7 +84,8 @@
   "Kričku i Sekuloviću produžen pritvor",
   "Produžen pritvor za još 30 dana Kričku i Sekuloviću",
   "Produžen pritvor Marku Kričku i Bošku Sekuloviću za još 30 dana",
-  "Marku Kričaku i Bošku Sekuloviću produžen pritvor za 30 dana"
+  "Marku Kričaku i Bošku Sekuloviću produžen pritvor za 30 dana",
+  "Produžen pritvor za još 30 dana Kričku i Sekuloviću"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +97,6 @@
   "local": true,
   "alt": "Kričku i Sekuloviću pritvor produžen za još 30 dana"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
