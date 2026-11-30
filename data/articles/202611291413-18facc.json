@@ -30,7 +30,7 @@
  ],
  "importance": 5,
  "published": "2026-11-29T13:13:18.123128+00:00",
- "updated": "2026-11-29T13:13:18.123128+00:00",
+ "updated": "2026-11-30T11:39:39.023931+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -43,11 +43,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4442024-moje-cerke-nema-vec-tri-dana-vapaj-majke-nestale-nine-iz-bajmoka",
    "title": "\"Moje ćerke nema već tri dana!\" Vapaj majke nestale Nine iz Bajmoka",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/pet-dana-traje-potraga-za-devojkom-iz-bajmoka-nina-racmanj-24-otisla-u-prodavnicu-i-nestala-bez-traga/",
+   "title": "Pet dana traje potraga za devojkom iz Bajmoka: Nina Račmanj (24) otišla u prodavnicu i nestala bez traga",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "\"MOJE ĆERKE NEMA VEĆ TRI DANA, NEMOĆNI SMO\" Vapaj majke nestale Nine iz Bajmoka: Krećemo u veliku potragu! (foto)",
-  "\"Moje ćerke nema već tri dana!\" Vapaj majke nestale Nine iz Bajmoka"
+  "\"Moje ćerke nema već tri dana!\" Vapaj majke nestale Nine iz Bajmoka",
+  "Pet dana traje potraga za devojkom iz Bajmoka: Nina Račmanj (24) otišla u prodavnicu i nestala bez traga"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "local": false,
   "alt": "A view of a village at night with a full moon in the sky",
   "link": "https://unsplash.com/@achimr"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

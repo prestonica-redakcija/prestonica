@@ -30,17 +30,24 @@
  ],
  "importance": 8,
  "published": "2026-11-29T14:33:00.533389+00:00",
- "updated": "2026-11-29T14:33:00.533389+00:00",
+ "updated": "2026-11-30T11:39:39.023931+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/english/news/serbias-student-movement-begins-collecting-signatures-for-presidential-candidate-radomir-saicic/",
    "title": "Serbia’s student movement begins collecting signatures for presidential candidate Radomir Saicic",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/english/4442463-student-movement-announces-how-many-signatures-were-collected-for-radomir-saicics-candidacy",
+   "title": "Student movement announces how many signatures were collected for Radomir Saicic's candidacy",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Serbia’s student movement begins collecting signatures for presidential candidate Radomir Saicic"
+  "Serbia’s student movement begins collecting signatures for presidential candidate Radomir Saicic",
+  "Student movement announces how many signatures were collected for Radomir Saicic's candidacy"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -51,5 +58,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Počelo prikupljanje potpisa za predsedničku kandidaturu Radomira Saičića"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
