@@ -29,7 +29,7 @@
  ],
  "importance": 5,
  "published": "2026-11-30T16:42:14.348941+00:00",
- "updated": "2026-11-30T16:42:14.348941+00:00",
+ "updated": "2026-11-30T18:26:28.842933+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -42,11 +42,18 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4442833-u-zagrebu-se-ponovo-pojavili-grafiti-sa-pozivima-na-ubistvo-milorada-pupovca",
    "title": "U Zagrebu se ponovo pojavili grafiti sa pozivima na ubistvo Milorada Pupovca",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/region/snv-novi-grafiti-s-direktnim-pozivom-na-ubistvo-milorada-pupovca-u-zagrebu/",
+   "title": "SNV: Novi grafiti s direktnim pozivom na ubistvo Milorada Pupovca u Zagrebu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Zagrebu se ponovo pojavili grafiti sa pozivima na ubistvo Pupovca",
-  "U Zagrebu se ponovo pojavili grafiti sa pozivima na ubistvo Milorada Pupovca"
+  "U Zagrebu se ponovo pojavili grafiti sa pozivima na ubistvo Milorada Pupovca",
+  "SNV: Novi grafiti s direktnim pozivom na ubistvo Milorada Pupovca u Zagrebu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "local": false,
   "alt": "A concrete wall covered in colorful graffiti in a park at golden hour",
   "link": "https://unsplash.com/@tinpranjicc"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
