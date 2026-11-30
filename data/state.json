@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/svet/4439211-spanska-policija-razbila-mrezu-za-finansiranje-hamasa-dve-osobe-uhapsene-u-barseloni": "2026-11-25T03:09:22.869914+00:00",
-  "https://www.kurir.rs/vesti/beograd/10171174/rekonstrukcija-pancevackog-mosta-novi-plan-sa-cetiri-rampe": "2026-11-25T03:09:22.869914+00:00",
   "https://www.telegraf.rs/vesti/srbija/4439178-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-11-25T04:08:50.335633+00:00",
   "https://www.kurir.rs/vesti/beograd/10171671/gde-danas-mozete-dobrovoljno-da-date-krv-u-srbiji-spisak-lokacija": "2026-11-25T04:08:50.335633+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/253534/kursna-lista-nbs-za-25-novembar/vest": "2026-11-25T04:08:50.335633+00:00",
@@ -5784,18 +5782,13 @@
   "https://www.kurir.rs/vesti/srbija/10176451/nastavljeno-ciscenje-snega-u-loznici-stize-jak-minus-do-9-stepeni": "2026-11-29T23:39:46.659543+00:00",
   "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-hladno-sa-jakim-jutarnjim-mrazem/": "2026-11-29T23:57:53.791036+00:00",
   "https://biznis.telegraf.rs/info-biz/4442251-primena-strozih-propisa-o-aflatoksinu-u-mleku-od-1januara-2027umesto-od-1122026": "2026-11-30T01:13:00.741409+00:00",
-  "https://www.kurir.rs/planeta/10176340/sad-optuzile-iran-da-prikriva-stvarno-stanje-ekonomije-i-objavljuje-neistinite-podatke-o-rastu": "2026-11-30T02:09:00.344925+00:00"
+  "https://www.kurir.rs/planeta/10176340/sad-optuzile-iran-da-prikriva-stvarno-stanje-ekonomije-i-objavljuje-neistinite-podatke-o-rastu": "2026-11-30T02:09:00.344925+00:00",
+  "https://www.kurir.rs/planeta/10176333/vise-od-2-000-migranata-stiglo-na-krit-u-jednom-danu-ocekuje-se-jos-600": "2026-11-30T03:21:21.488493+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-11-29T08:00+00:00",
-   "novih": 7,
-   "ukupno": 5776,
-   "sekundi": 821.2
-  },
   {
    "vreme": "2026-11-29T08:21+00:00",
    "novih": 5,
@@ -6149,6 +6142,12 @@
    "novih": 0,
    "ukupno": 6025,
    "sekundi": 1179.0
+  },
+  {
+   "vreme": "2026-11-30T03:37+00:00",
+   "novih": 0,
+   "ukupno": 6025,
+   "sekundi": 954.3
   }
  ],
  "licnosti_foto": {
@@ -22402,29 +22401,6 @@
   }
  },
  "foto_cache": {
-  "t:institut za javno zdravlje": {
-   "t": 1795403654.3831353,
-   "items": [
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Institut_za_javno_zdravlje_Vojvodine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1536,
-     "h": 1152,
-     "god": 2011,
-     "credit": "Wikimedia Commons / Micki / CC BY-SA 3.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Institut_za_javno_zdravlje_Vojvodine.JPG",
-     "naslov": "Institut za javno zdravlje Vojvodine.JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Institut_za_javno_zdravlje_Ni%C5%A1.JPG/1920px-Institut_za_javno_zdravlje_Ni%C5%A1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 3264,
-     "h": 2448,
-     "god": 2011,
-     "credit": "Wikimedia Commons / The original uploader was Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
-     "link": "https://commons.wikimedia.org/wiki/File:Institut_za_javno_zdravlje_Ni%C5%A1.JPG",
-     "naslov": "Institut za javno zdravlje Niš.JPG"
-    }
-   ]
-  },
   "t:trofej beograda": {
    "t": 1795407245.3477535,
    "items": []
@@ -42477,7 +42453,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-11-30T03:01:22.827409+00:00",
+  "provereno": "2026-11-30T03:21:54.910560+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
