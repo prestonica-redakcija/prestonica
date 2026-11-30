@@ -25,17 +25,24 @@
  ],
  "importance": 6,
  "published": "2026-11-30T13:58:56.875781+00:00",
- "updated": "2026-11-30T13:58:56.875781+00:00",
+ "updated": "2026-11-30T14:20:33.950989+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/english/news/students-warn-caretaker-government-against-new-budget-commitments/",
    "title": "Students warn caretaker government against new budget commitments",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/english/4442581-students-in-the-blockade-send-a-warning-to-outgoing-government",
+   "title": "Students in the blockade send a warning to outgoing government",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Students warn caretaker government against new budget commitments"
+  "Students warn caretaker government against new budget commitments",
+  "Students in the blockade send a warning to outgoing government"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -47,5 +54,7 @@
   "local": false,
   "alt": "Novi Sad, Serbia",
   "link": "https://unsplash.com/@lazargugleta"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
