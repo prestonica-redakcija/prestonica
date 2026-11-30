@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-11-30T15:57:09.260150+00:00",
- "updated": "2026-11-30T15:57:09.260150+00:00",
+ "updated": "2026-11-30T16:42:14.348941+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -41,11 +41,18 @@
    "url": "https://n1info.rs/vesti/putevi-srbije-pojacana-kontrola-saobracajne-policije-teskih-teretnih-vozila-na-pancevackom-mostu/",
    "title": "Putevi Srbije: Pojačana kontrola saobraćajne policije teških teretnih vozila na Pančevačkom mostu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4442812-oglasilo-se-preduzece-putevi-srbije-pojacana-kontrola-saobracajne-policije-na-pancevackom-mostu",
+   "title": "Oglasilo se preduzeće \"Putevi Srbije\": Pojačana kontrola saobraćajne policije na Pančevačkom mostu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Putevi Srbije: Pojačana kontrola saobraćajne policije na Pančevačkom mostu",
-  "Putevi Srbije: Pojačana kontrola saobraćajne policije teških teretnih vozila na Pančevačkom mostu"
+  "Putevi Srbije: Pojačana kontrola saobraćajne policije teških teretnih vozila na Pančevačkom mostu",
+  "Oglasilo se preduzeće \"Putevi Srbije\": Pojačana kontrola saobraćajne policije na Pančevačkom mostu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Serbia,_Belgrade,_Pancevacki_most,_truss_construction,_25.04.2011,_2.jpg",
   "alt": "Putevi Srbije: pojačana kontrola teških vozila na Pančevačkom mostu, kamere beleže tablice"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

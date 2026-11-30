@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-11-30T15:57:09.260150+00:00",
- "updated": "2026-11-30T15:57:09.260150+00:00",
+ "updated": "2026-11-30T16:42:14.348941+00:00",
  "sources": [
   {
    "name": "N1",
@@ -41,11 +41,25 @@
    "url": "https://insajder.net/prenosimo/jugoslovenska-kinoteka-demantuje-navode-o-rusenju-bioskopske-sale-tvrdi-da-je-u-toku-renoviranje",
    "title": "Jugoslovenska kinoteka demantuje navode o rušenju bioskopske sale, tvrdi da je u toku renoviranje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/kultura/jugoslovenska-kinoteka-bioskop-nije-srusen-renovira-se/",
+   "title": "Jugoslovenska kinoteka: Bioskop u Kosovskoj nije srušen, renovira se",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/kultura/kinoteka-sala-u-kosovskoj-11-nije-srusena/",
+   "title": "Jugoslovenska kinoteka: Bioskopska sala u Kosovskoj 11 nije srušena, već je u fazi renoviranja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Jugoslovenska kinoteka: Sala u Kosovskoj 11 nije srušena, već je u fazi renoviranja",
-  "Jugoslovenska kinoteka demantuje navode o rušenju bioskopske sale, tvrdi da je u toku renoviranje"
+  "Jugoslovenska kinoteka demantuje navode o rušenju bioskopske sale, tvrdi da je u toku renoviranje",
+  "Jugoslovenska kinoteka: Bioskop u Kosovskoj nije srušen, renovira se",
+  "Jugoslovenska kinoteka: Bioskopska sala u Kosovskoj 11 nije srušena, već je u fazi renoviranja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +71,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Jugoslovenska_kinoteka_3.jpg",
   "alt": "Jugoslovenska kinoteka demantuje da je sala u Kosovskoj srušena, tvrdi da se renovira"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
