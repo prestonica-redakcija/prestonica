@@ -24,17 +24,31 @@
  ],
  "importance": 4,
  "published": "2026-11-30T11:39:39.023931+00:00",
- "updated": "2026-11-30T11:39:39.023931+00:00",
+ "updated": "2026-11-30T12:04:50.566082+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/turizam/302188/u-srbiji-u-oktobru-106-odsto-vise-dolazaka-turista-nego-u-istom-mesecu-prosle-godine/vest",
    "title": "U Srbiji u oktobru 10,6 odsto više dolazaka turista nego u istom mesecu prošle godine",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/medjugodisnji-rast-industrijske-proizvodnje-u-oktobru-03-odsto/",
+   "title": "Međugodišnji rast industrijske proizvodnje u oktobru 0,3 odsto",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/302213/industrijska-proizvodnja-u-srbiji-u-oktobru-veca-za-03-odsto-nego-u-istom-mesecu-2025-godine/vest",
+   "title": "Industrijska proizvodnja u Srbiji u oktobru veća za 0,3 odsto nego u istom mesecu 2025. godine",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "U Srbiji u oktobru 10,6 odsto više dolazaka turista nego u istom mesecu prošle godine"
+  "U Srbiji u oktobru 10,6 odsto više dolazaka turista nego u istom mesecu prošle godine",
+  "Međugodišnji rast industrijske proizvodnje u oktobru 0,3 odsto",
+  "Industrijska proizvodnja u Srbiji u oktobru veća za 0,3 odsto nego u istom mesecu 2025. godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -45,5 +59,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "U oktobru u Srbiji 10,6 odsto više dolazaka turista nego godinu ranije"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
