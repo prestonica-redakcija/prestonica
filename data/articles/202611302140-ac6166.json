@@ -27,7 +27,7 @@
  ],
  "importance": 7,
  "published": "2026-11-30T20:40:34.525159+00:00",
- "updated": "2026-11-30T21:10:23.731287+00:00",
+ "updated": "2026-11-30T21:25:15.912473+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -46,12 +46,19 @@
    "url": "https://insajder.net/prenosimo/univerzitetski-klinicki-centar-srbije-izmestanje-svih-pacijenata-iz-gak-bice-obavljeno-u-sto-kracem-roku",
    "title": "Univerzitetski klinički centar Srbije: Izmeštanje svih pacijenata iz GAK biće obavljeno u što kraćem roku",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/289521/pacijenti-se-zbog-pukotina-u-gak-u-visegradskoj-izmestaju-u-tri-beogradske-bolnice/vest",
+   "title": "UKCS: \"Pacijenti i zaposleni iz GAK u Višegradskoj biće izmešteni u najkraćem roku\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "UKCS: Izmeštanje svih pacijenata iz GAK biće obavljeno u što kraćem roku",
   "Oglasio se Klinički centar Srbije: Izmeštanje svih pacijenata iz GAK biće obavljeno u što kraćem roku",
-  "Univerzitetski klinički centar Srbije: Izmeštanje svih pacijenata iz GAK biće obavljeno u što kraćem roku"
+  "Univerzitetski klinički centar Srbije: Izmeštanje svih pacijenata iz GAK biće obavljeno u što kraćem roku",
+  "UKCS: \"Pacijenti i zaposleni iz GAK u Višegradskoj biće izmešteni u najkraćem roku\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,6 +70,6 @@
   "local": true,
   "alt": "Zbog pukotina na zidovima iz GAK Višegradska izmeštaju se svi pacijenti i zaposleni"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
