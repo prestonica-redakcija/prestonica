@@ -26,7 +26,7 @@
  ],
  "importance": 3,
  "published": "2026-11-30T08:36:18.453284+00:00",
- "updated": "2026-11-30T08:53:42.356852+00:00",
+ "updated": "2026-11-30T09:46:18.027499+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -45,12 +45,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4442422-pokusaj-provale-u-postansku-stedionicu-na-novom-beogradu",
    "title": "Pokušaj provale u Poštansku štedionicu na Novom Beogradu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/302120/postanska-stedionica-pokusana-provala-u-ekspozituru-banke-u-nehruovoj-pricinjena-materijalna-steta/vest",
+   "title": "Poštanska štedionica: Pokušana provala u ekspozituru banke u Nehruovoj, pričinjena materijalna šteta",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/289278/bps-pokusana-provala-u-ekspozituru-banke-u-nehruovoj/vest",
+   "title": "Oglasila se Poštanska štedionica: Pokušana provala u ekspozituru banke na Novom Beogradu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "POKUŠAJ PROVALE U POŠTANSKOJ ŠTEDIONICI NA NOVOM BEOGRADU: MUP obavešten o incidentu - oglasila se banka",
   "POKUŠANA PROVALA U POŠTANSKU ŠTEDIONICU U NEHRUOVOJ: Oglasila se i banka: MUP obavešten o incidentu, ekspozitura i bankomat rade normalno",
-  "Pokušaj provale u Poštansku štedionicu na Novom Beogradu"
+  "Pokušaj provale u Poštansku štedionicu na Novom Beogradu",
+  "Poštanska štedionica: Pokušana provala u ekspozituru banke u Nehruovoj, pričinjena materijalna šteta",
+  "Oglasila se Poštanska štedionica: Pokušana provala u ekspozituru banke na Novom Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,6 +77,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_test.jpg",
   "alt": "Pokušana provala u ekspozituru Poštanske štedionice u Nehruovoj, banka radi normalno"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
