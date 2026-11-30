@@ -29,7 +29,7 @@
  ],
  "importance": 4,
  "published": "2026-11-30T12:50:43.554373+00:00",
- "updated": "2026-11-30T12:50:43.554373+00:00",
+ "updated": "2026-11-30T13:33:45.514590+00:00",
  "sources": [
   {
    "name": "N1",
@@ -42,9 +42,16 @@
    "url": "https://www.danas.rs/vesti/drustvo/uns-vecernje-novosti-raskidaju-ugovore-sa-honorarcima-od-sutra-jedno-izdanje/",
    "title": "UNS: Večernje novosti raskidaju ugovore sa honorarcima, od sutra jedno izdanje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/uns-vecernje-novosti-raskidaju-ugovore-sa-honorarcima-od-sutra-jedno-izdanje/",
+   "title": "UNS: Večernje novosti raskidaju ugovore sa honorarcima, od sutra jedno izdanje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "UNS: Večernje novosti raskidaju ugovore sa honorarcima, od sutra jedno izdanje",
   "UNS: Večernje novosti raskidaju ugovore sa honorarcima, od sutra jedno izdanje",
   "UNS: Večernje novosti raskidaju ugovore sa honorarcima, od sutra jedno izdanje"
  ],
@@ -58,5 +65,7 @@
   "local": false,
   "alt": "printing machine",
   "link": "https://unsplash.com/@bank_phrom"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

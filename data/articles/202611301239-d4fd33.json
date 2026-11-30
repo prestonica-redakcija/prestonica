@@ -33,7 +33,7 @@
  ],
  "importance": 5,
  "published": "2026-11-30T11:39:39.023931+00:00",
- "updated": "2026-11-30T11:39:39.023931+00:00",
+ "updated": "2026-11-30T13:33:45.514590+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,12 +52,19 @@
    "url": "https://www.telegraf.rs/hi-tech/info-tech/4442468-moze-li-vestacka-inteligencija-da-unapredi-kvantne-proracune",
    "title": "Može li veštačka inteligencija da unapredi kvantne proračune?",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4442661-tri-cetvrtine-gradjana-srbije-konsultuje-ai-o-zdravlju-istrazivanje-otkriva-zdravstvene-navike-gradjana-srbije",
+   "title": "Tri četvrtine građana Srbije konsultuje AI o zdravlju: Istraživanje otkriva zdravstvene navike građana Srbije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "U Srbiji 74 odsto građana koristi veštačku inteligenciju za savete o zdravlju",
   "Štada zdravstveni izveštaj: Veštačku inteligenciju o zdravlju konsultuje 74 odsto građana Srbije",
-  "Može li veštačka inteligencija da unapredi kvantne proračune?"
+  "Može li veštačka inteligencija da unapredi kvantne proračune?",
+  "Tri četvrtine građana Srbije konsultuje AI o zdravlju: Istraživanje otkriva zdravstvene navike građana Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "local": false,
   "alt": "person holding white Android smartphone in white shirt",
   "link": "https://unsplash.com/@nordwood"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
