@@ -27,7 +27,7 @@
  ],
  "importance": 4,
  "published": "2026-11-30T09:25:21.657163+00:00",
- "updated": "2026-11-30T10:02:32.381975+00:00",
+ "updated": "2026-11-30T19:40:58.832163+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -40,11 +40,18 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/254296/evropske-berze-u-plusu-nafta-iznad-91-dolar/vest",
    "title": "Evropske berze u plusu, rast predvode tehnološke akcije i rudarstvo, nafta Brent 91 dolar",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/302367/americke-akcije-u-plusu-zbog-rasta-vrednosti-tehnoloskih-kompanija/vest",
+   "title": "Američke akcije u plusu zbog rasta vrednosti tehnoloških kompanija",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Evropske berze u plusu, rast predvode tehnološke akcije i rudarstvo, nafta Brent 91 dolara",
-  "Evropske berze u plusu, rast predvode tehnološke akcije i rudarstvo, nafta Brent 91 dolar"
+  "Evropske berze u plusu, rast predvode tehnološke akcije i rudarstvo, nafta Brent 91 dolar",
+  "Američke akcije u plusu zbog rasta vrednosti tehnoloških kompanija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,6 +63,6 @@
   "local": true,
   "alt": "Evropske berze u plusu, nafta Brent iznad 91 dolara po barelu"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
