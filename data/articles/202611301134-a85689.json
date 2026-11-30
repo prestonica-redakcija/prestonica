@@ -28,7 +28,7 @@
  ],
  "importance": 3,
  "published": "2026-11-30T10:34:56.860678+00:00",
- "updated": "2026-11-30T10:34:56.860678+00:00",
+ "updated": "2026-11-30T10:56:24.187833+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -41,11 +41,25 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4442497-kosjeric-svi-putevi-prohodni-snabdevanje-elektricnom-energijom-redovno",
    "title": "Kosjerić: Svi putevi prohodni, snabdevanje električnom energijom redovno",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/302132/arilje-svi-putevi-prohodni-problem-sa-strujom-u-delu-virova/vest",
+   "title": "Arilje: Svi putevi prohodni, problem sa strujom u delu Virova",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/302140/cajetina-svi-putevi-na-zlatiboru-prohodni-bez-problema-u-snabdevanju-strujom/vest",
+   "title": "Čajetina: Svi putevi na Zlatiboru prohodni, bez problema u snabdevanju strujom",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Kosjerić: Svi putevi prohodni, snabdevanje električnom energijom redovno",
-  "Kosjerić: Svi putevi prohodni, snabdevanje električnom energijom redovno"
+  "Kosjerić: Svi putevi prohodni, snabdevanje električnom energijom redovno",
+  "Arilje: Svi putevi prohodni, problem sa strujom u delu Virova",
+  "Čajetina: Svi putevi na Zlatiboru prohodni, bez problema u snabdevanju strujom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +71,7 @@
   "local": false,
   "alt": "a dirt road with a mountain in the background",
   "link": "https://unsplash.com/@sdremthix"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

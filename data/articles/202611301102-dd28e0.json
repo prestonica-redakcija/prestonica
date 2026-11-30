@@ -27,7 +27,7 @@
  ],
  "importance": 5,
  "published": "2026-11-30T10:02:32.381975+00:00",
- "updated": "2026-11-30T10:02:32.381975+00:00",
+ "updated": "2026-11-30T10:56:24.187833+00:00",
  "sources": [
   {
    "name": "N1",
@@ -40,11 +40,25 @@
    "url": "https://biznis.telegraf.rs/info-biz/4442442-decija-jakna-za-kisu-cuvenog-brenda-povucena-sa-srpskog-trzista-proverite-da-li-je-vase-dete-nosi",
    "title": "Dečija jakna za kišu čuvenog brenda povučena sa srpskog tržišta: Proverite da li je vaše dete nosi",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/302153/nepro-povlaci-se-decija-jakna-sa-trzista-srbije-sadrzi-stetne-supstance/vest",
+   "title": "NEPRO: Povlači se dečija jakna sa tržišta Srbije, sadrži štetne supstance",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1676035/hitno-povlaci-decja-jakna-trzista-srbije-kupcima-vraca-novac",
+   "title": "HITNO SE POVLAČI DEČJA JAKNA SA TRŽIŠTA SRBIJE: Kupcima se vraća novac",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Povlači se dečija jakna sa tržišta, sadrži štetne supstance",
-  "Dečija jakna za kišu čuvenog brenda povučena sa srpskog tržišta: Proverite da li je vaše dete nosi"
+  "Dečija jakna za kišu čuvenog brenda povučena sa srpskog tržišta: Proverite da li je vaše dete nosi",
+  "NEPRO: Povlači se dečija jakna sa tržišta Srbije, sadrži štetne supstance",
+  "HITNO SE POVLAČI DEČJA JAKNA SA TRŽIŠTA SRBIJE: Kupcima se vraća novac"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,5 +70,7 @@
   "local": false,
   "alt": "a little boy in a red rain suit looking at the water",
   "link": "https://unsplash.com/@sonhasnils"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
