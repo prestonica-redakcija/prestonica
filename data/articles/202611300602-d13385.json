@@ -37,17 +37,24 @@
  ],
  "importance": 3,
  "published": "2026-11-30T05:02:20.627917+00:00",
- "updated": "2026-11-30T05:02:20.627917+00:00",
+ "updated": "2026-11-30T06:17:52.018683+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10176056/bez-struje-danas-u-beogradu",
    "title": "BEZ STRUJE DANAS HILANDARSKA, DŽORDŽA VAŠINGTONA... Isključenja u samom centru Beograda i delovima još 9 opština, spisak je dugačak",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4442259-danas-bez-struje-vise-delova-beograda-proverite-da-li-je-vasa-ulica-na-listi-iskljucenja",
+   "title": "Danas bez struje više delova Beograda: Proverite da li je vaša ulica na listi isključenja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "BEZ STRUJE DANAS HILANDARSKA, DŽORDŽA VAŠINGTONA... Isključenja u samom centru Beograda i delovima još 9 opština, spisak je dugačak"
+  "BEZ STRUJE DANAS HILANDARSKA, DŽORDŽA VAŠINGTONA... Isključenja u samom centru Beograda i delovima još 9 opština, spisak je dugačak",
+  "Danas bez struje više delova Beograda: Proverite da li je vaša ulica na listi isključenja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:%C5%A0%C4%87iga,_Stari_Grad_20260722_01.jpg",
   "alt": "Danas bez struje delovi centra Beograda i još devet opština, evo koje ulice"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
