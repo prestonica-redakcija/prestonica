@@ -28,7 +28,7 @@
  ],
  "importance": 3,
  "published": "2026-11-30T16:42:14.348941+00:00",
- "updated": "2026-11-30T16:42:14.348941+00:00",
+ "updated": "2026-11-30T18:11:38.147644+00:00",
  "sources": [
   {
    "name": "N1",
@@ -41,11 +41,25 @@
    "url": "https://insajder.net/drustvo/voz-naleteo-na-nn-lice-izmedu-stare-i-nove-pazove-izmenjen-saobracaj-na-novosadskoj-pruzi",
    "title": "Voz naleteo na N.N lice između Stare i Nove Pazove, izmenjen saobraćaj na novosadskoj pruzi",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10177620/tragicna-nesreca-u-novoj-pazovi-voz-udario-muskarca",
+   "title": "VOZ UDARIO MUŠKARCA U NOVOJ PAZOVI Tragična nesreća: Saobraćaj na ovom delu pruge potpuno izmenjen",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/289483/poginuo-muskarac-kada-ga-je-udario-voz-na-delu-pruge-u-novoj-pazovi/vest",
+   "title": "Tragedija kod Nove Pazove: Voz udario muškarca",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Voz naleteo na muškarca u blizini stanice u Novoj Pazovi",
-  "Voz naleteo na N.N lice između Stare i Nove Pazove, izmenjen saobraćaj na novosadskoj pruzi"
+  "Voz naleteo na N.N lice između Stare i Nove Pazove, izmenjen saobraćaj na novosadskoj pruzi",
+  "VOZ UDARIO MUŠKARCA U NOVOJ PAZOVI Tragična nesreća: Saobraćaj na ovom delu pruge potpuno izmenjen",
+  "Tragedija kod Nove Pazove: Voz udario muškarca"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +71,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Nova_Pazova,_temporary_Orthodox_church.jpg",
   "alt": "Voz na relaciji Novi Sad–Beograd naleteo na nepoznatu osobu kod Nove Pazove"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
