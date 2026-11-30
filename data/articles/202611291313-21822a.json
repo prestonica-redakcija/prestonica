@@ -25,7 +25,7 @@
  ],
  "importance": 3,
  "published": "2026-11-29T12:13:29.658683+00:00",
- "updated": "2026-11-30T23:24:21.105198+00:00",
+ "updated": "2026-11-30T23:54:08.192132+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -44,12 +44,19 @@
    "url": "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-danas-suncano-i-veoma-hladno/",
    "title": "U Srbiji danas sunčano i veoma hladno",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-suncano-i-veoma-hladno/",
+   "title": "Vreme danas sunčano i veoma hladno",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Srbiji sutra veoma hladno jutro, tokom dana pretežno sunčano",
   "U Srbiji veoma hladno jutro, tokom dana pretežno sunčano",
-  "U Srbiji danas sunčano i veoma hladno"
+  "U Srbiji danas sunčano i veoma hladno",
+  "Vreme danas sunčano i veoma hladno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,6 +69,6 @@
   "alt": "white leaf plants covered with tall trees",
   "link": "https://unsplash.com/@hilesy"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
