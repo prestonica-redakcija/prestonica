@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4439179-ujutru-slab-i-umeren-mraz-tokom-dana-naoblacenje-i-kisa-najvisa-dnevna-do-9": "2026-11-25T04:23:48.488279+00:00",
-  "https://www.b92.net/info/svet/287825/zelenski-rusija-ce-biti-primorana-na-prekid-vatre-zbog-velikih-gubitaka-na-frontu/vest": "2026-11-25T04:23:48.488279+00:00",
-  "https://nova.rs/vesti/svet/lukasenko-nudi-da-otputuje-sa-zelenskim-u-moskvu-na-sastanak-sa-putinom/": "2026-11-25T04:23:48.488279+00:00",
   "https://www.tanjug.rs/svet/politika/300681/zelenski-rusija-ce-biti-primorana-na-prekid-vatre-zbog-velikih-gubitaka-na-frontu/vest": "2026-11-25T04:38:45.728818+00:00",
   "https://www.kurir.rs/vesti/beograd/10171166/bez-vode-danas-u-beogradu": "2026-11-25T04:38:45.728818+00:00",
   "https://www.kurir.rs/vesti/beograd/10171175/bez-struje-danas-u-beogradu": "2026-11-25T04:53:37.582664+00:00",
@@ -5782,18 +5779,14 @@
   "https://www.kurir.rs/planeta/10176340/sad-optuzile-iran-da-prikriva-stvarno-stanje-ekonomije-i-objavljuje-neistinite-podatke-o-rastu": "2026-11-30T02:09:00.344925+00:00",
   "https://www.kurir.rs/planeta/10176333/vise-od-2-000-migranata-stiglo-na-krit-u-jednom-danu-ocekuje-se-jos-600": "2026-11-30T03:21:21.488493+00:00",
   "https://www.telegraf.rs/vesti/srbija/4442253-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-11-30T04:10:49.596179+00:00",
-  "https://www.euronews.rs/srbija/politika/254198/kurs-evra-za-ponedeljak-30-novembar/vest": "2026-11-30T04:10:49.596179+00:00"
+  "https://www.euronews.rs/srbija/politika/254198/kurs-evra-za-ponedeljak-30-novembar/vest": "2026-11-30T04:10:49.596179+00:00",
+  "https://www.euronews.rs/svet/planeta/254201/ilon-mask-ponovo-kritikovao-usaid-ta-agencija-je-prevara/vest": "2026-11-30T04:32:13.955951+00:00",
+  "https://www.kurir.rs/vesti/srbija/10176334/slabiji-pritisak-vode-u-novom-sadu": "2026-11-30T04:32:13.955951+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-11-29T09:20+00:00",
-   "novih": 5,
-   "ukupno": 5795,
-   "sekundi": 1067.6
-  },
   {
    "vreme": "2026-11-29T09:39+00:00",
    "novih": 7,
@@ -6147,6 +6140,12 @@
    "novih": 1,
    "ukupno": 6026,
    "sekundi": 1206.7
+  },
+  {
+   "vreme": "2026-11-30T04:46+00:00",
+   "novih": 1,
+   "ukupno": 6027,
+   "sekundi": 847.1
   }
  ],
  "licnosti_foto": {
@@ -9403,7 +9402,7 @@
    "slug": "aleksandar-ivanovic-sedeo-sam-u-prostoriji-sa-covekom-koji-6vhn2aan3j8"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -22400,14 +22399,6 @@
   }
  },
  "foto_cache": {
-  "t:trofej beograda": {
-   "t": 1795407245.3477535,
-   "items": []
-  },
-  "t:sahovski savez beograda": {
-   "t": 1795407245.5350456,
-   "items": []
-  },
   "t:sedamdeset apostola": {
    "t": 1795414442.6141999,
    "items": []
@@ -42452,7 +42443,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-11-30T04:11:53.686414+00:00",
+  "provereno": "2026-11-30T04:32:53.090452+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
