@@ -33,7 +33,7 @@
  ],
  "importance": 4,
  "published": "2026-11-29T07:08:15.350010+00:00",
- "updated": "2026-11-30T06:17:52.018683+00:00",
+ "updated": "2026-11-30T08:12:14.173527+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -52,12 +52,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4442297-najvaznije-vesti-iz-sveta-za-29novembar-2026",
    "title": "Desnica pobedila na izborima u Španiji, novi detalji o Mariji iz Meksika: Šta se juče desilo u svetu?",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/289243/ko-je-covek-koji-je-pobedio-na-izborima-u-spaniji/vest",
+   "title": "Ko je čovek koji je pobedio na izborima u Španiji i šta to obećava Špancima?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Španci danas biraju novu vladu, predviđa se pobeda desničara: Šta bi poraz Pedra Sančeza mogao da znači za Madrid i Brisel?",
   "To je to za Sančeza; Desnica ostvarila istorijsku pobedu",
-  "Desnica pobedila na izborima u Španiji, novi detalji o Mariji iz Meksika: Šta se juče desilo u svetu?"
+  "Desnica pobedila na izborima u Španiji, novi detalji o Mariji iz Meksika: Šta se juče desilo u svetu?",
+  "Ko je čovek koji je pobedio na izborima u Španiji i šta to obećava Špancima?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,6 +76,6 @@
   "local": true,
   "alt": "U Španiji parlamentarni izbori, ankete najavljuju dolazak desničarske vlade"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
