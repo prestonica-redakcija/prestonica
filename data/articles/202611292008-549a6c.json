@@ -31,17 +31,24 @@
  ],
  "importance": 3,
  "published": "2026-11-29T19:08:16.644395+00:00",
- "updated": "2026-11-29T19:08:16.644395+00:00",
+ "updated": "2026-11-30T05:56:36.534592+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/kamioni-na-presevu-na-ulaz-cekaju-tri-sata-nesto-kraca-zadrzavanja-i-na-sidu-batrovcima-i-kelebiji/",
    "title": "Kamioni na Preševu na ulaz čekaju tri sata, nešto kraća zadržavanja i na Šidu, Batrovcima i Kelebiji",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4442339-kamioni-cekaju-sat-na-izlazu-kod-batrovaca-i-kelebije-sat-i-po-na-ulazu-u-presevu",
+   "title": "Kamioni čekaju sat na izlazu kod Batrovaca i Kelebije, sat i po na ulazu u Preševu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Kamioni na Preševu na ulaz čekaju tri sata, nešto kraća zadržavanja i na Šidu, Batrovcima i Kelebiji"
+  "Kamioni na Preševu na ulaz čekaju tri sata, nešto kraća zadržavanja i na Šidu, Batrovcima i Kelebiji",
+  "Kamioni čekaju sat na izlazu kod Batrovaca i Kelebije, sat i po na ulazu u Preševu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -53,5 +60,7 @@
   "local": false,
   "alt": "People on a road near a white van and a tall metal tower",
   "link": "https://unsplash.com/@vikacfilms"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
