@@ -322,11 +322,15 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     except Exception as e:
         log.warning("Kartice za deljenje: %s", e)
 
+    # Povezane vesti: oznake i vreme se računaju jednom po članku (ranije za svaki par, pa je izgradnja trajala 14 minuta)
+    import heapq
+    _tagset = {id(x): frozenset(fold(" ".join(x.get("tags", []))).split()) for x in visible}
+    _negts = {id(x): -parse_iso(x["published"]).timestamp() for x in visible}
     for a in visible:
-        tags = set(fold(" ".join(a.get("tags", []))).split())
-        rel = sorted((x for x in visible if x is not a),
-                     key=lambda x: (-len(tags & set(fold(" ".join(x.get("tags", []))).split())), x["section"] != a["section"],
-                                    -parse_iso(x["published"]).timestamp()))[:4]
+        tags = _tagset[id(a)]
+        sec = a["section"]
+        rel = heapq.nsmallest(4, (x for x in visible if x is not a),
+                              key=lambda x: (-len(tags & _tagset[id(x)]), x["section"] != sec, _negts[id(x)]))
         render("article.html", a["_url"], a=a, related=rel, active=a["section"], title=a["headline"], vid=a.get("_video"))
     for a in tiho:
         a["_people"], a["_x"], a["_video"] = [], [], None
