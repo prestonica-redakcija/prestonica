@@ -31,7 +31,7 @@
  ],
  "importance": 5,
  "published": "2026-11-29T15:54:13.562153+00:00",
- "updated": "2026-11-29T21:16:44.647742+00:00",
+ "updated": "2026-11-30T11:16:01.820785+00:00",
  "sources": [
   {
    "name": "N1",
@@ -74,6 +74,18 @@
    "url": "https://n1info.rs/svet/anketa-spanska-desnica-na-putu-ka-osvajanju-vecine-u-parlamentu/",
    "title": "Anketa: Španska desnica na putu ka osvajanju većine u parlamentu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4442548-prve-rekacije-kremlja-nakon-pobede-desnice-na-izborima-u-spaniji-odgovaralo-bi-nam",
+   "title": "Prve rekacije Kremlja nakon pobede desnice na izborima u Španiji: \"Odgovaralo bi nam...\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/302178/le-pen-patriotski-talas-zahvata-evropu-pobeda-desnice-u-spaniji-odjeknula-u-francuskoj/vest",
+   "title": "Le Pen: Patriotski talas zahvata Evropu, pobeda desnice u Španiji odjeknula u Francuskoj",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -83,7 +95,9 @@
   "PRVI REZULTATI IZBORA U ŠPANIJI! Izlazne ankete otkrile scenario od kojeg mnogi u Evropi strahuju",
   "Stižu prve izlazne ankete iz Španije: Poznato ko je najbliži pobedi na izborima",
   "Anketa: Španska desnica na putu ka osvajanju većine u parlamentu",
-  "Anketa: Španska desnica na putu ka osvajanju većine u parlamentu"
+  "Anketa: Španska desnica na putu ka osvajanju većine u parlamentu",
+  "Prve rekacije Kremlja nakon pobede desnice na izborima u Španiji: \"Odgovaralo bi nam...\"",
+  "Le Pen: Patriotski talas zahvata Evropu, pobeda desnice u Španiji odjeknula u Francuskoj"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,8 +110,8 @@
   "alt": "a sticker on the side of a wall near a harbor",
   "link": "https://unsplash.com/@burntime"
  },
- "novo_od_pisanja": 1,
- "boost": 1.4,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-11-29T20:15:24.066364+00:00",
  "verzija": 2
 }
