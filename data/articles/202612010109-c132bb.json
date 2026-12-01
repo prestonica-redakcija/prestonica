@@ -28,17 +28,24 @@
  ],
  "importance": 3,
  "published": "2026-12-01T00:09:05.191036+00:00",
- "updated": "2026-12-01T00:09:05.191036+00:00",
+ "updated": "2026-12-01T04:07:21.366771+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10177454/gde-danas-mozete-dobrovoljno-dati-krv-u-beogradu-valjevu-i-novom-pazaru",
    "title": "VAŽAN POZIV INSTITUTA ZA TRANSFUZIJU KRVI! Ako danas želite nekome da pomognete, na ovim mestima u Srbiji možete dobrovoljno dati krv",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4442873-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv",
+   "title": "Vaše malo nekome znači mnogo: Evo gde danas možete dati krv",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "VAŽAN POZIV INSTITUTA ZA TRANSFUZIJU KRVI! Ako danas želite nekome da pomognete, na ovim mestima u Srbiji možete dobrovoljno dati krv"
+  "VAŽAN POZIV INSTITUTA ZA TRANSFUZIJU KRVI! Ako danas želite nekome da pomognete, na ovim mestima u Srbiji možete dobrovoljno dati krv",
+  "Vaše malo nekome znači mnogo: Evo gde danas možete dati krv"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -50,5 +57,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_(2024-09-05)_06.jpg",
   "alt": "Dobrovoljno davanje krvi danas u Valjevu, Novom Pazaru i na dve beogradske lokacije"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
