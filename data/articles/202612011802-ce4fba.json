@@ -1,0 +1,49 @@
+{
+ "id": "202612011802-ce4fba",
+ "slug": "malver-remus-preko-lazne-chrome-ekstenzije-presrece-gmail-poruke",
+ "kind": "vest",
+ "section": "drustvo",
+ "headline": "Malver Remus preko lažne Chrome ekstenzije presreće Gmail poruke, upozoravaju istraživači",
+ "lead": "Zlonamerna ekstenzija za Chrome koja se predstavlja kao Google Sheets prikuplja sadržaj Gmail poruka sa zaraženih računara, navodi Kurir pozivajući se na istraživanja kompanija Gen Threat Labs i Invoke RE. Prema tim istraživanjima, ne radi se o ranjivosti Gmaila, već o kompromitovanom računaru.",
+ "body": [
+  "Prema navodima Kurira, malver Remus koristi ekstenziju koja nosi naziv Google Sheets, iako nema veze sa Googleovim alatom za tabele. Opis je preuzet sa legitimnog dodatka Google Docs Offline, kako bi delovala uverljivo i navela korisnike da joj odobre pristup.",
+  "Ekstenzija traži dozvolu za pristup svim veb-sajtovima. Kada se korisnik prijavi na Gmail, na svaki minut proverava nepročitane poruke i napadačima šalje njihov sadržaj, naslove, adrese pošiljalaca i email adresu žrtve.",
+  "Istraživanja navode da Remus menja podešavanja Chromea i uključuje Developer Mode, što mu omogućava instalaciju dodatka mimo zvanične Googleove prodavnice. Ekstenzija može da nastavi da radi i kada malver koji ju je instalirao više nije aktivan.",
+  "Autori malvera su 8. novembra počeli da reklamiraju funkciju pristupa Gmail porukama i nakon promene lozinke i odjave sa svih uređaja. Ona je namenjena korisnicima paketa Enterprise, koji košta 1.000 dolara mesečno. Istraživači su, međutim, utvrdili da nije reč o zaobilaženju Googleove zaštite, već o upornosti ekstenzije na zaraženom računaru. Promena lozinke privremeno prekida pristup, ali ekstenzija ponovo dobija priliku čim se korisnik prijavi sa istog računara.",
+  "Kurir savetuje da se u Chromeu otvori chrome://extensions i potraže nepoznati dodaci, naročito Google Sheets iz nepouzdanog izvora, kao i da se proveri da li je uključen Developer Mode. U slučaju sumnje, računar treba proveriti pouzdanim bezbednosnim softverom, a lozinku promeniti sa drugog, bezbednog uređaja. Malwarebytes dodatno savetuje proveru opcija za oporavak naloga, aplikacija sa odobrenim pristupom i pravila za prosleđivanje i filtriranje poruka."
+ ],
+ "tags": [
+  "malver Remus",
+  "Chrome",
+  "Gmail",
+  "sajber bezbednost",
+  "ekstenzije"
+ ],
+ "people": [],
+ "places": [],
+ "importance": 4,
+ "published": "2026-12-01T17:02:17.397400+00:00",
+ "updated": "2026-12-01T17:02:17.397400+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/vesti/10178647/proverite-da-li-je-vas-chrome-zarazen-saveti-i-koraci",
+   "title": "Lažna Chrome ekstenzija krade Gmail poruke: Proverite da li je vaš Chrome zaražen",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Lažna Chrome ekstenzija krade Gmail poruke: Proverite da li je vaš Chrome zaražen"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 1.876,
+ "image": {
+  "src": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8bGFwdG9wJTIwY3liZXJzZWN1cml0eSUyMG1hbHdhcmUlMjBicm93c2VyfGVufDF8MHx8fDE3OTYxNDQ3NTJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / FlyD",
+  "ilustracija": true,
+  "local": false,
+  "alt": "red padlock on black computer keyboard",
+  "link": "https://unsplash.com/@flyd2069"
+ }
+}

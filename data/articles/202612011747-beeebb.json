@@ -33,7 +33,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T16:47:29.397231+00:00",
- "updated": "2026-12-01T16:47:29.397231+00:00",
+ "updated": "2026-12-01T17:02:17.397400+00:00",
  "sources": [
   {
    "name": "N1",
@@ -46,11 +46,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4443465-cak-sumer-izabran-za-prvog-coveka-demokrata-u-senatu",
    "title": "Čak Šumer izabran za prvog čoveka demokrata u Senatu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/demokrate-izabrale-senatora-caka-sumera-za-lidera-vecine-u-americkom-senatu",
+   "title": "Demokrate izabrale senatora Čaka Šumera za lidera većine u američkom Senatu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Čak Šumer ponovo izabran za lidera demokrata u Senatu SAD",
-  "Čak Šumer izabran za prvog čoveka demokrata u Senatu"
+  "Čak Šumer izabran za prvog čoveka demokrata u Senatu",
+  "Demokrate izabrale senatora Čaka Šumera za lidera većine u američkom Senatu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +69,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Za_pravednu_Srbiju_%E2%80%93_Demokratska_stranka_2.jpg",
   "alt": "Šumer ponovo izabran za lidera demokrata u Senatu, odbijen izazov Van Holena"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
