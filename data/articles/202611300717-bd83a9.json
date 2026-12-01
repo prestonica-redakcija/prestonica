@@ -34,7 +34,7 @@
  ],
  "importance": 5,
  "published": "2026-11-30T06:17:52.018683+00:00",
- "updated": "2026-11-30T06:17:52.018683+00:00",
+ "updated": "2026-12-01T07:06:10.413534+00:00",
  "sources": [
   {
    "name": "B92",
@@ -47,11 +47,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4442321-huti-pokrenuli-pet-napada-duboko-u-saudijskoj-arabiji-na-meti-rijad-gasna-postrojenja-i-luka-dzeda",
    "title": "Huti pokrenuli napade duboko u Saudijskoj Arabiji: Na meti Rijad, gasna postrojenja i luka Džeda",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/254426/rat-na-bliskom-istoku-najnovije-vesti-za-1-decembar/vest",
+   "title": "KRIZA NA BLISKOM ISTOKU Nakon napada Huta na gasnoj stanici u Saudijskoj Arabiji izbio požar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Huti udarili duboko u Saudijsku Arabiju: Rijad i Džeda na meti; Usledio odgovor VIDEO",
-  "Huti pokrenuli napade duboko u Saudijskoj Arabiji: Na meti Rijad, gasna postrojenja i luka Džeda"
+  "Huti pokrenuli napade duboko u Saudijskoj Arabiji: Na meti Rijad, gasna postrojenja i luka Džeda",
+  "KRIZA NA BLISKOM ISTOKU Nakon napada Huta na gasnoj stanici u Saudijskoj Arabiji izbio požar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "local": false,
   "alt": "a city at night",
   "link": "https://unsplash.com/@saifaldhaher"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -31,7 +31,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T06:51:19.314858+00:00",
- "updated": "2026-12-01T06:51:19.314858+00:00",
+ "updated": "2026-12-01T07:06:10.413534+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -44,11 +44,18 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10177790/temperature-u-srbiji-kragujevac-najhladniji-sa-minus-13",
    "title": "U KRAGUJEVCU MINUS 13, U KRUŠEVCU STEPEN TOPLIJE Ledena Srbija, upaljeni svi alarmi! Sledi Kuršumlija sa minus 11 a onda i ovih 5 gradova sa po 10 ispod nule",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4443011-rhmz-najhladnije-jutros-u-kragujevcu-cak-minus-13-stepeni-a-ni-u-drugim-mestima-nije-mnogo-toplije",
+   "title": "RHMZ: Najhladnije jutros u Kragujevcu, čak minus 13 stepeni, a ni u drugim mestima nije mnogo toplije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "RHMZ: Najhladnije u Kragujevcu gde je minus 13 stepeni, na Crnom Vrhu minus 12",
-  "U KRAGUJEVCU MINUS 13, U KRUŠEVCU STEPEN TOPLIJE Ledena Srbija, upaljeni svi alarmi! Sledi Kuršumlija sa minus 11 a onda i ovih 5 gradova sa po 10 ispod nule"
+  "U KRAGUJEVCU MINUS 13, U KRUŠEVCU STEPEN TOPLIJE Ledena Srbija, upaljeni svi alarmi! Sledi Kuršumlija sa minus 11 a onda i ovih 5 gradova sa po 10 ispod nule",
+  "RHMZ: Najhladnije jutros u Kragujevcu, čak minus 13 stepeni, a ni u drugim mestima nije mnogo toplije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "RHMZ upozorava na jak mraz i poledicu do petka, u Kragujevcu jutros minus 13"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
