@@ -27,7 +27,7 @@
  ],
  "importance": 6,
  "published": "2026-12-01T15:03:01.086090+00:00",
- "updated": "2026-12-01T15:03:01.086090+00:00",
+ "updated": "2026-12-01T15:17:51.545205+00:00",
  "sources": [
   {
    "name": "N1",
@@ -46,12 +46,26 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4443429-ministastvo-prosvete-o-incidentu-u-skoli-u-obrenovcu-povredjena-ucenica-osmog-razreda-svemu-prethodila-svadja",
    "title": "Ministarstvo prosvete o incidentu u školi u Obrenovcu! Povređena učenica osmog razreda, svemu prethodila svađa",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/ministarstvo-prosvete-ucenik-osmog-razreda-nozem-lakse-povredio-ucenicu-iz-istog-odeljenja-i-osnovnoj-skoli-jovan-jovanovic-zmaj-u-obrenovcu",
+   "title": "Ministarstvo prosvete: Učenik osmog razreda nožem lakše povredio učenicu iz istog odeljenja i Osnovnoj školi „Jovan Jovanović Zmaj” u Obrenovcu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4443445-incident-u-skoli-u-obrenovcu-ucenik-osmog-razreda-nozem-lakse-povredio-drugaricu-iz-odeljenja",
+   "title": "Incident u školi u Obrenovcu: Učenik osmog razreda nožem lakše povredio drugaricu iz odeljenja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Učenica povređena nožem u osnovnoj školi u Obrenovcu",
   "Ministarstvo prosvete: Učenica povređena nožem u OŠ „Jovan Jovanović Zmaj“ u Obrenovcu",
-  "Ministarstvo prosvete o incidentu u školi u Obrenovcu! Povređena učenica osmog razreda, svemu prethodila svađa"
+  "Ministarstvo prosvete o incidentu u školi u Obrenovcu! Povređena učenica osmog razreda, svemu prethodila svađa",
+  "Ministarstvo prosvete: Učenik osmog razreda nožem lakše povredio učenicu iz istog odeljenja i Osnovnoj školi „Jovan Jovanović Zmaj” u Obrenovcu",
+  "Incident u školi u Obrenovcu: Učenik osmog razreda nožem lakše povredio drugaricu iz odeljenja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +77,7 @@
   "local": false,
   "alt": "white and gray hallway",
   "link": "https://unsplash.com/@heyquilia"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
