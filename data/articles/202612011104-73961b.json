@@ -31,7 +31,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T10:04:50.160864+00:00",
- "updated": "2026-12-01T10:19:38.722918+00:00",
+ "updated": "2026-12-01T12:48:40.233326+00:00",
  "sources": [
   {
    "name": "N1",
@@ -44,11 +44,18 @@
    "url": "https://www.danas.rs/vesti/ekonomija/istrazivanje-trzista-poslova-u-srbiji-najveci-broj-gradjana-prizeljkuje-platu-od-1-000-do-1-300-evra/",
    "title": "Istraživanje tržišta poslova: U Srbiji najveći broj građana priželjkuje platu od 1.000 do 1.300 evra, u Hrvatskoj 1.300 do 2.000 evra",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/u-srbiji-najveci-broj-gradjana-prizeljkuje-platu-od-1000-do-1300-evra-u-hrvatskoj-1300-do-2000-evra/",
+   "title": "U Srbiji najveći broj građana priželjkuje platu od 1.000 do 1.300 evra, u Hrvatskoj i do 2.000 evra",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Istraživanje: U Srbiji najveći broj ispitanika priželjkuje platu od 1.000 do 1.300 evra",
-  "Istraživanje tržišta poslova: U Srbiji najveći broj građana priželjkuje platu od 1.000 do 1.300 evra, u Hrvatskoj 1.300 do 2.000 evra"
+  "Istraživanje tržišta poslova: U Srbiji najveći broj građana priželjkuje platu od 1.000 do 1.300 evra, u Hrvatskoj 1.300 do 2.000 evra",
+  "U Srbiji najveći broj građana priželjkuje platu od 1.000 do 1.300 evra, u Hrvatskoj i do 2.000 evra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,6 +67,6 @@
   "local": true,
   "alt": "Istraživanje: najviše ispitanika u Srbiji želi neto platu od 1.000 do 1.300 evra"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
