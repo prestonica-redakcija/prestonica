@@ -30,7 +30,7 @@
  ],
  "importance": 3,
  "published": "2026-12-01T11:04:20.995931+00:00",
- "updated": "2026-12-01T11:04:20.995931+00:00",
+ "updated": "2026-12-01T11:49:05.102036+00:00",
  "sources": [
   {
    "name": "B92",
@@ -55,13 +55,20 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4443198-stigli-rezultati-obdukcije-kristijana-perisa-otkriveno-sta-je-dovelo-do-smrti-osumnjiceni-u-problemu",
    "title": "Stigli rezultati obdukcije Kristijana Periša: Otkriveno šta je dovelo do smrti, osumnjičeni u problemu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/region/jutarnji-list-saznaje-uzrok-smrti-kristijana-josipa-perisa/",
+   "title": "Jutarnji list dobio nalaz obdukcije: Poznat uzrok smrti Kristijana Josipa Periša",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Objavljeni rezultati obdukcije preminulog Periša: Ugušen je",
   "Objavljen uzrok smrti Kristiana Josipa Periša na Klinici za psihijatriju u Zagrebu",
   "OTKRIVEN PRAVI UZROK SMRTI KRISTIJANA JOSIPA PERIŠA! Stigao izveštaj obdukcije",
-  "Stigli rezultati obdukcije Kristijana Periša: Otkriveno šta je dovelo do smrti, osumnjičeni u problemu"
+  "Stigli rezultati obdukcije Kristijana Periša: Otkriveno šta je dovelo do smrti, osumnjičeni u problemu",
+  "Jutarnji list dobio nalaz obdukcije: Poznat uzrok smrti Kristijana Josipa Periša"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +80,7 @@
   "local": false,
   "alt": "Empty hospital corridor with benches and doors",
   "link": "https://unsplash.com/@tashakostyuk"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
