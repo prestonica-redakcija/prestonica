@@ -5674,7 +5674,14 @@
   "https://n1info.rs/vesti/decembarci-stigli-na-dobrovoljno-sluzenje-vojnog-roka-u-kasarne-zaduzili-oruzje-rasporedjeni/": "2026-12-01T22:00:54.540348+00:00",
   "https://insajder.net/teme/uliks-fehmiu-o-svom-ocu-bekimu-njegovi-tragovi-znacajniji-su-u-ljudskom-nego-u-glumackom-smislu-video": "2026-12-01T22:00:54.540348+00:00",
   "https://www.telegraf.rs/vesti/svet/4443637-vojni-avion-srusio-se-na-istoku-libije-svi-koji-su-se-nalazili-u-njemu-su-poginuli-pogledajte-snimak": "2026-12-01T22:00:54.540348+00:00",
-  "https://www.b92.net/info/svet/289850/srusio-se-vojni-avion-na-istoku-libije-svi-koji-su-se-nalazili-u-njemu-su-poginuli/vest": "2026-12-01T22:00:54.540348+00:00"
+  "https://www.b92.net/info/svet/289850/srusio-se-vojni-avion-na-istoku-libije-svi-koji-su-se-nalazili-u-njemu-su-poginuli/vest": "2026-12-01T22:00:54.540348+00:00",
+  "https://www.tanjug.rs/svet/drustvo/302763/vatikan-osudio-napade-izraelskih-doseljenika-na-crkve-na-zapadnoj-obali/vest": "2026-12-01T22:15:44.271476+00:00",
+  "https://www.telegraf.rs/vesti/svet/4443016-evropski-zatvori-pucaju-po-savovima-hiljade-zatvorenika-izlaze-ranije-na-slobodu": "2026-12-01T22:15:44.271476+00:00",
+  "https://www.tanjug.rs/ekonomija/kompanije/302767/amazon-predstavio-novi-ai-model-otvorenih-tezina-i-brzi-cip-za-obradu-podataka/vest": "2026-12-01T22:15:44.271476+00:00",
+  "https://www.tanjug.rs/ekonomija/kompanije/302764/nvidia-predstavila-superkompjuter-za-centre-podataka-u-svemiru-lansiranje-2027/vest": "2026-12-01T22:15:44.271476+00:00",
+  "https://n1info.rs/vesti/izvucen-loto-dzoker-vise-od-386-miliona-dinara-za-dobitnika/": "2026-12-01T22:15:44.271476+00:00",
+  "https://www.kurir.rs/vesti/politika/10178877/nestorovic-tvrdi-da-je-bodiroga-nezadovoljan": "2026-12-01T22:15:44.271476+00:00",
+  "https://www.tanjug.rs/svet/hronika/302765/meksiko-pronadeno-360-migranata-iz-centralne-amerike-uhapseno-sedam-osoba/vest": "2026-12-01T22:15:44.271476+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -5682,12 +5689,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-01T07:24+00:00",
-   "novih": 4,
-   "ukupno": 6409,
-   "sekundi": 199.8
-  },
   {
    "vreme": "2026-12-01T07:40+00:00",
    "novih": 5,
@@ -6041,6 +6042,12 @@
    "novih": 4,
    "ukupno": 6745,
    "sekundi": 216.0
+  },
+  {
+   "vreme": "2026-12-01T22:17+00:00",
+   "novih": 4,
+   "ukupno": 6749,
+   "sekundi": 135.9
   }
  ],
  "licnosti_foto": {
@@ -9493,7 +9500,7 @@
    "slug": "priveden-vlasnik-informera-dragan-j-vucicevic-zvanicne-xnncvsitbn8"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -35741,6 +35748,10 @@
      "naslov": "Abandoned Antonov An-26 in Tashkent, 2022.jpg"
     }
    ]
+  },
+  "t:kyber galaxy": {
+   "t": 1796163383.9329634,
+   "items": []
   }
  },
  "x_objave": {
@@ -36243,7 +36254,8 @@
    "202612011840-423f0d",
    "202612012016-42f80e",
    "202612012146-ff1f8c",
-   "202612011931-729dac"
+   "202612011931-729dac",
+   "202612012016-ba9ba9"
   ],
   "istorija": [
    {
@@ -37408,6 +37420,12 @@
     "t": 1796161643.3899055,
     "id": "202612011931-729dac",
     "x": "2127882274846781928",
+    "link": false
+   },
+   {
+    "t": 1796163425.7650821,
+    "id": "202612012016-ba9ba9",
+    "x": "2127889750379872368",
     "link": false
    }
   ],
@@ -43779,7 +43797,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-01T22:02:51.730197+00:00",
+  "provereno": "2026-12-01T22:17:17.344158+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },

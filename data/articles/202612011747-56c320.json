@@ -31,7 +31,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T16:47:29.397231+00:00",
- "updated": "2026-12-01T16:47:29.397231+00:00",
+ "updated": "2026-12-01T22:15:44.271476+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -44,11 +44,18 @@
    "url": "https://nova.rs/vesti/svet/evropa-ostaje-bez-mesta-u-zatvorima-hiljade-osudjenika-prevremeno-pustaju-na-slobodu/",
    "title": "Evropa ostaje bez mesta u zatvorima: Hiljade osuđenika prevremeno puštaju na slobodu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4443016-evropski-zatvori-pucaju-po-savovima-hiljade-zatvorenika-izlaze-ranije-na-slobodu",
+   "title": "Evropski zatvori pucaju po šavovima: Hiljade zatvorenika izlaze ranije na slobodu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Dojče vele: Zbog prepunih zatvora sve više evropskih zemalja prevremeno puštaju zatvorenike",
-  "Evropa ostaje bez mesta u zatvorima: Hiljade osuđenika prevremeno puštaju na slobodu"
+  "Evropa ostaje bez mesta u zatvorima: Hiljade osuđenika prevremeno puštaju na slobodu",
+  "Evropski zatvori pucaju po šavovima: Hiljade zatvorenika izlaze ranije na slobodu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Prenatrpani zatvori teraju evropske države da prevremeno puštaju osuđenike"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
