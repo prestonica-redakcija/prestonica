@@ -29,17 +29,24 @@
  ],
  "importance": 5,
  "published": "2026-12-01T09:20:02.719780+00:00",
- "updated": "2026-12-01T09:20:02.719780+00:00",
+ "updated": "2026-12-01T09:49:55.428293+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/srbija/politika/254466/zorana-mihajlovic-o-nadstresnici-u-novom-sadu/vest",
    "title": "Mihajlović o padu nadstrešnice u Novom Sadu: Ministar ne određuje statiku, velika odgovornost je na revizionoj komisiji",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/komemorativna-setnja-povodom-25-meseci-od-pada-nadstresnice-u-novom-sadu/",
+   "title": "Komemorativna šetnja povodom 25 meseci od pada nadstrešnice u Novom Sadu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Mihajlović o padu nadstrešnice u Novom Sadu: Ministar ne određuje statiku, velika odgovornost je na revizionoj komisiji"
+  "Mihajlović o padu nadstrešnice u Novom Sadu: Ministar ne određuje statiku, velika odgovornost je na revizionoj komisiji",
+  "Komemorativna šetnja povodom 25 meseci od pada nadstrešnice u Novom Sadu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -50,5 +57,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Mihajlović: za pad nadstrešnice u Novom Sadu odgovorna je pre svega reviziona komisija"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
