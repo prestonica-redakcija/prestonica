@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T07:50:47.849705+00:00",
- "updated": "2026-12-01T07:50:47.849705+00:00",
+ "updated": "2026-12-01T08:35:22.910500+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -41,11 +41,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4443021-tukao-mladica-usred-bela-dana-u-centru-beograda-pa-dao-gas-bez-tablica-evo-kako-mu-je-policija-stala-na-put",
    "title": "Tukao mladića usred bela dana u centru Beograda, pa dao gas bez tablica: Evo kako mu je policija stala na put",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/302417/uhapsen-osumnjiceni-da-je-fizicki-napao-mladica-u-karadordevoj-ulici-u-beogradu/vest",
+   "title": "Uhapšen osumnjičeni da je fizički napao mladića u Karađorđevoj ulici u Beogradu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "ISTUKAO MLADIĆA U CENTRU BEOGRADA, PA NAGAZIO AUTO BEZ TABLICA: Evo kako ga je policija pronašla i uhvatila",
-  "Tukao mladića usred bela dana u centru Beograda, pa dao gas bez tablica: Evo kako mu je policija stala na put"
+  "Tukao mladića usred bela dana u centru Beograda, pa dao gas bez tablica: Evo kako mu je policija stala na put",
+  "Uhapšen osumnjičeni da je fizički napao mladića u Karađorđevoj ulici u Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_07.jpg",
   "alt": "Uhapšen osumnjičeni za premlaćivanje muškarca u Karađorđevoj ulici u Beogradu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

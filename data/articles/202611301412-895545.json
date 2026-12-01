@@ -30,7 +30,7 @@
  ],
  "importance": 4,
  "published": "2026-11-30T13:12:02.342290+00:00",
- "updated": "2026-11-30T15:57:09.260150+00:00",
+ "updated": "2026-12-01T08:35:22.910500+00:00",
  "sources": [
   {
    "name": "N1",
@@ -55,13 +55,27 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4442682-detalji-drame-u-bijeljini-ucenik-pretio-i-slao-slike-oruzja-oglasili-se-ministarstvo-i-tuzilastvo",
    "title": "Detalji drame u Bijeljini: Učenik pretio i slao slike oružja, oglasili se ministarstvo i tužilaštvo",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/udaljen-sa-nastave-ucenik-koji-je-pretio-drugovima-u-skoli-u-cacku-da-ima-spisak-sa-njihovim-imenima/",
+   "title": "Udaljen sa nastave učenik koji je pretio drugovima u školi u Čačku da ima spisak sa njihovim imenima",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/udaljen-sa-nastave-ucenik-koji-je-pretio-drugovima-u-skoli-u-cacku-da-ima-spisak-sa-njihovim-imenima",
+   "title": "Udaljen sa nastave učenik koji je pretio drugovima u školi u Čačku da ima spisak sa njihovim imenima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Policija nije pronašla oružje kod učenika iz Bijeljine - pretio drugim učenicima",
   "UČENIK PRVOG RAZREDA PRETIO NA DRUŠTVENIM MREŽAMA! Deo đaka nije došao na nastavu, drama u ekonomskoj školi u Bijeljini",
   "Učenik objavljivao preteće poruke i slao fotografije oružja, deo đaka ostao kod kuće: Drama u Bijeljini",
-  "Detalji drame u Bijeljini: Učenik pretio i slao slike oružja, oglasili se ministarstvo i tužilaštvo"
+  "Detalji drame u Bijeljini: Učenik pretio i slao slike oružja, oglasili se ministarstvo i tužilaštvo",
+  "Udaljen sa nastave učenik koji je pretio drugovima u školi u Čačku da ima spisak sa njihovim imenima",
+  "Udaljen sa nastave učenik koji je pretio drugovima u školi u Čačku da ima spisak sa njihovim imenima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,6 +88,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Ekonomska_%C5%A1kola_Stana_Milanovi%C4%87_%C5%A0abac_08.jpg",
   "alt": "Bijeljina: kod učenika koji je pretio drugima nije nađeno oružje, deo đaka izostao"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
