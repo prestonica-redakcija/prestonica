@@ -26,7 +26,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T21:16:19.061670+00:00",
- "updated": "2026-12-01T22:45:36.844385+00:00",
+ "updated": "2026-12-01T23:00:27.664217+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -39,11 +39,18 @@
    "url": "https://www.b92.net/info/region/289856/britanci-upozorili-svoje-gradjane-na-moguce-teroristicke-napade-u-hrvatskoj/vest",
    "title": "Stiglo upozorenje za Hrvatsku: Mogući teroristički napadi",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/302769/velika-britanija-upozorila-drzavljane-na-mogucu-opasnost-od-teroristickih-napada-u-hrvatskoj/vest",
+   "title": "Velika Britanija upozorila državljane na moguću opasnost od terorističkih napada u Hrvatskoj",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Britanska ambasada u Hrvatskoj upozorava: \"Božićni sajmovi mogu biti mete terorističkih napada\"",
-  "Stiglo upozorenje za Hrvatsku: Mogući teroristički napadi"
+  "Stiglo upozorenje za Hrvatsku: Mogući teroristički napadi",
+  "Velika Britanija upozorila državljane na moguću opasnost od terorističkih napada u Hrvatskoj"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,6 +63,6 @@
   "alt": "A crowd of people standing in front of a building",
   "link": "https://unsplash.com/@visionaryconcepts"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
