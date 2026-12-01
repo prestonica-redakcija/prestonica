@@ -25,7 +25,7 @@
  ],
  "importance": 3,
  "published": "2026-12-01T23:00:27.664217+00:00",
- "updated": "2026-12-01T23:00:27.664217+00:00",
+ "updated": "2026-12-01T23:45:10.825386+00:00",
  "sources": [
   {
    "name": "N1",
@@ -38,11 +38,18 @@
    "url": "https://www.danas.rs/svet/eu-kipar-spreman-za-clanstvo-u-sengenskoj-zoni/",
    "title": "EU: Kipar spreman za članstvo u Šengenskoj zoni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/eu-kipar-spreman-za-clanstvo-u-sengenu/",
+   "title": "EU: Kipar spreman za članstvo u Šengenu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "EU: Kipar spreman za članstvo u Šengenu",
-  "EU: Kipar spreman za članstvo u Šengenskoj zoni"
+  "EU: Kipar spreman za članstvo u Šengenskoj zoni",
+  "EU: Kipar spreman za članstvo u Šengenu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -53,5 +60,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Evropska komisija: Kipar je ispunio uslove za članstvo u Šengenskoj zoni"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
