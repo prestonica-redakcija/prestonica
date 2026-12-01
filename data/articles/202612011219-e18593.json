@@ -30,7 +30,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T11:19:17.308816+00:00",
- "updated": "2026-12-01T11:19:17.308816+00:00",
+ "updated": "2026-12-01T11:34:10.943281+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -43,11 +43,18 @@
    "url": "https://biznis.telegraf.rs/novcanik/4443237-srbi-otkrili-koliku-platu-zele-ovaj-iznos-je-na-vrhu-liste-a-poslodavci-mnogima-ne-odgovaraju-ni-na-prijavu",
    "title": "Srbi žele platu od 1.000 do 1.300 evra, ali skoro 3 od 4 kandidata ne dobije odgovor na prijavu za posao",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/289625/u-srbiji-se-ocekuje-plata-od-1000-do-1300-evra-sta-kazu-komsije/vest",
+   "title": "U Srbiji se očekuje plata od 1.000 do 1.300 evra; Šta kažu komšije?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Zaposleni u Srbiji očekuju platu od 1.000 do 1.300 evra",
-  "Srbi žele platu od 1.000 do 1.300 evra, ali skoro 3 od 4 kandidata ne dobije odgovor na prijavu za posao"
+  "Srbi žele platu od 1.000 do 1.300 evra, ali skoro 3 od 4 kandidata ne dobije odgovor na prijavu za posao",
+  "U Srbiji se očekuje plata od 1.000 do 1.300 evra; Šta kažu komšije?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "local": false,
   "alt": "a man sitting at a desk talking to a woman",
   "link": "https://unsplash.com/@miinrad"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
