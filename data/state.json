@@ -5523,18 +5523,17 @@
   "https://www.kurir.rs/vesti/beograd/10176853/bez-struje-danas-u-beogradu": "2026-12-01T04:52:02.319230+00:00",
   "https://n1info.rs/vesti/na-danasnji-dan-1-decembar-portugalija-ponovo-stekla-nezavisnost-umro-ruski-car-aleksandar-i-romanov/": "2026-12-01T05:06:56.938643+00:00",
   "https://www.kurir.rs/vesti/srbija/10177177/sara-9-iz-zajecara-s-majkom-pravi-i-prodaje-ukrasne-sapune": "2026-12-01T05:06:56.938643+00:00",
-  "https://www.kurir.rs/stars/10177468/paparaco-kako-izgleda-danilo-ikodinovic-u-beogradu": "2026-12-01T05:21:38.194269+00:00"
+  "https://www.kurir.rs/stars/10177468/paparaco-kako-izgleda-danilo-ikodinovic-u-beogradu": "2026-12-01T05:21:38.194269+00:00",
+  "https://www.danas.rs/dijalog/licni-stavovi/zakasnele-odluke-u-slucaju-nadstresnica/": "2026-12-01T05:36:46.703406+00:00",
+  "https://n1info.rs/svet/trudna-zena-osudjena-zbog-kradja-automobila-ukrala-auto-zatvorskih-cuvara-i-pobegla/": "2026-12-01T05:36:46.703406+00:00",
+  "https://www.telegraf.rs/vesti/svet/4442889-trudna-zatvorenica-pobegla-iz-pritvora-i-ukrala-policijsko-vozilo-rebeka-nije-bila-dugo-na-slobodi": "2026-12-01T05:36:46.703406+00:00",
+  "https://www.kurir.rs/zabava/zena/10163715/pasulj-po-receptu-pate-markovic-iz-1939-godine": "2026-12-01T05:36:46.703406+00:00",
+  "https://www.kurir.rs/stars/10177474/aleksandar-kos-postaje-glumac": "2026-12-01T05:36:46.703406+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-11-30T12:49+00:00",
-   "novih": 10,
-   "ukupno": 6161,
-   "sekundi": 1414.7
-  },
   {
    "vreme": "2026-11-30T13:10+00:00",
    "novih": 8,
@@ -5888,6 +5887,12 @@
    "novih": 0,
    "ukupno": 6382,
    "sekundi": 96.4
+  },
+  {
+   "vreme": "2026-12-01T05:39+00:00",
+   "novih": 0,
+   "ukupno": 6382,
+   "sekundi": 148.9
   }
  ],
  "licnosti_foto": {
@@ -6251,6 +6256,34 @@
    "skip": false,
    "viewers": null,
    "slug": "dopisnici-tv-nova-od-ponedeljka-prekidaju-rad-zbog-uligdiddly0"
+  },
+  {
+   "id": "nT9SLfktiPw",
+   "title": "What’s left of the left in Brussels? | Brussels Playbook Podcast",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-01T05:30:23+00:00",
+   "thumb": "https://i.ytimg.com/vi/nT9SLfktiPw/hqdefault.jpg",
+   "live": "none",
+   "desc": "With Spain’s Pedro Sánchez ousted, Europe’s Socialists are left fending for themselves at the EU level.\n\nToday on the show, Ian Wishart and Nick Vinocur discuss how figures like Iratxe García, S&D leader in the European Parliament, and Teresa Ribera, Spanish commissioner for the Green Transition, are now out in the cold without Sánchez’s support. What does that mean for the left-leaning bloc going forward?\n\nNext, much like European leaders, MEPs are up in arms about the proposal for the EU’s next long-term budget. So could the proposal of a tax on Big Tech help win them over?\n\nAnd finally, across Europe, countries are beginning to voice privacy concerns over smart glasses.\n\nDo you have examp",
+   "spektar": "centar",
+   "viewers": null,
+   "naslov": "Šta je ostalo od evropske levice u Briselu nakon odlaska Pedra Sančeza",
+   "opis": "U podkastu Brussels Playbook novinari Ian Wishart i Nick Vinocur govore o položaju evropskih socijalista nakon smene Pedra Sančeza u Španiji. Razmatraju i predlog dugoročnog budžeta EU, moguć porez na velike tehnološke kompanije i zabrinutost zbog privatnosti kod pametnih naočara.",
+   "tekst": [
+    "U epizodi podkasta Brussels Playbook, koji producira POLITICO Europe, voditelji Ian Wishart i Nick Vinocur razgovaraju o posledicama odlaska Pedra Sančeza za evropske socijaliste. U opisu emisije stoji da su socijalisti na nivou EU ostali bez njegove podrške.",
+    "Kao primere navode Iratxe García, lidera frakcije S&D u Evropskom parlamentu, i Teresu Ribera, špansku komesarku za zelenu tranziciju. Postavlja se pitanje šta to znači za levo orijentisani blok.",
+    "Druga tema je predlog sledećeg dugoročnog budžeta EU, zbog kog su, kako se navodi, evropski lideri i poslanici Evropskog parlamenta nezadovoljni. Emisija razmatra da li bi predlog poreza na velike tehnološke kompanije mogao da pridobije poslanike.",
+    "Na kraju se govori o tome da pojedine evropske države počinju da iznose zabrinutost zbog privatnosti u vezi s pametnim naočarima."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Brussels Playbook",
+    "Pedro Sančez",
+    "Iratxe García",
+    "Teresa Ribera",
+    "budžet EU"
+   ],
+   "slug": "sta-je-ostalo-od-evropske-levice-u-briselu-nakon-odlaska-nt9slfktipw"
   },
   {
    "id": "soYya6FcKC0",
@@ -8874,33 +8907,6 @@
    "slug": "intervju-sa-borom-novakovicem-potpredsednikom-nps-na-kanalu-esiucipahdw"
   },
   {
-   "id": "WCC4RfoXoeI",
-   "title": "Der AfD-Verbindungsmann zu Trump: Was will Markus Frohnmaier?",
-   "kanal": "POLITICO Europe",
-   "published": "2026-11-28T03:55:19+00:00",
-   "thumb": "https://i.ytimg.com/vi/WCC4RfoXoeI/hqdefault.jpg",
-   "live": "none",
-   "desc": "Ein Ende der Ukraine-Hilfen, Verständnis für russische Einflusssphären und enge Drähte zur amerikanischen MAGA-Bewegung: Die außenpolitischen Visionen der AfD brechen radikal mit dem bisherigen Kurs der Union, der SPD und der Grünen. Markus Frohnmaier, enger Vertrauter von Alice Weidel und außenpolitischer Sprecher der Partei, skizziert beim Spaziergang mit Gordon Repinski durch das Berliner Regierungsviertel eine neue geopolitische Ausrichtung.\n\nWarum fordert der AfD-Politiker ein Ende der Sanktionen gegen Russland und lehnt Sicherheitsgarantien für die Ukraine strikt ab? Im Gespräch offenbart sich nicht nur der Blick der Partei auf den Ukraine-Krieg und den Anschlag auf die Nord-Stream-Pip",
-   "spektar": "centar",
-   "viewers": null,
-   "naslov": "Markus Frohnmaier o spoljnoj politici AfD, Rusiji, Ukrajini i vezama sa Trumpovim pokretom",
-   "opis": "Markus Frohnmaier, spoljnopolitički portparol AfD i blizak saradnik Alis Vajdel, u razgovoru sa Gordonom Repinskim iznosi viziju spoljne politike stranke. Razgovor je vođen u šetnji kroz berlinsku vladinu četvrt.",
-   "tekst": [
-    "U snimku Markus Frohnmaier, spoljnopolitički portparol AfD i blizak saradnik Alis Vajdel, u šetnji kroz berlinsku vladinu četvrt razgovara sa Gordonom Repinskim o novom geopolitičkom usmerenju koje stranka zagovara.",
-    "Prema opisu snimka, spoljnopolitičke ideje AfD radikalno odstupaju od dosadašnjeg kursa Unije, SPD-a i Zelenih. One obuhvataju prekid pomoći Ukrajini, razumevanje za ruske interesne sfere i bliske veze sa američkim MAGA pokretom.",
-    "Otvara se i pitanje zašto Frohnmaier traži ukidanje sankcija Rusiji i odbacuje bezbednosne garancije za Ukrajinu. Razgovor se bavi i stavom stranke o ratu u Ukrajini i napadu na gasovod Sjeverni tok."
-   ],
-   "rubrika": "politika",
-   "oznake": [
-    "Markus Frohnmaier",
-    "AfD",
-    "Alis Vajdel",
-    "Ukrajina",
-    "Rusija"
-   ],
-   "slug": "markus-frohnmaier-o-spoljnoj-politici-afd-rusiji-ukrajini-i-wcc4rfoxoei"
-  },
-  {
    "id": "INJ66097y6s",
    "title": "UŽIVO: Ko hapsi danas ljude u Srbiji, ko će odgovarati za kidnapovanje Mladena Nikolića!?",
    "kanal": "Srbin.info",
@@ -9333,7 +9339,7 @@
    "slug": "cupic-izabran-vucic-o-sedam-stanova-bakic-o-revolucionarnoj-q1vswola-jq"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -42829,7 +42835,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-01T05:22:16.463811+00:00",
+  "provereno": "2026-12-01T05:37:57.997343+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
@@ -72425,6 +72431,30 @@
     "Guido Heuer"
    ],
    "slug": "da-li-ulrich-siegmund-iz-afd-moze-racunati-na-glasove-soyya6fckc0",
+   "spektar": "centar"
+  },
+  "nT9SLfktiPw": {
+   "id": "nT9SLfktiPw",
+   "title": "What’s left of the left in Brussels? | Brussels Playbook Podcast",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-01T05:30:23+00:00",
+   "naslov": "Šta je ostalo od evropske levice u Briselu nakon odlaska Pedra Sančeza",
+   "opis": "U podkastu Brussels Playbook novinari Ian Wishart i Nick Vinocur govore o položaju evropskih socijalista nakon smene Pedra Sančeza u Španiji. Razmatraju i predlog dugoročnog budžeta EU, moguć porez na velike tehnološke kompanije i zabrinutost zbog privatnosti kod pametnih naočara.",
+   "tekst": [
+    "U epizodi podkasta Brussels Playbook, koji producira POLITICO Europe, voditelji Ian Wishart i Nick Vinocur razgovaraju o posledicama odlaska Pedra Sančeza za evropske socijaliste. U opisu emisije stoji da su socijalisti na nivou EU ostali bez njegove podrške.",
+    "Kao primere navode Iratxe García, lidera frakcije S&D u Evropskom parlamentu, i Teresu Ribera, špansku komesarku za zelenu tranziciju. Postavlja se pitanje šta to znači za levo orijentisani blok.",
+    "Druga tema je predlog sledećeg dugoročnog budžeta EU, zbog kog su, kako se navodi, evropski lideri i poslanici Evropskog parlamenta nezadovoljni. Emisija razmatra da li bi predlog poreza na velike tehnološke kompanije mogao da pridobije poslanike.",
+    "Na kraju se govori o tome da pojedine evropske države počinju da iznose zabrinutost zbog privatnosti u vezi s pametnim naočarima."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Brussels Playbook",
+    "Pedro Sančez",
+    "Iratxe García",
+    "Teresa Ribera",
+    "budžet EU"
+   ],
+   "slug": "sta-je-ostalo-od-evropske-levice-u-briselu-nakon-odlaska-nt9slfktipw",
    "spektar": "centar"
   }
  }
