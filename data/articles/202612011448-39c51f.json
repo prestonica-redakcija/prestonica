@@ -27,7 +27,7 @@
  ],
  "importance": 7,
  "published": "2026-12-01T13:48:19.895920+00:00",
- "updated": "2026-12-01T16:47:29.397231+00:00",
+ "updated": "2026-12-01T20:16:21.057931+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -70,6 +70,12 @@
    "url": "https://n1info.rs/najave-emisija/studio-live-evakuacija-iz-visegradske/",
    "title": "Studio Live: Evakuacija iz Višegradske",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4443611-gradjevinska-inspekcija-utvrdila-pukotine-na-zgradi-gak-visegradska-ne-ugrozavaju-bezbednost-radovi-stopirani",
+   "title": "Građevinska inspekcija utvrdila: Pukotine na zgradi GAK Višegradska ne ugrožavaju bezbednost, radovi stopirani",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -79,7 +85,8 @@
   "Studenti Medicinskog o Višegradskoj: \"Inspekcija još 10. oktobra utvrdila da boravak u objektu nije bezbedan\"",
   "Ministarstvo zdravlja traži stav nadležnih inspekcija o stanju i bezbednosti zgrade GAK u Višegradskoj ulici",
   "Studenti Medicinskog fakulteta: Slučaj GAK Višegradska nije izolovani incident",
-  "Studio Live: Evakuacija iz Višegradske"
+  "Studio Live: Evakuacija iz Višegradske",
+  "Građevinska inspekcija utvrdila: Pukotine na zgradi GAK Višegradska ne ugrožavaju bezbednost, radovi stopirani"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,8 +99,8 @@
   "alt": "Two bassinets on a metal stand in a room",
   "link": "https://unsplash.com/@navymedicine"
  },
- "novo_od_pisanja": 2,
- "boost": 1.48,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-01T14:48:03.717812+00:00",
  "verzija": 2
 }
