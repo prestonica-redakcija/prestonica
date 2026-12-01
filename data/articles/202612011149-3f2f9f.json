@@ -29,7 +29,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T10:49:34.260023+00:00",
- "updated": "2026-12-01T10:49:34.260023+00:00",
+ "updated": "2026-12-01T18:02:02.380541+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -42,11 +42,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4443196-ugrozeno-2500-radnika-ford-obustavlja-proizvodnju",
    "title": "Ugroženo 2.500 radnika? Ford obustavlja proizvodnju",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/289637/ford-obustavlja-proizvodnju-vozila-u-nemackoj/vest",
+   "title": "Automobilski gigant obustavlja proizvodnju: 2.500 radnika ostaje bez posla",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "NOVI UDARAC ZA NEMAČKU PRIVREDU: Američki gigant gasi proizvodnju u Kelnu, bez posla ostaje 2.500 radnika",
-  "Ugroženo 2.500 radnika? Ford obustavlja proizvodnju"
+  "Ugroženo 2.500 radnika? Ford obustavlja proizvodnju",
+  "Automobilski gigant obustavlja proizvodnju: 2.500 radnika ostaje bez posla"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "local": false,
   "alt": "Robotic arms assembling a car chassis on a factory line",
   "link": "https://unsplash.com/@nailil"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
