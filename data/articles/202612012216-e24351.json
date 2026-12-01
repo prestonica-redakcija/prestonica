@@ -26,17 +26,24 @@
  ],
  "importance": 4,
  "published": "2026-12-01T21:16:19.061670+00:00",
- "updated": "2026-12-01T21:16:19.061670+00:00",
+ "updated": "2026-12-01T22:45:36.844385+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/vesti/jugosfera/4443647-britanska-ambasada-u-hrvatskoj-upozorava-bozicni-sajmovi-mogu-biti-mete-teroristickih-napada",
    "title": "Britanska ambasada u Hrvatskoj upozorava: \"Božićni sajmovi mogu biti mete terorističkih napada\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/region/289856/britanci-upozorili-svoje-gradjane-na-moguce-teroristicke-napade-u-hrvatskoj/vest",
+   "title": "Stiglo upozorenje za Hrvatsku: Mogući teroristički napadi",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Britanska ambasada u Hrvatskoj upozorava: \"Božićni sajmovi mogu biti mete terorističkih napada\""
+  "Britanska ambasada u Hrvatskoj upozorava: \"Božićni sajmovi mogu biti mete terorističkih napada\"",
+  "Stiglo upozorenje za Hrvatsku: Mogući teroristički napadi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -48,5 +55,7 @@
   "local": false,
   "alt": "A crowd of people standing in front of a building",
   "link": "https://unsplash.com/@visionaryconcepts"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
