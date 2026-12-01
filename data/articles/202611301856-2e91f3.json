@@ -28,17 +28,24 @@
  ],
  "importance": 7,
  "published": "2026-11-30T17:56:38.306907+00:00",
- "updated": "2026-11-30T17:56:38.306907+00:00",
+ "updated": "2026-12-01T18:31:48.785573+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/english/news/belgrade-chief-prosecutor-files-disciplinary-complaint-against-serbias-top-prosecutor-over-prosecutorial-oversight/",
    "title": "Belgrade chief prosecutor files disciplinary complaint against Serbia’s top prosecutor",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/belgrade-chief-prosecutor-files-criminal-complaint-against-supreme-public-prosecutor/",
+   "title": "Belgrade chief prosecutor files criminal complaint against Supreme Public Prosecutor",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Belgrade chief prosecutor files disciplinary complaint against Serbia’s top prosecutor"
+  "Belgrade chief prosecutor files disciplinary complaint against Serbia’s top prosecutor",
+  "Belgrade chief prosecutor files criminal complaint against Supreme Public Prosecutor"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -49,5 +56,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Stefanović podneo disciplinsku prijavu protiv vrhovne javne tužiteljke Dolovac"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

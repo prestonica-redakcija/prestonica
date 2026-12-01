@@ -31,7 +31,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T16:17:49.287668+00:00",
- "updated": "2026-12-01T18:16:49.650697+00:00",
+ "updated": "2026-12-01T18:31:48.785573+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -56,13 +56,20 @@
    "url": "https://www.telegraf.rs/4443553-kancelarija-za-kim-o-otvaranju-mosta-na-ibru-kurti-nastavio-sa-provokativnim-potezima",
    "title": "Kancelarija za KiM o otvaranju mosta na Ibru: Kurti nastavio sa provokativnim potezima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/kurti-otvorio-treci-novi-most-preko-ibra-u-mitrovici/",
+   "title": "Kurti otvorio treći novi most preko Ibra u Mitrovici",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Kurti otvorio treći novi most preko Ibra u Kosovskoj Mitrovici",
   "Kurti otvorio treći novi most preko Ibra u Mitrovici",
   "Nova provokacija Prištine na Ibru: Kurti otvorio još jedan most u Mitrovici, hitno se oglasila Kancelarija za KiM",
-  "Kancelarija za KiM o otvaranju mosta na Ibru: Kurti nastavio sa provokativnim potezima"
+  "Kancelarija za KiM o otvaranju mosta na Ibru: Kurti nastavio sa provokativnim potezima",
+  "Kurti otvorio treći novi most preko Ibra u Mitrovici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,6 +82,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Kosovska_Mitrovica_19.jpg",
   "alt": "Kurti otvorio treći novi most preko Ibra u Kosovskoj Mitrovici"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
