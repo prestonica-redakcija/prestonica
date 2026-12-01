@@ -30,7 +30,7 @@
  ],
  "importance": 5,
  "published": "2026-11-30T08:53:42.356852+00:00",
- "updated": "2026-11-30T08:53:42.356852+00:00",
+ "updated": "2026-12-01T09:20:02.719780+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -43,11 +43,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4442419-kragujevac-doneo-vaznu-odluku-zbog-ledenog-talasa-i-niskih-temperatura",
    "title": "Kragujevac doneo važnu odluku zbog ledenog talasa i niskih temperatura",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/302461/niska-toplana-najavljuje-grejanje-i-tokom-noci-zbog-ledenog-talasa/vest",
+   "title": "Niška Toplana najavljuje grejanje i tokom noći zbog ledenog talasa",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Ledeni talas okovao Srbiju, Nedeljko Todorović upozorava: Čekaju nas pravi zimski dani i košava, a evo kada temperatura ponovo skače",
-  "Kragujevac doneo važnu odluku zbog ledenog talasa i niskih temperatura"
+  "Kragujevac doneo važnu odluku zbog ledenog talasa i niskih temperatura",
+  "Niška Toplana najavljuje grejanje i tokom noći zbog ledenog talasa"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "local": false,
   "alt": "a frozen river with a city in the background",
   "link": "https://unsplash.com/@ryunosuke_kikuno"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
