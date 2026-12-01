@@ -40,7 +40,7 @@
  ],
  "importance": 6,
  "published": "2026-11-30T22:39:44.172272+00:00",
- "updated": "2026-12-01T06:21:23.362790+00:00",
+ "updated": "2026-12-01T23:15:33.610682+00:00",
  "sources": [
   {
    "name": "B92",
@@ -59,12 +59,19 @@
    "url": "https://www.tanjug.rs/svet/politika/302397/estonija-od-ponoci-zatvorila-sve-drumske-granicne-prelaze-sa-rusijom/vest",
    "title": "Estonija od ponoći zatvorila sve drumske granične prelaze sa Rusijom",
    "spektar": "centar"
+  },
+  {
+   "name": "Radar",
+   "url": "https://radar.nova.rs/global/rusija-zemlja-bez-buducnosti/",
+   "title": "Rusija, zemlja bez budućnosti",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Od ponoći potpuna blokada za Ruse",
   "TRI EVROPSKE ZEMLJE BLOKIRALE NOVU ZABRANU ZA RUSE! Evropska unija ne uspeva da postigne dogovor, otkriveno šta je razlog protivljenja",
-  "Estonija od ponoći zatvorila sve drumske granične prelaze sa Rusijom"
+  "Estonija od ponoći zatvorila sve drumske granične prelaze sa Rusijom",
+  "Rusija, zemlja bez budućnosti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +83,6 @@
   "local": true,
   "alt": "Estonija od ponoći zatvara sve drumske granične prelaze prema Rusiji"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

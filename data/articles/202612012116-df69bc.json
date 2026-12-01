@@ -31,7 +31,7 @@
  ],
  "importance": 6,
  "published": "2026-12-01T20:16:21.057931+00:00",
- "updated": "2026-12-01T21:16:19.061670+00:00",
+ "updated": "2026-12-01T23:15:33.610682+00:00",
  "sources": [
   {
    "name": "N1",
@@ -50,12 +50,19 @@
    "url": "https://www.tanjug.rs/svet/drustvo/302753/rojters-kina-testirala-svemirsko-oruzje-u-zemljinoj-orbiti-vasington-zabrinut/vest",
    "title": "Rojters: Kina testirala svemirsko oružje u Zemljinoj orbiti, Vašington zabrinut",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4443650-kina-testirala-svemirsko-oruzje-u-zemljinoj-orbiti-odmah-se-oglasili-iz-pentagona",
+   "title": "Kina testirala svemirsko oružje u Zemljinoj orbiti: Odmah se oglasili iz Pentagona",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Američki izvori: Kina testirala novo svemirsko oružje u orbiti u oktobru",
   "Kina testirala tajno oružje u svemiru; Pentagon u panici",
-  "Rojters: Kina testirala svemirsko oružje u Zemljinoj orbiti, Vašington zabrinut"
+  "Rojters: Kina testirala svemirsko oružje u Zemljinoj orbiti, Vašington zabrinut",
+  "Kina testirala svemirsko oružje u Zemljinoj orbiti: Odmah se oglasili iz Pentagona"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,6 +75,6 @@
   "alt": "view of Earth and satellite",
   "link": "https://unsplash.com/@nasa"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

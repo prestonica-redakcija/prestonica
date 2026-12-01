@@ -31,7 +31,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T06:06:26.043522+00:00",
- "updated": "2026-12-01T06:21:23.362790+00:00",
+ "updated": "2026-12-01T23:15:33.610682+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -50,12 +50,19 @@
    "url": "https://n1info.rs/vesti/vremenska-prognoza-1-decembar-2026/",
    "title": "U Srbiji danas veoma hladno, jutarnja temperatura do -13 stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/razno/289859/na-danasnji-dan-2-decembar/vest",
+   "title": "Na današnji dan, 2. decembar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U Srbiji danas veoma hladno, temperature od -13 do 0 stepeni",
   "Srbija na udaru ledenih dana, temperatura pada i do -19: \"Zver sa Istoka\" i strašnih -35 stepeni preti Evropi, evo šta nas čeka posle 9. decembra",
-  "U Srbiji danas veoma hladno, jutarnja temperatura do -13 stepeni"
+  "U Srbiji danas veoma hladno, jutarnja temperatura do -13 stepeni",
+  "Na današnji dan, 2. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,6 +75,6 @@
   "alt": "red round fruits covered with snow",
   "link": "https://unsplash.com/@senchy"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
