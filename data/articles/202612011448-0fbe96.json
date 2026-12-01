@@ -30,7 +30,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T13:48:19.895920+00:00",
- "updated": "2026-12-01T13:48:19.895920+00:00",
+ "updated": "2026-12-01T15:03:01.086090+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -43,11 +43,25 @@
    "url": "https://www.telegraf.rs/vesti/svet/4443380-ajzenkot-postigao-dogovor-o-formiranju-nove-izraelske-vlade",
    "title": "Ajzenkot postigao dogovor o koaliciji, važan korak ka formiranju nove izraelske vlade",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10178436/gadi-ajzenkot-blizu-formiranja-vlade-benjamin-netanjahu-ispada-izrael-jair-lapid",
+   "title": "AJZENKOT BLIZU FORMIRANJA VLADE, NETANJAHU ISPADA? Izraelski političar čiji je otac iz Novog Sada ulazi u vladu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/ajzenkot-postigao-koalicioni-sporazum/",
+   "title": "Ajzenkot postigao koalicioni sporazum, korak bliže formiranju nove izraelske vlade",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Izrael na korak od vlade bez Netanjahua: Ajzenkot postigao dogovor sa Benetom i Lapidom",
-  "Ajzenkot postigao dogovor o koaliciji, važan korak ka formiranju nove izraelske vlade"
+  "Ajzenkot postigao dogovor o koaliciji, važan korak ka formiranju nove izraelske vlade",
+  "AJZENKOT BLIZU FORMIRANJA VLADE, NETANJAHU ISPADA? Izraelski političar čiji je otac iz Novog Sada ulazi u vladu",
+  "Ajzenkot postigao koalicioni sporazum, korak bliže formiranju nove izraelske vlade"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +72,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Ajzenkot objavio koalicioni dogovor sa Benetom i Lapidom, ostaje pitanje ultraortodoksnih"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
