@@ -32,16 +32,23 @@
  ],
  "importance": 3,
  "published": "2026-12-01T06:21:23.362790+00:00",
- "updated": "2026-12-01T06:21:23.362790+00:00",
+ "updated": "2026-12-01T06:36:16.942018+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/beograd/voda-rakovica-vozdovac/",
    "title": "Delovi Voždovca i Rakovice u sredu veći deo dana bez vode",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/voda-rakovica-vozdovac/",
+   "title": "Delovi Voždovca i Rakovice u sredu veći deo dana bez vode",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Delovi Voždovca i Rakovice u sredu veći deo dana bez vode",
   "Delovi Voždovca i Rakovice u sredu veći deo dana bez vode"
  ],
  "author": "Redakcija Prestonice",
@@ -54,5 +61,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:FAP_2022_BK_JKP_Beogradski_vodovod_i_kanalizacija.jpg",
   "alt": "Delovi Voždovca i Rakovice u sredu bez vode zbog radova na mreži"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -26,7 +26,7 @@
  ],
  "importance": 2,
  "published": "2026-12-01T06:21:23.362790+00:00",
- "updated": "2026-12-01T06:21:23.362790+00:00",
+ "updated": "2026-12-01T06:36:16.942018+00:00",
  "sources": [
   {
    "name": "B92",
@@ -39,11 +39,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4442994-dva-udesa-tokom-noci-zena-povredjena-na-novom-beogradu-pesak-kod-brankovog-mosta",
    "title": "Dva udesa tokom noći: Žena povređena na Novom Beogradu, pešak kod Brankovog mosta",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/izvestaj-hitna-pomoc-1-decembar-2026/",
+   "title": "Hitna pomoć: U dve saobraćajne nezgode u Beogradu dvoje povređeno",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Hitna pomoć: Dve osobe povređene u dva udesa u Beogradu",
-  "Dva udesa tokom noći: Žena povređena na Novom Beogradu, pešak kod Brankovog mosta"
+  "Dva udesa tokom noći: Žena povređena na Novom Beogradu, pešak kod Brankovog mosta",
+  "Hitna pomoć: U dve saobraćajne nezgode u Beogradu dvoje povređeno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -55,5 +62,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_(Blok_45,_44,_70,_71).jpg",
   "alt": "Dve osobe lakše povređene u saobraćajnim nesrećama u Beogradu tokom noći"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
