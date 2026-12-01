@@ -31,7 +31,7 @@
  ],
  "importance": 6,
  "published": "2026-12-01T13:48:19.895920+00:00",
- "updated": "2026-12-01T13:48:19.895920+00:00",
+ "updated": "2026-12-01T14:03:14.787394+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,13 +56,20 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4443370-mup-se-oglasio-o-incidentu-u-saj-ovo-su-naredni-koraci-posle-sukoba-u-jedinici",
    "title": "MUP se oglasio o incidentu u SAJ: Ovo su naredni koraci posle sukoba u jedinici",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/289720/oglasio-se-mup-o-incidentu-u-saj-najavljeni-naredni-koraci-posle-sukoba-u-jedinici/vest",
+   "title": "Oglasio se MUP o incidentu u SAJ – najavljeni naredni koraci posle sukoba u jedinici",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "MUP potvrdio incident u SAJ, najavio mere",
   "Oglasio se MUP o šamaranju u bazi SAJ",
   "OGLASIO SE MUP O TUČI U SAJ-U: Došlo je do incidenta među zaposlenima, obavešteni Direkcija policije i Sektor unutrašnje kontrole",
-  "MUP se oglasio o incidentu u SAJ: Ovo su naredni koraci posle sukoba u jedinici"
+  "MUP se oglasio o incidentu u SAJ: Ovo su naredni koraci posle sukoba u jedinici",
+  "Oglasio se MUP o incidentu u SAJ – najavljeni naredni koraci posle sukoba u jedinici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +80,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "MUP potvrdio incident u SAJ, mediji navode da je zamenik komandanta ošamaren"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

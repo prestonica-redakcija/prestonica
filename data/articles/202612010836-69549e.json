@@ -30,7 +30,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T07:36:11.823802+00:00",
- "updated": "2026-12-01T08:20:29.343483+00:00",
+ "updated": "2026-12-01T14:03:14.787394+00:00",
  "sources": [
   {
    "name": "N1",
@@ -43,11 +43,18 @@
    "url": "https://nova.rs/vesti/hronika/sukob-i-fizicki-obracun-u-bazi-saj-zmiriceva-savetnica-koja-je-cupala-studentkinju-za-kosu-udarila-samar-zameniku-komandanta/",
    "title": "Sukob i fizički obračun u bazi SAJ: Žmirićeva savetnica koja je čupala studentkinju za kosu kod Pravnog, udarila šamar zameniku komandanta",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/zmiriceva-savetnica-udarila-samar-zameniku-komandanta-saj-a-mup-potvrdio-incident/",
+   "title": "Žmirićeva savetnica udarila šamar zameniku komandanta SAJ-a, MUP potvrdio incident",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Sukob i fizički obračun u bazi SAJ: Žmirićeva savetnica udarila šamar zameniku komandanta",
-  "Sukob i fizički obračun u bazi SAJ: Žmirićeva savetnica koja je čupala studentkinju za kosu kod Pravnog, udarila šamar zameniku komandanta"
+  "Sukob i fizički obračun u bazi SAJ: Žmirićeva savetnica koja je čupala studentkinju za kosu kod Pravnog, udarila šamar zameniku komandanta",
+  "Žmirićeva savetnica udarila šamar zameniku komandanta SAJ-a, MUP potvrdio incident"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,6 +66,6 @@
   "local": true,
   "alt": "Navodni fizički sukob u bazi SAJ: savetnica komandanta i zamenik, piše N1"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
