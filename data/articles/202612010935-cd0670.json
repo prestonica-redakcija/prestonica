@@ -26,7 +26,7 @@
  ],
  "importance": 3,
  "published": "2026-12-01T08:35:22.910500+00:00",
- "updated": "2026-12-01T08:35:22.910500+00:00",
+ "updated": "2026-12-01T09:35:13.719045+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -39,11 +39,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4443063-saobracajna-nesreca-izmedju-jagodine-i-cuprije-obustavljen-saobracaj",
    "title": "Saobraćajna nesreća između Jagodine i Ćuprije: Obustavljen saobraćaj",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10177910/saobracajna-nesreca-izmedju-jagodine-i-cuprije",
+   "title": "OBUSTAVLJEN SAOBRAĆAJ NA PETLJI ĆUPRIJA - JAGODINA: Saobraćajna nesreća u smeru ka Beogradu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Obustavljen saobraćaj na petlji Ćuprija-Jagodina zbog saobraćajne nesreće",
-  "Saobraćajna nesreća između Jagodine i Ćuprije: Obustavljen saobraćaj"
+  "Saobraćajna nesreća između Jagodine i Ćuprije: Obustavljen saobraćaj",
+  "OBUSTAVLJEN SAOBRAĆAJ NA PETLJI ĆUPRIJA - JAGODINA: Saobraćajna nesreća u smeru ka Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -55,5 +62,7 @@
   "local": false,
   "alt": "policeman leaning on sports car's window",
   "link": "https://unsplash.com/@mchesin"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
