@@ -32,7 +32,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T03:07:39.280671+00:00",
- "updated": "2026-12-01T03:07:39.280671+00:00",
+ "updated": "2026-12-01T08:50:12.638330+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -45,11 +45,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4442830-los-andjelesu-preti-velika-poplava-zbog-razornog-nevremena-stanovnici-upozoreni-na-evakuaciju",
    "title": "Los Anđelesu preti velika poplava zbog razornog nevremena: Stanovnici upozoreni na evakuaciju",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/254441/los-andeles-vanredna-situacija-zbog-oluje/vest",
+   "title": "Los Anđeles u vanrednoj situaciji: Prete poplave, klizišta i moguća evakuacija",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Snažna oluja preti Los Anđelesu: Stanovnici pojedinih delova upozoreni da budu spremni za evakuaciju",
-  "Los Anđelesu preti velika poplava zbog razornog nevremena: Stanovnici upozoreni na evakuaciju"
+  "Los Anđelesu preti velika poplava zbog razornog nevremena: Stanovnici upozoreni na evakuaciju",
+  "Los Anđeles u vanrednoj situaciji: Prete poplave, klizišta i moguća evakuacija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "local": false,
   "alt": "An aerial view of a large city under a cloudy sky",
   "link": "https://unsplash.com/@loganvoss"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
