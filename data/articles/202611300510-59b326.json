@@ -24,7 +24,7 @@
  ],
  "importance": 3,
  "published": "2026-11-30T04:10:49.596179+00:00",
- "updated": "2026-12-01T07:20:54.580450+00:00",
+ "updated": "2026-12-01T08:05:34.670437+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -79,6 +79,18 @@
    "url": "https://www.b92.net/biz/svet/vesti/289421/koliko-vredi-madjarski-mol/vest",
    "title": "Koliko vredi mađarski MOL?",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/302425/srednji-kurs-dinara-za-evro-danas-1176440-dinara-za-dolar-1080393/vest",
+   "title": "Srednji kurs dinara za evro danas 117,6440 dinara, za dolar 108,0393",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1676331/zvanicni-kurs-danas-dinar-nastavlja-slabi-prema-dolaru",
+   "title": "ZVANIČNI KURS ZA DANAS: Dinar nastavlja da slabi prema dolaru",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -90,7 +102,9 @@
   "INSAJDEROV “3D” – TRI SATA NOVE DIMENZIJE DANA",
   "Srednji kurs dinara za evro u utorak 117,6440 dinara",
   "Objavljena kursna lista NBS: Evo koliko danas iznosi srednji kurs evra i dolara",
-  "Koliko vredi mađarski MOL?"
+  "Koliko vredi mađarski MOL?",
+  "Srednji kurs dinara za evro danas 117,6440 dinara, za dolar 108,0393",
+  "ZVANIČNI KURS ZA DANAS: Dinar nastavlja da slabi prema dolaru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,7 +116,7 @@
   "local": true,
   "alt": "Zvanični kurs dinara danas 117,6464 za evro, neznatno iznad petkovog nivoa"
  },
- "novo_od_pisanja": 4,
+ "novo_od_pisanja": 6,
  "boost": 1.6,
  "prepisano": "2026-11-30T08:12:14.173527+00:00",
  "verzija": 2
