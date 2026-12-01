@@ -32,7 +32,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T17:47:03.028515+00:00",
- "updated": "2026-12-01T18:31:48.785573+00:00",
+ "updated": "2026-12-01T18:46:56.282653+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -81,6 +81,18 @@
    "url": "https://www.danas.rs/bbc-news-serbian/ser-majkl-kejn-cudesan-zivot-legende-britanskog-filma/",
    "title": "Ser Majkl Kejn: Čudesan život legende britanskog filma",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/jetset/vesti-jetset/4443550-umro-srdjan-soric",
+   "title": "Umro Srđan Sorić",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/zabava/kultura/10178734/umro-glumac-srdjan-soric",
+   "title": "Umro glumac Srđan Sorić",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -91,7 +103,9 @@
   "Preminuo Majkl Kejn",
   "Preminuo Majkl Kejn",
   "Preminuo Majkl Kejn",
-  "Ser Majkl Kejn: Čudesan život legende britanskog filma"
+  "Ser Majkl Kejn: Čudesan život legende britanskog filma",
+  "Umro Srđan Sorić",
+  "Umro glumac Srđan Sorić"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +118,6 @@
   "alt": "two reels",
   "link": "https://unsplash.com/@imnoom"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
