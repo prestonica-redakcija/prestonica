@@ -31,7 +31,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T06:51:19.314858+00:00",
- "updated": "2026-12-01T07:06:10.413534+00:00",
+ "updated": "2026-12-01T07:36:11.823802+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -50,12 +50,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4443011-rhmz-najhladnije-jutros-u-kragujevcu-cak-minus-13-stepeni-a-ni-u-drugim-mestima-nije-mnogo-toplije",
    "title": "RHMZ: Najhladnije jutros u Kragujevcu, čak minus 13 stepeni, a ni u drugim mestima nije mnogo toplije",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/u-kragujevcu-minus-13-stepeni/",
+   "title": "U Kragujevcu minus 13 stepeni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "RHMZ: Najhladnije u Kragujevcu gde je minus 13 stepeni, na Crnom Vrhu minus 12",
   "U KRAGUJEVCU MINUS 13, U KRUŠEVCU STEPEN TOPLIJE Ledena Srbija, upaljeni svi alarmi! Sledi Kuršumlija sa minus 11 a onda i ovih 5 gradova sa po 10 ispod nule",
-  "RHMZ: Najhladnije jutros u Kragujevcu, čak minus 13 stepeni, a ni u drugim mestima nije mnogo toplije"
+  "RHMZ: Najhladnije jutros u Kragujevcu, čak minus 13 stepeni, a ni u drugim mestima nije mnogo toplije",
+  "U Kragujevcu minus 13 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,6 +74,6 @@
   "local": true,
   "alt": "RHMZ upozorava na jak mraz i poledicu do petka, u Kragujevcu jutros minus 13"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
