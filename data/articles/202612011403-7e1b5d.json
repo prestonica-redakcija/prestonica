@@ -24,17 +24,31 @@
  ],
  "importance": 3,
  "published": "2026-12-01T13:03:41.414453+00:00",
- "updated": "2026-12-01T13:03:41.414453+00:00",
+ "updated": "2026-12-01T13:18:30.634633+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/drzavljanin-azerbejdzana-uhapsen-zbog-krijumcarenja-migranata/",
    "title": "Državljanin Azerbejdžana uhapšen zbog krijumčarenja migranata",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4443296-akcija-policije-na-auto-putu-nis-beograd-zaustavili-ford-i-u-njemu-otkrili-pet-migranata",
+   "title": "Akcija policije na auto-putu Niš - Beograd: Zaustavili \"ford\" i u njemu otkrili pet migranata",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/302596/uhapsen-azerbejdzanac-u-nisu-policija-autu-zatekla-pet-iregularnih-migranata/vest",
+   "title": "Uhapšen Azerbejdžanac u Nišu, policija autu zatekla pet iregularnih migranata",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Državljanin Azerbejdžana uhapšen zbog krijumčarenja migranata"
+  "Državljanin Azerbejdžana uhapšen zbog krijumčarenja migranata",
+  "Akcija policije na auto-putu Niš - Beograd: Zaustavili \"ford\" i u njemu otkrili pet migranata",
+  "Uhapšen Azerbejdžanac u Nišu, policija autu zatekla pet iregularnih migranata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -45,5 +59,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Državljanin Azerbejdžana uhapšen kod Niša zbog sumnje na krijumčarenje migranata"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

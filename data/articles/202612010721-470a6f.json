@@ -28,7 +28,7 @@
  ],
  "importance": 7,
  "published": "2026-12-01T06:21:23.362790+00:00",
- "updated": "2026-12-01T08:05:34.670437+00:00",
+ "updated": "2026-12-01T13:18:30.634633+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -53,13 +53,20 @@
    "url": "https://biznis.telegraf.rs/novcanik/4443051-penzije-u-srbiji-od-danas-vece-za-75-odsto-evo-koliko-ce-sada-iznositi-prosecna-penzija",
    "title": "Penzije u Srbiji od danas veće za 7,5 odsto: Evo koliko će sada iznositi prosečna penzija",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/kalkulator-penzija-povecanje-januar-2027/",
+   "title": "Kolika će vam biti penzija u januaru: Izračunajte koliko novca dobijate nakon povećanja od 7,5 odsto (KALKULATOR)",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Izračunali smo kolika će vam biti penzija u januaru 2027. nakon povećanja",
   "Penzije u Srbiji od danas veće za 7,5 odsto",
   "U Srbiji od danas penzije veće za 7,5 odsto",
-  "Penzije u Srbiji od danas veće za 7,5 odsto: Evo koliko će sada iznositi prosečna penzija"
+  "Penzije u Srbiji od danas veće za 7,5 odsto: Evo koliko će sada iznositi prosečna penzija",
+  "Kolika će vam biti penzija u januaru: Izračunajte koliko novca dobijate nakon povećanja od 7,5 odsto (KALKULATOR)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +78,6 @@
   "local": true,
   "alt": "Penzije od decembra veće 7,5 odsto, sindikat penzionera traži usklađivanje dva puta godišnje"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
