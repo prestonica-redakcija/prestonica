@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.kurir.rs/vesti/beograd/10172599/trka-oko-savskog-jezera": "2026-11-26T04:08:13.871961+00:00",
   "https://www.kurir.rs/vesti/srbija/10172657/backa-palanka-dodelila-65-stipendija-srednjoskolcima": "2026-11-26T04:23:17.328755+00:00",
   "https://www.kurir.rs/vesti/srbija/10172642/brojanje-sova-u-kikindi": "2026-11-26T04:38:03.415326+00:00",
   "https://www.kurir.rs/vesti/beograd/10172589/danas-bez-struje-u-beogradu": "2026-11-26T04:52:57.988438+00:00",
@@ -5522,18 +5521,13 @@
   "https://www.telegraf.rs/vesti/svet/4442830-los-andjelesu-preti-velika-poplava-zbog-razornog-nevremena-stanovnici-upozoreni-na-evakuaciju": "2026-12-01T03:07:39.280671+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/254402/kursna-lista-nbs-za-1-decembar/vest": "2026-12-01T04:07:21.366771+00:00",
   "https://www.telegraf.rs/vesti/srbija/4442873-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-01T04:07:21.366771+00:00",
-  "https://www.kurir.rs/vesti/srbija/10177086/pocinje-prodaja-povlascenih-stanarskih-parking-karata-za-2027-u-novom-sadu": "2026-12-01T04:07:21.366771+00:00"
+  "https://www.kurir.rs/vesti/srbija/10177086/pocinje-prodaja-povlascenih-stanarskih-parking-karata-za-2027-u-novom-sadu": "2026-12-01T04:07:21.366771+00:00",
+  "https://www.kurir.rs/vesti/srbija/10177048/tender-za-ispitivanje-tla-ispod-zgrade-skupstine-vojvodine": "2026-12-01T04:22:11.285033+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-11-30T10:54+00:00",
-   "novih": 12,
-   "ukupno": 6123,
-   "sekundi": 1201.6
-  },
   {
    "vreme": "2026-11-30T11:14+00:00",
    "novih": 2,
@@ -5887,6 +5881,12 @@
    "novih": 1,
    "ukupno": 6381,
    "sekundi": 128.8
+  },
+  {
+   "vreme": "2026-12-01T04:24+00:00",
+   "novih": 1,
+   "ukupno": 6382,
+   "sekundi": 140.3
   }
  ],
  "licnosti_foto": {
@@ -6250,6 +6250,33 @@
    "skip": false,
    "viewers": null,
    "slug": "dopisnici-tv-nova-od-ponedeljka-prekidaju-rad-zbog-uligdiddly0"
+  },
+  {
+   "id": "soYya6FcKC0",
+   "title": "AfD-Wahl: Bekommt Ulrich Siegmund Stimmen aus der CDU?",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-01T03:58:00+00:00",
+   "thumb": "https://i.ytimg.com/vi/soYya6FcKC0/hqdefault.jpg",
+   "live": "none",
+   "desc": "In Magdeburg droht Machtkampf in der dortigen CDU auf einen großen Showdown hinauszulaufen: Wenn sich AfD-Mann Ulrich Siegmund zum Ministerpräsidenten wählen lassen will, soll die CDU-Fraktion den Saal verlassen, so der Plan von Noch-Ministerpräsident Sven Schulze. Doch Abweichler um den ehemaligen Fraktionschef Guido Heuer proben den Aufstand. Nikolaus Doll von: https://www.welt.de/politik/deutschland/plus6b0d23b3a31ad7ed7343e410/berlin-und-sachsen-anhalt-regieren-ist-kein-freibrief-zum-verfassungsbruch-der-unionplan-gegen-linke-und-afd.htmlWELT: https://www.welt.de/politik/deutschland/plus6b0d23b3a31ad7ed7343e410/berlin-und-sachsen-anhalt-regieren-ist-kein-freibrief-zum-verfassungsbruch-de",
+   "spektar": "centar",
+   "viewers": null,
+   "naslov": "Da li Ulrich Siegmund iz AfD može računati na glasove poslanika CDU u Magdeburgu",
+   "opis": "Snimak se bavi sukobom unutar CDU u Magdeburgu oko mogućeg izbora Ulricha Siegmunda iz AfD za premijera pokrajine. Prema planu aktuelnog premijera Svena Schulzea, poslanici CDU bi u tom slučaju napustili salu, ali ga osporavaju neslaganja unutar frakcije. Izveštava Nikolaus Doll.",
+   "tekst": [
+    "Snimak razmatra mogući obračun unutar CDU u Magdeburgu. Navodi se da bi sukob mogao da kulminira ako AfD predstavnik Ulrich Siegmund bude želeo da se izabere za premijera pokrajine.",
+    "Prema planu aktuelnog premijera Svena Schulzea, poslanička grupa CDU u tom slučaju treba da napusti salu. U snimku se navodi da deo poslanika, okupljen oko bivšeg predsednika frakcije Guida Heuera, taj plan ne podržava i priprema pobunu.",
+    "Prilog potpisuje Nikolaus Doll iz lista Welt."
+   ],
+   "rubrika": "svet",
+   "oznake": [
+    "AfD",
+    "CDU",
+    "Ulrich Siegmund",
+    "Sven Schulze",
+    "Guido Heuer"
+   ],
+   "slug": "da-li-ulrich-siegmund-iz-afd-moze-racunati-na-glasove-soyya6fckc0"
   },
   {
    "id": "PuLtozuOTw8",
@@ -8983,33 +9010,6 @@
    "skip": true
   },
   {
-   "id": "rCUGIYwgEtQ",
-   "title": "Welfare wars: review, rinse, repeat | Westminster Insider",
-   "kanal": "POLITICO Europe",
-   "published": "2026-11-27T13:38:44+00:00",
-   "thumb": "https://i.ytimg.com/vi/rCUGIYwgEtQ/hqdefault.jpg",
-   "live": "none",
-   "desc": "MPs in Westminster have spent the week chewing over yet another review of how to reform the U.K.’s welfare system.\n\nBut with questions over whether the Milburn or Timms reviews will ever lead to meaningful change, Westminster Insider went on a mission to find out why so many government reviews end up kicked into the long grass or, worse still, completely ignored.\n\nCarol Black, who has chaired four separate reviews, spills her secrets on how to actually get politicians to act on your recommendations. But she admits it’s “pretty awful when … nothing happens.”\n\nSascha also speaks to Jill Rutter, senior fellow at the Institute for Government, who explains how to avoid the dreaded “graveyard of l",
-   "spektar": "centar",
-   "viewers": null,
-   "naslov": "Zašto se mnogi vladini pregledi u Britaniji završe zanemareni: Westminster Insider",
-   "opis": "U emisiji Westminster Insider portala Politico Europe govori se o novom pregledu reforme britanskog sistema socijalne pomoći, o kom su poslanici raspravljali tokom nedelje. Carol Black, koja je predsedavala sa četiri pregleda, objašnjava kako političare navesti da postupe po preporukama.",
-   "tekst": [
-    "Poslanici u Vestminsteru su tokom nedelje raspravljali o još jednom pregledu reforme britanskog sistema socijalne pomoći. Postavlja se pitanje da li će pregledi koje pominje emisija, Milburnov i Timmsov, dovesti do stvarnih promena.",
-    "Emisija pokušava da otkrije zašto mnogi vladini pregledi budu odloženi ili potpuno zanemareni. Carol Black, koja je predsedavala sa četiri pregleda, govori o tome kako postići da političari postupe po preporukama, ali priznaje da je „prilično užasno kada se ništa ne desi“.",
-    "Voditelj Sascha razgovara i sa Jill Rutter, višom saradnicom Instituta za vladu (Institute for Government)."
-   ],
-   "rubrika": "politika",
-   "oznake": [
-    "Westminster Insider",
-    "Velika Britanija",
-    "reforma socijalne pomoći",
-    "Carol Black",
-    "Jill Rutter"
-   ],
-   "slug": "zasto-se-mnogi-vladini-pregledi-u-britaniji-zavrse-rcugiywgetq"
-  },
-  {
    "id": "yaBDOO0wGUc",
    "title": "Selektivna pravda je najveća nepravda.",
    "kanal": "Vukša Dragović",
@@ -9332,7 +9332,7 @@
    "slug": "cupic-izabran-vucic-o-sedam-stanova-bakic-o-revolucionarnoj-q1vswola-jq"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -22313,10 +22313,6 @@
   }
  },
  "foto_cache": {
-  "t:institut za transfuziju krvi srbije": {
-   "t": 1795493917.3430114,
-   "items": []
-  },
   "t:prisajedinjenje srema": {
    "t": 1795501130.5024378,
    "items": []
@@ -35033,6 +35029,123 @@
   "t:institut za transfuziju krvi": {
    "t": 1796083787.4886627,
    "items": []
+  },
+  "t:skupstina vojvodine": {
+   "t": 1796098970.2131958,
+   "items": []
+  },
+  "t:banski dvor": {
+   "t": 1796098970.717312,
+   "items": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Banski_dvor_Banja_Luka.jpg/1920px-Banski_dvor_Banja_Luka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 8160,
+     "h": 6120,
+     "god": 2024,
+     "credit": "Wikimedia Commons / ArhistefoBL / CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banski_dvor_Banja_Luka.jpg",
+     "naslov": "Banski dvor Banja Luka.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Kulturni_centar_Banski_dvor_Banja_Luka.jpg/1920px-Kulturni_centar_Banski_dvor_Banja_Luka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 8160,
+     "h": 6120,
+     "god": 2024,
+     "credit": "Wikimedia Commons / ArhistefoBL / CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:Kulturni_centar_Banski_dvor_Banja_Luka.jpg",
+     "naslov": "Kulturni centar Banski dvor Banja Luka.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Banski_dvor_Banja_Luka_glavni_ulaz.jpg/1920px-Banski_dvor_Banja_Luka_glavni_ulaz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 6120,
+     "h": 8160,
+     "god": 2024,
+     "credit": "Wikimedia Commons / ArhistefoBL / CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banski_dvor_Banja_Luka_glavni_ulaz.jpg",
+     "naslov": "Banski dvor Banja Luka glavni ulaz.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Banski_dvor_iz_Ulice_Kralja_Petra_I_Banja_Luka.jpg/1920px-Banski_dvor_iz_Ulice_Kralja_Petra_I_Banja_Luka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 8160,
+     "h": 6120,
+     "god": 2025,
+     "credit": "Wikimedia Commons / ArhistefoBL / CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banski_dvor_iz_Ulice_Kralja_Petra_I_Banja_Luka.jpg",
+     "naslov": "Banski dvor iz Ulice Kralja Petra I Banja Luka.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Banski_dvor_iz_Ulice_Bana_Milosavljevica_Banja_Luka.jpg/1920px-Banski_dvor_iz_Ulice_Bana_Milosavljevica_Banja_Luka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 8160,
+     "h": 6120,
+     "god": 2025,
+     "credit": "Wikimedia Commons / ArhistefoBL / CC0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banski_dvor_iz_Ulice_Bana_Milosavljevica_Banja_Luka.jpg",
+     "naslov": "Banski dvor iz Ulice Bana Milosavljevica Banja Luka.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Banski_Dvori_2019.jpg/1920px-Banski_Dvori_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1992,
+     "h": 1438,
+     "god": 2019,
+     "credit": "Wikimedia Commons / This image was made by Sadko.\n\nPlease credit this with: \"Sad / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banski_Dvori_2019.jpg",
+     "naslov": "Banski Dvori 2019.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80_%D0%B8_%D0%BF%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%98%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg/1920px-%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80_%D0%B8_%D0%BF%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%98%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 5000,
+     "h": 3333,
+     "god": 2020,
+     "credit": "Wikimedia Commons / Svjetlopis, Vladimir Tadić / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80_%D0%B8_%D0%BF%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%98%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg",
+     "naslov": "Бански двор и палата предсједника.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80_%D0%B8_%D1%85%D1%80%D0%B0%D0%BC_NKD006.jpg/1920px-%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80_%D0%B8_%D1%85%D1%80%D0%B0%D0%BC_NKD006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 8000,
+     "h": 5996,
+     "god": 2019,
+     "credit": "Wikimedia Commons / Svjetlopis, Vladimir Tadic / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80_%D0%B8_%D1%85%D1%80%D0%B0%D0%BC_NKD006.jpg",
+     "naslov": "Бански двор и храм NKD006.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/%D0%91%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_-_%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80.jpg/1920px-%D0%91%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_-_%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 6000,
+     "h": 4000,
+     "god": 2020,
+     "credit": "Wikimedia Commons / Knezicsasa / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_-_%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80.jpg",
+     "naslov": "Банова палата - Бански двор.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Banski_dvor_u_suton.jpg/1920px-Banski_dvor_u_suton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3264,
+     "h": 1836,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Filip0308 / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banski_dvor_u_suton.jpg",
+     "naslov": "Banski dvor u suton.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Banski_dvor_-_arhitektura_renesanse%2C_klasicizma_obojena_folklornim_motivima.JPG/1920px-Banski_dvor_-_arhitektura_renesanse%2C_klasicizma_obojena_folklornim_motivima.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3216,
+     "h": 4288,
+     "god": 2015,
+     "credit": "Wikimedia Commons / Dirigent Dušan / CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banski_dvor_-_arhitektura_renesanse,_klasicizma_obojena_folklornim_motivima.JPG",
+     "naslov": "Banski dvor - arhitektura renesanse, klasicizma obojena folklornim motivima.JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Banja_Luka%2C_Banski_dvor%2C_9.jpeg/1920px-Banja_Luka%2C_Banski_dvor%2C_9.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3200,
+     "h": 1600,
+     "god": 2008,
+     "credit": "Wikimedia Commons / Aisano / CC BY-SA 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Luka,_Banski_dvor,_9.jpeg",
+     "naslov": "Banja Luka, Banski dvor, 9.jpeg"
+    }
+   ]
   }
  },
  "x_objave": {
@@ -42721,7 +42834,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-01T04:08:21.500518+00:00",
+  "provereno": "2026-12-01T04:23:17.754526+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
@@ -72295,6 +72408,29 @@
    ],
    "slug": "jelena-obrenovic-damnjanovic-u-snimku-pod-naslovom-pultozuotw8",
    "spektar": "vlast"
+  },
+  "soYya6FcKC0": {
+   "id": "soYya6FcKC0",
+   "title": "AfD-Wahl: Bekommt Ulrich Siegmund Stimmen aus der CDU?",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-01T03:58:00+00:00",
+   "naslov": "Da li Ulrich Siegmund iz AfD može računati na glasove poslanika CDU u Magdeburgu",
+   "opis": "Snimak se bavi sukobom unutar CDU u Magdeburgu oko mogućeg izbora Ulricha Siegmunda iz AfD za premijera pokrajine. Prema planu aktuelnog premijera Svena Schulzea, poslanici CDU bi u tom slučaju napustili salu, ali ga osporavaju neslaganja unutar frakcije. Izveštava Nikolaus Doll.",
+   "tekst": [
+    "Snimak razmatra mogući obračun unutar CDU u Magdeburgu. Navodi se da bi sukob mogao da kulminira ako AfD predstavnik Ulrich Siegmund bude želeo da se izabere za premijera pokrajine.",
+    "Prema planu aktuelnog premijera Svena Schulzea, poslanička grupa CDU u tom slučaju treba da napusti salu. U snimku se navodi da deo poslanika, okupljen oko bivšeg predsednika frakcije Guida Heuera, taj plan ne podržava i priprema pobunu.",
+    "Prilog potpisuje Nikolaus Doll iz lista Welt."
+   ],
+   "rubrika": "svet",
+   "oznake": [
+    "AfD",
+    "CDU",
+    "Ulrich Siegmund",
+    "Sven Schulze",
+    "Guido Heuer"
+   ],
+   "slug": "da-li-ulrich-siegmund-iz-afd-moze-racunati-na-glasove-soyya6fckc0",
+   "spektar": "centar"
   }
  }
 }
