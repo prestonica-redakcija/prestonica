@@ -32,7 +32,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T19:01:44.902658+00:00",
- "updated": "2026-12-01T19:01:44.902658+00:00",
+ "updated": "2026-12-01T19:16:42.840713+00:00",
  "sources": [
   {
    "name": "B92",
@@ -51,12 +51,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4443582-batut-izdao-upozorenje-za-srbiju-stize-talas-hladnoce-poznato-kada-ce-biti-najkriticnije",
    "title": "Batut izdao upozorenje za Srbiju: Stiže talas hladnoće, poznato kada će biti najkritičnije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/302732/najava-talasa-hladnoce-na-teritoriji-srbije-za-period-od-1-do-10-decembra-2026/vest",
+   "title": "Najava talasa hladnoće na teritoriji Srbije za period od 1. do 10. decembra 2026.",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Novi talas hladnoće: Srbiju očekuju dani sa opasno niskim temperaturama",
   "Stiglo upozorenje \"Batuta\" za celu Srbiju! Najavljen talas hladnoće do 10. decembra, u ovim okruzima proglašena OPASNA POJAVA - evo kada će biti najkritičnije!",
-  "Batut izdao upozorenje za Srbiju: Stiže talas hladnoće, poznato kada će biti najkritičnije"
+  "Batut izdao upozorenje za Srbiju: Stiže talas hladnoće, poznato kada će biti najkritičnije",
+  "Najava talasa hladnoće na teritoriji Srbije za period od 1. do 10. decembra 2026."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "alt": "road covered by snow near vehicle traveling at daytime",
   "link": "https://unsplash.com/@thebeardbe"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
