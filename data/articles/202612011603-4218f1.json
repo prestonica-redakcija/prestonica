@@ -27,7 +27,7 @@
  ],
  "importance": 6,
  "published": "2026-12-01T15:03:01.086090+00:00",
- "updated": "2026-12-01T15:17:51.545205+00:00",
+ "updated": "2026-12-01T15:32:52.180484+00:00",
  "sources": [
   {
    "name": "N1",
@@ -58,6 +58,12 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4443445-incident-u-skoli-u-obrenovcu-ucenik-osmog-razreda-nozem-lakse-povredio-drugaricu-iz-odeljenja",
    "title": "Incident u školi u Obrenovcu: Učenik osmog razreda nožem lakše povredio drugaricu iz odeljenja",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/289744/otkriveno-kako-je-doslo-do-ubadanja-ucenice-nozem-u-skoli-u-obrenovcu/vest",
+   "title": "Oglasilo se Ministarstvo prosvete: Otkriveno kako je došlo do ubadanja učenice nožem",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -65,7 +71,8 @@
   "Ministarstvo prosvete: Učenica povređena nožem u OŠ „Jovan Jovanović Zmaj“ u Obrenovcu",
   "Ministarstvo prosvete o incidentu u školi u Obrenovcu! Povređena učenica osmog razreda, svemu prethodila svađa",
   "Ministarstvo prosvete: Učenik osmog razreda nožem lakše povredio učenicu iz istog odeljenja i Osnovnoj školi „Jovan Jovanović Zmaj” u Obrenovcu",
-  "Incident u školi u Obrenovcu: Učenik osmog razreda nožem lakše povredio drugaricu iz odeljenja"
+  "Incident u školi u Obrenovcu: Učenik osmog razreda nožem lakše povredio drugaricu iz odeljenja",
+  "Oglasilo se Ministarstvo prosvete: Otkriveno kako je došlo do ubadanja učenice nožem"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "alt": "white and gray hallway",
   "link": "https://unsplash.com/@heyquilia"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

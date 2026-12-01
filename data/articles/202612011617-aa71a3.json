@@ -32,7 +32,7 @@
  ],
  "importance": 6,
  "published": "2026-12-01T15:17:51.545205+00:00",
- "updated": "2026-12-01T15:17:51.545205+00:00",
+ "updated": "2026-12-01T15:32:52.180484+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -45,11 +45,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4443275-nato-rusiji-salje-poruku-alijansa-je-jaca-i-ne-moze-biti-porazena",
    "title": "Rusiji stiglo upozorenje od šefa NATO-a: \"Moćniji smo od vas, ne možete da nas pobedite!\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/302555/rute-nato-je-jaci-od-rusijene-mozete-da-pobedite-nase-jedinstvo-i-nase-oruzane-snage/vest",
+   "title": "Rute: NATO je jači od Rusije,ne možete da pobedite naše jedinstvo i naše oružane snage",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Šef NATO-a poručio Putinu: Moćniji smo od vas, ne možete da porazite našu vojsku",
-  "Rusiji stiglo upozorenje od šefa NATO-a: \"Moćniji smo od vas, ne možete da nas pobedite!\""
+  "Rusiji stiglo upozorenje od šefa NATO-a: \"Moćniji smo od vas, ne možete da nas pobedite!\"",
+  "Rute: NATO je jači od Rusije,ne možete da pobedite naše jedinstvo i naše oružane snage"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Rute poručio Rusiji da je NATO moćniji i da ne može da pobedi njegovu vojsku"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -33,7 +33,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T15:03:01.086090+00:00",
- "updated": "2026-12-01T15:03:01.086090+00:00",
+ "updated": "2026-12-01T15:32:52.180484+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -46,11 +46,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4443432-uhapseni-zlatko-penic-i-srdjan-petrovic-zbog-sumnje-na-prevaru",
    "title": "Uhapšen Zlatko Penić, čovek koji je gradio palatu Vladimira Putina!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10178560/ruski-medij-sprema-se-hapsenje-hrvata-koji-je-renovirao-putinovu-palatu",
+   "title": "NAREĐENO HAPŠENJE HRVATA KOJI JE RENOVIRAO PUTINOVU PALATU! Tvrdnje ruskog medija",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Ruski mediji: Srbin i Hrvat povezani sa Putinovom palatom uhapšeni dok su pokušavali da pobegnu iz Rusije",
-  "Uhapšen Zlatko Penić, čovek koji je gradio palatu Vladimira Putina!"
+  "Uhapšen Zlatko Penić, čovek koji je gradio palatu Vladimira Putina!",
+  "NAREĐENO HAPŠENJE HRVATA KOJI JE RENOVIRAO PUTINOVU PALATU! Tvrdnje ruskog medija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +69,7 @@
   "local": false,
   "alt": "aerial photo of city",
   "link": "https://unsplash.com/@astik07"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
