@@ -26,7 +26,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T10:49:34.260023+00:00",
- "updated": "2026-12-01T10:49:34.260023+00:00",
+ "updated": "2026-12-01T11:19:17.308816+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -39,11 +39,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4443213-rem-zaseda-odlucuje-o-prijavama-protiv-tv-pink-studenti-izdali-saopstenje-tim-povodom",
    "title": "REM zaseda: Odlučuje o prijavama protiv TV Pink, studenti izdali saopštenje tim povodom",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10178133/rem-razmatra-prijave-protiv-pink-tv",
+   "title": "REM RAZMATRA PRIJAVE PROTIV PINK TV: Na dnevnom redu i odluka o oduzimanju dozvola emiterima zbog dugovanja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Deseta redovna sednica Saveta REM-a, na dnevnom redu prijave protiv TV Pink",
-  "REM zaseda: Odlučuje o prijavama protiv TV Pink, studenti izdali saopštenje tim povodom"
+  "REM zaseda: Odlučuje o prijavama protiv TV Pink, studenti izdali saopštenje tim povodom",
+  "REM RAZMATRA PRIJAVE PROTIV PINK TV: Na dnevnom redu i odluka o oduzimanju dozvola emiterima zbog dugovanja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -54,5 +61,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Savet REM-a razmatra prijave protiv TV Pink i oduzimanje dozvola lokalnim medijima"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
