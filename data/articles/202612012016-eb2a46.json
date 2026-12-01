@@ -30,7 +30,7 @@
  ],
  "importance": 7,
  "published": "2026-12-01T19:16:42.840713+00:00",
- "updated": "2026-12-01T19:31:40.688367+00:00",
+ "updated": "2026-12-01T20:46:09.889051+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -73,6 +73,18 @@
    "url": "https://www.novosti.rs/vesti/politika/1676654/socijalisti-presekli-ivica-dacic-kandidat-izborima-predsednika-srbije-27-decembra",
    "title": "SOCIJALISTI PRESEKLI: Ivica Dačić kandidat na izborima za predsednika Srbije 27. decembra",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ivica-dacic-kandidat-sps-a-na-predsednickim-izborima/",
+   "title": "Ivica Dačić kandidat SPS-a na predsedničkim izborima",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/ivica-dacic-kandidat-sps-a-za-predsednicke-izbore",
+   "title": "Ivica Dačić kandidat SPS-a za predsedničke izbore",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -82,7 +94,9 @@
   "IVICA DAČIĆ KANDIDAT SPS-A NA PREDSEDNIČKIM IZBORIMA! Odluka doneta posle petočasovne sednice Glavnog odbora stranke!",
   "Blic: SPS izlazi na predsedničke izbore, kandidat Ivica Dačić",
   "Ivica Dačić kandidat SPS-a na izborima za predsednika Srbije",
-  "SOCIJALISTI PRESEKLI: Ivica Dačić kandidat na izborima za predsednika Srbije 27. decembra"
+  "SOCIJALISTI PRESEKLI: Ivica Dačić kandidat na izborima za predsednika Srbije 27. decembra",
+  "Ivica Dačić kandidat SPS-a na predsedničkim izborima",
+  "Ivica Dačić kandidat SPS-a za predsedničke izbore"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +109,6 @@
   "alt": "two flags with a coat of arms on them",
   "link": "https://unsplash.com/@thestefankostic"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

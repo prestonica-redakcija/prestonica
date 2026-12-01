@@ -33,7 +33,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T20:31:24.205470+00:00",
- "updated": "2026-12-01T20:31:24.205470+00:00",
+ "updated": "2026-12-01T20:46:09.889051+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -46,11 +46,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4443621-vise-od-220-mrtvih-u-prevrtanju-camca-kod-mauritanije-nova-tragedija-na-putu-migranata",
    "title": "Više od 220 mrtvih u prevrtanju čamca kod Mauritanije: Nova tragedija na putu migranata",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/289838/nova-informacija-o-tragediji-kod-mauritanije-broj-stradalih-migranata-porastao-na-224/vest",
+   "title": "Stigle nove informacije o brodolomu: Najmanje 224 mrtvih VIDEO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Broj stradalih u prevrtanju čamca kod Mauritanije porastao na najmanje 224",
-  "Više od 220 mrtvih u prevrtanju čamca kod Mauritanije: Nova tragedija na putu migranata"
+  "Više od 220 mrtvih u prevrtanju čamca kod Mauritanije: Nova tragedija na putu migranata",
+  "Stigle nove informacije o brodolomu: Najmanje 224 mrtvih VIDEO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +69,7 @@
   "local": false,
   "alt": "White boat with \"atlantic city\" text on beach",
   "link": "https://unsplash.com/@snailumm"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
