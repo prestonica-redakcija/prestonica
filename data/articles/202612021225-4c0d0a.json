@@ -26,17 +26,24 @@
  ],
  "importance": 4,
  "published": "2026-12-02T11:25:41.562797+00:00",
- "updated": "2026-12-02T11:25:41.562797+00:00",
+ "updated": "2026-12-02T11:40:24.884944+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/302857/mapa-industrijskog-razvoja-srbije-do-2035-godine-predstavljena-na-sdf-u-u-beogradu/vest",
    "title": "Mapa industrijskog razvoja Srbije do 2035. godine predstavljena na SDF-u u Beogradu",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4443889-srbija-pred-novom-industrijskom-transformacijom-predstavljena-mapa-buduceg-ekonomskog-razvoja-do-2035",
+   "title": "Srbija pred novom industrijskom transformacijom: Predstavljena mapa budućeg ekonomskog razvoja do 2035.",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Mapa industrijskog razvoja Srbije do 2035. godine predstavljena na SDF-u u Beogradu"
+  "Mapa industrijskog razvoja Srbije do 2035. godine predstavljena na SDF-u u Beogradu",
+  "Srbija pred novom industrijskom transformacijom: Predstavljena mapa budućeg ekonomskog razvoja do 2035."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -48,5 +55,7 @@
   "local": false,
   "alt": "gray and red factory building under a calm blue sky",
   "link": "https://unsplash.com/@m_simpsan"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

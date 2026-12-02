@@ -29,17 +29,24 @@
  ],
  "importance": 5,
  "published": "2026-12-02T10:55:48.955930+00:00",
- "updated": "2026-12-02T10:55:48.955930+00:00",
+ "updated": "2026-12-02T11:40:24.884944+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/ekonomija/vesti/1676795/nemacka-privreda-krizi-auto-industrija-mesecno-gubi-4-000-radnih-mesta-zaposljavanje-prepolovljeno",
    "title": "NEMAČKA PRIVREDA U KRIZI: Auto-industrija mesečno gubi 4.000 radnih mesta, zapošljavanje prepolovljeno",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1676795/nemacka-auto-industrija-mesecno-gubi-4-000-radnih-mesta-zaposljavanje-prepolovljeno",
+   "title": "NEMAČKA AUTO-INDUSTRIJA MESEČNO GUBI 4.000 RADNIH MESTA: Zapošljavanje prepolovljeno",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "NEMAČKA PRIVREDA U KRIZI: Auto-industrija mesečno gubi 4.000 radnih mesta, zapošljavanje prepolovljeno"
+  "NEMAČKA PRIVREDA U KRIZI: Auto-industrija mesečno gubi 4.000 radnih mesta, zapošljavanje prepolovljeno",
+  "NEMAČKA AUTO-INDUSTRIJA MESEČNO GUBI 4.000 RADNIH MESTA: Zapošljavanje prepolovljeno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -51,5 +58,7 @@
   "local": false,
   "alt": "a car parked inside a building",
   "link": "https://unsplash.com/@pavelherceg"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
