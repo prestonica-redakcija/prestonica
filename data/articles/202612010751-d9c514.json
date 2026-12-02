@@ -31,7 +31,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T06:51:19.314858+00:00",
- "updated": "2026-12-02T10:26:01.330076+00:00",
+ "updated": "2026-12-02T10:55:48.955930+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -182,6 +182,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4443761-jutro-prolazi-temperature-jedva-bolje-objavljen-novi-presek-sjenica-i-dalje-najhladnija-i-to-sa-minus-19",
    "title": "Jutro prolazi, temperature jedva bolje: Objavljen novi presek, Sjenica i dalje najhladnija i to sa minus 19",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/289926/meteorolog-nedeljko-todorovic-sneg-za-novu-godinu-neizvestan/vest",
+   "title": "Meteorolog objavio najnoviju prognozu: Evo kada će prestati jutarnji mrazevi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4443864-rhmz-objavio-upozorenje-slede-jak-jutarnji-mraz-i-dva-ledena-jutra",
+   "title": "RHMZ objavio upozorenje: Slede jak jutarnji mraz i dva ledena jutra",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -209,7 +221,9 @@
   "U Sjenici jutros -22 stepena: Zašto je ovaj grad u Srbiji jedan od najhladnijih u Evropi",
   "U \"crnogorskom Sibiru\" minus 24,3 stepena",
   "RHMZ: U 9.00 sati najhladnije u Sjenici sa minus 19 stepeni, na Zlatiboru minus 11",
-  "Jutro prolazi, temperature jedva bolje: Objavljen novi presek, Sjenica i dalje najhladnija i to sa minus 19"
+  "Jutro prolazi, temperature jedva bolje: Objavljen novi presek, Sjenica i dalje najhladnija i to sa minus 19",
+  "Meteorolog objavio najnoviju prognozu: Evo kada će prestati jutarnji mrazevi",
+  "RHMZ objavio upozorenje: Slede jak jutarnji mraz i dva ledena jutra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -221,7 +235,7 @@
   "local": true,
   "alt": "RHMZ upozorava na jak mraz i poledicu do petka, u Kragujevcu jutros minus 13"
  },
- "novo_od_pisanja": 12,
+ "novo_od_pisanja": 14,
  "boost": 1.6,
  "prepisano": "2026-12-02T06:42:18.948304+00:00",
  "verzija": 3
