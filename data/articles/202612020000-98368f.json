@@ -33,17 +33,24 @@
  ],
  "importance": 5,
  "published": "2026-12-01T23:00:27.664217+00:00",
- "updated": "2026-12-01T23:00:27.664217+00:00",
+ "updated": "2026-12-02T03:13:41.471166+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/svet/fokus/254607/netanjahu-vlada-uz-podrsku-arapa-ugrozila-bi-izrael/vest",
    "title": "Ajzenkot dogovorio koaliciju, Netanjahu vadi poslednji adut: Podrška Arapa značila bi kraj jevrejske države",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4443653-netanjahu-vlada-uz-podrsku-arapa-ugrozila-bi-opstanak-jevrejske-drzave",
+   "title": "Netanjahu: \"Vlada uz podršku Arapa ugrozila bi opstanak jevrejske države\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Ajzenkot dogovorio koaliciju, Netanjahu vadi poslednji adut: Podrška Arapa značila bi kraj jevrejske države"
+  "Ajzenkot dogovorio koaliciju, Netanjahu vadi poslednji adut: Podrška Arapa značila bi kraj jevrejske države",
+  "Netanjahu: \"Vlada uz podršku Arapa ugrozila bi opstanak jevrejske države\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -55,5 +62,7 @@
   "local": false,
   "alt": "people gathered near pole",
   "link": "https://unsplash.com/@sandercrombach"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
