@@ -32,7 +32,7 @@
  ],
  "importance": 6,
  "published": "2026-12-02T10:55:48.955930+00:00",
- "updated": "2026-12-02T10:55:48.955930+00:00",
+ "updated": "2026-12-02T11:10:38.413984+00:00",
  "sources": [
   {
    "name": "N1",
@@ -51,12 +51,19 @@
    "url": "https://nova.rs/magazin/zdravlje/objavljeno-koliko-ljudi-u-srbiji-umre-zbog-zagadjenog-vazduha-i-samo-jedna-zemlja-u-evropi-je-gora/",
    "title": "Objavljeno koliko ljudi u Srbiji umre zbog zagađenog vazduha i samo jedna zemlja u Evropi je gora",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/beoeko-vazduh-u-beogradu-od-10-00-do-10-59-sati-je-bio-zagadjen/",
+   "title": "Beoeko: Vazduh u Beogradu, od 10. 00 do 10.59 sati je bio zagađen",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Beoeko: Vazduh u Beogradu bio zagađen između 10 i 11 časova",
   "Beoeko: Vazduh u Beogradu, od 10. 00 do 10.59 sati je bio zagađen",
-  "Objavljeno koliko ljudi u Srbiji umre zbog zagađenog vazduha i samo jedna zemlja u Evropi je gora"
+  "Objavljeno koliko ljudi u Srbiji umre zbog zagađenog vazduha i samo jedna zemlja u Evropi je gora",
+  "Beoeko: Vazduh u Beogradu, od 10. 00 do 10.59 sati je bio zagađen"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "EEA: stopa smrti zbog zagađenog vazduha u Srbiji 3,7 puta viša nego u EU"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
