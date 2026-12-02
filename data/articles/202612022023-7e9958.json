@@ -27,7 +27,7 @@
  ],
  "importance": 6,
  "published": "2026-12-02T19:23:34.769374+00:00",
- "updated": "2026-12-02T20:08:11.438588+00:00",
+ "updated": "2026-12-02T22:07:26.324729+00:00",
  "sources": [
   {
    "name": "N1",
@@ -64,6 +64,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444302-dnevnik-prestaje-da-izlazi",
    "title": "\"Dnevnik\" prestaje da izlazi",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/290145/posle-84-godine-izlazi-poslednji-broj-dnevnik-prestaje-da-se-stampa/vest",
+   "title": "Posle 84 godine izlazi poslednji broj: \"Dnevnik\" prestaje da se štampa",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -72,7 +78,8 @@
   "Novosadski dnevni list \"Dnevnik\" privremeno prestaje sa izlaženjem",
   "UNS: Novosadski dnevni list Dnevnik privremeno neće biti štampan",
   "UNS: Novosadski dnevni list \"Dnevnik\" privremeno prestaje sa štampanjem zbog blokade računa",
-  "\"Dnevnik\" prestaje da izlazi"
+  "\"Dnevnik\" prestaje da izlazi",
+  "Posle 84 godine izlazi poslednji broj: \"Dnevnik\" prestaje da se štampa"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,6 +92,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Dunavska_street_in_Novi_Sad.jpg",
   "alt": "Novosadski Dnevnik privremeno prestaje da izlazi u štampanom izdanju zbog finansijskih problema"
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }

@@ -29,7 +29,7 @@
  ],
  "importance": 3,
  "published": "2026-12-02T20:38:00.637335+00:00",
- "updated": "2026-12-02T20:38:00.637335+00:00",
+ "updated": "2026-12-02T22:07:26.324729+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -42,11 +42,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4444313-u-skladistu-u-kejptaunu-pronadjeno-122-tela-sumnja-se-na-prevaru-pogrebnih-preduzeca",
    "title": "U skladištu u Kejptaunu pronađeno 122 tela: Pogrebna preduzeća davala lažni pepeo porodicama umrlih",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/254768/kejptaun-policija-otkrila-112-tela-u-skladistu/vest",
+   "title": "Šokantno otkriće u Južnoj Africi: 112 tela godinama čuvano u skladištu, sumnja se na prevaru pogrebnih preduzeća",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Južna Afrika: 112 tela pronađeno u skladištu, sumnja se na prevaru pogrebnih preduzeća",
-  "U skladištu u Kejptaunu pronađeno 122 tela: Pogrebna preduzeća davala lažni pepeo porodicama umrlih"
+  "U skladištu u Kejptaunu pronađeno 122 tela: Pogrebna preduzeća davala lažni pepeo porodicama umrlih",
+  "Šokantno otkriće u Južnoj Africi: 112 tela godinama čuvano u skladištu, sumnja se na prevaru pogrebnih preduzeća"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "U skladištu u Kejptaunu pronađena tela, policija sumnja na prevaru pogrebnih preduzeća"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
