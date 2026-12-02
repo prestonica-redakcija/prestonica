@@ -24,17 +24,24 @@
  ],
  "importance": 4,
  "published": "2026-12-01T13:18:30.634633+00:00",
- "updated": "2026-12-01T13:18:30.634633+00:00",
+ "updated": "2026-12-02T07:12:06.742361+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/svet/302601/nemacka-vlada-ogranicava-prevremenu-penziju-bez-umanjenja-primanja/vest",
    "title": "Nemačka vlada ograničava prevremenu penziju bez umanjenja primanja",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/ko-ce-u-nemackoj-finansirati-penzije/",
+   "title": "Ko će u Nemačkoj finansirati penzije?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Nemačka vlada ograničava prevremenu penziju bez umanjenja primanja"
+  "Nemačka vlada ograničava prevremenu penziju bez umanjenja primanja",
+  "Ko će u Nemačkoj finansirati penzije?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -46,5 +53,7 @@
   "local": false,
   "alt": "a book opened on top of a table",
   "link": "https://unsplash.com/@vonshnauzer"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

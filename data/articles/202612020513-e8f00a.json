@@ -24,17 +24,24 @@
  ],
  "importance": 3,
  "published": "2026-12-02T04:13:15.255527+00:00",
- "updated": "2026-12-02T04:13:15.255527+00:00",
+ "updated": "2026-12-02T07:12:06.742361+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/biznis/biznis-vesti/254580/zvanicni-kurs-dinara-za-sredu-evo-koliko-vrede-evro-i-dolar/vest",
    "title": "NBS objavila zvanični kurs za sredu: Evo koliko će tačno iznositi evro i dolar",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/nbs-objavila-koliko-evro-iznosi-danas/",
+   "title": "NBS objavila koliko evro iznosi danas",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "NBS objavila zvanični kurs za sredu: Evo koliko će tačno iznositi evro i dolar"
+  "NBS objavila zvanični kurs za sredu: Evo koliko će tačno iznositi evro i dolar",
+  "NBS objavila koliko evro iznosi danas"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -46,5 +53,7 @@
   "local": false,
   "alt": "A scattered pile of various euro banknotes including twenty, one hundred, and two hundred denominations",
   "link": "https://unsplash.com/@ibrahimboran"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
