@@ -30,7 +30,7 @@
  ],
  "importance": 5,
  "published": "2026-12-02T09:41:00.041661+00:00",
- "updated": "2026-12-02T09:56:07.390838+00:00",
+ "updated": "2026-12-02T10:40:44.312405+00:00",
  "sources": [
   {
    "name": "B92",
@@ -49,12 +49,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4443816-dejan-popovic-tigar-ranjen-u-pucnjavi-u-centru-beograda-policija-odmah-uhapsila-napadaca-u-akciji-vihor",
    "title": "Dejan Popović Tigar ranjen u pucnjavi u centru Beograda: Policija odmah uhapsila napadača u akciji \"Vihor\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/289871/u-pucnjavi-u-beogradu-ranjen-biznismen-dejan-popovic-tigar/vest",
+   "title": "Pucnjava u centru Beograda; Mediji otkrili da je ranjen biznismen; Pokrenuta akcija \"Vihor\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10179109/dejan-popovic-tigar-upucan-dok-je-vecerao",
+   "title": "NAPADAČ U TIGRA ISPALIO 10 HITACA DOK JE VEČERAO, EVO ŠTA MU JE SPASILO ŽIVOT: Novi detalji pucnjave u Beogradu u kojoj je ranjen biznismen!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Pucnjava u centru Beograda; Mediji otkrili da je ranjen biznismen; Pokrenuta akcija \"Vihor\"",
   "TIGAR RANJEN U PUCNJAVI U MAKEDONSKOJ Otkriveni novi detalji obračuna u centru Beograda: Žrtva sa povredama prevezena u bolnicu",
-  "Dejan Popović Tigar ranjen u pucnjavi u centru Beograda: Policija odmah uhapsila napadača u akciji \"Vihor\""
+  "Dejan Popović Tigar ranjen u pucnjavi u centru Beograda: Policija odmah uhapsila napadača u akciji \"Vihor\"",
+  "Pucnjava u centru Beograda; Mediji otkrili da je ranjen biznismen; Pokrenuta akcija \"Vihor\"",
+  "NAPADAČ U TIGRA ISPALIO 10 HITACA DOK JE VEČERAO, EVO ŠTA MU JE SPASILO ŽIVOT: Novi detalji pucnjave u Beogradu u kojoj je ranjen biznismen!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,6 +81,6 @@
   "alt": "cars parked in front of store during night time",
   "link": "https://unsplash.com/@hiepdaiduong93"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

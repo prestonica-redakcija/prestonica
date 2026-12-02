@@ -30,7 +30,7 @@
  ],
  "importance": 6,
  "published": "2026-12-02T10:26:01.330076+00:00",
- "updated": "2026-12-02T10:26:01.330076+00:00",
+ "updated": "2026-12-02T10:40:44.312405+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -43,11 +43,32 @@
    "url": "https://www.telegraf.rs/4443846-cupic-nema-promene-politike-srbije-po-pitanju-neuvodjenja-sankcija-rusiji",
    "title": "Čupić: Nema promene politike Srbije po pitanju neuvođenja sankcija Rusiji",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/289955/aleksandar-cupic-srbija-nece-uvesti-sankcije-rusiji/vest",
+   "title": "Čupić nakon sastanka s Bocan Harčenkom: \"Srbija neće uvesti sankcije Rusiji\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10179171/aleksandar-cupic-srbija-nece-menjati-politiku-prema-neuvodjenju-sankcija-rusiji",
+   "title": "NEMA PROMENE KURSA PREMA MOSKVI: Čupić na sastanku sa ruskim ambasadorom govorio o stavu Srbije prema sankcijama Rusiji, dotakao se i gasnog aranžmana",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/parlament-sta-je-cupic-preneo-ambasadoru-rusije/",
+   "title": "Parlament: Šta je Čupić preneo ambasadoru Rusije?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Čupić: Nema promene politike Srbije po pitanju neuvođenja sankcija Rusiji",
-  "Čupić: Nema promene politike Srbije po pitanju neuvođenja sankcija Rusiji"
+  "Čupić: Nema promene politike Srbije po pitanju neuvođenja sankcija Rusiji",
+  "Čupić nakon sastanka s Bocan Harčenkom: \"Srbija neće uvesti sankcije Rusiji\"",
+  "NEMA PROMENE KURSA PREMA MOSKVI: Čupić na sastanku sa ruskim ambasadorom govorio o stavu Srbije prema sankcijama Rusiji, dotakao se i gasnog aranžmana",
+  "Parlament: Šta je Čupić preneo ambasadoru Rusije?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +80,7 @@
   "local": false,
   "alt": "people walking on sidewalk during daytime",
   "link": "https://unsplash.com/@onestopproductions"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

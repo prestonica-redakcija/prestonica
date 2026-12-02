@@ -26,7 +26,7 @@
  ],
  "importance": 4,
  "published": "2026-12-01T21:16:19.061670+00:00",
- "updated": "2026-12-02T09:56:07.390838+00:00",
+ "updated": "2026-12-02T10:40:44.312405+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -51,13 +51,27 @@
    "url": "https://www.b92.net/info/svet/289936/meteo-sluzba-ujedinjenog-kraljevstva-upozorava-da-obilne-padavine/vest",
    "title": "Meteorološka služba izdala upozorenje: \"Opasnost po život\"",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/289936/upozorenje-na-obilne-padavine-u-ujedinjenom-kraljevstvu/vest",
+   "title": "Meteorološka služba izdala upozorenje: \"Opasnost po život\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/teroristicki-napadi-bih-velika-britanija/",
+   "title": "„Ne mogu se isključiti teroristički napadi u Srbiji i BiH“: Britanci izdali upozorenje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Britanska ambasada u Hrvatskoj upozorava: \"Božićni sajmovi mogu biti mete terorističkih napada\"",
   "Stiglo upozorenje za Hrvatsku: Mogući teroristički napadi",
   "Velika Britanija upozorila državljane na moguću opasnost od terorističkih napada u Hrvatskoj",
-  "Meteorološka služba izdala upozorenje: \"Opasnost po život\""
+  "Meteorološka služba izdala upozorenje: \"Opasnost po život\"",
+  "Meteorološka služba izdala upozorenje: \"Opasnost po život\"",
+  "„Ne mogu se isključiti teroristički napadi u Srbiji i BiH“: Britanci izdali upozorenje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +84,6 @@
   "alt": "A crowd of people standing in front of a building",
   "link": "https://unsplash.com/@visionaryconcepts"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
