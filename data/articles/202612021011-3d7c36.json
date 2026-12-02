@@ -26,17 +26,38 @@
  ],
  "importance": 5,
  "published": "2026-12-02T09:11:22.998286+00:00",
- "updated": "2026-12-02T09:11:22.998286+00:00",
+ "updated": "2026-12-02T09:26:18.835039+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/ministarstvo-energetike-nalozilo-dodatne-preventivne-mere-tokom-zimske-sezone/",
    "title": "Ministarstvo energetike naložilo dodatne preventivne mere tokom zimske sezone",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/302818/ministarstvo-rudarstva-i-energetike-nalozilo-energetskim-kompanijama-dodatne-preventivne-aktivnosti-u-zimskoj-sezoni/vest",
+   "title": "Ministarstvo rudarstva i energetike naložilo energetskim kompanijama dodatne preventivne aktivnosti u zimskoj sezoni",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/ministarstvo-energetike-nalozilo-energetskim-kompanijama-dodatne-aktivnosti-u-zimskoj-sezoni",
+   "title": "Ministarstvo energetike naložilo energetskim kompanijama dodatne aktivnosti u zimskoj sezoni",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4443769-ministarstvo-rudarstva-i-energetike-nalozilo-pojacan-nadzor-energetskih-objekata-tokom-zime",
+   "title": "Ministarstvo rudarstva i energetike naložilo pojačan nadzor energetskih objekata tokom zime",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Ministarstvo energetike naložilo dodatne preventivne mere tokom zimske sezone"
+  "Ministarstvo energetike naložilo dodatne preventivne mere tokom zimske sezone",
+  "Ministarstvo rudarstva i energetike naložilo energetskim kompanijama dodatne preventivne aktivnosti u zimskoj sezoni",
+  "Ministarstvo energetike naložilo energetskim kompanijama dodatne aktivnosti u zimskoj sezoni",
+  "Ministarstvo rudarstva i energetike naložilo pojačan nadzor energetskih objekata tokom zime"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -48,5 +69,7 @@
   "local": false,
   "alt": "a factory with a lot of smoke coming out of it",
   "link": "https://unsplash.com/@nmzhlk"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
