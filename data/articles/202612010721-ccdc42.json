@@ -27,7 +27,7 @@
  ],
  "importance": 2,
  "published": "2026-12-01T06:21:23.362790+00:00",
- "updated": "2026-12-01T08:50:12.638330+00:00",
+ "updated": "2026-12-02T15:24:23.525125+00:00",
  "sources": [
   {
    "name": "B92",
@@ -70,6 +70,12 @@
    "url": "https://www.telegraf.rs/jetset/vesti-jetset/4443080-otkrivamo-ko-je-bio-sa-caletovim-sinom-u-automobilu-tokom-saobracajne-nezgode-na-novom-beogradu",
    "title": "Otkrivamo ko je bio sa Ćaletovim sinom u automobilu tokom saobraćajne nezgode na Novom Beogradu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/302938/u-saobracajnoj-nezgodi-na-putu-sabac-loznica-tri-osobe-lakse-povredene/vest",
+   "title": "U saobraćajnoj nezgodi na putu Šabac-Loznica tri osobe lakše povređene",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -79,7 +85,8 @@
   "U dve saobraćajne nezgode u Beogradu dvoje povređeno",
   "Hitna pomoć: U dve saobraćajne nezgode u Beogradu dvoje povređeno",
   "NOĆ U BEOGRADU: Dvoje povređenih u dva udesa, u Jurija Gagarina i na Brankovom mostu",
-  "Otkrivamo ko je bio sa Ćaletovim sinom u automobilu tokom saobraćajne nezgode na Novom Beogradu"
+  "Otkrivamo ko je bio sa Ćaletovim sinom u automobilu tokom saobraćajne nezgode na Novom Beogradu",
+  "U saobraćajnoj nezgodi na putu Šabac-Loznica tri osobe lakše povređene"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,8 +99,8 @@
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_(Blok_45,_44,_70,_71).jpg",
   "alt": "Dve osobe lakše povređene u saobraćajnim nesrećama u Beogradu tokom noći"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-01T08:50:12.638330+00:00",
  "verzija": 2
 }
