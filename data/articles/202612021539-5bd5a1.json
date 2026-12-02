@@ -26,7 +26,7 @@
  ],
  "importance": 5,
  "published": "2026-12-02T14:39:26.709866+00:00",
- "updated": "2026-12-02T14:54:41.541492+00:00",
+ "updated": "2026-12-02T21:37:39.442394+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -39,11 +39,25 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1676919/cene-struje-evropi-eksplodirale-dva-razloga-nagli-skok",
    "title": "CENE STRUJE U EVROPI EKSPLODIRALE: Dva su razloga za nagli skok",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/290047/evropske-cene-struje-naglo-porasle-zbog-pada-proizvodnje-iz-vetroelektrana/vest",
+   "title": "Cene struje u Evropi naglo skočile: U Nemačkoj premašile 550 evra po megavat-satu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/evropske-cene-struje-naglo-porasle-zbog-pada-proizvodnje-iz-vetroelektrana",
+   "title": "Evropske cene struje naglo porasle zbog pada proizvodnje iz vetroelektrana",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Evropske cene struje naglo porasle zbog pada proizvodnje iz vetroelektrana",
-  "CENE STRUJE U EVROPI EKSPLODIRALE: Dva su razloga za nagli skok"
+  "CENE STRUJE U EVROPI EKSPLODIRALE: Dva su razloga za nagli skok",
+  "Cene struje u Evropi naglo skočile: U Nemačkoj premašile 550 evra po megavat-satu",
+  "Evropske cene struje naglo porasle zbog pada proizvodnje iz vetroelektrana"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,6 +70,6 @@
   "alt": "Wind turbines in a snowy field under a cloudy sky",
   "link": "https://unsplash.com/@pmantha"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
