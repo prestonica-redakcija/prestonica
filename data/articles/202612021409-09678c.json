@@ -31,7 +31,7 @@
  ],
  "importance": 6,
  "published": "2026-12-02T13:09:54.120471+00:00",
- "updated": "2026-12-02T13:09:54.120471+00:00",
+ "updated": "2026-12-02T13:24:53.815471+00:00",
  "sources": [
   {
    "name": "N1",
@@ -44,11 +44,46 @@
    "url": "https://nova.rs/vesti/drustvo/smenjen-borivoje-uskokovic-slavica-kovacevic-nova-urednica-informativnog-programa-rts-a/",
    "title": "Smenjen v.d. glavnog urednika Informativnog programa RTS-a posle mesec dana: Poznato ko dolazi na njegovo mesto",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/rts-smena-borivoje-uskokovic/",
+   "title": "Smenjen Borivoje Uskoković, nova v.d. urednica Informativnog programa RTS-a Slavica Kovačević",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10179435/smenjen-borivoje-uskokovic",
+   "title": "SMENJEN BORIVOJE USKOKOVIĆ: Nova urednica Informativnog programa RTS-a Slavica Kovačević",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4444055-smenjen-borivoje-uskokovic-izabrana-nova-urednica-informativnog-programa-rts-a",
+   "title": "Smenjen Borivoje Uskoković: Izabrana nova urednica Informativnog programa RTS-a",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1175199/borivoje-uskokovic-smena",
+   "title": "Udarne promene na RTS! Smenjen Borivoje Uskoković",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/254703/rts-kolegijum-trazi-obrazlozenje-smene-uskokovica/vest",
+   "title": "Smena v.d. direktora RTS-a Borivoja Uskokovića: Kolegijum Informativnog programa objavio saopštenje",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "UNS: Smenjen v.d. glavnog urednika Informativnog programa RTS-a Borivoje Uskoković",
-  "Smenjen v.d. glavnog urednika Informativnog programa RTS-a posle mesec dana: Poznato ko dolazi na njegovo mesto"
+  "Smenjen v.d. glavnog urednika Informativnog programa RTS-a posle mesec dana: Poznato ko dolazi na njegovo mesto",
+  "Smenjen Borivoje Uskoković, nova v.d. urednica Informativnog programa RTS-a Slavica Kovačević",
+  "SMENJEN BORIVOJE USKOKOVIĆ: Nova urednica Informativnog programa RTS-a Slavica Kovačević",
+  "Smenjen Borivoje Uskoković: Izabrana nova urednica Informativnog programa RTS-a",
+  "Udarne promene na RTS! Smenjen Borivoje Uskoković",
+  "Smena v.d. direktora RTS-a Borivoja Uskokovića: Kolegijum Informativnog programa objavio saopštenje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +94,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Borivoje Uskoković smenjen sa čela Informativnog programa RTS-a posle mesec dana"
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
