@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T06:27:25.617422+00:00",
- "updated": "2026-12-02T06:27:25.617422+00:00",
+ "updated": "2026-12-02T06:42:18.948304+00:00",
  "sources": [
   {
    "name": "B92",
@@ -47,12 +47,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4443680-upucavanje-i-bomba-krvava-noc-u-beogradu-muskarac-na-cukarici-aktivirao-eksplozivnu-napravu",
    "title": "Upucavanje i bomba, krvava noć u Beogradu: Muškarac na Čukarici aktivirao eksplozivnu napravu",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/poginuo-muskarac-cukarica-eksploziv/",
+   "title": "Hitna pomoć: Na Čukarici poginuo muškarac nakon što je aktivirao eksplozivnu napravu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/na-cukarici-poginuo-muskarac-nakon-sto-je-aktivirao-eksplozivnu-napravu/",
+   "title": "Na Čukarici poginuo muškarac nakon što je aktivirao eksplozivnu napravu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Burna noć u Beogradu; Muškarac aktivirao eksplozivnu napravu na Čukarici; Na Starom gradu pucnjava",
   "UŽAS NA ČUKARICI: Muškarac aktivirao bombu i poginuo, u Makedonskoj drugi muškarac upucan",
-  "Upucavanje i bomba, krvava noć u Beogradu: Muškarac na Čukarici aktivirao eksplozivnu napravu"
+  "Upucavanje i bomba, krvava noć u Beogradu: Muškarac na Čukarici aktivirao eksplozivnu napravu",
+  "Hitna pomoć: Na Čukarici poginuo muškarac nakon što je aktivirao eksplozivnu napravu",
+  "Na Čukarici poginuo muškarac nakon što je aktivirao eksplozivnu napravu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +78,7 @@
   "local": false,
   "alt": "red vehicle in timelapse photography",
   "link": "https://unsplash.com/@camstejim"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
