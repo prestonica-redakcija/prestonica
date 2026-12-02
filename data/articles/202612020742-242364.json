@@ -32,7 +32,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T06:42:18.948304+00:00",
- "updated": "2026-12-02T09:11:22.998286+00:00",
+ "updated": "2026-12-02T17:38:43.597569+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,13 +57,20 @@
    "url": "https://nova.rs/vesti/svet/sad-na-korak-od-objavljivanja-novih-epstinovih-dosijea-zakon-usvojen-gotovo-jednoglasno/",
    "title": "SAD na korak od objavljivanja novih Epstinovih dosijea: Zakon usvojen gotovo jednoglasno",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4444233-senat-jednoglasno-usvojio-zakon-o-objavljivanju-dokumenata-iz-slucaja-epstajn-sad-je-tramp-na-potezu",
+   "title": "Senat jednoglasno usvojio zakon o objavljivanju dokumenata iz slučaja Epstajn: Sad je Tramp na potezu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Predstavnički dom SAD usvojio zakon o objavljivanju dodatnih dokumenata o Epstinu",
   "Tramp u velikim problemima: Predstavnički dom traži objavljivanje dodatnih dokumenata o Džefriju Epstajnu",
   "Predstavnički dom SAD usvojio zakon o objavljivanju dodatnih dokumenata o Epstinu",
-  "SAD na korak od objavljivanja novih Epstinovih dosijea: Zakon usvojen gotovo jednoglasno"
+  "SAD na korak od objavljivanja novih Epstinovih dosijea: Zakon usvojen gotovo jednoglasno",
+  "Senat jednoglasno usvojio zakon o objavljivanju dokumenata iz slučaja Epstajn: Sad je Tramp na potezu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +83,6 @@
   "alt": "white concrete building under cloudy sky during daytime",
   "link": "https://unsplash.com/@haroldrmendoza"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
