@@ -29,7 +29,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T12:25:06.514258+00:00",
- "updated": "2026-12-02T12:25:06.514258+00:00",
+ "updated": "2026-12-02T12:55:01.963646+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -42,11 +42,25 @@
    "url": "https://www.telegraf.rs/4443978-slobodan-bubnjevic-izabran-za-predsednika-odbora-za-kulturu-i-informisanje",
    "title": "Slobodan Bubnjević izabran za predsednika Odbora za kulturu i informisanje",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/za-predsednika-skupstinskog-odbora-za-kulturu-i-informisanje-izabran-slobodan-bubnjevic/",
+   "title": "Za predsednika skupštinskog Odbora za kulturu i informisanje izabran Slobodan Bubnjević",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/za-predsednika-skupstinskog-odbora-za-kulturu-i-informisanje-izabran-slobodan-bubnjevic-sa-sl-a-za-zamenika-visar-mehmeti-iz-albanske-koalicije/",
+   "title": "Za predsednika skupštinskog Odbora za kulturu i informisanje izabran Slobodan Bubnjević sa SL, a za zamenika Visar Mehmeti iz Albanske koalicije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Poslanik SL Slobodan Bubnjević izabran za predsednika Odbora za kulturu i informisanje",
-  "Slobodan Bubnjević izabran za predsednika Odbora za kulturu i informisanje"
+  "Slobodan Bubnjević izabran za predsednika Odbora za kulturu i informisanje",
+  "Za predsednika skupštinskog Odbora za kulturu i informisanje izabran Slobodan Bubnjević",
+  "Za predsednika skupštinskog Odbora za kulturu i informisanje izabran Slobodan Bubnjević sa SL, a za zamenika Visar Mehmeti iz Albanske koalicije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +72,7 @@
   "local": false,
   "alt": "Rows of wooden chairs with cane backs and leather desks in a legislative chamber",
   "link": "https://unsplash.com/@kel_foto"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

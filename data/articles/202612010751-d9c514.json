@@ -31,7 +31,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T06:51:19.314858+00:00",
- "updated": "2026-12-02T10:55:48.955930+00:00",
+ "updated": "2026-12-02T12:55:01.963646+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -194,6 +194,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4443864-rhmz-objavio-upozorenje-slede-jak-jutarnji-mraz-i-dva-ledena-jutra",
    "title": "RHMZ objavio upozorenje: Slede jak jutarnji mraz i dva ledena jutra",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10179047/vremenska-prognoza-nedeljka-todorovica-za-decembar-kad-ce-popustiti-mrazevi",
+   "title": "Srbiju čeka još hladniji početak decembra! Najnovija prognoza Nedeljka Todorovića za decembar i Novu godinu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -223,7 +229,8 @@
   "RHMZ: U 9.00 sati najhladnije u Sjenici sa minus 19 stepeni, na Zlatiboru minus 11",
   "Jutro prolazi, temperature jedva bolje: Objavljen novi presek, Sjenica i dalje najhladnija i to sa minus 19",
   "Meteorolog objavio najnoviju prognozu: Evo kada će prestati jutarnji mrazevi",
-  "RHMZ objavio upozorenje: Slede jak jutarnji mraz i dva ledena jutra"
+  "RHMZ objavio upozorenje: Slede jak jutarnji mraz i dva ledena jutra",
+  "Srbiju čeka još hladniji početak decembra! Najnovija prognoza Nedeljka Todorovića za decembar i Novu godinu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -235,7 +242,7 @@
   "local": true,
   "alt": "RHMZ upozorava na jak mraz i poledicu do petka, u Kragujevcu jutros minus 13"
  },
- "novo_od_pisanja": 14,
+ "novo_od_pisanja": 15,
  "boost": 1.6,
  "prepisano": "2026-12-02T06:42:18.948304+00:00",
  "verzija": 3
