@@ -35,7 +35,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T14:24:28.805687+00:00",
- "updated": "2026-12-02T14:54:41.541492+00:00",
+ "updated": "2026-12-02T15:09:29.273058+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -54,12 +54,26 @@
    "url": "https://www.telegraf.rs/4444129-katarina-scepanovic-vodi-odbor-za-obrazovanje-i-nauku",
    "title": "Katarina Šćepanović vodi Odbor za obrazovanje i nauku",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/katarina-scepanovic-odbor-obrazovanje-nauku-tehnoloski-razvoj-informaticko-drustvo/",
+   "title": "Katarina Šćepanović izabrana za predsednicu Odbora Skupštine Srbije za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/katarina-scepanovic-izabrana-za-predsednicu-odbora-skupstine-srbije-za-obrazovanje-nauku-tehnoloski-razvoj-i-informaticko-drustvo/",
+   "title": "Katarina Šćepanović izabrana za predsednicu Odbora Skupštine Srbije za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Odbor za obrazovanje, nauku, tehnološki razvoj i informatičko društvo izabrao Katarinu Šćepanović za predsednicu",
   "Katarina Šćepanović vodi Odbor za obrazovanje i nauku",
-  "Katarina Šćepanović vodi Odbor za obrazovanje i nauku"
+  "Katarina Šćepanović vodi Odbor za obrazovanje i nauku",
+  "Katarina Šćepanović izabrana za predsednicu Odbora Skupštine Srbije za obrazovanje, nauku, tehnološki razvoj i informatičko društvo",
+  "Katarina Šćepanović izabrana za predsednicu Odbora Skupštine Srbije za obrazovanje, nauku, tehnološki razvoj i informatičko društvo"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,6 +86,6 @@
   "alt": "Rows of wooden chairs with cane backs and leather desks in a legislative chamber",
   "link": "https://unsplash.com/@kel_foto"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
