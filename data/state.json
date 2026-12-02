@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4440572-danas-oblacno-mestimicno-sa-kisom-najvisa-dnevna-do-13c": "2026-11-27T04:26:57.233748+00:00",
-  "https://www.kurir.rs/vesti/beograd/10173734/bez-vode-danas-u-beogradu-surcin": "2026-11-27T04:26:57.233748+00:00",
   "https://www.euronews.rs/biznis/biznis-lideri/253743/koliko-kosta-najjeftiniji-rolls-royce-automobil/vest": "2026-11-27T04:42:43.266251+00:00",
   "https://www.kurir.rs/zabava/zena/10173945/posni-pasulj-iz-rerne": "2026-11-27T04:42:43.266251+00:00",
   "https://www.kurir.rs/vesti/srbija/10173710/improvizacija-stare-dragacevske-svadbe-u-guci": "2026-11-27T04:42:43.266251+00:00",
@@ -5604,7 +5602,11 @@
   "https://www.kurir.rs/vesti/srbija/10178300/provera-sistema-za-javno-uzbunjivanje": "2026-12-02T03:13:41.471166+00:00",
   "https://www.telegraf.rs/pop-i-kultura/film-tv/4443404-vilem-defo-predsedavace-zirijem-medjunarodnog-filmskog-festivala-u-berlinu": "2026-12-02T03:43:32.039844+00:00",
   "https://www.telegraf.rs/vesti/srbija/4443577-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-02T04:13:15.255527+00:00",
-  "https://www.euronews.rs/biznis/biznis-vesti/254580/zvanicni-kurs-dinara-za-sredu-evo-koliko-vrede-evro-i-dolar/vest": "2026-12-02T04:13:15.255527+00:00"
+  "https://www.euronews.rs/biznis/biznis-vesti/254580/zvanicni-kurs-dinara-za-sredu-evo-koliko-vrede-evro-i-dolar/vest": "2026-12-02T04:13:15.255527+00:00",
+  "https://www.danas.rs/sport/srbija-francuska-mundijalito-prenos-online-uzivo-livestream/": "2026-12-02T04:28:07.508792+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4443589-jutro-u-srbiji-veoma-hladno-uz-jak-mraz-tokom-dana-pretezno-suncano-najvisa-dnevna-do-1-c": "2026-12-02T04:28:07.508792+00:00",
+  "https://www.kurir.rs/vesti/srbija/10178071/ledena-suma-u-novom-sadu": "2026-12-02T04:28:07.508792+00:00",
+  "https://www.kurir.rs/vesti/srbija/10178091/zooloski-vrt-palic-dobio-nove-stanovnike": "2026-12-02T04:28:07.508792+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -5612,12 +5614,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-01T13:23+00:00",
-   "novih": 9,
-   "ukupno": 6557,
-   "sekundi": 310.2
-  },
   {
    "vreme": "2026-12-01T13:39+00:00",
    "novih": 7,
@@ -5971,6 +5967,12 @@
    "novih": 1,
    "ukupno": 6772,
    "sekundi": 117.0
+  },
+  {
+   "vreme": "2026-12-02T04:30+00:00",
+   "novih": 0,
+   "ukupno": 6772,
+   "sekundi": 130.8
   }
  ],
  "licnosti_foto": {
@@ -6317,6 +6319,33 @@
    "skip": false,
    "viewers": null,
    "slug": "aleksic-porodice-veselinovic-i-radoicic-prebacile-12-7-ebgfz1eecoq"
+  },
+  {
+   "id": "_SAds1Awoqs",
+   "title": "Klingbeils letzter Kampf",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-02T04:05:00+00:00",
+   "thumb": "https://i.ytimg.com/vi/_SAds1Awoqs/hqdefault.jpg",
+   "live": "none",
+   "desc": "Wer führt die SPD aus den historischen Tiefs bei Umfragen und den meisten Wahlergebnissen? Während Hubertus Heil bereits seinen Hut in den Ring geworfen hat, zögert Parteichef Lars Klingbeil noch und öffnet damit Raum für Spekulationen um Manuela Schwesig. Die lässt deutlich ihre Ambitionen erkennen. Gordon Repinski im Gespräch mit Maximilian Stascheit über den schwelenden Kampf um den Vorsitz, den die Partei möglichst schnell auflösen sollte.\n\nBeim Streit um die Rente haben sich Union und SPD auf einen Kompromiss geeinigt: Die abschlagsfreie Frührente wird schrittweise gekürzt. Rasmus Buchsteiner ordnet ein, was die Neuregelung für alle unter 40-Jährigen bedeutet und warum der Deal wieder Z",
+   "spektar": "centar",
+   "viewers": null,
+   "naslov": "Ko vodi SPD iz istorijskog pada: Klingbajl okleva, Hajl i Švezig ulaze u utrku",
+   "opis": "U emisiji POLITICO Europe razmatra se borba za predsedništvo nemačke SPD nakon istorijski loših rezultata na izborima i u anketama. Hubertus Hajl je već istupio sa kandidaturom, dok predsednik stranke Lars Klingbajl još okleva, a Manuela Švezig jasno pokazuje ambicije. Govori se i o kompromisu Unije i SPD oko penzija.",
+   "tekst": [
+    "U razgovoru Gordona Repinskog i Maksimilijana Štašajta analizira se borba za čelno mesto u SPD. U emisiji se navodi da stranka beleži istorijski niske rezultate u anketama i na većini izbora.",
+    "Hubertus Hajl je, prema opisu snimka, već ušao u utrku, dok Lars Klingbajl još okleva. Njegovo oklevanje otvara prostor za spekulacije o Manueli Švezig, koja jasno pokazuje ambicije. Autori ocenjuju da bi stranka spor trebalo da reši što pre.",
+    "U drugom delu se govori o kompromisu Unije i SPD u sporu oko penzija. Prema opisu, penzionisanje bez umanjenja pre zakonske starosne granice biće postepeno skraćivano, a Rasmus Buksthajner objašnjava šta nova odredba znači za sve mlađe od 40 godina."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "SPD",
+    "Lars Klingbajl",
+    "Hubertus Hajl",
+    "Manuela Švezig",
+    "penzioni sistem u Nemačkoj"
+   ],
+   "slug": "ko-vodi-spd-iz-istorijskog-pada-klingbajl-okleva-hajl-i--sads1awoqs"
   },
   {
    "id": "G-MTcOC9zOQ",
@@ -7903,31 +7932,6 @@
    "slug": "ravnoteza-izmedju-inovacija-i-dostupnosti-da-li-je-evropa-voux2lbpkti"
   },
   {
-   "id": "gf11EsubD_I",
-   "title": "Editorial Interview: Frank Vandenbroucke, Minister of Social Affairs and Public Health | POLITICO",
-   "kanal": "POLITICO Europe",
-   "published": "2026-12-01T13:41:28+00:00",
-   "thumb": "https://i.ytimg.com/vi/gf11EsubD_I/hqdefault.jpg",
-   "live": "none",
-   "desc": "Visit our website: https://www.politico.eu/\n\n-------- Social Media --------\nFollow us on Twitter: https://twitter.com/POLITICOEurope | https://twitter.com/LivePOLITICO\nFollow us on Facebook: https://www.facebook.com/POLITICOeu\nFollow us on LinkedIn: https://linkedin.com/company/politico-europe/",
-   "spektar": "centar",
-   "viewers": null,
-   "naslov": "Intervju sa Frankom Vandenbrukeom, ministrom socijalnih poslova i javnog zdravlja",
-   "opis": "POLITICO Europe objavio je uredničku intervju sa Frankom Vandenbrukeom, ministrom socijalnih poslova i javnog zdravlja. Opis ne navodi teme razgovora.",
-   "tekst": [
-    "U uredničkom intervjuu POLITICO Europe govori Frank Vandenbroucke, ministar socijalnih poslova i javnog zdravlja.",
-    "Opis snimka ne navodi o čemu je razgovor vođen."
-   ],
-   "rubrika": "politika",
-   "oznake": [
-    "Frank Vandenbroucke",
-    "javno zdravlje",
-    "POLITICO Europe",
-    "intervju"
-   ],
-   "slug": "intervju-sa-frankom-vandenbrukeom-ministrom-socijalnih-gf11esubd-i"
-  },
-  {
    "id": "NH-L9m1_nlQ",
    "title": "Brnabić: Srbija će pobediti",
    "kanal": "Srpska napredna stranka",
@@ -9422,7 +9426,7 @@
    "slug": "priveden-vlasnik-informera-dragan-j-vucicevic-zvanicne-xnncvsitbn8"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -43648,7 +43652,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-02T04:14:09.937940+00:00",
+  "provereno": "2026-12-02T04:29:08.785930+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
@@ -76393,6 +76397,29 @@
    ],
    "slug": "vukasin-vucicevic-o-vrednostima-kojima-ih-je-ucio-otac-jowxctmue2e",
    "spektar": "vlast"
+  },
+  "_SAds1Awoqs": {
+   "id": "_SAds1Awoqs",
+   "title": "Klingbeils letzter Kampf",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-02T04:05:00+00:00",
+   "naslov": "Ko vodi SPD iz istorijskog pada: Klingbajl okleva, Hajl i Švezig ulaze u utrku",
+   "opis": "U emisiji POLITICO Europe razmatra se borba za predsedništvo nemačke SPD nakon istorijski loših rezultata na izborima i u anketama. Hubertus Hajl je već istupio sa kandidaturom, dok predsednik stranke Lars Klingbajl još okleva, a Manuela Švezig jasno pokazuje ambicije. Govori se i o kompromisu Unije i SPD oko penzija.",
+   "tekst": [
+    "U razgovoru Gordona Repinskog i Maksimilijana Štašajta analizira se borba za čelno mesto u SPD. U emisiji se navodi da stranka beleži istorijski niske rezultate u anketama i na većini izbora.",
+    "Hubertus Hajl je, prema opisu snimka, već ušao u utrku, dok Lars Klingbajl još okleva. Njegovo oklevanje otvara prostor za spekulacije o Manueli Švezig, koja jasno pokazuje ambicije. Autori ocenjuju da bi stranka spor trebalo da reši što pre.",
+    "U drugom delu se govori o kompromisu Unije i SPD u sporu oko penzija. Prema opisu, penzionisanje bez umanjenja pre zakonske starosne granice biće postepeno skraćivano, a Rasmus Buksthajner objašnjava šta nova odredba znači za sve mlađe od 40 godina."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "SPD",
+    "Lars Klingbajl",
+    "Hubertus Hajl",
+    "Manuela Švezig",
+    "penzioni sistem u Nemačkoj"
+   ],
+   "slug": "ko-vodi-spd-iz-istorijskog-pada-klingbajl-okleva-hajl-i--sads1awoqs",
+   "spektar": "centar"
   }
  }
 }
