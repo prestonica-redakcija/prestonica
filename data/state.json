@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/biznis/novac/253877/kurs-evra-danas-kursna-lista-nbs-za-27-novembar/vest": "2026-11-27T04:10:53.885456+00:00",
-  "https://aero.telegraf.rs/generalna-avijacija/4440741-atr-72-ce-moci-da-slece-na-vodu-francuska-kompanija-razvija-protivpozarnu-verziju-popularnog-aviona": "2026-11-27T04:10:53.885456+00:00",
   "https://www.telegraf.rs/vesti/srbija/4440572-danas-oblacno-mestimicno-sa-kisom-najvisa-dnevna-do-13c": "2026-11-27T04:26:57.233748+00:00",
   "https://www.kurir.rs/vesti/beograd/10173734/bez-vode-danas-u-beogradu-surcin": "2026-11-27T04:26:57.233748+00:00",
   "https://www.euronews.rs/biznis/biznis-lideri/253743/koliko-kosta-najjeftiniji-rolls-royce-automobil/vest": "2026-11-27T04:42:43.266251+00:00",
@@ -5604,7 +5602,9 @@
   "https://www.telegraf.rs/vesti/srbija/4443572-ministarstvo-odbrane-nova-generacija-vojnika-zapocela-sluzenje-vojnog-roka": "2026-12-02T02:43:52.049891+00:00",
   "https://www.telegraf.rs/vesti/svet/4443653-netanjahu-vlada-uz-podrsku-arapa-ugrozila-bi-opstanak-jevrejske-drzave": "2026-12-02T03:13:41.471166+00:00",
   "https://www.kurir.rs/vesti/srbija/10178300/provera-sistema-za-javno-uzbunjivanje": "2026-12-02T03:13:41.471166+00:00",
-  "https://www.telegraf.rs/pop-i-kultura/film-tv/4443404-vilem-defo-predsedavace-zirijem-medjunarodnog-filmskog-festivala-u-berlinu": "2026-12-02T03:43:32.039844+00:00"
+  "https://www.telegraf.rs/pop-i-kultura/film-tv/4443404-vilem-defo-predsedavace-zirijem-medjunarodnog-filmskog-festivala-u-berlinu": "2026-12-02T03:43:32.039844+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4443577-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-02T04:13:15.255527+00:00",
+  "https://www.euronews.rs/biznis/biznis-vesti/254580/zvanicni-kurs-dinara-za-sredu-evo-koliko-vrede-evro-i-dolar/vest": "2026-12-02T04:13:15.255527+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -5612,12 +5612,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-01T13:07+00:00",
-   "novih": 5,
-   "ukupno": 6548,
-   "sekundi": 251.6
-  },
   {
    "vreme": "2026-12-01T13:23+00:00",
    "novih": 9,
@@ -5971,6 +5965,12 @@
    "novih": 0,
    "ukupno": 6771,
    "sekundi": 140.5
+  },
+  {
+   "vreme": "2026-12-02T04:15+00:00",
+   "novih": 1,
+   "ukupno": 6772,
+   "sekundi": 117.0
   }
  ],
  "licnosti_foto": {
@@ -43648,7 +43648,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-02T03:59:11.177970+00:00",
+  "provereno": "2026-12-02T04:14:09.937940+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
