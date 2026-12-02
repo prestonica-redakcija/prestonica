@@ -27,17 +27,24 @@
  "places": [],
  "importance": 3,
  "published": "2026-12-02T08:26:42.951172+00:00",
- "updated": "2026-12-02T08:26:42.951172+00:00",
+ "updated": "2026-12-02T08:56:36.137413+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/stars/10178975/aleksandar-kos-danas-na-saslusanju-u-policiji-zbog-incidenta-u-stanu",
    "title": "ALEKSANDAR KOS DANAS NA SASLUŠANJU U POLICIJI: Prijatelj Čedomira Jovanovića pozvan da da izjavu zbog incidenta u stanu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/jetset/vesti-jetset/4443756-aca-kos-na-saslusanju-u-policiji-cedin-prijatelj-daje-izjavu-zbog-pretnji-u-stanu-u-kojem-zivi-sa-jovanovicem",
+   "title": "Aca Kos na saslušanju u policiji: Čedin prijatelj daje izjavu zbog pretnji u stanu u kojem živi sa Jovanovićem",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "ALEKSANDAR KOS DANAS NA SASLUŠANJU U POLICIJI: Prijatelj Čedomira Jovanovića pozvan da da izjavu zbog incidenta u stanu"
+  "ALEKSANDAR KOS DANAS NA SASLUŠANJU U POLICIJI: Prijatelj Čedomira Jovanovića pozvan da da izjavu zbog incidenta u stanu",
+  "Aca Kos na saslušanju u policiji: Čedin prijatelj daje izjavu zbog pretnji u stanu u kojem živi sa Jovanovićem"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -48,5 +55,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Aleksandar Kos poziv u policiju zbog incidenta u stanu koji deli sa Čedomirom Jovanovićem"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

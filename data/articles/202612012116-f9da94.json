@@ -29,17 +29,24 @@
  ],
  "importance": 6,
  "published": "2026-12-01T20:16:21.057931+00:00",
- "updated": "2026-12-01T20:16:21.057931+00:00",
+ "updated": "2026-12-02T08:56:36.137413+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/svet/302743/nafta-brent-dostigla-94-dolara-po-barelu-usled-nastavka-napada-na-bliskom-istoku/vest",
    "title": "Nafta Brent dostigla 94 dolara po barelu usled nastavka napada na Bliskom istoku",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4443762-cena-nafte-nastavlja-da-raste-brent-premasila-96-dolara",
+   "title": "Cena nafte nastavlja da raste: Brent premašila 96 dolara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Nafta Brent dostigla 94 dolara po barelu usled nastavka napada na Bliskom istoku"
+  "Nafta Brent dostigla 94 dolara po barelu usled nastavka napada na Bliskom istoku",
+  "Cena nafte nastavlja da raste: Brent premašila 96 dolara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -51,5 +58,7 @@
   "local": false,
   "alt": "Two boats moored in a harbor viewed through a weathered wooden frame",
   "link": "https://unsplash.com/@mehrpouya"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
