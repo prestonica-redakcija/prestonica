@@ -25,17 +25,24 @@
  ],
  "importance": 3,
  "published": "2026-12-01T18:46:56.282653+00:00",
- "updated": "2026-12-01T18:46:56.282653+00:00",
+ "updated": "2026-12-02T00:00:05.794084+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/zbog-kvara-bunarske-pumpe-centa-do-srede-bez-vode/",
    "title": "Zbog kvara bunarske pumpe, Čenta do srede bez vode",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4443645-centa-do-srede-u-podne-bez-vode",
+   "title": "Čenta do srede u podne bez vode",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Zbog kvara bunarske pumpe, Čenta do srede bez vode"
+  "Zbog kvara bunarske pumpe, Čenta do srede bez vode",
+  "Čenta do srede u podne bez vode"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -47,5 +54,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:FAP_1317_JKP_Vodovod_i_kanalizacija_Zrenjanin.jpg",
   "alt": "Čenta bez vode zbog kvara bunarske pumpe, radovi se nastavljaju u sredu ujutru"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
