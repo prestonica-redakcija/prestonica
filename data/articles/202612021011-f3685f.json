@@ -32,7 +32,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T09:11:22.998286+00:00",
- "updated": "2026-12-02T09:56:07.390838+00:00",
+ "updated": "2026-12-02T10:10:59.833536+00:00",
  "sources": [
   {
    "name": "N1",
@@ -69,6 +69,18 @@
    "url": "https://insajder.net/drustvo/mup-uhapsen-advokat-iz-kursumlije-sumnja-se-da-je-falsifikovanjem-isprava-ostetio-vlasnika-parcela-za-vise-od-35-miliona-dinara",
    "title": "MUP: Uhapšen advokat iz Kuršumlije, sumnjiči se za falsifikovanje isprave i zloupotrebu službenog položaja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/302823/advokat-uhapsen-zbog-falsifikovanja-i-zloupotrebe-polozaja/vest",
+   "title": "Advokat uhapšen zbog falsifikovanja i zloupotrebe položaja",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/mup-uhapsen-advokat-iz-kursumlije-zbog-sumnje-na-zloupotrebe-i-falfikovanje/",
+   "title": "MUP: Uhapšen advokat iz Kuršumlije zbog sumnje na zloupotrebe i falfikovanje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -77,7 +89,9 @@
   "Uhapšen advokat iz Kuršumlije zbog sumnje da je falsifikovanim ugovorima prepisao sedam parcela: Šteta veća od 35 miliona dinara",
   "Uhapšen advokat iz Kuršumlije: Falsifikovao dokumena o parcelama, dvojici pribavio 35 miliona!",
   "ADVOKAT UHAPŠEN ZBOG ZLOUPOTREBA: Muljao sa katastarskim parcelama, šteta skoro 35, 5 miliona dinara! (VIDEO)",
-  "MUP: Uhapšen advokat iz Kuršumlije, sumnjiči se za falsifikovanje isprave i zloupotrebu službenog položaja"
+  "MUP: Uhapšen advokat iz Kuršumlije, sumnjiči se za falsifikovanje isprave i zloupotrebu službenog položaja",
+  "Advokat uhapšen zbog falsifikovanja i zloupotrebe položaja",
+  "MUP: Uhapšen advokat iz Kuršumlije zbog sumnje na zloupotrebe i falfikovanje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +103,6 @@
   "local": true,
   "alt": "Uhapšen advokat iz Kuršumlije zbog sumnje da je falsifikovanjem prepisao sedam parcela"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
