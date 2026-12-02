@@ -27,7 +27,7 @@
  ],
  "importance": 6,
  "published": "2026-12-02T19:23:34.769374+00:00",
- "updated": "2026-12-02T19:53:15.093505+00:00",
+ "updated": "2026-12-02T20:08:11.438588+00:00",
  "sources": [
   {
    "name": "N1",
@@ -58,6 +58,12 @@
    "url": "https://insajder.net/prenosimo/uns-novosadski-dnevni-list-dnevnik-privremeno-prestaje-sa-stampanjem-zbog-blokade-racuna",
    "title": "UNS: Novosadski dnevni list \"Dnevnik\" privremeno prestaje sa štampanjem zbog blokade računa",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4444302-dnevnik-prestaje-da-izlazi",
+   "title": "\"Dnevnik\" prestaje da izlazi",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -65,7 +71,8 @@
   "Novosadski „Dnevnik“ pred gašenjem: Zbog dugova i blokade računa privremeno obustavlja izlaženje",
   "Novosadski dnevni list \"Dnevnik\" privremeno prestaje sa izlaženjem",
   "UNS: Novosadski dnevni list Dnevnik privremeno neće biti štampan",
-  "UNS: Novosadski dnevni list \"Dnevnik\" privremeno prestaje sa štampanjem zbog blokade računa"
+  "UNS: Novosadski dnevni list \"Dnevnik\" privremeno prestaje sa štampanjem zbog blokade računa",
+  "\"Dnevnik\" prestaje da izlazi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Dunavska_street_in_Novi_Sad.jpg",
   "alt": "Novosadski Dnevnik privremeno prestaje da izlazi u štampanom izdanju zbog finansijskih problema"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
