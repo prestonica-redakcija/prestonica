@@ -37,7 +37,7 @@
  ],
  "importance": 5,
  "published": "2026-12-02T19:38:20.518481+00:00",
- "updated": "2026-12-02T19:38:20.518481+00:00",
+ "updated": "2026-12-02T19:53:15.093505+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -50,11 +50,25 @@
    "url": "https://www.telegraf.rs/vesti/svet/4444239-tramp-menja-planove-za-samit-g20-zeli-da-ugosti-putina-i-sija-na-svom-luksuznom-imanju",
    "title": "Tramp menja planove za samit G20: Želi da ugosti Putina i Sija na svom luksuznom imanju",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/254764/tajms-tramp-planira-samit-g20-u-mar-a-lagu/vest",
+   "title": "\"Noćna mora\" za šefove bezbednosnih službi: Tramp planira večeru sa Putinom i Sijem u Mar-a-Lagu tokom samita G20",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10179878/tramp-planira-veceru-na-floridi-sa-predsednicima-rusije-i-kine-tokom-samita-g20",
+   "title": "PUTIN IPAK IDE U AMERIKU? Tramp planira večeru na Floridi sa predsednicima Rusije i Kine tokom samita G20",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Tajms: Tramp planira večeru sa Putinom i Sijem u Mar-a-Lagu tokom samita G20",
-  "Tramp menja planove za samit G20: Želi da ugosti Putina i Sija na svom luksuznom imanju"
+  "Tramp menja planove za samit G20: Želi da ugosti Putina i Sija na svom luksuznom imanju",
+  "\"Noćna mora\" za šefove bezbednosnih službi: Tramp planira večeru sa Putinom i Sijem u Mar-a-Lagu tokom samita G20",
+  "PUTIN IPAK IDE U AMERIKU? Tramp planira večeru na Floridi sa predsednicima Rusije i Kine tokom samita G20"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +80,7 @@
   "local": false,
   "alt": "a stage that has some chairs on it",
   "link": "https://unsplash.com/@theoneandonlydantaylor"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
