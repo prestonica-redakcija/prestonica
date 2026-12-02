@@ -31,7 +31,7 @@
  ],
  "importance": 6,
  "published": "2026-12-02T06:57:06.467161+00:00",
- "updated": "2026-12-02T06:57:06.467161+00:00",
+ "updated": "2026-12-02T07:26:54.367116+00:00",
  "sources": [
   {
    "name": "N1",
@@ -44,11 +44,18 @@
    "url": "https://nova.rs/vesti/politika/evropski-institut-porucio-eu-ne-sme-da-pritiska-studentski-pokret-da-ide-dalje-od-programa/",
    "title": "Evropski institut poručio: EU ne sme da pritiska studentski pokret da ide dalje od programa",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/evropski-institut-studentski-pokret-evropa-kosovo-rusija/",
+   "title": "Briselski institut upozorava: Evropa ne sme da pritiska studentsku listu zbog Kosova i Rusije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Evropski institut: EU ne sme da pritiska Studentski pokret oko priznavanja Kosova ili sankcija Rusiji",
-  "Evropski institut poručio: EU ne sme da pritiska studentski pokret da ide dalje od programa"
+  "Evropski institut poručio: EU ne sme da pritiska studentski pokret da ide dalje od programa",
+  "Briselski institut upozorava: Evropa ne sme da pritiska studentsku listu zbog Kosova i Rusije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Evropski savet za međunarodna pitanja: EU da ne pritiska studente oko Kosova"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

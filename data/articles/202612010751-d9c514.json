@@ -31,7 +31,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T06:51:19.314858+00:00",
- "updated": "2026-12-02T06:57:06.467161+00:00",
+ "updated": "2026-12-02T07:26:54.367116+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -128,6 +128,18 @@
    "url": "https://insajder.net/prenosimo/temperature-ispod-nule-u-celoj-srbiji-najhladnije-u-sjenici-minus-22-stepena",
    "title": "Temperature ispod nule u celoj Srbiji, najhladnije u Sjenici - minus 22 stepena",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/u-sjenici-jutros-najhladnije-u-evropi-22-stepena/",
+   "title": "U Sjenici jutros najhladnije u Evropi: Izmerena -22 stepena",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/u-sjenici-minus-22-rhmz-objavio-danasnje-temperature-u-gradovima-srbije/",
+   "title": "U Sjenici minus 22: RHMZ objavio današnje temperature u gradovima Srbije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -146,7 +158,9 @@
   "U \"srpskom Sibiru\" trenutno MINUS 22: Predstavljamo spisak najhladnijih mesta jutros u Srbiji",
   "Srbija večeras pod ozbiljnim minusom, u jednom gradu čak -17: Meteorolozi najavljuju još hladnija jutra, ali stiže promena",
   "RHMZ: U Srbiji i danas veoma hladno, temperature od -14 do +1 stepen",
-  "Temperature ispod nule u celoj Srbiji, najhladnije u Sjenici - minus 22 stepena"
+  "Temperature ispod nule u celoj Srbiji, najhladnije u Sjenici - minus 22 stepena",
+  "U Sjenici jutros najhladnije u Evropi: Izmerena -22 stepena",
+  "U Sjenici minus 22: RHMZ objavio današnje temperature u gradovima Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -158,7 +172,7 @@
   "local": true,
   "alt": "RHMZ upozorava na jak mraz i poledicu do petka, u Kragujevcu jutros minus 13"
  },
- "novo_od_pisanja": 3,
+ "novo_od_pisanja": 5,
  "boost": 1.6,
  "prepisano": "2026-12-02T06:42:18.948304+00:00",
  "verzija": 3
