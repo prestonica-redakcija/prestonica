@@ -27,17 +27,31 @@
  ],
  "importance": 6,
  "published": "2026-12-02T13:24:53.815471+00:00",
- "updated": "2026-12-02T13:24:53.815471+00:00",
+ "updated": "2026-12-02T13:39:41.390435+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://biznis.telegraf.rs/info-biz/4444060-dejan-soskic-izabran-na-visoku-funkciju-vezanu-za-finansije-srbije",
    "title": "Dejan Šoškić izabran na visoku funkciju vezanu za finansije Srbije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10179450/dejan-soskic-izabran-za-predsednika-odbora-za-finansije",
+   "title": "DEJAN ŠOŠKIĆ IZABRAN ZA PREDSEDNIKA ODBORA ZA FINANSIJE: Na prvoj sednici odbora izabran i zamenik Dejan Jakšić",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/dejan-soskic-izabran-za-predsednika-odbora-za-finansije-republicki-budzet-i-kontrolu-trosenja-javnih-sredstava/",
+   "title": "Dejan Šoškić izabran za predsednika Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Dejan Šoškić izabran na visoku funkciju vezanu za finansije Srbije"
+  "Dejan Šoškić izabran na visoku funkciju vezanu za finansije Srbije",
+  "DEJAN ŠOŠKIĆ IZABRAN ZA PREDSEDNIKA ODBORA ZA FINANSIJE: Na prvoj sednici odbora izabran i zamenik Dejan Jakšić",
+  "Dejan Šoškić izabran za predsednika Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -49,5 +63,7 @@
   "local": false,
   "alt": "Rows of wooden chairs with cane backs and leather desks in a legislative chamber",
   "link": "https://unsplash.com/@kel_foto"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
