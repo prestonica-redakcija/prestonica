@@ -32,17 +32,31 @@
  ],
  "importance": 3,
  "published": "2026-12-02T08:26:42.951172+00:00",
- "updated": "2026-12-02T08:26:42.951172+00:00",
+ "updated": "2026-12-02T12:10:09.013204+00:00",
  "sources": [
   {
    "name": "Insajder",
    "url": "https://insajder.net/politika/radni-dan-u-parlamentu-zaseda-17-odbora-medu-kojima-i-odbori-za-kontrolu-sluzbi-bezbednosti-i-unutrasnjih-poslova",
    "title": "Radni dan u parlamentu: Zaseda 17 odbora, među kojima i odbori za kontrolu službi bezbednosti i unutrašnjih poslova",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/poslanik-sl-mitar-krstic-izabran-za-predsednika-odbora-za-kontrolu-sluzbi-bezbednosti/",
+   "title": "Poslanik SL Mitar Krstić izabran za predsednika Odbora za kontrolu službi bezbednosti",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/predsednica-odbora-za-zdravlje-katarina-stankovic/",
+   "title": "Katarina Stanković izabrana za predsednicu Odbora za zdravlje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Radni dan u parlamentu: Zaseda 17 odbora, među kojima i odbori za kontrolu službi bezbednosti i unutrašnjih poslova"
+  "Radni dan u parlamentu: Zaseda 17 odbora, među kojima i odbori za kontrolu službi bezbednosti i unutrašnjih poslova",
+  "Poslanik SL Mitar Krstić izabran za predsednika Odbora za kontrolu službi bezbednosti",
+  "Katarina Stanković izabrana za predsednicu Odbora za zdravlje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -53,5 +67,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "U Skupštini Srbije danas sednice 17 odbora i četiri diplomatska sastanka predsednika Čupića"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
