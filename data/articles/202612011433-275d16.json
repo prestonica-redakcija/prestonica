@@ -36,7 +36,7 @@
  ],
  "importance": 5,
  "published": "2026-12-01T13:33:24.845571+00:00",
- "updated": "2026-12-01T13:48:19.895920+00:00",
+ "updated": "2026-12-02T20:52:55.668512+00:00",
  "sources": [
   {
    "name": "B92",
@@ -49,11 +49,18 @@
    "url": "https://www.tanjug.rs/svet/politika/302606/sef-estonske-diplomatije-pozvao-sad-i-nato-da-pojacaju-pritisak-na-rusiju-i-putina/vest",
    "title": "Šef estonske diplomatije pozvao SAD i NATO da pojačaju pritisak na Rusiju i Putina",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/estonski-sef-diplomatije-rusija/",
+   "title": "Estonski šef diplomatije: Rusija iskorišćava strah od eskalacije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "\"Suočićemo se s ratom u Evropi...\"",
-  "Šef estonske diplomatije pozvao SAD i NATO da pojačaju pritisak na Rusiju i Putina"
+  "Šef estonske diplomatije pozvao SAD i NATO da pojačaju pritisak na Rusiju i Putina",
+  "Estonski šef diplomatije: Rusija iskorišćava strah od eskalacije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,6 +72,6 @@
   "local": true,
   "alt": "Estonski šef diplomatije traži jači pritisak na Putina nakon zatvaranja granice"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
