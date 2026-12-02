@@ -24,7 +24,7 @@
  ],
  "importance": 3,
  "published": "2026-12-02T04:13:15.255527+00:00",
- "updated": "2026-12-02T07:12:06.742361+00:00",
+ "updated": "2026-12-02T08:11:37.554128+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -37,11 +37,32 @@
    "url": "https://nova.rs/vesti/biznis/nbs-objavila-koliko-evro-iznosi-danas/",
    "title": "NBS objavila koliko evro iznosi danas",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/302803/srednji-kurs-dinara-za-evro-danas-1176500-dinara-za-dolar-1083134/vest",
+   "title": "Srednji kurs dinara za evro danas 117,6500 dinara, za dolar 108,3134",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4443738-ovo-je-danasnji-srednji-kurs-dinara-2-decembar",
+   "title": "Ovo je današnji srednji kurs dinara: 2. decembar",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1676707/srednji-kurs-dinar-evo-bns-najnovije-vesti",
+   "title": "SREDNjI KURS DINARA: Ovo su današnje vrednosti prema evru i dolaru",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "NBS objavila zvanični kurs za sredu: Evo koliko će tačno iznositi evro i dolar",
-  "NBS objavila koliko evro iznosi danas"
+  "NBS objavila koliko evro iznosi danas",
+  "Srednji kurs dinara za evro danas 117,6500 dinara, za dolar 108,3134",
+  "Ovo je današnji srednji kurs dinara: 2. decembar",
+  "SREDNjI KURS DINARA: Ovo su današnje vrednosti prema evru i dolaru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -54,6 +75,6 @@
   "alt": "A scattered pile of various euro banknotes including twenty, one hundred, and two hundred denominations",
   "link": "https://unsplash.com/@ibrahimboran"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
