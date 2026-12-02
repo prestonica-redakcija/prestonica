@@ -26,7 +26,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T07:26:54.367116+00:00",
- "updated": "2026-12-02T07:26:54.367116+00:00",
+ "updated": "2026-12-02T09:11:22.998286+00:00",
  "sources": [
   {
    "name": "B92",
@@ -45,12 +45,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4443705-ucnjava-u-centru-beograda-muskarac-ranjen-u-ruku-ispred-bara-akcija-vihor",
    "title": "Pucnjava ispred bara u centru Beograda: Muškarac ranjen u ruku, osumnjičeni pao u akciji \"Vihor\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/pucnjava-u-baru-u-centru-beograda/",
+   "title": "Pucnjava u baru u centru Beograda: Muškarac ranjen u ruku, policija traga za napadačem",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Pucnjava u centru Beograda; Muškarac ranjen u ruku, osumnjičeni pao u akciji \"Vihor\"",
   "PUCNJAVA ISPRED BARA U MAKEDONSKOJ: Muškarac (55) ranjen u ruku, osumnjičeni pao u akciji \"Vihor\"",
-  "Pucnjava ispred bara u centru Beograda: Muškarac ranjen u ruku, osumnjičeni pao u akciji \"Vihor\""
+  "Pucnjava ispred bara u centru Beograda: Muškarac ranjen u ruku, osumnjičeni pao u akciji \"Vihor\"",
+  "Pucnjava u baru u centru Beograda: Muškarac ranjen u ruku, policija traga za napadačem"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +69,7 @@
   "local": false,
   "alt": "cars parked in front of store during night time",
   "link": "https://unsplash.com/@hiepdaiduong93"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
