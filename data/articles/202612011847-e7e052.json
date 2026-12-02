@@ -30,7 +30,7 @@
  ],
  "importance": 6,
  "published": "2026-12-01T17:47:03.028515+00:00",
- "updated": "2026-12-01T19:31:40.688367+00:00",
+ "updated": "2026-12-02T09:56:07.390838+00:00",
  "sources": [
   {
    "name": "N1",
@@ -49,12 +49,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4443599-generalni-sekretar-nato-mark-rute-o-odnosima-alijanse-sa-novim-vlastima-u-srbiji",
    "title": "Generalni sekretar NATO Mark Rute o odnosima Alijanse sa novim vlastima u Srbiji",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10178924/odnos-srbije-i-nato-nakon-dolaska-studentske-liste-na-vlast",
+   "title": "DA LI ĆE SE MENJATI ODNOS SRBIJE I NATO? Mark Rute za Kurir otkrio šta Alijansa očekuje od novog političkog rukovodstva",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Generalni sekretar NATO: Poštujemo vojnu neutralnost Srbije, sačekaćemo da novo rukovodstvo definiše politiku",
   "Rute: Poštujemo vojnu neutralnost Srbije, sačekaćemo da novo rukovodstvo definiše svoju politiku",
-  "Generalni sekretar NATO Mark Rute o odnosima Alijanse sa novim vlastima u Srbiji"
+  "Generalni sekretar NATO Mark Rute o odnosima Alijanse sa novim vlastima u Srbiji",
+  "DA LI ĆE SE MENJATI ODNOS SRBIJE I NATO? Mark Rute za Kurir otkrio šta Alijansa očekuje od novog političkog rukovodstva"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,6 +74,6 @@
   "alt": "three european flags flying in front of a building",
   "link": "https://unsplash.com/@squads_cap"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

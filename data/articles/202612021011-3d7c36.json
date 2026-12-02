@@ -26,7 +26,7 @@
  ],
  "importance": 5,
  "published": "2026-12-02T09:11:22.998286+00:00",
- "updated": "2026-12-02T09:26:18.835039+00:00",
+ "updated": "2026-12-02T09:56:07.390838+00:00",
  "sources": [
   {
    "name": "N1",
@@ -51,13 +51,20 @@
    "url": "https://biznis.telegraf.rs/info-biz/4443769-ministarstvo-rudarstva-i-energetike-nalozilo-pojacan-nadzor-energetskih-objekata-tokom-zime",
    "title": "Ministarstvo rudarstva i energetike naložilo pojačan nadzor energetskih objekata tokom zime",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/ministarstvo-energetike-pozvale-energetske-firme-na-pojacan-nadzor-u-zimskim-uslovima/",
+   "title": "Ministarstvo energetike pozvalo energetske firme na pojačan nadzor u zimskim uslovima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ministarstvo energetike naložilo dodatne preventivne mere tokom zimske sezone",
   "Ministarstvo rudarstva i energetike naložilo energetskim kompanijama dodatne preventivne aktivnosti u zimskoj sezoni",
   "Ministarstvo energetike naložilo energetskim kompanijama dodatne aktivnosti u zimskoj sezoni",
-  "Ministarstvo rudarstva i energetike naložilo pojačan nadzor energetskih objekata tokom zime"
+  "Ministarstvo rudarstva i energetike naložilo pojačan nadzor energetskih objekata tokom zime",
+  "Ministarstvo energetike pozvalo energetske firme na pojačan nadzor u zimskim uslovima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +77,6 @@
   "alt": "a factory with a lot of smoke coming out of it",
   "link": "https://unsplash.com/@nmzhlk"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
