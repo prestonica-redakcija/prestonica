@@ -28,7 +28,7 @@
  ],
  "importance": 3,
  "published": "2026-12-01T06:06:26.043522+00:00",
- "updated": "2026-12-02T17:38:43.597569+00:00",
+ "updated": "2026-12-02T17:53:40.093200+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,13 +53,20 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444236-teretnjaci-cekaju-po-tri-sata-na-izlazu-iz-zemlje-na-kelebiji-i-horgosu",
    "title": "Teretnjaci čekaju po tri sata na izlazu iz zemlje na Kelebiji i Horgošu",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/290088/stanje-na-granicnim-prelazima/vest",
+   "title": "Teretnjaci čekaju tri sata na izlazu iz zemlje na Kelebiji i Horgošu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "AMSS: Na graničnom prelazu Šid teretna vozila čekaju dva sata na izlaz",
   "AMSS: Na graničnom prelazu Horgoš teretna vozila čekaju četiri sata na izlaz",
   "AMSS: Teretnjaci čekaju po tri sata na izlazu iz zemlje na graničnim prelazima Kelebija i Horgoš",
-  "Teretnjaci čekaju po tri sata na izlazu iz zemlje na Kelebiji i Horgošu"
+  "Teretnjaci čekaju po tri sata na izlazu iz zemlje na Kelebiji i Horgošu",
+  "Teretnjaci čekaju tri sata na izlazu iz zemlje na Kelebiji i Horgošu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,6 +79,6 @@
   "alt": "People on a road near a white van and a tall metal tower",
   "link": "https://unsplash.com/@vikacfilms"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
