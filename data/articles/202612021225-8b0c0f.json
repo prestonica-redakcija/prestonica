@@ -28,7 +28,7 @@
  ],
  "importance": 5,
  "published": "2026-12-02T11:25:41.562797+00:00",
- "updated": "2026-12-02T11:25:41.562797+00:00",
+ "updated": "2026-12-02T11:55:16.048859+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -41,10 +41,38 @@
    "url": "https://www.telegraf.rs/4443895-milena-petrovic-izabrana-za-predsednicu-odbora-za-kosovo-i-metohiju",
    "title": "Milena Petrović izabrana za predsednicu Odbora za Kosovo i Metohiju",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10179284/milena-petrovic-izabrana-za-predsednicu-odbora-za-kosovo-i-metohiju",
+   "title": "ODBOR ZA KOSOVO I METOHIJU U SKUPŠTINI SRBIJE: Poslanica Studentske liste Milena Petrović izabrana za predsednicu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/poslanica-studentske-liste-milena-petrovic-vodi-odbor-za-kosovo/",
+   "title": "Poslanica Studentske liste Milena Petrović vodi Odbor za Kosovo",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/predsednica-odbora-za-kosovo-i-metohiju-milena-petrovic/",
+   "title": "Za predsednicu Odbora za Kosovo i Metohiju izabrana poslanica SL Milena Petrović",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/254675/milena-petrovic-predsednica-odbora-za-kosovo-i-metohiju/vest",
+   "title": "Milena Petrović izabrana za predsednicu Odbora za Kosovo i Metohiju",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Milena Petrović izabrana za predsednicu Odbora za Kosovo i Metohiju",
+  "Milena Petrović izabrana za predsednicu Odbora za Kosovo i Metohiju",
+  "ODBOR ZA KOSOVO I METOHIJU U SKUPŠTINI SRBIJE: Poslanica Studentske liste Milena Petrović izabrana za predsednicu",
+  "Poslanica Studentske liste Milena Petrović vodi Odbor za Kosovo",
+  "Za predsednicu Odbora za Kosovo i Metohiju izabrana poslanica SL Milena Petrović",
   "Milena Petrović izabrana za predsednicu Odbora za Kosovo i Metohiju"
  ],
  "author": "Redakcija Prestonice",
@@ -57,5 +85,7 @@
   "local": false,
   "alt": "Grand building with green domes overlooks a busy street intersection",
   "link": "https://unsplash.com/@borzenkov"
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

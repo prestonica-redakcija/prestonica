@@ -33,7 +33,7 @@
  ],
  "importance": 5,
  "published": "2026-12-02T11:40:24.884944+00:00",
- "updated": "2026-12-02T11:40:24.884944+00:00",
+ "updated": "2026-12-02T11:55:16.048859+00:00",
  "sources": [
   {
    "name": "B92",
@@ -46,11 +46,46 @@
    "url": "https://www.telegraf.rs/4443904-aleksandar-milojkovic-izabran-za-predsednika-odbora-za-saobracaj",
    "title": "Aleksandar Milojković izabran za predsednika Odbora za saobraćaj",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/302863/aleksandar-milojkovic-izabran-za-predsednika-odbora-za-saobracaj/vest",
+   "title": "Aleksandar Milojković izabran za predsednika Odbora za saobraćaj",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10179296/aleksandar-milojkovic-izabran-za-predsednika-odbora-za-saobracaj",
+   "title": "SKUPŠTINA SRBIJE: Aleksandar Milojković izabran za predsednika Odbora za saobraćaj",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/predsednik-odbora-za-prostorno-planiranje-aleksandar-milojkovic/",
+   "title": "Odbor Skupštine Srbije za prostorno planiranje za predsednika izabrao Aleksandra Milojkovića",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4443928-zlatko-kokanovic-izabran-za-predsednika-odbora-za-poljoprivredu",
+   "title": "Zlatko Kokanović izabran za predsednika Odbora za poljoprivredu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10179313/zlatko-kokanovic-predsednik-odbora-za-poljoprivredu",
+   "title": "PRVA SEDNICA ODBORA ZA POLJOPRIVREDU U SKUPŠTINI: Za predsednika izabran Zlatko Kokanović",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Održane prve sednice tri skupštinska odbora; Izabrani predsednici i potpredsednici",
-  "Aleksandar Milojković izabran za predsednika Odbora za saobraćaj"
+  "Aleksandar Milojković izabran za predsednika Odbora za saobraćaj",
+  "Aleksandar Milojković izabran za predsednika Odbora za saobraćaj",
+  "SKUPŠTINA SRBIJE: Aleksandar Milojković izabran za predsednika Odbora za saobraćaj",
+  "Odbor Skupštine Srbije za prostorno planiranje za predsednika izabrao Aleksandra Milojkovića",
+  "Zlatko Kokanović izabran za predsednika Odbora za poljoprivredu",
+  "PRVA SEDNICA ODBORA ZA POLJOPRIVREDU U SKUPŠTINI: Za predsednika izabran Zlatko Kokanović"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +96,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Održane prve sednice skupštinskih odbora, predsednici iz Studentske liste"
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }

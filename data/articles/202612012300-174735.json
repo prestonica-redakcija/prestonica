@@ -29,7 +29,7 @@
  ],
  "importance": 3,
  "published": "2026-12-01T22:00:54.540348+00:00",
- "updated": "2026-12-01T22:00:54.540348+00:00",
+ "updated": "2026-12-02T11:55:16.048859+00:00",
  "sources": [
   {
    "name": "B92",
@@ -42,11 +42,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4443637-vojni-avion-srusio-se-na-istoku-libije-svi-koji-su-se-nalazili-u-njemu-su-poginuli-pogledajte-snimak",
    "title": "Vojni avion srušio se na istoku Libije: Svi koji su se nalazili u njemu su poginuli, pogledajte snimak",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/hronika/302862/poginula-celokupna-posada-vojnog-aviona-koji-se-srusio-u-libiji/vest",
+   "title": "Poginula celokupna posada vojnog aviona koji se srušio u Libiji",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Srušio se vojni avion: Poginuli svi članovi posade VIDEO",
-  "Vojni avion srušio se na istoku Libije: Svi koji su se nalazili u njemu su poginuli, pogledajte snimak"
+  "Vojni avion srušio se na istoku Libije: Svi koji su se nalazili u njemu su poginuli, pogledajte snimak",
+  "Poginula celokupna posada vojnog aviona koji se srušio u Libiji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Antonov_An-26_RoAF_810_on_final_to_Mosnov_at_NATO_Days_2023.jpg",
   "alt": "Pad vojnog aviona An-26 u istočnoj Libiji, poginula cela posada"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
