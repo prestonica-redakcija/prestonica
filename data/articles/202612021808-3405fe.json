@@ -25,7 +25,7 @@
  ],
  "importance": 3,
  "published": "2026-12-02T17:08:48.839708+00:00",
- "updated": "2026-12-02T17:08:48.839708+00:00",
+ "updated": "2026-12-02T20:23:09.254352+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -38,11 +38,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444201-gradska-toplana-u-uzicu-produzila-rad",
    "title": "\"Gradska toplana\" u Užicu produžila rad",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/290116/uzice-produzilo-grejanje-zbog-ledenog-talasa/vest",
+   "title": "Užice produžilo grejanje zbog ledenog talasa: Radijatori topli i posle 21 čas",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Zbog niskih temperatura uveden produžen režim rada grejanja u Užicu",
-  "\"Gradska toplana\" u Užicu produžila rad"
+  "\"Gradska toplana\" u Užicu produžila rad",
+  "Užice produžilo grejanje zbog ledenog talasa: Radijatori topli i posle 21 čas"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -54,5 +61,7 @@
   "local": false,
   "alt": "person walking between buildings near withered tree",
   "link": "https://unsplash.com/@chanan"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
