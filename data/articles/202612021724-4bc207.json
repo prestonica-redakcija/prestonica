@@ -33,7 +33,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T16:24:00.415334+00:00",
- "updated": "2026-12-03T16:46:19.365934+00:00",
+ "updated": "2026-12-03T17:01:09.007007+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -52,12 +52,26 @@
    "url": "https://biznis.telegraf.rs/info-biz/4444875-afera-i-milijarderski-biznis-sa-cipovima-direktor-kompanije-nvidia-odgovara-na-pitanja-senatora",
    "title": "Afera i milijarderski biznis sa čipovima: Direktor kompanije Nvidia odgovara na pitanja senatora",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/drustvo/303116/huang-danas-na-javnom-saslusanju-pred-odborom-za-bankarstvo-americkog-senata/vest",
+   "title": "Huang danas na javnom saslušanju pred Odborom za bankarstvo američkog Senata",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10180953/huang-pred-senatom-negirao-da-je-envidija-svesno-slala-cipove-u-kinu",
+   "title": "DŽENSEN HUANG SASLUŠAN U SENATU: Evo kako je odgovorio na pitanje o navodima da je Nvidija slala čipove u Kinu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Džensen Huang proveo 12 sati pred Kongresom: Njegovi odgovori nisu otklonili sumnje",
   "Direktor kompanije Nvidia priznao pred Kongresom da su čipovi krijumčareni u Kinu",
-  "Afera i milijarderski biznis sa čipovima: Direktor kompanije Nvidia odgovara na pitanja senatora"
+  "Afera i milijarderski biznis sa čipovima: Direktor kompanije Nvidia odgovara na pitanja senatora",
+  "Huang danas na javnom saslušanju pred Odborom za bankarstvo američkog Senata",
+  "DŽENSEN HUANG SASLUŠAN U SENATU: Evo kako je odgovorio na pitanje o navodima da je Nvidija slala čipove u Kinu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +84,6 @@
   "alt": "the capitol building in washington d c is shown",
   "link": "https://unsplash.com/@timmossholder"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
