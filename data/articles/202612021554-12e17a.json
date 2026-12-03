@@ -30,7 +30,7 @@
  ],
  "importance": 3,
  "published": "2026-12-02T14:54:41.541492+00:00",
- "updated": "2026-12-03T15:31:35.688443+00:00",
+ "updated": "2026-12-03T22:59:06.278139+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -67,6 +67,12 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4444775-muskarac-iz-srbobrana-uhapsen-zbog-droge-u-stanu-mu-pronadjena-marihuana",
    "title": "Muškarac iz Srbobrana uhapšen zbog droge: U stanu mu pronađena marihuana",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/region/crna-gora/10181065/uhapsen-muskarac-podgorica-130-grama-kokaina",
+   "title": "AKCIJA POLICIJE U PODGORICI: U stanu muškarca (48) pronađeno 130 grama kokaina",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -75,7 +81,8 @@
   "KOD DVOJICE IZ VRŠCA NAĐENO 100 KESICA HEROINA: Policija odmah uhapsila narko-dilere",
   "UHAPŠEN DILER IZ VRBASA: Policija mu u stanu pronašla drogu i vagicu!",
   "Uhapšen muškarac iz okoline Srbobrana: Policija pronašla marihuanu, semenke kanabisa i opremu za merenje",
-  "Muškarac iz Srbobrana uhapšen zbog droge: U stanu mu pronađena marihuana"
+  "Muškarac iz Srbobrana uhapšen zbog droge: U stanu mu pronađena marihuana",
+  "AKCIJA POLICIJE U PODGORICI: U stanu muškarca (48) pronađeno 130 grama kokaina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +94,6 @@
   "local": true,
   "alt": "Uhapšena dvojica Vršćana zbog sumnje na proizvodnju i prodaju droge"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }

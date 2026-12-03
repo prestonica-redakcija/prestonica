@@ -29,7 +29,7 @@
  ],
  "importance": 6,
  "published": "2026-12-03T21:44:29.079664+00:00",
- "updated": "2026-12-03T22:14:22.172138+00:00",
+ "updated": "2026-12-03T22:59:06.278139+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -42,11 +42,18 @@
    "url": "https://www.telegraf.rs/4445063-vucic-navalili-su-na-mene-stize-naredba-u-sbpok",
    "title": "Vučić: Navalili su na mene, stiže naredba u SBPOK da odgovaram za nešto što sam rekao u Hit Tvitu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1677408/navalili-mene-resili--rese-vucic-otkrio-mislio-sam-vaze-rezultati-ali-potcenio-sam-snagu-novca-koji-dobili",
+   "title": "\"NAVALILI SU NA MENE, REŠILI SU DA ME SE REŠE\" Vučić otkrio: \"Mislio sam da važe rezultati, ali potcenio sam snagu novca koji su dobili\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "\"NAVALILI SU NA MENE, REŠILI SU DA ME SE REŠE\" Vučić otkrio: Zovu me, stiže naredba u SBPOK da odgovaram za reči iz Hit Tvita",
-  "Vučić: Navalili su na mene, stiže naredba u SBPOK da odgovaram za nešto što sam rekao u Hit Tvitu"
+  "Vučić: Navalili su na mene, stiže naredba u SBPOK da odgovaram za nešto što sam rekao u Hit Tvitu",
+  "\"NAVALILI SU NA MENE, REŠILI SU DA ME SE REŠE\" Vučić otkrio: \"Mislio sam da važe rezultati, ali potcenio sam snagu novca koji su dobili\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,6 +68,6 @@
   "izvor_x": true,
   "alt": "Vučić tvrdi da ga zovu na saslušanje zbog izjave iz Hit Tvita"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
