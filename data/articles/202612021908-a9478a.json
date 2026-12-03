@@ -30,7 +30,7 @@
  ],
  "importance": 5,
  "published": "2026-12-02T18:08:29.219405+00:00",
- "updated": "2026-12-03T13:17:37.181931+00:00",
+ "updated": "2026-12-03T14:31:56.615841+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -61,6 +61,12 @@
    "url": "https://www.telegraf.rs/sport/kosarka/4444697-nebojsa-covic-se-nece-kandidovati-izbori-posle-formiranja-vlade",
    "title": "Nebojša Čović se neće kandidovati, izbori posle formiranja Vlade!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/covic-izbori-u-kss-posle-formiranja-vlade-necu-se-kandidovati",
+   "title": "Čović: Izbori u KSS posle formiranja Vlade, neću se kandidovati",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -68,7 +74,8 @@
   "Skupština žestoko udarila na Čovića, traže nove izbore: \"Istekao mu je mandat, nelegalno vodi savez\"",
   "PREDSEDNIK SKUPŠTINE KSS: \"Nebojši Čoviću istekao mandat, on nije legalno predsednik\"",
   "Nebojša Čović o KSS i izborima: Nikada nisam preletao, ni preplivavao, neću se kandidovati za predsednika",
-  "Nebojša Čović se neće kandidovati, izbori posle formiranja Vlade!"
+  "Nebojša Čović se neće kandidovati, izbori posle formiranja Vlade!",
+  "Čović: Izbori u KSS posle formiranja Vlade, neću se kandidovati"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "local": true,
   "alt": "Skupština KSS traži smenu Čovića i izbore u roku od 30 dana, sud blokirao glasanje"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
