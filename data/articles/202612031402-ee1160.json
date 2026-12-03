@@ -27,7 +27,7 @@
  ],
  "importance": 3,
  "published": "2026-12-03T13:02:33.495439+00:00",
- "updated": "2026-12-03T14:17:05.054517+00:00",
+ "updated": "2026-12-03T14:47:00.015631+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -46,12 +46,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4444771-iz-vozila-ukrali-42000-evra-uhapsen-muskarac-u-leskovcu-za-drugim-osumnjicenim-se-traga",
    "title": "Iz vozila ukrali 42.000 evra! Uhapšen muškarac u Leskovcu, za drugim osumnjičenim se traga",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/303250/uhapsen-u-leskovcu-zbog-krade-42000-evra/vest",
+   "title": "Uhapšen u Leskovcu zbog krađe 42.000 evra",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/hapsenje-kradja-42000-evra-u-leskovcu-visoki-funkcioner-sps/",
+   "title": "Hapšenje zbog krađe 42.000 evra u Leskovcu: Mediji pišu da je novac funkcioneru SPS-a ukrao stranački kolega",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "VISOKOM FUNKCIONERU SPS IZ LESKOVCA UKRALI VIŠE OD 40.000 EVRA: Uhapšen partijski kolega, evo gde su bile pare",
   "Državnom sekretaru i visokom funkcioneru SPS iz automobila u Leskovcu ukradeno 40.000 evra: Uhapšen njegov kolega iz stranke",
-  "Iz vozila ukrali 42.000 evra! Uhapšen muškarac u Leskovcu, za drugim osumnjičenim se traga"
+  "Iz vozila ukrali 42.000 evra! Uhapšen muškarac u Leskovcu, za drugim osumnjičenim se traga",
+  "Uhapšen u Leskovcu zbog krađe 42.000 evra",
+  "Hapšenje zbog krađe 42.000 evra u Leskovcu: Mediji pišu da je novac funkcioneru SPS-a ukrao stranački kolega"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,6 +77,6 @@
   "local": true,
   "alt": "Leskovac: iz automobila funkcionera socijalista ukradeno preko 40.000 evra, uhapšen osumnjičeni"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
