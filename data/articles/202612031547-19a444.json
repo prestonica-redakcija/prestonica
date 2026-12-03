@@ -26,7 +26,7 @@
  ],
  "importance": 5,
  "published": "2026-12-03T14:47:00.015631+00:00",
- "updated": "2026-12-03T14:47:00.015631+00:00",
+ "updated": "2026-12-03T21:59:27.708687+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -45,12 +45,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4444801-bacena-rucna-bomba-na-restoran-u-ubu-policija-traga-za-pociniocem",
    "title": "Bačena ručna bomba na restoran u Ubu! Policija traga za počiniocem",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1677421/vidite-decake-dobili-pare-urade-vucic-bacenoj-bombi-hotel-bajka-ubu",
+   "title": "\"VIDITE DEČAKE, DOBILI SU PARE DA TO URADE\" Vučić o bačenoj bombi na hotel \"Bajka\" u Ubu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Na restoran u Ubu bačena ručna bomba",
   "Eksplozija na terasi restorana u Ubu: U hotelu akva-parka u trenutku detonacije bile odbojkašice Porta",
-  "Bačena ručna bomba na restoran u Ubu! Policija traga za počiniocem"
+  "Bačena ručna bomba na restoran u Ubu! Policija traga za počiniocem",
+  "\"VIDITE DEČAKE, DOBILI SU PARE DA TO URADE\" Vučić o bačenoj bombi na hotel \"Bajka\" u Ubu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +69,7 @@
   "local": false,
   "alt": "Police cars with flashing red and blue lights on a dark residential street",
   "link": "https://unsplash.com/@oculareuphoria"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
