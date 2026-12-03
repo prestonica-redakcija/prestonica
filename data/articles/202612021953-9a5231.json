@@ -30,7 +30,7 @@
  ],
  "importance": 6,
  "published": "2026-12-02T18:53:37.137272+00:00",
- "updated": "2026-12-03T12:47:26.141827+00:00",
+ "updated": "2026-12-03T15:46:34.093742+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -67,6 +67,12 @@
    "url": "https://www.danas.rs/vesti/politika/sednica-glavnog-odbora-sns-danas-u-17-casova/",
    "title": "Sednica Glavnog odbora SNS danas u 17 časova",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1677303/uzivo-sednica-glavnog-odbora-sns",
+   "title": "(UŽIVO) Sednica Glavnog odbora SNS",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -75,7 +81,8 @@
   "Saznajemo! Patrik Drid izlazi iz pritvora",
   "Patrik Drid izlazi iz pritvora",
   "Patrik Drid izlazi iz pritvora",
-  "Sednica Glavnog odbora SNS danas u 17 časova"
+  "Sednica Glavnog odbora SNS danas u 17 časova",
+  "(UŽIVO) Sednica Glavnog odbora SNS"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +95,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Fakultet_sporta_i_fizi%C4%8Dkog_vaspitanja_Univerziteta_u_Novom_Sadu_02.jpg",
   "alt": "Patrik Drid izlazi iz pritvora, sutra na sednici Glavnog odbora SNS-a"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

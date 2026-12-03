@@ -27,7 +27,7 @@
  ],
  "importance": 6,
  "published": "2026-12-02T08:56:36.137413+00:00",
- "updated": "2026-12-03T09:18:53.452428+00:00",
+ "updated": "2026-12-03T15:46:34.093742+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -40,11 +40,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4444488-pala-cena-nafte",
    "title": "Pala cena nafte",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/303125/evropske-berze-u-plusu-nafta-brent-94-dolara-investitori-cekaju-nove-signale-trzista/vest",
+   "title": "Evropske berze u plusu, nafta Brent 94 dolara, investitori čekaju nove signale tržišta",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "NAFTA OTIŠLA PREKO 96 DOLARA PO BARELU: Napadi u Ormuskom moreuzu ponovo podigli tenzije, evropske berze na oprezu zbog ulaganja u AI",
-  "Pala cena nafte"
+  "Pala cena nafte",
+  "Evropske berze u plusu, nafta Brent 94 dolara, investitori čekaju nove signale tržišta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,6 +64,6 @@
   "alt": "three large ships in the ocean with a sky background",
   "link": "https://unsplash.com/@sohan_r"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
