@@ -26,7 +26,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T02:43:52.049891+00:00",
- "updated": "2026-12-02T02:43:52.049891+00:00",
+ "updated": "2026-12-03T13:17:37.181931+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -39,11 +39,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4443572-ministarstvo-odbrane-nova-generacija-vojnika-zapocela-sluzenje-vojnog-roka",
    "title": "Ministarstvo odbrane: Nova generacija vojnika započela služenje vojnog roka",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/najave-emisija/novi-dan-sta-ceka-novog-ministra-policije/",
+   "title": "Novi dan: Šta čeka novog ministra policije?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Nova generacija vojnika stigla u kasarne! Oglasilo se Ministarstvo odbrane: Evo šta ih sve čeka u narednim mesecima (FOTO)",
-  "Ministarstvo odbrane: Nova generacija vojnika započela služenje vojnog roka"
+  "Ministarstvo odbrane: Nova generacija vojnika započela služenje vojnog roka",
+  "Novi dan: Šta čeka novog ministra policije?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -55,5 +62,7 @@
   "local": false,
   "alt": "Soldier in camouflage adjusts another person's headwear outdoors",
   "link": "https://unsplash.com/@windxd"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

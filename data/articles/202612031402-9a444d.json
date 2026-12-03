@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T13:02:33.495439+00:00",
- "updated": "2026-12-03T13:02:33.495439+00:00",
+ "updated": "2026-12-03T13:17:37.181931+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -41,11 +41,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444685-kancelarija-za-kim-porodicama-sa-decom-koja-boluju-od-teskih-bolesti-21390000-dinara",
    "title": "Kancelarija za KiM: Porodicama sa decom koja boluju od teških bolesti 21.390.000 dinara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1677242/kancelarija-kim-jednokratna-pomoc-porodice-obolelom-decom-najnovije-vesti",
+   "title": "SUTRA POČINjE ISPLATA NOVCA: Kancelarija za KiM izdovjila porodicama sa decom koja boluju od teških bolesti 21.390.000 dinara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Kancelarija za Kosovo i Metohiju: Porodicama sa decom koja boluju od teških bolesti 21.390.000 dinara",
-  "Kancelarija za KiM: Porodicama sa decom koja boluju od teških bolesti 21.390.000 dinara"
+  "Kancelarija za KiM: Porodicama sa decom koja boluju od teških bolesti 21.390.000 dinara",
+  "SUTRA POČINjE ISPLATA NOVCA: Kancelarija za KiM izdovjila porodicama sa decom koja boluju od teških bolesti 21.390.000 dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "local": false,
   "alt": "a hospital room with a bed and a desk",
   "link": "https://unsplash.com/@zoshuacolah"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
