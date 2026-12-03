@@ -34,7 +34,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T06:19:53.642470+00:00",
- "updated": "2026-12-03T07:49:22.517820+00:00",
+ "updated": "2026-12-03T19:30:24.865384+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,13 +59,20 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444440-rhmz-upozorio-na-potencijalnu-opasnost-na-putevima",
    "title": "RHMZ upozorio na potencijalnu opasnost na putevima!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303331/u-sjenici-i-na-crnom-vrhu-minus-12-stepeni-najvisa-temperatura-u-vranju-minus-jedan/vest",
+   "title": "U Sjenici i na Crnom vrhu minus 12 stepeni, najviša temperatura u Vranju, minus jedan",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U Srbiji danas sunčano i hladno, najviša temperatura do šest stepeni",
   "Od Sjenice do Niša: Jutarnje temperature u Srbiji pale su i do minus 20 stepeni",
   "RHMZ upozorava na jak mraz i veoma niske temperature ovog jutra",
-  "RHMZ upozorio na potencijalnu opasnost na putevima!"
+  "RHMZ upozorio na potencijalnu opasnost na putevima!",
+  "U Sjenici i na Crnom vrhu minus 12 stepeni, najviša temperatura u Vranju, minus jedan"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "alt": "bokeh photography of thermometer on plant",
   "link": "https://unsplash.com/@sumekler"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
