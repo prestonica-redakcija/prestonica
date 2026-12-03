@@ -32,7 +32,7 @@
  ],
  "importance": 5,
  "published": "2026-12-02T11:25:41.562797+00:00",
- "updated": "2026-12-03T05:20:11.604489+00:00",
+ "updated": "2026-12-03T06:19:53.642470+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,12 +51,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4444393-danas-se-ocekuje-presuda-policajcu-optuzenom-za-odavanje-tajni-belivukovoj-grupi",
    "title": "Danas se očekuje presuda policajcu optuženom za odavanje tajni Belivukovoj grupi",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/303078/danas-presuda-policajcu-optuzenom-da-je-odavao-informacije-belivukovoj-grupi/vest",
+   "title": "Danas presuda policajcu optuženom da je odavao informacije Belivukovoj grupi",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Sutra presuda policajcu optuženom da je odavao informacije Belivukovoj grupi",
   "Stiže presuda: Policajac optužen da je odavao poverljive informacije Belivukovoj grupi sutra pred sudom",
-  "Danas se očekuje presuda policajcu optuženom za odavanje tajni Belivukovoj grupi"
+  "Danas se očekuje presuda policajcu optuženom za odavanje tajni Belivukovoj grupi",
+  "Danas presuda policajcu optuženom da je odavao informacije Belivukovoj grupi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,6 +76,6 @@
   "alt": "Wooden gavel resting on a dark surface next to book",
   "link": "https://unsplash.com/@sasun1990"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
