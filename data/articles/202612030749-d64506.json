@@ -29,17 +29,31 @@
  ],
  "importance": 5,
  "published": "2026-12-03T06:49:50.267220+00:00",
- "updated": "2026-12-03T06:49:50.267220+00:00",
+ "updated": "2026-12-03T07:04:43.483580+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/ekonomija/cetvrti-pokusaj-prodaje-alta-banke-bitolj-danas-na-makedonskoj-berzi/",
    "title": "Četvrti pokušaj prodaje Alta banke Bitolj danas na Makedonskoj berzi",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/region/cetvrti-pokusaj-prodaje-alta-banke-bitolj/",
+   "title": "Četvrti pokušaj prodaje Alta banke Bitolj na Makedonskoj berzi",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/danas-cetvrti-pokusaj-prodaje-alta-banke-bitolj-na-makedonskoj-berzi/",
+   "title": "Danas četvrti pokušaj prodaje Alta banke Bitolj na Makedonskoj berzi",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Četvrti pokušaj prodaje Alta banke Bitolj danas na Makedonskoj berzi"
+  "Četvrti pokušaj prodaje Alta banke Bitolj danas na Makedonskoj berzi",
+  "Četvrti pokušaj prodaje Alta banke Bitolj na Makedonskoj berzi",
+  "Danas četvrti pokušaj prodaje Alta banke Bitolj na Makedonskoj berzi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -51,5 +65,7 @@
   "local": false,
   "alt": "A black and white photo of a building in new york city",
   "link": "https://unsplash.com/@bradleyandroos"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
