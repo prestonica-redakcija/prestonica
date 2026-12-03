@@ -27,17 +27,31 @@
  ],
  "importance": 4,
  "published": "2026-12-03T13:47:14.982429+00:00",
- "updated": "2026-12-03T13:47:14.982429+00:00",
+ "updated": "2026-12-03T14:02:13.015827+00:00",
  "sources": [
   {
    "name": "B92",
    "url": "https://www.b92.net/biz/srbija/vesti/290332/banka-postanska-stedionica-upozorila-na-prevare/vest",
    "title": "Upozorenje BPŠ: Evo kako pokušavaju da vas prevare",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/303223/banka-postanska-stedionica-upozorila-na-sve-cesce-prevarne-radnje-putem-laznog-predstavljanja/vest",
+   "title": "Banka Poštanska štedionica upozorila na sve češće prevarne radnje putem lažnog predstavljanja",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4444740-postanska-stedionica-upozorila-gradjane-kruze-lazne-sms-poruke-i-prevare-evo-na-sta-da-pazite",
+   "title": "Poštanska štedionica upozorila građane: Kruže lažne SMS poruke i prevare, evo na šta da pazite",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Upozorenje BPŠ: Evo kako pokušavaju da vas prevare"
+  "Upozorenje BPŠ: Evo kako pokušavaju da vas prevare",
+  "Banka Poštanska štedionica upozorila na sve češće prevarne radnje putem lažnog predstavljanja",
+  "Poštanska štedionica upozorila građane: Kruže lažne SMS poruke i prevare, evo na šta da pazite"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -48,5 +62,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Banka Poštanska štedionica upozorila klijente na nove pokušaje prevare"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

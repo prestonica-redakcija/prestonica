@@ -24,17 +24,24 @@
  ],
  "importance": 5,
  "published": "2026-12-03T10:48:10.309054+00:00",
- "updated": "2026-12-03T10:48:10.309054+00:00",
+ "updated": "2026-12-03T14:02:13.015827+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/303157/er-srbija-u-novembru-prevezla-rekordnih-356044-putnika-oboren-rekord-jat-a-iz-1987/vest",
    "title": "Er Srbija u novembru prevezla rekordnih 356.044 putnika, oboren rekord JAT-a iz 1987.",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://aero.telegraf.rs/avio-kompanije/4444747-5-miliona-putnika-sve-blize-er-srbija-vec-oborila-proslogodisnji-rekord",
+   "title": "5 miliona putnika sve bliže: Er Srbija već oborila prošlogodišnji rekord",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Er Srbija u novembru prevezla rekordnih 356.044 putnika, oboren rekord JAT-a iz 1987."
+  "Er Srbija u novembru prevezla rekordnih 356.044 putnika, oboren rekord JAT-a iz 1987.",
+  "5 miliona putnika sve bliže: Er Srbija već oborila prošlogodišnji rekord"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -45,5 +52,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Er Srbija u novembru prevezla 356.044 putnika, rast od 20,8 odsto"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
