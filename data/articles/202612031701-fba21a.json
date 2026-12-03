@@ -28,7 +28,7 @@
  ],
  "importance": 5,
  "published": "2026-12-03T16:01:25.837794+00:00",
- "updated": "2026-12-03T16:01:25.837794+00:00",
+ "updated": "2026-12-03T16:46:19.365934+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -47,12 +47,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444830-stigli-rezultati-analize-vode-i-hrane-u-smederevu-grad-se-cisti-od-smeca-izneto-650-tona-otpada",
    "title": "Stigli rezultati analize vode i hrane u Smederevu: Grad se čisti od smeća, izneto 650 tona otpada",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/gradski-stab-za-vanredne-situacije-iz-smedereva-od-25-novembra-odneto-650-tona-smeca/",
+   "title": "Gradski štab za vanredne situacije: Iz Smedereva od 25. novembra odneto 650 tona smeća",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Smederevo: Od 25. novembra do sada izneto 650 tona komunalnog otpada",
   "Grad Smederevo: Od 25. novembra izneto 650 tona komunalnog otpada",
-  "Stigli rezultati analize vode i hrane u Smederevu: Grad se čisti od smeća, izneto 650 tona otpada"
+  "Stigli rezultati analize vode i hrane u Smederevu: Grad se čisti od smeća, izneto 650 tona otpada",
+  "Gradski štab za vanredne situacije: Iz Smedereva od 25. novembra odneto 650 tona smeća"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
   "local": false,
   "alt": "a garbage truck is parked on the side of the road",
   "link": "https://unsplash.com/@j_blueberry"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
