@@ -29,17 +29,24 @@
  ],
  "importance": 6,
  "published": "2026-12-03T12:02:51.175006+00:00",
- "updated": "2026-12-03T12:02:51.175006+00:00",
+ "updated": "2026-12-03T12:17:45.176836+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4444648-oglasila-se-zorana-mihajlovic-nakon-kandidature-zelim-da-vratim-kulturu-dijaloga-i-slobodu-govora",
    "title": "Oglasila se Zorana Mihajlović nakon kandidature: Želim da vratim kulturu dijaloga i slobodu govora",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/303190/mihajlovic-zelim-da-vratim-kulturu-dijaloga-i-slobodu-govora/vest",
+   "title": "Mihajlović: Želim da vratim kulturu dijaloga i slobodu govora",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Oglasila se Zorana Mihajlović nakon kandidature: Želim da vratim kulturu dijaloga i slobodu govora"
+  "Oglasila se Zorana Mihajlović nakon kandidature: Želim da vratim kulturu dijaloga i slobodu govora",
+  "Mihajlović: Želim da vratim kulturu dijaloga i slobodu govora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -51,5 +58,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Studentska_lista,_skup_ispred_rektorata_2.jpg",
   "alt": "Zorana Mihajlović počela prikupljanje potpisa za predsedničku kandidaturu u Zemunu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -28,7 +28,7 @@
  ],
  "importance": 6,
  "published": "2026-12-03T12:02:51.175006+00:00",
- "updated": "2026-12-03T12:02:51.175006+00:00",
+ "updated": "2026-12-03T12:17:45.176836+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -41,11 +41,32 @@
    "url": "https://biznis.telegraf.rs/info-biz/4444640-oglasio-se-nis-nakon-zalbi-gradjana-da-se-ledi-dizel-pojacano-gorivo-stize-najkasnije-za-7-dana",
    "title": "Oglasio se NIS nakon žalbi građana da se ledi dizel: Pojačano gorivo stiže najkasnije za 7 dana",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/303194/nis-pojacan-dizel-za-niske-temperature-uskoro-na-svim-pumpama-kasenjenje-zbog-janaf-a/vest",
+   "title": "NIS: Pojačan dizel za niske temperature uskoro na svim pumpama, kašenjenje zbog JANAF-a",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/nis-o-zalbama-na-smrzavanje-dizela-gorivo-otpornije-na-hladnocu-na-svim-pumpama-u-narednih-sedam-dana",
+   "title": "NIS o žalbama na smrzavanje dizela: Gorivo otpornije na hladnoću na svim pumpama u narednih sedam dana",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4444651-gradjani-prijavljuju-probleme-nikola-testirao-dizel-sa-razlicitih-pumpi-evo-sta-je-zatekao-oglasio-se-i-nis",
+   "title": "Građani prijavljuju probleme, Nikola testirao dizel sa različitih pumpi: Evo šta je zatekao, oglasio se i NIS",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "OGLASIO SE NIS POVODOM ŽALBI VOZAČA: Pojačan zimski dizel stiže na sve pumpe u narednih sedam dana, evo zašto je došlo do kašnjenja",
-  "Oglasio se NIS nakon žalbi građana da se ledi dizel: Pojačano gorivo stiže najkasnije za 7 dana"
+  "Oglasio se NIS nakon žalbi građana da se ledi dizel: Pojačano gorivo stiže najkasnije za 7 dana",
+  "NIS: Pojačan dizel za niske temperature uskoro na svim pumpama, kašenjenje zbog JANAF-a",
+  "NIS o žalbama na smrzavanje dizela: Gorivo otpornije na hladnoću na svim pumpama u narednih sedam dana",
+  "Građani prijavljuju probleme, Nikola testirao dizel sa različitih pumpi: Evo šta je zatekao, oglasio se i NIS"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,5 +77,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "NIS: dizel sa pojačanim zimskim svojstvima na svim pumpama najkasnije za sedam dana"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
