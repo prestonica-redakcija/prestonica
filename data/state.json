@@ -5582,18 +5582,14 @@
   "https://nova.rs/magazin/vremenska-prognoza/danas-pretezno-suncano-najvisa-dnevna-temperatura-do-sest-stepeni/": "2026-12-03T00:06:54.814546+00:00",
   "https://www.danas.rs/vesti/drustvo/vreme-danas-pretezno-suncano-do-sest-stepeni/": "2026-12-03T00:06:54.814546+00:00",
   "https://www.kurir.rs/vesti/srbija/10179136/kolacijada-u-novom-beceju-okupila-vise-od-40-takmicarki-i-predstavila-60-vrsta-starinskih-kolaca": "2026-12-03T01:06:24.717063+00:00",
-  "https://biznis.telegraf.rs/info-biz/4444268-u-despotovcu-nisu-cupriji-i-cacku-placanje-taksi-omoguceno-platnim-karticama": "2026-12-03T02:06:19.649241+00:00"
+  "https://biznis.telegraf.rs/info-biz/4444268-u-despotovcu-nisu-cupriji-i-cacku-placanje-taksi-omoguceno-platnim-karticama": "2026-12-03T02:06:19.649241+00:00",
+  "https://www.tanjug.rs/srbija/drustvo/302990/u-cacku-ulozeno-360000-dinara-u-obrazovanje-i-odrastanje-romske-dece/vest": "2026-12-03T02:36:25.252172+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4444265-u-cacku-ulozeno-360000-dinara-u-obrazovanje-i-odrastanje-romske-dece": "2026-12-03T02:36:25.252172+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-02T11:44+00:00",
-   "novih": 6,
-   "ukupno": 6913,
-   "sekundi": 222.9
-  },
   {
    "vreme": "2026-12-02T11:57+00:00",
    "novih": 0,
@@ -5947,6 +5943,12 @@
    "novih": 0,
    "ukupno": 7151,
    "sekundi": 96.9
+  },
+  {
+   "vreme": "2026-12-03T02:39+00:00",
+   "novih": 1,
+   "ukupno": 7152,
+   "sekundi": 158.4
   }
  ],
  "licnosti_foto": {
@@ -9465,23 +9467,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "bibislav": {
     "since_id": "2127861017510137969",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "savomanojlovic": {
     "since_id": "2127436123043500337",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "zdravkoponos": {
     "since_id": "2127514106634633674",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "pavlegrbovic": {
     "since_id": "2128191629202690069",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "avucic": {
     "since_id": "2128113628528468015",
@@ -9569,11 +9571,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2127924093022335174",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "jeremic_vuk": {
     "since_id": "2126221366361821336",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "boristadic58": {
     "since_id": "2126405214248870256",
@@ -9581,51 +9583,51 @@
    },
    "srdjanmil037": {
     "since_id": "2127657324349116810",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "zoranlutovac": {
     "since_id": "2128117780620661209",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "pajticbojan": {
     "since_id": "2126768538786426982",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "n_zelenovic": {
     "since_id": "2128261149942534207",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "boskoobradovic": {
     "since_id": "2123742987129635150",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "sasaradulovich": {
     "since_id": "2128193295012524309",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "zaklina_prva": {
     "since_id": "2127922943992942962",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "stevanoccrp": {
     "since_id": "2128196827753091183",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "igorbrakus": {
     "since_id": "2128155158492185042",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "radoholicar": {
     "since_id": "2127892407513448476",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "borakonj": {
     "since_id": "2128283231363440656",
@@ -9633,7 +9635,7 @@
    },
    "narodnipokrets": {
     "since_id": "2128204766950085090",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "direktnors": {
     "since_id": "2128129478790459761",
@@ -9685,7 +9687,7 @@
    },
    "nastraninaroda": {
     "since_id": "2128227631267287373",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "bcenzure": {
     "since_id": "2128232938831585532",
@@ -9701,11 +9703,11 @@
    },
    "nedeljniknin": {
     "since_id": "2128262940927082771",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "trajkovic_rada": {
     "since_id": "2128178024541487289",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "stateinl": {
     "since_id": "2124882590389924146",
@@ -9721,19 +9723,19 @@
    },
    "zatrijebacki": {
     "since_id": "2127716280824443267",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "srbininfo": {
     "since_id": "2128291071893361143",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "mfaserbia": {
     "since_id": "2128131801742741723",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "izlaz_dot_com": {
     "since_id": "2128254138911773026",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "tihinavezi": {
     "since_id": "2127384227024932944",
@@ -9741,11 +9743,11 @@
    },
    "relativizacija": {
     "since_id": "2127845452586332660",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "seanmilanovic": {
     "since_id": "2127738198948212831",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "masinars": {
     "since_id": "2128231999764598989",
@@ -9753,11 +9755,11 @@
    },
    "claudedevs": {
     "since_id": "2128168045449548261",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    },
    "svimasamdavala": {
     "since_id": "2128074397734817987",
-    "t": 1796260929.1692457
+    "t": 1796265427.246262
    }
   },
   "posts": [
@@ -22157,22 +22159,6 @@
   }
  },
  "foto_cache": {
-  "t:eu i sad": {
-   "t": 1795659929.0873353,
-   "items": []
-  },
-  "t:odeljak 301": {
-   "t": 1795659929.2929993,
-   "items": []
-  },
-  "t:arhive udba": {
-   "t": 1795659987.3119032,
-   "items": []
-  },
-  "t:sporazum o sukcesiji": {
-   "t": 1795659987.5524213,
-   "items": []
-  },
   "t:ada ciganlija": {
    "t": 1795666118.211666,
    "items": [
@@ -36457,6 +36443,10 @@
      "naslov": "Crkva svetog Nikole, Novi Bečej 09.jpg"
     }
    ]
+  },
+  "t:inkluzija roma": {
+   "t": 1796265419.5273683,
+   "items": []
   }
  },
  "x_objave": {
@@ -44985,7 +44975,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-03T02:22:08.273756+00:00",
+  "provereno": "2026-12-03T02:37:36.198882+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
