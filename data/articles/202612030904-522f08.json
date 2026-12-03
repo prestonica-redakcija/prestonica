@@ -31,7 +31,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T08:04:09.699502+00:00",
- "updated": "2026-12-03T08:04:09.699502+00:00",
+ "updated": "2026-12-03T10:18:26.948984+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -44,11 +44,18 @@
    "url": "https://www.b92.net/info/svet/290181/nepal-proglasio-mrtvima-3915-nestalih-u-poplavama/vest",
    "title": "Kraj neizvesnosti: 3.915 nestalih proglašeno mrtvima",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/zvanicno-proglasio-mrtvima-ljudi-koji-su-nestali-u-poplavama-u-nepalu/",
+   "title": "Zvanično proglašeni mrtvima ljudi koji su nestali u poplavama u Nepalu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Nepal proglasio mrtvima 3.915 nestalih u prošlogodišnjim poplavama",
-  "Kraj neizvesnosti: 3.915 nestalih proglašeno mrtvima"
+  "Kraj neizvesnosti: 3.915 nestalih proglašeno mrtvima",
+  "Zvanično proglašeni mrtvima ljudi koji su nestali u poplavama u Nepalu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "local": false,
   "alt": "Town nestled in a lush green mountain valley with river",
   "link": "https://unsplash.com/@sanoyatra"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
