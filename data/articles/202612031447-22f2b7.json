@@ -26,7 +26,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T13:47:14.982429+00:00",
- "updated": "2026-12-03T20:00:20.220772+00:00",
+ "updated": "2026-12-03T20:15:30.302108+00:00",
  "sources": [
   {
    "name": "B92",
@@ -63,6 +63,12 @@
    "url": "https://n1info.rs/biznis/rajfajzen-banka-upozorava-na-sms-prevare/",
    "title": "Rajfajzen banka upozorava na SMS prevare",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/rajfajzen-banka-upozorava-klijente-u-toku-pokusaj-prevare/",
+   "title": "Rajfajzen banka upozorava klijente: U toku pokušaj prevare",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -71,7 +77,8 @@
   "Poštanska štedionica upozorila građane: Kruže lažne SMS poruke i prevare, evo na šta da pazite",
   "Banka Poštanska štedionica upozorila na sve češće prevare lažnim predstavljanjem i krađu bankarskih podataka",
   "Poštanska štedionica upozorila na pokušaje prevare nuđenjem lake zarade",
-  "Rajfajzen banka upozorava na SMS prevare"
+  "Rajfajzen banka upozorava na SMS prevare",
+  "Rajfajzen banka upozorava klijente: U toku pokušaj prevare"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,8 +90,8 @@
   "local": true,
   "alt": "Banka Poštanska štedionica upozorila klijente na nove pokušaje prevare"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-03T20:00:20.220772+00:00",
  "verzija": 2
 }

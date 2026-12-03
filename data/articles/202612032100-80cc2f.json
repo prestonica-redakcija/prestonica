@@ -30,17 +30,24 @@
  ],
  "importance": 4,
  "published": "2026-12-03T20:00:20.220772+00:00",
- "updated": "2026-12-03T20:00:20.220772+00:00",
+ "updated": "2026-12-03T20:15:30.302108+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/politika/beograd-u-pokretu-spreciti-sapica-da-izvuce-65-miliona-evra-od-kruznih-tokova/",
    "title": "Beograd u pokretu: Sprečiti Šapića da izvuče 65 miliona evra od kružnih tokova",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/beograd-u-pokretu-sapic-kruzni-tok/",
+   "title": "Beograd u pokretu: Moramo sprečiti da Šapić izvuče 65 miliona evra javnog novca za kružne tokove",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Beograd u pokretu: Sprečiti Šapića da izvuče 65 miliona evra od kružnih tokova"
+  "Beograd u pokretu: Sprečiti Šapića da izvuče 65 miliona evra od kružnih tokova",
+  "Beograd u pokretu: Moramo sprečiti da Šapić izvuče 65 miliona evra javnog novca za kružne tokove"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -51,5 +58,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Beograd u pokretu traži obustavu tendera za 14 kružnih raskrsnica u Beogradu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
