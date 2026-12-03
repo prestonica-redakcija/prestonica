@@ -25,17 +25,38 @@
  ],
  "importance": 7,
  "published": "2026-12-03T09:33:40.392456+00:00",
- "updated": "2026-12-03T09:33:40.392456+00:00",
+ "updated": "2026-12-03T09:48:48.438260+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/ekonomija/vesti/1677103/nis-zatrazio-novu-posebnu-licencu-ministarstva-finansija-sad",
    "title": "NIS zatražio novu posebnu licencu Ministarstva finansija SAD",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/nis-zatrazio-novu-posebnu-licencu-ministarstva-finansija-sad",
+   "title": "NIS zatražio novu posebnu licencu Ministarstva finansija SAD",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/254821/nis-podneo-novi-zahtev-za-licencu-americkom-ofac-u/vest",
+   "title": "NIS podneo novi zahtev za licencu američkom Ministarstvu finansija: Traži se nastavak poslovanja i posle 11. decembra",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4444521-nis-podneo-novi-zahtev-ministarstvu-finansija-sad-posebna-licenca-istice-11-decembra",
+   "title": "NIS podneo novi zahtev Ministarstvu finansija SAD: Posebna licenca ističe 11. decembra",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "NIS zatražio novu posebnu licencu Ministarstva finansija SAD"
+  "NIS zatražio novu posebnu licencu Ministarstva finansija SAD",
+  "NIS zatražio novu posebnu licencu Ministarstva finansija SAD",
+  "NIS podneo novi zahtev za licencu američkom Ministarstvu finansija: Traži se nastavak poslovanja i posle 11. decembra",
+  "NIS podneo novi zahtev Ministarstvu finansija SAD: Posebna licenca ističe 11. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -47,5 +68,7 @@
   "local": false,
   "alt": "smoke coming out of a chimney in the middle of a forest",
   "link": "https://unsplash.com/@thestefankostic"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
