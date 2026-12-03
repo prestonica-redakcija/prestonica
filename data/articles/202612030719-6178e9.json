@@ -34,7 +34,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T06:19:53.642470+00:00",
- "updated": "2026-12-03T06:19:53.642470+00:00",
+ "updated": "2026-12-03T07:49:22.517820+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -47,11 +47,25 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444400-od-sjenice-do-nisa-jutarnje-temperature-u-srbiji-pale-su-i-do-minus-20-stepeni",
    "title": "Od Sjenice do Niša: Jutarnje temperature u Srbiji pale su i do minus 20 stepeni",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/rhmz-upozorava-na-jak-mraz-i-veoma-niske-temperature-ovog-jutra/",
+   "title": "RHMZ upozorava na jak mraz i veoma niske temperature ovog jutra",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4444440-rhmz-upozorio-na-potencijalnu-opasnost-na-putevima",
+   "title": "RHMZ upozorio na potencijalnu opasnost na putevima!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "U Srbiji danas sunčano i hladno, najviša temperatura do šest stepeni",
-  "Od Sjenice do Niša: Jutarnje temperature u Srbiji pale su i do minus 20 stepeni"
+  "Od Sjenice do Niša: Jutarnje temperature u Srbiji pale su i do minus 20 stepeni",
+  "RHMZ upozorava na jak mraz i veoma niske temperature ovog jutra",
+  "RHMZ upozorio na potencijalnu opasnost na putevima!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +77,7 @@
   "local": false,
   "alt": "bokeh photography of thermometer on plant",
   "link": "https://unsplash.com/@sumekler"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

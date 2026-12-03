@@ -36,7 +36,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T06:49:50.267220+00:00",
- "updated": "2026-12-03T06:49:50.267220+00:00",
+ "updated": "2026-12-03T07:49:22.517820+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,12 +55,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4444409-pogubljenje-masovnog-ubice-nidala-hasana-odlozeno-za-subotu-bivsi-major-bice-streljan-u-fort-hudu",
    "title": "Pogubljenje masovnog ubice Nidala Hasana odloženo za subotu: Bivši major biće streljan u Fort Hudu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/hronika/303092/pogubljenje-nidala-hasana-pred-streljackim-vodom-zakazano-za-subotu/vest",
+   "title": "Pogubljenje Nidala Hasana pred streljačkim vodom zakazano za subotu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Američki apelacioni sud odobrio pogubljenje Nidala Hasana streljačkim vodom",
   "Nidal Hasan pred streljačkim vodom u subotu: Sve spremno za pogubljenje ubice iz Fort Huda",
-  "Pogubljenje masovnog ubice Nidala Hasana odloženo za subotu: Bivši major biće streljan u Fort Hudu"
+  "Pogubljenje masovnog ubice Nidala Hasana odloženo za subotu: Bivši major biće streljan u Fort Hudu",
+  "Pogubljenje Nidala Hasana pred streljačkim vodom zakazano za subotu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +79,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Apelacioni_sud_-_panoramio.jpg",
   "alt": "Pogubljenje Nidala Hasana pomereno za subotu nakon odluke apelacionog suda"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
