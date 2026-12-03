@@ -26,7 +26,7 @@
  ],
  "importance": 7,
  "published": "2026-12-03T18:15:58.485940+00:00",
- "updated": "2026-12-03T18:45:41.703680+00:00",
+ "updated": "2026-12-03T19:00:44.525521+00:00",
  "sources": [
   {
    "name": "B92",
@@ -51,13 +51,27 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/254936/eps-bi-mogao-da-odlozi-poskupljenje-struje/vest",
    "title": "EPS objasnio zahtev za poskupljenje struje od 21,8 odsto: Evo zašto je korekcija cene neophodna",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1677371/korekcija-cena-neophodna-eps-opet-oglasio-povecanju-cene-struje",
+   "title": "\"KOREKCIJA CENA NEOPHODNA\" EPS se opet oglasio o povećanju cene struje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/jos-jedno-objasnjenje-eps-a-poskupljenje-struje-trazeno-iskljucivo-zbog-rasta-realnih-troskova/",
+   "title": "Još jedno objašnjenje EPS-a: Poskupljenje struje traženo isključivo zbog rasta realnih troškova",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "EPS se hitno oglasio: \"Korekcija cena neophodna iz više razloga\"",
   "EPS: Korekcija cene struje neophodna isključivo zbog rasta opravdanih troškova",
   "EPS: Korekcija cene struje neophodna isključivo zbog rasta realnih, opravdanih troškova",
-  "EPS objasnio zahtev za poskupljenje struje od 21,8 odsto: Evo zašto je korekcija cene neophodna"
+  "EPS objasnio zahtev za poskupljenje struje od 21,8 odsto: Evo zašto je korekcija cene neophodna",
+  "\"KOREKCIJA CENA NEOPHODNA\" EPS se opet oglasio o povećanju cene struje",
+  "Još jedno objašnjenje EPS-a: Poskupljenje struje traženo isključivo zbog rasta realnih troškova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +84,6 @@
   "alt": "a telephone pole in a field",
   "link": "https://unsplash.com/@milica90"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
