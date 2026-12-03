@@ -30,7 +30,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T14:54:41.541492+00:00",
- "updated": "2026-12-03T18:01:13.146822+00:00",
+ "updated": "2026-12-03T19:45:31.634406+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -43,11 +43,18 @@
    "url": "https://nova.rs/emisije/medju-nama-cela-emisija-2122026/",
    "title": "Među nama - Cela emisija - 2.12.2026.",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/emisije/dnevnik-cela-emisija-2-122026/",
+   "title": "Dnevnik - Cela emisija - 2.12.2026.",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Novinari Hepi televizije traže pomoć od UNS-a: Za pet meseci primili smo samo dve plate, doprinosi nam nisu uplaćivani cele godine",
-  "Među nama - Cela emisija - 2.12.2026."
+  "Među nama - Cela emisija - 2.12.2026.",
+  "Dnevnik - Cela emisija - 2.12.2026."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,6 +66,6 @@
   "local": true,
   "alt": "Novinari Hepi televizije traže pomoć UNS-a zbog neisplaćenih plata i doprinosa"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
