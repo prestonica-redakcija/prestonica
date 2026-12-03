@@ -34,17 +34,31 @@
  ],
  "importance": 5,
  "published": "2026-12-02T14:54:41.541492+00:00",
- "updated": "2026-12-02T14:54:41.541492+00:00",
+ "updated": "2026-12-03T10:48:10.309054+00:00",
  "sources": [
   {
    "name": "Informer",
    "url": "https://informer.rs/politika/vesti/1175232/vuksa-dragovic-zaklina-tatalovic-krivicna-prijava",
    "title": "Podneta krivična prijava protiv novinarki N1 Danice Vučenić i Žakline Tatalović - Da li će tužilaštvo i njih pozvati na razgovor?",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/podnete-krivicne-prijave-protiv-rukovodstva-u-pokrajinskom-pio-fondu/",
+   "title": "Podnete krivične prijave protiv rukovodstva u Pokrajinskom PIO fondu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/pio-fond-protest/",
+   "title": "Protest u Pokrajinskom PIO fondu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Podneta krivična prijava protiv novinarki N1 Danice Vučenić i Žakline Tatalović - Da li će tužilaštvo i njih pozvati na razgovor?"
+  "Podneta krivična prijava protiv novinarki N1 Danice Vučenić i Žakline Tatalović - Da li će tužilaštvo i njih pozvati na razgovor?",
+  "Podnete krivične prijave protiv rukovodstva u Pokrajinskom PIO fondu",
+  "Protest u Pokrajinskom PIO fondu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +72,7 @@
   "osoba": "Vukša Dragović",
   "izvor_x": true,
   "alt": "Član SNS podneo krivičnu prijavu protiv dve novinarke N1 zbog izveštavanja sa protesta"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
