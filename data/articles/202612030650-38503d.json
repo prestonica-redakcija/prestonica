@@ -28,7 +28,7 @@
  ],
  "importance": 7,
  "published": "2026-12-03T05:50:05.409215+00:00",
- "updated": "2026-12-03T09:48:48.438260+00:00",
+ "updated": "2026-12-03T18:01:13.146822+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -41,11 +41,18 @@
    "url": "https://nova.rs/vesti/biznis/oglasila-se-elektrodistribucija-srbije-nakon-sto-je-eps-najavio-poskupljenje-struje/",
    "title": "Oglasila se Elektrodistribucija Srbije nakon što je EPS najavio poskupljenje struje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4444938-oglasio-se-eps-o-poskupljenju-struje-dali-obrazlozenje-za-podizanje-cene-kilovata",
+   "title": "Oglasio se EPS o poskupljenju struje: Dali obrazloženje za podizanje cene kilovata",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Milićević: EPS ima problema sa likvidnošću, godišnje se gubi četiri milijarde kilovatsati električne energije",
-  "Oglasila se Elektrodistribucija Srbije nakon što je EPS najavio poskupljenje struje"
+  "Oglasila se Elektrodistribucija Srbije nakon što je EPS najavio poskupljenje struje",
+  "Oglasio se EPS o poskupljenju struje: Dali obrazloženje za podizanje cene kilovata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,6 +65,6 @@
   "alt": "photo of truss towers",
   "link": "https://unsplash.com/@matthewhenry"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

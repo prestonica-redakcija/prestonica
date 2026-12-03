@@ -1,0 +1,50 @@
+{
+ "id": "202612031901-10d376",
+ "slug": "malver-u-microsoft-prodavnici-lazne-aplikacije-za-2fa-otkrio-tim-unit",
+ "kind": "vest",
+ "section": "drustvo",
+ "headline": "Malver u Microsoft prodavnici: lažne aplikacije za 2FA otkrio tim Unit 42",
+ "lead": "Istraživači kompanije Palo Alto Networks otkrili su četiri zlonamerne aplikacije u zvaničnoj Microsoftovoj prodavnici, a tri su se predstavljale kao alati za dvofaktorsku autentifikaciju. Kako prenosi Kurir, korisnicima koji su ih instalirali savetuje se promena lozinki i ponovno podešavanje 2FA.",
+ "body": [
+  "Prema navodima Kurira, bezbednosni tim Unit 42 otkrio je aplikacije 2FA Code Engine, Velora Auth, Vespera Auth i Ascalora. Prve tri su bile namenjene generisanju kodova za dvofaktorsku autentifikaciju, dok je četvrta reklamirana kao alat za povećanje rezolucije fotografija pomoću veštačke inteligencije.",
+  "Aplikacije su bile dostupne od septembra do novembra 2026. i preuzete su nekoliko stotina puta pre nego što ih je Microsoft uklonio. Napadači su, navodi se, koristili zlonamerne oglase i manipulisanje rezultatima internet pretrage kako bi korisnike koji traže zaštitu naloga usmerili ka tim programima.",
+  "Tri aplikacije, objavljene nakon uklanjanja prve, 2FA Code Engine, zaista su obavljale ono što su reklamirale, a u pozadini pokretale zlonamerni kod. Njihovi instalacioni programi imali su i Microsoftov digitalni potpis. Malver je prikupljao podatke o računaru i koristio Telegram za pronalaženje servera preko kojih su napadači kontrolisali dalju komunikaciju.",
+  "Istraživači su utvrdili i da je kod prilagođavao ponašanje bezbednosnom softveru: kada bi prepoznao antivirusni program drugog proizvođača, obustavljao je aktivnosti. Na računarima sa Microsoft Defenderom pokušavao je da dobije administratorske privilegije i izuzme ceo C disk iz skeniranja, a zatim da preuzme dodatne komponente za izvršavanje komandi i pokretanje drugih programa. Prema istom izvoru, kod se maskirao i u legitimni softver, uključujući Boost Note i GitHub Desktop.",
+  "Istraživači savetuju svima koji su koristili 2FA Code Engine, Velora Auth ili Vespera Auth da povezane naloge smatraju potencijalno kompromitovanim, promene lozinke i ponovo podese dvofaktornu autentifikaciju pouzdanom aplikacijom. Samo brisanje programa, navodi Kurir, nije dovoljno, pa preporučuju i detaljno antivirusno skeniranje računara.",
+  "Kurir zaključuje da slučaj pokazuje da ni prisustvo u zvaničnoj prodavnici nije apsolutna garancija bezbednosti aplikacije. Izvor ne navodi da li je Microsoft izdao zvaničan komentar."
+ ],
+ "tags": [
+  "malver",
+  "Microsoft Store",
+  "dvofaktorska autentifikacija",
+  "Unit 42",
+  "sajber bezbednost"
+ ],
+ "people": [],
+ "places": [],
+ "importance": 4,
+ "published": "2026-12-03T18:01:13.146822+00:00",
+ "updated": "2026-12-03T18:01:13.146822+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/saveti/10180695/zlonamerne-aplikacije-u-microsoft-prodavnici",
+   "title": "Hteli ste da zaštitite naloge, a ugrozili ste računar: Ovaj malver se krio u aplikacijama iz Microsoft Storea",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Hteli ste da zaštitite naloge, a ugrozili ste računar: Ovaj malver se krio u aplikacijama iz Microsoft Storea"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 1.825,
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Microsoft_Store_in_Sydney_2017.jpg/1920px-Microsoft_Store_in_Sydney_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Wpcpey / CC BY-SA 4.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Microsoft_Store_in_Sydney_2017.jpg",
+  "alt": "Malver u Microsoft prodavnici: lažne aplikacije za 2FA otkrio tim Unit 42"
+ }
+}
