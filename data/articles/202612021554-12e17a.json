@@ -30,7 +30,7 @@
  ],
  "importance": 3,
  "published": "2026-12-02T14:54:41.541492+00:00",
- "updated": "2026-12-03T14:47:00.015631+00:00",
+ "updated": "2026-12-03T15:31:35.688443+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -55,13 +55,27 @@
    "url": "https://www.kurir.rs/crna-hronika/10180802/hapsenje-dilera-u-vrbasu-pronadjena-droga-i-vagica",
    "title": "UHAPŠEN DILER IZ VRBASA: Policija mu u stanu pronašla drogu i vagicu!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/uhapsen-muskarac-iz-okoline-srbobrana-zbog-marihuane/",
+   "title": "Uhapšen muškarac iz okoline Srbobrana: Policija pronašla marihuanu, semenke kanabisa i opremu za merenje",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4444775-muskarac-iz-srbobrana-uhapsen-zbog-droge-u-stanu-mu-pronadjena-marihuana",
+   "title": "Muškarac iz Srbobrana uhapšen zbog droge: U stanu mu pronađena marihuana",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Uhapšena dvojica muškaraca iz Vršca: Policija pronašla 100 kesica heroina i amfetamin FOTO",
   "Akcija policije u Vršcu: Pali dileri sa 100 paketića heroina i novcem od prodaje droge",
   "KOD DVOJICE IZ VRŠCA NAĐENO 100 KESICA HEROINA: Policija odmah uhapsila narko-dilere",
-  "UHAPŠEN DILER IZ VRBASA: Policija mu u stanu pronašla drogu i vagicu!"
+  "UHAPŠEN DILER IZ VRBASA: Policija mu u stanu pronašla drogu i vagicu!",
+  "Uhapšen muškarac iz okoline Srbobrana: Policija pronašla marihuanu, semenke kanabisa i opremu za merenje",
+  "Muškarac iz Srbobrana uhapšen zbog droge: U stanu mu pronađena marihuana"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +87,6 @@
   "local": true,
   "alt": "Uhapšena dvojica Vršćana zbog sumnje na proizvodnju i prodaju droge"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
