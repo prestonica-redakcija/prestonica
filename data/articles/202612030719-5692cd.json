@@ -29,7 +29,7 @@
  ],
  "importance": 6,
  "published": "2026-12-03T06:19:53.642470+00:00",
- "updated": "2026-12-03T06:19:53.642470+00:00",
+ "updated": "2026-12-03T06:34:47.001138+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -42,11 +42,18 @@
    "url": "https://www.tanjug.rs/svet/politika/303083/rute-nato-ostaje-posvecen-kosovu-i-metohiji-kfor-nastavlja-da-garantuje-stabilnost/vest",
    "title": "Rute: NATO ostaje posvećen Kosovu i Metohiji, Kfor nastavlja da garantuje stabilnost",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1677039/rute-situaciji-kosovu-metohiji-kfor-procesu-optimizacije-snaga-nato-spreman-prilagodi-prisustvo-radi-ocuvanja-mira",
+   "title": "RUTE O SITUACIJI NA KOSOVU I METOHIJI: Kfor u procesu optimizacije snaga, NATO spreman da prilagodi prisustvo radi očuvanja mira",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Rute: NATO ostaje posvećen KiM, Kfor nastavlja da garantuje stabilnost",
-  "Rute: NATO ostaje posvećen Kosovu i Metohiji, Kfor nastavlja da garantuje stabilnost"
+  "Rute: NATO ostaje posvećen Kosovu i Metohiji, Kfor nastavlja da garantuje stabilnost",
+  "RUTE O SITUACIJI NA KOSOVU I METOHIJI: Kfor u procesu optimizacije snaga, NATO spreman da prilagodi prisustvo radi očuvanja mira"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Rute: NATO ostaje posvećen Kosovu i Metohiji, Kfor optimizuje raspored snaga"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

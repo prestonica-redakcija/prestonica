@@ -31,7 +31,7 @@
  ],
  "importance": 5,
  "published": "2026-12-03T06:19:53.642470+00:00",
- "updated": "2026-12-03T06:19:53.642470+00:00",
+ "updated": "2026-12-03T06:34:47.001138+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -44,11 +44,32 @@
    "url": "https://n1info.rs/vremenska-prognoza-3-decembar-2026/",
    "title": "RHMZ produžio upozorenje na jak jutarnji mraz, temperature do -15 stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10177269/vremenska-prognoza-temperature-padaju-do-14-stepeni",
+   "title": "SPREMITE SE ZA LEDENI UDAR! TEMPERATURE PADAJU DO -14, STIŽU MRAZ I POLEDICA: Oglasio se RHMZ za Kurir, evo šta nas čeka do kraja decembra",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/vremenska-prognoza-3-decembar-2026/",
+   "title": "RHMZ produžio upozorenje na jak jutarnji mraz, temperature do -15 stepeni",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/stanje-na-putevima-3-decembar-2026/",
+   "title": "AMSS upozorio na poledicu i maglu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "RHMZ: Upozorenje za područje Srbije na jak jutarnji mraz danas i sutra",
-  "RHMZ produžio upozorenje na jak jutarnji mraz, temperature do -15 stepeni"
+  "RHMZ produžio upozorenje na jak jutarnji mraz, temperature do -15 stepeni",
+  "SPREMITE SE ZA LEDENI UDAR! TEMPERATURE PADAJU DO -14, STIŽU MRAZ I POLEDICA: Oglasio se RHMZ za Kurir, evo šta nas čeka do kraja decembra",
+  "RHMZ produžio upozorenje na jak jutarnji mraz, temperature do -15 stepeni",
+  "AMSS upozorio na poledicu i maglu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +81,7 @@
   "local": false,
   "alt": "Golden sunrise over misty fields with distant trees",
   "link": "https://unsplash.com/@philhearing"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
