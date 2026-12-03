@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/biznis/biznis-vesti/253796/ruske-firme-gube-42-milijarde-rubalja-mesecno/vest": "2026-11-28T05:42:39.502057+00:00",
-  "https://www.kurir.rs/stars/10174515/naslednice-gorana-bregovica-ne-pricaju-na-srpskom-sve-3-su-razlicite-vere": "2026-11-28T05:42:39.502057+00:00",
   "https://www.danas.rs/zivot/poceo-bozicni-post-pravila-ishrana-obicaji/": "2026-11-28T05:57:22.206342+00:00",
   "https://n1info.rs/vesti/na-danasnji-dan-28-novembar-2026-godine/": "2026-11-28T05:57:22.206342+00:00",
   "https://www.kurir.rs/stars/10174771/vujadin-savic-poklonio-svoj-dres-aleks-korac": "2026-11-28T05:57:22.206342+00:00",
@@ -5601,18 +5599,14 @@
   "https://www.euronews.rs/biznis/biznis-vesti/254710/madarska-otkljucava-688-miliona-evra-za-projekte/vest": "2026-12-03T05:35:11.285288+00:00",
   "https://www.telegraf.rs/vesti/srbija/4444270-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-03T05:35:11.285288+00:00",
   "https://www.kurir.rs/vesti/beograd/10179648/gde-danas-mozete-dobrovoljno-da-date-krv-u-beogradu-i-srbiji": "2026-12-03T05:35:11.285288+00:00",
-  "https://www.kurir.rs/stars/10179508/taki-marinkovic-tvrdi-da-su-mu-ukrali-sina-kojeg-je-imao-pre-maje-marinkovic": "2026-12-03T05:35:11.285288+00:00"
+  "https://www.kurir.rs/stars/10179508/taki-marinkovic-tvrdi-da-su-mu-ukrali-sina-kojeg-je-imao-pre-maje-marinkovic": "2026-12-03T05:35:11.285288+00:00",
+  "https://www.danas.rs/vesti/ekonomija/milicevic-eps-ima-problema-sa-likvidnoscu-godisnje-se-gubi-cetiri-milijarde-kilovatsati-elektricne-energije/": "2026-12-03T05:50:05.409215+00:00",
+  "https://www.kurir.rs/zabava/zanimljivosti/10177003/oslednji-susret-nikole-tesle-i-mihajla-pupina": "2026-12-03T05:50:05.409215+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-02T14:58+00:00",
-   "novih": 7,
-   "ukupno": 6996,
-   "sekundi": 249.6
-  },
   {
    "vreme": "2026-12-02T15:13+00:00",
    "novih": 6,
@@ -5966,6 +5960,12 @@
    "novih": 1,
    "ukupno": 7160,
    "sekundi": 168.2
+  },
+  {
+   "vreme": "2026-12-03T05:51+00:00",
+   "novih": 1,
+   "ukupno": 7161,
+   "sekundi": 100.4
   }
  ],
  "licnosti_foto": {
@@ -9371,7 +9371,7 @@
    "slug": "dolovac-nalozila-nenadicu-da-postupa-po-prijavi-protiv-ygufqvojsza"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -36906,12 +36906,6 @@
   ],
   "istorija": [
    {
-    "t": 1795671505.3156817,
-    "id": "202611260150-2fe017",
-    "x": "2125826486833656153",
-    "link": false
-   },
-   {
     "t": 1795673375.2126431,
     "id": "202611260119-a2a3b4",
     "x": "2125834329746239838",
@@ -44889,7 +44883,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-03T05:36:27.332845+00:00",
+  "provereno": "2026-12-03T05:50:57.179471+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
