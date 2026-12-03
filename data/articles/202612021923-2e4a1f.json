@@ -26,17 +26,24 @@
  ],
  "importance": 7,
  "published": "2026-12-02T18:23:29.981912+00:00",
- "updated": "2026-12-02T18:23:29.981912+00:00",
+ "updated": "2026-12-03T15:02:07.761903+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/english/news/serbias-election-commission-approves-radomir-saicic-as-presidential-candidate/",
    "title": "Serbia’s Election Commission approves Radomir Saicic as presidential candidate",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4444807-predsednicki-kandidat-radomir-saicic-tokom-vikenda-obilazi-sedam-gradova-srbije",
+   "title": "Predsednički kandidat Radomir Saičić tokom vikenda obilazi sedam gradova Srbije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Serbia’s Election Commission approves Radomir Saicic as presidential candidate"
+  "Serbia’s Election Commission approves Radomir Saicic as presidential candidate",
+  "Predsednički kandidat Radomir Saičić tokom vikenda obilazi sedam gradova Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -47,5 +54,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "RIK potvrdio kandidaturu Radomira Saičića za predsednika Srbije"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
