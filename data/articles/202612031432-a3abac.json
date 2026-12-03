@@ -1,0 +1,55 @@
+{
+ "id": "202612031432-a3abac",
+ "slug": "model-gpt-6-2-astra-za-pet-sati-resio-najtezi-sajber-test-britanskog",
+ "kind": "vest",
+ "section": "svet",
+ "headline": "Model GPT-6.2 Astra za pet sati rešio najteži sajber-test britanskog instituta AISI",
+ "lead": "Model kompanije OpenAI savladao je najzahtevniji sajber-bezbednosni test britanskog Instituta za bezbednost veštačke inteligencije za pet sati i 18 minuta, iako se očekivalo da će zaštita izdržati mesecima. Britanski Nacionalni centar za sajber-bezbednost pozvao je organizacije da hitno preispitaju svoju otpornost, kako prenosi Kurir.",
+ "body": [
+  "Prema pisanju Kurira, GPT-6.2 Astra rešio je najteži test koji je AISI do sada osmislio. Timu ljudskih stručnjaka bilo je potrebno oko pet meseci da izradi sam izazov, a rešavanje je, prema objavljenim podacima, koštalo oko 50 dolara u AI tokenima.",
+  "Kurir navodi da model nije samo primenio poznate metode, već je osmislio i eksperimentalne taktike koje institut ranije nije video tokom testiranja. Izvršni direktor AISI-ja Henri de Zut priznao je da su rezultati iznenadili istraživače, koji su očekivali znatno duže vreme.",
+  "Piter Hejg, zamenik direktora za tehnologiju u britanskom Nacionalnom centru za sajber-bezbednost (NCSC), pozvao je organizacije da odmah provere sajber-otpornost. Po njegovim rečima, bezbednosne analize iz 2025. ili ranije možda više ne odražavaju stvarni rizik. Preporučeno je da se sa interneta isključe sistemi kojima veza nije neophodna, da se proveri zastarela infrastruktura i da se sprovode vežbe reagovanja na incidente.",
+  "Upozorenja dolaze nakon velikog hakerskog napada na britansko Ministarstvo za rad i penzije, zbog kojeg su milioni korisnika socijalnih davanja ostali bez pristupa pojedinim internet uslugama. Prema navodima iz izveštaja koje prenosi Kurir, napad je izveden uz pomoć veštačke inteligencije, a prekid je trajao više dana. Ministarstvo je saopštilo da radi na bezbednom obnavljanju usluga, dok britanska vlada, kako se navodi, još nije saopštila ko stoji iza napada.",
+  "OpenAI je saopštio da je AISI testirao verziju modela pre zvaničnog predstavljanja i da je model potom objavljen sa strožim ograničenjima za visokorizične sajber-zadatke. Kompanija navodi i da je za širi pristup uvela dodatne bezbednosne provere. Rezultati testa, prema tome, ne moraju odgovarati mogućnostima javno dostupnog izdanja."
+ ],
+ "tags": [
+  "veštačka inteligencija",
+  "sajber-bezbednost",
+  "OpenAI",
+  "AISI",
+  "NCSC",
+  "Velika Britanija"
+ ],
+ "people": [
+  "Henri de Zut",
+  "Piter Hejg"
+ ],
+ "places": [
+  "Velika Britanija"
+ ],
+ "importance": 5,
+ "published": "2026-12-03T13:32:24.417035+00:00",
+ "updated": "2026-12-03T13:32:24.417035+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/ai/10180410/ai-model-probio-zastitu-za-pet-sati",
+   "title": "AI srušio zaštitu za samo pet sati: Stručnjaci očekivali da će izdržati mesecima",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "AI srušio zaštitu za samo pet sati: Stručnjaci očekivali da će izdržati mesecima"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 1.885,
+ "image": {
+  "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y3liZXIlMjBzZWN1cml0eSUyMGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2V8ZW58MXwwfHx8MTc5NjMwNDg4OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Igor Omilaev",
+  "ilustracija": true,
+  "local": false,
+  "alt": "a computer chip with the letter a on top of it",
+  "link": "https://unsplash.com/@omilaev"
+ }
+}

@@ -37,7 +37,7 @@
  ],
  "importance": 7,
  "published": "2026-12-02T06:57:06.467161+00:00",
- "updated": "2026-12-02T11:10:38.413984+00:00",
+ "updated": "2026-12-03T13:32:24.417035+00:00",
  "sources": [
   {
    "name": "B92",
@@ -50,11 +50,18 @@
    "url": "https://www.kurir.rs/licni-stav/10178820/da-li-predsednik-moze-do-91-glasova",
    "title": "Da li predsednik može do 91% glasova?",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/sns-ce-popodne-odluciti-da-li-ce-ucestvovati-na-predsednickim-izborima/",
+   "title": "SNS će popodne odlučiti da li će učestvovati na predsedničkim izborima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Kako bi mogao da izgleda glasački listić? Saičić, Dačić, Šarović, Nestorović, Karić, Raguš...",
-  "Da li predsednik može do 91% glasova?"
+  "Da li predsednik može do 91% glasova?",
+  "SNS će popodne odlučiti da li će učestvovati na predsedničkim izborima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,6 +74,6 @@
   "alt": "a wooden sign on top of a wooden fence",
   "link": "https://unsplash.com/@jovanvasiljevic"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
