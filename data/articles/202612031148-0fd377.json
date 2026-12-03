@@ -31,7 +31,7 @@
  ],
  "importance": 7,
  "published": "2026-12-03T10:48:10.309054+00:00",
- "updated": "2026-12-03T11:03:07.339719+00:00",
+ "updated": "2026-12-03T11:18:29.103050+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -44,11 +44,25 @@
    "url": "https://n1info.rs/biznis/stojanovic-ograniciti-cenu-gasa-za-toplane-i-razliku-pokriti-iz-budzeta/",
    "title": "Stojanović: Ograničiti cenu gasa za toplane i razliku pokriti iz budžeta",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/srbija/10180401/poskupljenje-grejanja-u-novom-sadu",
+   "title": "OD 1. JANUARA SKUPLJE GREJANJE U NOVOM SADU: Ovo su nove cene, Gradsko veće Toplani dalo zeleno svetlo zbog skupljeg gasa i struje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/290268/gas-sve-skuplji-udruzenje-toplana-treba-uvesti-ogranicenje-cena/vest",
+   "title": "Gas sve skuplji; Udruženje toplana: Treba uvesti ograničenje cena",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Udruženje toplana: Treba ograničiti cene gasa za toplane i pokriti razliku iz budžeta",
-  "Stojanović: Ograničiti cenu gasa za toplane i razliku pokriti iz budžeta"
+  "Stojanović: Ograničiti cenu gasa za toplane i razliku pokriti iz budžeta",
+  "OD 1. JANUARA SKUPLJE GREJANJE U NOVOM SADU: Ovo su nove cene, Gradsko veće Toplani dalo zeleno svetlo zbog skupljeg gasa i struje",
+  "Gas sve skuplji; Udruženje toplana: Treba uvesti ograničenje cena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,6 +74,6 @@
   "local": true,
   "alt": "Udruženje toplana traži ograničenje cene gasa i pokrivanje razlike iz budžeta"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
