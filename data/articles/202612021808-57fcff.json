@@ -25,7 +25,7 @@
  "places": [],
  "importance": 5,
  "published": "2026-12-02T17:08:48.839708+00:00",
- "updated": "2026-12-03T15:02:07.761903+00:00",
+ "updated": "2026-12-03T17:46:06.216833+00:00",
  "sources": [
   {
    "name": "N1",
@@ -44,12 +44,19 @@
    "url": "https://n1info.rs/najave-emisija/n1-studio-live-izborna-ponuda/",
    "title": "N1 Studio Live: Izborna ponuda",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/video/novi-dan/press-dragan-delic-3122026/",
+   "title": "Press: Dragan Delić (3.12.2026)",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Press: Đorđe Vukadinović (2.12.2026)",
   "N1 Studio live (2.12.2026)",
-  "N1 Studio Live: Izborna ponuda"
+  "N1 Studio Live: Izborna ponuda",
+  "Press: Dragan Delić (3.12.2026)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,6 +69,6 @@
   "alt": "a sign on a sidewalk in front of a building",
   "link": "https://unsplash.com/@oksdesign"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

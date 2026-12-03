@@ -27,7 +27,7 @@
  ],
  "importance": 7,
  "published": "2026-12-03T14:47:00.015631+00:00",
- "updated": "2026-12-03T16:46:19.365934+00:00",
+ "updated": "2026-12-03T17:46:06.216833+00:00",
  "sources": [
   {
    "name": "N1",
@@ -40,11 +40,18 @@
    "url": "https://www.danas.rs/vesti/ekonomija/holandska-avio-kompanija-klm-obustavlja-letove-za-beograd/",
    "title": "Holandska avio-kompanija KLM obustavlja letove za Beograd",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/nis-se-oglasio-klm-obustava-letova/",
+   "title": "NIS se oglasio povodom najave KLM-a o obustavi letova",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "KLM obustavlja letove za Beograd zbog sankcija NIS-u",
-  "Holandska avio-kompanija KLM obustavlja letove za Beograd"
+  "Holandska avio-kompanija KLM obustavlja letove za Beograd",
+  "NIS se oglasio povodom najave KLM-a o obustavi letova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,6 +64,6 @@
   "alt": "white and blue KLM airplane during daytime",
   "link": "https://unsplash.com/@michaelfousert"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
