@@ -31,17 +31,38 @@
  ],
  "importance": 5,
  "published": "2026-12-03T10:48:10.309054+00:00",
- "updated": "2026-12-03T10:48:10.309054+00:00",
+ "updated": "2026-12-03T11:03:07.339719+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/svet/303132/akcije-envidije-u-padu-nakon-saslusanja-huangadolar-na-najvisem-nivou-od-marta-2025/vest",
    "title": "Akcije Envidije u padu nakon saslušanja Huanga,dolar na najvišem nivou od marta 2025.",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/290256/evro-pao-najnizi-nivo-od-marta-2025-godine/vest",
+   "title": "Evro pao",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1677152/evro-pao-najnizi-nivo-prema-dolaru-marta-2025-godine",
+   "title": "Evro pao na najniži nivo prema dolaru od marta 2025. godine",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4444582-evro-pao-na-najnizi-nivo-prema-dolaru-od-marta-2025-godine",
+   "title": "Evro pao na najniži nivo prema dolaru od marta 2025. godine",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Akcije Envidije u padu nakon saslušanja Huanga,dolar na najvišem nivou od marta 2025."
+  "Akcije Envidije u padu nakon saslušanja Huanga,dolar na najvišem nivou od marta 2025.",
+  "Evro pao",
+  "Evro pao na najniži nivo prema dolaru od marta 2025. godine",
+  "Evro pao na najniži nivo prema dolaru od marta 2025. godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -53,5 +74,7 @@
   "local": false,
   "alt": "A digital financial candlestick chart showing market trends on a dark screen",
   "link": "https://unsplash.com/@toti1996"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

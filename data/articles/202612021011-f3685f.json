@@ -32,7 +32,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T09:11:22.998286+00:00",
- "updated": "2026-12-03T10:03:35.439216+00:00",
+ "updated": "2026-12-03T11:03:07.339719+00:00",
  "sources": [
   {
    "name": "N1",
@@ -87,6 +87,12 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4444546-advokat-iz-kursumlije-ponovo-uhapsen-zbog-sumnje-na-prevaru-sa-nekretninama-pribavio-korist-od-35-miliona",
    "title": "Advokat iz Kuršumlije ponovo uhapšen zbog sumnje na prevaru sa nekretninama: Pribavio korist od 35 miliona",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10180341/advokat-ostetio-vlasnika-parcela-za-35-miliona-dinara",
+   "title": "MULJAO SA PARCELAMA NA KOPAONIKU, ŠTETA 35 MILIONA: Novi detalji hapšenja advokata iz Kuršumlije (video)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -98,7 +104,8 @@
   "MUP: Uhapšen advokat iz Kuršumlije, sumnjiči se za falsifikovanje isprave i zloupotrebu službenog položaja",
   "Advokat uhapšen zbog falsifikovanja i zloupotrebe položaja",
   "MUP: Uhapšen advokat iz Kuršumlije zbog sumnje na zloupotrebe i falfikovanje",
-  "Advokat iz Kuršumlije ponovo uhapšen zbog sumnje na prevaru sa nekretninama: Pribavio korist od 35 miliona"
+  "Advokat iz Kuršumlije ponovo uhapšen zbog sumnje na prevaru sa nekretninama: Pribavio korist od 35 miliona",
+  "MULJAO SA PARCELAMA NA KOPAONIKU, ŠTETA 35 MILIONA: Novi detalji hapšenja advokata iz Kuršumlije (video)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -110,6 +117,6 @@
   "local": true,
   "alt": "Uhapšen advokat iz Kuršumlije zbog sumnje da je falsifikovanjem prepisao sedam parcela"
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
