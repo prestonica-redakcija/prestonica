@@ -34,7 +34,7 @@
  ],
  "importance": 5,
  "published": "2026-12-03T17:31:10.379853+00:00",
- "updated": "2026-12-03T20:15:30.302108+00:00",
+ "updated": "2026-12-03T20:30:07.452254+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,12 +53,26 @@
    "url": "https://www.tanjug.rs/svet/politika/303339/lavrov-moskva-veruje-da-je-transkript-razgovora-makrona-i-bernama-autentican/vest",
    "title": "Lavrov: Moskva veruje da je transkript razgovora Makrona i Bernama autentičan",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/303339/lavrov-moskva-ne-vidi-svrhu-pregovora-sa-evropom-nakon-razgovora-makrona-i-bernama/vest",
+   "title": "Lavrov: Moskva ne vidi svrhu pregovora sa Evropom nakon razgovora Makrona i Bernama",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10181143/lavrov-snimak-transkript-razgovora-makrona-i-bernama-autentican",
+   "title": "LAVROV: Moskva veruje da je transkript razgovora Makrona i Bernama autentičan",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Francuska o razgovoru Makrona i Bernama: Putovanje kroz vreme ipak postoji",
   "FRANCUZI ISMEJALI RUSE Stigla reakcija o navodnom transkriptu razgovora Makrona i Bernama! Svi gledaju u detalj na dokumentu \"Putovanje kroz vreme ipak postoji\"",
-  "Lavrov: Moskva veruje da je transkript razgovora Makrona i Bernama autentičan"
+  "Lavrov: Moskva veruje da je transkript razgovora Makrona i Bernama autentičan",
+  "Lavrov: Moskva ne vidi svrhu pregovora sa Evropom nakon razgovora Makrona i Bernama",
+  "LAVROV: Moskva veruje da je transkript razgovora Makrona i Bernama autentičan"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +84,6 @@
   "local": true,
   "alt": "Pariz i London odbacili navodni transkript Makrona i Bernama, Moskva tvrdi da je autentičan"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
