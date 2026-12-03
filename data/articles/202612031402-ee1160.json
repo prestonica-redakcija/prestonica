@@ -27,7 +27,7 @@
  ],
  "importance": 3,
  "published": "2026-12-03T13:02:33.495439+00:00",
- "updated": "2026-12-03T14:02:13.015827+00:00",
+ "updated": "2026-12-03T14:17:05.054517+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -40,11 +40,18 @@
    "url": "https://nova.rs/vesti/hronika/drzavnom-sekretaru-i-visokom-funkcioneru-sps-iz-automobila-u-leskovcu-ukradeno-40000-evra-uhapsen-njegov-kolega-iz-stranke/",
    "title": "Državnom sekretaru i visokom funkcioneru SPS iz automobila u Leskovcu ukradeno 40.000 evra: Uhapšen njegov kolega iz stranke",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4444771-iz-vozila-ukrali-42000-evra-uhapsen-muskarac-u-leskovcu-za-drugim-osumnjicenim-se-traga",
+   "title": "Iz vozila ukrali 42.000 evra! Uhapšen muškarac u Leskovcu, za drugim osumnjičenim se traga",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "VISOKOM FUNKCIONERU SPS IZ LESKOVCA UKRALI VIŠE OD 40.000 EVRA: Uhapšen partijski kolega, evo gde su bile pare",
-  "Državnom sekretaru i visokom funkcioneru SPS iz automobila u Leskovcu ukradeno 40.000 evra: Uhapšen njegov kolega iz stranke"
+  "Državnom sekretaru i visokom funkcioneru SPS iz automobila u Leskovcu ukradeno 40.000 evra: Uhapšen njegov kolega iz stranke",
+  "Iz vozila ukrali 42.000 evra! Uhapšen muškarac u Leskovcu, za drugim osumnjičenim se traga"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,6 +63,6 @@
   "local": true,
   "alt": "Leskovac: iz automobila funkcionera socijalista ukradeno preko 40.000 evra, uhapšen osumnjičeni"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
