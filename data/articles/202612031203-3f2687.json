@@ -31,7 +31,7 @@
  ],
  "importance": 6,
  "published": "2026-12-03T11:03:07.339719+00:00",
- "updated": "2026-12-03T11:18:29.103050+00:00",
+ "updated": "2026-12-03T11:33:13.563941+00:00",
  "sources": [
   {
    "name": "N1",
@@ -44,11 +44,18 @@
    "url": "https://www.tanjug.rs/srbija/hronika/303167/gasi-ponovo-uhapsen-nasim-haradinaj-po-nalogu-specijalnog-suda/vest",
    "title": "Gaši: Ponovo uhapšen Nasim Haradinaj po nalogu Specijalnog suda",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/kosovo/290276/ponovo-uhapsen-nasim-haradinaj/vest",
+   "title": "Uhapšen Haradinaj",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Nasim Haradinaj ponovo uhapšen po nalogu Specijalnog tužilaštva u Hagu",
-  "Gaši: Ponovo uhapšen Nasim Haradinaj po nalogu Specijalnog suda"
+  "Gaši: Ponovo uhapšen Nasim Haradinaj po nalogu Specijalnog suda",
+  "Uhapšen Haradinaj"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,6 +68,6 @@
   "alt": "Brick building entrance with \"curner 72 court\" sign",
   "link": "https://unsplash.com/@djosse"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
