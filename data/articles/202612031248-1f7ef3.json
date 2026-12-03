@@ -23,17 +23,24 @@
  ],
  "importance": 4,
  "published": "2026-12-03T11:48:06.599784+00:00",
- "updated": "2026-12-03T11:48:06.599784+00:00",
+ "updated": "2026-12-03T13:02:33.495439+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/beograd-oboleli-od-bolesti-slicnih-gripu/",
    "title": "U Beogradu za nedelju dana 14,9 odsto više obolelih od bolesti sličnih gripu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303204/u-beogradu-za-nedelju-dana-14-9-odsto-vise-obolelih-od-bolesti-slicnih-gripu/vest",
+   "title": "U Beogradu za nedelju dana 14, 9 odsto više obolelih od bolesti sličnih gripu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "U Beogradu za nedelju dana 14,9 odsto više obolelih od bolesti sličnih gripu"
+  "U Beogradu za nedelju dana 14,9 odsto više obolelih od bolesti sličnih gripu",
+  "U Beogradu za nedelju dana 14, 9 odsto više obolelih od bolesti sličnih gripu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -45,5 +52,7 @@
   "local": false,
   "alt": "Doctor writing on a patient's chart",
   "link": "https://unsplash.com/@silverkblack"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -26,7 +26,7 @@
  ],
  "importance": 7,
  "published": "2026-12-03T09:33:40.392456+00:00",
- "updated": "2026-12-03T10:03:35.439216+00:00",
+ "updated": "2026-12-03T13:02:33.495439+00:00",
  "sources": [
   {
    "name": "N1",
@@ -51,13 +51,20 @@
    "url": "https://biznis.telegraf.rs/info-biz/4444522-eds-porucuje-eps-u-objasnjenje-za-poskupljenje-elektricne-energije-je-besmisleno",
    "title": "EDS poručuje EPS-u: Objašnjenje za poskupljenje električne energije je besmisleno",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/303146/eds-objasnjenje-eps-a-da-poskupljenje-traze-i-zbog-troskova-distribucije-besmisleno/vest",
+   "title": "EDS: Objašnjenje EPS-a da poskupljenje traže i zbog troškova distribucije besmisleno",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "EDS: EPS poskupljenje struje pravda neosnovanim tvrdnjama",
   "Elektroditribucija: Besmisleno je obrazloženje EPS-a za poskupljenje struje",
   "EDS: Besmislena tvrdnja EPS-a da traži poskupljenje struje zbog gubitaka na mreži",
-  "EDS poručuje EPS-u: Objašnjenje za poskupljenje električne energije je besmisleno"
+  "EDS poručuje EPS-u: Objašnjenje za poskupljenje električne energije je besmisleno",
+  "EDS: Objašnjenje EPS-a da poskupljenje traže i zbog troškova distribucije besmisleno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +77,6 @@
   "alt": "photo of truss towers",
   "link": "https://unsplash.com/@matthewhenry"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

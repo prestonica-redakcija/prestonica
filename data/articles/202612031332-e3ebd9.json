@@ -24,7 +24,7 @@
  "places": [],
  "importance": 7,
  "published": "2026-12-03T12:32:36.987405+00:00",
- "updated": "2026-12-03T12:32:36.987405+00:00",
+ "updated": "2026-12-03T13:02:33.495439+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -37,11 +37,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444665-nece-biti-najavljenog-povecanja-plata-u-prosveti-ministarstvo-prosvete-objavilo-da-ga-prepusta-novoj-vladi",
    "title": "Neće biti najavljenog povećanja plata u prosveti! Ministarstvo prosvete objavilo da ga prepušta novoj vladi",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/nista-od-obecanog-povecanja-plata-prosvetnim-radnicima-ministarstvo-prosvete-prepusta-odluku-novoj-vlasti/",
+   "title": "Ništa od obećanog povećanja plata prosvetnim radnicima: Ministarstvo prosvete prepušta odluku novoj vlasti",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ministarstvo prosvete: O povećanju plata prosvetnim radnicima odlučivaće nova Vlada",
-  "Neće biti najavljenog povećanja plata u prosveti! Ministarstvo prosvete objavilo da ga prepušta novoj vladi"
+  "Neće biti najavljenog povećanja plata u prosveti! Ministarstvo prosvete objavilo da ga prepušta novoj vladi",
+  "Ništa od obećanog povećanja plata prosvetnim radnicima: Ministarstvo prosvete prepušta odluku novoj vlasti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -53,5 +60,7 @@
   "local": false,
   "alt": "empty classroom with desks and chalkboard",
   "link": "https://unsplash.com/@ivalex"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
