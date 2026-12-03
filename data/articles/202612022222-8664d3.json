@@ -37,7 +37,7 @@
  ],
  "importance": 4,
  "published": "2026-12-02T21:22:46.975658+00:00",
- "updated": "2026-12-02T23:22:11.552670+00:00",
+ "updated": "2026-12-03T08:34:06.235315+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,12 +56,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4444335-sud-u-njujorku-odobrio-nagodbu-od-35-miliona-dolara-za-zrtve-dzefrija-epstajna",
    "title": "Sud u Njujorku odobrio nagodbu od 35 miliona dolara za žrtve Džefrija Epstajna",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/planeta/254807/jos-35-miliona-dolara-za-zrtve-dzefrija-epstina/vest",
+   "title": "Još 35 miliona dolara za žrtve Džefrija Epstina: Sud odobrio kolektivnu nagodbu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Američki sud odobrio nagodbu od 35 miliona dolara za žrtve Džefrija Epstajna",
   "Sud odobrio nagodbu od 35 miliona dolara za žrtve Džefrija Epstina",
-  "Sud u Njujorku odobrio nagodbu od 35 miliona dolara za žrtve Džefrija Epstajna"
+  "Sud u Njujorku odobrio nagodbu od 35 miliona dolara za žrtve Džefrija Epstajna",
+  "Još 35 miliona dolara za žrtve Džefrija Epstina: Sud odobrio kolektivnu nagodbu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +80,6 @@
   "local": true,
   "alt": "Američki sud konačno odobrio nagodbu od 35 miliona dolara za Epstinove žrtve"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
