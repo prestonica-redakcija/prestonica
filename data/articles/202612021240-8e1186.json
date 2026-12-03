@@ -25,7 +25,7 @@
  ],
  "importance": 2,
  "published": "2026-12-02T11:40:24.884944+00:00",
- "updated": "2026-12-03T11:03:07.339719+00:00",
+ "updated": "2026-12-03T18:15:58.485940+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -56,6 +56,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4444596-zemljotres-pogodio-bugarsku",
    "title": "Zemljotres pogodio Bugarsku",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4444945-zemljotres-magnitude-53-stepena-po-rihteru-pogodio-panamu",
+   "title": "Zemljotres magnitude 5,3 stepena po Rihteru pogodio Panamu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -63,7 +69,8 @@
   "Kurilska ostrva pogodio zemljotres",
   "Hrvatsku pogodio hladni talas: Izmereno minus 12,2 stepena, izdato upozorenje za većinu zemlje",
   "Kurilska ostrva pogodio zemljotres jačine 5,1 stepen",
-  "Zemljotres pogodio Bugarsku"
+  "Zemljotres pogodio Bugarsku",
+  "Zemljotres magnitude 5,3 stepena po Rihteru pogodio Panamu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +83,6 @@
   "alt": "huge wave at daytime",
   "link": "https://unsplash.com/@tdederichs"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
