@@ -35,7 +35,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T06:19:53.642470+00:00",
- "updated": "2026-12-04T06:41:42.804847+00:00",
+ "updated": "2026-12-04T06:56:32.335359+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -90,6 +90,12 @@
    "url": "https://insajder.net/prenosimo/u-srbiji-jutro-veoma-hladno-temperatura-i-do-minus-14-stepeni",
    "title": "U Srbiji jutro veoma hladno, temperatura i do minus 14 stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/ovog-jutra-14-stepeni-a-evo-da-li-ce-biti-u-srbiji-biti-ledeno-sve-do-nove-godine/",
+   "title": "Ovog jutra -14 stepeni, a evo da li će u Srbiji biti ledeno sve do Nove godine",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -101,7 +107,8 @@
   "Hladno jutro, magla u pojedinim delovima Srbije, najviša temperatura do dva stepena",
   "Magla, mraz i poledica u Srbiji, dnevna temperatura do dva stepena",
   "U Srbiji ujutru i do -14 stepeni, tokom dana oblačno i hladno",
-  "U Srbiji jutro veoma hladno, temperatura i do minus 14 stepeni"
+  "U Srbiji jutro veoma hladno, temperatura i do minus 14 stepeni",
+  "Ovog jutra -14 stepeni, a evo da li će u Srbiji biti ledeno sve do Nove godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -114,8 +121,8 @@
   "alt": "bokeh photography of thermometer on plant",
   "link": "https://unsplash.com/@sumekler"
  },
- "novo_od_pisanja": 3,
- "boost": 1.56,
+ "novo_od_pisanja": 4,
+ "boost": 1.6,
  "prepisano": "2026-12-03T23:43:52.864261+00:00",
  "verzija": 2
 }
