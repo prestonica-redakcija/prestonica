@@ -3,28 +3,29 @@
  "slug": "elektronski-dnevnik-nedostupan-zbog-tehnicke-nadogradnje-ministarstvo",
  "kind": "vest",
  "section": "drustvo",
- "headline": "Elektronski dnevnik nedostupan zbog tehničke nadogradnje, Ministarstvo prosvete ne navodi rok",
- "lead": "Nastavnici, učenici i roditelji od juče ne mogu da pristupe elektronskom dnevniku esDnevnik, a Ministarstvo prosvete navodi da je razlog tehnička nadogradnja. Kako piše Insajder, nije saopšteno kada se očekuje ponovno pokretanje sistema.",
+ "headline": "EsDnevnik i dalje nedostupan, prijava za treći test mature samo pisanim putem u školi",
+ "lead": "Ministarstvo prosvete saopštilo je da radi na ponovnom uspostavljanju sistema esDnevnik, ali rok i dalje nije naveden. Do tada roditelji osmaka dete za treći test na maloj maturi mogu da prijave samo pisanim putem u matičnoj školi.",
  "body": [
-  "Prema pisanju Insajdera, Ministarstvo prosvete je u kratkom saopštenju navelo da esDnevnik zbog tehničke nadogradnje neće biti dostupan u narednom periodu. Dodaje se da je Ministarstvo u kontaktu sa nadležnim službama kako bi sistem što pre ponovo proradio.",
-  "Insajder navodi da Ministarstvo nije saopštilo kakva je nadogradnja u pitanju, niti kada se očekuje da sistem ponovo radi.",
-  "Gašenje sistema usledilo je dan nakon što su razredne starešine dobile obaveštenje da od subote, 5. decembra, neće moći da se prijave u elektronski dnevnik ako ne uključe dvofaktorsku autentifikaciju, odnosno dodatni korak zaštite pri prijavi. To piše portal Zelena učionica, koji prenosi Insajder.",
-  "Prema objašnjenjima koja navodi Zelena učionica, za dvofaktorsku autentifikaciju nastavnicima bi bili potrebni tokeni, a ako ih nemaju, mobilni telefon sa posebnom aplikacijom.",
-  "Oglasile su se i nastavničke organizacije. Edu forum je, navodi Insajder, zatražio od Ministarstva da nastavnicima obezbedi tehničke uslove za dvofaktorsku autentifikaciju i da do tada odloži njeno uvođenje."
+  "Prema saopštenju Ministarstva prosvete, koje prenosi Telegraf, esDnevnik je privremeno nedostupan zbog tehničke nadogradnje i primene dodatnih mera zaštite. Ministarstvo navodi da u saradnji sa nadležnim službama aktivno radi na ponovnom uspostavljanju pristupa.",
+  "Korisnici će, kako se navodi u saopštenju, biti blagovremeno obavešteni o ponovnom radu sistema nakon što budu završene sve neophodne tehničke i bezbednosne provere. Ministarstvo najavljuje da će sistem proraditi uz pojačane mere zaštite pristupa. Kao i ranije, nije naveden datum kada se to očekuje.",
+  "Ministarstvo podseća da je u toku prijava učenika osmog razreda za treći test na maloj maturi za školsku 2026/2027. godinu, koja traje do 30. decembra 2026. godine. Prijava je predviđena elektronski, preko portala Moja srednja škola uz nalog za esDnevnik, ili neposredno u školi.",
+  "Zbog trenutne nemogućnosti pristupa esDnevniku, roditelji koji žele da prijave dete u ovom trenutku to mogu da učine samo pisanim putem u matičnoj školi, navodi se u saopštenju Ministarstva prosvete.",
+  "Nastavnici, učenici i roditelji ne mogu da pristupe esDnevniku od juče. Insajder je ranije pisao da Ministarstvo nije objasnilo kakva je nadogradnja u pitanju. Gašenje sistema usledilo je dan nakon obaveštenja razrednim starešinama da od subote, 5. decembra, neće moći da se prijave bez dvofaktorske autentifikacije, piše Zelena učionica, koju prenosi Insajder.",
+  "Prema objašnjenjima Zelene učionice, nastavnicima bi za to bili potrebni tokeni, a ako ih nemaju, mobilni telefon sa posebnom aplikacijom. Edu forum je, navodi Insajder, zatražio da Ministarstvo obezbedi tehničke uslove i da do tada odloži uvođenje dvofaktorske autentifikacije."
  ],
  "tags": [
-  "elektronski dnevnik",
   "esDnevnik",
   "Ministarstvo prosvete",
+  "mala matura",
   "dvofaktorska autentifikacija",
-  "Edu forum",
-  "škole"
+  "treći test",
+  "Edu forum"
  ],
  "people": [],
  "places": [],
  "importance": 5,
  "published": "2026-12-04T12:09:12.448888+00:00",
- "updated": "2026-12-04T15:23:01.120342+00:00",
+ "updated": "2026-12-04T15:37:51.675138+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -49,13 +50,20 @@
    "url": "https://insajder.net/prenosimo/ministarstvo-prosvete-objavilo-rezultate-konkursa-za-ucenicke-stipendije-i-kredite",
    "title": "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4445538-ministarstvo-prosvete-o-gasenju-elektronskih-dnevnika-kako-roditelji-mogu-da-prijave-osmake-za-treci-test",
+   "title": "Ministarstvo prosvete o gašenju elektronskih dnevnika: Kako roditelji mogu da prijave osmake za treći test",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Ministarstvo prosvete objavilo da elektronski dnevnik neće biti dostupan u narednom periodu",
   "Važno za roditelje i učenike; Elektronski dnevnik u Srbiji neće raditi u narednom periodu",
   "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite",
-  "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite"
+  "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite",
+  "Ministarstvo prosvete o gašenju elektronskih dnevnika: Kako roditelji mogu da prijave osmake za treći test"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,6 +75,8 @@
   "local": true,
   "alt": "Elektronski dnevnik nedostupan zbog tehničke nadogradnje, Ministarstvo prosvete ne navodi rok"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 0,
+ "boost": 1.32,
+ "prepisano": "2026-12-04T15:37:51.675138+00:00",
+ "verzija": 2
 }
