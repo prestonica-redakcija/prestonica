@@ -29,7 +29,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T08:25:51.609937+00:00",
- "updated": "2026-12-04T08:25:51.609937+00:00",
+ "updated": "2026-12-04T08:55:31.394811+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -42,11 +42,25 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4445139-uzela-114-miliona-od-novog-sada-i-vojvodine-za-14-projekata-a-nijedan-dogadjaj-se-nikad-nije-odrzao",
    "title": "Uzela 11,4 miliona od Novog Sada i Vojvodine za 14 projekata, a nijedan događaj se nikad nije održao",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/uhapsena-zastupnica-proakte-uzela-114-miliona-dinara-za-14-projekata-koje-nije-realizovala/",
+   "title": "Uhapšena zastupnica „Proakte“: Uzela 11,4 miliona dinara za 14 projekata koje nije realizovala",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/uhapsena-zastupnica-novosadskog-udruzenja-proakta/",
+   "title": "Uhapšena zastupnica novosadskog udruženja „Proakta“: Osumnjičena za zloupotrebu više od 11 miliona dinara",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "HAPŠENJE U NOVOM SADU ZBOG ZLOUPOTREBE POLOŽAJA: Uzela milione od Novog Sada za 14 projekata, a nijedan događaj nije održan",
-  "Uzela 11,4 miliona od Novog Sada i Vojvodine za 14 projekata, a nijedan događaj se nikad nije održao"
+  "Uzela 11,4 miliona od Novog Sada i Vojvodine za 14 projekata, a nijedan događaj se nikad nije održao",
+  "Uhapšena zastupnica „Proakte“: Uzela 11,4 miliona dinara za 14 projekata koje nije realizovala",
+  "Uhapšena zastupnica novosadskog udruženja „Proakta“: Osumnjičena za zloupotrebu više od 11 miliona dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +72,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Great_City_Hospital_of_Novi_Sad.jpg",
   "alt": "Uhapšena zastupnica udruženja „PROAKTA“ zbog sumnje da je oštetila budžete za 11,4 miliona dinara"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
