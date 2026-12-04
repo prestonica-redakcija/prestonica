@@ -29,7 +29,7 @@
  ],
  "importance": 5,
  "published": "2026-12-03T17:01:09.007007+00:00",
- "updated": "2026-12-03T18:30:46.070546+00:00",
+ "updated": "2026-12-04T08:40:45.742886+00:00",
  "sources": [
   {
    "name": "N1",
@@ -42,11 +42,18 @@
    "url": "https://n1info.rs/english/news/serbian-progressive-party-main-board-votes-to-boycott-presidential-election/",
    "title": "Serbian Progressive Party Main Board votes to boycott presidential election",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Politico Europe",
+   "url": "https://www.politico.eu/article/serbia-aleksandar-vucic-party-boycott-president-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "title": "Vučić’s party to boycott Serbia’s presidential election",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "N1 barred from Serbian Progressive Party Main Board meeting",
-  "Serbian Progressive Party Main Board votes to boycott presidential election"
+  "Serbian Progressive Party Main Board votes to boycott presidential election",
+  "Vučić’s party to boycott Serbia’s presidential election"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,6 +66,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Glavni_odbor_SPS,_Beograd.jpg",
   "alt": "Ekipi N1 zabranjen ulazak na sednicu Glavnog odbora SNS u Beogradskoj areni"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
