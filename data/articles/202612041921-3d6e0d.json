@@ -28,7 +28,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T18:21:51.005732+00:00",
- "updated": "2026-12-04T18:21:51.005732+00:00",
+ "updated": "2026-12-04T18:51:50.179270+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -41,11 +41,25 @@
    "url": "https://www.telegraf.rs/vesti/svet/4445620-kristin-lagard-izabrana-za-predsednicu-svetskog-ekonomskog-foruma",
    "title": "Kristin Lagard izabrana za predsednicu Svetskog ekonomskog foruma",
    "spektar": "vlast"
+  },
+  {
+   "name": "Politico Europe",
+   "url": "https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "title": "ECB’s Lagarde is heading to Davos",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/255089/kristin-lagard-na-celu-svetskog-ekonomskog-foruma/vest",
+   "title": "Kristin Lagard izabrana za predsednicu Svetskog ekonomskog foruma: Preuzima vođenje skupa u Davosu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Kristin Lagard izabrana za sledeću predsednicu Svetskog ekonomskog foruma",
-  "Kristin Lagard izabrana za predsednicu Svetskog ekonomskog foruma"
+  "Kristin Lagard izabrana za predsednicu Svetskog ekonomskog foruma",
+  "ECB’s Lagarde is heading to Davos",
+  "Kristin Lagard izabrana za predsednicu Svetskog ekonomskog foruma: Preuzima vođenje skupa u Davosu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +72,7 @@
   "link": "https://commons.wikimedia.org/wiki/File:Lagarde,_Christine_(official_portrait_2011).jpg",
   "osoba": "Kristin Lagard",
   "alt": "Kristin Lagard izabrana za predsednicu Svetskog ekonomskog foruma"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
