@@ -35,7 +35,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T06:19:53.642470+00:00",
- "updated": "2026-12-04T15:08:04.348320+00:00",
+ "updated": "2026-12-04T17:22:17.602093+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -126,6 +126,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4445397-opasna-pojava-do-kraja-dana-ocekuje-pojedine-delove-srbije-u-najvecoj-opasnost-gradovi-i-nizi-predeli",
    "title": "Opasna pojava do kraja dana očekuje pojedine delove Srbije: U najvećoj opasnost gradovi i niži predeli",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/putevi-srbije-upozorili-vozace-na-poledicu-i-maglu/",
+   "title": "Putevi Srbije upozorili vozače na poledicu i maglu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/putevi-srbije-upozorili-vozace-na-poledicu-i-maglu/",
+   "title": "Putevi Srbije upozorili vozače na poledicu i maglu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -143,7 +155,9 @@
   "Srbiju okovao ledeni talas: U Sjenici -19 stepeni; RHMZ izdao narandžasto upozorenje",
   "Minus 19 u Sjenici, minus 5 u Beogradu: RHMZ upozorava na jak jutarnji mraz širom zemlje",
   "Nova najava RHMZ nakon ledenog jutra u Srbiji",
-  "Opasna pojava do kraja dana očekuje pojedine delove Srbije: U najvećoj opasnost gradovi i niži predeli"
+  "Opasna pojava do kraja dana očekuje pojedine delove Srbije: U najvećoj opasnost gradovi i niži predeli",
+  "Putevi Srbije upozorili vozače na poledicu i maglu",
+  "Putevi Srbije upozorili vozače na poledicu i maglu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -156,7 +170,7 @@
   "alt": "bokeh photography of thermometer on plant",
   "link": "https://unsplash.com/@sumekler"
  },
- "novo_od_pisanja": 9,
+ "novo_od_pisanja": 11,
  "boost": 1.6,
  "prepisano": "2026-12-03T23:43:52.864261+00:00",
  "verzija": 2
