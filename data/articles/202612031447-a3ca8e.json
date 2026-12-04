@@ -24,7 +24,7 @@
  ],
  "importance": 5,
  "published": "2026-12-03T13:47:14.982429+00:00",
- "updated": "2026-12-04T09:55:03.995181+00:00",
+ "updated": "2026-12-04T21:35:52.181747+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -43,12 +43,26 @@
    "url": "https://biznis.telegraf.rs/info-biz/4445214-pala-cena-nafte",
    "title": "Pala cena nafte",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/303607/nafta-pojeftinila-vise-od-dva-odsto-brent-na-906-dolara-po-barelu/vest",
+   "title": "Nafta pojeftinila više od dva odsto, Brent na 90,6 dolara po barelu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/nafta-pojeftinila-vise-od-dva-odsto-brent-na-906-dolara-po-barelu",
+   "title": "Nafta pojeftinila više od dva odsto, Brent na 90,6 dolara po barelu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vrednost tržišta kriptovaluta pala ispod dva biliona USD, strah od kvantnih računara",
   "Cene nafte pale na ispod 93 dolara po barelu",
-  "Pala cena nafte"
+  "Pala cena nafte",
+  "Nafta pojeftinila više od dva odsto, Brent na 90,6 dolara po barelu",
+  "Nafta pojeftinila više od dva odsto, Brent na 90,6 dolara po barelu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,6 +74,6 @@
   "local": true,
   "alt": "Tržište kriptovaluta palo ispod dva biliona dolara zbog straha od kvantnih računara"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
