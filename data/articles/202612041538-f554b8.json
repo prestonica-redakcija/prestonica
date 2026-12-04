@@ -32,7 +32,7 @@
  ],
  "importance": 6,
  "published": "2026-12-04T14:38:05.034099+00:00",
- "updated": "2026-12-04T14:38:05.034099+00:00",
+ "updated": "2026-12-04T15:08:04.348320+00:00",
  "sources": [
   {
    "name": "N1",
@@ -45,11 +45,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4445488-oglasilo-se-ministarstvo-odbrane-odbacuju-navode-u-medijima-koji-se-odnose-na-pokusaj-zloupotrebe-vojske",
    "title": "Oglasilo se Ministarstvo odbrane: Odbacuju navode u medijima koji se odnose na pokušaj zloupotrebe Vojske",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/ministarstvo-odbrane-zlonamerni-i-netacni-navodi-medija-o-pokusaju-zloupotrebe-vojske-u-noci-izbora/",
+   "title": "Ministarstvo odbrane: Zlonamerni i netačni navodi medija o pokušaju zloupotrebe vojske u noći izbora",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ministarstvo odbrane odbacuje navode o planovima za izazivanje panike u izbornoj noći 25. oktobra",
-  "Oglasilo se Ministarstvo odbrane: Odbacuju navode u medijima koji se odnose na pokušaj zloupotrebe Vojske"
+  "Oglasilo se Ministarstvo odbrane: Odbacuju navode u medijima koji se odnose na pokušaj zloupotrebe Vojske",
+  "Ministarstvo odbrane: Zlonamerni i netačni navodi medija o pokušaju zloupotrebe vojske u noći izbora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "local": false,
   "alt": "man in black jacket standing near flag of us a during daytime",
   "link": "https://unsplash.com/@ivalex"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
