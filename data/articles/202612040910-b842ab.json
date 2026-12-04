@@ -25,7 +25,7 @@
  ],
  "importance": 3,
  "published": "2026-12-04T08:10:50.460829+00:00",
- "updated": "2026-12-04T08:10:50.460829+00:00",
+ "updated": "2026-12-04T08:25:51.609937+00:00",
  "sources": [
   {
    "name": "N1",
@@ -38,11 +38,32 @@
    "url": "https://nova.rs/vesti/hronika/prevrnula-se-cisterna-na-auto-putu-kod-novog-sada-video/",
    "title": "Prevrnula se cisterna na auto-putu kod Novog Sada VIDEO",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/303401/prevrnula-se-cisterna-na-auto-putu-kod-novog-sada-otezan-saobracaj/vest",
+   "title": "Prevrnula se cisterna na auto-putu kod Novog Sada, otežan saobraćaj",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4445149-prevrnula-se-cisterna-sa-kiselinom-udes-na-auto-putu-kod-novog-sada",
+   "title": "Prevrnula se cisterna sa kiselinom: Udes na auto-putu kod Novog Sada",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10181315/prevrnula-se-cisterna-novi-sad-auto-put",
+   "title": "PREVRNULA SE CISTERNA NA AUTO-PUTU KOD NOVOG SADA: Pogledajte snimak sa mesta nesreće (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "(VIDEO) Prevrnula se cisterna na auto-putu kod Novog Sada",
-  "Prevrnula se cisterna na auto-putu kod Novog Sada VIDEO"
+  "Prevrnula se cisterna na auto-putu kod Novog Sada VIDEO",
+  "Prevrnula se cisterna na auto-putu kod Novog Sada, otežan saobraćaj",
+  "Prevrnula se cisterna sa kiselinom: Udes na auto-putu kod Novog Sada",
+  "PREVRNULA SE CISTERNA NA AUTO-PUTU KOD NOVOG SADA: Pogledajte snimak sa mesta nesreće (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -54,5 +75,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Wiki.Vojvodina_III_Trg_Republike_(Novi_Sad)_141.jpg",
   "alt": "Prevrnula se cisterna na auto-putu od Novog Sada ka Subotici, požara nije bilo"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
