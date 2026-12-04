@@ -37,7 +37,7 @@
  ],
  "importance": 5,
  "published": "2026-12-03T20:44:54.737616+00:00",
- "updated": "2026-12-04T19:51:16.822363+00:00",
+ "updated": "2026-12-04T22:35:18.194057+00:00",
  "sources": [
   {
    "name": "B92",
@@ -56,12 +56,19 @@
    "url": "https://www.b92.net/info/svet/290753/americke-snage-unistile-iranski-pomorski-dron-koji-je-postavljao-mine-u-ormuzu/vest",
    "title": "Američka vojska napala: \"Uništen je\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fight-club/1677633/najnovije-sportske-vesti-ufc-mma-otkaz-sara-magomedov-israel-adesanja",
+   "title": "Ništa od spektakla u Saudijskoj Arabiji!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Huti: \"Izvršen napad na saudijski vojni kamp sa sirijskim trupama\"",
   "HUTI NAPALI SAUDIJSKU BAZU: Tokom zajedničke vežbe poginula četiri oficira sirijske vojske, među njima i komandant mornarice",
-  "Američka vojska napala: \"Uništen je\""
+  "Američka vojska napala: \"Uništen je\"",
+  "Ništa od spektakla u Saudijskoj Arabiji!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +80,6 @@
   "local": true,
   "alt": "Sirija: četiri oficira poginula u Saudijskoj Arabiji, Huti tvrde da su napali kamp"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
