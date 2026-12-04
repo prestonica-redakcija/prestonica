@@ -27,7 +27,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T10:54:42.298975+00:00",
- "updated": "2026-12-04T10:54:42.298975+00:00",
+ "updated": "2026-12-04T11:24:32.422754+00:00",
  "sources": [
   {
    "name": "N1",
@@ -40,11 +40,18 @@
    "url": "https://www.b92.net/info/politika/290573/scepanovic-ocekujem-da-ce-do-kraja-decembra-vlada-biti-formirana/vest",
    "title": "Šćepanović: \"Očekujem da će do kraja decembra Vlada biti formirana\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/poslanica-scepanovic-ocekujem-da-ce-do-kraja-decembra-vlada-biti-formirana/",
+   "title": "Poslanica Šćepanović: Očekujem da će do kraja decembra Vlada biti formirana",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Poslanica Šćepanović: Očekujem da će do kraja decembra Vlada biti formirana",
-  "Šćepanović: \"Očekujem da će do kraja decembra Vlada biti formirana\""
+  "Šćepanović: \"Očekujem da će do kraja decembra Vlada biti formirana\"",
+  "Poslanica Šćepanović: Očekujem da će do kraja decembra Vlada biti formirana"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,5 +63,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Narodna_skupstina_Srbije.jpg",
   "alt": "Šćepanović očekuje da nova Vlada bude formirana do kraja decembra"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
