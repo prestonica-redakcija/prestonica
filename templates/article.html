@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% from "macros.html" import card, label, rcls, yt as ytp, share, xpost, anketa as anketa_m, xfollow %}
-{% block desc %}{{ a.lead }}{% endblock %}
+{% block desc %}{{ a.meta_desc or a.lead }}{% endblock %}
 {% block meta %}
 <meta property="og:title" content="{{ a.headline }}">
 <meta property="og:description" content="{{ a.lead }}">
@@ -10,7 +10,7 @@
 {% if domain %}<meta property="og:url" content="https://{{ domain }}/{{ a._url }}">{% endif %}
 <meta property="article:section" content="{{ label(a, rubrike) }}">{% for t in a.tags[:6] %}<meta property="article:tag" content="{{ t }}">{% endfor %}
 <meta property="article:published_time" content="{{ a.published }}">
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsArticle" if a.kind == 'vest' else "OpinionNewsArticle","headline":a.headline[:110],"description":a.lead,"inLanguage":"sr-Latn","datePublished":a.published,"dateModified":a.updated,"articleSection":label(a, rubrike),"keywords":a.tags|join(", "),"mainEntityOfPage":{"@type":"WebPage","@id":"https://" ~ domain ~ "/" ~ a._url},"image":(["https://" ~ domain ~ "/" ~ a._og] if a._og else []),"author":{"@type":"Organization","name":a.author,"url":"https://" ~ domain ~ "/o-nama.html"},"publisher":{"@type":"NewsMediaOrganization","name":portal.ime,"url":"https://" ~ domain ~ "/","logo":{"@type":"ImageObject","url":"https://" ~ domain ~ "/og/logo.png","width":512,"height":512}}}|tojson }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsArticle" if a.kind == 'vest' else "OpinionNewsArticle","headline":a.headline[:110],"description":a.lead,"inLanguage":"sr-Latn","datePublished":a.published,"dateModified":a.updated,"articleSection":label(a, rubrike),"keywords":(a.tags + (a.searches or []))|join(", "),"mainEntityOfPage":{"@type":"WebPage","@id":"https://" ~ domain ~ "/" ~ a._url},"image":(["https://" ~ domain ~ "/" ~ a._og] if a._og else []),"author":{"@type":"Organization","name":a.author,"url":"https://" ~ domain ~ "/o-nama.html"},"publisher":{"@type":"NewsMediaOrganization","name":portal.ime,"url":"https://" ~ domain ~ "/","logo":{"@type":"ImageObject","url":"https://" ~ domain ~ "/og/logo.png","width":512,"height":512}}}|tojson }}</script>
 {% endblock %}
 {% block main %}
 <article class="art {{ rcls(a) }}" data-article>

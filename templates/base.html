@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{% if title %}{{ title }} · {% endif %}{{ portal.ime }}</title>
+<title>{% if page_path == 'index.html' and portal.naslov_naslovne %}{{ portal.naslov_naslovne }}{% else %}{% if title %}{{ title }} · {% endif %}{{ portal.ime }}{% endif %}</title>
 <meta name="description" content="{% block desc %}{{ portal.opis }}{% endblock %}">
 {% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{% endif %}
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -69,6 +69,7 @@
     <div class="wrap nav-in">
       <a class="nav-logo" href="{{ root }}index.html" aria-label="{{ portal.ime }}, naslovna" tabindex="-1">P<i>.</i></a>
       <a class="nav-a {% if active == 'naslovna' %}on{% endif %}" href="{{ root }}index.html">Naslovna</a>
+      <a class="nav-a {% if active == 'beograd' %}on{% endif %}" href="{{ root }}beograd.html">Beograd</a>
       {% for k, r in rubrike.items() %}<a class="nav-a r-{{ k }} {% if active == k %}on{% endif %}" href="{{ root }}{{ k }}.html"><i></i>{{ r.naziv }}</a>{% endfor %}
       <a class="nav-a {% if active == 'skupstina' %}on{% endif %}" href="{{ root }}skupstina.html">{% if sk_live %}<span class="nav-live">UŽIVO</span>{% endif %}Skupština</a>
       <a class="nav-a r-analiza {% if active == 'analize' %}on{% endif %}" href="{{ root }}analize.html"><i></i>Analize</a>

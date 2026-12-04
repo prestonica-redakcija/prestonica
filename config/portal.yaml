@@ -14,7 +14,9 @@ profili:
   - https://x.com/Prestonicars
   - https://www.instagram.com/prestonica.rs/
   - https://www.youtube.com/@prestonica
-opis: "Prestonica je nezavisni dnevni portal koji prati politiku, ekonomiju i društvo u Srbiji."
+opis: "Prestonica: najnovije vesti iz Beograda i Srbije danas. Politika, ekonomija, društvo, sport i svet, 24 sata dnevno."
+# <title> naslovne strane (Google ga prikazuje kao naslov sajta u pretrazi)
+naslov_naslovne: "Prestonica | Vesti Beograd i Srbija danas, najnovije vesti"
 vremenska_zona: Europe/Belgrade
 
 # Koliko često se portal osvežava (podešava se i u .github/workflows/osvezavanje.yml)
@@ -40,18 +42,19 @@ limiti:
 
 # Rubrike: težina = prioritet (1.0 najviši). Redosled ovde = redosled na naslovnoj.
 rubrike:
-  politika:  {naziv: Politika,  tezina: 1.00, boja: "#d3263a", boja_tamna: "#ff5a6c", na_naslovnoj: 7}
-  ekonomija: {naziv: Ekonomija, tezina: 0.92, boja: "#0b8a5b", boja_tamna: "#2fc48a", na_naslovnoj: 7}
-  drustvo:   {naziv: Društvo,   tezina: 0.66, boja: "#d97706", boja_tamna: "#ffa33a", na_naslovnoj: 5}
-  svet:      {naziv: Svet,      tezina: 0.56, boja: "#1d5fc4", boja_tamna: "#5b9bff", na_naslovnoj: 5}
+  politika:  {naziv: Politika,  seo: "Politika Srbija: vesti danas", tezina: 1.00, boja: "#d3263a", boja_tamna: "#ff5a6c", na_naslovnoj: 7}
+  ekonomija: {naziv: Ekonomija, seo: "Ekonomija: cene, plate, penzije, vesti danas", tezina: 0.92, boja: "#0b8a5b", boja_tamna: "#2fc48a", na_naslovnoj: 7}
+  drustvo:   {naziv: Društvo,   seo: "Društvo: vesti iz Srbije i Beograda danas", tezina: 0.66, boja: "#d97706", boja_tamna: "#ffa33a", na_naslovnoj: 5}
+  svet:      {naziv: Svet,      seo: "Svet: najnovije vesti iz sveta danas", tezina: 0.56, boja: "#1d5fc4", boja_tamna: "#5b9bff", na_naslovnoj: 5}
   mediji:    {naziv: Mediji pod lupom, tezina: 0.60, boja: "#7b3fc4", boja_tamna: "#b083ff", na_naslovnoj: 4}
-  hronika:   {naziv: Hronika,   tezina: 0.42, boja: "#0d8597", boja_tamna: "#3cc3d6", na_naslovnoj: 4}
+  hronika:   {naziv: Hronika,   seo: "Hronika Beograd i Srbija: vesti danas", tezina: 0.42, boja: "#0d8597", boja_tamna: "#3cc3d6", na_naslovnoj: 4}
   kultura:   {naziv: Kultura,   tezina: 0.30, boja: "#9d4e8f", boja_tamna: "#e48ad5", na_naslovnoj: 4}
-  sport:     {naziv: Sport,     tezina: 0.70, boja: "#2b6f3e", boja_tamna: "#5fcf84", na_naslovnoj: 6}  # Daniel 4.12.2026: više sporta, svi sportovi, aktuelno
+  sport:     {naziv: Sport,     seo: "Sport vesti danas: fudbal, košarka, tenis, padel", tezina: 0.70, boja: "#2b6f3e", boja_tamna: "#5fcf84", na_naslovnoj: 6}  # Daniel 4.12.2026: više sporta, svi sportovi, aktuelno
 
 # Autorske analize (perspektiva desnog centra, uvek jasno označene kao "Analiza")
 analize:
-  dnevno: 2
+  dnevno: 7                        # Daniel 4.12.2026: više sopstvenog sadržaja (bilo 2)
+  objasnjenja_dnevno: 3            # "Šta to znači za tebe": uslužni tekst uz vest o novcu, cenama, rokovima
   od_sata: 8                       # prva analiza ne pre 08:00
   mediji_dnevno: 1                 # "Mediji pod lupom": kako su različiti mediji predstavili istu priču
 
@@ -144,3 +147,15 @@ nas_kanal:
   handle: "@prestonica"
   naziv: Prestonica
   rubrika: politika
+
+# Stranica Beograd (beograd.html): sve vesti iz grada i opština. Reči se porede bez kvačica, od početka reči.
+beograd:
+  seo: "Beograd vesti danas: najnovije iz Beograda"
+  uvod: "Beograd danas: sve najnovije vesti iz Beograda i beogradskih opština, saobraćaj, gradska vlast, struja, voda, grejanje i događaji u gradu, osvežavano na svakih 15 minuta."
+  kljucne: [beograd, beogradu, beogradsk, beograđan, novi beograd, zemun, vozdovac, voždovac, zvezdar, palilul, cukaric, čukarič, rakovic, rakovič,
+            savski venac, stari grad, vracar, vračar, surcin, surčin, obrenovac, mladenovac, lazarevac, grock, grock, barajev, sopot, borca, borča,
+            kaludjerica, kaluđerica, gsp, bg bus, beograd na vodi, ada ciganlij, slavij, terazij, knez mihailov, kalemegdan, karaburm, mirijev,
+            banjic, banjič, dedinj, senjak, konjarnik, batajnic, ugrinovc, gradsko vece, gradsko veće, gradonacelnik beograd, gradonačelnik beograd]
+  # vest sa samo rečju "Beograd" ne ide na stranicu ako je državna ili diplomatska (npr. "ambasador u Beogradu")
+  drzavno: [skupstin, vlad, ambasad, izaslan, misij, ministar, predsednik, premijer, mandatar, savet evrope, evropsk, eu , nato, tuzilast, tužilašt,
+            sud , suda, ekspo, rik , izbor, kandidat, stranka, stranke, sns, studentska lista, britan, nemack, nemač, ameri, rusij, kin]

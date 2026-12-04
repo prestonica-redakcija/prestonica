@@ -254,7 +254,27 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         items = [a for a in by_date if a["section"] == key][:48]
         lead = max((a for a in items if age_hours(a["published"]) < 30), key=lambda a: a["_score"], default=items[0] if items else None)
         render("section.html", f"{key}.html", key=key, meta=meta, lead=lead, items=[a for a in items if a is not lead],
-               active=key, title=meta["naziv"], latest=by_date[:8])
+               active=key, title=meta.get("seo") or meta["naziv"], latest=by_date[:8])
+
+    # Beograd: sve vesti iz grada i opština na jednom mestu (stranica za pretrage "Beograd vesti", "Beograd danas")
+    _bgc = cfg.portal.get("beograd") or {}
+    bg_kljuc = [fold(k) for k in _bgc.get("kljucne", [])]
+    bg_grad = [k for k in bg_kljuc if k.startswith("beograd")]          # sama reč Beograd
+    bg_lok = [k for k in bg_kljuc if k not in bg_grad]                   # delovi grada, GSP, gradska vlast: uvek lokalno
+    bg_drz = [fold(k) for k in _bgc.get("drzavno", [])]                  # državna i diplomatska tema koja se samo dešava u Beogradu
+    if bg_kljuc:
+        def _bg(a):
+            # samo naslov i uvod: "Beograd" u mestima ima skoro svaka državna vest
+            t = " " + fold(a["headline"] + " " + a["lead"]) + " "
+            if any(f" {k}" in t for k in bg_lok):
+                return True
+            return any(f" {k}" in t for k in bg_grad) and not any(f" {k}" in t for k in bg_drz)
+        bg = [a for a in by_date if _bg(a)][:60]
+        if bg:
+            lead_bg = max((a for a in bg if age_hours(a["published"]) < 30), key=lambda a: a["_score"], default=bg[0])
+            render("section.html", "beograd.html", key="beograd", meta={"naziv": "Beograd", "boja": "#0d1730",
+                   "uvod": (cfg.portal.get("beograd") or {}).get("uvod", "")}, lead=lead_bg, items=[a for a in bg if a is not lead_bg],
+                   active="beograd", title=(cfg.portal.get("beograd") or {}).get("seo", "Beograd vesti danas"), latest=by_date[:8])
 
     an = [a for a in by_date if a["kind"] in ("analiza", "autorski")][:48]
     render("section.html", "analize.html", key="analiza", meta={"naziv": "Analize i stavovi", "boja": "#b98a1e"},
@@ -331,7 +351,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         sec = a["section"]
         rel = heapq.nsmallest(4, (x for x in visible if x is not a),
                               key=lambda x: (-len(tags & _tagset[id(x)]), x["section"] != sec, _negts[id(x)]))
-        render("article.html", a["_url"], a=a, related=rel, active=a["section"], title=a["headline"], vid=a.get("_video"))
+        render("article.html", a["_url"], a=a, related=rel, active=a["section"], title=a.get("seo_title") or a["headline"], vid=a.get("_video"))
     for a in tiho:
         a["_people"], a["_x"], a["_video"] = [], [], None
         render("article.html", a["_url"], a=a, related=[], active=a["section"], title=a["headline"], vid=None, noindex=True)
@@ -450,7 +470,7 @@ def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = N
         f"<link>{base}</link><description>{escape(cfg.portal.get('slogan', ''))}</description><language>sr</language>{''.join(items)}</channel></rss>",
         encoding="utf-8",
     )
-    urls = ["", "najnovije.html", "analize.html", "licnosti.html", "video.html"] + [f"{k}.html" for k in cfg.rubrike] + [a["_url"] for a in arts] + (extra or [])
+    urls = ["", "beograd.html", "najnovije.html", "analize.html", "licnosti.html", "video.html"] + [f"{k}.html" for k in cfg.rubrike] + [a["_url"] for a in arts] + (extra or [])
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{base}{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")

@@ -29,6 +29,9 @@ TOOL = {
             "vaznost": {"type": "integer", "description": "1-10, koliko je vest važna za čitaoca u Srbiji"},
             "foto_upit_en": {"type": "string", "description": "2-5 engleskih reči za stock fotografiju (scena, ne osoba)"},
             "foto_osoba": {"type": "string", "description": "ime osobe čija prava fotografija najbolje ide uz tekst, ili prazno"},
+            "seo_naslov": {"type": "string", "description": "naslov za Google pretragu, 45-65 znakova: počinje pojmom koji ljudi kucaju (ime osobe, institucije, grada ili teme), sadrži glavnu činjenicu; kad se vest dešava u Beogradu, sadrži reč Beograd; bez navodnika, bez preterivanja"},
+            "meta_opis": {"type": "string", "description": "opis za Google, 130-160 znakova: glavna činjenica i ključni pojam prirodnim jezikom, bez preterivanja"},
+            "pretrage": {"type": "array", "items": {"type": "string"}, "description": "4-8 fraza koje ljudi stvarno kucaju u Google o ovoj temi, latinica, mala slova (npr. 'cena struje januar 2027', 'beograd danas blokada')"},
         },
         "required": ["preskoci", "rubrika", "naslov", "uvod", "pasusi", "oznake", "vaznost", "foto_upit_en"],
     },
@@ -46,6 +49,12 @@ TEHNIČKA PRAVILA (obavezna):
 - rubrika mora biti jedna od: {rubrike}.
 - Ako je tema zabavna, reklamna, trivijalna ili nema dovoljno činjenica: preskoci=true.
 - Odgovori isključivo pozivom alata objavi_tekst.
+
+PRETRAGA (Google, Bing, Discover):
+- Naslov i prva rečenica uvoda nose glavni pojam koji ljudi traže (ime, institucija, mesto, tema) i glavnu činjenicu: šta se desilo, gde, koliko, od kada.
+- Kada se vest dešava u Beogradu ili se tiče Beograđana, reč Beograd (ili tačan deo grada: Novi Beograd, Zemun, Zvezdara...) stoji u naslovu ili prvoj rečenici.
+- Piši prirodno, za čoveka. Nikad ne gomilaj ključne reči, ne ponavljaj isti pojam veštački i ne obećavaj u naslovu ono čega u tekstu nema.
+- U pasusima koristi i sinonime i povezane pojmove koje ljudi kucaju (npr. struja, EPS, račun za struju, cena kilovata).
 """
 
 
@@ -114,6 +123,19 @@ class ClaudeWriter:
             f"o temi prve vesti ispod. Koristi samo činjenice iz ovih tekstova. 5-7 pasusa. Naslov mora biti drugačiji od naslova vesti.\n\n{ctx}"
         )
         return self._call(prompt, self.cfg.portal.get("model_analize") or None)
+
+    def objasnjenje(self, base: dict) -> dict | None:
+        """Uslužni tekst "Šta to znači za tebe": isključivo iz činjenica postojeće vesti."""
+        ctx = (f"### {base['headline']}\n{base['lead']}\n" + "\n".join(base["body"])
+               + "\nIzvori: " + ", ".join(s["name"] for s in base["sources"]))
+        prompt = (
+            f"Danas je {sr_date(datetime.now(), True)} Napiši USLUŽNI TEKST u formatu \"Šta to znači za tebe\" o vesti ispod, za običnog čitaoca u Srbiji. "
+            "Koristi SAMO činjenice iz ove vesti, ništa ne dodaj i ne procenjuj iznose kojih nema. "
+            "Naslov počinje sa \"Šta znači\" ili \"Šta se menja\" i jasno kaže temu (npr. \"Šta znači poskupljenje struje od 21,8 odsto za tvoj račun\"). "
+            "Pasusi redom, svaki počinje kratkim podnaslovom i dvotačkom: \"Šta se menja:\", \"Od kada:\", \"Koga se tiče:\", \"Koliko i kako:\" (samo ako vest ima brojke), \"Šta možeš da uradiš:\" (samo ako vest to navodi), \"Šta još nije poznato:\". "
+            "Ton jasan i smiren, bez politike i bez mišljenja. Na kraju pomeni medije iz kojih su podaci. 4-6 pasusa.\n\n" + ctx
+        )
+        return self._call(prompt)
 
     def azuriranje(self, a: dict, nove: list[dict]) -> dict | None:
         """Kratak dodatak na objavljen tekst, iskljucivo iz novih vesti ispod.
@@ -364,6 +386,9 @@ class MockWriter:
         }
 
     def analysis(self, base: dict, related: list[dict]) -> dict | None:
+        return None
+
+    def objasnjenje(self, base: dict) -> dict | None:
         return None
 
     def azuriranje(self, a: dict, nove: list[dict]) -> dict | None:

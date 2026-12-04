@@ -53,6 +53,9 @@ def make_article(out: dict, kind: str, cfg, articles: list[dict], sources: list[
         "people": out.get("osobe", []) or [],
         "places": out.get("mesta", []) or [],
         "importance": max(1, min(10, int(out.get("vaznost", 5)))),
+        "seo_title": re.sub(r"\s+", " ", str(out.get("seo_naslov") or "")).strip().rstrip(".")[:70],
+        "meta_desc": re.sub(r"\s+", " ", str(out.get("meta_opis") or "")).strip()[:170],
+        "searches": [str(t).strip().lower() for t in (out.get("pretrage") or []) if str(t).strip()][:8],
         "published": published,
         "updated": published,
         "sources": sources,
@@ -405,8 +408,8 @@ def main() -> None:
         done_today = [a for a in articles if a["kind"] == "analiza" and age_hours(a["published"]) < 24]
         if live and local_hour >= int(an.get("od_sata", 8)) and len(done_today) < int(an.get("dnevno", 1)):
             analyzed = {a.get("analysis_of") for a in articles}
-            cands = [a for a in articles if a["kind"] == "vest" and not a.get("hidden") and a["id"] not in analyzed
-                     and a["section"] in ("politika", "ekonomija") and age_hours(a["published"]) < 18]
+            cands = [a for a in articles if a["kind"] == "vest" and not a.get("hidden") and a["id"] not in analyzed and not a.get("explainer_of")
+                     and a["section"] in ("politika", "ekonomija", "drustvo") and age_hours(a["published"]) < 18]
             cands.sort(key=lambda a: -rank.article_score(a, cfg, {}))
             if cands:
                 base = cands[0]
@@ -437,6 +440,31 @@ def main() -> None:
                     m["image"] = images.choose(m, out)
                     store.save_article(m)
                     articles.append(m)
+                    new_count += 1
+
+        # 6c. "Šta to znači za tebe": uslužni tekstovi o vestima koje menjaju novac, rokove i svakodnevicu
+        ob_today = [a for a in articles if a.get("explainer_of") and age_hours(a["published"]) < 24]
+        if live and local_hour >= int(an.get("od_sata", 8)) and len(ob_today) < int(an.get("objasnjenja_dnevno", 0)):
+            done = {a.get("explainer_of") for a in articles}
+            kljuc = ("struj", "eps", "penzij", "plata", "plate", "porez", "cena", "cene", "cenu", "cenovn", "poskup", "pojeftin", "putarin",
+                     "akciz", "gorivo", "goriva", "dizel", "benzin", "kredit", "kamat", "dinara", "evra", "subvencij", "pomoc", "dodatak",
+                     "rok ", "roku", "prijav", "grejanj", "vode", "kirij", "stanarin", "javni prevoz", "gsp", "karta", "pravilnik",
+                     "uplat", "isplat", "racun", "od 1 januara", "od januara")
+            def usluzna(a):
+                t = " " + fold(a["headline"] + " " + a["lead"]) + " "
+                return sum(1 for k in kljuc if f" {k}" in t)
+            cands = [a for a in articles if a["kind"] == "vest" and not a.get("hidden") and a["id"] not in done and not a.get("explainer_of")
+                     and a["section"] in ("ekonomija", "drustvo", "politika") and age_hours(a["published"]) < 18 and usluzna(a) >= 2]
+            cands.sort(key=lambda a: -(usluzna(a) + rank.article_score(a, cfg, {})))
+            if cands:
+                out = writer.objasnjenje(cands[0])
+                if out and not out.get("preskoci"):
+                    e = make_article(out, "vest", cfg, articles, cands[0]["sources"][:6], now.isoformat())
+                    e["explainer_of"] = cands[0]["id"]
+                    e["format"] = "objasnjenje"
+                    e["image"] = images.choose(e, out)
+                    store.save_article(e)
+                    articles.append(e)
                     new_count += 1
 
         # 6b2. Uparivanje snimaka sa vestima (Claude odlučuje; samo kad je snimak baš o toj temi)

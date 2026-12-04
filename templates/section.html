@@ -1,15 +1,15 @@
 {% extends "base.html" %}
 {% from "macros.html" import card, row, shead, label, rcls %}
-{% block desc %}{{ meta.naziv }}: najnovije vesti i analize na portalu {{ portal.ime }}.{% endblock %}
+{% block desc %}{% if meta.uvod %}{{ meta.uvod }}{% else %}{{ meta.naziv }}: najnovije vesti danas iz Srbije i Beograda, analize i hronologija na portalu {{ portal.ime }}.{% endif %}{% endblock %}
 {% block main %}
 <section class="sec-hero r-{{ key }}">
   <span class="sec-ring" aria-hidden="true"></span>
   <div>
-    <span class="eyebrow">Rubrika</span>
+    <span class="eyebrow">{% if key in rubrike %}Rubrika{% else %}Grad{% endif %}</span>
     <h1>{{ meta.naziv }}</h1>
     <p>{{ items|length + (1 if lead else 0) }} tekstova · osvežava se na svakih {{ portal.osvezavanje_minuta }} minuta</p>
   </div>
-  <a class="btn btn-ghost" href="{{ root }}pretraga.html?s={{ key }}">Pretraži rubriku</a>
+  {% if key in rubrike %}<a class="btn btn-ghost" href="{{ root }}pretraga.html?s={{ key }}">Pretraži rubriku</a>{% else %}<a class="btn btn-ghost" href="{{ root }}pretraga.html?q={{ meta.naziv }}">Pretraži</a>{% endif %}
 </section>
 
 {% if lead %}
