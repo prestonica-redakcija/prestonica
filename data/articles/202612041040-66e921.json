@@ -26,7 +26,7 @@
  ],
  "importance": 3,
  "published": "2026-12-04T09:40:11.752359+00:00",
- "updated": "2026-12-04T09:40:11.752359+00:00",
+ "updated": "2026-12-04T09:55:03.995181+00:00",
  "sources": [
   {
    "name": "B92",
@@ -51,13 +51,41 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4445200-autobus-sleteo-sa-puta-batasevomladenovac-hitna-pomoc-na-licu-mesta-video",
    "title": "Autobus sleteo sa puta Bataševo-Mladenovac, Hitna pomoć na licu mesta (VIDEO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/290546/autobus-sleteo-s-puta-kod-mladenovca-povredjene-4-osobe/vest",
+   "title": "Autobus sleteo s puta kod Mladenovca, povređene 4 osobe; Ovo je snimak sa lica mesta VIDEO",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/autobus-sleteo-s-puta-kod-mladenovca-cetiri-osobe-povredjene/",
+   "title": "Autobus sleteo s puta kod Mladenovca, četiri osobe povređene",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/autobus-sleteo-sa-puta-kod-mladenovca-ima-povredjenih/",
+   "title": "Autobus sleteo sa puta kod Mladenovca, ima povređenih",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10181448/autobus-sleteo-sa-puta-mladenovac",
+   "title": "PRVI SNIMAK POSLE SLETANJA AUTOBUSA KOD MLADENOVCA: Udario u zaštitnu ogradu, povređeni putnici i vozač (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Autobus sleteo s puta kod Mladenovca, povređene 4 osobe; Ovo je snimak sa lica mesta VIDEO",
   "Autobus sleteo sa kolovoza na putu Bataševo - Mladenovac VIDEO",
   "AUTOBUS SLETEO SA PUTA KOD MLADENOVCA: Ekipe Hitne pomoći na terenu",
-  "Autobus sleteo sa puta Bataševo-Mladenovac, Hitna pomoć na licu mesta (VIDEO)"
+  "Autobus sleteo sa puta Bataševo-Mladenovac, Hitna pomoć na licu mesta (VIDEO)",
+  "Autobus sleteo s puta kod Mladenovca, povređene 4 osobe; Ovo je snimak sa lica mesta VIDEO",
+  "Autobus sleteo s puta kod Mladenovca, četiri osobe povređene",
+  "Autobus sleteo sa puta kod Mladenovca, ima povređenih",
+  "PRVI SNIMAK POSLE SLETANJA AUTOBUSA KOD MLADENOVCA: Udario u zaštitnu ogradu, povređeni putnici i vozač (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +97,7 @@
   "local": false,
   "alt": "white and brown bus",
   "link": "https://unsplash.com/@hobiindustri"
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
