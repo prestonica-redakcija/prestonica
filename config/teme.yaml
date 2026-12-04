@@ -51,4 +51,11 @@ smanji:
   - {rec: "nagradna igra",faktor: 0}
 
 # Teme koje ti trenutno želiš da portal posebno prati (dodaješ i preko Telegrama: /tema ...)
-fokus: []
+# Glavni urednik 5.12.2026 00:30: teme dana (faktor 1.6), meri se 24 h
+fokus:
+  - "struj"
+  - "predsednick"
+  - "esdnevnik"
+  - "rukomet"
+  - "poledic"
+  - "alta bank"
