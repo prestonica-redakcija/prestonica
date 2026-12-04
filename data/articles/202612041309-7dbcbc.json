@@ -25,7 +25,7 @@
  "places": [],
  "importance": 5,
  "published": "2026-12-04T12:09:12.448888+00:00",
- "updated": "2026-12-04T15:37:51.675138+00:00",
+ "updated": "2026-12-04T15:53:00.446733+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -56,6 +56,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4445538-ministarstvo-prosvete-o-gasenju-elektronskih-dnevnika-kako-roditelji-mogu-da-prijave-osmake-za-treci-test",
    "title": "Ministarstvo prosvete o gašenju elektronskih dnevnika: Kako roditelji mogu da prijave osmake za treći test",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303522/stipendije-dobilo-13842-ucenika-kredit-759-ucenika/vest",
+   "title": "Stipendije dobilo 13.842 učenika, kredit 759 učenika",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10181943/ucenicke-stipendije-rezultati-konkursa-2026-2027",
+   "title": "Ministarstvo prosvete objavilo rezultate konkursa: Stipendije dobilo 13.842 učenika, a kredite njih 759",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -63,7 +75,9 @@
   "Važno za roditelje i učenike; Elektronski dnevnik u Srbiji neće raditi u narednom periodu",
   "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite",
   "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite",
-  "Ministarstvo prosvete o gašenju elektronskih dnevnika: Kako roditelji mogu da prijave osmake za treći test"
+  "Ministarstvo prosvete o gašenju elektronskih dnevnika: Kako roditelji mogu da prijave osmake za treći test",
+  "Stipendije dobilo 13.842 učenika, kredit 759 učenika",
+  "Ministarstvo prosvete objavilo rezultate konkursa: Stipendije dobilo 13.842 učenika, a kredite njih 759"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,8 +89,8 @@
   "local": true,
   "alt": "Elektronski dnevnik nedostupan zbog tehničke nadogradnje, Ministarstvo prosvete ne navodi rok"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2026-12-04T15:37:51.675138+00:00",
  "verzija": 2
 }
