@@ -23,7 +23,7 @@
  ],
  "importance": 3,
  "published": "2026-12-03T17:16:16.316048+00:00",
- "updated": "2026-12-04T02:13:59.174773+00:00",
+ "updated": "2026-12-04T06:26:46.972399+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -36,11 +36,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444928-srednji-kurs-dinara-za-evro-u-petak-1176479-dinara",
    "title": "Srednji kurs dinara za evro u petak 117,6479 dinara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/dinar-promenio-vrednost-prema-evru-evo-koliko-je-danas-zvanicni-srednji-kurs/",
+   "title": "Dinar promenio vrednost prema evru, evo koliko je danas zvanični srednji kurs",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Srednji kurs dinara za evro u petak 117,6479 dinara",
-  "Srednji kurs dinara za evro u petak 117,6479 dinara"
+  "Srednji kurs dinara za evro u petak 117,6479 dinara",
+  "Dinar promenio vrednost prema evru, evo koliko je danas zvanični srednji kurs"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -52,6 +59,6 @@
   "local": true,
   "alt": "Srednji kurs dinara za evro u petak 117,6479 dinara"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

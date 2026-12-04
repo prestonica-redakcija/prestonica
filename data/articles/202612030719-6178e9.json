@@ -35,7 +35,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T06:19:53.642470+00:00",
- "updated": "2026-12-03T23:43:52.864261+00:00",
+ "updated": "2026-12-04T06:26:46.972399+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -72,6 +72,12 @@
    "url": "https://nova.rs/magazin/vremenska-prognoza/vremeska-prognoza-za-petak-4-decembar/",
    "title": "Hladno jutro, magla u pojedinim delovima Srbije, najviša temperatura do dva stepena",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/vremenska-prognoza-4-decembar-2026/",
+   "title": "Magla, mraz i poledica u Srbiji, dnevna temperatura do dva stepena",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -80,7 +86,8 @@
   "RHMZ upozorava na jak mraz i veoma niske temperature ovog jutra",
   "RHMZ upozorio na potencijalnu opasnost na putevima!",
   "U Sjenici i na Crnom vrhu minus 12 stepeni, najviša temperatura u Vranju, minus jedan",
-  "Hladno jutro, magla u pojedinim delovima Srbije, najviša temperatura do dva stepena"
+  "Hladno jutro, magla u pojedinim delovima Srbije, najviša temperatura do dva stepena",
+  "Magla, mraz i poledica u Srbiji, dnevna temperatura do dva stepena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,8 +100,8 @@
   "alt": "bokeh photography of thermometer on plant",
   "link": "https://unsplash.com/@sumekler"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-03T23:43:52.864261+00:00",
  "verzija": 2
 }
