@@ -36,7 +36,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T17:52:04.429546+00:00",
- "updated": "2026-12-04T21:20:48.380617+00:00",
+ "updated": "2026-12-04T22:05:22.896849+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,13 +61,20 @@
    "url": "https://www.tanjug.rs/svet/politika/303606/tramp-ne-ocekujem-putina-na-samitu-g20/vest",
    "title": "Tramp: Ne očekujem Putina na samitu G20",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/kremlj-putin-samit-grupe-20-majami/",
+   "title": "Kremlj: Putin ne dolazi na samit Grupe 20 u Majamiju",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Peskov: Lavrov će predvoditi rusku delegaciju na samitu G20 u Majamiju u SAD",
   "NIŠTA OD NOVOG SUSRETA TRAMPA I PUTINA! Peskov: Lavrov će predvoditi rusku delegaciju na samitu G20 u Majamiju",
   "Putin ipak odbio Trampa",
-  "Tramp: Ne očekujem Putina na samitu G20"
+  "Tramp: Ne očekujem Putina na samitu G20",
+  "Kremlj: Putin ne dolazi na samit Grupe 20 u Majamiju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,6 +86,6 @@
   "local": true,
   "alt": "Peskov: Lavrov će predvoditi rusku delegaciju na samitu G20 u Majamiju"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
