@@ -29,7 +29,7 @@
  ],
  "importance": 3,
  "published": "2026-12-04T09:55:03.995181+00:00",
- "updated": "2026-12-04T09:55:03.995181+00:00",
+ "updated": "2026-12-04T10:09:59.717476+00:00",
  "sources": [
   {
    "name": "N1",
@@ -42,11 +42,18 @@
    "url": "https://www.danas.rs/zivot/hanuka-jevrejski-praznik-svetlosti-obicaji/",
    "title": "Počinje Hanuka: Praznik svetlosti, nade i vere u čuda",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4445244-danas-pocinje-hanuka",
+   "title": "Danas počinje Hanuka",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Počinje jevrejski praznik svetlosti: Šta simbolizuje Hanuka?",
-  "Počinje Hanuka: Praznik svetlosti, nade i vere u čuda"
+  "Počinje Hanuka: Praznik svetlosti, nade i vere u čuda",
+  "Danas počinje Hanuka"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "local": false,
   "alt": "a group of lit candles in a dark room",
   "link": "https://unsplash.com/@gsankary"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

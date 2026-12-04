@@ -35,7 +35,7 @@
  ],
  "importance": 6,
  "published": "2026-12-03T16:16:25.256950+00:00",
- "updated": "2026-12-04T09:55:03.995181+00:00",
+ "updated": "2026-12-04T10:09:59.717476+00:00",
  "sources": [
   {
    "name": "N1",
@@ -66,6 +66,12 @@
    "url": "https://biznis.telegraf.rs/info-biz/4445228-ministarstvo-finansija-srbija-nece-prevremeno-otplatiti-dug-od-dve-milijarde-dolara",
    "title": "Ministarstvo finansija: Srbija neće prevremeno otplatiti dug od dve milijarde dolara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/mali-necemo-prevremeno-otplatiti-deo-duga-koji-imamo-prema-uae",
+   "title": "Mali: Nećemo prevremeno otplatiti deo duga koji imamo prema UAE, neka se nova vlada bavi time",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -73,7 +79,8 @@
   "„Ovo nije ekonomska odluka, već politička“: Stručnjaci za finansije o prevremenom vraćanju kredita Fondu za razvoj Abu Dabija",
   "Nova ekonomija: Mali prevremeno vraća dug Emiratima da bi novu vlast dočekala prazna kasa",
   "DUG UAE OD DVE MILIJARDE DOLARA Mali poručio da Srbija neće prevremeno vraćati kredit: \"Neka se nova vlada bavi tim\"",
-  "Ministarstvo finansija: Srbija neće prevremeno otplatiti dug od dve milijarde dolara"
+  "Ministarstvo finansija: Srbija neće prevremeno otplatiti dug od dve milijarde dolara",
+  "Mali: Nećemo prevremeno otplatiti deo duga koji imamo prema UAE, neka se nova vlada bavi time"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,8 +94,8 @@
   "osoba": "Siniša Mali",
   "alt": "Srbija prevremeno vraća milijardu dolara kredita Fondu za razvoj Abu Dabija"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-04T09:55:03.995181+00:00",
  "verzija": 2
 }
