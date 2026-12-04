@@ -27,17 +27,24 @@
  ],
  "importance": 5,
  "published": "2026-12-03T13:02:33.495439+00:00",
- "updated": "2026-12-03T13:02:33.495439+00:00",
+ "updated": "2026-12-04T01:14:17.005355+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/svet/303207/americki-kongres-planira-zabranu-kineskih-automobila-ukljucujuci-vozila-kompanije-byd/vest",
    "title": "Američki Kongres planira zabranu kineskih automobila uključujući vozila kompanije BYD",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4444855-novi-udar-na-kinesku-auto-industriju-amerikanci-planiraju-potpunu-zabranu-vozila-kineskih-proizvodjaca",
+   "title": "Novi udar na kinesku auto-industriju: Amerikanci planiraju potpunu zabranu vozila kineskih proizvođača",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Američki Kongres planira zabranu kineskih automobila uključujući vozila kompanije BYD"
+  "Američki Kongres planira zabranu kineskih automobila uključujući vozila kompanije BYD",
+  "Novi udar na kinesku auto-industriju: Amerikanci planiraju potpunu zabranu vozila kineskih proizvođača"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -48,5 +55,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Američki zakonodavci dogovorili zabranu prodaje i proizvodnje kineskih automobila"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
