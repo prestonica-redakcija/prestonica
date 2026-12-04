@@ -27,17 +27,31 @@
  ],
  "importance": 5,
  "published": "2026-12-04T12:39:08.692372+00:00",
- "updated": "2026-12-04T12:39:08.692372+00:00",
+ "updated": "2026-12-04T14:08:19.691239+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/legionela-pulmologija-opsta-bolnica-valjevo/",
    "title": "Legionela otkrivena na Odeljenju pulmologije Opšte bolnice u Valjevu: Čekaju se rezultati dodatnih analiza",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/legionela-otkrivena-u-opstoj-bolnici-u-valjevu/",
+   "title": "Bakterija legionela otkrivena u Opštoj bolnici u Valjevu: \"Preduzeli smo mere zaštite pacijenata i zaposlenih\"",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4445444-u-bolnici-u-valjevu-otkrivena-legionela-opasna-bakterija-na-pulmologiji",
+   "title": "U bolnici u Valjevu otkrivena legionela: Opasna bakterija na pulmologiji",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Legionela otkrivena na Odeljenju pulmologije Opšte bolnice u Valjevu: Čekaju se rezultati dodatnih analiza"
+  "Legionela otkrivena na Odeljenju pulmologije Opšte bolnice u Valjevu: Čekaju se rezultati dodatnih analiza",
+  "Bakterija legionela otkrivena u Opštoj bolnici u Valjevu: \"Preduzeli smo mere zaštite pacijenata i zaposlenih\"",
+  "U bolnici u Valjevu otkrivena legionela: Opasna bakterija na pulmologiji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -49,5 +63,7 @@
   "local": false,
   "alt": "person walking on hallway in blue scrub suit near incubator",
   "link": "https://unsplash.com/@hush52"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
