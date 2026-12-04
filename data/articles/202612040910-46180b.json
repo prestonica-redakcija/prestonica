@@ -3,22 +3,22 @@
  "slug": "nesreca-u-ruskom-nuklearnom-centru-u-sarovu-centar-navodi-da-nema",
  "kind": "vest",
  "section": "svet",
- "headline": "Nesreća u ruskom nuklearnom centru u Sarovu, centar navodi da nema opasnosti po stanovništvo",
- "lead": "U Ruskom federalnom nuklearnom centru u Sarovu dogodila se vanredna situacija sa \"ozbiljnim posledicama\", saopštila je ustanova. Iz centra navode da stanovništvu i životnoj sredini ne preti opasnost, a uzrok i razmere nisu precizirani.",
+ "headline": "Požar u nuklearnom centru u Sarovu, institut potvrdio da ima stradalih među zaposlenima",
+ "lead": "Ruski institut VNIIEF u Sarovu potvrdio je da među zaposlenima ima stradalih u incidentu, a ruskо Ministarstvo za vanredne situacije saopštilo je da je izbio požar u nenuklearnom proizvodnom pogonu. Uzrok nije poznat, a nije jasno ni da li je incident povezan sa napadom ukrajinskih dronova na Nižnjenovgorodsku oblast.",
  "body": [
-  "Ruski federalni nuklearni centar – Sveruski istraživački institut za eksperimentalnu fiziku (RFNC-VNIIEF) saopštio je u svojoj grupi na mreži VKontakte da se na jednoj od proizvodnih lokacija u Sarovu dogodila vanredna situacija. Kako prenosi Telegraf pozivajući se na RIA Novosti, u objavi stoji da su \"zabeležene ozbiljne posledice\".",
-  "Prema navodima centra, do incidenta je došlo tokom planiranih radova. Nova, pozivajući se na saopštenje koje je prenela agencija TASS, i N1, koji se oslanja na Rojters, navode da se to dogodilo u četvrtak uveče, 3. decembra. Iz centra poručuju da nema opasnosti po stanovništvo grada i životnu sredinu.",
-  "Na mesto događaja brzo su stigle službe za vanredne situacije i rukovodstvo preduzeća. Okolnosti incidenta se istražuju, navodi Telegraf.",
-  "Nova i N1 ističu da u saopštenju nije precizirano šta se tačno dogodilo, niti kolika je šteta. Nova dodaje da uprava centra nije navela ima li stradalih ili povređenih, kao i da nije poznato u kom delu kompleksa se incident desio i da li je povezan sa proizvodnjom nuklearnog oružja. Za tu tvrdnju Nova se poziva na saopštenje, a podatak o dolasku hitnih službi prenosi i uz pozivanje na Kijev post.",
-  "Sarov, nekadašnji Arzamas-16, nalazi se u Nižnjenovgorodskoj oblasti i glavno je rusko središte za istraživanje i razvoj nuklearnog oružja, navodi N1. Telegraf opisuje RFNC-VNIIEF kao najveći ruski istraživački institut, usmeren na pitanja odbrane, nauke i ekonomije. Tvrdnje centra za sada nisu potvrđene iz nezavisnog izvora."
+  "Prema pisanju B92, Ministarstvo za vanredne situacije Rusije navodi da je požar izbio u nenuklearnom proizvodnom pogonu Sveruskog istraživačkog instituta za eksperimentalnu fiziku (VNIIEF) i da su ga vatrogasci ugasili. Institut je u početku govorio samo o vanrednoj situaciji sa „ozbiljnim posledicama“, a kasnije je potvrdio da među zaposlenima ima stradalih. Uzrok požara za sada nije poznat.",
+  "B92 u naslovu postavlja pitanje o petoro mrtvih, ali se u tekstu govori samo o sumnji da ima poginulih, bez potvrđenog broja. Zato taj podatak treba shvatiti kao nepotvrđen.",
+  "Institut je saopštio da nema opasnosti po postrojenja u kojima se nalazi fisijski materijal, kao ni po stanovništvo i životnu sredinu. Incident se, prema njegovim navodima, dogodio tokom planiranih radova u sedištu u Sarovu. Kako su ranije preneli Nova i N1, to je bilo u četvrtak uveče, 3. decembra, a Telegraf je pisao da su na lice mesta brzo stigle službe za vanredne situacije i rukovodstvo preduzeća.",
+  "Vlasti Nižnjenovgorodske oblasti saopštile su u petak ujutru, otprilike u isto vreme, da su napadi ukrajinskih dronova oštetili dva industrijska objekta. B92 navodi da za sada nije jasno da li je taj napad povezan sa incidentom u nuklearnom istraživačkom centru.",
+  "Sarov, nekadašnji Arzamas-16, zatvoreni je grad u Nižnjenovgorodskoj oblasti. VNIIEF je deo državne korporacije Rosatom, a centar je bio mesto nastanka sovjetske atomske bombe i i danas je jedan od glavnih ruskih kompleksa za istraživanje i razvoj nuklearnog naoružanja, navodi B92. Većinu tvrdnji za sada iznose sami institut i ruske vlasti, a nezavisna potvrda nije dostupna."
  ],
  "tags": [
-  "Rusija",
   "Sarov",
+  "VNIIEF",
+  "Rosatom",
   "nuklearni centar",
-  "RFNC-VNIIEF",
-  "incident",
-  "Rosatom"
+  "Rusija",
+  "požar"
  ],
  "people": [],
  "places": [
@@ -28,7 +28,7 @@
  ],
  "importance": 6,
  "published": "2026-12-04T08:10:50.460829+00:00",
- "updated": "2026-12-04T09:10:26.193854+00:00",
+ "updated": "2026-12-04T09:25:15.609335+00:00",
  "sources": [
   {
    "name": "N1",
@@ -83,6 +83,18 @@
    "url": "https://www.b92.net/info/svet/290509/incident-u-ruskom-nuklearnom-centru-u-sarovu/vest",
    "title": "Uzbuna u ruskom nuklearnom postrojenju; Sumnja se da ima mrtvih FOTO",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/290478/najmanje-15-mrtvih-u-indiji-zbog-sumnje-na-trovanje-nelegalno-proizvedenim-alkoholom/vest",
+   "title": "Najmanje 15 mrtvih u Indiji zbog sumnje na trovanje nelegalno proizvedenim alkoholom",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/290509/incident-u-ruskom-nuklearnom-centru-u-sarovu-poginulo-5-osoba/vest",
+   "title": "Vanrtedna situacija; Uzbuna u ruskom nuklearnom postrojenju; Ima petoro mrtvih? FOTO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -94,7 +106,9 @@
   "Vanredna situacija u ruskom nuklearnom istraživačkom centru u Sarovu",
   "Vanredna situacija u ruskom nuklearnom istraživačkom centru u Sarovu",
   "Najmanje petoro mrtvih u incidentu u ruskom kompleksu za proizvornju nuklearnog oružja: \"Ozbiljne posledice\"",
-  "Uzbuna u ruskom nuklearnom postrojenju; Sumnja se da ima mrtvih FOTO"
+  "Uzbuna u ruskom nuklearnom postrojenju; Sumnja se da ima mrtvih FOTO",
+  "Najmanje 15 mrtvih u Indiji zbog sumnje na trovanje nelegalno proizvedenim alkoholom",
+  "Vanrtedna situacija; Uzbuna u ruskom nuklearnom postrojenju; Ima petoro mrtvih? FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -106,6 +120,8 @@
   "local": true,
   "alt": "Nesreća u ruskom nuklearnom centru u Sarovu, centar navodi da nema opasnosti po stanovništvo"
  },
- "novo_od_pisanja": 6,
- "boost": 1.48
+ "novo_od_pisanja": 0,
+ "boost": 1.6,
+ "prepisano": "2026-12-04T09:25:15.609335+00:00",
+ "verzija": 2
 }
