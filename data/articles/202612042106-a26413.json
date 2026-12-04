@@ -25,7 +25,7 @@
  ],
  "importance": 7,
  "published": "2026-12-04T20:06:12.688613+00:00",
- "updated": "2026-12-04T20:06:12.688613+00:00",
+ "updated": "2026-12-04T20:21:05.380277+00:00",
  "sources": [
   {
    "name": "N1",
@@ -38,11 +38,25 @@
    "url": "https://biznis.telegraf.rs/info-biz/4445685-eps-uputio-hitan-apel-gradjanima-srbije-o-potrosnji-elektricne-energije",
    "title": "EPS uputio hitan apel građanima Srbije o potrošnji električne energije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/303596/eps-apelovao-na-odgovorno-i-racionalno-koriscenje-elektricne-energije/vest",
+   "title": "EPS apelovao na odgovorno i racionalno korišćenje električne energije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/eps-uputio-apel-zbog-velike-potrosnje-struje/",
+   "title": "EPS uputio apel zbog velike potrošnje struje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "EPS uputio hitan apel: Zbog izuzetno povećane potrošnje, struju koristite odgovorno i racionalno",
-  "EPS uputio hitan apel građanima Srbije o potrošnji električne energije"
+  "EPS uputio hitan apel građanima Srbije o potrošnji električne energije",
+  "EPS apelovao na odgovorno i racionalno korišćenje električne energije",
+  "EPS uputio apel zbog velike potrošnje struje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -54,5 +68,7 @@
   "local": false,
   "alt": "black electric wires under white sky during daytime",
   "link": "https://unsplash.com/@photogolic"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

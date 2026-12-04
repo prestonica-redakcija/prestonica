@@ -32,7 +32,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T18:51:50.179270+00:00",
- "updated": "2026-12-04T20:06:12.688613+00:00",
+ "updated": "2026-12-04T20:21:05.380277+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -75,6 +75,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4445672-tramp-se-oglasio-o-presudi-za-dzona-boltona-pravi-ljigavac-nije-dobro-sluzio-sad",
    "title": "Tramp se oglasio o presudi za Džona Boltona: \"Pravi ljigavac, nije dobro služio SAD\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10182176/osudjen-bivsi-trampov-savetnik-za-nacionalnu-bezbednost",
+   "title": "OSUĐEN BIVŠI TRAMPOV SAVETNIK ZA NACIONALNU BEZBEDNOST: Džon Bolton dobio šest meseci zatvora! \"Ljigavac nije dobro služio našoj zemlji\"!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -84,7 +90,8 @@
   "Donald Tramp o zatvorskoj kazni za Džona Boltona: Pravi ljigavac, nije dobro služio SAD",
   "Bivši Trampov savetnik Džon Bolton osuđen na šest meseci zatvora",
   "Osuđen Džon Bolton",
-  "Tramp se oglasio o presudi za Džona Boltona: \"Pravi ljigavac, nije dobro služio SAD\""
+  "Tramp se oglasio o presudi za Džona Boltona: \"Pravi ljigavac, nije dobro služio SAD\"",
+  "OSUĐEN BIVŠI TRAMPOV SAVETNIK ZA NACIONALNU BEZBEDNOST: Džon Bolton dobio šest meseci zatvora! \"Ljigavac nije dobro služio našoj zemlji\"!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,8 +103,8 @@
   "local": true,
   "alt": "Džon Bolton osuđen na šest meseci zatvora zbog rukovanja poverljivim podacima"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-04T20:06:12.688613+00:00",
  "verzija": 2
 }

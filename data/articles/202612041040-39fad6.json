@@ -28,17 +28,24 @@
  ],
  "importance": 4,
  "published": "2026-12-04T09:40:11.752359+00:00",
- "updated": "2026-12-04T09:40:11.752359+00:00",
+ "updated": "2026-12-04T20:21:05.380277+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/ekonomija/vesti/1677513/neizvesnost-svetskim-berzama-padaju-cene-nafte-zlata-finansijski-sektor-pod-pritiskom-zbog-razvoja-vestacke-inteligencije",
    "title": "NEIZVESNOST NA SVETSKIM BERZAMA: Padaju cene nafte i zlata, finansijski sektor pod pritiskom zbog razvoja veštačke inteligencije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/303598/americke-akcije-u-minusu-nakon-pada-kompanija-iz-sektora-vestacke-inteligencije/vest",
+   "title": "Američke akcije u minusu nakon pada kompanija iz sektora veštačke inteligencije",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "NEIZVESNOST NA SVETSKIM BERZAMA: Padaju cene nafte i zlata, finansijski sektor pod pritiskom zbog razvoja veštačke inteligencije"
+  "NEIZVESNOST NA SVETSKIM BERZAMA: Padaju cene nafte i zlata, finansijski sektor pod pritiskom zbog razvoja veštačke inteligencije",
+  "Američke akcije u minusu nakon pada kompanija iz sektora veštačke inteligencije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -49,5 +56,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Nafta Brent pala na oko 91 dolar, evropske berze u blagom minusu pred podatke iz SAD"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
