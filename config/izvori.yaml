@@ -45,6 +45,15 @@ izvori:
   - {id: kurir,        naziv: Kurir,   url: "https://www.kurir.rs/rss",                  rubrika: politika,  spektar: vlast, poverenje: 0.65, ukljucen: true}
   - {id: informer-pol, naziv: Informer, url: "https://informer.rs/rss/politika",         rubrika: politika,  spektar: vlast, poverenje: 0.55, ukljucen: true}
 
+  # --- SPORT (Daniel 4.12.2026: više sporta, svi sportovi od fudbala do padela, što aktuelnije) ---
+  - {id: tanjug-sport,   naziv: Tanjug,           url: "https://www.tanjug.rs/rss/sport",   rubrika: sport, spektar: centar, poverenje: 0.90, ukljucen: true}
+  - {id: euronews-sport, naziv: Euronews Srbija,  url: "https://www.euronews.rs/rss/sport", rubrika: sport, spektar: centar, poverenje: 0.85, ukljucen: true}
+  - {id: sportklub,      naziv: Sport Klub,       url: "https://sportklub.rs/feed/",         rubrika: sport, spektar: centar, poverenje: 0.85, ukljucen: true}
+  - {id: b92-sport,      naziv: B92,              url: "https://www.b92.net/rss/sport",      rubrika: sport, spektar: centar, poverenje: 0.80, ukljucen: true}
+  - {id: novosti-sport,  naziv: Večernje novosti, url: "https://www.novosti.rs/rss/sport",   rubrika: sport, spektar: vlast,  poverenje: 0.70, ukljucen: true}
+  - {id: nova-sport,     naziv: Nova,             url: "https://nova.rs/sport/feed/",        rubrika: sport, spektar: opozicija, poverenje: 0.70, ukljucen: true}
+  - {id: kurir-sport,    naziv: Kurir,            url: "https://www.kurir.rs/rss/sport",     rubrika: sport, spektar: vlast,  poverenje: 0.60, ukljucen: true}
+
   # --- YOUTUBE KANALI, EMISIJE I STRANKE ---
   # YouTube kanal se dodaje ovako (channel_id se vidi u adresi kanala):
   # - {id: primer-yt, naziv: Naziv kanala, url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCxxxxxxxx", rubrika: politika, spektar: centar, poverenje: 0.5, tip: izjava, ukljucen: true}

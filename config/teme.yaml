@@ -28,6 +28,16 @@ pojacaj:
   - {rec: "rem",          faktor: 1.15}
   - {rec: "nekretnin",    faktor: 1.20}
   - {rec: "preduzet",     faktor: 1.25}
+  # sport (Daniel 4.12.2026): reprezentacija, srpski sportisti i manje zastupljeni sportovi dobijaju prednost
+  - {rec: "reprezentacij",faktor: 1.30}
+  - {rec: "orlic",        faktor: 1.20}
+  - {rec: "orlov",        faktor: 1.20}
+  - {rec: "djokovic",     faktor: 1.30}
+  - {rec: "jokic",        faktor: 1.25}
+  - {rec: "padel",        faktor: 1.50}
+  - {rec: "evroliga",     faktor: 1.10}
+  - {rec: "olimpij",      faktor: 1.20}
+  - {rec: "prvenstv",     faktor: 1.15}
 
 smanji:
   - {rec: "horoskop",     faktor: 0}
