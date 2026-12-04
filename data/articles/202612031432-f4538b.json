@@ -32,7 +32,7 @@
  ],
  "importance": 6,
  "published": "2026-12-03T13:32:24.417035+00:00",
- "updated": "2026-12-04T10:54:42.298975+00:00",
+ "updated": "2026-12-04T11:09:37.783198+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -45,11 +45,25 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1677509/minimalac-veci-1-januara-mali-razumem-stav-studenata-dozvoli-povecanje-plata-javnom-sektoru",
    "title": "MINIMALAC VEĆI OD 1. JANUARA Mali: Ne razumem stav studenata da se ne dozvoli povećanje plata u javnom sektoru",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/290581/mali-minimalna-zarada-bice-uvecane-od-1januara-kao-sto-je-najavljeno-za-92-odsto/vest",
+   "title": "Minimalac od 1. januara raste kao što je najavljeno; Mali: \"Ne razumem Studentsku listu oko povećanja plata\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4445286-ministar-finansija-u-tehnickom-mandatu-najavio-povecanje-minimalne-zarade-od-1januara",
+   "title": "Povećanje minimalne zarade od 1. januara, ministar u tehničkom mandatu najavio",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "\"Studenti stavili ruku u džep građana!\" Ovo su posledice sprečavanja najavljenog povećanja plata",
-  "MINIMALAC VEĆI OD 1. JANUARA Mali: Ne razumem stav studenata da se ne dozvoli povećanje plata u javnom sektoru"
+  "MINIMALAC VEĆI OD 1. JANUARA Mali: Ne razumem stav studenata da se ne dozvoli povećanje plata u javnom sektoru",
+  "Minimalac od 1. januara raste kao što je najavljeno; Mali: \"Ne razumem Studentsku listu oko povećanja plata\"",
+  "Povećanje minimalne zarade od 1. januara, ministar u tehničkom mandatu najavio"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,6 +77,6 @@
   "osoba": "Nebojša Bakarec",
   "alt": "SNS optužuje Studentsku listu da je zaustavila povećanje plata u javnom sektoru"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

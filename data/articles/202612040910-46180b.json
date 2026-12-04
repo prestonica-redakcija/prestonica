@@ -28,7 +28,7 @@
  ],
  "importance": 6,
  "published": "2026-12-04T08:10:50.460829+00:00",
- "updated": "2026-12-04T10:54:42.298975+00:00",
+ "updated": "2026-12-04T11:09:37.783198+00:00",
  "sources": [
   {
    "name": "N1",
@@ -119,6 +119,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4445269-putinov-portparol-se-oglasio-o-incidentu-u-ruskom-nuklearnom-postrojenju-bio-je-veoma-kratak",
    "title": "Putinov portparol se oglasio o incidentu u ruskom nuklearnom postrojenju, bio je veoma kratak",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/petoro-mrtvih-u-incidentu-u-ruskom-nuklearnom-centru-zvanicnici/",
+   "title": "Petoro mrtvih u incidentu u ruskom nuklearnom centru: zvaničnici",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -136,7 +142,8 @@
   "PETORO MRTVIH U INCIDENTU U RUSKOM NUKLEARNOM CENTRU! Hitno se oglasile vlasti, otkrivaju šta se dogodilo u Sarovu i da li je stanovništvo u opasnosti?",
   "Rusi potvrdili: Ima mrtvih u teškom incidentu u kompleksu za proizvodnju nuklearnog oružja",
   "Misteriozna tragedija u srcu Putinovog nuklearnog programa: Petoro mrtvih, Rusija ne otkriva šta se dogodilo",
-  "Putinov portparol se oglasio o incidentu u ruskom nuklearnom postrojenju, bio je veoma kratak"
+  "Putinov portparol se oglasio o incidentu u ruskom nuklearnom postrojenju, bio je veoma kratak",
+  "Petoro mrtvih u incidentu u ruskom nuklearnom centru: zvaničnici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -148,7 +155,7 @@
   "local": true,
   "alt": "Nesreća u ruskom nuklearnom centru u Sarovu, centar navodi da nema opasnosti po stanovništvo"
  },
- "novo_od_pisanja": 0,
+ "novo_od_pisanja": 1,
  "boost": 1.6,
  "prepisano": "2026-12-04T10:54:42.298975+00:00",
  "verzija": 3
