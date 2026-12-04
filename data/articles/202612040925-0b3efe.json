@@ -27,7 +27,7 @@
  ],
  "importance": 3,
  "published": "2026-12-04T08:25:51.609937+00:00",
- "updated": "2026-12-04T10:24:53.549680+00:00",
+ "updated": "2026-12-04T10:40:03.735710+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -46,12 +46,19 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4445249-saobracaj-na-mokroluskom-brdu-ka-lasti-ponovo-normalan-nakon-jutarnje-nezgode",
    "title": "Saobraćaj na Mokroluškom brdu ka Lasti ponovo normalan nakon jutarnje nezgode",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/303402/normalizovan-saobracaj-nakon-udesa-na-deonici-petlja-bubanj-potok-petlja-lasta/vest",
+   "title": "Normalizovan saobraćaj nakon udesa na deonici petlja Bubanj Potok - petlja Lasta",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Udes na deonici petlja Bubanj Potok - petlja Lasta, zatvorene preticajna i vozna traka",
   "Gužve ka gradu: Nezgoda na putu od Bubanj Potoka ka Last, zatvorene su vozna i preticajna traka",
-  "Saobraćaj na Mokroluškom brdu ka Lasti ponovo normalan nakon jutarnje nezgode"
+  "Saobraćaj na Mokroluškom brdu ka Lasti ponovo normalan nakon jutarnje nezgode",
+  "Normalizovan saobraćaj nakon udesa na deonici petlja Bubanj Potok - petlja Lasta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,6 +70,6 @@
   "local": true,
   "alt": "Nezgoda na Mokroluškom brdu: zatvorene vozna i preticajna traka ka petlji Lasta"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

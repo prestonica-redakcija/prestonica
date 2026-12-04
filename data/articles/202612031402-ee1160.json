@@ -28,7 +28,7 @@
  ],
  "importance": 3,
  "published": "2026-12-03T13:02:33.495439+00:00",
- "updated": "2026-12-04T09:25:15.609335+00:00",
+ "updated": "2026-12-04T10:40:03.735710+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -71,6 +71,12 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4445050-novi-detalji-drame-u-leskovcu-uhapsen-pomagac-koji-je-ukrao-42000-evra-iz-auta-funkcionera-sps-a",
    "title": "Novi detalji drame u Leskovcu: Uhapšen pomagač koji je ukrao 42.000 evra iz auta funkcionera SPS-a",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/kradja-42-000-evra-drzavni-sekretar-sps/",
+   "title": "Uhapšen još jedan Leskovčanin: Sumnja se da je bio pomagač u krađi 42.000 evra iz auta SPS državnog sekretara",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -80,7 +86,8 @@
   "Uhapšen u Leskovcu zbog krađe 42.000 evra",
   "Hapšenje zbog krađe 42.000 evra u Leskovcu: Mediji pišu da je novac funkcioneru SPS-a ukrao stranački kolega",
   "UHAPŠEN I DRUGI OSUMNJIČENI ZA KRAĐU NOVCA FUNKCIONERA SPS: Iz automobila Žikice Nestorovića ukradeno 42.000 evra",
-  "Novi detalji drame u Leskovcu: Uhapšen pomagač koji je ukrao 42.000 evra iz auta funkcionera SPS-a"
+  "Novi detalji drame u Leskovcu: Uhapšen pomagač koji je ukrao 42.000 evra iz auta funkcionera SPS-a",
+  "Uhapšen još jedan Leskovčanin: Sumnja se da je bio pomagač u krađi 42.000 evra iz auta SPS državnog sekretara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,8 +99,8 @@
   "local": true,
   "alt": "Leskovac: iz automobila funkcionera socijalista ukradeno preko 40.000 evra, uhapšen osumnjičeni"
  },
- "novo_od_pisanja": 1,
- "boost": 1.48,
+ "novo_od_pisanja": 2,
+ "boost": 1.56,
  "prepisano": "2026-12-03T19:30:24.865384+00:00",
  "verzija": 2
 }
