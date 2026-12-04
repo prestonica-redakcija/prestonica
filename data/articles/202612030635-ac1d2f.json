@@ -30,7 +30,7 @@
  ],
  "importance": 3,
  "published": "2026-12-03T05:35:11.285288+00:00",
- "updated": "2026-12-03T05:35:11.285288+00:00",
+ "updated": "2026-12-04T04:13:03.351002+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -43,10 +43,17 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444270-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv",
    "title": "Vaše malo nekome znači mnogo: Evo gde danas možete dati krv",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4444935-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv",
+   "title": "Vaše malo nekome znači mnogo: Evo gde danas možete dati krv",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "HUMANOST NA DELU ŠIROM SRBIJE! Danas možete dati krv na šest lokacija, a evo do kada radi Institut za transfuziju!",
+  "Vaše malo nekome znači mnogo: Evo gde danas možete dati krv",
   "Vaše malo nekome znači mnogo: Evo gde danas možete dati krv"
  ],
  "author": "Redakcija Prestonice",
@@ -59,5 +66,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_(2024-09-05)_02.jpg",
   "alt": "Dobrovoljno davanje krvi danas na šest lokacija u Srbiji"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
