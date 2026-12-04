@@ -54,6 +54,32 @@ izvori:
   - {id: nova-sport,     naziv: Nova,             url: "https://nova.rs/sport/feed/",        rubrika: sport, spektar: opozicija, poverenje: 0.70, ukljucen: true}
   - {id: kurir-sport,    naziv: Kurir,            url: "https://www.kurir.rs/rss/sport",     rubrika: sport, spektar: vlast,  poverenje: 0.60, ukljucen: true}
 
+  # --- NOVI IZVORI (Daniel 4.12.2026: "Uzmi i ovih 16"); RSS i robots.txt provereni 4.12. uveče ---
+  # istraživački i provera činjenica
+  - {id: krik,          naziv: KRIK,               url: "https://www.krik.rs/feed/",                 rubrika: politika,  spektar: opozicija, poverenje: 0.80, ukljucen: true}
+  - {id: cins,          naziv: CINS,               url: "https://www.cins.rs/feed/",                 rubrika: drustvo,   spektar: opozicija, poverenje: 0.80, ukljucen: true}
+  - {id: istinomer,     naziv: Istinomer,          url: "https://www.istinomer.rs/feed/",            rubrika: mediji,    spektar: centar,    poverenje: 0.75, ukljucen: true}
+  # agencija
+  - {id: beta,          naziv: Beta,               url: "https://beta.rs/rss",                       rubrika: politika,  spektar: centar,    poverenje: 0.92, ukljucen: true}
+  # ekonomija
+  - {id: nova-ekonomija,naziv: Nova ekonomija,     url: "https://novaekonomija.rs/rss",              rubrika: ekonomija, spektar: centar,    poverenje: 0.85, ukljucen: true}
+  - {id: forbes-srbija, naziv: Forbes Srbija,      url: "https://forbes.n1info.rs/feed/",            rubrika: ekonomija, spektar: centar,    poverenje: 0.80, ukljucen: true}
+  - {id: biznis-rs,     naziv: Biznis.rs,          url: "https://biznis.rs/feed/",                   rubrika: ekonomija, spektar: centar,    poverenje: 0.75, ukljucen: true}
+  # lokalno: jug i zapad Srbije
+  - {id: juzne-vesti,   naziv: Južne vesti,        url: "https://www.juznevesti.com/feed/",          rubrika: drustvo,   spektar: opozicija, poverenje: 0.78, ukljucen: true}
+  - {id: ozon-press,    naziv: Ozon press,         url: "https://www.ozonpress.net/feed/",           rubrika: drustvo,   spektar: opozicija, poverenje: 0.70, ukljucen: true}
+  # Kosovo i Metohija
+  - {id: kosovo-online, naziv: Kosovo Online,      url: "https://www.kosovo-online.com/rss.xml",     rubrika: politika,  spektar: vlast,     poverenje: 0.70, ukljucen: true}
+  - {id: kossev,        naziv: KoSSev,             url: "https://kossev.info/feed/",                 rubrika: politika,  spektar: centar,    poverenje: 0.78, ukljucen: true}
+  # svet i region
+  - {id: aljazeera-b,   naziv: Al Jazeera Balkans, url: "https://balkans.aljazeera.net/rss.xml",     rubrika: svet,      spektar: centar,    poverenje: 0.80, ukljucen: true}
+  # brze vesti
+  - {id: espreso,       naziv: Espreso,            url: "https://www.espreso.co.rs/rss",             rubrika: politika,  spektar: vlast,     poverenje: 0.45, ukljucen: true}
+  - {id: mondo,         naziv: Mondo,              url: "https://mondo.rs/rss/644/Info/Srbija",      rubrika: drustvo,   spektar: centar,    poverenje: 0.60, ukljucen: true}
+  # sport
+  - {id: meridian-sport,naziv: Meridian sport,     url: "https://meridiansport.rs/feed/",            rubrika: sport,     spektar: centar,    poverenje: 0.75, ukljucen: true}
+  - {id: sportske-net,  naziv: Sportske.net,       url: "https://www.sportske.net/rss",              rubrika: sport,     spektar: centar,    poverenje: 0.70, ukljucen: true}
+
   # --- YOUTUBE KANALI, EMISIJE I STRANKE ---
   # YouTube kanal se dodaje ovako (channel_id se vidi u adresi kanala):
   # - {id: primer-yt, naziv: Naziv kanala, url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCxxxxxxxx", rubrika: politika, spektar: centar, poverenje: 0.5, tip: izjava, ukljucen: true}

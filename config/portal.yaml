@@ -24,7 +24,7 @@ model_maks_tokena: 3000
 
 limiti:
   max_novih_po_osvezavanju: 12    # najviše novih tekstova u jednom osvežavanju
-  max_novih_dnevno: 400           # dnevni plafon (kontrola troška)
+  max_novih_dnevno: 550           # dnevni plafon (kontrola troška); Daniel 4.12.2026: 400 -> 550
   max_novih_po_satu: 30           # ravnomerno kroz dan: bez jutarnjih naleta koji potroše dnevni plafon
   azuriranja_po_osvezavanju: 2    # postojeće vesti koje dobiju nove izvore se dopunjuju (priča se razvija)
   azuriranje_min_novih_izvora: 4
