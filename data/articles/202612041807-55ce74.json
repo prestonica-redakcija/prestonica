@@ -1,0 +1,50 @@
+{
+ "id": "202612041807-55ce74",
+ "slug": "kaspersky-milioni-pokusaja-napada-pod-maskom-zooma-outlooka-i",
+ "kind": "vest",
+ "section": "drustvo",
+ "headline": "Kaspersky: milioni pokušaja napada pod maskom Zooma, Outlooka i OneDrivea",
+ "lead": "Kompanija Kaspersky beleži 4.781.846 pokušaja napada u kojima su kriminalci imitirali poznate poslovne servise, navodi Kurir. Stručnjaci upozoravaju da je rizik veći kada zaposleni posle pauze dobiju mnogo poruka i pozivnica.",
+ "body": [
+  "Prema podacima Kasperskog, u periodu od jula 2025. do juna 2026. zabeleženo je 4.781.846 pokušaja napada u kojima su korišćene imitacije servisa kao što su Zoom, Outlook i OneDrive. Kako prenosi Kurir, povećana aktivnost u vreme povratka sa odmora nije slučajna, jer zaposleni tada primaju veliki broj pozivnica, dokumenata i poruka, među kojima se lažna lako izgubi.",
+  "Zoom je bio najčešće imitirana platforma, sa 2.658.283 pokušaja napada. Outlook je na drugom mestu sa 1.546.122 detekcije, a OneDrive, Microsoft Excel i Microsoft Teams zajedno čine još nekoliko stotina hiljada slučajeva. Najviše otkrivenih pretnji, njih 2.733.204, bili su programi za preuzimanje, zatim trojanci (989.377) i eksploiti (341.165).",
+  "Kaspersky opisuje i kampanje u kojima žrtva ne unosi lozinku na lažnoj stranici. Napadači koriste prijavu zasnovanu na kodu uređaja: korisnik unosi kod u pravi Microsoftov proces prijavljivanja, a time može nesvesno da odobri pristup aplikaciji koju kontrolišu napadači. Tako mogu da dobiju pristup poslovnoj pošti, OneDrive dokumentima ili Teams porukama preko tokena koji izdaje sam Microsoft.",
+  "Druga zabeležena kampanja koristila je lažne ponude za posao. Napadači su se predstavljali kao Google tim za zapošljavanje, a poruke su slali preko Google AppSheet-a, legitimne Google platforme, što ih je moglo učiniti uverljivijim. Odredište linka, navodi se, bilo je napravljeno za krađu podataka.",
+  "Kaspersky savetuje da se pre otvaranja linkova i pozivnica provere adresa pošiljaoca i stvarno odredište linka, da se aplikacije preuzimaju samo sa zvaničnih izvora i da se dokumenti koji traže uključivanje makroa tretiraju oprezno. Za poslovne naloge preporučuju jedinstvene lozinke, menadžer lozinki i višefaktorsku autentifikaciju, a neuobičajene zahteve za uplatu ili promenu podataka treba proveriti drugim kanalom komunikacije."
+ ],
+ "tags": [
+  "sajber bezbednost",
+  "Kaspersky",
+  "fišing",
+  "Zoom",
+  "Microsoft",
+  "onlajn prevare"
+ ],
+ "people": [],
+ "places": [],
+ "importance": 3,
+ "published": "2026-12-04T17:07:17.195572+00:00",
+ "updated": "2026-12-04T17:07:17.195572+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/saveti/10081377/kako-prepoznati-sajber-pretnje-nakon-odmora",
+   "title": "Hakeri čekaju vaš povratak sa odmora: Ne nasedajte na ovu prevaru",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Hakeri čekaju vaš povratak sa odmora: Ne nasedajte na ovu prevaru"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 1.935,
+ "image": {
+  "src": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y3liZXIlMjBzZWN1cml0eSUyMHBoaXNoaW5nJTIwZW1haWwlMjBsYXB0b3B8ZW58MXwwfHx8MTc5NjQwNDE0NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / FlyD",
+  "ilustracija": true,
+  "local": false,
+  "alt": "red padlock on black computer keyboard",
+  "link": "https://unsplash.com/@flyd2069"
+ }
+}
