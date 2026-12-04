@@ -23,7 +23,7 @@
  ],
  "importance": 3,
  "published": "2026-12-04T06:26:46.972399+00:00",
- "updated": "2026-12-04T17:52:04.429546+00:00",
+ "updated": "2026-12-04T18:06:59.078448+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -42,12 +42,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4445608-stanje-na-putevima-bez-zadrzavanja-na-granicama-srbije-i-na-naplatnim-stanicama",
    "title": "Stanje na putevima: Bez zadržavanja na granicama Srbije i na naplatnim stanicama",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303567/amss-na-granicnim-prelazima-nema-zadrzavanja-vozila/vest",
+   "title": "AMSS: Na graničnim prelazima nema zadržavanja vozila",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "AMSS: Bez zadržavanja na graničnim prelazima, sneg na pojedinim putevima",
   "AMSS: Bez zadržavanja na graničnim prelazima, sneg na pojedinim putevima",
-  "Stanje na putevima: Bez zadržavanja na granicama Srbije i na naplatnim stanicama"
+  "Stanje na putevima: Bez zadržavanja na granicama Srbije i na naplatnim stanicama",
+  "AMSS: Na graničnim prelazima nema zadržavanja vozila"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,6 +67,6 @@
   "alt": "road covered with snow",
   "link": "https://unsplash.com/@grundsteins"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
