@@ -24,7 +24,7 @@
  ],
  "importance": 6,
  "published": "2026-12-04T11:39:28.881693+00:00",
- "updated": "2026-12-04T12:24:09.653697+00:00",
+ "updated": "2026-12-04T12:53:59.041795+00:00",
  "sources": [
   {
    "name": "N1",
@@ -67,6 +67,12 @@
    "url": "https://www.tanjug.rs/ekonomija/srbija/303453/u-narednih-sedam-dana-benzin-jeftiniji-za-tri-dinara-cena-dizela-ista/vest",
    "title": "U narednih sedam dana benzin jeftiniji za tri dinara, cena dizela ista",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/objavljene-nove-cene-goriva-pojeftinio-benzin/",
+   "title": "Objavljene nove cene goriva: Pojeftinio benzin",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -76,7 +82,8 @@
   "Nove cene goriva u Srbiji",
   "Objavljene nove cene goriva: Poznato koliko će koštati benzin i dizel",
   "Ministarstvo unutrašnje i spoljne trgovine objavilo nove cene goriva koje će važiti do 11. decembra",
-  "U narednih sedam dana benzin jeftiniji za tri dinara, cena dizela ista"
+  "U narednih sedam dana benzin jeftiniji za tri dinara, cena dizela ista",
+  "Objavljene nove cene goriva: Pojeftinio benzin"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +96,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Vlada_Srbije_ulaz_5.jpg",
   "alt": "Benzin jeftiniji za tri dinara i košta 198, dizel ostaje na 233 dinara"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

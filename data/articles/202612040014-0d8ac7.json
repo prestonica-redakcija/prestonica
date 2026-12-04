@@ -25,17 +25,24 @@
  "places": [],
  "importance": 7,
  "published": "2026-12-03T23:14:08.359315+00:00",
- "updated": "2026-12-03T23:14:08.359315+00:00",
+ "updated": "2026-12-04T12:53:59.041795+00:00",
  "sources": [
   {
    "name": "Radar",
    "url": "https://radar.nova.rs/politika/sns-studentska-lista-brisel-cupic/",
    "title": "Stiže račun za naprednjački ceh u Briselu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/303463/eu-isplacuje-gotovo-338-miliona-evra-albaniji-crnoj-gori-i-severnoj-makedoniji/vest",
+   "title": "EU isplaćuje gotovo 338 miliona evra Albaniji, Crnoj Gori i Severnoj Makedoniji",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Stiže račun za naprednjački ceh u Briselu"
+  "Stiže račun za naprednjački ceh u Briselu",
+  "EU isplaćuje gotovo 338 miliona evra Albaniji, Crnoj Gori i Severnoj Makedoniji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -47,5 +54,7 @@
   "local": false,
   "alt": "row of european union flags",
   "link": "https://unsplash.com/@guillaumeperigois"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
