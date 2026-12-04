@@ -35,7 +35,7 @@
  ],
  "importance": 4,
  "published": "2026-12-03T06:19:53.642470+00:00",
- "updated": "2026-12-04T06:26:46.972399+00:00",
+ "updated": "2026-12-04T06:41:42.804847+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -78,6 +78,18 @@
    "url": "https://n1info.rs/vesti/vremenska-prognoza-4-decembar-2026/",
    "title": "Magla, mraz i poledica u Srbiji, dnevna temperatura do dva stepena",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303387/u-srbiji-ujutru-i-do-14-stepeni-tokom-dana-oblacno-i-hladno/vest",
+   "title": "U Srbiji ujutru i do -14 stepeni, tokom dana oblačno i hladno",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/u-srbiji-jutro-veoma-hladno-temperatura-i-do-minus-14-stepeni",
+   "title": "U Srbiji jutro veoma hladno, temperatura i do minus 14 stepeni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -87,7 +99,9 @@
   "RHMZ upozorio na potencijalnu opasnost na putevima!",
   "U Sjenici i na Crnom vrhu minus 12 stepeni, najviša temperatura u Vranju, minus jedan",
   "Hladno jutro, magla u pojedinim delovima Srbije, najviša temperatura do dva stepena",
-  "Magla, mraz i poledica u Srbiji, dnevna temperatura do dva stepena"
+  "Magla, mraz i poledica u Srbiji, dnevna temperatura do dva stepena",
+  "U Srbiji ujutru i do -14 stepeni, tokom dana oblačno i hladno",
+  "U Srbiji jutro veoma hladno, temperatura i do minus 14 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,8 +114,8 @@
   "alt": "bokeh photography of thermometer on plant",
   "link": "https://unsplash.com/@sumekler"
  },
- "novo_od_pisanja": 1,
- "boost": 1.4,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-03T23:43:52.864261+00:00",
  "verzija": 2
 }
