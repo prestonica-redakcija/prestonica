@@ -30,7 +30,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T22:05:22.896849+00:00",
- "updated": "2026-12-04T22:20:24.649739+00:00",
+ "updated": "2026-12-04T23:49:40.274607+00:00",
  "sources": [
   {
    "name": "B92",
@@ -43,11 +43,18 @@
    "url": "https://www.tanjug.rs/svet/politika/303610/njujork-tajms-hakeri-povezani-sa-kinom-verovatno-stoje-iza-upada-u-nekoliko-agencija-sad/vest",
    "title": "Njujork tajms: Hakeri povezani sa Kinom verovatno stoje iza upada u nekoliko agencija SAD",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4445729-nyt-hakeri-povezani-sa-kinom-verovatno-stoje-iza-upada-u-nekoliko-agencija-sad",
+   "title": "NYT: Hakeri povezani sa Kinom verovatno stoje iza upada u nekoliko agencija SAD",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Amerika na udaru kineskih hakera: Prodrli čak i u mreže CIA i FBI",
-  "Njujork tajms: Hakeri povezani sa Kinom verovatno stoje iza upada u nekoliko agencija SAD"
+  "Njujork tajms: Hakeri povezani sa Kinom verovatno stoje iza upada u nekoliko agencija SAD",
+  "NYT: Hakeri povezani sa Kinom verovatno stoje iza upada u nekoliko agencija SAD"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,6 +67,6 @@
   "alt": "red padlock on black computer keyboard",
   "link": "https://unsplash.com/@flyd2069"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
