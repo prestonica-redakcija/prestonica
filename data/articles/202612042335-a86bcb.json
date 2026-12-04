@@ -29,7 +29,7 @@
  ],
  "importance": 3,
  "published": "2026-12-04T22:35:18.194057+00:00",
- "updated": "2026-12-04T22:35:18.194057+00:00",
+ "updated": "2026-12-04T22:50:03.298123+00:00",
  "sources": [
   {
    "name": "B92",
@@ -42,11 +42,18 @@
    "url": "https://nova.rs/sport/fudbal/glavu-gore-orlici-srbija-je-uz-vas/",
    "title": "\"Glavu gore, Orlići, Srbija je uz vas\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1677760/fss-hitno-oglasio-nakon-bolnog-ispadanja-srbije-svetskog-prvenstva",
+   "title": "FSS se hitno oglasio nakon bolnog ispadanja Srbije sa Svetskog prvenstva",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "FSS se oglasio posle bolnog poraza: \"Glavu gore, Srbija je uz vas!\"",
-  "\"Glavu gore, Orlići, Srbija je uz vas\""
+  "\"Glavu gore, Orlići, Srbija je uz vas\"",
+  "FSS se hitno oglasio nakon bolnog ispadanja Srbije sa Svetskog prvenstva"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "local": false,
   "alt": "soccer player during daytime",
   "link": "https://unsplash.com/@momentista"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

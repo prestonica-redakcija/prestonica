@@ -26,7 +26,7 @@
  ],
  "importance": 4,
  "published": "2026-12-04T22:20:24.649739+00:00",
- "updated": "2026-12-04T22:35:18.194057+00:00",
+ "updated": "2026-12-04T22:50:03.298123+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,6 +57,18 @@
    "url": "https://nova.rs/sport/fudbal/izgorele-prostorije-superligasa-zapaljene-svlacionice-haos-na-jugu-srbije/",
    "title": "Izgorele prostorije superligaša: Zapaljene svlačionice, haos na jugu Srbije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Fudbal/a2321282/zapaljene-prostorije-fk-radnik-surdulica.html",
+   "title": "Izgorele prostorije FK Radnik Surdulica: Bačen Molotovljev koktel, pričinjena velika šteta",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/domaci-fudbal/pozar-na-stadionu-radnika-zapaljene-klupske-svlacionice-589579",
+   "title": "Požar na stadionu Radnika, zapaljene klupske svlačionice",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -64,7 +76,9 @@
   "Bačen Molotovljev koktel, izgorele prostorije Radnika iz Surdulice",
   "DRAMA U SRBIJI: Bačen Molotovljev koktel na stadion superligaša, pričinjena velika materijalna šteta!",
   "Bačen Molotovljev koktel, izgorele prostorije Radnika",
-  "Izgorele prostorije superligaša: Zapaljene svlačionice, haos na jugu Srbije"
+  "Izgorele prostorije superligaša: Zapaljene svlačionice, haos na jugu Srbije",
+  "Izgorele prostorije FK Radnik Surdulica: Bačen Molotovljev koktel, pričinjena velika šteta",
+  "Požar na stadionu Radnika, zapaljene klupske svlačionice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +90,6 @@
   "local": true,
   "alt": "Požar u prostorijama FK Radnik u Surdulici, navodno bačen molotovljev koktel"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }

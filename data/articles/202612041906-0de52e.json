@@ -32,7 +32,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T18:06:59.078448+00:00",
- "updated": "2026-12-04T19:06:34.510765+00:00",
+ "updated": "2026-12-04T22:50:03.298123+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -57,13 +57,20 @@
    "url": "https://www.b92.net/info/politika/290748/bakic-otkrio-stav-studentske-liste-o-kim-necemo-priznati-nezavisnost/vest",
    "title": "Bakić otkrio stav Studentske liste o KiM: \"Nećemo priznati nezavisnost\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1633395/jovo-bakic-o-kim-republici-srpskoj-i-nis-crvene-linije-srbije",
+   "title": "Jovo Bakić o KiM, Republici Srpskoj i NIS-u: Otkrio gde je granica koju Srbija neće preći - ovo su crvene linije!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Jovo Bakić o Kosovu i Metohiji, Republici Srpskoj i Hrvatskoj: Evo šta poručuje Studentska lista",
   "Minić: \"Republika Srpska neće u NATO\"",
   "Jovo Bakić za ruske medije o KiM, Republici Srpskoj i NIS-u: Otkrio gde je granica koju Srbija neće preći",
-  "Bakić otkrio stav Studentske liste o KiM: \"Nećemo priznati nezavisnost\""
+  "Bakić otkrio stav Studentske liste o KiM: \"Nećemo priznati nezavisnost\"",
+  "Jovo Bakić o KiM, Republici Srpskoj i NIS-u: Otkrio gde je granica koju Srbija neće preći - ovo su crvene linije!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,6 +82,6 @@
   "local": true,
   "alt": "Bakić: Studentska lista neće priznati Kosovo, podržava integritet BiH"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
