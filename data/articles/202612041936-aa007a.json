@@ -32,7 +32,7 @@
  ],
  "importance": 8,
  "published": "2026-12-04T18:36:57.150984+00:00",
- "updated": "2026-12-04T22:35:18.194057+00:00",
+ "updated": "2026-12-04T23:05:05.882004+00:00",
  "sources": [
   {
    "name": "N1",
@@ -63,6 +63,12 @@
    "url": "https://n1info.rs/vesti/ko-ima-sanse-da-skupi-potpise-za-predsednicku-kandidaturu/",
    "title": "Ko ima šanse da skupi potpise za predsedničku kandidaturu?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/290798/dacic-predaje-kandidaturu/vest",
+   "title": "Dačić predaje kandidaturu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -70,7 +76,8 @@
   "Dačić sutra predaje potpise za predsedničku kandidaturu",
   "Ko ima šanse da skupi potpise i postane kandidat za predsednika?",
   "Ivica Dačić sutra predaje potpise za kandidaturu na predstojećim predsedničkim izborima",
-  "Ko ima šanse da skupi potpise za predsedničku kandidaturu?"
+  "Ko ima šanse da skupi potpise za predsedničku kandidaturu?",
+  "Dačić predaje kandidaturu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,6 +89,6 @@
   "local": true,
   "alt": "Dačić sutra predaje potpise za predsedničku kandidaturu, rok ističe u nedelju"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
