@@ -29,7 +29,7 @@
  ],
  "importance": 4,
  "published": "2026-12-04T13:23:36.800471+00:00",
- "updated": "2026-12-04T22:20:24.649739+00:00",
+ "updated": "2026-12-04T23:34:53.120959+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -60,6 +60,12 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4445739-policija-uhvatila-osumnjicenog-za-napad-na-monahinju-kod-manastira-podmaine",
    "title": "Policija uhvatila osumnjičenog za napad na monahinju kod manastira Podmaine",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/region/crna-gora/10182267/uhapsen-stranac-zbog-napada-na-monahinju-kod-budve",
+   "title": "STRANI DRŽAVLJANIN UHAPŠEN U BUDVI ZBOG NAPADA NA MONAHINJU: Ubo je u leđa nedaleko od manastira Podmaine",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -67,7 +73,8 @@
   "MONAHINJA NAPADNUTA I IZBODENA NOŽEM KOD BUDVE! Horor blizu manastira, muškarac pokušao da je siluje dok je išla na liturgiju?!",
   "Monahinja nožem izbodena blizu manastira kod Budve! Sumnja se da je muškarac pokušao da je siluje",
   "Vijesti: Monahinja napadnuta nožem u zoru, dok je išla na liturgiju",
-  "Policija uhvatila osumnjičenog za napad na monahinju kod manastira Podmaine"
+  "Policija uhvatila osumnjičenog za napad na monahinju kod manastira Podmaine",
+  "STRANI DRŽAVLJANIN UHAPŠEN U BUDVI ZBOG NAPADA NA MONAHINJU: Ubo je u leđa nedaleko od manastira Podmaine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Kralji%C4%8Dina_pla%C5%BEa_(Milo%C4%8Der,_Crna_Gora)_07.jpg",
   "alt": "Kod Budve napadnuta monahinja, policija traga za napadačem"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
