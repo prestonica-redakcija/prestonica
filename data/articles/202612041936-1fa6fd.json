@@ -31,7 +31,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T18:36:57.150984+00:00",
- "updated": "2026-12-04T18:36:57.150984+00:00",
+ "updated": "2026-12-04T19:21:33.122081+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -44,11 +44,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4445629-prve-reakcije-ukrajine-nakon-eksplozije-u-nuklearnom-centru-u-rusiji",
    "title": "Prve reakcije Ukrajine nakon eksplozije u nuklearnom centru u Rusiji",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10182119/ukrajina-nije-umesana-u-eksploziju-u-nuklearnom-centru-u-sarovu",
+   "title": "ZELENSKI: Ukrajina nije umešana u eksploziju u nuklearnom centru u Sarovu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Kabinet Zelenskog: Ukrajina nije umešana u eksploziju u nuklearnom centru u Sarovu",
-  "Prve reakcije Ukrajine nakon eksplozije u nuklearnom centru u Rusiji"
+  "Prve reakcije Ukrajine nakon eksplozije u nuklearnom centru u Rusiji",
+  "ZELENSKI: Ukrajina nije umešana u eksploziju u nuklearnom centru u Sarovu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "local": false,
   "alt": "a factory with smoke coming out of it's stacks",
   "link": "https://unsplash.com/@andras_ratonyi"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
