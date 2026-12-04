@@ -376,6 +376,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     if cfg.portal.get("domen"):
         (out / "CNAME").write_text(cfg.portal["domen"] + "\n")
     (out / ".nojekyll").write_text("")
+    _indexnow_spisak(cfg, out, visible)
     log.info("Sajt izgrađen: %d članaka", len(visible))
     return out
 
@@ -537,3 +538,22 @@ def _produkcija(cfg: Config, out: Path, arts: list[dict], state: dict) -> None:
         "x_objava": len(state.get("x_objave") or []),
     }
     (out / "produkcija.json").write_text(json.dumps(podatak, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def _indexnow_spisak(cfg: Config, out: Path, visible: list[dict]) -> None:
+    """IndexNow: fajl sa ključem na sajtu i spisak adresa promenjenih u poslednjih 30 minuta.
+    Spisak ide van sajta (/tmp); šalje ga korak posle objave, kad su stranice već javne."""
+    key = str(cfg.portal.get("indexnow_kljuc") or "").strip()
+    dom = cfg.portal.get("domen", "")
+    if not key or not dom:
+        return
+    (out / f"{key}.txt").write_text(key, encoding="utf-8")
+    sveze = [a for a in visible if age_hours(a.get("updated") or a["published"]) < 0.5]
+    urls = [f"https://{dom}/", f"https://{dom}/najnovije.html"]
+    if sveze:
+        urls += [f"https://{dom}/beograd.html"] + sorted({f"https://{dom}/{a['section']}.html" for a in sveze})
+        urls += [f"https://{dom}/{a['_url']}" for a in sveze]
+    import os
+    Path(os.environ.get("INDEXNOW_SPISAK", "/tmp/indexnow_urls.json")).write_text(
+        json.dumps({"host": dom, "key": key, "keyLocation": f"https://{dom}/{key}.txt", "urlList": urls[:10000]}, ensure_ascii=False),
+        encoding="utf-8")

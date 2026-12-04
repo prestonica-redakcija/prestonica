@@ -22,6 +22,10 @@ vremenska_zona: Europe/Belgrade
 # Koliko često se portal osvežava (podešava se i u .github/workflows/osvezavanje.yml)
 osvezavanje_minuta: 15
 
+# IndexNow: posle svake objave nove i dopunjene adrese se odmah javljaju Bingu, Yandexu i ostalima (besplatno).
+# Ključ je javan po pravilu IndexNow-a (fajl <kljuc>.txt na sajtu); prazno = isključeno.
+indexnow_kljuc: "5ca86017524d9ce19e081ffd9d17e3b1"
+
 # Claude modeli
 model: claude-sonnet-5-5          # piše vesti i analize
 model_maks_tokena: 3000

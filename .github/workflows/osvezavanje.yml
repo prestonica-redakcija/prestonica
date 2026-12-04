@@ -107,6 +107,16 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
 
+      # IndexNow: nove i dopunjene vesti se javljaju pretraživačima odmah posle objave (Bing, Yandex, Seznam, Naver)
+      - name: Javi nove adrese pretraživačima (IndexNow)
+        continue-on-error: true
+        run: |
+          if [ -f /tmp/indexnow_urls.json ]; then
+            code=$(curl -sS -m 20 -o /dev/null -w "%{http_code}" -X POST "https://api.indexnow.org/indexnow" \
+              -H "Content-Type: application/json; charset=utf-8" --data-binary @/tmp/indexnow_urls.json)
+            echo "IndexNow: $(python3 -c "import json;print(len(json.load(open('/tmp/indexnow_urls.json'))['urlList']))") adresa, odgovor $code"
+          fi
+
   # Lanac: 15 minuta posle početka ovog osvežavanja pokreće se sledeće (ne zavisi od GitHub planera).
   # Concurrency grupa dozvoljava najviše jedno osvežavanje u radu i jedno na čekanju, pa se lanci ne umnožavaju.
   sledece:
