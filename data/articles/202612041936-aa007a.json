@@ -32,7 +32,7 @@
  ],
  "importance": 8,
  "published": "2026-12-04T18:36:57.150984+00:00",
- "updated": "2026-12-04T18:36:57.150984+00:00",
+ "updated": "2026-12-04T19:06:34.510765+00:00",
  "sources": [
   {
    "name": "N1",
@@ -45,11 +45,25 @@
    "url": "https://www.danas.rs/vesti/politika/dacic-sutra-predaje-potpise/",
    "title": "Dačić sutra predaje potpise za predsedničku kandidaturu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/skupljanje-potpisa-kandidat-predsednicki-izbori-26/",
+   "title": "Ko ima šanse da skupi potpise i postane kandidat za predsednika?",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/ivica-dacic-sutra-predaje-potpise-za-kandidaturu-na-predstojecim-predsednickim-izborima/",
+   "title": "Ivica Dačić sutra predaje potpise za kandidaturu na predstojećim predsedničkim izborima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ističe rok za kandidovanje za predsedničke izbore, a u žrebu za dodelu rednog broja trenutno - samo jedno ime",
-  "Dačić sutra predaje potpise za predsedničku kandidaturu"
+  "Dačić sutra predaje potpise za predsedničku kandidaturu",
+  "Ko ima šanse da skupi potpise i postane kandidat za predsednika?",
+  "Ivica Dačić sutra predaje potpise za kandidaturu na predstojećim predsedničkim izborima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Dačić sutra predaje potpise za predsedničku kandidaturu, rok ističe u nedelju"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

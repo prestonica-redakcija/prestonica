@@ -32,7 +32,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T18:51:50.179270+00:00",
- "updated": "2026-12-04T18:51:50.179270+00:00",
+ "updated": "2026-12-04T19:06:34.510765+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -45,11 +45,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4445644-dzon-bolton-bivsi-trampov-savetnik-za-nacionalnu-bezbednost-osudjen-na-sest-meseci-zatvora",
    "title": "Džon Bolton, bivši Trampov savetnik za nacionalnu bezbednost, osuđen na šest meseci zatvora",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/303579/bivsi-trampov-bezbednosni-savetnik-dzon-bolton-osuden-na-sest-meseci-zatvora/vest",
+   "title": "Bivši Trampov bezbednosni savetnik Džon Bolton osuđen na šest meseci zatvora",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Danas izricanje presude bivšem Trampovom bezbednosnom savetniku Džonu Boltonu",
-  "Džon Bolton, bivši Trampov savetnik za nacionalnu bezbednost, osuđen na šest meseci zatvora"
+  "Džon Bolton, bivši Trampov savetnik za nacionalnu bezbednost, osuđen na šest meseci zatvora",
+  "Bivši Trampov bezbednosni savetnik Džon Bolton osuđen na šest meseci zatvora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Džon Bolton osuđen na šest meseci zatvora zbog rukovanja poverljivim podacima"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
