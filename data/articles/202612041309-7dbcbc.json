@@ -24,7 +24,7 @@
  "places": [],
  "importance": 5,
  "published": "2026-12-04T12:09:12.448888+00:00",
- "updated": "2026-12-04T14:53:04.411555+00:00",
+ "updated": "2026-12-04T15:23:01.120342+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -43,11 +43,18 @@
    "url": "https://www.danas.rs/vesti/drustvo/ministarstvo-prosvete-objavilo-rezultate-konkursa-za-ucenicke-stipendije-i-kredite/",
    "title": "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/ministarstvo-prosvete-objavilo-rezultate-konkursa-za-ucenicke-stipendije-i-kredite",
+   "title": "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ministarstvo prosvete objavilo da elektronski dnevnik neće biti dostupan u narednom periodu",
   "Važno za roditelje i učenike; Elektronski dnevnik u Srbiji neće raditi u narednom periodu",
+  "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite",
   "Ministarstvo prosvete objavilo rezultate konkursa za učeničke stipendije i kredite"
  ],
  "author": "Redakcija Prestonice",
@@ -60,6 +67,6 @@
   "local": true,
   "alt": "Elektronski dnevnik nedostupan zbog tehničke nadogradnje, Ministarstvo prosvete ne navodi rok"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

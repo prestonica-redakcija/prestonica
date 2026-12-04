@@ -32,7 +32,7 @@
  ],
  "importance": 6,
  "published": "2026-12-04T14:38:05.034099+00:00",
- "updated": "2026-12-04T15:08:04.348320+00:00",
+ "updated": "2026-12-04T15:23:01.120342+00:00",
  "sources": [
   {
    "name": "N1",
@@ -51,12 +51,26 @@
    "url": "https://www.danas.rs/vesti/drustvo/ministarstvo-odbrane-zlonamerni-i-netacni-navodi-medija-o-pokusaju-zloupotrebe-vojske-u-noci-izbora/",
    "title": "Ministarstvo odbrane: Zlonamerni i netačni navodi medija o pokušaju zloupotrebe vojske u noći izbora",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/ministarstvo-odbrane-zlonamerni-i-netacni-navodi-medija-o-pokusaju-zloupotrebe-vojske-u-noci-izbora/",
+   "title": "Ministarstvo odbrane: Zlonamerni i netačni navodi medija o pokušaju zloupotrebe vojske u noći izbora",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/290694/oglasilo-se-ministarstvo-odbrane-vojska-srbije-nije-zloupotrebljena-tokom-izbora/vest",
+   "title": "Oglasilo se Ministarstvo odbrane: \"Vojska Srbije nije zloupotrebljena tokom izbora\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Ministarstvo odbrane odbacuje navode o planovima za izazivanje panike u izbornoj noći 25. oktobra",
   "Oglasilo se Ministarstvo odbrane: Odbacuju navode u medijima koji se odnose na pokušaj zloupotrebe Vojske",
-  "Ministarstvo odbrane: Zlonamerni i netačni navodi medija o pokušaju zloupotrebe vojske u noći izbora"
+  "Ministarstvo odbrane: Zlonamerni i netačni navodi medija o pokušaju zloupotrebe vojske u noći izbora",
+  "Ministarstvo odbrane: Zlonamerni i netačni navodi medija o pokušaju zloupotrebe vojske u noći izbora",
+  "Oglasilo se Ministarstvo odbrane: \"Vojska Srbije nije zloupotrebljena tokom izbora\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,6 +83,6 @@
   "alt": "man in black jacket standing near flag of us a during daytime",
   "link": "https://unsplash.com/@ivalex"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

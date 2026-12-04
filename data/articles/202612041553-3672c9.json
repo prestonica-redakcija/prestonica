@@ -28,7 +28,7 @@
  ],
  "importance": 3,
  "published": "2026-12-04T14:53:04.411555+00:00",
- "updated": "2026-12-04T14:53:04.411555+00:00",
+ "updated": "2026-12-04T15:23:01.120342+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -47,12 +47,19 @@
    "url": "https://nova.rs/vesti/svet/operisan-fridrih-merc-uklonjen-mu-tumor/",
    "title": "Operisan Fridrih Merc, uklonjen mu tumor",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/290691/operisan-merc-uklonjen-mu-tumor/vest",
+   "title": "Operisan Fridrih Merc",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Merc podvrgnut operaciji prsta, uklonjen benigni tumor",
   "Operisan nemački kancelar Merc, uklonjen mu tumor",
-  "Operisan Fridrih Merc, uklonjen mu tumor"
+  "Operisan Fridrih Merc, uklonjen mu tumor",
+  "Operisan Fridrih Merc"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
   "local": false,
   "alt": "city buildings near body of water during daytime",
   "link": "https://unsplash.com/@florianwehde"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
