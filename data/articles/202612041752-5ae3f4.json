@@ -30,7 +30,7 @@
  ],
  "importance": 4,
  "published": "2026-12-04T16:52:22.185970+00:00",
- "updated": "2026-12-04T16:52:22.185970+00:00",
+ "updated": "2026-12-04T20:06:12.688613+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -43,11 +43,25 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4445559-nekoliko-udesa-na-auto-putu-kod-rume-vozite-oprezno-kolovoz-je-klizav",
    "title": "Nekoliko udesa na auto-putu kod Rume: Vozite oprezno, kolovoz je klizav",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4445675-kolona-od-simanovaca-ka-rumi-gotovo-stoji-poledica-izazvala-vise-nezgoda-na-auto-putu",
+   "title": "Kolona od Šimanovaca ka Rumi gotovo stoji! Poledica izazvala više nezgoda na auto-putu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/kolaps-zbog-leda-na-auto-putu-kod-rume-vise-saobracajnih-nesreca/",
+   "title": "VIDEO Kolaps zbog leda na auto-putu kod Rume, više saobraćajnih nesreća : Građani se klizaju po kolovozu, kolone na sve strane",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Na auto-putu kod Rume više saobraćajnih nezgoda, gužva u saobraćaju",
-  "Nekoliko udesa na auto-putu kod Rume: Vozite oprezno, kolovoz je klizav"
+  "Nekoliko udesa na auto-putu kod Rume: Vozite oprezno, kolovoz je klizav",
+  "Kolona od Šimanovaca ka Rumi gotovo stoji! Poledica izazvala više nezgoda na auto-putu",
+  "VIDEO Kolaps zbog leda na auto-putu kod Rume, više saobraćajnih nesreća : Građani se klizaju po kolovozu, kolone na sve strane"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +72,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Više saobraćajnih nezgoda na auto-putu kod Rume, saobraćaj obustavljen ka Šidu"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
