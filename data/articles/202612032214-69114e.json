@@ -28,7 +28,7 @@
  ],
  "importance": 3,
  "published": "2026-12-03T21:14:40.910264+00:00",
- "updated": "2026-12-03T21:14:40.910264+00:00",
+ "updated": "2026-12-04T16:52:22.185970+00:00",
  "sources": [
   {
    "name": "B92",
@@ -41,11 +41,18 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4444714-crnogorska-policija-sprovela-racije-u-podgorici-i-na-cetinju",
    "title": "Velike racije u Crnoj Gori, policija \"naciljala\" Podgoricu i Cetinje: Kontrolisan ogroman broj osoba i vozila",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/region/crna-gora/10181998/crna-gora-akcija-policije-oruzje-kokain",
+   "title": "VELIKA AKCIJA POLICIJE U CRNOJ GORI: Oduzeto 10 komada oružja, kokain i dva automobila, jedna osoba uhapšena",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Opsadno stanje u Crnoj Gori: Policija \"češljala\" Podgoricu i Cetinje, ima uhapšenih",
-  "Velike racije u Crnoj Gori, policija \"naciljala\" Podgoricu i Cetinje: Kontrolisan ogroman broj osoba i vozila"
+  "Velike racije u Crnoj Gori, policija \"naciljala\" Podgoricu i Cetinje: Kontrolisan ogroman broj osoba i vozila",
+  "VELIKA AKCIJA POLICIJE U CRNOJ GORI: Oduzeto 10 komada oružja, kokain i dva automobila, jedna osoba uhapšena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Kralji%C4%8Dina_pla%C5%BEa_(Milo%C4%8Der,_Crna_Gora)_02.jpg",
   "alt": "Crnogorska policija u akciji u Podgorici i na Cetinju: kontrolisano više od 500 osoba i vozila"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
