@@ -30,7 +30,7 @@
  ],
  "importance": 8,
  "published": "2026-12-03T11:03:07.339719+00:00",
- "updated": "2026-12-03T16:16:25.256950+00:00",
+ "updated": "2026-12-04T12:24:09.653697+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -43,11 +43,25 @@
    "url": "https://www.kurir.rs/techvision/vesti/10180537/poskupljenje-pametnih-telefona-do-30-2027",
    "title": "Telefoni bi mogli da poskupe čak 30 odsto: Kupce 2027. očekuje ozbiljan udar na budžet",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/254986/eps-trazio-poskupljenje-struje-od-218-odsto/vest",
+   "title": "Poskupljenje struje 21,8 odsto ili 15 milijardi dinara iz budžeta: Da li je korektan ultimatum EPS-a državi i građanima?",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/290604/poskupljenje-struje-od-gotovo-22-odsto-nerealno/vest",
+   "title": "\"Poskupljenje struje od gotovo 22 odsto nerealno\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Moguće poskupljenje struje i gasa u Srbiji: Šta očekuje građane u 2027. godini?",
-  "Telefoni bi mogli da poskupe čak 30 odsto: Kupce 2027. očekuje ozbiljan udar na budžet"
+  "Telefoni bi mogli da poskupe čak 30 odsto: Kupce 2027. očekuje ozbiljan udar na budžet",
+  "Poskupljenje struje 21,8 odsto ili 15 milijardi dinara iz budžeta: Da li je korektan ultimatum EPS-a državi i građanima?",
+  "\"Poskupljenje struje od gotovo 22 odsto nerealno\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,6 +73,6 @@
   "local": true,
   "alt": "EPS traži poskupljenje struje od 21,8 odsto ili 15 milijardi dinara iz budžeta"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
