@@ -32,7 +32,7 @@
  ],
  "importance": 5,
  "published": "2026-12-03T17:46:06.216833+00:00",
- "updated": "2026-12-03T17:46:06.216833+00:00",
+ "updated": "2026-12-04T05:42:12.814079+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,12 +51,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4444913-na-putevima-ima-raskvasenog-snega-vozacima-se-savetuje-da-budu-pazljivi-zbog-poledice",
    "title": "Na putevima ima raskvašenog snega, vozačima se savetuje da budu pažljivi zbog poledice",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4445088-vozace-jutros-cekaju-vlazni-kolovozi-i-do-pet-centimetara-snega-na-vise-puteva",
+   "title": "Vozače jutros čekaju vlažni kolovozi i do pet centimetara snega na više puteva",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Na putevima ima raskvašenog snega, vozačima se savetuje opreznost zbog poledice",
   "OPREZ NA PUTEVIMA ŠIROM SRBIJE: Sneg, poledica i magla otežavaju vožnju, uvedene zabrane za kamione",
-  "Na putevima ima raskvašenog snega, vozačima se savetuje da budu pažljivi zbog poledice"
+  "Na putevima ima raskvašenog snega, vozačima se savetuje da budu pažljivi zbog poledice",
+  "Vozače jutros čekaju vlažni kolovozi i do pet centimetara snega na više puteva"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "alt": "road covered with snow",
   "link": "https://unsplash.com/@grundsteins"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
