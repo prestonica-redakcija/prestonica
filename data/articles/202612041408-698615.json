@@ -28,7 +28,7 @@
  ],
  "importance": 6,
  "published": "2026-12-04T13:08:48.334496+00:00",
- "updated": "2026-12-04T13:08:48.334496+00:00",
+ "updated": "2026-12-04T13:23:36.800471+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -41,11 +41,18 @@
    "url": "https://www.b92.net/info/svet/290638/otkriven-uzrok-eksplozije-u-ruskom-nuklearnom-postrojenju-u-sarovu/vest",
    "title": "Otkriven uzrok eksplozije u nuklearnom centru; Oglasila se uprava",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/otkriven-uzrok-smrtonosne-eksplozije-u-ruskom-nuklearnom-centru/",
+   "title": "Otkriven uzrok smrtonosne eksplozije u ruskom nuklearnom centru",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Samodetonacija barutnog punjenja izazvala eksploziju u ruskom nuklearnom centru",
-  "Otkriven uzrok eksplozije u nuklearnom centru; Oglasila se uprava"
+  "Otkriven uzrok eksplozije u nuklearnom centru; Oglasila se uprava",
+  "Otkriven uzrok smrtonosne eksplozije u ruskom nuklearnom centru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "local": false,
   "alt": "a factory with a lot of smoke coming out of it",
   "link": "https://unsplash.com/@nmzhlk"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

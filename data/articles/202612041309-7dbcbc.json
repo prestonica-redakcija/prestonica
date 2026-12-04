@@ -24,17 +24,24 @@
  "places": [],
  "importance": 5,
  "published": "2026-12-04T12:09:12.448888+00:00",
- "updated": "2026-12-04T12:09:12.448888+00:00",
+ "updated": "2026-12-04T13:23:36.800471+00:00",
  "sources": [
   {
    "name": "Insajder",
    "url": "https://insajder.net/vesti/ministarstvo-prosvete-objavilo-da-elektronski-dnevnik-nece-biti-dostupan-u-narednom-periodu",
    "title": "Ministarstvo prosvete objavilo da elektronski dnevnik neće biti dostupan u narednom periodu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/290642/elektronski-dnevnik-nece-raditi-u-narednom-periodu/vest",
+   "title": "Važno za roditelje i učenike; Elektronski dnevnik u Srbiji neće raditi u narednom periodu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Ministarstvo prosvete objavilo da elektronski dnevnik neće biti dostupan u narednom periodu"
+  "Ministarstvo prosvete objavilo da elektronski dnevnik neće biti dostupan u narednom periodu",
+  "Važno za roditelje i učenike; Elektronski dnevnik u Srbiji neće raditi u narednom periodu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -45,5 +52,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Elektronski dnevnik nedostupan zbog tehničke nadogradnje, Ministarstvo prosvete ne navodi rok"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
