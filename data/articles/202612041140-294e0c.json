@@ -27,7 +27,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T10:40:03.735710+00:00",
- "updated": "2026-12-04T10:40:03.735710+00:00",
+ "updated": "2026-12-04T10:54:42.298975+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -46,12 +46,26 @@
    "url": "https://biznis.telegraf.rs/info-biz/4445265-opasna-prevara-kruzi-srbijom-obecavaju-zaradu-za-ocenjivanje-proizvoda-a-traze-uplatu-hitno-se-oglasila-nbs",
    "title": "Opasna prevara kruži Srbijom: Obećavaju zaradu za ocenjivanje proizvoda, a traže uplatu, hitno se oglasila NBS",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/nbs-upozorava-gradjane-na-aktuelne-piramidalne-internet-prevare/",
+   "title": "NBS upozorava građane na aktuelne piramidalne internet prevare",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1677557/narodna-banka-srbije-hitno-oglasila-opasna-prevara-kruzi-srbijom",
+   "title": "NARODNA BANKA SRBIJE SE HITNO OGLASILA: Opasna prevara kruži Srbijom",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Nema lake i brze zarade: NBS upozorava na piramidalne internet prevare",
   "NBS se hitno oglasila: Važno upozorenje za građane",
-  "Opasna prevara kruži Srbijom: Obećavaju zaradu za ocenjivanje proizvoda, a traže uplatu, hitno se oglasila NBS"
+  "Opasna prevara kruži Srbijom: Obećavaju zaradu za ocenjivanje proizvoda, a traže uplatu, hitno se oglasila NBS",
+  "NBS upozorava građane na aktuelne piramidalne internet prevare",
+  "NARODNA BANKA SRBIJE SE HITNO OGLASILA: Opasna prevara kruži Srbijom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +77,7 @@
   "local": false,
   "alt": "selective focus photography of person using smartphone",
   "link": "https://unsplash.com/@freestocks"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
