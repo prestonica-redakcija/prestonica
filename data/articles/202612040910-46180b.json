@@ -28,7 +28,7 @@
  ],
  "importance": 6,
  "published": "2026-12-04T08:10:50.460829+00:00",
- "updated": "2026-12-04T08:40:45.742886+00:00",
+ "updated": "2026-12-04T09:10:26.193854+00:00",
  "sources": [
   {
    "name": "N1",
@@ -59,6 +59,30 @@
    "url": "https://www.danas.rs/svet/rusija-nuklearni-centar-nesreca/",
    "title": "„Dogodila se nesreća, posledice su ozbiljne“: Havarija u Ruskom federalnom nuklearnom centru",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/drustvo/303404/vanredna-situacija-u-ruskom-nuklearnom-istrazivackom-centru-u-sarovu/vest",
+   "title": "Vanredna situacija u ruskom nuklearnom istraživačkom centru u Sarovu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/vanredna-situacija-u-ruskom-nuklearnom-istrazivackom-centru-u-sarovu",
+   "title": "Vanredna situacija u ruskom nuklearnom istraživačkom centru u Sarovu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4445186-najmanje-petoro-mrtvih-u-incidentu-ruskom-kompleksu-za-proizvornju-nuklearnog-oruzja-ozbiljne-posledice",
+   "title": "Najmanje petoro mrtvih u incidentu u ruskom kompleksu za proizvornju nuklearnog oružja: \"Ozbiljne posledice\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/290509/incident-u-ruskom-nuklearnom-centru-u-sarovu/vest",
+   "title": "Uzbuna u ruskom nuklearnom postrojenju; Sumnja se da ima mrtvih FOTO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -66,7 +90,11 @@
   "Havarija u ruskom centru za proizvodnju nuklearnog oružja: „Posledice su ozbiljne“",
   "Incident u ruskom nuklearnom istraživačkom centru: \"Zabeležene su ozbiljne posledice\"",
   "VANREDNA SITUACIJA U RUSKOM NUKLEARNOM CENTRU! Sveruski istraživački institut za eksperimentalnu fiziku zabeležio \"ozbiljne posledice\" tokom incidenta (FOTO)",
-  "„Dogodila se nesreća, posledice su ozbiljne“: Havarija u Ruskom federalnom nuklearnom centru"
+  "„Dogodila se nesreća, posledice su ozbiljne“: Havarija u Ruskom federalnom nuklearnom centru",
+  "Vanredna situacija u ruskom nuklearnom istraživačkom centru u Sarovu",
+  "Vanredna situacija u ruskom nuklearnom istraživačkom centru u Sarovu",
+  "Najmanje petoro mrtvih u incidentu u ruskom kompleksu za proizvornju nuklearnog oružja: \"Ozbiljne posledice\"",
+  "Uzbuna u ruskom nuklearnom postrojenju; Sumnja se da ima mrtvih FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +106,6 @@
   "local": true,
   "alt": "Nesreća u ruskom nuklearnom centru u Sarovu, centar navodi da nema opasnosti po stanovništvo"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
