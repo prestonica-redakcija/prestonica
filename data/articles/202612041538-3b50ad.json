@@ -27,7 +27,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T14:38:05.034099+00:00",
- "updated": "2026-12-04T14:38:05.034099+00:00",
+ "updated": "2026-12-04T20:51:01.759700+00:00",
  "sources": [
   {
    "name": "N1",
@@ -46,12 +46,19 @@
    "url": "https://nova.rs/vesti/drustvo/milan-srdic-jedini-ovlascen-da-rukovodi-informativom-rts-a/",
    "title": "UNS: Milan Srdić jedini ovlašćen da rukovodi informativnim programom RTS-a",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4445692-milan-srdic-preuzeo-informativni-program-evo-sta-o-svemu-kaze-pravni-zastupnik-rts-a",
+   "title": "Milan Srdić preuzeo Informativni program, evo šta o svemu kaže pravni zastupnik RTS-a",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "UNS: Milan Srdić jedini ovlašćen da rukovodi Informativnim programom RTS",
   "Sektor za ljudske resurse RTS: Srdić jedini ovlašćen da rukovodi Informativnim programom",
-  "UNS: Milan Srdić jedini ovlašćen da rukovodi informativnim programom RTS-a"
+  "UNS: Milan Srdić jedini ovlašćen da rukovodi informativnim programom RTS-a",
+  "Milan Srdić preuzeo Informativni program, evo šta o svemu kaže pravni zastupnik RTS-a"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "local": false,
   "alt": "This is a modern, professional news studio set",
   "link": "https://unsplash.com/@musgraphic"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
