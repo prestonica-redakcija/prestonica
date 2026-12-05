@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://biznis.telegraf.rs/info-biz/4442251-primena-strozih-propisa-o-aflatoksinu-u-mleku-od-1januara-2027umesto-od-1122026": "2026-11-30T01:13:00.741409+00:00",
   "https://www.kurir.rs/planeta/10176340/sad-optuzile-iran-da-prikriva-stvarno-stanje-ekonomije-i-objavljuje-neistinite-podatke-o-rastu": "2026-11-30T02:09:00.344925+00:00",
   "https://www.kurir.rs/planeta/10176333/vise-od-2-000-migranata-stiglo-na-krit-u-jednom-danu-ocekuje-se-jos-600": "2026-11-30T03:21:21.488493+00:00",
   "https://www.telegraf.rs/vesti/srbija/4442253-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-11-30T04:10:49.596179+00:00",
@@ -6547,18 +6546,21 @@
   "https://biznis.telegraf.rs/info-biz/4445518-broj-zaposlenih-u-sad-neocekivano-pao-u-novembru-stopa-nezaposlenosti-cetiri-odsto": "2026-12-05T01:04:05.068384+00:00",
   "https://www.espreso.co.rs/sport/fudbal/1633377/suze-orlica-za-kraj-francuzi-u-nadoknadi-vremena-izbacili-srbiju": "2026-12-05T01:04:05.068384+00:00",
   "https://meridiansport.rs/fudbal/orlici-pali-u-nadoknadi-francuzi-iz-kornera-eliminisali-srbiju-sa-mundijalita/": "2026-12-05T01:04:05.068384+00:00",
-  "https://www.novosti.rs/sport/fudbal/1677737/srbija-suzama-francuska-slavila-poslednjim-sekundama-orlici-ovako-eliminisani-mundijala": "2026-12-05T01:04:05.068384+00:00"
+  "https://www.novosti.rs/sport/fudbal/1677737/srbija-suzama-francuska-slavila-poslednjim-sekundama-orlici-ovako-eliminisani-mundijala": "2026-12-05T01:04:05.068384+00:00",
+  "https://www.kurir.rs/sport/fudbal/10181991/srbija-ceka-zreb-sa-velikim-nestrpljenjem": "2026-12-05T01:18:54.154301+00:00",
+  "https://www.kurir.rs/planeta/10181243/tragedija-u-odisi-15-smrtnih-slucajeva-zbog-alkohola": "2026-12-05T01:18:54.154301+00:00",
+  "https://www.telegraf.rs/sport/fudbal/4445568-sesk-fabregas-usao-u-kucu-slavnih": "2026-12-05T01:18:54.154301+00:00",
+  "https://sportske.net/vest/medjunarodni-fudbal/fabregas-usao-u-kucu-slavnih-premijer-lige-589545": "2026-12-05T01:18:54.154301+00:00",
+  "https://www.kosovo-online.com/vesti/politika/kapetanovic-povezaniji-zapadni-balkan-mora-biti-i-bezbedniji-zapadni-balkan-4-12": "2026-12-05T01:18:54.154301+00:00",
+  "https://www.kurir.rs/zabava/zanimljivosti/10180214/zlatni-retriver-se-naljutio-jer-su-mu-pomerili-igracke": "2026-12-05T01:18:54.154301+00:00",
+  "https://sportklub.rs/fudbal/fifa-world-cup/srbija-francuska-livestream-live-uzivo-kadeti-osmina-finala-svetsko-prvenstvo/": "2026-12-05T01:18:54.154301+00:00",
+  "https://www.b92.net/sport/tenis/vesti/290715/mari-izdvojio-nadala-ispred-djokovica-i-federera/vest": "2026-12-05T01:18:54.154301+00:00",
+  "https://www.kosovo-online.com/vesti/politika/gi-sever-za-sve-saradnja-dve-opstine-mora-pocivati-na-dogovoru-inace-zajednicki": "2026-12-05T01:18:54.154301+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-04T10:26+00:00",
-   "novih": 0,
-   "ukupno": 7636,
-   "sekundi": 120.4
-  },
   {
    "vreme": "2026-12-04T10:44+00:00",
    "novih": 8,
@@ -6912,6 +6914,12 @@
    "novih": 2,
    "ukupno": 7988,
    "sekundi": 150.2
+  },
+  {
+   "vreme": "2026-12-05T01:22+00:00",
+   "novih": 4,
+   "ukupno": 7992,
+   "sekundi": 224.1
   }
  ],
  "licnosti_foto": {
@@ -37938,6 +37946,30 @@
   "t:srbija francuska": {
    "t": 1796432707.8413658,
    "items": []
+  },
+  "t:kuca slavnih": {
+   "t": 1796433582.2952662,
+   "items": []
+  },
+  "t:srbija u17": {
+   "t": 1796433609.1473167,
+   "items": []
+  },
+  "t:svetsko prvenstvo za kadete": {
+   "t": 1796433609.3844597,
+   "items": []
+  },
+  "t:juzna mitrovica": {
+   "t": 1796433637.064004,
+   "items": []
+  },
+  "t:zajednicki odbor": {
+   "t": 1796433637.2729692,
+   "items": []
+  },
+  "t:sever za sve": {
+   "t": 1796433637.5267346,
+   "items": []
   }
  },
  "x_objave": {
@@ -46830,6 +46862,21 @@
    "t": 1796431058.5306737,
    "ok": true,
    "foto": null
+  },
+  "Novak Đoković": {
+   "ime": "Novak Đoković",
+   "uloga": "teniser",
+   "oblast": "sport",
+   "wd": "Q5812",
+   "t": 1796433668.1407397,
+   "ok": true,
+   "foto": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/500px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons / Andymiah / CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg",
+    "w": 2365,
+    "h": 3154
+   }
   }
  },
  "ankete": [
@@ -47278,7 +47325,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-05T01:05:40.447385+00:00",
+  "provereno": "2026-12-05T01:21:09.462253+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
