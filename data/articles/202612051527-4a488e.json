@@ -39,17 +39,31 @@
   "poledica povrede prelomi"
  ],
  "published": "2026-12-05T14:27:18.052962+00:00",
- "updated": "2026-12-05T14:27:18.052962+00:00",
+ "updated": "2026-12-05T14:42:04.056168+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/vesti/srbija/4446012-vise-od-350-pacijenata-pregledano-u-novom-sadu-zbog-povreda-nastalih-usled-poledice",
    "title": "Više od 350 pacijenata pregledano u Novom Sadu zbog povreda nastalih usled poledice",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303718/u-novom-sadu-vise-od-350-pacijenata-pregledano-zbog-padova-usled-poledice/vest",
+   "title": "U Novom Sadu više od 350 pacijenata pregledano zbog padova usled poledice",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/univerzitetski-klinicki-centar-vojvodine-vise-od-350-pacijenata-pregledano-zbog-povreda-nastalih-usled-padova",
+   "title": "Univerzitetski klinički centar Vojvodine: Više od 350 pacijenata pregledano zbog povreda nastalih usled padova",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Više od 350 pacijenata pregledano u Novom Sadu zbog povreda nastalih usled poledice"
+  "Više od 350 pacijenata pregledano u Novom Sadu zbog povreda nastalih usled poledice",
+  "U Novom Sadu više od 350 pacijenata pregledano zbog padova usled poledice",
+  "Univerzitetski klinički centar Vojvodine: Više od 350 pacijenata pregledano zbog povreda nastalih usled padova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +75,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Beach_in_Novi_Sad_-_%C5%A0trand_01.jpg",
   "alt": "Novi Sad: više od 350 pacijenata u Urgentnom centru zbog povreda od poledice"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

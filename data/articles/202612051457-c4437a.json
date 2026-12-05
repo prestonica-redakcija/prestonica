@@ -42,7 +42,7 @@
   "marakana danas utakmica"
  ],
  "published": "2026-12-05T13:57:34.116761+00:00",
- "updated": "2026-12-05T13:57:34.116761+00:00",
+ "updated": "2026-12-05T14:42:04.056168+00:00",
  "sources": [
   {
    "name": "B92",
@@ -55,11 +55,25 @@
    "url": "https://www.kurir.rs/sport/fudbal/10182497/crvena-zvezda-zeleznicar-pancevo-super-liga-srbije-uzivo-prenos-live-stream",
    "title": "ZVEZDA - ŽELEZNIČAR: Mogu li Pančevci do iznenađenja na Marakani? Četa Alberta Rijere pred teškim izazovom! Poznati su sastavi!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/fudbal/4446017-zvezda-zeleznicar-uzivo-prenos-derbi-18-kola-superlige-srbije",
+   "title": "Zvezda - Železničar: Derbi 18. kola Superlige na Marakani, mogu li Pančevci do iznenađenja?",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1677922/crvena-zvezda-zeleznicar-pancevo-superliga-srbije-arena-premium-uzivo-prenos-live-stream-izvestaj-rezultat-tabela-najnovije-vesti",
+   "title": "UŽIVO: ZVEZDA - ŽELEZNIČAR: Derbi kola na \"Marakani\" za kraj prvog dela sezone",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Derbi na \"Marakani\" – Zvezda dočekuje Železničar",
-  "ZVEZDA - ŽELEZNIČAR: Mogu li Pančevci do iznenađenja na Marakani? Četa Alberta Rijere pred teškim izazovom! Poznati su sastavi!"
+  "ZVEZDA - ŽELEZNIČAR: Mogu li Pančevci do iznenađenja na Marakani? Četa Alberta Rijere pred teškim izazovom! Poznati su sastavi!",
+  "Zvezda - Železničar: Derbi 18. kola Superlige na Marakani, mogu li Pančevci do iznenađenja?",
+  "UŽIVO: ZVEZDA - ŽELEZNIČAR: Derbi kola na \"Marakani\" za kraj prvog dela sezone"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +85,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:FK_Crvena_zvezda-%C5%A1ampioni_1.jpg",
   "alt": "Crvena zvezda dočekuje Železničar na Marakani u 18. kolu Superlige, poznati sastavi"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
