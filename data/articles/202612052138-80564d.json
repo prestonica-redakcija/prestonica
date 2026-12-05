@@ -44,16 +44,37 @@
   "obustavljen saobraćaj autoput sneg"
  ],
  "published": "2026-12-05T20:38:57.165301+00:00",
- "updated": "2026-12-05T20:38:57.165301+00:00",
+ "updated": "2026-12-05T21:09:27.016279+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/putevi-srbije-na-terenu-sirom-srbije-1820-putara-sa-185-vozila-510-kamiona-sa-opremom-i-195-masina/",
    "title": "Putevi Srbije: Na terenu širom Srbije 1820 putara sa 185 vozila, 510 kamiona sa opremom i 195 mašina",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4446182-putevi-srbije-svi-auto-putevi-i-drzavni-putevi-prvog-i-drugog-reda-prohodni-su-za-saobracaj",
+   "title": "\"Putevi Srbije\": Svi auto-putevi i državni putevi prvog i drugog reda prohodni su za saobraćaj",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303803/putevi-srbije-svi-putevi-prvog-i-drugog-reda-prohodni-1820-putara-na-terenu/vest",
+   "title": "Putevi Srbije: Svi putevi prvog i drugog reda prohodni, 1820 putara na terenu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/putevi-srbije-na-terenu-sirom-srbije-1820-putara-sa-185-vozila-510-kamiona-sa-opremom-i-195-masina/",
+   "title": "Putevi Srbije: Na terenu širom Srbije 1820 putara sa 185 vozila, 510 kamiona sa opremom i 195 mašina",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Putevi Srbije: Na terenu širom Srbije 1820 putara sa 185 vozila, 510 kamiona sa opremom i 195 mašina",
+  "\"Putevi Srbije\": Svi auto-putevi i državni putevi prvog i drugog reda prohodni su za saobraćaj",
+  "Putevi Srbije: Svi putevi prvog i drugog reda prohodni, 1820 putara na terenu",
   "Putevi Srbije: Na terenu širom Srbije 1820 putara sa 185 vozila, 510 kamiona sa opremom i 195 mašina"
  ],
  "author": "Redakcija Prestonice",
@@ -65,5 +86,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Putevi Srbije: svi autoputevi i državni putevi prohodni uprkos snegu i poledici"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
