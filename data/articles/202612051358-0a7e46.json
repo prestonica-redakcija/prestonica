@@ -37,17 +37,24 @@
   "potrošnja struje hladni talas"
  ],
  "published": "2026-12-05T12:58:02.623101+00:00",
- "updated": "2026-12-05T12:58:02.623101+00:00",
+ "updated": "2026-12-05T23:08:24.971968+00:00",
  "sources": [
   {
    "name": "B92",
    "url": "https://www.b92.net/biz/srbija/vesti/290875/elektrodistribucija-srbije-napajanje-elektricnom-energijom-stabilno/vest",
    "title": "Hladni talas opteretio elektroenergetski sistem: EDS otkrio kakvo je stanje",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10182855/stabilnost-elektroenergetskog-sistema-u-srbiji",
+   "title": "Elektroenergetski sistem Srbije stabilan uprkos hladnom talasu: Prenosni i distributivni sistem odolevaju minusu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Hladni talas opteretio elektroenergetski sistem: EDS otkrio kakvo je stanje"
+  "Hladni talas opteretio elektroenergetski sistem: EDS otkrio kakvo je stanje",
+  "Elektroenergetski sistem Srbije stabilan uprkos hladnom talasu: Prenosni i distributivni sistem odolevaju minusu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Elektrodistribucija Srbije: napajanje strujom stabilno uprkos velikom opterećenju"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
