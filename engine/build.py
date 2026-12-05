@@ -305,6 +305,10 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     if anon:
         anonimno.slike(out, anon)
         render("anonimno.html", "anonimno.html", items=anon[:200], active="anonimno", title="Anonimno", noindex=True)
+    # Prestonica UŽIVO: neprekidni prenos vesti u pregledaču, sastavljen iz naših vesti (bez videa i bez troška po gledanju)
+    uz = uzivo_podaci(by_date, cfg.rubrike, state, tz)
+    (out / "uzivo.json").write_text(json.dumps(uz, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    render("uzivo.html", "uzivo.html", uz=uz, active="uzivo", title="Prestonica uživo")
     render("search.html", "pretraga.html", active="pretraga", title="Pretraga", teme=teme)
     render("page.html", "o-nama.html", page="o-nama", active="", title="O nama")
     render("page.html", "impresum.html", page="impresum", active="", title="Impresum", imp=cfg.portal.get("impresum", {}))
@@ -385,6 +389,35 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     _indexnow_spisak(cfg, out, visible)
     log.info("Sajt izgrađen: %d članaka", len(visible))
     return out
+
+
+def uzivo_podaci(arts: list[dict], rubrike: dict, state: dict, tz, n: int = 30) -> dict:
+    """Podaci za stranicu Prestonica UŽIVO (uzivo.html i uzivo.json): najnovije vesti sa naslovom,
+    uvodom, rubrikom, izvorima i fotografijom sa potpisom, plus stanje prenosa Skupštine.
+    Ništa se ne prepisuje i ne skraćuje: naslov i uvod idu od reči do reči."""
+    sk = state.get("skupstina") or {}
+    items = []
+    for a in sorted(arts, key=lambda x: x["published"], reverse=True):
+        if a.get("hidden") or not a.get("headline"):
+            continue
+        img = a.get("image") or {}
+        dt = parse_iso(a["published"]).astimezone(tz)
+        items.append({
+            "u": a.get("_url") or f"vesti/{a['slug']}.html", "t": a["headline"], "l": a.get("lead", ""),
+            "d": a["published"], "h": dt.strftime("%H:%M"), "s": a.get("section", "politika"), "k": a.get("kind", "vest"),
+            "src": list(dict.fromkeys(s["name"] for s in a.get("sources") or [] if s.get("name")))[:4],
+            "i": _img_url(a, "", "m") if img.get("src") else "", "c": img.get("credit", "") if img.get("src") else "",
+            "il": bool(img.get("ilustracija")),
+        })
+        if len(items) >= n:
+            break
+    return {
+        "gen": now_utc().isoformat(timespec="seconds"),
+        "rub": {k: v.get("naziv", k) for k, v in rubrike.items()},
+        "sk": {"live": bool(sk.get("yt")) and sk.get("live") == "live" and not sk.get("nedostupan"), "yt": sk.get("yt", ""),
+               "naslov": sk.get("naslov", "")},
+        "items": items,
+    }
 
 
 def _person_matcher(licnosti: list[dict]):
@@ -477,7 +510,7 @@ def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = N
         f"<link>{base}</link><description>{escape(cfg.portal.get('slogan', ''))}</description><language>sr</language>{''.join(items)}</channel></rss>",
         encoding="utf-8",
     )
-    urls = ["", "beograd.html", "najnovije.html", "analize.html", "licnosti.html", "video.html", "skupstina.html"] + (
+    urls = ["", "beograd.html", "najnovije.html", "uzivo.html", "analize.html", "licnosti.html", "video.html", "skupstina.html"] + (
         ["skupstina-videoteka.html"] if (out / "skupstina-videoteka.html").exists() else []) +[f"{k}.html" for k in cfg.rubrike] + [a["_url"] for a in arts] + (extra or [])
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
