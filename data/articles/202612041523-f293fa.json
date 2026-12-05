@@ -27,17 +27,31 @@
  ],
  "importance": 4,
  "published": "2026-12-04T14:23:17.717880+00:00",
- "updated": "2026-12-04T14:23:17.717880+00:00",
+ "updated": "2026-12-05T00:04:35.839541+00:00",
  "sources": [
   {
    "name": "Insajder",
    "url": "https://insajder.net/prenosimo/putevi-srbije-upozoravaju-vozace-prilagodite-brzinu-vremenskim-uslovima-na-putu",
    "title": "Putevi Srbije upozoravaju vozače: Prilagodite brzinu vremenskim uslovima na putu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-danas-oblacno-i-hladno/",
+   "title": "U Srbiji danas oblačno i hladno",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-hladno/",
+   "title": "Vreme danas oblačno i hladno",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Putevi Srbije upozoravaju vozače: Prilagodite brzinu vremenskim uslovima na putu"
+  "Putevi Srbije upozoravaju vozače: Prilagodite brzinu vremenskim uslovima na putu",
+  "U Srbiji danas oblačno i hladno",
+  "Vreme danas oblačno i hladno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -48,5 +62,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Putevi Srbije apeluju na vozače da prilagode brzinu hladnom vremenu i rosulji"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
