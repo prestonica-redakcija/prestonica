@@ -25,17 +25,24 @@
  ],
  "importance": 5,
  "published": "2026-12-04T18:36:57.150984+00:00",
- "updated": "2026-12-04T18:36:57.150984+00:00",
+ "updated": "2026-12-05T08:30:18.206147+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/drustvo/forum-skola-srbije-nastavnici-ne-mogu-da-imaju-obavezu-da-privatne-telefone-i-internet-koriste-za-pristup-ednevniku/",
    "title": "Forum škola Srbije: Nastavnici ne mogu da imaju obavezu da privatne telefone i internet koriste za pristup eDnevniku",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/forum-skola-srbije-es-dnevnik/",
+   "title": "Forum škola Srbije: Nema pravnog osnova da nastavnici koriste privatne telefone i internet za pristup esDnevniku",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Forum škola Srbije: Nastavnici ne mogu da imaju obavezu da privatne telefone i internet koriste za pristup eDnevniku"
+  "Forum škola Srbije: Nastavnici ne mogu da imaju obavezu da privatne telefone i internet koriste za pristup eDnevniku",
+  "Forum škola Srbije: Nema pravnog osnova da nastavnici koriste privatne telefone i internet za pristup esDnevniku"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -46,5 +53,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Forum škola Srbije traži odlaganje dvostepene autentifikacije u eDnevniku"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
