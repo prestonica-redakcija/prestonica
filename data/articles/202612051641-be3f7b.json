@@ -38,7 +38,7 @@
   "vreme beograd led"
  ],
  "published": "2026-12-05T15:41:36.977949+00:00",
- "updated": "2026-12-05T15:41:36.977949+00:00",
+ "updated": "2026-12-05T15:56:42.226292+00:00",
  "sources": [
   {
    "name": "N1",
@@ -51,11 +51,25 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4446041-mup-hitno-apeluje-na-gradjane-od-ponoci-302-saobracajne-nesrece-ne-krecite-na-put-ako-ne-morate",
    "title": "MUP hitno apeluje na građane: Od ponoći 302 saobraćajne nesreće, ne krećite na put ako ne morate",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1633505/mup-hitno-apeluje-na-gradjane-ne-krecite-na-put-ako-ne-morate",
+   "title": "MUP hitno apeluje na građane, ne krećite na put ako ne morate! Od ponoći 302 nesreće, jedna osoba poginula",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/mup-upozorava-na-opasnost-od-poledice-od-ponoci-302-nezgode-na-putevima-srbije-jedna-osoba-poginula",
+   "title": "MUP upozorava na opasnost od poledice: Od ponoći 302 nezgode na putevima Srbije, jedna osoba poginula",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "MUP: Od ponoći 302 saobraćajne nezgode, jedna osoba poginula - ne krećite na put ako nije neophodno",
-  "MUP hitno apeluje na građane: Od ponoći 302 saobraćajne nesreće, ne krećite na put ako ne morate"
+  "MUP hitno apeluje na građane: Od ponoći 302 saobraćajne nesreće, ne krećite na put ako ne morate",
+  "MUP hitno apeluje na građane, ne krećite na put ako ne morate! Od ponoći 302 nesreće, jedna osoba poginula",
+  "MUP upozorava na opasnost od poledice: Od ponoći 302 nezgode na putevima Srbije, jedna osoba poginula"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +81,7 @@
   "local": false,
   "alt": "a snowy city street with traffic lights and cars",
   "link": "https://unsplash.com/@jocallen"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
