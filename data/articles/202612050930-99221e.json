@@ -38,17 +38,31 @@
   "led na putevima beograd"
  ],
  "published": "2026-12-05T08:30:18.206147+00:00",
- "updated": "2026-12-05T08:30:18.206147+00:00",
+ "updated": "2026-12-05T11:28:44.875207+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/vesti/beograd/4445815-vozaci-i-pesaci-oprez-poledica-okovala-beograd-semafori-ne-rade-na-pojedinim-raskrsnicama",
    "title": "Vozači i pešaci oprez! Poledica okovala Beograd: Semafori ne rade na pojedinim raskrsnicama",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/303670/ninic-poledica-sirom-srbije-najvise-nezgoda-na-putu-ka-sidu-i-u-vojvodini/vest",
+   "title": "Ninić: Poledica širom Srbije, najviše nezgoda na putu ka Šidu i u Vojvodini",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/poledica-otezava-saobracaj-sirom-srbije-amss-upozorio-na-najkriticnije-deonice-zbog-povecanog-broja-nezgoda-i-povreda-savetuje-se-oprez-i-pesacima-i-vozacima",
+   "title": "Poledica otežava saobraćaj širom Srbije: AMSS upozorio na najkritičnije deonice, zbog povećanog broja nezgoda i povreda savetuje se oprez i pešacima i vozačima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Vozači i pešaci oprez! Poledica okovala Beograd: Semafori ne rade na pojedinim raskrsnicama"
+  "Vozači i pešaci oprez! Poledica okovala Beograd: Semafori ne rade na pojedinim raskrsnicama",
+  "Ninić: Poledica širom Srbije, najviše nezgoda na putu ka Šidu i u Vojvodini",
+  "Poledica otežava saobraćaj širom Srbije: AMSS upozorio na najkritičnije deonice, zbog povećanog broja nezgoda i povreda savetuje se oprez i pešacima i vozačima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +74,7 @@
   "local": false,
   "alt": "person in black jacket standing on road during snow",
   "link": "https://unsplash.com/@joshhild"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

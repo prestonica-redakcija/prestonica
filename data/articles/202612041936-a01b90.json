@@ -25,7 +25,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T18:36:57.150984+00:00",
- "updated": "2026-12-05T11:13:51.579466+00:00",
+ "updated": "2026-12-05T11:28:44.875207+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -50,13 +50,20 @@
    "url": "https://www.danas.rs/vesti/drustvo/forum-skola-odlaganje-uputstva-esdnevnik/",
    "title": "Forum škola Srbije traži hitno odlaganje uputstva za korišćenje esDnevnika",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/forum-skola-srbije-ministarstvo-prosvete-hitno-da-odlozi-primenu-novog-uputstva-za-koriscenje-esdnevnika",
+   "title": "Forum škola Srbije: Ministarstvo prosvete hitno da odloži primenu novog uputstva za korišćenje esDnevnika",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Forum škola Srbije: Nastavnici ne mogu da imaju obavezu da privatne telefone i internet koriste za pristup eDnevniku",
   "Forum škola Srbije: Nema pravnog osnova da nastavnici koriste privatne telefone i internet za pristup esDnevniku",
   "eDnevnik ne radi već treći dan: Nastavnici traže povlačenje uputstva o dvostrukoj autentifikaciji",
-  "Forum škola Srbije traži hitno odlaganje uputstva za korišćenje esDnevnika"
+  "Forum škola Srbije traži hitno odlaganje uputstva za korišćenje esDnevnika",
+  "Forum škola Srbije: Ministarstvo prosvete hitno da odloži primenu novog uputstva za korišćenje esDnevnika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,6 +75,6 @@
   "local": true,
   "alt": "Forum škola Srbije traži odlaganje dvostepene autentifikacije u eDnevniku"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
