@@ -40,7 +40,7 @@
   "sekretar za štampu bele kuće 2027"
  ],
  "published": "2026-12-05T07:01:06.627633+00:00",
- "updated": "2026-12-05T07:01:06.627633+00:00",
+ "updated": "2026-12-05T08:45:07.914509+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4445773-bela-kuca-ima-novog-portparola-tramp-imenovao-majkla-volca",
    "title": "Bela kuća ima novog portparola: Tramp imenovao Majkla Volca",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/tramp-imenovao-majka-volca-za-novog-sekretara-za-stampu-bele-kuce/",
+   "title": "Tramp imenovao Majka Volca za novog sekretara za štampu Bele kuće",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Tramp imenovao Majkla Volca za novog portparola Bele kuće",
-  "Bela kuća ima novog portparola: Tramp imenovao Majkla Volca"
+  "Bela kuća ima novog portparola: Tramp imenovao Majkla Volca",
+  "Tramp imenovao Majka Volca za novog sekretara za štampu Bele kuće"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "local": false,
   "alt": "The white house press briefing room is empty",
   "link": "https://unsplash.com/@nhuenerfuerst"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
