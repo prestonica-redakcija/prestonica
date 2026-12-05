@@ -235,7 +235,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     _tekuci = {v["id"] for v in videos}
     stari = []
     for rec in (state.get("video_arhiva") or {}).values():
-        if rec.get("id") in _tekuci or not rec.get("slug") or pravila.blokira(rec):
+        if rec.get("id") in _tekuci or not rec.get("slug") or rec.get("skip") or pravila.blokira(rec):
             continue
         v = dict(rec)
         dt = parse_iso(v["published"]).astimezone(tz)
