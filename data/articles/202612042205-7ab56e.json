@@ -25,17 +25,24 @@
  ],
  "importance": 5,
  "published": "2026-12-04T21:05:54.233928+00:00",
- "updated": "2026-12-04T21:05:54.233928+00:00",
+ "updated": "2026-12-05T18:40:03.707639+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/drustvo/303608/putevi-srbije-vozite-oprezno-zbog-niskih-temperatura-i-pojave-poledice/vest",
    "title": "Putevi Srbije: Vozite oprezno zbog niskih temperatura i pojave poledice",
    "spektar": "centar"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/amss-upozorenje-poledica-putevi-srbija/",
+   "title": "AMSS upozorava na jaku poledicu, so na kolovozu ne deluje zbog niskih temperatura",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Putevi Srbije: Vozite oprezno zbog niskih temperatura i pojave poledice"
+  "Putevi Srbije: Vozite oprezno zbog niskih temperatura i pojave poledice",
+  "AMSS upozorava na jaku poledicu, so na kolovozu ne deluje zbog niskih temperatura"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -47,5 +54,7 @@
   "local": false,
   "alt": "road covered with snow",
   "link": "https://unsplash.com/@grundsteins"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
