@@ -1775,3 +1775,366 @@ html.pa-lock,html.pa-lock body{overflow:hidden}
   .pa-dots i,.pa-caret{animation:none!important}
 }
 @media print{.pa,.pa-ask{display:none!important}}
+   PRESTONICA UŽIVO (5.12.2026): neprekidan program vesti u pregledaču.
+   Skica na papiru: linije se iscrtavaju, naslov stiže reč po reč, uvod kao
+   donja traka, ispod traka sa najnovijim. Kontrole i trake su liquid glass
+   (zamućena providna ploča sa svetlom ivicom), gde blur ne radi, ploča je puna.
+   Sve je CSS i SVG, bez videa i bez spoljnih biblioteka. Prefiks: .uz-
+   ========================================================================== */
+.nav-a .nav-uz-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#d3263a;margin-right:7px;vertical-align:1px;box-shadow:0 0 0 0 rgba(211,38,58,.55);animation:uz-pulse 1.8s ease-out infinite}
+@keyframes uz-pulse{0%{box-shadow:0 0 0 0 rgba(211,38,58,.55)}70%{box-shadow:0 0 0 7px rgba(211,38,58,0)}100%{box-shadow:0 0 0 0 rgba(211,38,58,0)}}
+
+.uz{--uz-paper:#fbfaf7;--uz-paper-2:#f2efe7;--uz-ink:#121212;--uz-ink-2:#4b4842;--uz-navy:#0d1730;--uz-rule:rgba(18,18,18,.07);--uz-margin:rgba(155,28,37,.22);--uz-red:#d3263a;
+  --uz-gl:rgba(251,250,247,.62);--uz-gl-brd:rgba(255,255,255,.75);--uz-gl-sh:0 1px 0 rgba(255,255,255,.85) inset,0 -1px 0 rgba(18,18,18,.05) inset,0 14px 34px -18px rgba(13,23,48,.45);--uz-gl-solid:rgba(251,250,247,.97);
+  padding:6px 0 40px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .uz{--uz-paper:#111827;--uz-paper-2:#172033;--uz-ink:#f1ede4;--uz-ink-2:#bcc3d0;--uz-navy:#070c18;--uz-rule:rgba(255,255,255,.05);--uz-margin:rgba(240,112,120,.25);
+  --uz-gl:rgba(17,24,39,.55);--uz-gl-brd:rgba(255,255,255,.14);--uz-gl-sh:0 1px 0 rgba(255,255,255,.12) inset,0 16px 36px -18px rgba(0,0,0,.8);--uz-gl-solid:rgba(17,24,39,.97)}}
+:root[data-theme="dark"] .uz{--uz-paper:#111827;--uz-paper-2:#172033;--uz-ink:#f1ede4;--uz-ink-2:#bcc3d0;--uz-navy:#070c18;--uz-rule:rgba(255,255,255,.05);--uz-margin:rgba(240,112,120,.25);
+  --uz-gl:rgba(17,24,39,.55);--uz-gl-brd:rgba(255,255,255,.14);--uz-gl-sh:0 1px 0 rgba(255,255,255,.12) inset,0 16px 36px -18px rgba(0,0,0,.8);--uz-gl-solid:rgba(17,24,39,.97)}
+
+/* liquid glass, sa punom podlogom kao rezervom */
+.uz-glass{background:var(--uz-gl-solid);border:1px solid var(--uz-gl-brd);box-shadow:var(--uz-gl-sh)}
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+  .uz-glass{background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 60%),var(--uz-gl);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7)}
+}
+
+/* zaglavlje stranice */
+.uz-top{display:flex;align-items:flex-end;justify-content:space-between;gap:10px 40px;flex-wrap:wrap;padding-bottom:14px;margin-bottom:18px;border-bottom:2px solid var(--rule,var(--ink))}
+.uz-eye{display:inline-flex;align-items:center;gap:8px;font:700 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--brand)}
+.uz-eye i{width:8px;height:8px;border-radius:50%;background:var(--uz-red);animation:uz-pulse 1.8s ease-out infinite}
+.uz-top h1{margin:8px 0 0;font-family:var(--display);font-weight:800;font-size:clamp(26px,3.2vw,40px);line-height:1.08;letter-spacing:-.01em}
+.uz-sub{margin:0;max-width:52ch;font-family:var(--text,Georgia,serif);font-size:15.5px;line-height:1.5;color:var(--ink-2)}
+
+.uz-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,350px);gap:22px;align-items:stretch}
+.uz-player{position:relative;min-width:0}
+
+/* ---------- ekran ---------- */
+.uz-stage{position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;container-type:inline-size;background:var(--uz-paper);color:var(--uz-ink);isolation:isolate;
+  border-radius:6px;box-shadow:0 0 0 1px rgba(18,18,18,.12),0 30px 60px -36px rgba(13,23,48,.55);outline:none;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+.uz-stage:focus-visible{box-shadow:0 0 0 3px var(--brand),0 30px 60px -36px rgba(13,23,48,.55)}
+.uz-scenes{position:absolute;inset:0}
+.uz-scene{position:absolute;inset:0;overflow:hidden;color:var(--uz-ink);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .42 0 0 0 0 .36 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E"),
+    linear-gradient(90deg,transparent 3.1cqw,var(--uz-margin) 3.1cqw,var(--uz-margin) calc(3.1cqw + 1px),transparent calc(3.1cqw + 1px)),
+    repeating-linear-gradient(180deg,transparent 0 3.3cqw,var(--uz-rule) 3.3cqw calc(3.3cqw + 1px)),
+    radial-gradient(120% 90% at 30% 20%,var(--uz-paper),var(--uz-paper-2));
+  will-change:transform}
+.uz-turn{box-shadow:-30px 0 40px -20px rgba(0,0,0,.35)}
+
+/* iscrtavanje linija (pathLength=1): bez animacije linija je cela, pa smanjeno kretanje uvek vidi gotov crtež */
+.uz-st{fill:none;stroke:var(--uz-ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1}
+.uz-st.uz-thin{stroke-width:1.5;opacity:.55}
+.uz-st.uz-bold{stroke-width:4}
+.uz-st.uz-c{stroke:var(--cat,var(--brand))}
+.uz-st.uz-fillc{fill:var(--uz-ink)}
+.uz-scene.on .uz-st{animation:uz-draw .95s cubic-bezier(.55,.1,.3,1) var(--dl,0ms) both}
+.uz-scene.on .uz-st.uz-fillc{animation:uz-draw .6s ease var(--dl,0ms) both,uz-fade .5s ease calc(var(--dl,0ms) + .3s) both}
+@keyframes uz-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes uz-fade{from{fill-opacity:0}to{fill-opacity:1}}
+@keyframes uz-in{from{opacity:0}to{opacity:1}}
+@keyframes uz-up{from{opacity:0;transform:translateY(.9em)}to{opacity:1;transform:none}}
+@keyframes uz-rise{from{opacity:0;transform:translateY(40%)}to{opacity:1;transform:none}}
+
+/* ---------- vest ---------- */
+.uz-news .uz-txt{position:absolute;left:6.2cqw;top:8.6cqw;width:46cqw;bottom:17cqw;display:flex;flex-direction:column;justify-content:center}
+.uz-kick{display:flex;align-items:center;flex-wrap:wrap;gap:.6cqw 1.6cqw;margin-bottom:1.6cqw;font:600 1.25cqw/1 var(--sans);letter-spacing:.06em;color:var(--uz-ink-2)}
+.uz-sec{position:relative;font-weight:800;font-size:1.35cqw;letter-spacing:.2em;text-transform:uppercase;color:var(--cat,var(--brand));padding-bottom:.6cqw}
+.uz-und{position:absolute;left:-.4cqw;right:-.6cqw;bottom:-.5cqw;width:calc(100% + 1cqw);height:1cqw;overflow:visible}
+.uz-und .uz-st{stroke-width:3;vector-effect:none}
+.uz-when b{font-weight:800;color:var(--uz-ink);font-variant-numeric:tabular-nums;margin-right:.3cqw}
+.uz-fresh{display:inline-block;padding:.45cqw .8cqw;border:1.5px solid var(--uz-red);color:var(--uz-red);font-weight:800;font-size:1.05cqw;letter-spacing:.16em;text-transform:uppercase;transform:rotate(-2deg);border-radius:2px}
+.uz-scene.on .uz-fresh{animation:uz-up .5s cubic-bezier(.2,.8,.2,1) .9s both}
+.uz-h{margin:0;font-family:var(--display);font-weight:700;line-height:1.1;letter-spacing:-.012em;text-wrap:balance;color:var(--uz-ink)}
+.uz-h a{color:inherit;cursor:pointer;background:linear-gradient(var(--cat,var(--brand)),var(--cat,var(--brand))) 0 100%/0 .14em no-repeat;transition:background-size .35s var(--ease)}
+.uz-h a:hover,.uz-h a:focus-visible{background-size:100% .14em}
+.uz-hs{font-size:4.5cqw}.uz-hm{font-size:3.75cqw}.uz-hl{font-size:3.1cqw}.uz-hxl{font-size:2.75cqw}
+.uz-w{display:inline-block}
+.uz-scene.on .uz-w{animation:uz-up .55s cubic-bezier(.2,.8,.2,1) var(--dl,0ms) both}
+.uz-scene.on .uz-kick{animation:uz-in .5s ease .15s both}
+
+/* fotografija u okviru skice */
+.uz-fig{position:absolute;right:6cqw;top:9.6cqw;width:35cqw;aspect-ratio:4/3;margin:0;--rot:-1.4deg}
+.uz-ph{position:absolute;inset:0;overflow:hidden;background:var(--uz-paper-2);transform:rotate(var(--rot));box-shadow:0 0 0 .55cqw #fff,0 0 0 calc(.55cqw + 1px) rgba(18,18,18,.12),0 2.2cqw 3cqw -1.8cqw rgba(13,23,48,.55)}
+.uz-ph img{width:100%;height:100%;object-fit:cover;transform-origin:60% 40%}
+.uz-scene.on .uz-ph{animation:uz-photo .9s cubic-bezier(.2,.8,.2,1) .55s both}
+.uz-scene.on .uz-ph img{animation:uz-kb var(--dur,8s) linear both}
+@keyframes uz-photo{from{opacity:0;transform:rotate(calc(var(--rot) + 3deg)) scale(.94)}to{opacity:1;transform:rotate(var(--rot))}}
+@keyframes uz-kb{from{transform:scale(1.09)}to{transform:scale(1)}}
+.uz-frame{position:absolute;inset:-1.3cqw;width:calc(100% + 2.6cqw);height:calc(100% + 2.6cqw);overflow:visible;pointer-events:none;transform:rotate(.6deg)}
+.uz-frame .uz-st{stroke-width:2.2;opacity:.9}
+.uz-tape{position:absolute;width:7cqw;height:1.9cqw;background:color-mix(in srgb,var(--cat,var(--brand)) 28%,rgba(255,255,255,.55));box-shadow:0 1px 2px rgba(0,0,0,.08);z-index:2}
+.uz-tape-a{left:-2cqw;top:-.6cqw;transform:rotate(-34deg)}
+.uz-tape-b{right:-2cqw;bottom:-.4cqw;transform:rotate(-30deg)}
+.uz-scene.on .uz-tape{animation:uz-in .4s ease 1.25s both}
+.uz-cred{position:absolute;left:0;right:0;bottom:0;padding:2.4cqw 1cqw .7cqw;font:500 .95cqw/1.3 var(--sans);color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:linear-gradient(transparent,rgba(0,0,0,.62));text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.uz-cred b{display:inline-block;margin-right:.6cqw;padding:.2cqw .5cqw;background:#fff;color:#121212;text-shadow:none;font-weight:700;font-size:.8cqw;letter-spacing:.12em;text-transform:uppercase}
+.uz-scene.on .uz-cred{animation:uz-in .5s ease 1.4s both}
+
+/* ilustracija bez fotografije */
+.uz-fig-ill{aspect-ratio:4/3}
+.uz-illo{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.uz-blob{fill:var(--cat,var(--brand));fill-opacity:.09;stroke:none}
+.uz-scene.on .uz-blob{animation:uz-in .9s ease .1s both}
+.uz-map{stroke-width:7}
+.uz-st.uz-map.uz-c{stroke-width:9}
+.uz-bgd{fill:var(--cat,var(--brand))}
+.uz-maptx{font:700 13px var(--sans);letter-spacing:.18em;text-transform:uppercase;fill:var(--uz-ink-2)}
+.uz-scene.on .uz-bgd,.uz-scene.on .uz-maptx{animation:uz-in .5s ease 1.9s both}
+
+/* donja traka sa uvodom */
+.uz-low{position:absolute;left:4.2cqw;right:4.2cqw;bottom:6.6cqw;display:flex;gap:1.6cqw;padding:1.35cqw 1.8cqw 1.2cqw 1.4cqw;border-radius:1.1cqw;z-index:3}
+.uz-low-bar{flex:none;width:.45cqw;border-radius:.3cqw;background:var(--cat,var(--brand))}
+.uz-low-in{min-width:0;flex:1}
+.uz-lead{margin:0;font-family:var(--text,Georgia,serif);font-size:1.65cqw;line-height:1.38;color:var(--uz-ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.uz-src{display:flex;justify-content:space-between;align-items:baseline;gap:2cqw;margin:.7cqw 0 0;font:600 1.05cqw/1.2 var(--sans);letter-spacing:.06em;color:var(--uz-ink-2)}
+.uz-src span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.uz-src a{flex:none;color:var(--cat,var(--brand));font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.uz-src a:hover{text-decoration:underline}
+.uz-scene.on .uz-low{animation:uz-rise .7s cubic-bezier(.2,.8,.2,1) 1.6s both}
+
+/* ---------- ukratko ---------- */
+.uz-uk{display:grid;grid-template-columns:30cqw 1fr;gap:3cqw;padding:9cqw 6cqw 9.5cqw 6.6cqw;align-items:center}
+.uz-uk-h{position:relative;align-self:center}
+.uz-uk-h h2{margin:1.6cqw 0 1.8cqw;font-family:var(--display);font-weight:800;font-size:6.2cqw;line-height:1;letter-spacing:-.02em}
+.uz-uk-h p{margin:0;font:600 1.3cqw/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--uz-ink-2)}
+.uz-uk-k{font:800 1.4cqw/1 var(--sans);letter-spacing:.12em;color:var(--brand);font-variant-numeric:tabular-nums}
+.uz-uk-ring{position:absolute;left:-2.6cqw;top:1.3cqw;width:29cqw;height:8.8cqw;overflow:visible;pointer-events:none}
+.uz-uk-l{list-style:none;margin:0;padding:0;display:grid;gap:1.3cqw}
+.uz-uk-l li{display:flex;align-items:flex-start;gap:1.6cqw}
+.uz-uk-n{position:relative;flex:none;display:grid;place-items:center;width:3.6cqw;height:3.6cqw;font:800 1.7cqw/1 var(--display);color:var(--uz-ink)}
+.uz-uk-n svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.uz-uk-n .uz-st{stroke-width:2}
+.uz-uk-b{min-width:0;padding-top:.2cqw}
+.uz-uk-s{display:block;font:800 .95cqw/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cat,var(--brand));margin-bottom:.35cqw}
+.uz-uk-b a{font-family:var(--display);font-weight:700;font-size:1.75cqw;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.uz-uk-b a:hover{text-decoration:underline;text-decoration-color:var(--cat,var(--brand))}
+.uz-scene.on .uz-uk-l li{animation:uz-up .6s cubic-bezier(.2,.8,.2,1) var(--dl,0ms) both}
+.uz-scene.on .uz-uk-h h2,.uz-scene.on .uz-uk-h p,.uz-scene.on .uz-uk-k{animation:uz-up .6s cubic-bezier(.2,.8,.2,1) .15s both}
+
+/* ---------- uvodna špica ---------- */
+.uz-id{display:grid;place-items:center;text-align:center}
+.uz-id-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
+.uz-id-k{display:inline-flex;align-items:center;gap:.8cqw;padding:.7cqw 1.3cqw;background:var(--uz-red);color:#fff;font:800 1.4cqw/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;transform:rotate(-2deg)}
+.uz-id-k i{width:.9cqw;height:.9cqw;border-radius:50%;background:#fff;animation:uz-blink 1.2s steps(2,start) infinite}
+.uz-id-m{display:block;margin-top:2cqw;font-family:var(--mark,"Playfair Display",serif);font-weight:900;font-size:9cqw;line-height:.9;letter-spacing:.01em;color:var(--uz-ink)}
+.uz-id-m i{font-style:normal;color:var(--brand)}
+.uz-id-u{display:block;width:52cqw;height:3cqw;margin-top:.6cqw;overflow:visible}
+.uz-id-s{margin:1.6cqw 0 .4cqw;font-family:var(--text,Georgia,serif);font-style:italic;font-size:2cqw;color:var(--uz-ink-2)}
+.uz-id-d{margin:0;font:700 1.15cqw/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--uz-ink-2)}
+.uz-id-bg{position:absolute;right:-4cqw;top:2cqw;width:44cqw;height:auto;opacity:.13;z-index:1}
+.uz-id-bg .uz-st{stroke-width:5}
+.uz-scene.on .uz-id-k{animation:uz-up .5s ease .05s both}
+.uz-scene.on .uz-id-m{animation:uz-up .7s cubic-bezier(.2,.8,.2,1) .2s both}
+.uz-scene.on .uz-id-s,.uz-scene.on .uz-id-d{animation:uz-in .6s ease .9s both}
+@keyframes uz-blink{to{visibility:hidden}}
+
+/* ---------- prelaz mastilom ---------- */
+.uz-wipe{display:none;position:absolute;top:0;bottom:0;left:0;width:160%;z-index:6;pointer-events:none;will-change:transform}
+.uz-wipe svg{width:100%;height:100%;display:block}
+.uz-wipe-a{fill:var(--wc,var(--brand))}
+.uz-wipe-b{fill:var(--uz-navy);opacity:.92}
+
+/* ---------- stalni elementi ekrana ---------- */
+.uz-bug{position:absolute;left:2.4cqw;top:2.2cqw;z-index:7;display:flex;align-items:center;gap:1cqw;padding:.45cqw .5cqw .45cqw .45cqw;border-radius:99px}
+.uz-onair{display:inline-flex;white-space:nowrap;align-items:center;gap:.6em;padding:.45em .9em .42em .75em;border-radius:99px;background:var(--uz-red);color:#fff;font:800 1.05cqw/1 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.uz-onair i{width:.55em;height:.55em;border-radius:50%;background:#fff;animation:uz-blink 1.2s steps(2,start) infinite}
+.uz-clock{font:700 1.35cqw/1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.04em;color:var(--uz-ink);padding-right:.7cqw}
+.uz-mark{position:absolute;right:2.6cqw;top:2.5cqw;z-index:7;font-family:var(--mark,"Playfair Display",serif);font-weight:900;font-size:1.9cqw;line-height:1;letter-spacing:.02em;color:var(--uz-ink);opacity:.9}
+.uz-mark i{font-style:normal;color:var(--brand)}
+.uz-prog{position:absolute;left:0;right:0;bottom:4.6cqw;height:.32cqw;min-height:2px;z-index:7;background:rgba(13,23,48,.12)}
+.uz-prog i{position:absolute;inset:0;background:var(--brand);transform:scaleX(0);transform-origin:0 50%}
+.uz-crawl{position:absolute;left:0;right:0;bottom:0;height:4.6cqw;z-index:7;display:flex;align-items:stretch;background:var(--uz-navy);color:#f4f1ea;overflow:hidden}
+.uz-crawl-k{flex:none;display:flex;align-items:center;padding:0 1.6cqw 0 2.4cqw;background:var(--uz-red);font:800 1.15cqw/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#fff;clip-path:polygon(0 0,100% 0,calc(100% - 1cqw) 100%,0 100%);padding-right:2.4cqw}
+.uz-crawl-tr{position:relative;flex:1;min-width:0;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 2cqw,#000 calc(100% - 3cqw),transparent);mask:linear-gradient(90deg,transparent,#000 2cqw,#000 calc(100% - 3cqw),transparent)}
+.uz-crawl-mv{position:absolute;left:0;top:0;bottom:0;display:flex;width:max-content;animation:uz-crawl var(--cd,90s) linear infinite;will-change:transform}
+.uz-crawl-mv.uz-crawl-static{animation:none;transition:transform .6s ease}
+.uz-crawl-g{display:flex;align-items:center}
+.uz-ci{display:inline-flex;align-items:center;white-space:nowrap;font:500 1.45cqw/1 var(--sans);padding-left:1.6cqw}
+.uz-ci b{font-weight:800;color:var(--cat,#f07078);margin-right:.8cqw;font-variant-numeric:tabular-nums}
+.uz-ci::after{content:"";width:.5cqw;height:.5cqw;margin-left:1.6cqw;border-radius:50%;background:rgba(255,255,255,.35)}
+@keyframes uz-crawl{to{transform:translateX(-50%)}}
+.uz-crawl .r-politika{--cat:#ff8a92}.uz-crawl .r-ekonomija{--cat:#5fd3a6}.uz-crawl .r-drustvo{--cat:#ffb26b}.uz-crawl .r-svet{--cat:#8ab8ff}.uz-crawl .r-mediji{--cat:#c4a6f5}.uz-crawl .r-hronika{--cat:#6fd4e0}.uz-crawl .r-kultura{--cat:#eb9fcf}.uz-crawl .r-sport{--cat:#7fdc9b}
+.uz-pause-tag{position:absolute;right:2.6cqw;top:6cqw;z-index:7;display:none;padding:.5cqw 1cqw;border:1.5px solid var(--uz-ink);font:800 1cqw/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--uz-ink);transform:rotate(3deg);background:var(--uz-paper)}
+.uz-paused .uz-pause-tag{display:block}
+.uz-paused .uz-scene *,.uz-paused .uz-crawl-mv,.uz-paused .uz-scene{animation-play-state:paused!important}
+
+/* ---------- kontrole ---------- */
+.uz-ctrl{display:flex;align-items:center;gap:4px;margin-top:10px;padding:5px;border-radius:999px}
+.uz-b{display:grid;place-items:center;width:42px;height:42px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--uz-ink);cursor:pointer;transition:background .2s,transform .15s}
+.uz-b:hover{background:rgba(18,18,18,.07)}
+.uz-b:active{transform:scale(.92)}
+.uz-b svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.uz-b-play{width:48px;height:48px;background:var(--uz-ink);color:var(--uz-paper)}
+.uz-b-play:hover{background:var(--brand)}
+.uz-b-play svg{fill:currentColor;stroke-width:2.6}
+.uz-i-play{display:none}
+.uz-paused .uz-i-play{display:inline}.uz-paused .uz-i-pause{display:none}
+.uz-i-on{display:none}.uz-snd .uz-i-on{display:inline}.uz-snd .uz-i-off{display:none}
+.uz-b[aria-pressed="true"]{color:var(--brand)}
+.uz-pos{min-width:64px;padding:0 8px;font:700 13px/1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.06em;color:var(--uz-ink-2);text-align:center}
+.uz-sp{flex:1}
+.uz-ctrl :focus-visible{outline:2.5px solid var(--brand);outline-offset:2px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .uz-b:hover{background:rgba(255,255,255,.1)}}
+:root[data-theme="dark"] .uz-b:hover{background:rgba(255,255,255,.1)}
+
+/* miš: kontrole lebde nad ekranom i nestaju dok program teče */
+@media (hover:hover) and (pointer:fine){
+  .uz-ctrl{position:absolute;left:50%;bottom:calc(8.2% + 12px);z-index:9;margin:0;width:min(520px,calc(100% - 32px));transform:translate(-50%,8px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s var(--ease)}
+  .uz-player:hover .uz-ctrl,.uz-player:has(:focus-visible) .uz-ctrl,.uz-paused .uz-ctrl,.uz-show .uz-ctrl{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+}
+
+/* Skupština uživo: slika u slici */
+.uz-pip{position:absolute;right:2.2%;bottom:calc(8.2% + 10px);width:25%;min-width:220px;z-index:8;padding:5px;border-radius:12px;overflow:hidden}
+.uz-pip-h{display:flex;align-items:center;gap:8px;padding:2px 2px 6px;font:700 11px/1 var(--sans)}
+.uz-pip-h .uz-onair{font-size:9.5px;letter-spacing:.12em}
+.uz-pip-h a{margin-left:auto;color:var(--uz-ink);letter-spacing:.06em;text-transform:uppercase;font-size:10px;opacity:.8}
+.uz-pip-h a:hover{opacity:1;text-decoration:underline}
+.uz-pip-x{width:22px;height:22px;padding:0;border:0;border-radius:50%;background:rgba(18,18,18,.08);color:var(--uz-ink);font:700 15px/1 var(--sans);cursor:pointer}
+.uz-pip-f{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000}
+.uz-pip-f iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (hover:hover) and (pointer:fine){.uz-pip-on .uz-low{right:calc(25% + 3.4cqw)}.uz-pip-on .uz-news .uz-fig{width:29cqw;right:7cqw}.uz-pip-on .uz-ctrl{left:37%;width:min(480px,calc(70% - 24px))}}
+
+/* ---------- dnevnik ---------- */
+.uz-diary{position:relative;min-height:380px;border-top:3px solid var(--ink)}
+.uz-diary-in{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:4px}
+.uz-dhead{position:sticky;top:0;z-index:2;display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:12px 0 10px;background:var(--bg);border-bottom:1px solid var(--line)}
+.uz-dhead h2{display:flex;align-items:center;gap:8px;margin:0;font-family:var(--display);font-weight:800;font-size:21px;line-height:1.1}
+.uz-dot{width:8px;height:8px;border-radius:50%;background:var(--uz-red);animation:uz-pulse 1.8s ease-out infinite}
+.uz-upd{font:600 11.5px/1.2 var(--sans);color:var(--ink-3);letter-spacing:.03em;text-align:right}
+.uz-tl{list-style:none;margin:0;padding:6px 0 10px;position:relative}
+.uz-tl::before{content:"";position:absolute;left:54px;top:0;bottom:0;width:1px;background:var(--line)}
+.uz-di{position:relative;display:grid;grid-template-columns:44px 21px minmax(0,1fr) auto;align-items:start;padding:11px 0 11px;border-bottom:1px solid var(--line-2)}
+.uz-dt{font:800 13px/1.35 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);padding-top:1px}
+.uz-dd{position:relative;justify-self:center;margin-top:5px;width:9px;height:9px;border-radius:50%;background:var(--bg);box-shadow:0 0 0 2px var(--cat,var(--brand))}
+.uz-dc{min-width:0;display:flex;flex-direction:column;gap:3px}
+.uz-chip{font:800 10px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cat,var(--brand))}
+.uz-da{font-family:var(--display);font-weight:700;font-size:15.5px;line-height:1.3;color:var(--ink)}
+.uz-da:hover{text-decoration:underline;text-decoration-color:var(--cat,var(--brand));text-underline-offset:3px}
+.uz-dsrc,.uz-rel{font:500 11.5px/1.3 var(--sans);color:var(--ink-3)}
+.uz-rel:empty{display:none}
+.uz-go{display:grid;place-items:center;width:32px;height:32px;margin:0 0 0 6px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink-2);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.uz-go svg{width:13px;height:13px;fill:currentColor;margin-left:2px}
+.uz-go:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.uz-air{background:linear-gradient(90deg,color-mix(in srgb,var(--cat,var(--brand)) 10%,transparent),transparent 85%)}
+.uz-air .uz-dd{background:var(--cat,var(--brand));box-shadow:0 0 0 2px var(--cat,var(--brand)),0 0 0 6px color-mix(in srgb,var(--cat,var(--brand)) 22%,transparent)}
+.uz-air .uz-dt::after{content:"Na ekranu";display:block;margin-top:5px;font:800 8.5px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--uz-red)}
+.uz-new{animation:uz-newin .7s cubic-bezier(.2,.8,.2,1) both,uz-hl 9s ease both}
+@keyframes uz-newin{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@keyframes uz-hl{0%,40%{background:color-mix(in srgb,#f5c542 26%,transparent)}100%{background:transparent}}
+
+/* kako nastaje program */
+.uz-how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px;padding-top:16px;border-top:1px solid var(--line)}
+.uz-how b{display:block;font-family:var(--display);font-weight:700;font-size:17px;margin-bottom:4px}
+.uz-how p{margin:0;font-family:var(--text,Georgia,serif);font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+
+/* ---------- ceo ekran ---------- */
+.uz-player:fullscreen,.uz-player.uz-full{display:grid;place-items:center;align-content:center;background:#05070d;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+.uz-player:-webkit-full-screen{display:grid;place-items:center;align-content:center;background:#05070d}
+.uz-player.uz-full{position:fixed;inset:0;z-index:400}
+html.uz-lock,html.uz-lock body{overflow:hidden}
+.uz-player:fullscreen .uz-stage,.uz-player.uz-full .uz-stage{width:min(100%,calc(100vh * 16 / 9));width:min(100%,calc(100dvh * 16 / 9));border-radius:0;box-shadow:none}
+.uz-player:-webkit-full-screen .uz-stage{width:min(100vw,calc(100vh * 16 / 9));border-radius:0}
+.uz-player:fullscreen .uz-ctrl,.uz-player.uz-full .uz-ctrl{position:absolute;left:50%;bottom:max(24px,env(safe-area-inset-bottom,0px));top:auto;margin:0;width:min(520px,calc(100% - 32px));transform:translate(-50%,8px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:9}
+.uz-player:fullscreen.uz-show .uz-ctrl,.uz-player:fullscreen.uz-paused .uz-ctrl,.uz-player.uz-full.uz-show .uz-ctrl,.uz-player.uz-full.uz-paused .uz-ctrl{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+
+.uz-player.uz-full .uz-pip,.uz-player:fullscreen .uz-pip{position:absolute;right:max(12px,env(safe-area-inset-right,0px));top:max(12px,env(safe-area-inset-top,0px));bottom:auto;width:34%;min-width:214px;max-width:380px;margin:0}
+.uz-player.uz-full{margin:0!important}
+/* ---------- tablet ---------- */
+@media (max-width:1000px){
+  .uz-grid{grid-template-columns:1fr}
+  .uz-diary{min-height:0}
+  .uz-diary-in{position:static;max-height:none;overflow:visible;padding-right:0}
+  .uz-dhead{position:static}
+  .uz-how{grid-template-columns:1fr;gap:14px}
+}
+@media (hover:none),(pointer:coarse){
+  .uz-pip{position:relative;right:auto;bottom:auto;width:auto;min-width:0;margin-top:10px;display:grid;grid-template-columns:minmax(0,1fr);border-radius:14px}
+  .uz-pip:not([hidden]){display:block}
+}
+
+/* ---------- telefon uspravno: viši ekran, slika gore, naslov ispod ---------- */
+@media (max-width:620px) and (orientation:portrait){
+  .uz{padding-top:0}
+  .uz-top{margin-bottom:12px;padding-bottom:10px}
+  .uz-sub{font-size:14.5px}
+  .uz-player{margin:0 -16px;margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)))}
+  .uz-stage{aspect-ratio:3/4;border-radius:0;box-shadow:0 1px 0 rgba(18,18,18,.1)}
+  .uz-ctrl{margin:10px 12px 0}
+  .uz-pip{margin:10px 12px 0}
+  .uz-scene{background-size:auto,auto,100% 5.6cqw,auto}
+  .uz-scene{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .42 0 0 0 0 .36 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E"),
+    linear-gradient(90deg,transparent 4.4cqw,var(--uz-margin) 4.4cqw,var(--uz-margin) calc(4.4cqw + 1px),transparent calc(4.4cqw + 1px)),
+    repeating-linear-gradient(180deg,transparent 0 6cqw,var(--uz-rule) 6cqw calc(6cqw + 1px)),
+    radial-gradient(120% 90% at 30% 20%,var(--uz-paper),var(--uz-paper-2))}
+  .uz-bug{left:3.6cqw;top:3.6cqw;gap:1.6cqw;padding:.8cqw}
+  .uz-onair{font-size:2.6cqw}
+  .uz-clock{font-size:3.3cqw;padding-right:1.4cqw}
+  .uz-mark{right:4cqw;top:5cqw;font-size:4.2cqw}
+  .uz-prog{bottom:9cqw;height:.8cqw}
+  .uz-crawl{height:9cqw}
+  .uz-crawl-k{font-size:2.5cqw;padding:0 4cqw 0 3.6cqw}
+  .uz-ci{font-size:3.3cqw;padding-left:3cqw}
+  .uz-ci::after{width:1cqw;height:1cqw;margin-left:3cqw}
+  .uz-pause-tag{top:13cqw;right:4cqw;font-size:2.4cqw;padding:1cqw 2cqw}
+
+  .uz-news .uz-txt{left:6.5cqw;right:6.5cqw;width:auto;top:57cqw;bottom:auto;display:block}
+  .uz-kick{font-size:2.9cqw;gap:1.4cqw 3cqw;margin-bottom:2.6cqw}
+  .uz-sec{font-size:2.9cqw;padding-bottom:1.2cqw}
+  .uz-und{height:2cqw;bottom:-1cqw}
+  .uz-fresh{font-size:2.3cqw;padding:.9cqw 1.6cqw}
+  .uz-hs{font-size:7.6cqw}.uz-hm{font-size:6.5cqw}.uz-hl{font-size:5.6cqw}.uz-hxl{font-size:5cqw}
+  .uz-h{line-height:1.12}
+  .uz-fig{left:7cqw;right:7cqw;top:15cqw;width:auto;aspect-ratio:auto;height:36cqw;--rot:-1deg}
+  .uz-fig-ill{left:18cqw;right:18cqw}
+  .uz-ph{box-shadow:0 0 0 1.2cqw #fff,0 0 0 calc(1.2cqw + 1px) rgba(18,18,18,.12),0 4cqw 6cqw -4cqw rgba(13,23,48,.55)}
+  .uz-tape{width:14cqw;height:3.8cqw}
+  .uz-tape-a{left:-4cqw;top:-1.2cqw}.uz-tape-b{right:-4cqw;bottom:-.8cqw}
+  .uz-cred{font-size:2.3cqw;padding:5cqw 2cqw 1.4cqw}
+  .uz-cred b{font-size:1.9cqw;padding:.4cqw 1cqw;margin-right:1.2cqw}
+  .uz-frame{inset:-4cqw;width:calc(100% + 8cqw);height:calc(100% + 8cqw)}
+  .uz-low{left:4cqw;right:4cqw;bottom:12cqw;padding:2.6cqw 3.4cqw 2.4cqw 2.6cqw;gap:3cqw;border-radius:2.6cqw}
+  .uz-low-bar{width:1cqw}
+  .uz-lead{font-size:3.6cqw;line-height:1.36;-webkit-line-clamp:3}
+  .uz-src{font-size:2.5cqw;margin-top:1.6cqw}
+
+  .uz-uk{grid-template-columns:1fr;gap:3cqw;padding:15cqw 7cqw 14cqw;align-content:center}
+  .uz-uk-h h2{font-size:12cqw;margin:3.4cqw 0 3.6cqw}
+  .uz-uk-h p{font-size:2.8cqw}
+  .uz-uk-k{font-size:3cqw}
+  .uz-uk-ring{left:-5cqw;top:2.6cqw;width:60cqw;height:20cqw}
+  .uz-uk-l{gap:2.6cqw}
+  .uz-uk-l li{gap:3cqw}
+  .uz-uk-n{width:7cqw;height:7cqw;font-size:3.6cqw}
+  .uz-uk-s{font-size:2.3cqw;margin-bottom:.8cqw}
+  .uz-uk-b a{font-size:3.7cqw}
+
+  .uz-id-k{font-size:3cqw;padding:1.4cqw 2.6cqw;gap:1.6cqw}
+  .uz-id-k i{width:1.8cqw;height:1.8cqw}
+  .uz-id-m{font-size:12.2cqw;margin-top:4cqw}
+  .uz-id-u{width:84cqw;height:5cqw}
+  .uz-id-s{font-size:4.2cqw;margin-top:3.4cqw}
+  .uz-id-d{font-size:2.6cqw}
+  .uz-id-bg{width:96cqw;right:-20cqw;top:6cqw}
+
+  .uz-diary{border-top-width:2px;margin-top:6px}
+  .uz-di{grid-template-columns:42px 19px minmax(0,1fr) auto}
+  .uz-tl::before{left:51px}
+  .uz-da{font-size:16px}
+  .uz-b{width:44px;height:44px}
+}
+
+/* ---------- telefon položeno: ekran preko celog prikaza ---------- */
+@media (orientation:landscape) and (max-height:500px) and (pointer:coarse){
+  .uz-player{position:fixed;inset:0;z-index:400;display:grid;place-items:center;background:#05070d;padding:0 env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px)}
+  .uz-stage{width:min(100%,calc(100vh * 16 / 9));width:min(100%,calc(100dvh * 16 / 9));border-radius:0;box-shadow:none}
+  .uz-ctrl{position:absolute;left:50%;bottom:max(14px,env(safe-area-inset-bottom,0px));margin:0;width:min(460px,calc(100% - 32px));transform:translate(-50%,8px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:9}
+  .uz-show .uz-ctrl,.uz-paused .uz-ctrl{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+  .uz-pip{position:absolute;right:12px;top:12px;bottom:auto;width:30%;margin:0}
+  body:has(.uz-player){overflow:hidden}
+}
+
+/* ---------- smanjeno kretanje: samo pretapanje, crtež odmah gotov ---------- */
+@media (prefers-reduced-motion:reduce){
+  .uz-scene.on .uz-st,.uz-scene.on .uz-w,.uz-scene.on .uz-low,.uz-scene.on .uz-ph,.uz-scene.on .uz-ph img,.uz-crawl-mv,.nav-a .nav-uz-dot,.uz-dot,.uz-eye i{animation:none!important}
+  .uz-crawl-mv{transition:none}
+}
