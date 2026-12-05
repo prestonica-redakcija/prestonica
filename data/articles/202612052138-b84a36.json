@@ -35,7 +35,7 @@
   "posipanje soli bolnice beograd"
  ],
  "published": "2026-12-05T20:38:57.165301+00:00",
- "updated": "2026-12-05T20:53:45.958805+00:00",
+ "updated": "2026-12-05T21:39:09.391191+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -48,11 +48,25 @@
    "url": "https://n1info.rs/vesti/studenti-pozvali-na-akciju-ciscenja-prilaza-bolnicama-u-nedelju/",
    "title": "Studenti pozvali na akciju čišćenja prilaza bolnicama u nedelju",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/studenti-pozvali-na-novu-akciju-ciscenja-prilaza-bolnicama-u-nedelju/",
+   "title": "Studenti pozvali na novu akciju čišćenja prilaza bolnicama u nedelju",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1633555/studenti-pozvali-gradjane-da-se-pridruze-akciji-ciscenja-zaledjnih-prilaza-bolnicama-u-beogradu-ovo-su-lokacije",
+   "title": "Studenti pozvali građane da se pridruže akciji čišćenja zaleđnih prilaza bolnicama u Beogradu: Ovo su lokacije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "\"Zima je stigla, nadležni nisu\": Studenti pozvali građana sutra na akciju čišćenja prilaza bolnicama",
-  "Studenti pozvali na akciju čišćenja prilaza bolnicama u nedelju"
+  "Studenti pozvali na akciju čišćenja prilaza bolnicama u nedelju",
+  "Studenti pozvali na novu akciju čišćenja prilaza bolnicama u nedelju",
+  "Studenti pozvali građane da se pridruže akciji čišćenja zaleđnih prilaza bolnicama u Beogradu: Ovo su lokacije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,6 +81,6 @@
   "izvor_x": true,
   "alt": "Studenti u blokadi pozvali Beograđane da u nedelju čiste prilaze bolnicama"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
