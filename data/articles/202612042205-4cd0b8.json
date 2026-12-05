@@ -24,7 +24,7 @@
  ],
  "importance": 5,
  "published": "2026-12-04T21:05:54.233928+00:00",
- "updated": "2026-12-04T22:05:22.896849+00:00",
+ "updated": "2026-12-05T07:30:47.551251+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -37,11 +37,18 @@
    "url": "https://insajder.net/prenosimo/poledica-tokom-noci-i-u-subotu-putevi-srbije-apelovali-na-oprez-u-saobracaju",
    "title": "Poledica tokom noći i u subotu: Putevi Srbije apelovali na oprez u saobraćaju",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/290810/stanje-na-putevima-opasnost-od-poledice-na-kolovozu-i-trotoarima-bez-zadrzavanja-na-granicnim-prelazima/vest",
+   "title": "Izdato upozorenje: \"Oprez!\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Putevi Srbije uputili upozorenje! Večerašnji uslovi zahtevaju poseban OPREZ, putevi su kao od stakla",
-  "Poledica tokom noći i u subotu: Putevi Srbije apelovali na oprez u saobraćaju"
+  "Poledica tokom noći i u subotu: Putevi Srbije apelovali na oprez u saobraćaju",
+  "Izdato upozorenje: \"Oprez!\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -54,6 +61,6 @@
   "alt": "a snow covered road surrounded by pine trees",
   "link": "https://unsplash.com/@leekos"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
