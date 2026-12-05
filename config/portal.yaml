@@ -14,6 +14,13 @@ profili:
   - https://x.com/Prestonicars
   - https://www.instagram.com/prestonica.rs/
   - https://www.youtube.com/@prestonica
+# dugmad za mreže ispod imena na vrhu sajta (prazno = dugme se ne prikazuje)
+mreze:
+  instagram: https://www.instagram.com/prestonica.rs/
+  youtube: https://www.youtube.com/@prestonica
+  x: https://x.com/Prestonicars
+  tiktok: https://www.tiktok.com/@prestonica.rs
+  mejl: redakcija@prestonica.rs
 opis: "Prestonica: najnovije vesti iz Beograda i Srbije danas. Politika, ekonomija, društvo, sport i svet, 24 sata dnevno."
 # <title> naslovne strane (Google ga prikazuje kao naslov sajta u pretrazi)
 naslov_naslovne: "Prestonica | Vesti Beograd i Srbija danas, najnovije vesti"

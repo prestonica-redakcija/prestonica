@@ -79,7 +79,11 @@
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") $$(".overlay").forEach(function (ov) { if (!ov.hidden) closeOv(ov); });
     var tag = (e.target.tagName || "").toLowerCase();
-    if (e.key === "/" && tag !== "input" && tag !== "textarea" && tag !== "select") { e.preventDefault(); openOv("search-overlay", "#ov-q"); }
+    if (e.key === "/" && tag !== "input" && tag !== "textarea" && tag !== "select") {
+      e.preventDefault();
+      var vis = $$("[data-live-search] input").filter(function (i) { return i.offsetParent !== null; })[0];
+      if (vis) vis.focus(); else openOv("search-overlay", "#ov-q");
+    }
   });
   $$("[data-open-search]").forEach(function (b) { b.addEventListener("click", function () { openOv("search-overlay", "#ov-q"); }); });
   $$("[data-open-news]").forEach(function (b) { b.addEventListener("click", function () { openOv("news-overlay", "#nl-email"); }); });
@@ -301,6 +305,39 @@
       } else if (e.key === "Enter" && sel >= 0) { e.preventDefault(); location.href = links[sel].href; }
     });
   }
+
+  // pretraga u zaglavlju: kuca se odmah u polju, rezultati padaju ispod (bez velikog prozora)
+  $$("[data-live-search]").forEach(function (f) {
+    var inp = $("input", f), drop = $(".ls-drop", f), lsel = -1, deb;
+    if (!inp || !drop) return;
+    function hide() { drop.hidden = true; drop.innerHTML = ""; lsel = -1; f.classList.remove("open"); }
+    function render() {
+      var q = inp.value.trim(); lsel = -1;
+      if (q.length < 2) { hide(); return; }
+      loadIndex().then(function () {
+        if (inp.value.trim() !== q) return;
+        var res = search(q).slice(0, 6), P = parseQ(q);
+        drop.innerHTML = (res.length ? res.map(function (r) {
+          var x = r.x;
+          return '<a href="' + ROOT + x.u + '"><img src="' + (x.i.indexOf("http") === 0 ? x.i : ROOT + x.i) + '" alt="" loading="lazy"><span><b>' + highlight(x.t, P) + "</b><small>" + secName(x.k === "vest" ? x.s : x.k === "video" ? "video" : "analiza") + " · " + rel(x.d) + "</small></span></a>";
+        }).join("") : '<p class="ls-empty">Nema rezultata za „' + esc(q) + '“.</p>') +
+          '<a class="ls-all" href="' + ROOT + "pretraga.html?q=" + encodeURIComponent(q) + '">Svi rezultati i filteri →</a>';
+        drop.hidden = false; f.classList.add("open");
+      }).catch(function () {});
+    }
+    inp.addEventListener("focus", function () { loadIndex(); if (inp.value.trim().length >= 2) render(); });
+    inp.addEventListener("input", function () { clearTimeout(deb); deb = setTimeout(render, 90); });
+    inp.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { hide(); inp.blur(); return; }
+      var links = $$("a", drop); if (drop.hidden || !links.length) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault(); lsel = (lsel + (e.key === "ArrowDown" ? 1 : -1) + links.length) % links.length;
+        links.forEach(function (l, i) { l.classList.toggle("sel", i === lsel); }); links[lsel].scrollIntoView({ block: "nearest" });
+      } else if (e.key === "Enter" && lsel >= 0) { e.preventDefault(); location.href = links[lsel].href; }
+    });
+    f.addEventListener("submit", function (e) { if (!inp.value.trim()) { e.preventDefault(); inp.focus(); } });
+    document.addEventListener("click", function (e) { if (!f.contains(e.target)) hide(); });
+  });
 
   // stranica pretrage
   var page = $("[data-search-page]");

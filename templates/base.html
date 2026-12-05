@@ -34,6 +34,7 @@
       {% if w.vreme %}<span class="tb-sep"></span><span class="tb-wx" title="{{ w.vreme.opis }}"><i class="dot-sun" aria-hidden="true"></i>Beograd {{ w.vreme.temp }}°C</span>{% endif %}
       {% for k in w.kurs %}<span class="tb-sep"></span><span class="tb-fx">{{ k.code }} <b>{{ ('%.2f'|format(k.rate)).replace('.', ',') }}</b> din</span>{% endfor %}
     </div>
+    {% set sl = portal.slogan.split('. ', 1) %}<p class="tb-slogan">{{ sl[0] }}{% if sl|length > 1 %}.<b>{{ sl[1] }}</b>{% endif %}</p>
     <div class="tb-right">
       <span class="tb-upd"><i class="pulse" aria-hidden="true"></i>Ažurirano u {{ updated }}</span>
       {% if anketa %}<a class="tb-poll" href="{{ root }}ankete.html">Pitanje dana</a>{% endif %}
@@ -45,22 +46,30 @@
 
 <div class="mbar" id="mbar" inert>
   <a class="mbar-logo" href="{{ root }}index.html" aria-label="{{ portal.ime }}, naslovna">{{ portal.ime|upper }}<i>.</i></a>
-  <button class="mbar-s" type="button" data-open-search aria-label="Pretraga">
+  <form class="mbar-s" action="{{ root }}pretraga.html" role="search" data-live-search>
     <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-    <span>Pretraži vesti...</span>
-  </button>
+    <input name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Pretraži vesti..." aria-label="Pretraga">
+    <div class="ls-drop" hidden></div>
+  </form>
 </div>
 
 <header class="mast" id="mast">
 {% set dp = today.rstrip('.').replace(',', '').split(' ') %}<div class="m-ear m-ear-l" aria-hidden="true"><b>{{ dp[1].rstrip('.') }}</b><span><em>{{ dp[0]|lower }}</em>{{ dp[2] }} {{ dp[3] }}</span></div><div class="m-ear m-ear-r" aria-hidden="true"><span><em><i></i>ažurirano</em>na svakih 15 minuta</span><b>{{ updated }}</b></div>
   <div class="wrap mast-in">
     <a class="logo" href="{{ root }}index.html" aria-label="{{ portal.ime }}, naslovna">{{ portal.ime|upper }}<i>.</i></a>
-    {% set sl = portal.slogan.split('. ', 1) %}
-    <p class="slogan">{{ sl[0] }}{% if sl|length > 1 %}.<b>{{ sl[1] }}</b>{% endif %}</p>
-    <button class="msearch" type="button" data-open-search aria-label="Pretraga">
+    {% set mr = portal.mreze or {} %}
+    <ul class="msoc" aria-label="Prestonica na mrežama">
+      {% if mr.instagram %}<li><a href="{{ mr.instagram }}" target="_blank" rel="noopener me" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg></a></li>{% endif %}
+      {% if mr.youtube %}<li><a href="{{ mr.youtube }}" target="_blank" rel="noopener me" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.9 3.1-5.9 3.1z"/></svg></a></li>{% endif %}
+      {% if mr.x %}<li><a href="{{ mr.x }}" target="_blank" rel="noopener me" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.32l4.37 5.78L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg></a></li>{% endif %}
+      {% if mr.tiktok %}<li><a href="{{ mr.tiktok }}" target="_blank" rel="noopener me" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.6 1.5V6.7a4.6 4.6 0 0 1-4.6-4.7z"/></svg></a></li>{% endif %}
+      {% if mr.mejl %}<li><a href="mailto:{{ mr.mejl }}" aria-label="Pišite redakciji: {{ mr.mejl }}" title="{{ mr.mejl }}"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></a></li>{% endif %}
+    </ul>
+    <form class="msearch" action="{{ root }}pretraga.html" role="search" data-live-search>
       <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      <span class="msearch-t">Pretraži vesti, ličnosti, teme i video...</span><kbd>/</kbd>
-    </button>
+      <input id="ms-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Pretraži vesti, ličnosti, teme i video..." aria-label="Pretraga">
+      <div class="ls-drop" hidden></div>
+    </form>
     <div class="mast-actions">
       <button class="btn btn-primary nl-btn" type="button" data-open-news><svg class="nl-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Newsletter</span><span class="nl-more">najvažnije vesti svakog jutra na mejl</span></button>
     </div>
@@ -113,6 +122,7 @@
   <div class="wrap foot-in">
     <div class="foot-brand">
       <a class="logo logo-sm" href="{{ root }}index.html">{{ portal.ime|upper }}<i>.</i></a>
+      <p class="foot-slogan">{{ portal.slogan }}</p>
       <p>{{ portal.opis }} Vesti se osvežavaju na svakih {{ portal.osvezavanje_minuta }} minuta, uz navođenje svih izvora.</p>
       <a class="foot-x" href="https://x.com/intent/follow?screen_name=Prestonicars" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.32l4.37 5.78L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span>@Prestonicars</span></a>
     </div>
