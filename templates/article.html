@@ -27,6 +27,15 @@
       <span class="art-by"><b>{{ a.author }}</b><span>{{ a._date_long }}{% if a.updated != a.published %} · ažurirano <time data-t="{{ a.updated }}"></time>{% endif %} · {{ a._minutes }} min čitanja</span></span>
       <span class="art-share">{{ share(a._url, a.headline) }}</span>
     </div>
+    <div class="zv" data-zvuk="{{ a._url }}" data-min="{{ a._minutes }}">
+      <button class="zv-go" type="button" data-zv-go aria-label="Slušaj tekst"><span class="zv-pp" aria-hidden="true"><svg class="zv-i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><svg class="zv-i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg><i class="zv-spin"></i></span><span class="zv-l"><b>Slušaj tekst</b><small data-zv-sub>{{ a._minutes }} min · glas Prestonice</small></span></button>
+      <div class="zv-ctl" hidden>
+        <button type="button" class="zv-sk" data-zv-sk="-15" aria-label="15 sekundi nazad"><svg viewBox="0 0 24 24"><path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z" fill="currentColor"/></svg><span>15</span></button>
+        <div class="zv-tr"><input type="range" min="0" max="1000" value="0" step="1" data-zv-bar aria-label="Pozicija"><span class="zv-t"><span data-zv-cur>0:00</span><span data-zv-dur></span></span></div>
+        <button type="button" class="zv-sk" data-zv-sk="15" aria-label="15 sekundi napred"><svg viewBox="0 0 24 24"><path d="M12 5V2l5 4-5 4V7a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z" fill="currentColor"/></svg><span>15</span></button>
+        <button type="button" class="zv-sp" data-zv-sp aria-label="Brzina">1×</button>
+      </div>
+    </div>
   </header>
 
   <figure class="art-fig">

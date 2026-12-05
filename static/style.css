@@ -1346,3 +1346,30 @@ img.img-bad{content:url("data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAA
 @keyframes g-fl{0%{color:var(--brand)}}
 }
 @media (min-width:1680px) and (prefers-color-scheme: dark){:root:not([data-theme="light"]) .g-uzivo .g-st,:root:not([data-theme="light"]) .g-uzivo .g-sc,:root:not([data-theme="light"]) .g-mk em.up{color:#5fd08a}:root:not([data-theme="light"]) .g-mk em.dn{color:#ff7a70}:root:not([data-theme="light"]) .g-clocks .g-me,:root:not([data-theme="light"]) .g-tabs i.on{background:#24407a}}
+
+/* ---------- SLUŠAJ TEKST: plejer u članku ---------- */
+.zv{width:100%;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 14px;background:var(--surface-2);border-top:3px solid var(--navy);text-align:left}
+.zv-go{display:inline-flex;align-items:center;gap:12px;background:none;border:0;padding:0;cursor:pointer;color:var(--ink);font-family:var(--sans)}
+.zv-pp{position:relative;flex:none;width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:var(--navy);color:#fff;transition:transform .2s var(--ease),background-color .2s}
+.zv-go:hover .zv-pp{background:var(--brand);transform:scale(1.05)}
+.zv-pp svg{width:20px;height:20px}
+.zv-i-pause,.zv.on .zv-i-play{display:none}.zv.on .zv-i-pause{display:block}
+.zv-spin{display:none;position:absolute;inset:-4px;border-radius:50%;border:2px solid transparent;border-top-color:var(--brand);animation:zv-r .9s linear infinite}
+.zv.ucitava .zv-spin{display:block}
+@keyframes zv-r{to{transform:rotate(360deg)}}
+.zv-l{display:grid;gap:1px;line-height:1.2}
+.zv-l b{font-size:14px;font-weight:700;letter-spacing:.02em}
+.zv-l small{font-size:12px;color:var(--ink-3)}
+.zv-ctl{flex:1;min-width:240px;display:flex;align-items:center;gap:10px}
+.zv-ctl[hidden]{display:none}
+.zv-sk{position:relative;flex:none;width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:50%}
+.zv-sk svg{width:22px;height:22px}
+.zv-sk span{position:absolute;font:700 8px var(--sans);top:14px}
+.zv-sk:hover{border-color:var(--ink)}
+.zv-tr{flex:1;display:grid;gap:2px}
+.zv-tr input{width:100%;accent-color:var(--brand);height:18px;margin:0}
+.zv-t{display:flex;justify-content:space-between;font:600 11px var(--sans);color:var(--ink-3);font-variant-numeric:tabular-nums}
+.zv-sp{flex:none;min-width:42px;height:30px;border:1px solid var(--line);background:var(--bg);font:700 12px var(--sans);color:var(--ink);cursor:pointer}
+.zv-reading{background:color-mix(in srgb,var(--brand) 9%,transparent);box-shadow:-6px 0 0 color-mix(in srgb,var(--brand) 9%,transparent),6px 0 0 color-mix(in srgb,var(--brand) 9%,transparent);transition:background-color .3s}
+@media (max-width:760px){.zv{padding:10px 12px}.zv-ctl{min-width:100%}}
+.zv-l{text-align:left}

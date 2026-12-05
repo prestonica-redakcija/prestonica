@@ -602,3 +602,42 @@ if(ft){function osvezi(){var lige={};ft.querySelectorAll("[data-ev]").forEach(fu
 Object.keys(lige).forEach(function(k){fetch("https://site.api.espn.com/apis/site/v2/sports/soccer/"+k+"/scoreboard").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.events)return;j.events.forEach(function(e){var li=ft.querySelector('[data-ev="'+k+":"+e.id+'"]');if(!li)return;var c=e.competitions[0],t={};c.competitors.forEach(function(x){t[x.homeAway]=x});var st=e.status.type,s=st.state==="in"?"uzivo":st.completed?"kraj":"uskoro";
 li.className="g-m g-"+s;if(s!=="uskoro")li.querySelector(".g-sc").textContent=(t.home.score||"0")+":"+(t.away.score||"0");li.querySelector(".g-st").textContent=s==="uzivo"?(e.status.displayClock||"uživo"):s==="kraj"?"kraj":""})}).catch(function(){})})}
 setInterval(osvezi,60000);setTimeout(osvezi,3000)}})();
+
+/* SLUŠAJ TEKST: glas Prestonice (ElevenLabs preko /api/zvuk, pravi se na prvi klik i čuva);
+   ako servis nije dostupan, čita glas pregledača. Premotavanje 15 s nazad i napred, brzina, traka. */
+(function(){var z=document.querySelector("[data-zvuk]");if(!z)return;
+var go=z.querySelector("[data-zv-go]"),ctl=z.querySelector(".zv-ctl"),bar=z.querySelector("[data-zv-bar]"),cur=z.querySelector("[data-zv-cur]"),dur=z.querySelector("[data-zv-dur]"),sub=z.querySelector("[data-zv-sub]"),spB=z.querySelector("[data-zv-sp]");
+var brz=[1,1.25,1.5,0.85],bi=0,au=null,mod="",drag=false;
+function mm(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}
+function delovi(){var a=[],h=document.querySelector(".art-head h1"),l=document.querySelector(".art-lead");if(h)a.push({t:h.textContent.trim(),el:h});if(l)a.push({t:l.textContent.trim(),el:l});
+document.querySelectorAll(".art-body > p, .art-body > .art-h").forEach(function(p){var t=p.textContent.trim();if(t)a.push({t:t,el:p})});return a}
+/* rezervni glas pregledača, rečenicu po rečenicu */
+var R=null;function rez(){if(!("speechSynthesis" in window)){sub.textContent="Slušanje nije dostupno u ovom pregledaču";return}
+mod="tts";var rec=[];delovi().forEach(function(d){(d.t.match(/[^.!?…]+[.!?…]*["“”»]?\s*/g)||[d.t]).forEach(function(s){s=s.trim();if(s)rec.push({t:s,el:d.el})})});
+var gl=speechSynthesis.getVoices().filter(function(v){return /^(sr|hr|bs)/i.test(v.lang)})[0];
+var uk=rec.reduce(function(x,r){return x+r.t.length},0)||1;
+R={rec:rec,i:0,gl:gl,uk:uk,pre:function(i){var s=0;for(var k=0;k<i;k++)s+=rec[k].t.length;return s}};
+sub.textContent=gl?"glas pregledača":"glas pregledača (bez srpskog glasa)";dur.textContent=mm(uk/15);ctl.hidden=false;govori()}
+function oznaci(el){document.querySelectorAll(".zv-reading").forEach(function(x){x.classList.remove("zv-reading")});if(el)el.classList.add("zv-reading")}
+function govori(){speechSynthesis.cancel();if(!R||R.i>=R.rec.length){z.classList.remove("on");oznaci(null);return}
+var r=R.rec[R.i],u=new SpeechSynthesisUtterance(r.t);if(R.gl)u.voice=R.gl;u.lang=R.gl?R.gl.lang:"sr-RS";u.rate=brz[bi];
+u.onend=function(){if(mod!=="tts"||!z.classList.contains("on"))return;R.i++;govori()};oznaci(r.el);z.classList.add("on");
+var p=R.pre(R.i)/R.uk;bar.value=Math.round(p*1000);cur.textContent=mm(R.pre(R.i)/15);speechSynthesis.speak(u)}
+function ttsSkok(sek){if(!R)return;var cilj=Math.max(0,R.pre(R.i)+sek*15),s=0,k=0;for(;k<R.rec.length;k++){if(s+R.rec[k].t.length>cilj)break;s+=R.rec[k].t.length}R.i=Math.min(k,R.rec.length-1);govori()}
+/* glas Prestonice */
+function start(){z.classList.add("ucitava");sub.textContent="priprema glasa…";
+au=new Audio();au.preload="auto";var gotovo=false,t=setTimeout(function(){if(!gotovo){au.pause();au=null;z.classList.remove("ucitava");rez()}},15000);
+au.addEventListener("canplay",function(){if(gotovo)return;gotovo=true;clearTimeout(t);mod="au";z.classList.remove("ucitava");ctl.hidden=false;sub.textContent="glas Prestonice";au.playbackRate=brz[bi];au.play().catch(function(){})});
+au.addEventListener("error",function(){if(gotovo)return;gotovo=true;clearTimeout(t);au=null;z.classList.remove("ucitava");rez()});
+au.addEventListener("play",function(){z.classList.add("on")});au.addEventListener("pause",function(){z.classList.remove("on")});au.addEventListener("ended",function(){z.classList.remove("on")});
+au.addEventListener("timeupdate",function(){if(drag||!au)return;cur.textContent=mm(au.currentTime);if(isFinite(au.duration)){dur.textContent=mm(au.duration);bar.value=Math.round(au.currentTime/au.duration*1000)}});
+au.src="/api/zvuk?u="+encodeURIComponent(z.getAttribute("data-zvuk"));au.load()}
+go.addEventListener("click",function(){if(!mod&&!au){start();return}
+if(mod==="au"&&au){au.paused?au.play():au.pause();return}
+if(mod==="tts"){if(z.classList.contains("on")){speechSynthesis.cancel();z.classList.remove("on")}else govori()}});
+z.querySelectorAll("[data-zv-sk]").forEach(function(b){b.addEventListener("click",function(){var s=+b.getAttribute("data-zv-sk");if(mod==="au"&&au){au.currentTime=Math.max(0,Math.min((au.duration||1e9)-0.2,au.currentTime+s))}else if(mod==="tts")ttsSkok(s)})});
+bar.addEventListener("input",function(){drag=true;if(mod==="au"&&au&&isFinite(au.duration))cur.textContent=mm(bar.value/1000*au.duration)});
+bar.addEventListener("change",function(){drag=false;if(mod==="au"&&au&&isFinite(au.duration))au.currentTime=bar.value/1000*au.duration;else if(R){var cilj=bar.value/1000*R.uk,s=0,k=0;for(;k<R.rec.length;k++){if(s+R.rec[k].t.length>cilj)break;s+=R.rec[k].t.length}R.i=Math.min(k,R.rec.length-1);govori()}});
+spB.addEventListener("click",function(){bi=(bi+1)%brz.length;spB.textContent=String(brz[bi]).replace(".",",")+"×";if(au)au.playbackRate=brz[bi];else if(mod==="tts"&&z.classList.contains("on"))govori()});
+addEventListener("pagehide",function(){if("speechSynthesis" in window)speechSynthesis.cancel()});
+if("speechSynthesis" in window)speechSynthesis.getVoices()})();
