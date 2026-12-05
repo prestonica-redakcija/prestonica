@@ -28,7 +28,7 @@
  ],
  "importance": 4,
  "published": "2026-12-04T09:40:11.752359+00:00",
- "updated": "2026-12-05T04:02:22.064017+00:00",
+ "updated": "2026-12-05T11:58:33.174738+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -47,12 +47,19 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/255110/cena-nafte-pala-za-vise-od-dva-odsto/vest",
    "title": "Cena nafte pala za više od dva odsto: Brent oko 90 dolara, WTI na 82 dolara po barelu",
    "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/svet/svetske-cene-hrane-nastavile-pad-i-u-novembru/",
+   "title": "Svetske cene hrane nastavile pad i u novembru",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "NEIZVESNOST NA SVETSKIM BERZAMA: Padaju cene nafte i zlata, finansijski sektor pod pritiskom zbog razvoja veštačke inteligencije",
   "Američke akcije u minusu nakon pada kompanija iz sektora veštačke inteligencije",
-  "Cena nafte pala za više od dva odsto: Brent oko 90 dolara, WTI na 82 dolara po barelu"
+  "Cena nafte pala za više od dva odsto: Brent oko 90 dolara, WTI na 82 dolara po barelu",
+  "Svetske cene hrane nastavile pad i u novembru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,6 +71,6 @@
   "local": true,
   "alt": "Nafta Brent pala na oko 91 dolar, evropske berze u blagom minusu pred podatke iz SAD"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

@@ -45,7 +45,7 @@
   "ssp ds poledica beograd"
  ],
  "published": "2026-12-05T11:28:44.875207+00:00",
- "updated": "2026-12-05T11:28:44.875207+00:00",
+ "updated": "2026-12-05T11:58:33.174738+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -64,12 +64,19 @@
    "url": "https://www.danas.rs/vesti/drustvo/ovanovic-cls-beograd-okovan-ledom-zbog-nemara-sapiceve-gradske-uprave/",
    "title": "Jovanović (CLS): Beograd okovan ledom zbog nemara Šapićeve gradske uprave",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/zima-svake-godine-iznenadi-sluzbe-beograd-je-okovan-ledom-zbog-totalnog-kolapsa-i-nemara-sapiceve-gradske-uprave/",
+   "title": "\"Zima svake godine 'iznenadi' službe. Beograd je okovan ledom zbog totalnog kolapsa i nemara Šapićeve gradske uprave\"",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Beograd okovan ledom: CLS optužuje Šapića i gradsku upravu za nemar",
   "Kritike zbog stanja u gradu: \"Beograd okovan ledom zbog totalnog kolapsa i nemara Šapićeve gradske uprave\"",
-  "Jovanović (CLS): Beograd okovan ledom zbog nemara Šapićeve gradske uprave"
+  "Jovanović (CLS): Beograd okovan ledom zbog nemara Šapićeve gradske uprave",
+  "\"Zima svake godine 'iznenadi' službe. Beograd je okovan ledom zbog totalnog kolapsa i nemara Šapićeve gradske uprave\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,5 +89,7 @@
   "link": "https://commons.wikimedia.org/wiki/File:Aleksandar_%C5%A0api%C4%87_2024.jpg",
   "osoba": "Aleksandar Šapić",
   "alt": "Poledica u Beogradu: CLS optužuje Šapićevu gradsku upravu za nemar, oglasili se SSP i DS"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
