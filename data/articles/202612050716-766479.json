@@ -3,21 +3,22 @@
  "slug": "hladan-dan-u-srbiji-moguc-slab-sneg-i-poledica-temperatura-do-cetiri",
  "kind": "vest",
  "section": "drustvo",
- "headline": "RHMZ upozorio na poledicu u Beogradu: ledene padavine, minus dva, osećaj minus pet",
- "lead": "Republički hidrometeorološki zavod (RHMZ) izdao je posebno upozorenje za Beograd zbog slabih padavina koje će se ledeti na tlu i stvarati poledicu, javlja N1. U glavnom gradu je jutros bilo minus dva stepena, a subjektivni osećaj je minus pet.",
+ "headline": "Crveni meteoalarm za Beograd i još četiri regiona zbog jake poledice",
+ "lead": "Republički hidrometeorološki zavod (RHMZ) izdao je u subotu, 5. decembra, crveni meteoalarm za Beograd, Banat, zapadnu Srbiju, Šumadiju i Pomoravlje zbog jake poledice. Meteorolog Nedeljko Todorović navodi da će se ledena kiša i poledica zadržati bar još dva dana.",
  "body": [
-  "Kako navodi N1, pozivajući se na RHMZ, u Beogradu će biti oblačno i hladno sa slabim padavinama. Niska oblačnost donosi rosulju ili zrnast sneg, koji će se usled slabog i umerenog mraza ledeti na tlu i formirati poledicu. RHMZ upozorava i na lokalnu pojavu padavina koje se led na tlu širom zemlje.",
-  "Prema podacima RHMZ-a, najniža jutarnja temperatura izmerena je u Sjenici i Dimitrovgradu, gde je bilo minus pet stepeni. Subjektivni osećaj je za nekoliko stepeni niži od izmerene temperature.",
-  "Prognoza koju je ranije prenosio N1 za Srbiju u subotu, 5. decembar, najavljuje promenljivo oblačno vreme sa severnim strujanjima. U nižim predelima biće tmurno, uz maglu ili nisku oblačnost, a moguć je sneg i slaba kiša koja se ledi pri tlu. Maksimalna temperatura kretaće se od -2 do 4 stepena, uz slab i umeren severni vetar. Učesnicima u saobraćaju savetuje se oprez.",
-  "Narednih dana očekuje se pretežno oblačno i hladno vreme, uz jutarnje mrazeve i temperature uglavnom od -7 do -2 stepena. Dnevne temperature u većini krajeva biće od -2 do 3 stepena. U nedelju i ponedeljak biće uglavnom suvo, ali uz čestu maglu i nisku oblačnost, naročito po kotlinama i dolinama reka. Od utorka se najavljuje manji porast dnevnih temperatura i delimično razvedravanje."
+  "Kako prenosi Tanjug, RHMZ je ujutru objavio upozorenje na lokalnu pojavu padavina koje se ledi na tlu, a tokom dana je za pet navedenih područja podigao upozorenje na crveni nivo. Vest o crvenom meteoalarmu preneo je i Insajder.",
+  "Prema upozorenju RHMZ-a, niska oblačnost i tokom dana donosi slabe padavine, poput rosulje ili zrnastog snega. Usled slabog i umerenog mraza one se ledi na tlu i stvaraju poledicu. Ranije je N1 javio da je jutros u Beogradu bilo minus dva stepena, a subjektivni osećaj minus pet.",
+  "Najniža jutarnja temperatura izmerena je u Sjenici i Dimitrovgradu, gde je bilo minus pet stepeni. Tanjug u naslovu jednog od izveštaja navodi i da je na Crnom Vrhu bilo minus sedam stepeni, a u Negotinu i Zaječaru jedan stepen iznad nule.",
+  "Meteorolog Nedeljko Todorović rekao je za Tanjug da će dnevne temperature većinu dana biti ispod nule, zbog čega će poledice biti i narednih dana. Kako je rekao, ne očekuju se ozbiljnije padavine kiše i snega u narednih sedam do deset dana, a porast temperature se očekuje od 9. decembra.",
+  "Todorović je dodao da će se noćni i jutarnji mrazevi ublažiti, ali da dnevna temperatura neće mnogo odmaći od nule: „To će opet biti negde minus jedan, nula, plus jedan, kako koji lokalitet.“ Prognoza koju je ranije prenosio N1 najavljuje u nedelju i ponedeljak uglavnom suvo vreme uz čestu maglu i nisku oblačnost. Učesnicima u saobraćaju savetuje se oprez."
  ],
  "tags": [
   "RHMZ",
+  "crveni meteoalarm",
   "poledica",
   "vremenska prognoza",
   "Beograd",
-  "upozorenje",
-  "mraz"
+  "ledena kiša"
  ],
  "people": [],
  "places": [
@@ -36,7 +37,7 @@
   "magla i mraz srbija"
  ],
  "published": "2026-12-05T06:16:10.061513+00:00",
- "updated": "2026-12-05T12:13:20.863658+00:00",
+ "updated": "2026-12-05T12:28:22.817943+00:00",
  "sources": [
   {
    "name": "N1",
@@ -79,6 +80,24 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4445930-upaljen-crveni-meteoalarm-za-pet-regiona-srbije-rhmz-upozorava-na-jaku-poledicu",
    "title": "Upaljen crveni meteoalarm za pet regiona Srbije: RHMZ upozorava na jaku poledicu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303697/rhmz-izdao-crveni-meteoalarm-za-pet-regiona-srbije-zbog-jake-poledice/vest",
+   "title": "RHMZ izdao crveni meteoalarm za pet regiona Srbije zbog jake poledice",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/rhmz-izdao-crveni-meteoalarm-za-pet-regiona-srbije-zbog-jake-poledice",
+   "title": "RHMZ izdao crveni meteoalarm za pet regiona Srbije zbog jake poledice",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303695/poledica-i-ledena-kisa-zadrzace-se-bar-jos-dva-dana-rast-temperature-od-9-decembra/vest",
+   "title": "Poledica i ledena kiša zadržaće se bar još dva dana, rast temperature od 9. decembra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -88,7 +107,10 @@
   "RHMZ upozorio na pojavu poledice u Srbiji i Beogradu",
   "RHMZ upozorio na ledene padavine i poledicu, posebno u Beogradu",
   "RHMZ upozorio: Širom Srbije će sutra padati slaba kiša i zrnast sneg, koji će se ledi​ti na tlu",
-  "Upaljen crveni meteoalarm za pet regiona Srbije: RHMZ upozorava na jaku poledicu"
+  "Upaljen crveni meteoalarm za pet regiona Srbije: RHMZ upozorava na jaku poledicu",
+  "RHMZ izdao crveni meteoalarm za pet regiona Srbije zbog jake poledice",
+  "RHMZ izdao crveni meteoalarm za pet regiona Srbije zbog jake poledice",
+  "Poledica i ledena kiša zadržaće se bar još dva dana, rast temperature od 9. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,8 +123,8 @@
   "alt": "Winding road through misty countryside at dawn",
   "link": "https://unsplash.com/@pino_rumbero"
  },
- "novo_od_pisanja": 2,
- "boost": 1.48,
- "prepisano": "2026-12-05T09:29:39.709509+00:00",
- "verzija": 2
+ "novo_od_pisanja": 0,
+ "boost": 1.6,
+ "prepisano": "2026-12-05T12:28:22.817943+00:00",
+ "verzija": 3
 }
