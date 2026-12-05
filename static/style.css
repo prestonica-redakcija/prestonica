@@ -1193,3 +1193,4 @@ img.img-bad{background:var(--surface-2) repeating-linear-gradient(135deg,transpa
 
 .vc-nas,.sh-pop,.art-fig figcaption span,.f-chip,.tag{border-radius:0!important}
 img.img-bad{content:url("data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==")}
+.row-th.img-x::before,.res-th.img-x::before,.sl-th.img-x::before,.tl-th.img-x::before{font-size:18px}
