@@ -178,6 +178,26 @@
   </div>
 </div>
 
+<div class="pa" id="pa" data-api="/api/asistent">
+  <div class="pa-scrim" data-pa-close hidden></div>
+  <button class="pa-fab" id="pa-fab" type="button" aria-controls="pa-panel" aria-expanded="false" aria-label="Pitaj Prestonicu, AI asistent"><svg class="pa-ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3.5c-4.97 0-9 3.36-9 7.5 0 2.1 1.04 4 2.72 5.36L5 20.5l4.2-2.1c.9.2 1.84.3 2.8.3 4.97 0 9-3.36 9-7.5S16.97 3.5 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 6.9l1.05 2.55 2.55 1.05-2.55 1.05L12 14.1l-1.05-2.55L8.4 10.5l2.55-1.05z" fill="currentColor"/></svg><span class="pa-fab-t">Pitaj Prestonicu</span></button>
+  <section class="pa-panel" id="pa-panel" role="dialog" aria-modal="false" aria-labelledby="pa-h" hidden>
+    <span class="pa-grab" aria-hidden="true"></span>
+    <header class="pa-head">
+      <span class="pa-mark" aria-hidden="true">P<i>.</i></span>
+      <div class="pa-ht"><h2 id="pa-h">Pitaj Prestonicu</h2><p>AI asistent odgovara na osnovu naših tekstova</p></div>
+      <button class="pa-hb" type="button" data-pa-new aria-label="Novi razgovor" title="Novi razgovor"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="pa-hb" type="button" data-pa-close aria-label="Zatvori asistenta" title="Zatvori"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </header>
+    <div class="pa-log" id="pa-log" role="log" aria-live="polite" aria-relevant="additions"></div>
+    <form class="pa-form" id="pa-form" autocomplete="off">
+      <label class="sr" for="pa-q">Vaše pitanje</label>
+      <textarea id="pa-q" name="q" rows="1" maxlength="500" enterkeyhint="send" placeholder="Pitajte bilo šta o vestima..."></textarea>
+      <button class="pa-send" type="submit" aria-label="Pošalji pitanje"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </form>
+    <p class="pa-note">Odgovore piše veštačka inteligencija i mogu da sadrže greške. Proverite u navedenim tekstovima.</p>
+  </section>
+</div>
 <template id="share-tpl">{{ _share("", "") }}</template>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 {% if domain %}<script>(function(){try{if(!/(^|\.)prestonica\.rs$/.test(location.hostname)||navigator.webdriver)return;try{if(localStorage.getItem("prestonica_ne_broji")==="1")return}catch(e){}
