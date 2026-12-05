@@ -1194,3 +1194,79 @@ img.img-bad{background:var(--surface-2) repeating-linear-gradient(135deg,transpa
 .vc-nas,.sh-pop,.art-fig figcaption span,.f-chip,.tag{border-radius:0!important}
 img.img-bad{content:url("data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==")}
 .row-th.img-x::before,.res-th.img-x::before,.sl-th.img-x::before,.tl-th.img-x::before{font-size:18px}
+
+/* ==========================================================================
+   PRESTIŽ v5.1 (5.12.2026): toplina i boja. Topli papir umesto belog,
+   teget mastilo umesto crnog, prigušena boja svake rubrike, teget traka
+   na vrhu; tamna tema u dubokoj tegetnoj sa toplim belim i jačim kontrastom.
+   ========================================================================== */
+:root{
+  --bg:#f6f2ea; --surface:#f6f2ea; --surface-2:#ede6d9; --surface-3:#fbf8f2;
+  --ink:#152033; --ink-2:#3d4658; --ink-3:#6c7283; --line:#d9d0c0; --line-2:#e6dfd2;
+  --navy:#0f2142; --navy-2:#1a3160; --navy-ink:#e8edf6; --brand:#a11d2a; --gold:#9a7424; --rule:#0f2142;
+  --mark-c:#0f2142;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c1322; --surface:#0c1322; --surface-2:#141e33; --surface-3:#111a2c; --ink:#f3efe6; --ink-2:#ccd2de; --ink-3:#9ba5b8;
+  --line:#29354f; --line-2:#1c2740; --navy:#070d19; --navy-2:#101b33; --brand:#f07078; --gold:#e2bd6a; --rule:#d8cdb6; --mark-c:#f3efe6}}
+:root[data-theme="dark"]{
+  --bg:#0c1322; --surface:#0c1322; --surface-2:#141e33; --surface-3:#111a2c; --ink:#f3efe6; --ink-2:#ccd2de; --ink-3:#9ba5b8;
+  --line:#29354f; --line-2:#1c2740; --navy:#070d19; --navy-2:#101b33; --brand:#f07078; --gold:#e2bd6a; --rule:#d8cdb6; --mark-c:#f3efe6}
+
+/* prigušene boje rubrika (svetla tema) */
+.r-politika{--cat:#a11d2a}.r-ekonomija{--cat:#1d6b50}.r-drustvo{--cat:#b0601a}.r-svet{--cat:#1f4f8f}
+.r-mediji{--cat:#6a3f92}.r-hronika{--cat:#22707c}.r-kultura{--cat:#8d3a6c}.r-sport{--cat:#2c6e3b}
+.r-analiza,.r-autorski{--cat:#9a7424}.r-beograd{--cat:#0f2142}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .r-politika{--cat:#f07078}:root:not([data-theme="light"]) .r-ekonomija{--cat:#4fc79a}:root:not([data-theme="light"]) .r-drustvo{--cat:#f0a35a}:root:not([data-theme="light"]) .r-svet{--cat:#7fb0ff}:root:not([data-theme="light"]) .r-mediji{--cat:#b896f0}:root:not([data-theme="light"]) .r-hronika{--cat:#5ccbd8}:root:not([data-theme="light"]) .r-kultura{--cat:#e28fc4}:root:not([data-theme="light"]) .r-sport{--cat:#72d08f}:root:not([data-theme="light"]) .r-analiza,:root:not([data-theme="light"]) .r-autorski{--cat:#e2bd6a}:root:not([data-theme="light"]) .r-beograd{--cat:#c9d6f0}}
+:root[data-theme="dark"] .r-politika{--cat:#f07078}:root[data-theme="dark"] .r-ekonomija{--cat:#4fc79a}:root[data-theme="dark"] .r-drustvo{--cat:#f0a35a}:root[data-theme="dark"] .r-svet{--cat:#7fb0ff}:root[data-theme="dark"] .r-mediji{--cat:#b896f0}:root[data-theme="dark"] .r-hronika{--cat:#5ccbd8}:root[data-theme="dark"] .r-kultura{--cat:#e28fc4}:root[data-theme="dark"] .r-sport{--cat:#72d08f}:root[data-theme="dark"] .r-analiza,:root[data-theme="dark"] .r-autorski{--cat:#e2bd6a}
+
+.chip,.chip-lg,.chip-sm,.row-meta b{color:var(--cat,var(--brand))!important}
+.card:hover .card-h,.row a:hover .row-h,.hero:hover h1{color:var(--cat,var(--brand))}
+
+/* teget traka na vrhu i glava lista u boji brenda */
+.topbar{background:var(--navy);color:color-mix(in srgb,var(--navy-ink) 72%,transparent);border-bottom:0}
+.topbar a,.tb-fx b{color:var(--navy-ink)}
+.tb-sep{background:rgba(255,255,255,.2)!important}
+.logo{color:var(--mark-c)}
+.mast-in .slogan{color:var(--ink-3)}
+.nav{border-top:2px solid var(--rule);box-shadow:inset 0 4px 0 -3px var(--rule)}
+.nav-a.on{box-shadow:inset 0 -3px 0 var(--brand)}
+.btn-primary,.mast-actions .nl-btn{background:var(--navy)!important;border-color:var(--navy)!important;color:#fff!important}
+.btn-primary:hover,.mast-actions .nl-btn:hover{background:var(--brand)!important;border-color:var(--brand)!important}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn-primary,:root:not([data-theme="light"]) .mast-actions .nl-btn{background:var(--brand)!important;border-color:var(--brand)!important;color:#fff!important}}
+:root[data-theme="dark"] .btn-primary,:root[data-theme="dark"] .mast-actions .nl-btn{background:var(--brand)!important;border-color:var(--brand)!important}
+
+/* naslovi rubrika sa bordo akcentom */
+.shead{position:relative;border-top:2px solid var(--rule)}
+.shead::before{content:"";position:absolute;left:0;top:-2px;width:56px;height:4px;background:var(--brand)}
+.panel{position:relative}
+
+/* kartice: tanka linija u boji rubrike, mekši naslovi */
+.card{border-top:3px solid var(--cat,var(--line))}
+.card-ph{background:color-mix(in srgb,var(--cat,var(--ink)) 10%,var(--surface-2))}
+.card-ph img{transition:transform .9s var(--ease),filter .3s}
+.card:hover .card-ph img{transform:scale(1.035)}
+
+/* "Najnovije" kao topao blok */
+.front .panel{background:var(--surface-2);border-top:3px solid var(--navy);padding:14px 18px 6px}
+.front .panel::before{content:"";position:absolute;left:0;top:-3px;width:56px;height:3px;background:var(--brand)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .front .panel{border-top-color:var(--rule)}}
+:root[data-theme="dark"] .front .panel{border-top-color:var(--rule)}
+.row + .row a{border-top-color:var(--line)}
+
+/* glavna slika: blag okvir, a kad slika ne stigne, tegetna ploča sa znakom lista umesto praznog sivog polja */
+.hero img{box-shadow:0 18px 40px -28px rgba(15,33,66,.55)}
+.hero img.img-bad{background:radial-gradient(120% 90% at 85% 10%,#24407a 0,transparent 55%),linear-gradient(135deg,#0f2142,#162c58 60%,#0b1830) center/cover;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Ctext x='200' y='140' font-family='Georgia,serif' font-weight='700' font-size='96' fill='%23ffffff' fill-opacity='.9' text-anchor='middle'%3EP%3Ctspan fill='%23e0535c'%3E.%3C/tspan%3E%3C/text%3E%3Ctext x='200' y='176' font-family='Arial,sans-serif' font-size='11' letter-spacing='4' fill='%23ffffff' fill-opacity='.55' text-anchor='middle'%3EPRESTONICA%3C/text%3E%3C/svg%3E"),radial-gradient(120% 90% at 85% 10%,#24407a 0,transparent 55%),linear-gradient(135deg,#0f2142,#162c58 60%,#0b1830);
+  background-size:auto 70%,cover,cover;background-position:center;background-repeat:no-repeat}
+.img-x{background:color-mix(in srgb,var(--cat,var(--navy)) 14%,var(--surface-2))}
+.img-x::before{color:color-mix(in srgb,var(--cat,var(--ink)) 45%,transparent)}
+
+/* tamna tema: veći kontrast i dubina */
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hero h1,:root:not([data-theme="light"]) .card-h,:root:not([data-theme="light"]) .row-h{color:#fbf8f1}
+ :root:not([data-theme="light"]) .hero img,:root:not([data-theme="light"]) .card-ph img{filter:brightness(.94) contrast(1.04)}
+ :root:not([data-theme="light"]) .hero img{box-shadow:0 22px 50px -30px #000}}
+:root[data-theme="dark"] .hero h1,:root[data-theme="dark"] .card-h,:root[data-theme="dark"] .row-h{color:#fbf8f1}
+
+/* podnožje */
+.foot{background:var(--navy);border-top:0;box-shadow:inset 0 4px 0 var(--brand)}
