@@ -3,21 +3,22 @@
  "slug": "studenti-u-blokadi-pozvali-beogradjane-da-u-nedelju-ciste-prilaze",
  "kind": "vest",
  "section": "drustvo",
- "headline": "Studenti u blokadi pozvali Beograđane da u nedelju čiste prilaze bolnicama",
- "lead": "Studenti u blokadi pozvali su građane da u nedelju, 6. decembra, u 10 časova učestvuju u akciji čišćenja prilaza bolnicama u Beogradu, koji su zaleđeni zbog poledice. Poziv je objavljen na nalogu na mreži X, kako prenosi Nova.",
+ "headline": "Studenti pozvali na čišćenje prilaza bolnicama u Beogradu u nedelju, objavljen spisak ustanova",
+ "lead": "Studenti u blokadi pozvali su građane da u nedelju, 6. decembra, u 10 časova očiste zaleđene prilaze bolnicama u Beogradu, a u objavi na mreži X naveden je i spisak zdravstvenih ustanova. Kako prenosi Telegraf, ulice i prilazi bolnicama su drugi dan pod slojem leda.",
  "body": [
-  "Prema pisanju portala Nova, poziv je objavljen na zvaničnom nalogu „Studenti u blokadi“ na društvenoj mreži X. Građani se pozivaju da zajedno očiste prilaze oko bolnica i da posipaju so u okolini zdravstvenih ustanova.",
-  "U objavi stoji: „Zima je stigla, a nadležni nisu.“ Studenti dodaju da treba da se dobro obuku i ponesu so za puteve.",
-  "Nova navodi da su prilazi bolnicama u Beogradu zaleđeni zbog poledice koja je prethodnih dana zahvatila zemlju. U izvoru se ne navodi o kojim tačno bolnicama je reč niti da li su nadležne službe odgovorile na poziv.",
-  "Tvrdnju da nadležni nisu reagovali iznose sami studenti u svojoj objavi; u dostupnom izvoru nema odgovora gradskih ili zdravstvenih institucija."
+  "Poziv je objavljen na nalogu „Studenti u blokadi“ na mreži X, a prenele su ga Nova i Telegraf. Građani se pozivaju da zajedno očiste prilaze oko bolnica, da se dobro obuku i ponesu so za puteve.",
+  "U objavi stoji: „Zima je stigla, a nadležni nisu.“ Tvrdnju da nadležni nisu reagovali iznose sami studenti.",
+  "Prema Telegrafu, akcije su planirane oko Urgentnog centra, Instituta za ortopediju „Banjica“, kliničko-bolničkih centara Zemun, Zvezdara, „Dr Dragiša Mišović - Dedinje“ i Bežanijska kosa, kao i oko Specijalne bolnice za cerebralnu paralizu i razvojnu neurologiju, Gradskog zavoda za plućne bolesti i zaštitu od tuberkuloze, Univerzitetske dečje klinike „Tiršova“ i Instituta za majku i dete.",
+  "Akcija će se održati i oko Univerzitetskog kliničkog centra Srbije (ulaz iz Ulice dr Subotića), Instituta za mentalno zdravlje u Palmotićevoj i Specijalne bolnice za bolesti zavisnosti u Drajzerovoj.",
+  "Nova navodi da su prilazi bolnicama zaleđeni zbog poledice koja je prethodnih dana zahvatila zemlju. U dostupnim izvorima nema odgovora gradskih ili zdravstvenih institucija na poziv."
  ],
  "tags": [
   "studenti u blokadi",
-  "poledica",
   "bolnice",
+  "poledica",
+  "čišćenje leda",
   "Beograd",
-  "akcija čišćenja",
-  "studentski pokret"
+  "akcija građana"
  ],
  "people": [],
  "places": [
@@ -35,7 +36,7 @@
   "posipanje soli bolnice beograd"
  ],
  "published": "2026-12-05T20:38:57.165301+00:00",
- "updated": "2026-12-05T21:39:09.391191+00:00",
+ "updated": "2026-12-05T21:54:03.341753+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -60,13 +61,20 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1633555/studenti-pozvali-gradjane-da-se-pridruze-akciji-ciscenja-zaledjnih-prilaza-bolnicama-u-beogradu-ovo-su-lokacije",
    "title": "Studenti pozvali građane da se pridruže akciji čišćenja zaleđnih prilaza bolnicama u Beogradu: Ovo su lokacije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4446226-zima-je-stigla-a-nadlezni-nisu-studenti-pozvali-na-akciju-ciscenja-prilaza-bolnicama",
+   "title": "\"Zima je stigla, a nadležni nisu\": Studenti pozvali na akciju čišćenja prilaza bolnicama",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "\"Zima je stigla, nadležni nisu\": Studenti pozvali građana sutra na akciju čišćenja prilaza bolnicama",
   "Studenti pozvali na akciju čišćenja prilaza bolnicama u nedelju",
   "Studenti pozvali na novu akciju čišćenja prilaza bolnicama u nedelju",
-  "Studenti pozvali građane da se pridruže akciji čišćenja zaleđnih prilaza bolnicama u Beogradu: Ovo su lokacije"
+  "Studenti pozvali građane da se pridruže akciji čišćenja zaleđnih prilaza bolnicama u Beogradu: Ovo su lokacije",
+  "\"Zima je stigla, a nadležni nisu\": Studenti pozvali na akciju čišćenja prilaza bolnicama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +89,8 @@
   "izvor_x": true,
   "alt": "Studenti u blokadi pozvali Beograđane da u nedelju čiste prilaze bolnicama"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 0,
+ "boost": 1.32,
+ "prepisano": "2026-12-05T21:54:03.341753+00:00",
+ "verzija": 2
 }
