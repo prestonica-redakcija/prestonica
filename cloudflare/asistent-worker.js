@@ -210,13 +210,14 @@ async function pitanje(req, env, origin, ip) {
   const telo2 = {
     model: glas ? (env.MODEL_GLAS || "claude-haiku-5-5") : (env.MODEL || "claude-sonnet-5-5"),
     max_tokens: glas ? 450 : 1400,
-    temperature: 0.3,
     stream: true,
     system: SISTEM + (glas ? SISTEM_GLAS : ""),
     messages: poruke,
   };
+  // glasovni režim: bez razmišljanja, inače haiku potroši tokene pre odgovora (prazan "…"), a odgovor stiže za ~2,5 s
+  if (glas) telo2.thinking = { type: "disabled" };
   if ((env.WEB || "1") === "1") {
-    telo2.tools = [{ type: env.WEB_ALAT || "web_search_20250305", name: "web_search", max_uses: glas ? 1 : 3, user_location: { type: "approximate", city: "Belgrade", country: "RS", timezone: TZ } }];
+    telo2.tools = [{ type: env.WEB_ALAT || "web_search_20250305", name: "web_search", max_uses: glas ? 1 : 3, user_location: { type: "approximate", city: "Belgrade", timezone: TZ } }];
   }
   const posalji = (b) => fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",

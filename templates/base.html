@@ -1,4 +1,16 @@
 {% from "macros.html" import share as _share %}<!doctype html>
+{% macro ico(n, z=18) -%}
+{%- if n == 'instagram' -%}<svg viewBox="0 0 24 24" width="{{ z }}" height="{{ z }}" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg>
+{%- elif n == 'youtube' -%}<svg viewBox="0 0 24 24" width="{{ z }}" height="{{ z }}" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.9 3.1-5.9 3.1z"/></svg>
+{%- elif n == 'x' -%}<svg viewBox="0 0 24 24" width="{{ z - 2 }}" height="{{ z - 2 }}" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.32l4.37 5.78L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg>
+{%- elif n == 'tiktok' -%}<svg viewBox="0 0 24 24" width="{{ z - 1 }}" height="{{ z - 1 }}" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.6 1.5V6.7a4.6 4.6 0 0 1-4.6-4.7z"/></svg>
+{%- elif n == 'linkedin' -%}<svg viewBox="0 0 24 24" width="{{ z - 1 }}" height="{{ z - 1 }}" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+{%- elif n == 'whatsapp' -%}<svg viewBox="0 0 24 24" width="{{ z }}" height="{{ z }}" aria-hidden="true"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path fill="currentColor" d="M16.6 14.1c-.25-.13-1.48-.73-1.7-.81-.23-.09-.4-.13-.56.12-.17.25-.65.81-.79.98-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.38-.44.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.24 3.75.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+{%- elif n == 'mejl' -%}<svg viewBox="0 0 24 24" width="{{ z }}" height="{{ z }}" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+{%- elif n == 'pin' -%}<svg viewBox="0 0 24 24" width="{{ z }}" height="{{ z }}" aria-hidden="true"><path d="M12 21.5s-6.8-6.1-6.8-11.3a6.8 6.8 0 0 1 13.6 0c0 5.2-6.8 11.3-6.8 11.3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10.2" r="2.5" fill="currentColor"/></svg>
+{%- elif n == 'rss' -%}<svg viewBox="0 0 24 24" width="{{ z }}" height="{{ z }}" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="18" r="1.8" fill="currentColor"/></svg>
+{%- endif -%}
+{%- endmacro %}
 <html lang="sr-Latn" data-root="{{ root }}">
 <head>
 <meta charset="utf-8">
@@ -34,12 +46,11 @@
       {% if w.vreme %}<span class="tb-sep"></span><span class="tb-wx" title="{{ w.vreme.opis }}"><i class="dot-sun" aria-hidden="true"></i>Beograd {{ w.vreme.temp }}°C</span>{% endif %}
       {% for k in w.kurs %}<span class="tb-sep"></span><span class="tb-fx">{{ k.code }} <b>{{ ('%.2f'|format(k.rate)).replace('.', ',') }}</b> din</span>{% endfor %}
     </div>
-    {% set sl = portal.slogan.split('. ', 1) %}<p class="tb-slogan">{{ sl[0] }}{% if sl|length > 1 %}.<b>{{ sl[1] }}</b>{% endif %}</p>
     <div class="tb-right">
       <span class="tb-upd"><i class="pulse" aria-hidden="true"></i>Ažurirano u {{ updated }}</span>
       {% if anketa %}<a class="tb-poll" href="{{ root }}ankete.html">Pitanje dana</a>{% endif %}
       <a href="{{ root }}o-nama.html">O nama</a>
-      <a href="{{ root }}feed.xml">RSS</a>
+      {% set mr0 = portal.mreze or {} %}<span class="tb-soc" aria-label="Prestonica na mrežama">{% for k, naziv in [('instagram','Instagram'),('youtube','YouTube'),('x','X'),('tiktok','TikTok'),('linkedin','LinkedIn')] %}{% if mr0[k] %}<a href="{{ mr0[k] }}" target="_blank" rel="noopener me" aria-label="{{ naziv }}" title="{{ naziv }}">{{ ico(k, 14) }}</a>{% endif %}{% endfor %}{% if mr0.whatsapp %}<a href="https://wa.me/{{ mr0.whatsapp }}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">{{ ico('whatsapp', 14) }}</a>{% endif %}</span>
     </div>
   </div>
 </div>
@@ -55,23 +66,28 @@
 
 <header class="mast" id="mast">
 {% set dp = today.rstrip('.').replace(',', '').split(' ') %}<div class="m-ear m-ear-l" aria-hidden="true"><b>{{ dp[1].rstrip('.') }}</b><span><em>{{ dp[0]|lower }}</em>{{ dp[2] }} {{ dp[3] }}</span></div><div class="m-ear m-ear-r" aria-hidden="true"><span><em><i></i>ažurirano</em>na svakih 15 minuta</span><b>{{ updated }}</b></div>
-  <div class="wrap mast-in">
+  {% set mr = portal.mreze or {} %}
+  <div class="wrap mast-in m5">
+    <div class="m5-wing m5-l">
+      <form class="msearch" action="{{ root }}pretraga.html" role="search" data-live-search>
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="ms-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Pretraži Prestonicu" aria-label="Pretraga">
+        <div class="ls-drop" hidden></div>
+      </form>
+      <span class="m5-rule" aria-hidden="true"></span>
+      <span class="m5-motto m5-motto-l"><small>Najvažnije vesti iz Srbije</small><em>Bez buke.</em></span>
+    </div>
     <a class="logo" href="{{ root }}index.html" aria-label="{{ portal.ime }}, naslovna">{{ portal.ime|upper }}<i>.</i></a>
-    {% set mr = portal.mreze or {} %}
-    <ul class="msoc" aria-label="Prestonica na mrežama">
-      {% if mr.instagram %}<li><a href="{{ mr.instagram }}" target="_blank" rel="noopener me" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg></a></li>{% endif %}
-      {% if mr.youtube %}<li><a href="{{ mr.youtube }}" target="_blank" rel="noopener me" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.9 3.1-5.9 3.1z"/></svg></a></li>{% endif %}
-      {% if mr.x %}<li><a href="{{ mr.x }}" target="_blank" rel="noopener me" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.32l4.37 5.78L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg></a></li>{% endif %}
-      {% if mr.tiktok %}<li><a href="{{ mr.tiktok }}" target="_blank" rel="noopener me" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.6 1.5V6.7a4.6 4.6 0 0 1-4.6-4.7z"/></svg></a></li>{% endif %}
-      {% if mr.mejl %}<li><a href="mailto:{{ mr.mejl }}" aria-label="Pišite redakciji: {{ mr.mejl }}" title="{{ mr.mejl }}"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></a></li>{% endif %}
-    </ul>
-    <form class="msearch" action="{{ root }}pretraga.html" role="search" data-live-search>
-      <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      <input id="ms-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Pretraži vesti, ličnosti, teme i video..." aria-label="Pretraga">
-      <div class="ls-drop" hidden></div>
-    </form>
-    <div class="mast-actions">
-      <button class="btn btn-primary nl-btn" type="button" data-open-news><svg class="nl-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Newsletter</span><span class="nl-more">najvažnije vesti svakog jutra na mejl</span></button>
+    <div class="m5-wing m5-r">
+      <span class="m5-motto m5-motto-r"><small>Nezavisno · Beograd · 24/7</small><em>Bez kompromisa.</em></span>
+      <span class="m5-rule" aria-hidden="true"></span>
+      <ul class="msoc" aria-label="Prestonica na mrežama">
+        {% for k, naziv in [('instagram','Instagram'),('youtube','YouTube'),('x','X (Twitter)'),('tiktok','TikTok'),('linkedin','LinkedIn')] %}{% if mr[k] %}<li><a href="{{ mr[k] }}" target="_blank" rel="noopener me" aria-label="{{ naziv }}" title="{{ naziv }}">{{ ico(k, 17) }}</a></li>{% endif %}{% endfor %}
+        {% if mr.whatsapp %}<li><a href="https://wa.me/{{ mr.whatsapp }}" target="_blank" rel="noopener" aria-label="WhatsApp redakciji" title="WhatsApp redakciji">{{ ico('whatsapp', 17) }}</a></li>{% endif %}
+      </ul>
+      <div class="mast-actions">
+        <button class="btn btn-primary nl-btn" type="button" data-open-news><span class="nl-ico" aria-hidden="true">{{ ico('mejl', 16) }}</span><span>Newsletter</span><span class="nl-more">najvažnije vesti svakog jutra na mejl</span></button>
+      </div>
     </div>
   </div>
   <nav class="nav" aria-label="Rubrike">
@@ -119,38 +135,73 @@
 {% block main %}{% endblock %}
 </main>
 
-<footer class="foot">
-  <div class="wrap foot-in">
-    <div class="foot-brand">
-      <a class="logo logo-sm" href="{{ root }}index.html">{{ portal.ime|upper }}<i>.</i></a>
-      <p class="foot-slogan">{{ portal.slogan }}</p>
-      <p>{{ portal.opis }} Vesti se osvežavaju na svakih {{ portal.osvezavanje_minuta }} minuta, uz navođenje svih izvora.</p>
-      <a class="foot-x" href="https://x.com/intent/follow?screen_name=Prestonicars" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.32l4.37 5.78L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg><span>@Prestonicars</span></a>
+<footer class="foot f5">
+  {% set mr = portal.mreze or {} %}{% set kt = portal.kontakt or {} %}
+  <section class="wrap f5-nl" aria-labelledby="f5-nl-h">
+    <div class="f5-nl-card">
+      <div class="f5-nl-time" aria-hidden="true"><b>07</b><i>:</i><b>00</b><span>svakog jutra</span></div>
+      <div class="f5-nl-copy">
+        <p class="f5-kick"><i></i>Jutarnji pregled</p>
+        <h2 id="f5-nl-h">Dan počinje ovde.</h2>
+        <ul class="f5-nl-pts"><li>Pet vesti koje treba da znate</li><li>Kurs, gorivo i vreme</li><li>Bez reklama, odjava jednim klikom</li></ul>
+      </div>
+      <form class="f5-nl-form nl-inline" data-action="{{ newsletter }}" novalidate>
+        <label class="sr" for="f5-nl-email">E-adresa</label>
+        <div class="f5-nl-field">{{ ico('mejl', 18) }}<input id="f5-nl-email" name="email" type="email" placeholder="vasa@adresa.rs" autocomplete="email" required><button type="submit">Prijavi me <span aria-hidden="true">→</span></button></div>
+        <p class="f5-nl-msg" role="status">Besplatno. Vaša adresa ostaje samo kod nas.</p>
+      </form>
     </div>
-    <div>
+  </section>
+
+  <div class="wrap f5-grid">
+    <div class="f5-brand">
+      <a class="logo logo-sm" href="{{ root }}index.html">{{ portal.ime|upper }}<i>.</i></a>
+      <p class="f5-motto"><span>Bez buke.</span><span>Bez kompromisa.</span></p>
+      <p class="f5-desc">{{ portal.opis }} Vesti se osvežavaju na svakih {{ portal.osvezavanje_minuta }} minuta, uz navođenje svih izvora.</p>
+      <p class="f5-live"><i></i>Ažurirano u {{ updated }}</p>
+    </div>
+    <nav class="f5-col" aria-label="Rubrike">
       <h5>Rubrike</h5>
       <ul>{% for k, r in rubrike.items() %}<li><a href="{{ root }}{{ k }}.html">{{ r.naziv }}</a></li>{% endfor %}</ul>
-    </div>
-    <div>
+    </nav>
+    <nav class="f5-col" aria-label="Portal">
       <h5>Portal</h5>
       <ul>
         <li><a href="{{ root }}najnovije.html">Najnovije</a></li>
         <li><a href="{{ root }}analize.html">Analize</a></li>
+        <li><a href="{{ root }}skupstina.html">Skupština</a></li>
         <li><a href="{{ root }}licnosti.html">Ličnosti</a></li>
         <li><a href="{{ root }}pretraga.html">Pretraga</a></li>
         {% if has_polls %}<li><a href="{{ root }}ankete.html">Ankete čitalaca</a></li>{% endif %}
         <li><a href="{{ root }}o-nama.html">O nama i uređivačka politika</a></li>
         <li><a href="{{ root }}impresum.html">Impresum</a></li>
-        <li><a href="{{ root }}feed.xml">RSS</a></li>
+      </ul>
+    </nav>
+    <div class="f5-col f5-kontakt">
+      <h5>Kontakt</h5>
+      <ul class="f5-cards">
+        {% if mr.mejl %}<li><a class="f5-c" href="mailto:{{ mr.mejl }}"><span class="f5-ci">{{ ico('mejl', 17) }}</span><span><small>Redakcija</small><b>{{ mr.mejl }}</b></span></a></li>{% endif %}
+        <li>{% if mr.whatsapp %}<a class="f5-c f5-wa" href="https://wa.me/{{ mr.whatsapp }}" target="_blank" rel="noopener">{% else %}<span class="f5-c f5-wa f5-soon">{% endif %}<span class="f5-ci">{{ ico('whatsapp', 17) }}</span><span><small>WhatsApp</small><b>Pišite nam</b></span>{% if mr.whatsapp %}<span class="f5-go" aria-hidden="true">→</span></a>{% else %}<em>uskoro</em></span>{% endif %}</li>
+        <li>{% if kt.mapa %}<a class="f5-c" href="{{ kt.mapa }}" target="_blank" rel="noopener">{% else %}<span class="f5-c">{% endif %}<span class="f5-ci">{{ ico('pin', 17) }}</span><span><small>Predstavništvo</small><b>{{ kt.predstavnistvo or 'Beograd, Srbija' }}</b></span>{% if kt.mapa %}</a>{% else %}</span>{% endif %}</li>
+      </ul>
+    </div>
+    <div class="f5-col f5-soc">
+      <h5>Pratite nas</h5>
+      <ul class="f5-sgrid">
+        {% for k, naziv, nalog in [('instagram','Instagram','@prestonica.rs'),('youtube','YouTube','@prestonica'),('x','X','@Prestonicars'),('tiktok','TikTok','@prestonica.rs'),('linkedin','LinkedIn','Prestonica')] %}
+        <li>{% if mr[k] %}<a class="f5-s f5-s-{{ k }}" href="{{ mr[k] }}" target="_blank" rel="noopener me" aria-label="{{ naziv }} {{ nalog }}">{% else %}<span class="f5-s f5-s-{{ k }} f5-soon" aria-label="{{ naziv }}, uskoro">{% endif %}{{ ico(k, 18) }}<span><b>{{ naziv }}</b><small>{% if mr[k] %}{{ nalog }}{% else %}uskoro{% endif %}</small></span>{% if mr[k] %}</a>{% else %}</span>{% endif %}</li>
+        {% endfor %}
+        <li><a class="f5-s f5-s-rss" href="{{ root }}feed.xml" aria-label="RSS">{{ ico('rss', 18) }}<span><b>RSS</b><small>sve vesti</small></span></a></li>
       </ul>
     </div>
   </div>
-  <div class="wrap foot-legal">
+  <div class="wrap foot-legal f5-legal">
     <span>© {{ now.year }} {{ portal.ime }}. Sva prava zadržana.</span>
     <span>Tekstove priprema automatizovani urednički sistem uz navođenje izvora. <a href="{{ root }}o-nama.html">Kako radimo</a></span>
     <span><a href="#" data-kolacici>Podešavanja kolačića</a></span>
   </div>
 </footer>
+<script>(function(){document.querySelectorAll("form.nl-inline").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var i=f.querySelector("input[type=email]"),m=f.querySelector("[role=status]"),v=(i.value||"").trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){m.textContent="Upišite ispravnu e-adresu, npr. ime@domen.rs";m.className="f5-nl-msg err";i.focus();return}var a=f.getAttribute("data-action");if(!a){m.textContent="Hvala! Javljamo vam se sa prvim izdanjem.";m.className="f5-nl-msg ok";f.classList.add("done");return}var d=new FormData();d.append("email",v);fetch(a,{method:"POST",body:d,mode:"no-cors"}).then(function(){m.textContent="Hvala! Proverite sanduče i potvrdite prijavu.";m.className="f5-nl-msg ok";f.classList.add("done")},function(){m.textContent="Prijava trenutno ne prolazi. Pokušajte ponovo.";m.className="f5-nl-msg err"})})})})();</script>
 
 <div class="overlay" id="search-overlay" hidden>
   <div class="ov-panel" role="dialog" aria-modal="true" aria-label="Pretraga">
@@ -165,17 +216,25 @@
 </div>
 
 <div class="overlay" id="news-overlay" hidden>
-  <div class="ov-panel ov-small" role="dialog" aria-modal="true" aria-labelledby="nl-h">
+  <div class="ov-panel ov-small nl5" role="dialog" aria-modal="true" aria-labelledby="nl-h">
     <button class="btn btn-icon ov-x" type="button" data-close aria-label="Zatvori">×</button>
-    <span class="ring" aria-hidden="true"><i></i></span>
-    <h3 id="nl-h">Jutarnji pregled u 7:00</h3>
-    <p>Pet najvažnijih vesti iz politike i ekonomije, svakog radnog dana. Bez buke, bez reklama.</p>
-    <form id="nl-form" data-action="{{ newsletter }}" novalidate>
-      <label class="sr" for="nl-email">E-adresa</label>
-      <input id="nl-email" name="email" type="email" placeholder="vasa@adresa.rs" required>
-      <button class="btn btn-primary" type="submit">Prijavi me</button>
-    </form>
-    <p class="nl-msg" id="nl-msg" role="status"></p>
+    <div class="nl5-side" aria-hidden="true">
+      <span class="nl5-mark">P<i>.</i></span>
+      <span class="nl5-time"><b>07:00</b><small>radnim danima</small></span>
+      <ol class="nl5-prev"><li><i>01</i>Politika</li><li><i>02</i>Ekonomija</li><li><i>03</i>Beograd</li><li><i>04</i>Svet</li><li><i>05</i>Kurs i vreme</li></ol>
+    </div>
+    <div class="nl5-main">
+      <p class="f5-kick"><i></i>Newsletter</p>
+      <h3 id="nl-h">Jutarnji pregled u 7:00</h3>
+      <p>Pet najvažnijih vesti iz politike i ekonomije, svakog radnog dana. Bez buke, bez reklama.</p>
+      <form id="nl-form" data-action="{{ newsletter }}" novalidate>
+        <label class="sr" for="nl-email">E-adresa</label>
+        <input id="nl-email" name="email" type="email" placeholder="vasa@adresa.rs" autocomplete="email" required>
+        <button class="btn btn-primary" type="submit">Prijavi me</button>
+      </form>
+      <p class="nl-msg" id="nl-msg" role="status"></p>
+      <p class="nl5-fine">Besplatno · odjava jednim klikom · adresa ostaje samo kod nas</p>
+    </div>
   </div>
 </div>
 

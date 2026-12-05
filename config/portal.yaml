@@ -20,7 +20,13 @@ mreze:
   youtube: https://www.youtube.com/@prestonica
   x: https://x.com/Prestonicars
   tiktok: https://www.tiktok.com/@prestonica.rs
+  linkedin: ""        # link stranice kompanije na LinkedInu; prazno = "uskoro"
+  whatsapp: ""        # broj za WhatsApp u međunarodnom obliku, samo cifre (npr. 381601234567); broj se NE ispisuje na sajtu, samo dugme
   mejl: redakcija@prestonica.rs
+# kontakt i predstavništvo (podnožje sajta)
+kontakt:
+  predstavnistvo: "Beograd, Srbija"   # adresa predstavništva; kad je ulica poznata, upiši je ovde (npr. "Knez Mihailova 1, 11000 Beograd")
+  mapa: ""                            # link na mapu predstavništva (Google/Apple Maps); prazno = bez linka
 opis: "Prestonica: najnovije vesti iz Beograda i Srbije danas. Politika, ekonomija, društvo, sport i svet, 24 sata dnevno."
 # <title> naslovne strane (Google ga prikazuje kao naslov sajta u pretrazi)
 naslov_naslovne: "Prestonica | Vesti Beograd i Srbija danas, najnovije vesti"
