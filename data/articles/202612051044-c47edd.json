@@ -46,7 +46,7 @@
   "čkaljini dani toma trifunović"
  ],
  "published": "2026-12-05T09:44:31.832468+00:00",
- "updated": "2026-12-05T09:44:31.832468+00:00",
+ "updated": "2026-12-05T09:59:32.569261+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -59,11 +59,32 @@
    "url": "https://www.telegraf.rs/jetset/vesti-jetset/4445857-oglasio-se-sergej-trifunovic-nakon-smrti-oca-emotivnim-snimkom-se-oprostio-od-tome",
    "title": "Oglasio se Sergej Trifunović nakon smrti oca: Emotivnim snimkom se oprostio od Tome",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/showbiz/zvezde/1633436/umro-glumac-toma-trifunovic",
+   "title": "Umro glumac Toma Trifunović: Otac Sergeja i Branislava Trifunovića preminuo u 80. godini",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/kultura/preminuo-toma-trifunovic/",
+   "title": "Preminuo glumac Toma Trifunović, otac Sergeja i Branislava Trifunovića",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/preminuo-glumac-toma-trifunovic/",
+   "title": "Preminuo glumac Toma Trifunović",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Oglasio se Sergej Trifunović nakon smrti oca Tome: Objavio snimak iz porodičnog doma (VIDEO)",
-  "Oglasio se Sergej Trifunović nakon smrti oca: Emotivnim snimkom se oprostio od Tome"
+  "Oglasio se Sergej Trifunović nakon smrti oca: Emotivnim snimkom se oprostio od Tome",
+  "Umro glumac Toma Trifunović: Otac Sergeja i Branislava Trifunovića preminuo u 80. godini",
+  "Preminuo glumac Toma Trifunović, otac Sergeja i Branislava Trifunovića",
+  "Preminuo glumac Toma Trifunović"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,5 +96,7 @@
   "local": false,
   "alt": "red theater curtain",
   "link": "https://unsplash.com/@roblaughter"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
