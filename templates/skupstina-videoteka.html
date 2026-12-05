@@ -1,0 +1,218 @@
+{% extends "base.html" %}
+{% block desc %}Videoteka Skupštine Srbije: {{ vt.ukupno }} snimaka sednica, izjava poslanika i priloga medija {{ vt.raspon }} Trajan zapis rada Narodne skupštine, sa izvornih YouTube kanala.{% endblock %}
+{% macro vtcard(v, root) -%}
+<article class="vt-card vt-{{ v.vrsta }}" data-id="{{ v.id }}" data-v="{{ v.vrsta }}" data-k="{{ v.kanal }}" data-n="{{ v.naslov }}" data-dn="{{ v._dan_n }}" data-h="{{ v._sat }}"{% if v.slug %} data-u="{{ root }}video/{{ v.slug }}.html"{% endif %}>
+  <a class="vt-th" href="#v={{ v.id }}" aria-label="Pusti snimak: {{ v.naslov }}">
+    <img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+    <span class="vt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></span>
+    <span class="vt-badge">{{ v._vrsta_n }}</span>
+    {% if v._traj %}<span class="vt-dur">{{ v._traj }}</span>{% endif %}
+  </a>
+  <div class="vt-bd">
+    <h3 class="vt-h"><a href="#v={{ v.id }}">{{ v.naslov }}</a></h3>
+    <p class="vt-meta"><span class="vt-ch">{{ v.kanal }}</span>{% if v._sat %}<span class="vt-dot" aria-hidden="true"></span><time datetime="{{ v.published }}">{{ v._sat }}</time>{% endif %}</p>
+  </div>
+</article>
+{%- endmacro %}
+{% block main %}
+{% set prvi = vt.dani[0]['items'][0] %}
+<section class="vt-hero">
+  <div class="vt-hero-tx">
+    <a class="vt-back" href="{{ root }}skupstina.html"><span aria-hidden="true">←</span> Skupština uživo</a>
+    <span class="vt-eyebrow">Videoteka · Narodna skupština Srbije</span>
+    <h1>Skupština na snimku</h1>
+    <p class="vt-lead">Sednice, izjave poslanika i prilozi medija {{ vt.raspon }} Skupština briše prenose sa svog kanala posle sednice, a ovde ostaju sačuvani, sa izvornih kanala i sa imenom izvora uz svaki snimak.</p>
+    <dl class="vt-stats">
+      <div><dt>snimaka</dt><dd>{{ vt.ukupno }}</dd></div>
+      <div><dt>dana</dt><dd>{{ vt.dani|length }}</dd></div>
+      <div><dt>kanala</dt><dd>{{ vt.kanali|length }}</dd></div>
+      {% for k, n, c in vt.vrste if k == 'sednica' %}<div><dt>{{ n|lower }}</dt><dd>{{ c }}</dd></div>{% endfor %}
+    </dl>
+  </div>
+  <a class="vt-feat" href="#v={{ prvi.id }}" data-open="{{ prvi.id }}" aria-label="Pusti najnoviji snimak: {{ prvi.naslov }}">
+    <span class="vt-feat-ph">
+      <img src="https://i.ytimg.com/vi/{{ prvi.id }}/hqdefault.jpg" alt="" decoding="async" width="480" height="360">
+      <span class="vt-play vt-play-lg" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></span>
+      {% if prvi._traj %}<span class="vt-dur">{{ prvi._traj }}</span>{% endif %}
+    </span>
+    <span class="vt-feat-bd">
+      <span class="vt-feat-k">Najnovije · {{ prvi._vrsta_n }}</span>
+      <b>{{ prvi.naslov }}</b>
+      <small>{{ prvi.kanal }} · {{ prvi._dan_n }}{% if prvi._sat %} u {{ prvi._sat }}{% endif %}</small>
+    </span>
+  </a>
+</section>
+
+<div class="vt-bar" id="vt-bar">
+  <div class="vt-bar-in">
+    <div class="vt-chips" role="radiogroup" aria-label="Vrsta snimka">
+      <button type="button" class="vt-chip on" role="radio" aria-checked="true" data-f="">Sve <i>{{ vt.ukupno }}</i></button>
+      {% for k, n, c in vt.vrste if c %}<button type="button" class="vt-chip vt-c-{{ k }}" role="radio" aria-checked="false" data-f="{{ k }}">{{ n }} <i>{{ c }}</i></button>{% endfor %}
+    </div>
+    <div class="vt-tools">
+      <label class="vt-sel"><span class="sr">Kanal</span>
+        <select id="vt-kanal">
+          <option value="">Svi kanali</option>
+          {% for k in vt.kanali %}<option value="{{ k }}">{{ k }} ({{ vt.kanali_n[k] }})</option>{% endfor %}
+        </select>
+      </label>
+      <label class="vt-q"><span class="sr">Pretraga snimaka</span>
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="vt-q" type="search" placeholder="Pretraži snimke" autocomplete="off" enterkeyhint="search">
+      </label>
+    </div>
+  </div>
+</div>
+<p class="vt-count" id="vt-count" aria-live="polite">{{ vt.ukupno }} snimaka</p>
+
+<div class="vt-list" id="vt-list">
+  {% for d in vt.dani %}
+  <section class="vt-day" data-d="{{ d.d }}">
+    <header class="vt-dh"><h2>{{ d.n }}</h2><span class="vt-dh-line" aria-hidden="true"></span><span class="vt-dh-n">{{ d['items']|length }} {{ 'snimak' if d['items']|length % 10 == 1 and d['items']|length % 100 != 11 else ('snimka' if d['items']|length % 10 in (2, 3, 4) and d['items']|length % 100 not in (12, 13, 14) else 'snimaka') }}</span></header>
+    <div class="vt-grid">{% for v in d['items'] %}{{ vtcard(v, root) }}{% endfor %}</div>
+  </section>
+  {% endfor %}
+</div>
+<div class="vt-empty" id="vt-empty" hidden>
+  <p>Nema snimaka za izabrane filtere.</p>
+  <button type="button" class="btn" id="vt-reset">Prikaži sve snimke</button>
+</div>
+<div class="vt-more"><button type="button" class="btn btn-primary" id="vt-more" hidden>Učitaj još</button></div>
+<p class="vt-note">Snimci se prikazuju sa izvornih YouTube kanala, uz ime kanala. Prestonica ih ne preuzima i ne postavlja ponovo. Ako kanal ukloni snimak, on prestaje da se prikazuje i ovde.</p>
+
+<div class="vt-lb" id="vt-lb" role="dialog" aria-modal="true" aria-labelledby="vt-lb-h" hidden>
+  <div class="vt-lb-bg" data-close></div>
+  <div class="vt-lb-panel">
+    <button type="button" class="vt-lb-x" data-close aria-label="Zatvori"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    <div class="vt-lb-frame" id="vt-lb-frame"></div>
+    <div class="vt-lb-info">
+      <div class="vt-lb-tx">
+        <span class="vt-lb-k" id="vt-lb-k"></span>
+        <h2 id="vt-lb-h"></h2>
+        <p id="vt-lb-m"></p>
+      </div>
+      <div class="vt-lb-act">
+        <a class="vt-lb-a" id="vt-lb-u" href="#" hidden>Tekst uz snimak <span aria-hidden="true">→</span></a>
+        <a class="vt-lb-a" id="vt-lb-yt" href="#" target="_blank" rel="noopener">Na YouTube-u <span aria-hidden="true">↗</span></a>
+        <button type="button" class="vt-lb-a" id="vt-lb-cp">Kopiraj link</button>
+      </div>
+    </div>
+    <div class="vt-lb-nav">
+      <button type="button" class="vt-lb-n" id="vt-prev" aria-label="Prethodni snimak"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <span class="vt-lb-pos" id="vt-lb-pos"></span>
+      <button type="button" class="vt-lb-n" id="vt-next" aria-label="Sledeći snimak"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var PAGE=24, limit=PAGE, f="", kanal="", q="";
+var list=document.getElementById("vt-list"), cards=[].slice.call(list.querySelectorAll(".vt-card")), days=[].slice.call(list.querySelectorAll(".vt-day"));
+var more=document.getElementById("vt-more"), cnt=document.getElementById("vt-count"), empty=document.getElementById("vt-empty");
+var chips=[].slice.call(document.querySelectorAll(".vt-chip")), sel=document.getElementById("vt-kanal"), inp=document.getElementById("vt-q");
+function fold(s){return(s||"").toLowerCase().replace(/đ/g,"dj").normalize("NFD").replace(/[̀-ͯ]/g,"")}
+cards.forEach(function(c){c._q=fold(c.getAttribute("data-n")+" "+c.getAttribute("data-k"))});
+var match=cards;
+function oblik(n){var a=n%10,b=n%100;return a===1&&b!==11?"snimak":(a>=2&&a<=4&&(b<12||b>14))?"snimka":"snimaka"}
+function primeni(){
+  var reci=fold(q).split(/\s+/).filter(Boolean);
+  match=cards.filter(function(c){
+    if(f&&c.getAttribute("data-v")!==f)return false;
+    if(kanal&&c.getAttribute("data-k")!==kanal)return false;
+    for(var i=0;i<reci.length;i++)if(c._q.indexOf(reci[i])<0)return false;
+    return true;
+  });
+  var vid={};match.forEach(function(c,i){if(i<limit)vid[c.getAttribute("data-id")]=1});
+  cards.forEach(function(c){c.hidden=!vid[c.getAttribute("data-id")]});
+  days.forEach(function(d){d.hidden=!d.querySelector(".vt-card:not([hidden])")});
+  var pok=Math.min(limit,match.length);
+  var fil=match.length!==cards.length;
+  cnt.textContent=!match.length?"":(pok<match.length?"Prikazano "+pok+" od "+match.length+" "+oblik(match.length):match.length+" "+oblik(match.length))+(fil?" · u videoteci "+cards.length:"");
+  empty.hidden=match.length>0;
+  more.hidden=match.length<=limit;
+  more.textContent="Učitaj još ("+(match.length-limit)+")";
+}
+function reset(){limit=PAGE;primeni()}
+chips.forEach(function(b){b.addEventListener("click",function(){
+  f=b.getAttribute("data-f");chips.forEach(function(x){var on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-checked",on?"true":"false")});reset();
+})});
+sel.addEventListener("change",function(){kanal=sel.value;reset()});
+var tq;inp.addEventListener("input",function(){clearTimeout(tq);tq=setTimeout(function(){q=inp.value;reset()},60)});
+more.addEventListener("click",function(){limit+=PAGE;primeni()});
+document.getElementById("vt-reset").addEventListener("click",function(){f="";kanal="";q="";inp.value="";sel.value="";chips.forEach(function(x,i){x.classList.toggle("on",!i);x.setAttribute("aria-checked",!i?"true":"false")});reset()});
+
+// lepljiva traka ispod zaglavlja: visina zaglavlja se meri (na telefonu traka sa rubrikama)
+var bar=document.getElementById("vt-bar"), mast=document.querySelector(".mast"), nav=document.querySelector(".mast .nav");
+function vrh(){var t=0;
+  if(matchMedia("(max-width:620px)").matches){if(nav)t=parseFloat(getComputedStyle(nav).top)+nav.offsetHeight}
+  else if(mast)t=mast.offsetHeight;
+  bar.style.setProperty("--vt-top",Math.round(t||0)+"px");
+  bar.classList.toggle("stuck",bar.getBoundingClientRect().top<=(t||0)+1&&scrollY>0);
+}
+addEventListener("resize",vrh);addEventListener("scroll",vrh,{passive:true});
+if(window.ResizeObserver&&mast)new ResizeObserver(vrh).observe(mast);
+vrh();
+
+// plejer (liquid glass), prethodni/sledeći, Esc, link #v=<id>
+var lb=document.getElementById("vt-lb"), fr=document.getElementById("vt-lb-frame"), cur=null, pre=null, scrollY0=0;
+var byId={};cards.forEach(function(c){byId[c.getAttribute("data-id")]=c});
+function lista(){return match.length&&cur&&match.indexOf(cur)>=0?match:cards}
+function otvori(id,push){
+  var c=byId[id];if(!c)return;
+  if(lb.hidden){pre=document.activeElement;scrollY0=scrollY;document.documentElement.classList.add("vt-lock")}
+  cur=c;var t=c.getAttribute("data-n");
+  var ifr=document.createElement("iframe");
+  ifr.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)+"?autoplay=1&rel=0&playsinline=1&modestbranding=1";
+  ifr.title=t;ifr.allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen";ifr.allowFullscreen=true;
+  ifr.referrerPolicy="strict-origin-when-cross-origin";fr.innerHTML="";fr.appendChild(ifr);
+  document.getElementById("vt-lb-k").textContent=c.querySelector(".vt-badge").textContent;
+  document.getElementById("vt-lb-k").className="vt-lb-k vt-"+c.getAttribute("data-v");
+  document.getElementById("vt-lb-h").textContent=t;
+  var h=c.getAttribute("data-h");
+  document.getElementById("vt-lb-m").textContent="Izvor: "+c.getAttribute("data-k")+" · "+c.getAttribute("data-dn")+(h?" u "+h:"");
+  var u=c.getAttribute("data-u"), ua=document.getElementById("vt-lb-u");ua.hidden=!u;if(u)ua.href=u;
+  document.getElementById("vt-lb-yt").href="https://www.youtube.com/watch?v="+encodeURIComponent(id);
+  var L=lista(),i=L.indexOf(c);
+  document.getElementById("vt-prev").disabled=i<=0;document.getElementById("vt-next").disabled=i>=L.length-1;
+  document.getElementById("vt-lb-pos").textContent=(i+1)+" / "+L.length;
+  lb.hidden=false;
+  var url=location.pathname+location.search+"#v="+id;
+  try{push?history.pushState(null,"",url):history.replaceState(null,"",url)}catch(e){}
+  setTimeout(function(){lb.querySelector(".vt-lb-x").focus({preventScroll:true})},30);
+}
+function zatvori(){
+  if(lb.hidden)return;lb.hidden=true;fr.innerHTML="";document.documentElement.classList.remove("vt-lock");
+  try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}
+  if(cur){var k=cur.querySelector(".vt-th");if(cur.hidden){limit=Math.max(limit,match.indexOf(cur)+1);primeni()}k.focus({preventScroll:true});cur.scrollIntoView({block:"nearest"})}
+  else if(pre)pre.focus();
+}
+function korak(d){var L=lista(),i=L.indexOf(cur)+d;if(i>=0&&i<L.length)otvori(L[i].getAttribute("data-id"),false)}
+document.addEventListener("click",function(e){
+  var a=e.target.closest&&e.target.closest('a[href^="#v="]');
+  if(a){e.preventDefault();otvori(a.getAttribute("href").slice(3),false);return}
+  if(e.target.closest&&e.target.closest("[data-close]"))zatvori();
+});
+document.getElementById("vt-prev").addEventListener("click",function(){korak(-1)});
+document.getElementById("vt-next").addEventListener("click",function(){korak(1)});
+document.getElementById("vt-lb-cp").addEventListener("click",function(){
+  var b=this,u=location.href;function ok(){b.textContent="Link je kopiran";setTimeout(function(){b.textContent="Kopiraj link"},1800)}
+  if(navigator.clipboard)navigator.clipboard.writeText(u).then(ok,function(){});else{var t=document.createElement("textarea");t.value=u;document.body.appendChild(t);t.select();try{document.execCommand("copy");ok()}catch(e){}t.remove()}
+});
+document.addEventListener("keydown",function(e){
+  if(lb.hidden)return;
+  if(e.key==="Escape"){e.preventDefault();zatvori()}
+  else if(e.key==="ArrowLeft")korak(-1);
+  else if(e.key==="ArrowRight")korak(1);
+  else if(e.key==="Tab"){var f=[].slice.call(lb.querySelectorAll("button:not([disabled]),a[href]:not([hidden]),iframe")).filter(function(x){return x.offsetParent!==null});if(!f.length)return;var a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+// prevlačenje levo/desno na telefonu
+var sx=null;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>60&&!e.target.closest(".vt-lb-frame"))korak(dx<0?1:-1)},{passive:true});
+function izHasha(){var m=/^#v=([A-Za-z0-9_-]{11})$/.exec(location.hash);if(m&&byId[m[1]])otvori(m[1],false);else if(!m)zatvori()}
+addEventListener("hashchange",izHasha);addEventListener("popstate",izHasha);
+primeni();izHasha();
+})();
+</script>
+{% endblock %}
