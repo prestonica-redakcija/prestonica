@@ -37,7 +37,7 @@
   "padovi na ledu hitna pomoć"
  ],
  "published": "2026-12-05T07:45:41.395551+00:00",
- "updated": "2026-12-05T08:45:07.914509+00:00",
+ "updated": "2026-12-05T09:00:05.724068+00:00",
  "sources": [
   {
    "name": "N1",
@@ -62,13 +62,20 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4445838-poledica-pravi-probleme-u-beogradu-hitna-pomoc-od-jutros-primila-40-poziva-zbog-padova",
    "title": "Poledica pravi probleme u Beogradu: Hitna pomoć od jutros primila 40 poziva zbog padova",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/290833/hitna-pomoc-od-700-sati-40-poziva-uglavnom-zbog-padova-u-beogradu/vest",
+   "title": "Poledica paralisala Beograd: Hitna pomoć za tri sata primila 40 poziva zbog padova",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Hitna pomoć: Veliki broj povreda zbog poledice",
   "Veliki broj povreda zbog poledice tokom prethodne noći: Dva radnika Hitne pomoći zadobila prelome",
   "Hitna pomoć: Veliki broj povreda zbog poledice, tokom noći 160 intervencija",
-  "Poledica pravi probleme u Beogradu: Hitna pomoć od jutros primila 40 poziva zbog padova"
+  "Poledica pravi probleme u Beogradu: Hitna pomoć od jutros primila 40 poziva zbog padova",
+  "Poledica paralisala Beograd: Hitna pomoć za tri sata primila 40 poziva zbog padova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +88,6 @@
   "alt": "a couple of cars that are sitting in the snow",
   "link": "https://unsplash.com/@vzletkaguy"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
