@@ -1017,3 +1017,179 @@ mark{background:color-mix(in srgb,var(--gold) 30%,transparent);color:inherit;bor
 .art-body .art-foto{margin:1.8em 0}
 .art-body .art-foto img{width:100%;height:auto;display:block;border-radius:3px}
 .art-body .art-foto figcaption{font-size:.82em;line-height:1.45;color:var(--muted,#666);margin-top:.5em}
+
+/* ==========================================================================
+   PRESTIŽ v5 (5.12.2026): ozbiljan, institucionalni izgled lista od ugleda.
+   Papir i mastilo, tanke linije, četvrtasti uglovi, serif naslovi,
+   rubrike kao mala verzalna slova, bez senki i bez "aplikacijskih" pilula.
+   ========================================================================== */
+:root{
+  --bg:#fbfaf7; --surface:#fbfaf7; --surface-2:#f3f1ec; --ink:#121212; --ink-2:#38383a; --ink-3:#6c6a66;
+  --line:#d8d4cb; --line-2:#e7e3db; --navy:#0b1a33; --navy-2:#13254a; --navy-ink:#e9edf5;
+  --brand:#9b1c25; --gold:#8a6a1f; --rule:#121212;
+  --shadow:none; --shadow-up:none; --r-xl:2px; --r-lg:2px; --r:2px; --r-sm:2px;
+  --display:"Source Serif 4","Source Serif Pro",Georgia,"Times New Roman",serif;
+  --text:"Source Serif 4",Georgia,serif;
+  --sans:"Inter","Helvetica Neue",Arial,system-ui,sans-serif;
+  --mark:"Playfair Display",Georgia,serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#101112; --surface:#101112; --surface-2:#18191b; --ink:#ecebe7; --ink-2:#c4c2bc; --ink-3:#94918a;
+  --line:#2e2e30; --line-2:#232325; --brand:#e0535c; --gold:#d3ae5a; --rule:#ecebe7; --shadow:none; --shadow-up:none}}
+:root[data-theme="dark"]{
+  --bg:#101112; --surface:#101112; --surface-2:#18191b; --ink:#ecebe7; --ink-2:#c4c2bc; --ink-3:#94918a;
+  --line:#2e2e30; --line-2:#232325; --brand:#e0535c; --gold:#d3ae5a; --rule:#ecebe7; --shadow:none; --shadow-up:none}
+body{background:var(--bg);font-family:var(--sans);letter-spacing:0}
+.wrap{max-width:1280px}
+
+/* gornja traka: diskretna, kao zaglavlje novina */
+.topbar{background:var(--bg);color:var(--ink-3);border-bottom:1px solid var(--line-2);font-size:12px}
+.topbar a{color:var(--ink-2)}
+.dot-sun{display:none}
+.tb-sep{background:var(--line)!important}
+.pulse{background:var(--brand);animation:none;box-shadow:none;width:6px;height:6px}
+
+/* glava lista: centriran naziv, datum i linije */
+.mast{background:var(--bg);border-bottom:0}
+.mast.scrolled{box-shadow:0 1px 0 var(--line)}
+.mast-in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;padding-block:22px 14px}
+.mast-in .msearch{grid-column:1;grid-row:1;justify-self:start}
+.mast-in .logo{grid-column:2;grid-row:1;justify-self:center}
+.mast-in .mast-actions{grid-column:3;grid-row:1;justify-self:end}
+.mast-in .slogan{grid-column:1 / -1;grid-row:2;justify-self:center;text-align:center;border:0;padding:0;margin-top:-4px;font-family:var(--text);font-style:italic;font-size:14px;color:var(--ink-3)}
+.slogan b{font-style:normal;font-family:var(--sans);font-weight:600;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);margin-left:10px}
+.logo{font-family:var(--mark);font-weight:800;font-size:clamp(34px,5.2vw,62px);letter-spacing:.035em;color:var(--ink)}
+.logo i{color:var(--brand)}
+.logo:hover i{transform:none}
+.mast.scrolled .logo{font-size:34px}
+.mast.scrolled .slogan{display:none}
+.m-ear{display:none!important}
+.msearch{width:auto!important;max-width:260px;background:transparent!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;padding:6px 2px!important;box-shadow:none!important}
+.msearch-t{font-size:13px}
+.msearch kbd{display:none}
+.btn{border-radius:0;font-family:var(--sans);font-weight:600;letter-spacing:.02em;box-shadow:none!important;transform:none!important}
+.btn-primary{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn-primary:hover{background:var(--brand);border-color:var(--brand)}
+.nl-btn{padding:9px 16px;font-size:12.5px;text-transform:uppercase;letter-spacing:.1em}
+.nl-ico,.nl-more{display:none!important}
+
+/* navigacija: verzal, tanke dvostruke linije */
+.nav{border-top:1px solid var(--rule);border-bottom:1px solid var(--line);box-shadow:inset 0 3px 0 -2px var(--rule)}
+.nav-in{justify-content:center;gap:2px;padding-block:4px}
+.nav-a{border-radius:0;padding:10px 12px;font-size:12px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-2);background:none!important}
+.nav-a i{display:none}
+.nav-a:hover{color:var(--ink);box-shadow:inset 0 -2px 0 var(--ink)}
+.nav-a.on{background:none;color:var(--ink);box-shadow:inset 0 -2px 0 var(--brand)}
+.nav-live{border-radius:0}
+
+/* traka najnovijih */
+.ticker{border-radius:0;border:0;border-bottom:1px solid var(--line);background:none;padding:10px 0;margin-top:0}
+.ticker-tag{border-radius:0;background:none;color:var(--brand);padding:0 14px 0 0;border-right:1px solid var(--line);font-size:11px;letter-spacing:.14em}
+.ticker-tag .pulse{background:var(--brand)}
+.ticker-move a{font-family:var(--text);font-weight:400;font-size:14.5px;color:var(--ink-2)}
+.ticker-t{color:var(--ink-3);font-family:var(--sans);font-weight:600;font-size:12px}
+
+/* oznake rubrika: mala verzalna slova u boji lista, bez pilula */
+.chip,.chip-lg,.chip-sm{background:none!important;color:var(--brand)!important;border-radius:0;padding:0;box-shadow:none!important;font-family:var(--sans);font-weight:700;font-size:11px;letter-spacing:.14em}
+.src-pill,.src-pill-dark{background:none;border:0;padding:0;border-radius:0;color:var(--ink-3);font-weight:500;backdrop-filter:none}
+.upd-tag{color:var(--brand);letter-spacing:.12em}
+
+/* naslovi rubrika: linija preko, verzal */
+.shead{border-top:2px solid var(--rule);padding-top:10px;margin:48px 0 18px;gap:12px}
+.shead-dot,.shead-line{display:none}
+.shead h2,.panel-h h2{font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);flex:1}
+.more{border:0!important;border-radius:0!important;padding:0!important;font-family:var(--sans);font-size:12px!important;font-weight:600;letter-spacing:.06em;color:var(--ink-2);background:none!important}
+.more:hover{color:var(--brand)}
+
+/* paneli i kartice: bez kutija, samo linije */
+.panel{background:none;border:0;border-top:2px solid var(--rule);border-radius:0;padding:10px 0 0;box-shadow:none}
+.panel-h{border-bottom:1px solid var(--line);padding-bottom:10px}
+.panel-nl{background:var(--surface-2);color:var(--ink);border-top:2px solid var(--rule);padding:18px}
+.panel-nl h3{color:var(--ink);font-family:var(--display)}
+.card{background:none;border:0;border-radius:0;box-shadow:none!important;transform:none!important;border-top:1px solid var(--line);padding-top:12px}
+.card-ph{margin:0;border-radius:0;aspect-ratio:3/2}
+.card:hover .card-ph img,.hero:hover img{transform:none}
+.card-ph .chip{position:static}
+.card-bd{padding:12px 0 0;gap:6px}
+.card-h{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.22;letter-spacing:-.005em}
+.card:hover .card-h,.row a:hover .row-h,.vc-l:hover{color:var(--brand)}
+.card-p{font-family:var(--text);font-size:15px;line-height:1.5;color:var(--ink-2)}
+.card-meta{font-size:11.5px}
+.grid4{gap:28px}
+.grid4 .card + .card{position:relative}
+
+/* glavna vest: fotografija pa naslov ispod, kao na naslovnoj strani lista */
+.front{gap:36px;margin-top:22px;align-items:start}
+.hero{min-height:0;background:none;border-radius:0;box-shadow:none;overflow:visible}
+.hero::after{display:none}
+.hero-link{position:static}
+.hero img{position:static;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--surface-2)}
+.hero-cap{position:static;color:var(--ink);padding:16px 0 0;gap:10px}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,3.4vw,46px);line-height:1.08;letter-spacing:-.015em;max-width:26ch;color:var(--ink);background:none!important}
+.hero:hover h1{color:var(--brand)}
+.hero p{font-family:var(--text);font-size:18px;line-height:1.5;color:var(--ink-2);-webkit-line-clamp:3}
+.hero-meta{color:var(--ink-3);font-size:12.5px}
+.hero-n::before{background:var(--ink-3)}
+.credit{background:rgba(0,0,0,.5);border-radius:0;backdrop-filter:none;font-size:10px;letter-spacing:.02em;right:0;top:0;padding:3px 8px}
+.credit a{color:inherit}
+
+/* lista najnovijih: vreme levo, naslov serifom, bez okruglih sličica */
+.row a{grid-template-columns:72px minmax(0,1fr);border-radius:0;padding:12px 0;margin:0}
+.row + .row a{border-top:1px solid var(--line-2)}
+.row a:hover{background:none}
+.row-th{width:72px;height:48px;border-radius:0;box-shadow:none!important;transform:none!important}
+.row-meta b{color:var(--brand);letter-spacing:.12em}
+.row-h{font-family:var(--display);font-weight:600;font-size:16px;line-height:1.28}
+
+/* video blokovi */
+.vids-nas{background:none!important;border:0!important;border-radius:0!important;padding:0!important}
+.vc{border-radius:0;border:0;border-top:1px solid var(--line);background:none;transform:none!important;box-shadow:none!important}
+.vc-lg .vc-bd{padding:6px 0 0 28px}
+.vc h3{font-family:var(--display);font-weight:600}
+.vc-nas{color:var(--brand)}
+.yt{border-radius:0!important}
+.card-play{border-radius:0}
+
+/* članak: klasična tipografija za čitanje */
+.art-head{max-width:820px;margin-inline:auto;align-items:center;text-align:center}
+.art-head h1{font-family:var(--display);font-weight:700;font-size:clamp(32px,4.6vw,54px);line-height:1.08;letter-spacing:-.018em}
+.art-lead{font-family:var(--text);font-weight:400;font-size:clamp(19px,2vw,22px);color:var(--ink-2)}
+.art-meta{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:12px;text-align:left}
+.art-fig img{border-radius:0;box-shadow:none}
+.art-fig figcaption{font-family:var(--text);font-style:italic}
+.art-body{font-family:var(--text);font-size:19.5px;line-height:1.72;color:var(--ink)}
+.art-body p:first-child::first-letter{font-family:var(--display);font-weight:600;color:var(--ink);font-size:3.9em;padding:8px 10px 0 0}
+.art-body .art-h{font-family:var(--display);font-weight:700}
+.art-body a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brand);text-underline-offset:3px}
+.art-body blockquote{border-left:2px solid var(--brand);margin:1.6em 0;padding:.2em 0 .2em 1.1em;font-style:italic;color:var(--ink-2)}
+.art-body .art-foto img{border-radius:0}
+.doc{background:none;border:0;border-radius:0;box-shadow:none;border-top:2px solid var(--rule)}
+.doc h1,.doc h2{font-family:var(--display);font-weight:700}
+
+/* podnožje: tamno, mirno, tipografski */
+.foot{background:var(--navy);border-top:4px double var(--rule)}
+.foot .logo{font-family:var(--mark);font-size:34px}
+
+/* slika koja nije stigla: tipografska zamena umesto polomljene ikonice */
+.img-x{position:relative;background:var(--surface-2) repeating-linear-gradient(135deg,transparent 0 10px,color-mix(in srgb,var(--line) 55%,transparent) 10px 11px)}
+.img-x > img{opacity:0}
+.img-x::before{content:"P.";position:absolute;inset:0;display:grid;place-items:center;font-family:var(--mark);font-weight:800;font-size:clamp(22px,4vw,54px);color:color-mix(in srgb,var(--ink) 22%,transparent);pointer-events:none}
+img.img-bad{background:var(--surface-2) repeating-linear-gradient(135deg,transparent 0 10px,color-mix(in srgb,var(--line) 55%,transparent) 10px 11px);color:transparent}
+
+/* mobilni */
+@media (max-width:760px){
+  .mast-in{grid-template-columns:1fr;gap:10px;padding-block:16px 10px}
+  .mast-in .logo,.mast-in .slogan,.mast-in .msearch,.mast-in .mast-actions{grid-column:1;grid-row:auto;justify-self:center}
+  .mast-in .msearch{max-width:none;width:100%!important}
+  .nav-in{justify-content:flex-start}
+  .front{gap:22px}
+  .hero h1{font-size:29px}
+  .hero p{font-size:16.5px}
+  .art-head{text-align:left;align-items:flex-start}
+  .art-body{font-size:18.5px}
+  .mast-actions .nl-btn,.mast-actions .btn-primary{border-radius:0;background:var(--ink);border-color:var(--ink);color:var(--bg);justify-content:center}
+  .mast-actions .nl-btn span{color:var(--bg)}
+}
+
+.vc-nas,.sh-pop,.art-fig figcaption span,.f-chip,.tag{border-radius:0!important}
+img.img-bad{content:url("data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==")}

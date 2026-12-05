@@ -562,3 +562,9 @@
   if (window.ResizeObserver) new ResizeObserver(req).observe(R);
   place(); setTimeout(place, 700);
 })();
+
+/* Prestiž v5: slika koja ne stigne dobija tipografsku zamenu umesto polomljene ikonice */
+(function(){function x(i){if(i.closest(".hero")){i.classList.add("img-bad");i.removeAttribute("alt");return}var p=i.closest(".card-ph,.row-th,.hero-link,.art-fig,.vp-art-ph,.op-ph,.res-th,.sl-th,.tl-th")||i.parentNode;if(!p)return;if(i.closest(".hero"))i.style.aspectRatio="16/9";p.classList.add("img-x");i.removeAttribute("alt")}
+document.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="IMG")x(t)},true);
+function scan(){var a=document.images;for(var k=0;k<a.length;k++){var i=a[k];if(i.complete&&i.naturalWidth===0&&i.getAttribute("src"))x(i)}}
+if(document.readyState!=="loading")scan();else document.addEventListener("DOMContentLoaded",scan);addEventListener("load",scan)})();
