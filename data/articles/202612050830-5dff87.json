@@ -36,7 +36,7 @@
   "kanabis zdravlje posledice"
  ],
  "published": "2026-12-05T07:30:47.551251+00:00",
- "updated": "2026-12-05T07:30:47.551251+00:00",
+ "updated": "2026-12-05T16:11:32.068892+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -49,11 +49,18 @@
    "url": "https://nauka.telegraf.rs/medicina/4445799-pusenje-kanabisa-verovatno-izaziva-rak",
    "title": "Pušenje kanabisa verovatno izaziva rak!",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/magazin/zdravlje/agencija-szo-za-izucavanje-raka-pusenje-kanabisa-verovatno-kancerogeno-za-ljude/",
+   "title": "Agencija SZO za izučavanje raka: Pušenje kanabisa verovatno kancerogeno za ljude",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "SZO: Pušenje kanabisa verovatno izaziva rak",
-  "Pušenje kanabisa verovatno izaziva rak!"
+  "Pušenje kanabisa verovatno izaziva rak!",
+  "Agencija SZO za izučavanje raka: Pušenje kanabisa verovatno kancerogeno za ljude"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +72,7 @@
   "local": false,
   "alt": "A laboratory workbench with a microscope and analytical equipment in a bright room",
   "link": "https://unsplash.com/@trnavskauni"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
