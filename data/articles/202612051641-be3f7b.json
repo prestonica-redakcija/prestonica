@@ -38,7 +38,7 @@
   "vreme beograd led"
  ],
  "published": "2026-12-05T15:41:36.977949+00:00",
- "updated": "2026-12-05T16:11:32.068892+00:00",
+ "updated": "2026-12-05T16:26:22.774238+00:00",
  "sources": [
   {
    "name": "N1",
@@ -75,6 +75,18 @@
    "url": "https://beta.rs/content/257182-ministarstvo-o-poledici-od-ponoci-302-saobracajne-nesrece-35-povredenih-jedna-osoba-poginula",
    "title": "Ministarstvo o poledici: Od ponoći 302 saobraćajne nesreće, 35 povređenih, jedna osoba poginula",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303747/mup-poledica-i-sneg-otezavaju-saobracaj-302-nezgode-u-srbiji-jedna-osoba-poginula/vest",
+   "title": "MUP: Poledica i sneg otežavaju saobraćaj, 302 nezgode u Srbiji, jedna osoba poginula",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/mup-o-poledici-od-ponoci-302-saobracajne-nesrece-35-povredjenih-jedna-osoba-poginula/",
+   "title": "MUP o poledici: Od ponoći 302 saobraćajne nesreće, 35 povređenih, jedna osoba poginula",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -83,7 +95,9 @@
   "MUP hitno apeluje na građane, ne krećite na put ako ne morate! Od ponoći 302 nesreće, jedna osoba poginula",
   "MUP upozorava na opasnost od poledice: Od ponoći 302 nezgode na putevima Srbije, jedna osoba poginula",
   "ALARMANTNO STANJE U BEOGRADU I ŠIROM ZEMLJE! Od ponoći 302 saobraćajne nezgode, ima mrtvih i povređenih, hitno se oglasio MUP: \"Ne krećite na put!\"",
-  "Ministarstvo o poledici: Od ponoći 302 saobraćajne nesreće, 35 povređenih, jedna osoba poginula"
+  "Ministarstvo o poledici: Od ponoći 302 saobraćajne nesreće, 35 povređenih, jedna osoba poginula",
+  "MUP: Poledica i sneg otežavaju saobraćaj, 302 nezgode u Srbiji, jedna osoba poginula",
+  "MUP o poledici: Od ponoći 302 saobraćajne nesreće, 35 povređenih, jedna osoba poginula"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +110,6 @@
   "alt": "a snowy city street with traffic lights and cars",
   "link": "https://unsplash.com/@jocallen"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
