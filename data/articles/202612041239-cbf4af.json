@@ -26,7 +26,7 @@
  ],
  "importance": 4,
  "published": "2026-12-04T11:39:28.881693+00:00",
- "updated": "2026-12-04T11:39:28.881693+00:00",
+ "updated": "2026-12-05T06:31:17.929777+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -39,11 +39,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4445333-u-srbiji-za-samo-tri-meseca-prvi-put-registrovano-vise-od-47000-putnickih-automobila",
    "title": "U Srbiji za samo tri meseca prvi put registrovano više od 47.000 putničkih automobila",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/kolumna/milan-st-protic/prve-slutnje-starog-skeptika/",
+   "title": "Prve slutnje starog skeptika",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Srbiji u trećem kvartalu prvi put registrovano 47.475 putničkih automobila",
-  "U Srbiji za samo tri meseca prvi put registrovano više od 47.000 putničkih automobila"
+  "U Srbiji za samo tri meseca prvi put registrovano više od 47.000 putničkih automobila",
+  "Prve slutnje starog skeptika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -55,5 +62,7 @@
   "local": false,
   "alt": "cars on road during daytime",
   "link": "https://unsplash.com/@zenitarka"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
