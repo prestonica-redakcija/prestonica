@@ -568,3 +568,19 @@
 document.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="IMG")x(t)},true);
 function scan(){var a=document.images;for(var k=0;k<a.length;k++){var i=a[k];if(i.complete&&i.naturalWidth===0&&i.getAttribute("src"))x(i)}}
 if(document.readyState!=="loading")scan();else document.addEventListener("DOMContentLoaded",scan);addEventListener("load",scan)})();
+
+/* Srbija sada: sat, vreme i kurs uživo u traci na telefonu */
+(function(){var b=document.querySelector("[data-puls]");if(!b||!window.matchMedia("(max-width:760px)").matches)return;
+var W={0:"vedro",1:"pretežno vedro",2:"delimično oblačno",3:"oblačno",45:"magla",48:"magla",51:"rosulja",53:"rosulja",55:"rosulja",61:"slaba kiša",63:"kiša",65:"jaka kiša",71:"slab sneg",73:"sneg",75:"jak sneg",80:"pljusak",81:"pljusak",82:"jak pljusak",95:"grmljavina"};
+var S='fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"';
+function ico(c){var cl='<path d="M7 18h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7.1 9.6 4.2 4.2 0 0 0 7 18z" '+S+'/>';
+var k=c===0?'<circle cx="12" cy="12" r="4.2" '+S+'/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" '+S+'/>':c<=2?'<circle cx="8.5" cy="8.5" r="3.2" '+S+'/><path d="M9 19h8.5a3.4 3.4 0 0 0 .5-6.76 4.7 4.7 0 0 0-8.9-1.2A3.6 3.6 0 0 0 9 19z" '+S+'/>':c<=48?cl:c<=67||(c>=80&&c<=82)?cl+'<path d="M9 20.5l-.8 1.6M13 20.5l-.8 1.6M17 20.5l-.8 1.6" '+S+'/>':c<=86?cl+'<path d="M9 21h.01M13 21h.01M17 21h.01" '+S+' stroke-width="3"/>':cl+'<path d="M12.5 17.5l-2 3h3l-2 3" '+S+'/>';
+return '<svg viewBox="0 0 24 24">'+k+'</svg>'}
+function q(s){return b.querySelector(s)}
+function sat(){var d=new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Belgrade"}));var t=q("[data-p-time]");if(t)t.textContent="Beograd "+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")}
+sat();setInterval(sat,20000);
+fetch("https://api.open-meteo.com/v1/forecast?latitude=44.82&longitude=20.46&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=Europe%2FBelgrade&forecast_days=1").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.current)return;var c=j.current;
+q("[data-p-temp]").textContent=Math.round(c.temperature_2m)+"°";q("[data-p-opis]").textContent=W[c.weather_code]||"";q("[data-p-ico]").innerHTML=ico(c.weather_code);
+if(j.daily)q("[data-p-mm]").textContent="danas "+Math.round(j.daily.temperature_2m_min[0])+"° / "+Math.round(j.daily.temperature_2m_max[0])+"°"}).catch(function(){});
+var ic=q("[data-p-ico]");if(ic&&!ic.innerHTML)ic.innerHTML=ico(3);
+fetch("https://kurs.resenje.org/api/v1/rates/today").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.rates)return;j.rates.forEach(function(x){var v=(x.exchange_middle/(x.parity||1)).toFixed(2).replace(".",",");if(x.code==="EUR")q("[data-p-eur]").textContent=v;if(x.code==="USD")q("[data-p-usd]").textContent="USD "+v})}).catch(function(){})})();

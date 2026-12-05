@@ -81,6 +81,17 @@
     </div>
   </nav>
 </header>
+<section class="puls" aria-label="Srbija sada" data-puls>
+  <div class="puls-h"><span class="puls-on"><i></i>Srbija sada</span><span class="puls-t" data-p-time>{{ updated }}</span></div>
+  <div class="puls-row">
+    <a class="pk pk-wx" href="{{ root }}beograd.html"><span class="pk-k">Beograd</span><span class="pk-ico" data-p-ico aria-hidden="true"></span><b class="pk-v" data-p-temp>{% if w.vreme %}{{ w.vreme.temp }}°{% else %}–{% endif %}</b><span class="pk-s" data-p-opis>{% if w.vreme %}{{ w.vreme.opis }}{% endif %}</span><span class="pk-s2" data-p-mm>{% if w.vreme %}{{ w.vreme.min }}° / {{ w.vreme.max }}°{% endif %}</span></a>
+    {% set eur = (w.kurs|selectattr('code','equalto','EUR')|list) %}<a class="pk pk-fx" href="{{ root }}ekonomija.html"><span class="pk-k">Evro · NBS</span><b class="pk-v" data-p-eur>{% if eur %}{{ ('%.2f'|format(eur[0].rate)).replace('.', ',') }}{% else %}–{% endif %}</b><span class="pk-s">dinara</span><span class="pk-s2" data-p-usd>{% for k in w.kurs if k.code == 'USD' %}USD {{ ('%.2f'|format(k.rate)).replace('.', ',') }}{% endfor %}</span></a>
+    {% if w.gorivo %}<a class="pk pk-gas" href="{{ root }}ekonomija.html"><span class="pk-k">Gorivo · litar</span>{% for g in w.gorivo.cene[:2] %}<span class="pk-l"><span>{{ g.naziv }}</span><b>{{ g.cena }}</b></span>{% endfor %}<span class="pk-s2">{% if w.gorivo.do %}do petka {{ w.gorivo.do }}{% else %}dinara{% endif %}</span></a>{% endif %}
+    <a class="pk pk-sk{% if sk_live %} pk-live{% endif %}" href="{{ root }}skupstina.html"><span class="pk-k">SKUPŠTINA</span><b class="pk-v pk-vs">{% if sk_live %}<i class="pk-dot"></i>Uživo{% else %}Prenos{% endif %}</b><span class="pk-s">{% if sk_live %}gledaj i komentariši{% else %}snimci i rasprave{% endif %}</span><span class="pk-go" aria-hidden="true">→</span></a>
+    {% if anketa %}<a class="pk pk-poll" href="{{ root }}ankete.html"><span class="pk-k">Pitanje dana</span><span class="pk-q">{{ anketa.pitanje|truncate(70, True, '…') }}</span><span class="pk-btn">Glasaj</span></a>{% endif %}
+    <button class="pk pk-nl" type="button" data-open-news><span class="pk-k">Svako jutro</span><span class="pk-q">Najvažnije vesti na mejl, pre kafe</span><span class="pk-btn">Prijavi se</span></button>
+  </div>
+</section>
 
 {% if ticker %}
 <div class="wrap">
