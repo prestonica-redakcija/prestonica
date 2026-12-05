@@ -29,7 +29,7 @@
  ],
  "importance": 2,
  "published": "2026-12-04T15:08:04.348320+00:00",
- "updated": "2026-12-04T15:53:00.446733+00:00",
+ "updated": "2026-12-05T13:27:46.617379+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -48,12 +48,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4445529-odredjen-pritvor-osumnjicenima-za-prodaju-heroina",
    "title": "Određen pritvor osumnjičenima za prodaju heroina u Pančevu",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/region/uhapsena-dvojica-osumnjicenih-za-pljacku-kazina-u-podgorici/",
+   "title": "Uhapšena dvojica osumnjičenih za pljačku kazina u Podgorici",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U STANU U VRŠCU KRILI 146 KESICA DROGE: Uhapšeni narko-dileri, ostaju u pritvoru da ne bi uticali na svedoke",
   "Određen pritvor osumnjičenima da su radi prodaje držali 146 kesica heroina",
-  "Određen pritvor osumnjičenima za prodaju heroina u Pančevu"
+  "Određen pritvor osumnjičenima za prodaju heroina u Pančevu",
+  "Uhapšena dvojica osumnjičenih za pljačku kazina u Podgorici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,6 +72,6 @@
   "local": true,
   "alt": "Pritvor do 30 dana za dvojicu osumnjičenih za prodaju heroina u Vršcu"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

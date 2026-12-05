@@ -43,7 +43,7 @@
   "pakistan danas vesti"
  ],
  "published": "2026-12-05T08:15:26.726842+00:00",
- "updated": "2026-12-05T08:45:07.914509+00:00",
+ "updated": "2026-12-05T13:27:46.617379+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -62,12 +62,26 @@
    "url": "https://www.b92.net/info/svet/290827/naoruzani-napadaci-drze-taoce-u-rudniku-bakra-i-zlata-u-pakistanu/vest",
    "title": "Naoružani napadači drže taoce u rudniku VIDEO",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/hronika/303701/najmanje-30-ljudi-ubijeno-u-napadima-u-nigerijskoj-drzavi-plato/vest",
+   "title": "Najmanje 30 ljudi ubijeno u napadima u nigerijskoj državi Plato",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/290893/naoruzani-napadaci-upali-u-nigerijska-sela/vest",
+   "title": "Naoružani upali u sela; Ubijeno najmanje 30 ljudi u stravičnom napadu VIDEO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Naoružani napadači drže taoce u rudniku bakra i zlata u Pakistanu, ima i stranaca",
   "Napadači upali u rudarski kamp u Pakistanu: Među taocima i strani državljani",
-  "Naoružani napadači drže taoce u rudniku VIDEO"
+  "Naoružani napadači drže taoce u rudniku VIDEO",
+  "Najmanje 30 ljudi ubijeno u napadima u nigerijskoj državi Plato",
+  "Naoružani upali u sela; Ubijeno najmanje 30 ljudi u stravičnom napadu VIDEO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,6 +93,6 @@
   "local": true,
   "alt": "Napadači oteli ljude u rudarskom kampu Reko Dik u Pakistanu, među njima i stranci"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
