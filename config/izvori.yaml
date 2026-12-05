@@ -85,7 +85,7 @@ izvori:
   # - {id: primer-yt, naziv: Naziv kanala, url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCxxxxxxxx", rubrika: politika, spektar: centar, poverenje: 0.5, tip: izjava, ukljucen: true}
   # tip: izjava = tvrdnje se prenose kao izjave, nikad kao utvrđene činjenice
   # Radi preko zvaničnog YouTube Data API-ja (tajna YOUTUBE_API_KEY); bez ključa se preskače.
-  - {id: slavija-info, naziv: Slavija Info,  youtube_kanal: UCJunj8ud-lYQCS_Ufe0iJ6Q, url: "https://www.youtube.com/@SLAVIJAINFO", rubrika: politika, spektar: desnica, poverenje: 0.45, tip: izjava, ukljucen: true}
+  - {id: slavija-info, naziv: Slavija Info,  youtube_kanal: UCJunj8ud-lYQCS_Ufe0iJ6Q, url: "https://www.youtube.com/@SLAVIJAINFO", rubrika: politika, spektar: desnica, poverenje: 0.45, tip: izjava, ukljucen: false}  # 5.12. urednik po nalogu N6: optužbe za krivična dela bez dokaza i druge strane
   - {id: srbin-info,   naziv: Srbin.info,    youtube_kanal: UCoppO_UUIoudrxIQ3M4lJcQ, url: "https://www.youtube.com/@srbininfo",   rubrika: politika, spektar: desnica, poverenje: 0.40, tip: izjava, ukljucen: true}
   - {id: vuksa-dragovic, naziv: Vukša Dragović, youtube_kanal: UCPND_B-35uYPz1tLkoMScBw, url: "https://www.youtube.com/@VuksaDragovic", rubrika: politika, spektar: desnica, poverenje: 0.40, tip: izjava, ukljucen: true}
   - {id: nps-yt,       naziv: Narodni pokret Srbije, youtube_kanal: UCMcEyUEVMBONmsi-JoQM_eg, url: "https://www.youtube.com/@Narodni.Pokret.Srbije", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: true}
