@@ -45,7 +45,7 @@
   "rat na bliskom istoku 5. decembar"
  ],
  "published": "2026-12-05T10:59:07.763548+00:00",
- "updated": "2026-12-05T10:59:07.763548+00:00",
+ "updated": "2026-12-05T19:09:45.756837+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -58,11 +58,18 @@
    "url": "https://www.danas.rs/svet/oboren-americki-borbeni-avion-oglasio-se-tramp/",
    "title": "Oboren američki borbeni avion, oglasio se Tramp",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10182894/iranska-vojska-amerikanci-oborili-svoj-avion",
+   "title": "\"AMERIKANCI OBORILI SVOJ AVION\"! Iranska vojska: F-16 pogođen raketom ispaljenom iz druge letelice istog tipa!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "KRIZA NA BLISKOM ISTOKU Američki F-16 oborila raketa ispaljena iz drugog F-16 aviona, tvrde iz Irana",
-  "Oboren američki borbeni avion, oglasio se Tramp"
+  "Oboren američki borbeni avion, oglasio se Tramp",
+  "\"AMERIKANCI OBORILI SVOJ AVION\"! Iranska vojska: F-16 pogođen raketom ispaljenom iz druge letelice istog tipa!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +80,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Srušio se američki F-16 kod Ormuskog moreuza, Iran i SAD različito tumače uzrok"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
