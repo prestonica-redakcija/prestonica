@@ -39,7 +39,7 @@
   "havarija toplovod beograd"
  ],
  "published": "2026-12-05T11:28:44.875207+00:00",
- "updated": "2026-12-05T11:28:44.875207+00:00",
+ "updated": "2026-12-05T13:57:34.116761+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4445911-havarija-na-toplovodu-ostavila-deo-novog-beograda-i-zemuna-bez-grejanja-oglasile-se-beogradske-elektrane",
    "title": "Havarija na toplovodu ostavila deo Novog Beograda i Zemuna bez grejanja: Oglasile se \"Beogradske elektrane\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/deo-novog-beograda-bez-grejanja-zbog-kvara-na-toplovodu/",
+   "title": "Deo Novog Beograda bez grejanja zbog kvara na toplovodu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Deo Novog Beograda i Zemuna bez grejanja zbog kvara na toplovodu",
-  "Havarija na toplovodu ostavila deo Novog Beograda i Zemuna bez grejanja: Oglasile se \"Beogradske elektrane\""
+  "Havarija na toplovodu ostavila deo Novog Beograda i Zemuna bez grejanja: Oglasile se \"Beogradske elektrane\"",
+  "Deo Novog Beograda bez grejanja zbog kvara na toplovodu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_(Blok_45,_44,_70,_71).jpg",
   "alt": "Deo Novog Beograda i Zemuna bez grejanja zbog kvara na toplovodu u bloku 30"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
