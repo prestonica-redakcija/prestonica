@@ -37,17 +37,24 @@
   "sneg srbija danas"
  ],
  "published": "2026-12-05T06:31:17.929777+00:00",
- "updated": "2026-12-05T06:31:17.929777+00:00",
+ "updated": "2026-12-05T08:00:27.174857+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/drustvo/303626/putevi-srbije-sneg-do-pet-centimetara-na-nekim-deonicama-mestimicna-poledica-i-magla/vest",
    "title": "Putevi Srbije: Sneg do pet centimetara na nekim deonicama, mestimična poledica i magla",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/putevi-srbije-apeluju-na-oprez-sneg-magla-i-poledica-otezavaju-voznju-na-pojedinim-deonicama-do-pet-centimetara-snega",
+   "title": "Putevi Srbije apeluju na oprez: Sneg, magla i poledica otežavaju vožnju, na pojedinim deonicama do pet centimetara snega",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Putevi Srbije: Sneg do pet centimetara na nekim deonicama, mestimična poledica i magla"
+  "Putevi Srbije: Sneg do pet centimetara na nekim deonicama, mestimična poledica i magla",
+  "Putevi Srbije apeluju na oprez: Sneg, magla i poledica otežavaju vožnju, na pojedinim deonicama do pet centimetara snega"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "local": false,
   "alt": "Icy road after a heavy snowfall",
   "link": "https://unsplash.com/@carolhighsmith"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
