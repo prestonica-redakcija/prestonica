@@ -35,7 +35,7 @@
   "tabela superliga srbije"
  ],
  "published": "2026-12-05T05:31:38.642297+00:00",
- "updated": "2026-12-05T05:31:38.642297+00:00",
+ "updated": "2026-12-05T05:46:43.875466+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -48,11 +48,25 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4445533-evo-gde-mozete-da-gledate-uzivo-tv-prenos-meca-zvezda-zeleznicar-u-18-kolu-superlige-srbije",
    "title": "Evo gde možete da gledate uživo TV prenos meča Zvezda - Železničar u 18. kolu Superlige Srbije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/ostali-sportovi/odbojka/odbojkasice-partizana-i-zvezde-slavile-posle-borbe/",
+   "title": "Tesne pobede odbojkašica Partizana i Crvene zvezde",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/kosarka/4445546-evo-gde-mozete-da-gledate-uzivo-tv-prenos-meca-ilirija-partizan-u-10-kolu-aba-lige",
+   "title": "Evo gde možete da gledate uživo TV prenos meča Ilirija - Partizan u 10. kolu ABA lige",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "KAKAV DERBI U SUPER LIGI! Zvezda čeka drugoplasiranu ekipu koja je vezala devet pobeda! Evo kada i gde možete da gledate gostovanje Železničara na Marakani",
-  "Evo gde možete da gledate uživo TV prenos meča Zvezda - Železničar u 18. kolu Superlige Srbije"
+  "Evo gde možete da gledate uživo TV prenos meča Zvezda - Železničar u 18. kolu Superlige Srbije",
+  "Tesne pobede odbojkašica Partizana i Crvene zvezde",
+  "Evo gde možete da gledate uživo TV prenos meča Ilirija - Partizan u 10. kolu ABA lige"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +78,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:FK_Crvena_zvezda_-_30.titula.jpg",
   "alt": "Crvena zvezda danas od 16 časova dočekuje Železničar na Marakani u 18. kolu Superlige"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
