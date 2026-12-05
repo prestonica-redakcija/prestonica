@@ -880,7 +880,7 @@ function mm(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+":"+String
 function delovi(){var a=[],h=document.querySelector(".art-head h1"),l=document.querySelector(".art-lead");if(h)a.push({t:h.textContent.trim(),el:h});if(l)a.push({t:l.textContent.trim(),el:l});
 document.querySelectorAll(".art-body > p, .art-body > .art-h").forEach(function(p){var t=p.textContent.trim();if(t)a.push({t:t,el:p})});return a}
 /* rezervni glas pregledača, rečenicu po rečenicu */
-var R=null;function rez(){if(!("speechSynthesis" in window)){sub.textContent="Slušanje nije dostupno u ovom pregledaču";return}
+var R=null;function rez(){mod="";au=null;z.classList.remove("on");sub.textContent="glas Prestonice trenutno nije dostupan, pokušaj kasnije";return;/* Daniel 5.12.2026: samo glas Prestonice, nikad glas pregledača */
 mod="tts";var rec=[];delovi().forEach(function(d){(d.t.match(/[^.!?…]+[.!?…]*["“”»]?\s*/g)||[d.t]).forEach(function(s){s=s.trim();if(s)rec.push({t:s,el:d.el})})});
 var gl=speechSynthesis.getVoices().filter(function(v){return /^(sr|hr|bs)/i.test(v.lang)})[0];
 var uk=rec.reduce(function(x,r){return x+r.t.length},0)||1;
@@ -894,7 +894,7 @@ var p=R.pre(R.i)/R.uk;bar.value=Math.round(p*1000);cur.textContent=mm(R.pre(R.i)
 function ttsSkok(sek){if(!R)return;var cilj=Math.max(0,R.pre(R.i)+sek*15),s=0,k=0;for(;k<R.rec.length;k++){if(s+R.rec[k].t.length>cilj)break;s+=R.rec[k].t.length}R.i=Math.min(k,R.rec.length-1);govori()}
 /* glas Prestonice */
 function start(){z.classList.add("ucitava");sub.textContent="priprema glasa…";
-au=new Audio();au.preload="auto";var gotovo=false,t=setTimeout(function(){if(!gotovo){au.pause();au=null;z.classList.remove("ucitava");rez()}},15000);
+au=new Audio();au.preload="auto";var gotovo=false,t=setTimeout(function(){if(!gotovo){au.pause();au=null;z.classList.remove("ucitava");rez()}},60000);
 au.addEventListener("canplay",function(){if(gotovo)return;gotovo=true;clearTimeout(t);mod="au";z.classList.remove("ucitava");ctl.hidden=false;sub.textContent="glas Prestonice";au.playbackRate=brz[bi];au.play().catch(function(){})});
 au.addEventListener("error",function(){if(gotovo)return;gotovo=true;clearTimeout(t);au=null;z.classList.remove("ucitava");rez()});
 au.addEventListener("play",function(){z.classList.add("on")});au.addEventListener("pause",function(){z.classList.remove("on")});au.addEventListener("ended",function(){z.classList.remove("on")});
