@@ -2138,3 +2138,49 @@ html.uz-lock,html.uz-lock body{overflow:hidden}
   .uz-scene.on .uz-st,.uz-scene.on .uz-w,.uz-scene.on .uz-low,.uz-scene.on .uz-ph,.uz-scene.on .uz-ph img,.uz-crawl-mv,.nav-a .nav-uz-dot,.uz-dot,.uz-eye i{animation:none!important}
   .uz-crawl-mv{transition:none}
 }
+
+/* Pitaj Prestonicu v2: glas, razgovor uživo, vizuelni odgovori */
+.pa-mic,.pa-golive{flex:none;width:38px;height:38px;border-radius:50%;border:0;display:grid;place-items:center;background:transparent;color:var(--ink-2);cursor:pointer;transition:background-color .2s,color .2s,transform .2s}
+.pa-mic:hover,.pa-golive:hover{background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink)}
+.pa-golive{background:var(--navy);color:#fff}.pa-golive:hover{background:var(--navy-2);color:#fff;transform:scale(1.06)}
+.pa-mic.on{background:var(--brand);color:#fff;animation:pa-puls 1.2s ease-in-out infinite}
+@keyframes pa-puls{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--brand) 45%,transparent)}50%{box-shadow:0 0 0 8px transparent}}
+.pa-uz{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;
+  background:radial-gradient(120% 80% at 50% 30%,var(--navy-2),var(--navy));color:#fff;border-radius:inherit;opacity:0;transition:opacity .3s}
+.pa-uz.na{opacity:1}
+.pa-uz[hidden]{display:none}
+.pa-orb{--lvl:0;position:relative;width:148px;height:148px;border:0;border-radius:50%;background:none;cursor:pointer;display:grid;place-items:center}
+.pa-orb>i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff6b74,#d62638 55%,#7a0f1a);opacity:.9;transform:scale(calc(.82 + var(--lvl)*.25));transition:transform .1s linear;filter:blur(.5px)}
+.pa-orb>i:nth-child(2){inset:-14px;background:none;border:2px solid rgba(255,255,255,.18);transform:scale(calc(.9 + var(--lvl)*.35))}
+.pa-orb>i:nth-child(3){inset:-30px;background:none;border:1px solid rgba(255,255,255,.1);transform:scale(calc(.9 + var(--lvl)*.5))}
+.pa-orb .pa-mark{position:relative;width:56px;height:56px;font-size:26px;background:rgba(13,23,48,.55)}
+.pa-uz[data-s="misli"] .pa-orb>i:first-child{animation:pa-misli 1.1s ease-in-out infinite}
+.pa-uz[data-s="govori"] .pa-orb>i:first-child{animation:pa-govori .5s ease-in-out infinite alternate}
+.pa-uz[data-s="stoji"] .pa-orb>i:first-child{opacity:.55}
+@keyframes pa-misli{0%,100%{transform:scale(.8) rotate(0)}50%{transform:scale(.92) rotate(180deg)}}
+@keyframes pa-govori{from{transform:scale(.86)}to{transform:scale(1.02)}}
+.pa-ls{margin:8px 0 0;font:700 19px/1.25 var(--display);letter-spacing:.01em}
+.pa-lt{margin:0;max-width:30ch;min-height:2.6em;font-size:14px;line-height:1.4;color:rgba(255,255,255,.75)}
+.pa-lx{border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:999px;padding:9px 18px;font:600 13.5px/1 var(--sans);cursor:pointer}
+.pa-lx:hover{background:rgba(255,255,255,.1)}
+.pa-card .pa-img{flex:none;width:64px;height:64px;border-radius:10px;overflow:hidden;background:var(--surface-2)}
+.pa-card .pa-img img{width:100%;height:100%;object-fit:cover;display:block}
+.pa-meta{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--ink-3)}
+.pa-meta .pa-n{width:18px;height:18px;font-size:10.5px;margin:0}
+.pa-hero{flex-direction:column;padding:0;overflow:hidden}
+.pa-hero .pa-img{width:100%;height:auto;aspect-ratio:16/9;border-radius:0}
+.pa-hero .pa-ct{padding:10px 12px 12px}
+.pa-hero .pa-ct b{font-size:15px;-webkit-line-clamp:3}
+.pa-hero .pa-ct small{display:block;color:var(--ink-2);font-size:12.5px;line-height:1.4}
+.pa-hero:hover{transform:translateY(-2px)}
+.pa-txt .pa-wc{width:auto;padding:0 7px;background:var(--navy);font-weight:600;font-size:10px}
+.pa-web{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}
+.pa-web .pa-srch{margin:0 4px 0 2px}
+.pa-wl{font-size:12px;padding:5px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);color:var(--ink-2);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pa-wl:hover{border-color:var(--brand);color:var(--ink)}
+.pa-say{display:inline-flex;align-items:center;gap:6px;margin-top:8px;border:0;background:none;color:var(--ink-3);font:600 12px/1 var(--sans);cursor:pointer;padding:4px 2px}
+.pa-say:hover{color:var(--brand)}
+.pa-net{display:flex;align-items:center;gap:8px;color:var(--ink-3);font-size:13px}
+.pa-next{margin:2px 0 4px}
+.pa-next .pa-chip{font-size:13px;padding:7px 12px}
+@media (prefers-reduced-motion:reduce){.pa-orb>i{animation:none!important;transition:none}}

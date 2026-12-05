@@ -434,13 +434,32 @@
 
     /* --- prikaz --- */
     function el(tag, cls, html) { var d = document.createElement(tag); if (cls) d.className = cls; if (html != null) d.innerHTML = html; return d; }
+    function predlozi(t) {
+      var m = String(t || "").match(/(?:^|\n)\s*PREDLOZI:\s*([^\n]*)/);
+      return m ? m[1].split("|").map(function (x) { return x.replace(/[*\[\]]/g, "").trim(); }).filter(function (x) { return x.length > 2; }).slice(0, 3) : [];
+    }
+    function cist(t) { return String(t || "").replace(/\u2063/g, "").replace(/(?:^|\n)\s*PREDLOZI:[^\n]*/g, "").replace(/\n\s*PREDLOZI?:?\s*$/, "").trim(); }
+    function webovi(t) {
+      var out = [], s0 = {};
+      String(t || "").replace(/\[w:(https:\/\/[^\s|\]]+)\|([^\]]*)\]/g, function (m, u, n) { if (!s0[u]) { s0[u] = 1; out.push({ u: u, n: n.trim() || u.replace(/^https:\/\/(www\.)?/, "").split("/")[0] }); } });
+      return out;
+    }
     function fmt(t, src) {
+      var web = webovi(t);
+      t = cist(t).replace(/\s*\[w:(https:\/\/[^\s|\]]+)\|[^\]]*\]/g, function (m, u) {
+        for (var i = 0; i < web.length; i++) if (web[i].u === u) return "\u0001W" + i + "\u0001";
+        return "";
+      });
       var h = esc(nema(t)).replace(/\*\*([^*\n]+)\*\*/g, "<b>$1</b>").replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s.,;:!?)]|$)/g, "$1<i>$2</i>");
       h = h.replace(/\[(\d{1,2}(?:\s*,\s*\d{1,2})*)\]/g, function (m, g) {
         return g.split(/\s*,\s*/).map(function (n) {
           var x = src[+n - 1]; if (!x) return "";
           return '<a class="pa-cite" href="' + esc(href(x.u)) + '" title="' + esc(x.t) + '">' + n + "</a>";
         }).join("");
+      });
+      h = h.replace(/\u0001W(\d+)\u0001/g, function (m, i) {
+        var w = web[+i]; if (!w) return "";
+        return '<a class="pa-cite pa-wc" href="' + esc(w.u) + '" target="_blank" rel="noopener nofollow" title="' + esc(w.n) + '">' + esc(w.u.replace(/^https:\/\/(www\.)?/, "").split("/")[0].slice(0, 22)) + "</a>";
       });
       return h.split(/\n{2,}/).map(function (p) {
         p = p.trim(); if (!p) return "";
@@ -454,9 +473,10 @@
       lista = lista.filter(function (o) { return o.x; }).slice(0, 5);
       if (!lista.length) return null;
       var w = el("div", "pa-src");
-      lista.forEach(function (o) {
-        var a = el("a", "pa-card"); a.href = href(o.x.u);
-        a.innerHTML = '<span class="pa-n">' + o.n + '</span><span class="pa-ct"><b>' + esc(o.x.t) + "</b><small>" + esc(o.x.r || "") + (o.x.d ? " · " + esc(rel(o.x.d)) : "") + "</small></span>";
+      lista.forEach(function (o, k) {
+        var a = el("a", "pa-card" + (k === 0 && o.x.i ? " pa-hero" : "")); a.href = href(o.x.u);
+        var img = o.x.i ? '<span class="pa-img"><img src="' + esc(href(o.x.i)) + '" alt="" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></span>' : "";
+        a.innerHTML = img + '<span class="pa-ct"><span class="pa-meta"><span class="pa-n">' + o.n + "</span>" + esc(o.x.r || "") + (o.x.d ? " · " + esc(rel(o.x.d)) : "") + "</span><b>" + esc(o.x.t) + "</b>" + (k === 0 && o.x.l ? "<small>" + esc(o.x.l.slice(0, 160)) + (o.x.l.length > 160 ? "…" : "") + "</small>" : "") + "</span>";
         w.appendChild(a);
       });
       return w;
@@ -488,29 +508,46 @@
         var k = kartice(m.src || []); if (k) a.appendChild(k);
       } else {
         body.innerHTML = fmt(m.t, m.src || []);
-        var kk = kartice(m.src || [], citirani(m.t)); if (kk) { var h = el("p", "pa-srch", "Izvori"); a.appendChild(h); a.appendChild(kk); }
+        var kk = kartice(m.src || [], citirani(cist(m.t))); if (kk) { var h = el("p", "pa-srch", "Izvori"); a.appendChild(h); a.appendChild(kk); }
+        var wb = webovi(m.t);
+        if (wb.length) {
+          var ww = el("div", "pa-web"); ww.appendChild(el("span", "pa-srch", "Sa interneta"));
+          wb.slice(0, 5).forEach(function (w) { var l = el("a", "pa-wl"); l.href = w.u; l.target = "_blank"; l.rel = "noopener nofollow"; l.textContent = w.n; ww.appendChild(l); });
+          a.appendChild(ww);
+        }
+        if (m.v) { var sp = el("button", "pa-say", '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Poslušaj'); sp.type = "button"; sp.addEventListener("click", function () { Glas.izgovori(cist(m.t), true); }); a.appendChild(sp); }
       }
       return a;
+    }
+    function sledeca(m) {
+      $$(".pa-next", log).forEach(function (x) { x.remove(); });
+      var pr = m && !m.fb ? predlozi(m.t) : [];
+      if (!pr.length) return;
+      var c = el("div", "pa-chips pa-next");
+      pr.forEach(function (q) { var b = el("button", "pa-chip"); b.type = "button"; b.textContent = q; b.addEventListener("click", function () { pitaj(q); }); c.appendChild(b); });
+      log.appendChild(c);
     }
     function render() {
       log.innerHTML = "";
       log.appendChild(uvod());
       st.msgs.forEach(function (m) { log.appendChild(bubble(m)); });
+      sledeca(st.msgs[st.msgs.length - 1]);
       scrollDno();
     }
 
     /* --- slanje --- */
     function istorija() {
-      return st.msgs.filter(function (m) { return !m.fb && m.t; }).slice(-6).map(function (m) { return { uloga: m.r === "u" ? "korisnik" : "asistent", tekst: m.t.slice(0, 800) }; });
+      return st.msgs.filter(function (m) { return !m.fb && m.t; }).slice(-6).map(function (m) { return { uloga: m.r === "u" ? "korisnik" : "asistent", tekst: cist(m.t).replace(/\s*\[w:[^\]]*\]/g, "").slice(0, 1200) }; });
     }
-    function mini(x) { return { t: x.t, u: x.u, d: x.d, r: secOf(x) }; }
+    function mini(x) { return { t: x.t, u: x.u, d: x.d, r: secOf(x), i: x.i || "", l: (x.l || "").slice(0, 200) }; }
     function rezerva(q, src, poruka) {
       var m = { r: "a", fb: true, t: poruka || "", src: src.slice(0, 5).map(mini) };
       st.msgs.push(m); save(); return m;
     }
-    function pitaj(q) {
-      q = (q || "").replace(/\s+/g, " ").trim().slice(0, 500);
-      if (!q || busy) return;
+    function pitaj(q, glasom) {
+      q = (q || "").replace(/\s+/g, " ").trim().slice(0, 600);
+      if (!q || busy) { if (glasom) Glas.gotovo(); return; }
+      $$(".pa-next", log).forEach(function (x) { x.remove(); });
       busy = true; box.classList.add("pa-busy");
       qi.value = ""; grow();
       var hist = istorija();
@@ -519,13 +556,13 @@
       var a = el("div", "pa-m pa-a pa-wait"), body = el("div", "pa-txt", '<span class="pa-dots" aria-label="Asistent piše"><i></i><i></i><i></i></span>');
       a.appendChild(body); log.appendChild(a); scrollDno();
       var src = [];
-      function zavrsi(m) { busy = false; box.classList.remove("pa-busy"); if (m) { var b = bubble(m); log.replaceChild(b, a); } scrollDno(); }
-      function pad(poruka) { zavrsi(rezerva(q, src, poruka)); }
+      function zavrsi(m) { busy = false; box.classList.remove("pa-busy"); if (m) { var b = bubble(m); log.replaceChild(b, a); sledeca(m); } scrollDno(); }
+      function pad(poruka) { zavrsi(rezerva(q, src, poruka)); if (glasom) Glas.gotovo(poruka || "Nisam uspeo da odgovorim. Evo naših tekstova o tome."); }
       loadIndex().then(function () {
         src = izaberi(q);
-        var payload = { pitanje: q, istorija: hist, clanci: src.map(zaSlanje), stanje: stanje() };
-        while (bajtova(payload) > 19000 && payload.clanci.length > 3) { payload.clanci.pop(); src = src.slice(0, payload.clanci.length); }
-        while (bajtova(payload) > 19000 && payload.istorija.length) payload.istorija.shift();
+        var payload = { pitanje: q, istorija: hist, clanci: src.map(zaSlanje), stanje: stanje(), rezim: glasom ? "glas" : "tekst" };
+        while (bajtova(payload) > 46000 && payload.clanci.length > 3) { payload.clanci.pop(); src = src.slice(0, payload.clanci.length); }
+        while (bajtova(payload) > 46000 && payload.istorija.length) payload.istorija.shift();
         var ctl = window.AbortController ? new AbortController() : null, tm = setTimeout(function () { if (ctl) ctl.abort(); }, 30000);
         return fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload), signal: ctl ? ctl.signal : undefined }).then(function (r) {
           var ct = r.headers.get("Content-Type") || "";
@@ -534,13 +571,18 @@
             if (ct.indexOf("json") >= 0 && (r.status === 429 || r.status === 400 || r.status === 413)) return r.json().then(function (j) { pad(j && j.greska); }, function () { pad(); });
             pad(); return;
           }
-          var m = { r: "a", t: "", src: src.map(mini) }, done = false;
-          function crtaj() { a.classList.remove("pa-wait"); body.innerHTML = fmt(m.t, m.src) + (done ? "" : '<span class="pa-caret" aria-hidden="true"></span>'); scrollDno(); }
+          var m = { r: "a", t: "", src: src.map(mini), v: 1 }, done = false, izg = 0;
+          function crtaj() {
+            var trazi = m.t.indexOf("\u2063") >= 0 && !cist(m.t.split("\u2063").pop()).trim();
+            a.classList.remove("pa-wait"); body.innerHTML = (trazi ? '<p class="pa-net"><span class="pa-dots"><i></i><i></i><i></i></span> Tražim najnovije podatke…</p>' : "") + fmt(m.t, m.src) + (done ? "" : '<span class="pa-caret" aria-hidden="true"></span>'); scrollDno();
+            if (glasom) { var c = cist(m.t).replace(/\s*\[w:[^\]]*\]/g, "").replace(/\n\s*P(R(E(D(L(O(Z(I(:[^\n]*)?)?)?)?)?)?)?)?$/, ""), z = c.slice(izg); var kraj0 = -1, re = /[.!?…](?=\s)/g, x; while ((x = re.exec(z))) kraj0 = x.index + 1; if (kraj0 > 0 && (izg > 0 || kraj0 > 40)) { Glas.dodaj(z.slice(0, kraj0)); izg += kraj0; } }
+          }
           function kraj() {
             clearTimeout(tm); done = true;
             m.t = nema(m.t).trim();
-            if (!m.t) { pad(); return; }
+            if (!cist(m.t)) { pad(); return; }
             st.msgs.push(m); save(); zavrsi(m);
+            if (glasom) { var c = cist(m.t).replace(/\s*\[w:[^\]]*\]/g, ""); if (c.slice(izg).trim()) Glas.dodaj(c.slice(izg)); Glas.gotovo(); }
           }
           if (!r.body || !r.body.getReader || !window.TextDecoder) return r.text().then(function (t) { m.t = t; kraj(); });
           var rd = r.body.getReader(), dec = new TextDecoder();
@@ -555,6 +597,98 @@
       }).catch(function () { pad(); });
     }
 
+    /* ======================= GLAS =======================
+       Pravilo vlasnika: govori SAMO glas Prestonice (ElevenLabs preko /api/asistent/govor). Nema glasa pregledača.
+       Slušanje: snimak (MediaRecorder) ide na /api/asistent/slusaj; u razgovoru uživo kraj rečenice prepoznaje se po tišini. */
+    var Glas = (function () {
+      var A = API.replace(/\/$/, ""), au = null, red = [], svira = false, uzivo = false, stanjeG = "", snima = null, tok = null, ctx = null, an = null, vadT = null, posle = null;
+      var ui = $(".pa-uz", box), orb = ui && $(".pa-orb", ui), lbl = ui && $(".pa-ls", ui), trn = ui && $(".pa-lt", ui), micB = $("[data-pa-mic]", box);
+      function podrzan() { return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder); }
+      function postavi(x, txt) { stanjeG = x; if (ui) { ui.setAttribute("data-s", x); if (lbl) lbl.textContent = txt || { slusa: "Slušam…", misli: "Razmišljam…", govori: "Govorim", stoji: "Dodirni da pričaš" }[x] || ""; } }
+      function zvuk() { if (!au) { au = new Audio(); au.preload = "auto"; au.addEventListener("ended", sledece); au.addEventListener("error", sledece); } return au; }
+      function tisinaWav() { var n = 800, b = new ArrayBuffer(44 + n), v = new DataView(b), w = function (o, t) { for (var i = 0; i < t.length; i++) v.setUint8(o + i, t.charCodeAt(i)); }; w(0, "RIFF"); v.setUint32(4, 36 + n, true); w(8, "WAVE"); w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); w(36, "data"); v.setUint32(40, n, true); for (var i = 0; i < n; i++) v.setUint8(44 + i, 128); return URL.createObjectURL(new Blob([b], { type: "audio/wav" })); }
+      var TIHO = null;
+      function otkljucaj() { var a = zvuk(); try { TIHO = TIHO || tisinaWav(); a.src = TIHO; var pr = a.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {} try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === "suspended") ctx.resume(); } catch (e) {} }
+      function sledece() {
+        if (!red.length) { svira = false; if (stanjeG === "govori" || stanjeG === "misli") { if (posle === "kraj") { posle = null; if (uzivo) slusajUzivo(); else postavi("stoji"); } } return; }
+        svira = true; postavi("govori");
+        var t = red.shift(), a = zvuk();
+        a.src = A + "/govor?t=" + encodeURIComponent(t.slice(0, 900));
+        var pr = a.play(); if (pr && pr.catch) pr.catch(function () { sledece(); });
+      }
+      function dodaj(t) { t = String(t || "").replace(/\[\d{1,2}(?:\s*,\s*\d{1,2})*\]/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim(); if (!t) return; red.push(t); if (!svira) sledece(); }
+      function izgovori(t, rucno) { stani(true); if (rucno) otkljucaj(); var c = String(t || "").replace(/\s*\[w:[^\]]*\]/g, ""), dl = c.match(/[^.!?…]+[.!?…]*\s*/g) || [c], buf = ""; dl.forEach(function (x) { if ((buf + x).length > 380 && buf) { dodaj(buf); buf = ""; } buf += x; }); if (buf) dodaj(buf); posle = "kraj"; }
+      function gotovo(poruka) { posle = "kraj"; if (poruka && uzivo) dodaj(poruka); if (!svira && !red.length) sledece(); }
+      function stani(tiho) { red = []; svira = false; if (au) { try { au.pause(); au.removeAttribute("src"); au.load(); } catch (e) {} } if (!tiho) postavi("stoji"); }
+      function zatvoriMic() { clearInterval(vadT); vadT = null; if (snima && snima.state !== "inactive") { try { snima.stop(); } catch (e) {} } if (tok) { tok.getTracks().forEach(function (t) { t.stop(); }); tok = null; } }
+      function tip() { var t = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg;codecs=opus"]; for (var i = 0; i < t.length; i++) if (MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t[i])) return t[i]; return ""; }
+      function prepisi(blob) {
+        return fetch(A + "/slusaj", { method: "POST", headers: { "Content-Type": (blob.type || "audio/webm").split(";")[0] }, body: blob }).then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error((j && j.greska) || "greška"); return (j && j.tekst) || ""; }); });
+      }
+      // snimanje; autoKraj = kraj na tišinu (razgovor uživo)
+      function snimi(autoKraj, gotov) {
+        navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(function (s) {
+          tok = s; var dijelovi = [], t = tip(), mr = new MediaRecorder(s, t ? { mimeType: t } : undefined), start = Date.now(), govorio = false, tisina = 0;
+          snima = mr;
+          mr.ondataavailable = function (e) { if (e.data && e.data.size) dijelovi.push(e.data); };
+          mr.onstop = function () { var b = new Blob(dijelovi, { type: mr.mimeType || t || "audio/webm" }); zatvoriMic(); snima = null; gotov(govorio || !autoKraj || mr._rucno ? b : null); };
+          mr.start(250);
+          try {
+            ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === "suspended") ctx.resume();
+            var izv = ctx.createMediaStreamSource(s); an = ctx.createAnalyser(); an.fftSize = 1024; izv.connect(an);
+            var d = new Uint8Array(an.fftSize);
+            vadT = setInterval(function () {
+              an.getByteTimeDomainData(d); var sum = 0; for (var i = 0; i < d.length; i++) { var v = (d[i] - 128) / 128; sum += v * v; } var rms = Math.sqrt(sum / d.length);
+              if (orb) orb.style.setProperty("--lvl", Math.min(1, rms * 9).toFixed(2));
+              if (rms > 0.035) { govorio = true; tisina = 0; } else tisina += 100;
+              var dugo = Date.now() - start;
+              if (autoKraj && ((govorio && tisina > 900) || (!govorio && dugo > 9000))) { clearInterval(vadT); vadT = null; mr.stop(); }
+              if (dugo > 45000) { clearInterval(vadT); vadT = null; mr.stop(); }
+            }, 100);
+          } catch (e) { if (autoKraj) setTimeout(function () { if (mr.state !== "inactive") mr.stop(); }, 7000); }
+        }).catch(function () { postavi("stoji", "Dozvoli mikrofon u pregledaču"); if (micB) micB.classList.remove("on"); gotov(null, true); });
+      }
+      function slusajUzivo() {
+        if (!uzivo) return;
+        postavi("slusa"); if (trn) trn.textContent = "";
+        snimi(true, function (b, odbijen) {
+          if (!uzivo) return;
+          if (odbijen) { uzivo = false; return; }
+          if (!b) { postavi("stoji", "Dodirni da pričaš"); uzivo = false; ui && ui.classList.remove("na"); return; }
+          postavi("misli");
+          prepisi(b).then(function (q) {
+            if (!uzivo) return;
+            if (!q || q.length < 2) { slusajUzivo(); return; }
+            if (trn) trn.textContent = "„" + q + "“";
+            if (/^(stop|kraj|hvala,? to je sve|ćao|cao|doviđenja|dovidjenja)[.!]?$/i.test(q.trim())) { iskljuci(); return; }
+            posle = null; pitaj(q, true);
+          }).catch(function (e) { postavi("stoji", e.message || "Glas trenutno nije dostupan"); uzivo = false; });
+        });
+      }
+      function ukljuci() {
+        if (!podrzan()) { toast("Ovaj pregledač ne podržava razgovor glasom. Otkucajte pitanje."); return; }
+        otkljucaj(); uzivo = true; if (ui) { ui.hidden = false; ui.classList.add("na"); } box.classList.add("pa-voice"); slusajUzivo();
+      }
+      function iskljuci() { uzivo = false; posle = null; zatvoriMic(); stani(true); postavi("stoji"); if (ui) { ui.classList.remove("na"); ui.hidden = true; } box.classList.remove("pa-voice"); }
+      // glasovna poruka: dodir počinje snimanje, drugi dodir šalje
+      function poruka() {
+        if (!podrzan()) { toast("Ovaj pregledač ne podržava snimanje. Otkucajte pitanje."); return; }
+        if (snima) { snima.stop(); return; }
+        otkljucaj(); micB.classList.add("on"); qi.placeholder = "Snimam… dodirni ponovo da pošalješ";
+        snimi(false, function (b) {
+          micB.classList.remove("on"); qi.placeholder = "Pitajte bilo šta o vestima...";
+          if (!b) return;
+          qi.placeholder = "Prepisujem…";
+          prepisi(b).then(function (q) { qi.placeholder = "Pitajte bilo šta o vestima..."; if (q) pitaj(q); }).catch(function (e) { qi.placeholder = "Pitajte bilo šta o vestima..."; toast(e.message || "Nisam razumeo snimak"); });
+        });
+      }
+      if (micB) micB.addEventListener("click", poruka);
+      $$("[data-pa-live]", box).forEach(function (b) { b.addEventListener("click", function () { uzivo ? iskljuci() : ukljuci(); }); });
+      if (orb) orb.addEventListener("click", function () { if (stanjeG === "govori") { stani(true); posle = null; slusajUzivo(); } else if (stanjeG === "slusa" && snima) { snima._rucno = true; snima.stop(); } else if (stanjeG === "stoji") { uzivo = true; slusajUzivo(); } });
+      $$("[data-pa-live-x]", box).forEach(function (b) { b.addEventListener("click", iskljuci); });
+      return { dodaj: dodaj, gotovo: gotovo, izgovori: izgovori, iskljuci: iskljuci, stani: stani };
+    })();
+
     /* --- otvaranje i zatvaranje --- */
     function phone() { return !!(mqPhone && mqPhone.matches); }
     function open(focus) {
@@ -567,6 +701,7 @@
       if (focus !== false && !(window.matchMedia && matchMedia("(pointer: coarse)").matches)) setTimeout(function () { qi.focus(); }, 60);
     }
     function close() {
+      Glas.iskljuci();
       box.classList.remove("pa-on"); fab.setAttribute("aria-expanded", "false");
       document.documentElement.classList.remove("pa-lock");
       var t = mqRed && mqRed.matches ? 0 : 320;

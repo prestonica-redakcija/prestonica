@@ -186,14 +186,22 @@
     <span class="pa-grab" aria-hidden="true"></span>
     <header class="pa-head">
       <span class="pa-mark" aria-hidden="true">P<i>.</i></span>
-      <div class="pa-ht"><h2 id="pa-h">Pitaj Prestonicu</h2><p>AI asistent odgovara na osnovu naših tekstova</p></div>
+      <div class="pa-ht"><h2 id="pa-h">Pitaj Prestonicu</h2><p>Pitaj glasom ili kucaj, odgovara odmah</p></div>
       <button class="pa-hb" type="button" data-pa-new aria-label="Novi razgovor" title="Novi razgovor"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <button class="pa-hb" type="button" data-pa-close aria-label="Zatvori asistenta" title="Zatvori"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     </header>
     <div class="pa-log" id="pa-log" role="log" aria-live="polite" aria-relevant="additions"></div>
+    <div class="pa-uz" data-s="stoji" hidden>
+      <button class="pa-orb" type="button" aria-label="Prekini ili pričaj"><i></i><i></i><i></i><span class="pa-mark" aria-hidden="true">P<i>.</i></span></button>
+      <p class="pa-ls" aria-live="polite">Dodirni da pričaš</p>
+      <p class="pa-lt"></p>
+      <button class="pa-lx" type="button" data-pa-live-x>Završi razgovor</button>
+    </div>
     <form class="pa-form" id="pa-form" autocomplete="off">
       <label class="sr" for="pa-q">Vaše pitanje</label>
-      <textarea id="pa-q" name="q" rows="1" maxlength="500" enterkeyhint="send" placeholder="Pitajte bilo šta o vestima..."></textarea>
+      <textarea id="pa-q" name="q" rows="1" maxlength="600" enterkeyhint="send" placeholder="Pitajte bilo šta o vestima..."></textarea>
+      <button class="pa-mic" type="button" data-pa-mic aria-label="Glasovna poruka: dodirni, pričaj, dodirni ponovo" title="Glasovna poruka"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></button>
+      <button class="pa-golive" type="button" data-pa-live aria-label="Razgovor glasom uživo" title="Razgovor uživo"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg></button>
       <button class="pa-send" type="submit" aria-label="Pošalji pitanje"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </form>
     <p class="pa-note">Odgovore piše veštačka inteligencija i mogu da sadrže greške. Proverite u navedenim tekstovima.</p>
