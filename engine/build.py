@@ -290,9 +290,14 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     # Skupština: prenos uživo, razgovor čitalaca i sve o parlamentu na jednom mestu
     # Kada prenos Skupštine nije dostupan, glavni plejer preuzima naš snimak sednice
     _sk_nas = _ski["nasi"][0] if _ski["nasi"] else None
+    # Videoteka Skupštine: svi snimci od 1. novembra (Skupština briše svoje prenose, ovo je trajan zapis)
+    from . import videoteka as _vt
+    _vtk = _vt.sastavi(root, state, tz, pravila.blokira)
     render("skupstina.html", "skupstina.html", sk=state.get("skupstina") or {}, sk_vesti=_ski["vesti"][:40], sk_objave=_ski["objave"][:30],
-           sk_nasi=_ski["nasi"][:9], sk_nas=_sk_nas,
+           sk_nasi=_ski["nasi"][:9], sk_nas=_sk_nas, sk_vteka=_vtk[:6], sk_vteka_n=len(_vtk),
            sk_snimci=_ski["snimci"][:12], active="skupstina", title="Skupština uživo", kom=cfg.portal.get("komentari") or {})
+    if _vtk:
+        render("skupstina-videoteka.html", "skupstina-videoteka.html", vt=_vt.strana(_vtk), active="skupstina", title="Videoteka Skupštine")
     if api and polls:
         render("ankete.html", "ankete.html", polls=polls[:120], active="ankete", title="Ankete čitalaca")
     (out / "ankete.json").write_text(json.dumps([{"id": p["id"], "opcije": len(p["opcije"]), "kraj": p["kraj"]} for p in polls[:60]],
@@ -472,7 +477,8 @@ def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = N
         f"<link>{base}</link><description>{escape(cfg.portal.get('slogan', ''))}</description><language>sr</language>{''.join(items)}</channel></rss>",
         encoding="utf-8",
     )
-    urls = ["", "beograd.html", "najnovije.html", "analize.html", "licnosti.html", "video.html"] + [f"{k}.html" for k in cfg.rubrike] + [a["_url"] for a in arts] + (extra or [])
+    urls = ["", "beograd.html", "najnovije.html", "analize.html", "licnosti.html", "video.html", "skupstina.html"] + (
+        ["skupstina-videoteka.html"] if (out / "skupstina-videoteka.html").exists() else []) +[f"{k}.html" for k in cfg.rubrike] + [a["_url"] for a in arts] + (extra or [])
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{base}{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")

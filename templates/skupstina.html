@@ -48,6 +48,35 @@
   </div>
 </section>
 
+{% if sk_vteka %}
+<section class="sk-sec vt-teaser">
+  <div class="vt-tz-head">
+    <div>
+      <span class="vt-eyebrow">Videoteka</span>
+      <h2>Skupština na snimku</h2>
+      <p>{{ sk_vteka_n }} snimaka sednica, izjava i priloga od 1. novembra. Skupština briše svoje prenose, ovde ostaju.</p>
+    </div>
+    <a class="btn btn-primary vt-tz-all" href="{{ root }}skupstina-videoteka.html">Cela videoteka <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="vt-grid vt-grid-tz">
+    {% for v in sk_vteka %}
+    <article class="vt-card vt-{{ v.vrsta }}">
+      <a class="vt-th" href="{{ root }}skupstina-videoteka.html#v={{ v.id }}" aria-label="Pusti snimak: {{ v.naslov }}">
+        <img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+        <span class="vt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></span>
+        <span class="vt-badge">{{ v._vrsta_n }}</span>
+        {% if v._traj %}<span class="vt-dur">{{ v._traj }}</span>{% endif %}
+      </a>
+      <div class="vt-bd">
+        <h3 class="vt-h"><a href="{{ root }}skupstina-videoteka.html#v={{ v.id }}">{{ v.naslov }}</a></h3>
+        <p class="vt-meta"><span class="vt-ch">{{ v.kanal }}</span><span class="vt-dot" aria-hidden="true"></span><span>{{ v._dan_n }}</span></p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
 {% if sk_vesti %}
 <section class="sk-sec">
   {{ shead('Najnovije iz Skupštine') }}
