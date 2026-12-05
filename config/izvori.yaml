@@ -91,10 +91,10 @@ izvori:
   - {id: nps-yt,       naziv: Narodni pokret Srbije, youtube_kanal: UCMcEyUEVMBONmsi-JoQM_eg, url: "https://www.youtube.com/@Narodni.Pokret.Srbije", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: true}
   # Zvanični kanali stranaka (isto pravilo za sve). Isključeni čekaju tačan link kanala.
   - {id: sns-yt,  naziv: Srpska napredna stranka, youtube_kanal: UC00LEcknopICxyghUArwjXw, url: "https://www.youtube.com", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: true}
-  - {id: nls-yt,  naziv: Novo lice Srbije,        youtube_trazi: "Novo lice Srbije",        url: "https://www.youtube.com", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: false}
+  - {id: nls-yt,  naziv: Novo lice Srbije,        youtube_trazi: "Novo lice Srbije",        url: "https://www.youtube.com", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: true}  # 5.12. urednik N3: kanal se nalazi po punom imenu u naslovu kanala
   - {id: ssp-yt,  naziv: Stranka slobode i pravde, youtube_kanal: UC7iN3ZMQnIlpousnUdcfOeA, url: "https://www.youtube.com/@strankaslobodeipravde-ssp", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: true}
   - {id: kreni-promeni-yt, naziv: Kreni-Promeni,  youtube_kanal: UCjb7sykA1PL6trr5R7xDHhg, url: "https://www.youtube.com/@kreni.promeni", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: true}
-  - {id: sps-yt,  naziv: Socijalistička partija Srbije, youtube_trazi: "Socijalistička partija Srbije", url: "https://www.youtube.com", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: false}
+  - {id: sps-yt,  naziv: Socijalistička partija Srbije, youtube_trazi: "Socijalistička partija Srbije", url: "https://www.youtube.com", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: true}  # 5.12. urednik N3: kanal se nalazi po punom imenu u naslovu kanala
   - {id: dveri-yt, naziv: Dveri,                  youtube_trazi: "Dveri",                    url: "https://www.youtube.com", rubrika: politika, spektar: stranka, poverenje: 0.50, tip: izjava, ukljucen: false}
   - {id: bez-cenzure,  naziv: Bez cenzure,   youtube_kanal: UCMp8c8qd5XT8H17Y7xC_YFw, url: "https://www.youtube.com/@BezCenzure",  rubrika: politika, spektar: desnica, poverenje: 0.45, tip: izjava, ukljucen: true}
 
