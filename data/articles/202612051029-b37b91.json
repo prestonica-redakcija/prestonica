@@ -41,7 +41,7 @@
   "sremska mitrovica nesreća"
  ],
  "published": "2026-12-05T09:29:39.709509+00:00",
- "updated": "2026-12-05T09:29:39.709509+00:00",
+ "updated": "2026-12-05T09:44:31.832468+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -54,11 +54,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4445855-muskarac-68-poginuo-u-stravicnoj-nesreci-kod-sida-automobil-sleteo-s-puta-i-prevrnuo-se-na-krov",
    "title": "Muškarac (68) poginuo u stravičnoj nesreći kod Šida: Automobil sleteo s puta i prevrnuo se na krov",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10182359/teska-saobracajna-nesreca-kod-sida-poginuo-muskarac",
+   "title": "AUTOMOBIL SE PREVRNUO NA KROV KOD ŠIDA, STRADAO MUŠKARAC! Žena izgubila kontrolu nad vozilom i sletela s puta - dve osobe povređene!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "AUTOMOBILI SE PREVRTALI NA KROV I SLETALI U KANALE, KAMION PROKLIZAO: Opšti haos na putevima širom Srema – ledena kiša okovala kolovoz, nizale se nesreće",
-  "Muškarac (68) poginuo u stravičnoj nesreći kod Šida: Automobil sleteo s puta i prevrnuo se na krov"
+  "Muškarac (68) poginuo u stravičnoj nesreći kod Šida: Automobil sleteo s puta i prevrnuo se na krov",
+  "AUTOMOBIL SE PREVRNUO NA KROV KOD ŠIDA, STRADAO MUŠKARAC! Žena izgubila kontrolu nad vozilom i sletela s puta - dve osobe povređene!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Ledena kiša u Sremu: auto-put kod Rume zatvoren dva sata, kod Šida poginuo muškarac (68)"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
