@@ -1309,3 +1309,40 @@ img.img-bad{content:url("data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAA
 }
 @media (max-width:760px) and (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pk-fx{--pc:#4fc79a}:root:not([data-theme="light"]) .pk-gas{--pc:#f0a35a}:root:not([data-theme="light"]) .pk-sk{--pc:#f07078}:root:not([data-theme="light"]) .pk-poll{--pc:#b896f0}:root:not([data-theme="light"]) .pk-nl{--pc:#c9d6f0}:root:not([data-theme="light"]) .pk-btn{color:#0c1322}}
 @media (prefers-reduced-motion: reduce){.puls-on i,.pk-dot{animation:none}}
+
+/* ---------- sirok ekran v5.1: svetski sat, fudbal danas, berze ---------- */
+@media (min-width:1680px) and (hover:hover) and (pointer:fine){
+.g-l{justify-content:flex-start}
+.g-map{width:64%;margin:0 auto}
+.g-cap{margin:10px 0 16px;font-size:13px}
+.g-side,.g-live{border-radius:2px;border-color:var(--line);background:color-mix(in srgb,var(--surface-2) 55%,var(--bg))}
+.g-h{font-weight:700;letter-spacing:.16em;color:var(--ink)}
+.g-h::after{height:1px;background:var(--line);opacity:1}
+.g-clocks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.g-clocks li{display:grid;justify-items:center;gap:2px;padding:7px 2px;background:var(--bg);font:600 9.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.g-clocks b{font:700 15px var(--sans);color:var(--ink);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.g-clocks .g-me{background:var(--navy);color:rgba(255,255,255,.7)} .g-clocks .g-me b{color:#fff}
+.g-mt{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.g-m{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 8px;padding:6px 8px;background:var(--bg);border-left:3px solid var(--line)}
+.g-ml{grid-column:1/-1;font:700 9px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.g-mr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;font:600 12.5px var(--sans);color:var(--ink-2)}
+.g-mr .g-tm:first-child{text-align:right}
+.g-tm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g-sc{font:700 13.5px var(--sans);color:var(--ink);font-variant-numeric:tabular-nums;min-width:40px;text-align:center}
+.g-st{font:700 10px var(--sans);font-style:normal;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em}
+.g-uzivo{border-left-color:#1d8a4e;background:color-mix(in srgb,#1d8a4e 9%,var(--bg))}
+.g-uzivo .g-st{color:#1d8a4e} .g-uzivo .g-sc{color:#1d8a4e}
+.g-kraj{opacity:.75}
+.g-tabs{display:inline-flex;gap:2px;margin-left:auto;order:2}
+.g-h:has(.g-tabs)::after{display:none}
+.g-tabs i{font:700 9.5px var(--sans);font-style:normal;letter-spacing:.1em;padding:3px 6px;color:var(--ink-3);background:var(--bg)}
+.g-tabs i.on{background:var(--navy);color:#fff}
+.g-mkl{display:none}.g-mkl.on{display:grid}
+.g-mk .g-list li{font-size:12.5px}
+.g-mk .g-list li:first-child b{color:var(--ink-2)}
+.g-mk em{font:700 11px var(--sans);font-style:normal;min-width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.g-mk em.up{color:#1d8a4e}.g-mk em.dn{color:#c0392b}
+.g-mk li.g-flash b{animation:g-fl 1s}
+@keyframes g-fl{0%{color:var(--brand)}}
+}
+@media (min-width:1680px) and (prefers-color-scheme: dark){:root:not([data-theme="light"]) .g-uzivo .g-st,:root:not([data-theme="light"]) .g-uzivo .g-sc,:root:not([data-theme="light"]) .g-mk em.up{color:#5fd08a}:root:not([data-theme="light"]) .g-mk em.dn{color:#ff7a70}:root:not([data-theme="light"]) .g-clocks .g-me,:root:not([data-theme="light"]) .g-tabs i.on{background:#24407a}}

@@ -584,3 +584,21 @@ q("[data-p-temp]").textContent=Math.round(c.temperature_2m)+"°";q("[data-p-opis
 if(j.daily)q("[data-p-mm]").textContent="danas "+Math.round(j.daily.temperature_2m_min[0])+"° / "+Math.round(j.daily.temperature_2m_max[0])+"°"}).catch(function(){});
 var ic=q("[data-p-ico]");if(ic&&!ic.innerHTML)ic.innerHTML=ico(3);
 fetch("https://kurs.resenje.org/api/v1/rates/today").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.rates)return;j.rates.forEach(function(x){var v=(x.exchange_middle/(x.parity||1)).toFixed(2).replace(".",",");if(x.code==="EUR")q("[data-p-eur]").textContent=v;if(x.code==="USD")q("[data-p-usd]").textContent="USD "+v})}).catch(function(){})})();
+
+/* Siroki ekran: svetski sat, berze (smena SAD, Evropa, kripto; kripto uživo) i fudbal uživo (ESPN) */
+(function(){var g=document.querySelector(".gutters");if(!g||!window.matchMedia||!window.matchMedia("(min-width:1680px)").matches)return;
+function sat(){g.querySelectorAll("[data-g-clocks] li").forEach(function(li){try{li.querySelector("b").textContent=new Date().toLocaleTimeString("sr-RS",{timeZone:li.getAttribute("data-tz"),hour:"2-digit",minute:"2-digit",hour12:false})}catch(e){}})}
+sat();setInterval(sat,15000);
+var mk=g.querySelector("[data-g-mk]");
+if(mk){var gr=["sad","eu","kr"],i=0;function show(k){mk.querySelectorAll(".g-tabs i").forEach(function(x){x.classList.toggle("on",x.getAttribute("data-t")===k)});mk.querySelectorAll(".g-mkl").forEach(function(x){x.classList.toggle("on",x.getAttribute("data-gr")===k)})}
+setInterval(function(){i=(i+1)%gr.length;show(gr[i])},8000);
+function fmt(v){return (v>=100000?Math.round(v).toLocaleString("sr-RS"):v.toLocaleString("sr-RS",{minimumFractionDigits:2,maximumFractionDigits:2})).replace(/ |\./g," ")}
+function kripto(){fetch("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd&include_24hr_change=true").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j)return;
+[["BTC-USD","bitcoin"],["ETH-USD","ethereum"],["SOL-USD","solana"]].forEach(function(p){var li=mk.querySelector('[data-sym="'+p[0]+'"]'),d=j[p[1]];if(!li||!d)return;var b=li.querySelector("b"),e=li.querySelector("em"),n="$"+fmt(d.usd);if(b.textContent!==n){b.textContent=n;li.classList.remove("g-flash");void li.offsetWidth;li.classList.add("g-flash")}
+var c=d.usd_24h_change||0;e.textContent=(c>=0?"+":"")+c.toFixed(2).replace(".",",")+"%";e.className=c>=0?"up":"dn"})}).catch(function(){})}
+kripto();setInterval(kripto,60000)}
+var ft=g.querySelector("[data-g-ft]");
+if(ft){function osvezi(){var lige={};ft.querySelectorAll("[data-ev]").forEach(function(li){lige[li.getAttribute("data-ev").split(":")[0]]=1});
+Object.keys(lige).forEach(function(k){fetch("https://site.api.espn.com/apis/site/v2/sports/soccer/"+k+"/scoreboard").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.events)return;j.events.forEach(function(e){var li=ft.querySelector('[data-ev="'+k+":"+e.id+'"]');if(!li)return;var c=e.competitions[0],t={};c.competitors.forEach(function(x){t[x.homeAway]=x});var st=e.status.type,s=st.state==="in"?"uzivo":st.completed?"kraj":"uskoro";
+li.className="g-m g-"+s;if(s!=="uskoro")li.querySelector(".g-sc").textContent=(t.home.score||"0")+":"+(t.away.score||"0");li.querySelector(".g-st").textContent=s==="uzivo"?(e.status.displayClock||"uživo"):s==="kraj"?"kraj":""})}).catch(function(){})})}
+setInterval(osvezi,60000);setTimeout(osvezi,3000)}})();

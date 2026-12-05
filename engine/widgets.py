@@ -118,3 +118,98 @@ def _vreme_met() -> dict | None:
 
 def vreme() -> dict | None:
     return _vreme_om() or _vreme_met()
+
+
+# ---------------------------------------------------------------------------
+# Berze, kripto i fudbal za bocna polja na sirokom ekranu (Daniel, 5.12.2026)
+# ---------------------------------------------------------------------------
+TRZISTA = (
+    ("sad", "S&P 500", "^GSPC"), ("sad", "Nasdaq", "^IXIC"), ("sad", "Nvidia", "NVDA"), ("sad", "Apple", "AAPL"),
+    ("sad", "Microsoft", "MSFT"), ("sad", "Alphabet", "GOOGL"), ("sad", "Amazon", "AMZN"), ("sad", "Meta", "META"),
+    ("sad", "Tesla", "TSLA"), ("sad", "Broadcom", "AVGO"), ("sad", "Palantir", "PLTR"), ("sad", "AMD", "AMD"),
+    ("eu", "Euro Stoxx 50", "^STOXX50E"), ("eu", "DAX", "^GDAXI"), ("eu", "ASML", "ASML.AS"), ("eu", "SAP", "SAP.DE"),
+    ("eu", "LVMH", "MC.PA"), ("eu", "Siemens", "SIE.DE"), ("eu", "Novo Nordisk", "NOVO-B.CO"), ("eu", "Airbus", "AIR.PA"),
+    ("kr", "Bitcoin", "BTC-USD"), ("kr", "Ethereum", "ETH-USD"), ("kr", "Solana", "SOL-USD"), ("kr", "Zlato", "GC=F"),
+    ("kr", "Nafta Brent", "BZ=F"),
+)
+VALUTA = {"USD": "$", "EUR": "€", "DKK": "kr"}
+
+
+def _yahoo(sym: str) -> dict | None:
+    try:
+        r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(sym)}",
+                         params={"range": "1d", "interval": "1d"}, timeout=8,
+                         headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"})
+        m = r.json()["chart"]["result"][0]["meta"]
+        p, pc = float(m["regularMarketPrice"]), float(m.get("chartPreviousClose") or m.get("previousClose") or 0)
+        return {"cena": p, "promena": round((p - pc) / pc * 100, 2) if pc else 0.0, "valuta": m.get("currency", "USD")}
+    except Exception:
+        return None
+
+
+def trzista() -> list[dict]:
+    """Cene sa berzi (kasne do 15 min). Keš 10 min; ako izvor ne radi, poslednje poznato stanje."""
+    import json
+    import time
+    from concurrent.futures import ThreadPoolExecutor
+    from .config import ROOT
+    cf = ROOT / ".og-cache" / "trzista.json"
+    try:
+        if cf.exists() and time.time() - cf.stat().st_mtime < 600:
+            return json.loads(cf.read_text(encoding="utf-8"))
+    except Exception:
+        pass
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        res = list(ex.map(lambda t: _yahoo(t[2]), TRZISTA))
+    out = []
+    for (grupa, ime, sym), d in zip(TRZISTA, res):
+        if d:
+            out.append({"grupa": grupa, "ime": ime, "sym": sym, "cena": d["cena"], "promena": d["promena"],
+                        "znak": VALUTA.get(d["valuta"], "" if sym.startswith("^") else d["valuta"] + " ")})
+    if len(out) >= 6:
+        try:
+            cf.parent.mkdir(parents=True, exist_ok=True)
+            cf.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+        except Exception:
+            pass
+        return out
+    try:
+        return json.loads(cf.read_text(encoding="utf-8")) if cf.exists() else []
+    except Exception:
+        return []
+
+
+FUDBAL_LIGE = (("srb.1", "Superliga"), ("uefa.champions", "Liga šampiona"), ("uefa.europa", "Liga Evrope"),
+               ("uefa.europa.conf", "Liga konferencije"), ("eng.1", "Premijer liga"), ("esp.1", "La Liga"),
+               ("ita.1", "Serija A"), ("ger.1", "Bundesliga"), ("fra.1", "Liga 1"))
+SRB_KLUBOVI = ("Crvena zvezda", "Red Star", "Partizan", "Vojvodina", "TSC", "Čukarički", "Radnički")
+
+
+def fudbal() -> list[dict]:
+    """Današnje utakmice glavnih liga (ESPN, javni podaci). Uživo prvo, pa srpski klubovi, pa po vremenu."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/Belgrade")
+    dan = datetime.now(tz).strftime("%Y%m%d")
+    out = []
+    for kod, liga in FUDBAL_LIGE:
+        try:
+            r = requests.get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{kod}/scoreboard", params={"dates": dan}, timeout=6)
+            for e in r.json().get("events", []):
+                c = e["competitions"][0]
+                tim = {x["homeAway"]: x for x in c["competitors"]}
+                st = e["status"]["type"]
+                stanje = "uzivo" if st.get("state") == "in" else ("kraj" if st.get("completed") else "uskoro")
+                pocetak = datetime.fromisoformat(e["date"].replace("Z", "+00:00")).astimezone(tz)
+                d, g = tim.get("home", {}), tim.get("away", {})
+                out.append({"liga": liga, "kod": kod, "id": e.get("id"), "stanje": stanje,
+                            "min": e["status"].get("displayClock", "") if stanje == "uzivo" else "",
+                            "sat": pocetak.strftime("%H:%M"),
+                            "d": d.get("team", {}).get("shortDisplayName") or d.get("team", {}).get("displayName", ""),
+                            "g": g.get("team", {}).get("shortDisplayName") or g.get("team", {}).get("displayName", ""),
+                            "dg": d.get("score", ""), "gg": g.get("score", "")})
+        except Exception:
+            continue
+    red = {"uzivo": 0, "uskoro": 1, "kraj": 2}
+    out.sort(key=lambda m: (red[m["stanje"]], 0 if any(k in m["d"] + m["g"] for k in SRB_KLUBOVI) or m["kod"] == "srb.1" else 1, m["sat"]))
+    return out[:12]
