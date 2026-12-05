@@ -38,7 +38,7 @@
   "zvezda železničar marakana"
  ],
  "published": "2026-12-05T17:10:53.167317+00:00",
- "updated": "2026-12-05T17:25:46.250130+00:00",
+ "updated": "2026-12-05T17:40:44.638378+00:00",
  "sources": [
   {
    "name": "Meridian sport",
@@ -57,12 +57,26 @@
    "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/290950/rijera-i-kokovic-posle-duela-zvezde-i-zeleznicara/vest",
    "title": "Rijera: \"Poslali smo poruku svim rivalima\"; Koković: \"Zvezda je kvalitetom mnogo ispred nas\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1677952/radomir-kokovic-zeleznicar-pancevo-crvena-zvezda-superliga-srbije-izjava-sport-najnovije-vesti",
+   "title": "Koković iskren posle poraza: Zvezda je bila mnogo bolja, trenutno je kvalitetnija od nas",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/domaci-fudbal/kokovic-zvezda-mnogo-kvalitetnija-od-nas-589642",
+   "title": "Koković: \"Zvezda mnogo kvalitetnija od nas\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Koković realan: Zvezda mnogo kvalitetnija od nas",
   "Radomir Koković iskren nakon poraza Železničara od Zvezde: \"Kvalitetom su ispred, malo smo i potrošeni...\"",
-  "Rijera: \"Poslali smo poruku svim rivalima\"; Koković: \"Zvezda je kvalitetom mnogo ispred nas\""
+  "Rijera: \"Poslali smo poruku svim rivalima\"; Koković: \"Zvezda je kvalitetom mnogo ispred nas\"",
+  "Koković iskren posle poraza: Zvezda je bila mnogo bolja, trenutno je kvalitetnija od nas",
+  "Koković: \"Zvezda mnogo kvalitetnija od nas\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,6 +89,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:FK_%C5%BDelezni%C4%8Dar_Pan%C4%8Devo_jersey_Laslovarga_(5).jpg",
   "alt": "Koković posle 0:3 od Zvezde: Železničar na zimsku pauzu kao trećeplasirani"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
