@@ -38,7 +38,7 @@
   "zimska služba beograd"
  ],
  "published": "2026-12-06T13:30:16.039714+00:00",
- "updated": "2026-12-06T13:59:46.810259+00:00",
+ "updated": "2026-12-06T14:44:21.902749+00:00",
  "sources": [
   {
    "name": "N1",
@@ -63,13 +63,20 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4446431-grad-beograd-se-oglasio-o-situaciji-na-ulicama-glavnog-grada",
    "title": "Grad Beograd se oglasio o situaciji na ulicama glavnog grada:",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303939/grad-beograd-sve-gradske-sluzbe-angazovane-na-ublazavanju-posledica-vremena/vest",
+   "title": "Grad Beograd: Sve gradske službe angažovane na ublažavanju posledica vremena",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Grad Beograd konačno o ledu na ulici: \"Sve gradske službe vanredno angažovane na ublažavanju posledica ekstremnih prilika\"",
   "GRAD BEOGRAD SE KONAČNO OGLASIO O POLEDICI NA ULICAMA: Sve gradske službe vanredno angažovane na ublažavanju posledica ekstremnih vremenskih prilika",
   "Nakon pet dana ledenog vremena oglasio se Grad Beograd: Sve službe u vanrednom režimu",
-  "Grad Beograd se oglasio o situaciji na ulicama glavnog grada:"
+  "Grad Beograd se oglasio o situaciji na ulicama glavnog grada:",
+  "Grad Beograd: Sve gradske službe angažovane na ublažavanju posledica vremena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,6 +89,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:MAN_TGS_33-440_JKP_Beograd_put_1.jpg",
   "alt": "Beograd peti dan zaredom beleži ledene dane, gradske službe vanredno angažovane"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

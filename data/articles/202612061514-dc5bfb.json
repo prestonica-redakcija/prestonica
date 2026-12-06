@@ -39,7 +39,7 @@
   "nestašica struje region"
  ],
  "published": "2026-12-06T14:14:44.548733+00:00",
- "updated": "2026-12-06T14:29:40.863866+00:00",
+ "updated": "2026-12-06T14:44:21.902749+00:00",
  "sources": [
   {
    "name": "N1",
@@ -58,12 +58,26 @@
    "url": "https://nova.rs/vesti/biznis/eps-uputio-apel-gradjanima-da-stede-struju/",
    "title": "EPS uputio hitan apel građanima da štede struju: Cena na tržištu prešla 500 evra po megavat satu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/eps-upozorava-na-otezanu-proizvodnju-uglja-zbog-vremenskih-uslova-i-poziva-na-stednju-struje",
+   "title": "EPS upozorava na otežanu proizvodnju uglja zbog vremenskih uslova i poziva na štednju struje",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/291117/eps-upozorava-potrosnja-raste-a-struja-na-trzistu-premasuje-500-evra/vest",
+   "title": "EPS upozorava: Potrošnja raste, a struja na tržištu premašuje 500 evra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "EPS apeluje na racionalnu potrošnju struje: Otežana proizvodnja uglja, tržišne cene premašuju 500 evra po megavat-satu",
   "EPS PONOVO POSLAO HITAN APEL DA SE ŠTEDI STRUJA: Hladnoća otežala rad u Kolubari, cena na tržištu premašila 500 evra",
-  "EPS uputio hitan apel građanima da štede struju: Cena na tržištu prešla 500 evra po megavat satu"
+  "EPS uputio hitan apel građanima da štede struju: Cena na tržištu prešla 500 evra po megavat satu",
+  "EPS upozorava na otežanu proizvodnju uglja zbog vremenskih uslova i poziva na štednju struje",
+  "EPS upozorava: Potrošnja raste, a struja na tržištu premašuje 500 evra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,6 +89,6 @@
   "local": true,
   "alt": "EPS apeluje na štednju struje: tržišne cene preko 500 evra po megavat-satu"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
