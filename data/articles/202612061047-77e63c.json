@@ -36,7 +36,7 @@
   "nedozvoljeno držanje oružja kazna"
  ],
  "published": "2026-12-06T09:47:04.328465+00:00",
- "updated": "2026-12-06T10:17:03.288107+00:00",
+ "updated": "2026-12-06T10:31:41.884848+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -61,13 +61,27 @@
    "url": "https://n1info.rs/vesti/od-aprila-2027-nova-akcija-predaje-i-legalizacije-oruzja-stroze-kazne-za-nelegalno-posedovanje/",
    "title": "Od aprila 2027. nova akcija predaje i legalizacije oružja, strože kazne za nelegalno posedovanje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/od-aprila-naredne-godine-pocinje-primena-novog-zakona-o-oruzju-kazne-do-12-godina",
+   "title": "Od aprila naredne godine počinje primena novog Zakona o oružju, kazne do 12 godina",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/291061/imate-neprijavljeno-oruzje-u-kuci-od-aprila-stroze-kazne-i-do-12-godina-zatvora/vest",
+   "title": "Imate neprijavljeno oružje u kući? Od aprila strože kazne: I do 12 godina zatvora",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "STIŽE NOVI ZAKON O ORUŽJU I MUNICIJI: Veće kazne za nelegalni posed oružja, MUP se oglasio upozorenjem!",
   "Imate neprijavljeno oružje u kući? MUP najavio promene: Od aprila strože kazne, preti i do 12 godina zatvora",
   "Od aprila naredne godine počinje primena novog Zakona o oružju, kazne do 12 godina",
-  "Od aprila 2027. nova akcija predaje i legalizacije oružja, strože kazne za nelegalno posedovanje"
+  "Od aprila 2027. nova akcija predaje i legalizacije oružja, strože kazne za nelegalno posedovanje",
+  "Od aprila naredne godine počinje primena novog Zakona o oružju, kazne do 12 godina",
+  "Imate neprijavljeno oružje u kući? Od aprila strože kazne: I do 12 godina zatvora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +94,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:MUP_Srbije_tojota_zandarmerija2.jpg",
   "alt": "Novi zakon o oružju i municiji od aprila 2027: tri meseca za predaju ili registraciju oružja"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
