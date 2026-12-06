@@ -37,7 +37,7 @@
   "magla i mraz srbija"
  ],
  "published": "2026-12-05T06:16:10.061513+00:00",
- "updated": "2026-12-06T06:18:57.483770+00:00",
+ "updated": "2026-12-06T06:33:47.731815+00:00",
  "sources": [
   {
    "name": "N1",
@@ -146,6 +146,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4446254-narandzasti-meteo-alarm-u-srbiji-preti-opasna-poledica-najhladnije-na-kopaoniku",
    "title": "Narandžasti meteo-alarm u Srbiji: Preti opasna poledica, najhladnije na Kopaoniku",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303835/rhmz-upozorenje-na-slabe-padavine-koje-ce-se-lediti-na-tlu/vest",
+   "title": "RHMZ: Upozorenje na slabe padavine koje će se lediti na tlu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/rhmz-upozorenje-na-snazi-ledeni-dan-i-nove-padavine-u-najavi-a-evo-kako-izgleda-prognoza-za-sledecu-nedelju/",
+   "title": "RHMZ upozorenje na snazi - ledeni dan i nove padavine u najavi, a evo kako izgleda prognoza za sledeću nedelju",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -166,7 +178,9 @@
   "RHMZ: Tokom noći i sutra očekuju se slabe padavine koje će lediti pri tlu",
   "Još jedan dan u kom poledica širom Srbije može stvarati probleme",
   "Sneg ponovo stiže: RHMZ najavio pad temperature",
-  "Narandžasti meteo-alarm u Srbiji: Preti opasna poledica, najhladnije na Kopaoniku"
+  "Narandžasti meteo-alarm u Srbiji: Preti opasna poledica, najhladnije na Kopaoniku",
+  "RHMZ: Upozorenje na slabe padavine koje će se lediti na tlu",
+  "RHMZ upozorenje na snazi - ledeni dan i nove padavine u najavi, a evo kako izgleda prognoza za sledeću nedelju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -179,7 +193,7 @@
   "alt": "Winding road through misty countryside at dawn",
   "link": "https://unsplash.com/@pino_rumbero"
  },
- "novo_od_pisanja": 4,
+ "novo_od_pisanja": 6,
  "boost": 1.6,
  "prepisano": "2026-12-05T20:24:07.571824+00:00",
  "verzija": 4
