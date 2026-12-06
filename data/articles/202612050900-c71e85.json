@@ -37,7 +37,7 @@
   "prognoza za srbiju sneg mraz"
  ],
  "published": "2026-12-05T08:00:27.174857+00:00",
- "updated": "2026-12-06T05:19:39.975557+00:00",
+ "updated": "2026-12-06T06:18:57.483770+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -56,12 +56,19 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1633497/vremenska-prognoza-za-nedelju-6-decembar-2026",
    "title": "Danas oblačno i tmurno! Malo toplije nego juče, ali i dalje hladno - RHMZ objavio šta nas čeka do kraja sedmice!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/303828/u-srbiji-danas-oblacno-i-tmurno-malo-toplije-ali-i-dalje-hladno-ponegde-uz-slab-sneg/vest",
+   "title": "U Srbiji danas oblačno i tmurno, malo toplije ali i dalje hladno, ponegde uz slab sneg",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U Srbiji danas oblačno, hladno i tmurno, temperatura do četiri stepena",
   "Danas oblačno, hladno i tmurno! RHMZ otkrio kakvo nas vreme čeka za vikend, u ovim delovima zemlje će biti i snega",
-  "Danas oblačno i tmurno! Malo toplije nego juče, ali i dalje hladno - RHMZ objavio šta nas čeka do kraja sedmice!"
+  "Danas oblačno i tmurno! Malo toplije nego juče, ali i dalje hladno - RHMZ objavio šta nas čeka do kraja sedmice!",
+  "U Srbiji danas oblačno i tmurno, malo toplije ali i dalje hladno, ponegde uz slab sneg"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +80,6 @@
   "local": true,
   "alt": "Vreme u Srbiji danas: oblačno i hladno, ponegde sneg, u Beogradu do 0 stepeni"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

@@ -44,7 +44,7 @@
   "spisak ulica bez struje beograd"
  ],
  "published": "2026-12-05T05:16:49.608981+00:00",
- "updated": "2026-12-06T05:34:27.112284+00:00",
+ "updated": "2026-12-06T06:18:57.483770+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -69,13 +69,20 @@
    "url": "https://www.espreso.co.rs/vesti/beograd/1633462/iskljucenje-struje-za-6-decembar-2026",
    "title": "Jedna opština i dve adrese na njoj: Spisak isključenja struje za danas",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4446210-planirana-iskljucenja-za-danas-bez-struje-dve-ulice-i-dva-broja-na-vozdovcu",
+   "title": "Planirana isključenja za danas: Bez struje dve ulice i dva broja na Voždovcu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "VAŽNO ZA BEOGRAĐANE! Delovi 3 opštine biće satima BEZ STRUJE: Na Novom Beogradu mrak čak 8 SATI, proverite da li je i vaša ulica na spisku!",
   "Samo jedna ulica na spisku: Ovaj deo Beograda danas bez struje",
   "DANAS ISKLJUČENJA STRUJE NA VOŽDOVCU: Ovo su tačne adrese i vreme",
-  "Jedna opština i dve adrese na njoj: Spisak isključenja struje za danas"
+  "Jedna opština i dve adrese na njoj: Spisak isključenja struje za danas",
+  "Planirana isključenja za danas: Bez struje dve ulice i dva broja na Voždovcu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +95,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_test.jpg",
   "alt": "Beograd: danas planirano isključenje struje na Voždovcu, Čukarici i Novom Beogradu"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
