@@ -44,7 +44,7 @@
   "sneg u beogradu 12. decembar"
  ],
  "published": "2026-12-05T23:23:13.889013+00:00",
- "updated": "2026-12-05T23:23:13.889013+00:00",
+ "updated": "2026-12-06T23:39:25.162438+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -57,11 +57,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1633522/vremenska-prognoza-mirjana-gulan-rhmz",
    "title": "Ovog dana popušta ledeni talas u Srbiji: Meteorološkinja RHMZ otkrila šta nas čeka i kada sneg stiže u Beograd",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/rhmz-izdao-upozorenje-sirom-zemlje-zbog-padavina-sitan-sneg-pravice-na-tlu-poledicu/",
+   "title": "U Srbiji danas hladno sa mrazom i poledicom, ponegde sa snegom",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ledeni talas ne popušta, RHMZ objavio šta nas čeka tokom noći i ranog jutra: Crveni meteoalarm na snazi i dalje na snazi",
-  "Ovog dana popušta ledeni talas u Srbiji: Meteorološkinja RHMZ otkrila šta nas čeka i kada sneg stiže u Beograd"
+  "Ovog dana popušta ledeni talas u Srbiji: Meteorološkinja RHMZ otkrila šta nas čeka i kada sneg stiže u Beograd",
+  "U Srbiji danas hladno sa mrazom i poledicom, ponegde sa snegom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +80,7 @@
   "local": false,
   "alt": "a couple of people walking across a snow covered street",
   "link": "https://unsplash.com/@m_skalij"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
