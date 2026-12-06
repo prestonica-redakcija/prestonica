@@ -36,7 +36,7 @@
   "posipanje soli bolnice beograd"
  ],
  "published": "2026-12-05T20:38:57.165301+00:00",
- "updated": "2026-12-05T21:54:03.341753+00:00",
+ "updated": "2026-12-06T09:32:06.637123+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -67,6 +67,12 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4446226-zima-je-stigla-a-nadlezni-nisu-studenti-pozvali-na-akciju-ciscenja-prilaza-bolnicama",
    "title": "\"Zima je stigla, a nadležni nisu\": Studenti pozvali na akciju čišćenja prilaza bolnicama",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/studenti-organizuju-akciju-ciscenja-prilaza-bolnicama-u-beogradu/",
+   "title": "\"Zajedno protiv leda\": Studenti i građani u akciji čišćenja prilaza bolnicama na više lokacija u Beogradu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -74,7 +80,8 @@
   "Studenti pozvali na akciju čišćenja prilaza bolnicama u nedelju",
   "Studenti pozvali na novu akciju čišćenja prilaza bolnicama u nedelju",
   "Studenti pozvali građane da se pridruže akciji čišćenja zaleđnih prilaza bolnicama u Beogradu: Ovo su lokacije",
-  "\"Zima je stigla, a nadležni nisu\": Studenti pozvali na akciju čišćenja prilaza bolnicama"
+  "\"Zima je stigla, a nadležni nisu\": Studenti pozvali na akciju čišćenja prilaza bolnicama",
+  "\"Zajedno protiv leda\": Studenti i građani u akciji čišćenja prilaza bolnicama na više lokacija u Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,8 +96,8 @@
   "izvor_x": true,
   "alt": "Studenti u blokadi pozvali Beograđane da u nedelju čiste prilaze bolnicama"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-05T21:54:03.341753+00:00",
  "verzija": 2
 }
