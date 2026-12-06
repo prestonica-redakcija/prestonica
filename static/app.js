@@ -1044,3 +1044,6 @@ bar.addEventListener("change",function(){drag=false;if(mod==="au"&&au&&isFinite(
 spB.addEventListener("click",function(){bi=(bi+1)%brz.length;spB.textContent=String(brz[bi]).replace(".",",")+"×";if(au)au.playbackRate=brz[bi];else if(mod==="tts"&&z.classList.contains("on"))govori()});
 addEventListener("pagehide",function(){if("speechSynthesis" in window)speechSynthesis.cancel()});
 if("speechSynthesis" in window)speechSynthesis.getVoices()})();
+
+/* newsletter u podnožju */
+(function(){document.querySelectorAll("form.nl-inline").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var i=f.querySelector("input[type=email]"),m=f.querySelector("[role=status]"),v=(i.value||"").trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){m.textContent="Upišite ispravnu e-adresu, npr. ime@domen.rs";m.className="f5-nl-msg err";i.focus();return}var a=f.getAttribute("data-action");if(!a){m.textContent="Hvala! Javljamo vam se sa prvim izdanjem.";m.className="f5-nl-msg ok";f.classList.add("done");return}var d=new FormData();d.append("email",v);fetch(a,{method:"POST",body:d,mode:"no-cors"}).then(function(){m.textContent="Hvala! Proverite sanduče i potvrdite prijavu.";m.className="f5-nl-msg ok";f.classList.add("done")},function(){m.textContent="Prijava trenutno ne prolazi. Pokušajte ponovo.";m.className="f5-nl-msg err"})})})})();

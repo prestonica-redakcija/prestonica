@@ -172,8 +172,12 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     (out / "static" / f"style.{css_h}.css").write_text(css, encoding="utf-8")
     (out / "static" / f"app.{js_h}.js").write_text(js, encoding="utf-8")
     css_href, js_src = f"static/style.{css_h}.css", f"static/app.{js_h}.js"
+    ik = (root / "static" / "ikone.svg").read_text(encoding="utf-8")
+    ik_h = hashlib.md5(ik.encode("utf-8")).hexdigest()[:10]
+    (out / "static" / f"ikone.{ik_h}.svg").write_text(ik, encoding="utf-8")
+    ikone_href = f"static/ikone.{ik_h}.svg"
     base_ctx = {
-        "portal": cfg.portal, "rubrike": cfg.rubrike, "css_href": css_href, "js_src": js_src, "now": now,
+        "portal": cfg.portal, "rubrike": cfg.rubrike, "css_href": css_href, "js_src": js_src, "ikone_href": ikone_href, "now": now,
         "today": sr_date(now, True), "w": w, "updated": now.strftime("%H:%M"),
         "newsletter": (cfg.portal.get("newsletter") or {}).get("akcija_url", ""),
         "ticker": [a for a in by_date if a["kind"] == "vest"][:6], "domain": cfg.portal.get("domen", ""),
