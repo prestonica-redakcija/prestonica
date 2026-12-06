@@ -614,7 +614,7 @@
         if (!red.length) { svira = false; if (stanjeG === "govori" || stanjeG === "misli") { if (posle === "kraj") { posle = null; if (uzivo) slusajUzivo(); else postavi("stoji"); } } return; }
         svira = true; postavi("govori");
         var t = red.shift(), a = zvuk();
-        a.src = A + "/govor?t=" + encodeURIComponent(pauze(cir(t)).slice(0, 900));
+        a.src = A + "/govor?t=" + encodeURIComponent(pauze(izgovor(cir(t))).slice(0, 900));
         var pr = a.play(); if (pr && pr.catch) pr.catch(function () { sledece(); });
       }
       /* izgovor: ime sajta lepo izgovoreno; ćirilica je isprobana i isključena (CIR = false) */
@@ -629,6 +629,9 @@
         });
       }
       /* kratka pauza na kraju rečenice da se čuje kraj (ElevenLabs <break>), Daniel 6.12.2026 */
+      /* izgovor imena koja glas kvari: samo za glas, tekst na ekranu ostaje isti. Dopuni kad Daniel javi novo ime. */
+      var IZGOVOR = [[/([Mm])ihajl(o|ov)/g, "$1ihail$2"]];
+      function izgovor(t) { IZGOVOR.forEach(function (p) { t = t.replace(p[0], p[1]); }); return t; }
       function pauze(t) { return String(t).replace(/([^\d\s][.!?…])\s+(?=["„“]?[A-ZČĆĐŠŽ])/g, '$1 <break time="0.35s" /> '); }
       function dodaj(t) { t = String(t || "").replace(/\[\d{1,2}(?:\s*,\s*\d{1,2})*\]/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim(); if (!t) return; red.push(t); if (!svira) sledece(); }
       function izgovori(t, rucno) { stani(true); if (rucno) otkljucaj(); var c = String(t || "").replace(/\s*\[w:[^\]]*\]/g, ""), dl = c.match(/[^.!?…]+[.!?…]*\s*/g) || [c], buf = ""; dl.forEach(function (x) { if ((buf + x).length > 380 && buf) { dodaj(buf); buf = ""; } buf += x; }); if (buf) dodaj(buf); posle = "kraj"; }
