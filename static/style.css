@@ -2422,3 +2422,169 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
 @media (max-width:1180px){.tb-kt span{display:none}}
 @media (max-width:900px){.tb-kt{display:none}}
 .pa-rd .pa-full,.pa-rft .pa-full{justify-self:start}
+
+/* =====================================================================
+   v7 (6.12.2026): sve mreže ispod imena, pregled objava, asistent na iPhoneu, pretraga u traci
+   ===================================================================== */
+/* --- red mreža (telefon i tablet; na širokom ekranu mreže su u gornjoj traci) --- */
+.mprev{display:none}
+@media (max-width:1100px){
+  .mast-in .msoc{grid-column:1/-1;justify-self:stretch;display:flex;justify-content:space-between;align-items:center;gap:0;width:100%;max-width:440px;margin:2px auto 0;padding:0 2px 10px;list-style:none}
+  .msoc li+li::before{display:none}
+  .msoc li{position:relative;display:flex}
+  .msoc .ms-b{position:relative;display:inline-flex;align-items:center;justify-content:center;width:clamp(36px,10.2vw,44px);height:clamp(36px,10.2vw,44px);border-radius:50%;
+    color:var(--ink);background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 6px 14px -12px rgba(13,23,48,.5);
+    transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease);-webkit-tap-highlight-color:transparent}
+  .msoc a.ms-b:active{transform:scale(.92)}
+  .msoc a.ms-b.on{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 10px 22px -12px rgba(13,23,48,.7)}
+  .msoc a.ms-b.on::after{content:"";position:absolute;left:50%;bottom:-17px;width:12px;height:12px;margin-left:-6px;transform:rotate(45deg);
+    background:var(--mp-bg,#fff);border-left:1px solid var(--mp-brd);border-top:1px solid var(--mp-brd);z-index:2;animation:mp-caret .35s var(--ease) both}
+  @keyframes mp-caret{from{opacity:0;transform:translateY(6px) rotate(45deg)}}
+  .msoc .ms-soon{color:color-mix(in srgb,var(--ink) 40%,transparent);background:transparent;border-style:dashed;border-color:color-mix(in srgb,var(--ink) 22%,transparent);box-shadow:none;cursor:default}
+  .msoc .ms-soon svg{opacity:.75}
+  .msoc .ms-soon em{position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);padding:2px 5px;border-radius:999px;background:var(--surface);border:1px solid color-mix(in srgb,var(--brand) 35%,transparent);
+    color:var(--brand);font:700 7.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;font-style:normal;white-space:nowrap}
+  .msoc .ms-soon.ping{animation:mp-ping .5s var(--ease)}
+  @keyframes mp-ping{20%{transform:translateX(-3px)}45%{transform:translateX(3px)}70%{transform:translateX(-2px)}}
+
+  /* --- pregled objava: beli list koji se spušta ispod ikona, iznad rubrika --- */
+  .mprev{--mp-bg:#fff;--mp-brd:color-mix(in srgb,var(--ink) 10%,transparent);grid-column:1/-1;display:grid;grid-template-rows:0fr;opacity:0;
+    margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px))) 0 calc(-1 * max(16px,env(safe-area-inset-right,0px)));
+    transition:grid-template-rows .46s cubic-bezier(.32,.72,0,1),opacity .3s ease,margin .46s cubic-bezier(.32,.72,0,1)}
+  .mprev[hidden]{display:none}
+  .mprev.on{grid-template-rows:1fr;opacity:1;margin-top:8px}
+  .mprev-in{min-height:0;overflow:hidden}
+  .mprev-box{background:var(--mp-bg);border-top:1px solid var(--mp-brd);border-bottom:1px solid var(--mp-brd);padding:14px 0 16px;box-shadow:0 18px 30px -28px rgba(13,23,48,.55) inset}
+  .mprev-box>*{transition:opacity .14s ease,transform .14s ease}
+  .mprev.swap .mprev-box>*{opacity:0;transform:translateY(4px)}
+  .mp-head{display:flex;align-items:center;gap:10px;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+  .mp-ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff}
+  .mp-ic svg{width:17px;height:17px}
+  .mprev[data-k="instagram"] .mp-ic{background:radial-gradient(circle at 30% 110%,#fdc468 0,#f77737 25%,#e1306c 52%,#833ab4 80%)}
+  .mprev[data-k="youtube"] .mp-ic{background:#e62117}
+  .mprev[data-k="x"] .mp-ic,.mprev[data-k="tiktok"] .mp-ic{background:#0f1115}
+  .mp-who{flex:1;min-width:0;display:grid;gap:2px;line-height:1.15}
+  .mp-who b{font:700 14.5px/1.15 var(--sans);color:var(--ink)}
+  .mp-who small{font:500 11.5px/1.2 var(--sans);color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mp-go{flex:none;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:999px;background:var(--navy);color:#fff!important;font:700 12px/1 var(--sans);text-decoration:none;transition:transform .2s var(--ease),background .2s}
+  .mp-go:active{transform:scale(.95)}
+  .mp-x{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--mp-brd);background:transparent;color:var(--ink-2);cursor:pointer}
+  .mp-track{display:flex;gap:10px;align-items:stretch;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+    padding:14px max(16px,env(safe-area-inset-right,0px)) 2px max(16px,env(safe-area-inset-left,0px));scroll-padding-inline:max(16px,env(safe-area-inset-left,0px))}
+  .mp-track::-webkit-scrollbar{display:none}
+  .mp-track:focus{outline:none}
+  .mp-c{flex:none;scroll-snap-align:start;position:relative;display:flex;text-decoration:none!important;color:var(--ink);border-radius:14px;overflow:hidden;-webkit-tap-highlight-color:transparent;transition:transform .2s var(--ease)}
+  .mp-c:active{transform:scale(.97)}
+  .mp-track.in .mp-c{animation:mp-in .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--n,0) * 45ms)}
+  @keyframes mp-in{from{opacity:0;transform:translateX(14px)}}
+  .mp-ph{position:relative;display:block;background:linear-gradient(135deg,var(--navy),var(--navy-2));overflow:hidden}
+  .mp-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .mp-when{font:500 11px/1 var(--sans);color:var(--ink-3)}
+  /* Instagram: uspravne kartice kao reels */
+  .mp-ig{width:124px;aspect-ratio:9/16;flex-direction:column;justify-content:flex-end;background:var(--navy)}
+  .mp-ig .mp-ph{position:absolute;inset:0}
+  .mp-ig .mp-sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,22,0) 35%,rgba(6,10,22,.55) 62%,rgba(6,10,22,.92))}
+  .mp-badge{position:absolute;top:8px;right:8px;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;color:#fff;background:rgba(6,10,22,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .mp-cap{position:relative;display:grid;gap:7px;padding:10px 9px 10px}
+  .mp-cap b{font:700 12.5px/1.25 var(--display);color:#fff;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+  .mp-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .mp-meta,.mp-meta .mp-when{font:600 10.5px/1 var(--sans);color:rgba(255,255,255,.82)}
+  .mp-meta span{display:inline-flex;align-items:center;gap:3px}
+  /* YouTube */
+  .mp-yt{width:232px;flex-direction:column;gap:8px;border-radius:12px;overflow:visible}
+  .mp-yt .mp-ph{aspect-ratio:16/9;border-radius:12px}
+  .mp-play{position:absolute;left:50%;top:50%;width:46px;height:32px;margin:-16px 0 0 -23px;border-radius:9px;display:grid;place-items:center;background:#e62117;color:#fff;box-shadow:0 8px 18px -8px rgba(0,0,0,.6)}
+  .mp-txt{display:grid;gap:5px;padding:0 2px}
+  .mp-txt b{font:700 13.5px/1.28 var(--display);color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  /* X */
+  .mp-xp{width:256px;flex-direction:column;gap:9px;padding:12px;background:var(--surface);border:1px solid var(--mp-brd)}
+  .mp-xh{display:flex;align-items:center;gap:8px}
+  .mp-xh>span:last-child{display:grid;gap:2px;min-width:0}
+  .mp-xh b{font:700 13px/1.1 var(--sans)}
+  .mp-xh small{font:500 11px/1.1 var(--sans);color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mp-av{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font:800 14px/1 var(--mark,var(--display))}
+  .mp-av i{font-style:normal;color:#f07078}
+  .mp-xt{font:500 14px/1.35 var(--text,Georgia,serif);color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .mp-xi{position:relative;display:block;margin-top:auto;aspect-ratio:16/8;border-radius:10px;overflow:hidden;background:var(--surface-2)}
+  .mp-xi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  /* "Sve objave" i prazno */
+  .mp-all{width:112px;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;border:1.5px dashed color-mix(in srgb,var(--ink) 18%,transparent);background:transparent}
+  .mp-ig~.mp-all{aspect-ratio:9/16;width:110px}
+  .mp-all-ic{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff}
+  .mp-all b{font:700 13px/1.1 var(--sans)}
+  .mp-all small{font:500 10.5px/1.2 var(--sans);color:var(--ink-3)}
+  .mp-all-go{color:var(--brand);margin-top:2px}
+  .mp-empty{width:100%;align-items:center;gap:12px;padding:14px;background:var(--surface);border:1px solid var(--mp-brd)}
+  .mp-e-ic{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:#fff}
+  .mp-e-t{flex:1;min-width:0;display:grid;gap:3px}
+  .mp-e-t b{font:700 14px/1.2 var(--sans)}
+  .mp-e-t small{font:500 12px/1.3 var(--sans);color:var(--ink-3)}
+  .mp-e-go{flex:none;display:inline-flex;align-items:center;gap:4px;height:34px;padding:0 12px;border-radius:999px;background:var(--brand);color:#fff;font:700 12.5px/1 var(--sans)}
+  .mp-load{display:flex;gap:6px;padding:40px 0;margin:0 auto}
+  .mp-load i{width:7px;height:7px;border-radius:50%;background:var(--ink-3);animation:pa-dot 1.1s ease-in-out infinite}
+  .mp-load i:nth-child(2){animation-delay:.15s}.mp-load i:nth-child(3){animation-delay:.3s}
+}
+@media (max-width:1100px) and (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mprev{--mp-bg:var(--surface-2)}}
+:root[data-theme="dark"] .mprev{--mp-bg:var(--surface-2)}
+@media (max-width:620px){
+  .mast-in>.mprev{animation:none}
+}
+@media (prefers-reduced-motion:reduce){.mprev,.mprev-box>*,.mp-track.in .mp-c,.msoc a.ms-b.on::after{transition:none!important;animation:none!important}}
+
+/* --- pretraga u traci posle skrola (telefon): rezultati ispod trake, pun tekst, bez providnosti --- */
+@media (max-width:620px){
+  .mbar-s .ls-drop{position:fixed;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 62px);width:auto;
+    max-height:calc(100vh - env(safe-area-inset-top,0px) - 90px);max-height:calc(100dvh - env(safe-area-inset-top,0px) - 90px);
+    background:var(--surface)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 24px 50px -20px rgba(13,23,48,.55)!important}
+  .mbar-s .ls-drop span,.mbar-s .ls-drop b,.mbar-s .ls-drop small{white-space:normal;overflow:visible;text-overflow:clip}
+  .ls-drop b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .ls-drop a{align-items:flex-start}
+  .mast-in .msearch .ls-drop{background:var(--surface)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 24px 50px -20px rgba(13,23,48,.5)!important;
+    max-height:calc(100dvh - 200px)}
+  .mbar-s{background:var(--surface)!important;border:1.5px solid color-mix(in srgb,var(--ink) 20%,transparent)!important;color:var(--ink)}
+  .mbar-s svg{color:var(--brand);flex:none}
+  .mbar-s:focus-within{border-color:var(--navy)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 14%,transparent)}
+}
+
+/* --- Pitaj Prestonicu na telefonu: nikad ispod sata, nikad iza tastature, glatko gore-dole --- */
+.pa .pa-i-up,.pa .pa-i-dn{display:none}
+@media (max-width:620px){
+  .pa-panel{height:min(80dvh,700px);max-height:calc(var(--pa-vh,100dvh) - var(--pa-top,0px) - 10px);min-height:0;
+    transition:transform .46s cubic-bezier(.32,1.18,.5,1),height .42s cubic-bezier(.32,.72,0,1),bottom .28s cubic-bezier(.32,.72,0,1),border-radius .3s ease,padding .3s ease}
+  .pa-low .pa-panel{height:min(380px,50dvh);max-height:50dvh}
+  /* uvećano: ceo ekran, ali sadržaj počinje ispod sata i Dynamic Islanda */
+  .pa-big .pa-panel{top:auto;bottom:var(--pa-kb,0px);height:var(--pa-vh,100dvh);max-height:none;border-radius:0;padding-top:var(--pa-top,env(safe-area-inset-top,0px))}
+  .pa-big .pa-grab{margin-top:6px}
+  /* tastatura otvorena: list tačno popunjava vidljivi deo iznad nje */
+  .pa-kbon .pa-panel{bottom:var(--pa-kb);height:calc(var(--pa-vh) - var(--pa-top) - 8px);max-height:none;padding-bottom:0;transition:transform .46s cubic-bezier(.32,1.18,.5,1),height .26s ease-out,bottom .26s ease-out}
+  .pa-kbon.pa-big .pa-panel{height:var(--pa-vh);padding-top:var(--pa-top);border-radius:0}
+  .pa-kbon .pa-note{display:none}
+  .pa-kbon .pa-form{margin-bottom:8px}
+  .pa-kbon .pa-intro .pa-chips{display:none}
+  /* zaglavlje: ručka koja se lako hvata, strelica gore/dole umesto ikone uvećanja */
+  .pa-grab{position:relative;width:44px;height:5px;margin:8px auto 2px;touch-action:none;cursor:grab}
+  .pa-grab::before{content:"";position:absolute;left:-30px;right:-30px;top:-12px;bottom:-10px}
+  .pa-head{padding:6px 10px 10px 14px;gap:9px}
+  .pa-ht p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pa-hb{width:38px;height:38px;background:color-mix(in srgb,var(--ink) 6%,transparent)}
+  .pa .pa-hb[data-pa-big] .pa-i-big,.pa .pa-hb[data-pa-big] .pa-i-sm{display:none}
+  .pa .pa-hb[data-pa-big] .pa-i-up{display:inline}
+  .pa.pa-big .pa-hb[data-pa-big] .pa-i-up{display:none}
+  .pa.pa-big .pa-hb[data-pa-big] .pa-i-dn{display:inline}
+  .pa-log{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+  .pa-form{margin:6px 10px 0}
+}
+@media (max-width:620px) and (prefers-reduced-motion:reduce){.pa-panel{transition:none!important}}
+@media (max-width:1100px){
+  .mast-in .msoc{position:relative;z-index:3}
+  .msoc a.ms-b.on::after{bottom:-25px}
+  .mp-badge.mp-yb{width:30px;height:21px;border-radius:6px;background:#e62117;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .mp-badge.mp-yb svg{width:14px;height:14px}
+  .msoc .ms-soon em{font-size:7px;padding:2px 4px;letter-spacing:.06em}
+}
+@media (max-width:1100px){
+  .msoc a.ms-b.on::after{bottom:-37px}
+  .mp-short .mp-cap b{display:none}
+  .mp-short .mp-sh{background:linear-gradient(180deg,rgba(6,10,22,0) 70%,rgba(6,10,22,.75))}
+}
+.ls-drop img.ls-noimg{content:normal;background:linear-gradient(135deg,var(--navy),var(--navy-2));font-size:0;color:transparent}
