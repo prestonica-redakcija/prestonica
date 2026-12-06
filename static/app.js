@@ -1276,3 +1276,117 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   });
   if ("requestIdleCallback" in window) requestIdleCallback(function () { load(); }, { timeout: 4000 });
 })();
+
+/* ---------- SRBIJA SADA: živi tok najaktuelnijeg, vrti se sam (Daniel 6.12.2026) ---------- */
+(function () {
+  var box = document.querySelector("[data-sada]"); if (!box) return;
+  var ROOT = document.documentElement.getAttribute("data-root") || "";
+  var slot = box.querySelector(".sada-slot"), bars = box.querySelector(".sada-bars"),
+      lista = box.querySelector(".sada-lista"), rubEl = box.querySelector(".sada-rub"),
+      stage = box.querySelector(".sada-stage"), timeEl = box.querySelector("[data-sada-time]");
+  var RM = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var TRAJ = 9000, stavke = [], n = 0, t = 0, stop = false, krug = 0;
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function kad(iso) {
+    var d = new Date(iso), s = (Date.now() - d.getTime()) / 1000; if (isNaN(s)) return "";
+    if (s < 60) return "upravo"; if (s < 3600) return "pre " + Math.floor(s / 60) + " min";
+    if (s < 86400) return "pre " + Math.floor(s / 3600) + " h";
+    if (s < 172800) return "juče"; return d.getDate() + "." + (d.getMonth() + 1) + ".";
+  }
+  function src(u) { return !u ? "" : /^https?:/.test(u) ? u : ROOT + u; }
+  function href(x) { return /^https?:/.test(x.u) ? x.u : ROOT + x.u; }
+  var OZNAKA = { vest: "", video: "Naš snimak", x: "Objava na X-u", skupstina: "Uživo" };
+  var KLASA = { video: "v", x: "x", skupstina: "s" };
+  var I_PLAY = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>';
+
+  function karta(x) {
+    var a = document.createElement("a");
+    a.className = "sada-c"; a.href = href(x);
+    if (/^https?:/.test(x.u)) { a.target = "_blank"; a.rel = "noopener"; }
+    var oznaka = OZNAKA[x.k] || x.sn || "Vest", kl = KLASA[x.k] ? " " + KLASA[x.k] : "";
+    a.innerHTML = '<span class="sada-ph">' + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : "") + "</span>"
+      + '<span class="sada-sh"></span>'
+      + (x.k === "video" ? '<span class="sada-play">' + I_PLAY + "</span>" : "")
+      + '<span class="sada-b">'
+      +   '<span class="sada-k"><b class="sada-tag' + kl + '">' + esc(oznaka) + "</b>"
+      +     (x.k !== "vest" && x.sn ? '<b class="sada-tag" style="background:rgba(255,255,255,.14)">' + esc(x.sn) + "</b>" : "")
+      +     '<span class="sada-when">' + esc(kad(x.d)) + "</span></span>"
+      +   "<h3>" + esc(x.t) + "</h3>"
+      +   (x.l ? "<p>" + esc(x.l) + "</p>" : "")
+      +   (x.src && x.src.length ? '<span class="sada-iz">Izvori: ' + esc(x.src.join(", ")) + "</span>" : "")
+      + "</span>";
+    return a;
+  }
+  function prikazi(i, rucno) {
+    if (!stavke.length) return;
+    n = (i + stavke.length) % stavke.length;
+    var stara = slot.querySelector(".sada-c.on");
+    var nova = karta(stavke[n]); slot.appendChild(nova);
+    requestAnimationFrame(function () { nova.classList.add("on"); });
+    if (stara) { stara.classList.remove("on"); setTimeout(function () { stara.remove(); }, 600); }
+    [].slice.call(bars.children).forEach(function (li, k) {
+      li.classList.toggle("done", k < n); li.classList.remove("run");
+      if (k === n) { var x = li.querySelector("i"); x.style.animation = "none"; void x.offsetWidth; x.style.animation = ""; li.classList.add("run"); }
+    });
+    [].slice.call(lista.querySelectorAll("button")).forEach(function (b, k) { b.classList.toggle("on", k === n); });
+    var akt = lista.children[n];
+    if (akt && akt.scrollIntoView) akt.scrollIntoView({ block: "nearest", inline: "nearest", behavior: RM ? "auto" : "smooth" });
+    tajmer(rucno);
+  }
+  function tajmer(rucno) {
+    clearTimeout(t); if (RM && !rucno) return;
+    t = setTimeout(function () { if (!stop) prikazi(n + 1); else tajmer(); }, TRAJ);
+  }
+  function crtaj() {
+    bars.innerHTML = stavke.map(function () { return "<li><i></i></li>"; }).join("");
+    bars.style.setProperty("--dur", TRAJ + "ms");
+    lista.innerHTML = "";
+    stavke.forEach(function (x, k) {
+      var li = document.createElement("li"), b = document.createElement("button");
+      b.type = "button";
+      b.innerHTML = '<span class="sada-mi">' + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" onerror="this.remove()">' : "") + "</span>"
+        + '<span class="sada-mt"><b>' + esc(x.t) + "</b><small>" + esc(OZNAKA[x.k] || x.sn || "Vest") + " · " + esc(kad(x.d)) + "</small></span>";
+      b.addEventListener("click", function () { prikazi(k, true); });
+      li.appendChild(b); lista.appendChild(li);
+    });
+    prikazi(0);
+  }
+  function pauza(da) { stop = da; box.classList.toggle("sada-pause", da); if (!da) tajmer(); }
+  stage.addEventListener("pointerenter", function () { pauza(true); });
+  stage.addEventListener("pointerleave", function () { pauza(false); });
+  stage.addEventListener("focusin", function () { pauza(true); });
+  stage.addEventListener("focusout", function () { pauza(false); });
+  box.querySelector(".sada-p").addEventListener("click", function () { prikazi(n - 1, true); });
+  box.querySelector(".sada-n").addEventListener("click", function () { prikazi(n + 1, true); });
+  stage.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft") { e.preventDefault(); prikazi(n - 1, true); }
+    if (e.key === "ArrowRight") { e.preventDefault(); prikazi(n + 1, true); }
+  });
+  var x0 = 0, y0 = 0;
+  stage.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; pauza(true); }, { passive: true });
+  stage.addEventListener("touchend", function (e) {
+    var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.5) { e.preventDefault(); prikazi(n + (dx < 0 ? 1 : -1), true); }
+    pauza(false);
+  });
+  document.addEventListener("visibilitychange", function () { pauza(document.hidden); });
+
+  lista.innerHTML = '<li class="sada-skel"><span></span><span></span><span></span></li>';
+  function ucitaj(prvi) {
+    fetch(box.getAttribute("data-src"), { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+      var rub = box.getAttribute("data-rub") || "", sve = (d && d.stavke) || [];
+      var moje = rub && rub !== "naslovna" ? sve.filter(function (x) { return x.s === rub; }) : sve;
+      if (moje.length < 4) { moje = sve; rub = ""; }
+      if (rub && d.rub && d.rub[rub]) { rubEl.textContent = d.rub[rub]; rubEl.hidden = false; }
+      var nove = moje.slice(0, 12);
+      if (!nove.length) { box.remove(); return; }
+      var isto = prvi ? false : nove.length === stavke.length && nove.every(function (x, i) { return x.u === stavke[i].u; });
+      stavke = nove;
+      if (timeEl && d.gen) { var g = new Date(d.gen); if (!isNaN(g)) timeEl.textContent = ("0" + g.getHours()).slice(-2) + ":" + ("0" + g.getMinutes()).slice(-2); }
+      if (!isto) { krug = 0; crtaj(); }
+    }, function () { if (prvi) box.remove(); });
+  }
+  ucitaj(true);
+  setInterval(function () { ucitaj(false); }, 300000);
+})();
