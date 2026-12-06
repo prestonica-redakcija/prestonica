@@ -2324,3 +2324,101 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
   .mast .nav-in{justify-content:center;-webkit-mask-image:none!important;mask-image:none!important}
 }
 @media (max-width:620px){.f5-grid{grid-template-columns:1fr 1fr;gap:28px 20px}.f5-brand,.f5-kontakt,.f5-soc{grid-column:1/-1}}
+
+/* =====================================================================
+   Pitaj Prestonicu v3 (6.12.2026): glas se smanjuje u traku, pregled teksta i videa u asistentu,
+   uvećanje, prevlačenje lista
+   ===================================================================== */
+/* razgovor uživo: posle uvoda krug se smanjuje u traku na vrhu, ispod se vidi rad uživo */
+.pa-uz{transition:opacity .3s,bottom .55s cubic-bezier(.32,1.1,.4,1),padding .55s cubic-bezier(.32,1.1,.4,1),border-radius .5s,gap .4s}
+.pa-uz.mini{bottom:calc(100% - 64px);display:grid;grid-template-columns:46px minmax(0,1fr) auto auto;grid-template-rows:auto auto;align-items:center;justify-items:start;gap:0 12px;padding:8px 10px 8px 12px;text-align:left;border-radius:22px 22px 0 0;
+  background:linear-gradient(100deg,var(--navy),var(--navy-2) 60%,#5a0f1a);box-shadow:0 10px 24px -14px rgba(0,0,0,.6)}
+.pa-uz .pa-orb{transition:width .55s cubic-bezier(.32,1.1,.4,1),height .55s cubic-bezier(.32,1.1,.4,1)}
+.pa-uz.mini .pa-orb{grid-row:1/3;width:44px;height:44px}
+.pa-uz.mini .pa-orb>i:nth-child(2){inset:-4px}.pa-uz.mini .pa-orb>i:nth-child(3){inset:-8px;opacity:.6}
+.pa-uz.mini .pa-orb .pa-mark{width:26px;height:26px;font-size:13px}
+.pa-uz.mini .pa-ls{grid-column:2;grid-row:1;margin:0;font-size:14.5px}
+.pa-uz.mini .pa-lt{grid-column:2;grid-row:2;min-height:0;max-width:none;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%}
+.pa-lb{display:none;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;place-items:center;cursor:pointer}
+.pa-uz.mini .pa-lb{display:grid;grid-column:3;grid-row:1/3}
+.pa-uz.mini .pa-lx{grid-column:4;grid-row:1/3;padding:8px 12px;font-size:12.5px}
+.pa-mini .pa-head{visibility:hidden}
+@media (prefers-reduced-motion:reduce){.pa-uz,.pa-uz .pa-orb{transition:none}}
+
+/* pregled teksta i videa u asistentu */
+.pa-stage{position:relative;flex:none;display:flex;flex-direction:column;max-height:58%;min-height:180px;border-bottom:1px solid color-mix(in srgb,var(--ink) 10%,transparent);background:color-mix(in srgb,var(--pa-solid) 70%,transparent)}
+.pa-stage[hidden]{display:none}
+.pa-stage.pa-sin{animation:pa-sin .45s cubic-bezier(.32,1.2,.5,1) both}
+@keyframes pa-sin{from{opacity:0;transform:translateY(-10px) scale(.98)}to{opacity:1;transform:none}}
+.pa-sbar{display:flex;align-items:center;gap:6px;padding:6px 8px}
+.pa-st{flex:1;font:700 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.pa-sb{flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;border:0;background:var(--pa-chip);color:var(--ink-2);cursor:pointer;text-decoration:none}
+.pa-sb:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.pa-sbody{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 14px 14px}
+.pa-vid{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 12px 30px -16px rgba(0,0,0,.7)}
+.pa-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pa-rd{display:grid;gap:8px;padding-top:10px;font-size:14.5px;line-height:1.6;color:var(--ink)}
+.pa-rd h3{margin:0;font:700 18px/1.25 var(--display)}
+.pa-rd h4{margin:6px 0 0;font:700 15px/1.3 var(--display)}
+.pa-rd p,.pa-rd ul,.pa-rd blockquote{margin:0}
+.pa-rd blockquote{padding-left:12px;border-left:3px solid var(--brand);font-style:italic}
+.pa-rimg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;display:block;background:var(--surface-2)}
+.pa-rmeta{font-size:11.5px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em}
+.pa-rlead{font-weight:600;color:var(--ink-2)}
+.pa-rft{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:6px}
+.pa-full{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:999px;background:var(--brand);color:#fff!important;font:600 13px/1 var(--sans);text-decoration:none!important}
+.pa-ld .pa-dots{justify-self:start}
+
+/* uvećano: široko, skoro preko celog ekrana; pregled i razgovor jedno pored drugog */
+.pa-panel{transition:opacity .22s ease,transform .42s cubic-bezier(.34,1.42,.64,1),width .45s cubic-bezier(.32,1.1,.4,1),height .45s cubic-bezier(.32,1.1,.4,1)}
+.pa-big .pa-panel{width:min(1100px,calc(100vw - 40px));height:calc(100vh - 40px);height:calc(100dvh - 40px);bottom:20px}
+@media (min-width:900px){
+  .pa-big.pa-prev .pa-panel{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(340px,1fr);grid-template-rows:auto minmax(0,1fr) auto auto}
+  .pa-big.pa-prev .pa-grab{display:none}
+  .pa-big.pa-prev .pa-head{grid-column:1/3;grid-row:1}
+  .pa-big.pa-prev .pa-log{grid-column:2;grid-row:2}
+  .pa-big.pa-prev .pa-form{grid-column:2;grid-row:3}
+  .pa-big.pa-prev .pa-note{grid-column:2;grid-row:4}
+  .pa-big.pa-prev .pa-stage{grid-column:1;grid-row:2/5;max-height:none;border-bottom:0;border-right:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+  .pa-big.pa-prev .pa-sbody{padding:0 20px 20px}
+  .pa-big.pa-prev .pa-uz{grid-column:1/3;grid-row:1/5}
+}
+.pa .pa-i-sm{display:none}.pa-big .pa-i-sm{display:inline}.pa-big .pa-i-big{display:none}
+@media (max-width:620px){.pa-big .pa-panel{width:100%;left:0;right:0;bottom:0;max-height:100dvh;height:100dvh;border-radius:0}.pa-big .pa-uz.mini{border-radius:0}}
+
+/* prevlačenje: list se vuče za vrh, manji, veći ili se skida */
+.pa-head{touch-action:none;cursor:grab}
+.pa-drag .pa-head{cursor:grabbing}
+.pa-drag .pa-panel{transition:none!important}
+.pa-grab{display:block;width:38px;height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 22%,transparent);margin:8px auto 0}
+.pa-head button,.pa-head a{cursor:pointer}
+.pa-low .pa-panel{height:min(380px,50vh);height:min(380px,50dvh);min-height:0}
+@media (max-width:620px){.pa-low .pa-panel{max-height:50dvh;min-height:0}}
+
+/* =====================================================================
+   v6 (6.12.2026): jasnija pretraga, veći naziv, kontakt u gornjoj traci
+   ===================================================================== */
+.mast .mast-in.m5 .msearch{background:var(--surface)!important;border:1.5px solid color-mix(in srgb,var(--ink) 26%,transparent)!important;border-radius:999px!important;padding:0 14px!important;max-width:none;color:var(--ink);box-shadow:0 6px 18px -14px rgba(13,23,48,.45)!important;transition:border-color .25s,box-shadow .25s,flex-basis .45s var(--ease),width .45s var(--ease)}
+.mast .mast-in.m5 .msearch svg{color:var(--brand)}
+.mast .mast-in.m5 .msearch input{color:var(--ink);font-weight:500}
+.mast .mast-in.m5 .msearch input::placeholder{color:var(--ink-2);opacity:1}
+.mast .mast-in.m5 .msearch:hover{border-color:var(--ink)!important}
+.mast .mast-in.m5 .msearch:focus-within{border-color:var(--navy)!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--brand) 14%,transparent),0 10px 26px -16px rgba(13,23,48,.55)!important}
+:root[data-theme="dark"] .mast .mast-in.m5 .msearch{background:color-mix(in srgb,var(--surface) 88%,#fff)!important;border-color:color-mix(in srgb,var(--ink) 30%,transparent)!important}
+@media (min-width:1101px){
+  .mast .mast-in.m5 .msearch{flex:0 1 190px;min-width:150px;height:36px;width:auto!important}
+  .mast .mast-in.m5 .msearch:focus-within{flex-basis:300px}
+  .mast-in.m5 .logo{font-size:54px}
+}
+@media (max-width:1100px){
+  .mast .mast-in.m5 .msearch{height:40px;max-width:420px;margin-inline:auto}
+}
+@media (max-width:620px){
+  .mast .mast-in.m5 .msearch{height:38px;max-width:none}
+}
+.tb-kt{display:inline-flex;align-items:center;gap:12px;padding-left:12px;margin-left:2px;border-left:1px solid color-mix(in srgb,currentColor 22%,transparent)}
+.tb-kt a{display:inline-flex;align-items:center;gap:5px;opacity:.85;border:0!important}
+.tb-kt a:hover{opacity:1}
+@media (max-width:1180px){.tb-kt span{display:none}}
+@media (max-width:900px){.tb-kt{display:none}}
+.pa-rd .pa-full,.pa-rft .pa-full{justify-self:start}

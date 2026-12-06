@@ -60,7 +60,10 @@ Sada razgovaraš GLASOM, uživo (kao Siri). Odgovor će biti izgovoren:
 - Najviše tri do četiri kratke, prirodne rečenice, kao u razgovoru. Bez tačaka, bez nabrajanja, bez zagrada i bez skraćenica koje se ne čitaju.
 - Brojeve piši tako da se lepo izgovore (npr. "dvadeset sedmog decembra" može i "27. decembra"). Oznake [n] i dalje stavi posle rečenice, one se ne izgovaraju.
 - Ako je za odgovor potrebno više, daj suštinu i ponudi da kažeš više.
-- I dalje završi redom "PREDLOZI: ...".`;
+- I dalje završi redom "PREDLOZI: ...".
+- Zvučiš kao živ čovek iz Beograda, topao i siguran, ne kao robot: prirodan red reči, kratke rečenice, ponekad "evo", "znači", "inače", bez ukočenih fraza.
+- Čist srpski, ekavica, nikad hrvatske reči i oblici: "šta" (ne "što" u pitanju), "ko" (ne "tko"), "hiljada" (ne "tisuća"), "tačno" (ne "točno"), "voz", "uopšte", "opština", "nedelja", "jun i jul", "kafa", "hleb", "uvek", "pre", "posle".
+- Kad pominješ sebe ili sajt, kaži "Prestonica" ili "prestonica tačka er es".`;
 
 function hdr(origin, extra) {
   return Object.assign({
@@ -274,12 +277,14 @@ async function govor(req, env, origin, ip, url) {
   if (t.length > MAX_GOVOR) return greska("Tekst je predug.", 413, origin);
   const stop = await limit(env, ip, "g", t.length, 12000, parseInt(env.GLAS_DNEVNO || "60000", 10) || 60000);
   if (stop) return greska("Glas je za sada pun. Odgovor je ispisan.", 429, origin);
+  // 6.12.2026: sajt šalje ćirilicu, pa glas čita srpski, a ne hrvatski. Model menja promenljiva TTS_MODEL (npr. eleven_v3).
+  const model = env.TTS_MODEL || "eleven_multilingual_v2";
   let r;
   try {
     r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${env.VOICE_ID || GLAS}/stream?output_format=mp3_44100_64&optimize_streaming_latency=2`, {
       method: "POST",
       headers: { "xi-api-key": env.ELEVENLABS_KEY, "Content-Type": "application/json", Accept: "audio/mpeg" },
-      body: JSON.stringify({ text: t, model_id: env.TTS_MODEL || "eleven_multilingual_v2", voice_settings: { stability: 0.5, similarity_boost: 0.8, style: 0.15, use_speaker_boost: true } }),
+      body: JSON.stringify(Object.assign({ text: t, model_id: model, voice_settings: { stability: 0.45, similarity_boost: 0.85, style: 0.25, use_speaker_boost: true } }, /^eleven_(v3|flash_v2_5|turbo_v2_5)/.test(model) ? { language_code: "sr" } : {})),
     });
   } catch (e) { return greska("Glas trenutno nije dostupan.", 502, origin); }
   if (!r.ok || !r.body) return greska("Glas trenutno nije dostupan.", 502, origin);

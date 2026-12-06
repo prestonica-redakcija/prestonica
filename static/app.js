@@ -582,6 +582,7 @@
             m.t = nema(m.t).trim();
             if (!cist(m.t)) { pad(); return; }
             st.msgs.push(m); save(); zavrsi(m);
+            if (glasom) { var cc = citirani(cist(m.t)); Pregled.auto(cc.length ? m.src[cc[0] - 1] : m.src[0]); }
             if (glasom) { var c = cist(m.t).replace(/\s*\[w:[^\]]*\]/g, ""); if (c.slice(izg).trim()) Glas.dodaj(c.slice(izg)); Glas.gotovo(); }
           }
           if (!r.body || !r.body.getReader || !window.TextDecoder) return r.text().then(function (t) { m.t = t; kraj(); });
@@ -613,8 +614,18 @@
         if (!red.length) { svira = false; if (stanjeG === "govori" || stanjeG === "misli") { if (posle === "kraj") { posle = null; if (uzivo) slusajUzivo(); else postavi("stoji"); } } return; }
         svira = true; postavi("govori");
         var t = red.shift(), a = zvuk();
-        a.src = A + "/govor?t=" + encodeURIComponent(t.slice(0, 900));
+        a.src = A + "/govor?t=" + encodeURIComponent(cir(t).slice(0, 900));
         var pr = a.play(); if (pr && pr.catch) pr.catch(function () { sledece(); });
+      }
+      /* izgovor: ćirilica da glas čita kao srpski, a ne kao hrvatski; ime sajta lepo izgovoreno */
+      var LAT = { "Lj": "Љ", "LJ": "Љ", "lj": "љ", "Nj": "Њ", "NJ": "Њ", "nj": "њ", "Dž": "Џ", "DŽ": "Џ", "dž": "џ" }, SL = { a: "а", b: "б", c: "ц", "č": "ч", "ć": "ћ", d: "д", "đ": "ђ", e: "е", f: "ф", g: "г", h: "х", i: "и", j: "ј", k: "к", l: "л", m: "м", n: "н", o: "о", p: "п", r: "р", s: "с", "š": "ш", t: "т", u: "у", v: "в", z: "з", "ž": "ж", q: "кју", w: "в", x: "кс", y: "ј" };
+      function cir(t) {
+        t = String(t || "").replace(/https?:\/\/\S+/g, "").replace(/(?:www\.)?prestonica\.rs/gi, "Prestonica tačka er es").replace(/@prestonica\.?rs/gi, "Prestonica tačka er es");
+        t = t.replace(/\b(\d{1,2})\.\s?(\d{1,2})\.\s?(\d{4})\.?/g, "$1. $2. $3.");
+        return t.replace(/Lj|LJ|lj|Nj|NJ|nj|Dž|DŽ|dž|[A-Za-zČčĆćĐđŠšŽž]/g, function (c) {
+          if (LAT[c]) return LAT[c]; var lo = c.toLowerCase(), r = SL[lo]; if (!r) return c;
+          return c === lo ? r : r.charAt(0).toUpperCase() + r.slice(1);
+        });
       }
       function dodaj(t) { t = String(t || "").replace(/\[\d{1,2}(?:\s*,\s*\d{1,2})*\]/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim(); if (!t) return; red.push(t); if (!svira) sledece(); }
       function izgovori(t, rucno) { stani(true); if (rucno) otkljucaj(); var c = String(t || "").replace(/\s*\[w:[^\]]*\]/g, ""), dl = c.match(/[^.!?…]+[.!?…]*\s*/g) || [c], buf = ""; dl.forEach(function (x) { if ((buf + x).length > 380 && buf) { dodaj(buf); buf = ""; } buf += x; }); if (buf) dodaj(buf); posle = "kraj"; }
@@ -661,15 +672,21 @@
             if (!q || q.length < 2) { slusajUzivo(); return; }
             if (trn) trn.textContent = "„" + q + "“";
             if (/^(stop|kraj|hvala,? to je sve|ćao|cao|doviđenja|dovidjenja)[.!]?$/i.test(q.trim())) { iskljuci(); return; }
+            var kom = Pregled.komanda(q); if (kom) { postavi("slusa", kom); setTimeout(slusajUzivo, 700); return; }
             posle = null; pitaj(q, true);
           }).catch(function (e) { postavi("stoji", e.message || "Glas trenutno nije dostupan"); uzivo = false; });
         });
       }
       function ukljuci() {
         if (!podrzan()) { toast("Ovaj pregledač ne podržava razgovor glasom. Otkucajte pitanje."); return; }
-        otkljucaj(); uzivo = true; if (ui) { ui.hidden = false; ui.classList.add("na"); } box.classList.add("pa-voice"); slusajUzivo();
+        otkljucaj(); uzivo = true; if (ui) { ui.hidden = false; ui.classList.remove("mini"); ui.classList.add("na"); } box.classList.add("pa-voice");
+        clearTimeout(miniT); miniT = setTimeout(function () { if (uzivo && ui) { ui.classList.add("mini"); box.classList.add("pa-mini"); } }, mqRed && mqRed.matches ? 0 : 2200);
+        if (!pozdravljen) { pozdravljen = true; try { sessionStorage.setItem("pa_pozdrav", "1"); } catch (e) {} postavi("govori"); dodaj("Ćao, ovde Prestonica, prestonica.rs. Pitaj šta god te zanima, slušam."); gotovo(); }
+        else slusajUzivo();
       }
-      function iskljuci() { uzivo = false; posle = null; zatvoriMic(); stani(true); postavi("stoji"); if (ui) { ui.classList.remove("na"); ui.hidden = true; } box.classList.remove("pa-voice"); }
+      var miniT = null, pozdravljen = false; try { pozdravljen = sessionStorage.getItem("pa_pozdrav") === "1"; } catch (e) {}
+      function uzVeliki(da) { if (!ui) return; var m = da === undefined ? !ui.classList.contains("mini") : !da; ui.classList.toggle("mini", m); box.classList.toggle("pa-mini", m); }
+      function iskljuci() { clearTimeout(miniT); uzivo = false; posle = null; zatvoriMic(); stani(true); postavi("stoji"); if (ui) { ui.classList.remove("na", "mini"); ui.hidden = true; } box.classList.remove("pa-voice", "pa-mini"); }
       // glasovna poruka: dodir počinje snimanje, drugi dodir šalje
       function poruka() {
         if (!podrzan()) { toast("Ovaj pregledač ne podržava snimanje. Otkucajte pitanje."); return; }
@@ -686,7 +703,76 @@
       $$("[data-pa-live]", box).forEach(function (b) { b.addEventListener("click", function () { uzivo ? iskljuci() : ukljuci(); }); });
       if (orb) orb.addEventListener("click", function () { if (stanjeG === "govori") { stani(true); posle = null; slusajUzivo(); } else if (stanjeG === "slusa" && snima) { snima._rucno = true; snima.stop(); } else if (stanjeG === "stoji") { uzivo = true; slusajUzivo(); } });
       $$("[data-pa-live-x]", box).forEach(function (b) { b.addEventListener("click", iskljuci); });
-      return { dodaj: dodaj, gotovo: gotovo, izgovori: izgovori, iskljuci: iskljuci, stani: stani };
+      $$("[data-pa-uzbig]", box).forEach(function (b) { b.addEventListener("click", function () { clearTimeout(miniT); uzVeliki(); }); });
+      return { dodaj: dodaj, gotovo: gotovo, izgovori: izgovori, iskljuci: iskljuci, stani: stani, uzivo: function () { return uzivo; }, uzVeliki: uzVeliki };
+    })();
+
+    /* ======================= PREGLED u asistentu =======================
+       Daniel 6.12.2026: sve iz asistenta otvara se u njemu (tekst, video), može da se uveća ili otvori u novom prozoru.
+       Glasovne komande: uvećaj, smanji, pusti video, otvori prvi/drugi/treći, zatvori pregled, pauza. */
+    var Pregled = (function () {
+      var stg = $(".pa-stage", box), sb = stg && $(".pa-sbody", stg), stl = stg && $(".pa-st", stg), sout = stg && $("[data-pa-sout]", stg), cur = null, keš = {};
+      function ytId(x) { var m = String((x && x.i) || "").match(/\/vi\/([\w-]{11})\//); return m ? m[1] : ""; }
+      function jeVideo(x) { return x && (/^video\//.test(x.u) || /\/video\//.test(x.u) || !!ytId(x)); }
+      function zatvori() { if (!stg) return; cur = null; stg.hidden = true; box.classList.remove("pa-prev"); if (sb) sb.innerHTML = ""; }
+      function video(x, id, play) {
+        sb.innerHTML = '<div class="pa-vid"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(id) + "?rel=0&playsinline=1&modestbranding=1" + (play ? "&autoplay=1" : "") + '" title="' + esc(x.t) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div><div class="pa-rd"><h3>' + esc(x.t) + "</h3>" + (x.l && x.l !== x.t ? "<p>" + esc(x.l.slice(0, 280)) + "</p>" : "") + '<a class="pa-full" href="' + esc(href(x.u)) + '">Otvori stranicu snimka</a></div>';
+        if (sout) sout.href = "https://www.youtube.com/watch?v=" + id;
+      }
+      function citaj(x) {
+        sb.innerHTML = '<div class="pa-rd pa-ld">' + (x.i ? '<img class="pa-rimg" src="' + esc(href(x.i)) + '" alt="">' : "") + "<h3>" + esc(x.t) + '</h3><span class="pa-dots"><i></i><i></i><i></i></span></div>';
+        var u = href(x.u);
+        (keš[u] ? Promise.resolve(keš[u]) : fetch(u).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (h) { keš[u] = h; return h; })).then(function (h) {
+          if (cur !== x) return;
+          var d = new DOMParser().parseFromString(h, "text/html");
+          var yt = d.querySelector("[data-yt]"); if (yt) { video(x, yt.getAttribute("data-yt"), false); return; }
+          var h1 = d.querySelector(".art-head h1, h1"), ld = d.querySelector(".art-lead"), og = d.querySelector('meta[property="og:image"]');
+          var img = (x.i && href(x.i)) || (og && og.content) || "";
+          var tela = [].slice.call(d.querySelectorAll(".art-body > p, .art-body > h2, .art-body > .art-h, .art-body > ul, .art-body > blockquote")).slice(0, 40);
+          var w = el("div", "pa-rd");
+          w.innerHTML = (img ? '<img class="pa-rimg" src="' + esc(img) + '" alt="" onerror="this.remove()">' : "") + '<p class="pa-rmeta">' + esc([x.r, x.d ? rel(x.d) : ""].filter(Boolean).join(" · ")) + "</p><h3>" + esc(h1 ? h1.textContent.trim() : x.t) + "</h3>" + (ld ? '<p class="pa-rlead">' + esc(ld.textContent.trim()) + "</p>" : "");
+          tela.forEach(function (n) { var c = el(/^(H2|H3)$/.test(n.tagName) || n.classList.contains("art-h") ? "h4" : n.tagName === "UL" ? "ul" : n.tagName === "BLOCKQUOTE" ? "blockquote" : "p"); if (c.tagName === "UL") [].slice.call(n.querySelectorAll("li")).forEach(function (li) { var l = el("li"); l.textContent = li.textContent.trim(); c.appendChild(l); }); else c.textContent = n.textContent.replace(/\s+/g, " ").trim(); if (c.textContent) w.appendChild(c); });
+          if (!tela.length && x.l) w.appendChild(el("p", "", esc(x.l)));
+          var ft = el("div", "pa-rft"); var a1 = el("a", "pa-full", "Ceo tekst na portalu"); a1.href = u; var b1 = el("button", "pa-chip", "Pitaj o ovom tekstu"); b1.type = "button";
+          b1.addEventListener("click", function () { st.art = { u: x.u, t: x.t, l: x.l || "", d: x.d || "", k: "vest", src: [], _full: tela.map(function (n) { return n.textContent; }).join(" ").slice(0, 1500), _sec: x.r || "" }; st.msgs = []; save(); zatvori(); render(); qi.focus(); });
+          ft.appendChild(a1); ft.appendChild(b1); w.appendChild(ft);
+          sb.innerHTML = ""; sb.appendChild(w); sb.scrollTop = 0;
+        }).catch(function () { if (cur === x) sb.innerHTML = '<div class="pa-rd"><h3>' + esc(x.t) + '</h3><p>Pregled nije uspeo. <a class="pa-full" href="' + esc(u) + '">Otvori tekst</a></p></div>'; });
+      }
+      function otvori(x, play) {
+        if (!stg || !x) return false; cur = x; stg.hidden = false; box.classList.add("pa-prev");
+        if (stl) stl.textContent = jeVideo(x) ? "Video" : (x.r || "Tekst"); if (sout) sout.href = href(x.u);
+        var id = ytId(x); if (id) video(x, id, !!play); else citaj(x);
+        if (!(mqRed && mqRed.matches)) { stg.classList.remove("pa-sin"); void stg.offsetWidth; stg.classList.add("pa-sin"); }
+        return true;
+      }
+      function izvori() { for (var i = st.msgs.length - 1; i >= 0; i--) if (st.msgs[i].r === "a" && st.msgs[i].src && st.msgs[i].src.length) { var m = st.msgs[i], c = m.fb ? [] : citirani(cist(m.t)); return c.length ? c.map(function (n) { return m.src[n - 1]; }).filter(Boolean).concat(m.src.filter(function (x, k) { return c.indexOf(k + 1) < 0; })) : m.src; } return []; }
+      function velik(da) { var b = da === undefined ? !box.classList.contains("pa-big") : da; box.classList.toggle("pa-big", b); $$("[data-pa-big]", box).forEach(function (x) { x.setAttribute("aria-label", b ? "Smanji asistenta" : "Uvećaj asistenta"); x.title = b ? "Smanji" : "Uvećaj"; }); }
+      var RB = { prvi: 1, prva: 1, prvo: 1, jedan: 1, drugi: 2, druga: 2, drugo: 2, dva: 2, treci: 3, treca: 3, trece: 3, tri: 3, cetvrti: 4, cetvrta: 4, peti: 5, peta: 5 };
+      function komanda(q) {
+        var f = fold(q).replace(/[.,!?]/g, " ").replace(/\s+/g, " ").trim(); if (f.split(" ").length > 7) return "";
+        if (/^(zatvori|skloni|sakrij)( (pregled|video|snimak|tekst|to))?$|^nazad$/.test(f)) { zatvori(); return "Zatvoreno. Slušam…"; }
+        if (/^(pauza|pauziraj|stani video|zaustavi( video| snimak)?)$/.test(f)) { if (cur) otvori(cur, false); return "Pauzirano. Slušam…"; }
+        if (/(uvecaj|povecaj|ceo ekran|preko celog|vece)/.test(f) && !/(cen|plat|porez)/.test(f)) { velik(true); return "Uvećano. Slušam…"; }
+        if (/^(smanji|umanji|manje|vrati (na )?malo)/.test(f)) { velik(false); return "Smanjeno. Slušam…"; }
+        var L = izvori(); if (!L.length) return "";
+        if (/^(pusti|pokreni|prikazi|daj)( mi)?( (taj|ovaj|prvi))? ?(video|snimak|klip)?$/.test(f) && /(pusti|pokreni|video|snimak|klip)/.test(f)) { var v = L.filter(jeVideo)[0]; if (v) { otvori(v, true); Glas.stani(true); return "Puštam snimak."; } return ""; }
+        var m = f.match(/^(otvori|prikazi|pokazi|procitaj)( mi)? (\S+)( (tekst|clanak|vest|izvor|snimak|video))?$/); if (m && (RB[m[3]] || /^(tekst|clanak|vest|izvor|to|ga)$/.test(m[3]))) { var x = L[(RB[m[3]] || 1) - 1]; if (x) { otvori(x, false); return "Otvoreno. Slušam…"; } }
+        return "";
+      }
+      if (stg) $("[data-pa-sx]", stg).addEventListener("click", zatvori);
+      $$("[data-pa-big]", box).forEach(function (b) { b.addEventListener("click", function () { velik(); }); });
+      /* klik na izvor otvara pregled ovde; Ctrl ili Cmd klik otvara novi prozor kao i ranije */
+      log.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+        var a = e.target.closest && e.target.closest("a.pa-card, a.pa-cite:not(.pa-wc)"); if (!a) return;
+        var h = a.getAttribute("href") || "", x = null;
+        for (var i = st.msgs.length - 1; i >= 0 && !x; i--) (st.msgs[i].src || []).forEach(function (s0) { if (!x && href(s0.u) === h) x = s0; });
+        if (!x) { var t0 = a.querySelector("b"); x = { u: h.replace(ROOT, ""), t: (t0 ? t0.textContent : a.title) || "Tekst", i: "", r: "" }; }
+        e.preventDefault(); otvori(x, false);
+      });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape" && stg && !stg.hidden) { e.stopImmediatePropagation(); zatvori(); } }, true);
+      return { otvori: otvori, zatvori: zatvori, komanda: komanda, velik: velik, auto: function (x) { if (x && Glas.uzivo()) otvori(x, false); } };
     })();
 
     /* --- otvaranje i zatvaranje --- */
@@ -701,7 +787,7 @@
       if (focus !== false && !(window.matchMedia && matchMedia("(pointer: coarse)").matches)) setTimeout(function () { qi.focus(); }, 60);
     }
     function close() {
-      Glas.iskljuci();
+      Glas.iskljuci(); Pregled.zatvori(); Pregled.velik(false); box.classList.remove("pa-low");
       box.classList.remove("pa-on"); fab.setAttribute("aria-expanded", "false");
       document.documentElement.classList.remove("pa-lock");
       var t = mqRed && mqRed.matches ? 0 : 320;
@@ -716,6 +802,35 @@
     function grow() { qi.style.height = "auto"; qi.style.height = Math.min(qi.scrollHeight, 132) + "px"; }
     qi.addEventListener("input", grow);
     qi.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); pitaj(qi.value); } });
+
+    /* prevlačenje za vrh: gore = veće, dole = manje, skroz dole = skloni (Daniel 6.12.2026) */
+    (function () {
+      var hd = $(".pa-head", box); if (!hd || !window.PointerEvent) return;
+      var y0 = 0, h0 = 0, dy = 0, vuce = false, pid = null, t0 = 0;
+      function nivo() { return box.classList.contains("pa-big") ? 2 : box.classList.contains("pa-low") ? 0 : 1; }
+      function postavi(n) { box.classList.toggle("pa-low", n === 0); Pregled.velik(n === 2); }
+      hd.addEventListener("pointerdown", function (e) {
+        if (e.button || (e.target.closest && e.target.closest("button,a"))) return;
+        vuce = true; pid = e.pointerId; y0 = e.clientY; dy = 0; t0 = Date.now(); h0 = panel.getBoundingClientRect().height;
+        try { hd.setPointerCapture(pid); } catch (x) {} box.classList.add("pa-drag");
+      });
+      hd.addEventListener("pointermove", function (e) {
+        if (!vuce || e.pointerId !== pid) return; dy = e.clientY - y0;
+        var h = Math.max(140, Math.min(window.innerHeight - 24, h0 - dy));
+        panel.style.height = h + "px"; panel.style.maxHeight = "none"; panel.style.minHeight = "0";
+        panel.style.opacity = dy > 120 ? String(Math.max(.35, 1 - (dy - 120) / 260)) : "";
+      });
+      function pusti(e) {
+        if (!vuce || (e && e.pointerId !== pid)) return; vuce = false; box.classList.remove("pa-drag");
+        try { hd.releasePointerCapture(pid); } catch (x) {}
+        panel.style.height = panel.style.maxHeight = panel.style.minHeight = panel.style.opacity = "";
+        var brzo = Math.abs(dy) / Math.max(1, Date.now() - t0) > .6, n = nivo();
+        if (Math.abs(dy) < 30 && !brzo) return;
+        if (dy > 0) { if (n === 0 || dy > h0 * .6 || (brzo && dy > 80 && n === 1 && dy > h0 * .45)) close(); else postavi(n - 1); }
+        else postavi(Math.min(2, n + 1 + (-dy > window.innerHeight * .45 && n === 0 ? 1 : 0)));
+      }
+      hd.addEventListener("pointerup", pusti); hd.addEventListener("pointercancel", pusti);
+    })();
 
     /* "Pitaj Prestonicu o ovom tekstu" */
     $$("[data-pa-art]").forEach(function (b) {
