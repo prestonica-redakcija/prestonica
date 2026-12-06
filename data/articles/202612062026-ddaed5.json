@@ -28,7 +28,7 @@
  "meta_desc": "Aleksandar Vučić u autorskom tekstu za britanski Telegraf tvrdi da Srbija ulazi u opasno razdoblje i opisuje šta se dešavalo u izbornoj noći 25. oktobra.",
  "searches": [],
  "published": "2026-12-06T19:26:49.107069+00:00",
- "updated": "2026-12-06T21:25:43.404310+00:00",
+ "updated": "2026-12-06T23:09:30.833218+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -77,6 +77,12 @@
    "url": "https://www.kosovo-online.com/vesti/politika/vucic-srbija-je-danas-u-teskoj-situaciji-ali-je-nikada-necu-napustiti-6-12-2026",
    "title": "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/304003/vucic-srbija-je-u-teskoj-situaciji-ali-je-nikada-necu-napustiti/vest",
+   "title": "Vučić: Srbija je u teškoj situaciji, ali je nikada neću napustiti",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -87,7 +93,8 @@
   "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti",
   "Vučić: \"Srbija ulazi u mračno razdoblje. Nikada je neću napustiti\"",
   "\"Srbija ulazi u mračno i opasno razdoblje\"! Autorski tekst Aleksandra Vučića za britanski Telegraf: Zemlja je danas u lošem stanju, ali je nikada neću napustiti",
-  "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti"
+  "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti",
+  "Vučić: Srbija je u teškoj situaciji, ali je nikada neću napustiti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,8 +106,8 @@
   "local": true,
   "alt": "Vučić u autorskom tekstu za britanski Telegraf: Srbija je u teškoj situaciji, neću je napustiti"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-06T21:25:43.404310+00:00",
  "verzija": 2
 }
