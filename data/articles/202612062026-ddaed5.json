@@ -28,7 +28,7 @@
  "meta_desc": "Aleksandar Vučić u autorskom tekstu za britanski Telegraf tvrdi da Srbija ulazi u opasno razdoblje i opisuje šta se dešavalo u izbornoj noći 25. oktobra.",
  "searches": [],
  "published": "2026-12-06T19:26:49.107069+00:00",
- "updated": "2026-12-06T19:41:30.211958+00:00",
+ "updated": "2026-12-06T19:56:28.573278+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -53,13 +53,27 @@
    "url": "https://www.tanjug.rs/srbija/politika/304003/vucic-srbija-je-danas-u-teskoj-situaciji-ali-je-nikada-necu-napustiti/vest",
    "title": "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti",
    "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/255359/vucic-nista-me-nece-oterati-iz-moje-zemlje/vest",
+   "title": "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/291188/aleksandar-vucic-ocenio-atmosferu-u-srbiji-u-autorskom-tekstu-za-britanski-telegraf/vest",
+   "title": "Vučić: \"Srbija ulazi u mračno razdoblje. Nikada je neću napustiti\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "AUTORSKI TEKST VUČIĆA ZA BRITANSKI TELEGRAF: Srbija se danas nalazi u teškom položaju – ali je nikada neću napustiti",
   "VUČIĆ ZA BRITANSKI TELEGRAF: Srbija je danas u teškoj situaciji ali je nikada neću napustiti",
   "Vučić za britanski Telegraf: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti",
-  "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti"
+  "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti",
+  "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti",
+  "Vučić: \"Srbija ulazi u mračno razdoblje. Nikada je neću napustiti\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,6 +86,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Mikheil_Kavelashvili_meeting_Aleksandar_Vu%C4%8Di%C4%87_in_Serbia.jpg",
   "alt": "Vučić u autorskom tekstu za britanski Telegraf: Srbija je u teškoj situaciji, neću je napustiti"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
