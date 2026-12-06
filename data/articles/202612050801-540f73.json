@@ -37,7 +37,7 @@
   "vreme beograd subota"
  ],
  "published": "2026-12-05T07:01:06.627633+00:00",
- "updated": "2026-12-05T07:15:54.510643+00:00",
+ "updated": "2026-12-06T07:33:08.575320+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,12 +56,19 @@
    "url": "https://www.danas.rs/vesti/drustvo/amss-upozorava-na-opasnost-od-poledice-2/",
    "title": "AMSS upozorava na opasnost od poledice",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/stanje-na-putevima-amss-6-decembar-2026/",
+   "title": "AMSS: Teški uslovi za vožnju zbog poledice na kolovozu, bez čekanja na granicama",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Bez zadržavanja na graničnim prelazima, opasnost od poledice na kolovozu i trotoarima",
   "AMSS: Opasnost od poledice, bez zadržavanja na graničnim prelazima",
-  "AMSS upozorava na opasnost od poledice"
+  "AMSS upozorava na opasnost od poledice",
+  "AMSS: Teški uslovi za vožnju zbog poledice na kolovozu, bez čekanja na granicama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +80,6 @@
   "local": true,
   "alt": "AMSS upozorava na poledicu u Srbiji i Beogradu, na granicama nema zadržavanja"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
