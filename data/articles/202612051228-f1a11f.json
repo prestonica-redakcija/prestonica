@@ -39,7 +39,7 @@
   "koliko birača se prijavilo za glasanje u inostranstvu"
  ],
  "published": "2026-12-05T11:28:44.875207+00:00",
- "updated": "2026-12-05T11:43:39.613886+00:00",
+ "updated": "2026-12-06T17:42:31.677316+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -64,13 +64,34 @@
    "url": "https://kossev.info/glasanje-u-inostranstvu-predsednicki-izbori-25000-biraca/",
    "title": "Za glasanje u inostranstvu na predsedničkim izborima u Srbiji prijavilo se 25.000 birača",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/odredeno-79-birackih-mesta-u-inostranstvu-za-glasanje-na-predsednickim-izborima-saopstio-rik",
+   "title": "Određeno 79 biračkih mesta u inostranstvu za glasanje na predsedničkim izborima, glasa se po lokalnom vremenu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/izbori26/biracka-mesta-u-inostranstvu-na-predsednickim-izborima-otvorena-od-sedam-do-20-casova-po-lokalnom-vremenu/",
+   "title": "Biračka mesta u inostranstvu na predsedničkim izborima otvorena od sedam do 20 časova po lokalnom vremenu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/255335/dijaspora-glasa-na-79-birackih-mesta-u-37-zemalja/vest",
+   "title": "RIK: Određeno 79 biračkih mesta u inostranstvu, glasanje po lokalnom vremenu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Predsednički izbori: Za glasanje u inostranstvu prijavilo se 25.000 birača",
   "Članica RIK-a: Za glasanje u inostranstvu na predsedničkim izborima prijavilo se 25.000 birača",
   "Članica RIK-a: Za glasanje u inostranstvu na predsedničkim izborima prijavilo se 25.000 birača",
-  "Za glasanje u inostranstvu na predsedničkim izborima u Srbiji prijavilo se 25.000 birača"
+  "Za glasanje u inostranstvu na predsedničkim izborima u Srbiji prijavilo se 25.000 birača",
+  "Određeno 79 biračkih mesta u inostranstvu za glasanje na predsedničkim izborima, glasa se po lokalnom vremenu",
+  "Biračka mesta u inostranstvu na predsedničkim izborima otvorena od sedam do 20 časova po lokalnom vremenu",
+  "RIK: Određeno 79 biračkih mesta u inostranstvu, glasanje po lokalnom vremenu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,6 +104,6 @@
   "alt": "a sign on a sidewalk in front of a building",
   "link": "https://unsplash.com/@oksdesign"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
