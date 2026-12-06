@@ -3,7 +3,7 @@
 <html lang="sr-Latn" data-root="{{ root }}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-visual">
 <title>{% if page_path == 'index.html' and portal.naslov_naslovne %}{{ portal.naslov_naslovne }}{% else %}{% if title %}{{ title }} · {% endif %}{{ portal.ime }}{% endif %}</title>
 <meta name="description" content="{% block desc %}{{ portal.opis }}{% endblock %}">
 {% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{% endif %}
@@ -70,11 +70,15 @@
     <div class="m5-wing m5-r">
       <span class="m5-motto m5-motto-r"><small>Nezavisno · Beograd · 24/7</small><em>Bez kompromisa.</em></span>
       <span class="m5-rule" aria-hidden="true"></span>
+      {% set kt = portal.kontakt or {} %}
       <ul class="msoc" aria-label="Prestonica na mrežama">
-        {% for k, naziv in [('instagram','Instagram'),('youtube','YouTube'),('x','X (Twitter)'),('tiktok','TikTok'),('facebook','Facebook'),('linkedin','LinkedIn')] %}{% if mr[k] %}<li><a href="{{ mr[k] }}" target="_blank" rel="noopener me" aria-label="{{ naziv }}" title="{{ naziv }}">{{ ico(k, 17) }}</a></li>{% endif %}{% endfor %}
-        {% if mr.whatsapp %}<li><a href="https://wa.me/{{ mr.whatsapp }}" target="_blank" rel="noopener" aria-label="WhatsApp redakciji" title="WhatsApp redakciji">{{ ico('whatsapp', 17) }}</a></li>{% endif %}
-        {% set kt = portal.kontakt or {} %}{% if kt.telefon %}<li><a href="tel:{{ kt.telefon|replace(' ', '') }}" aria-label="Pozovite redakciju" title="Pozovite redakciju">{{ ico('telefon', 17) }}</a></li>{% endif %}{% if kt.mapa %}<li><a href="{{ kt.mapa }}" target="_blank" rel="noopener" aria-label="Adresa na mapi" title="{{ kt.predstavnistvo }}">{{ ico('pin', 17) }}</a></li>{% endif %}
+        {% for k, naziv, nalog in [('instagram','Instagram','@prestonica.rs'),('youtube','YouTube','@prestonica'),('x','X','@Prestonicars'),('tiktok','TikTok','@prestonica.rs')] %}{% if mr[k] %}<li><a class="ms-b ms-{{ k }}" href="{{ mr[k] }}" target="_blank" rel="noopener me" data-mprev="{{ k }}" data-naziv="{{ naziv }}" data-nalog="{{ nalog }}" aria-label="{{ naziv }}: poslednje objave" aria-expanded="false" aria-controls="mprev" title="{{ naziv }}">{{ ico(k, 18) }}</a></li>{% endif %}{% endfor %}
+        {% for k, naziv, href in [('facebook','Facebook', mr.facebook),('linkedin','LinkedIn', mr.linkedin),('whatsapp','WhatsApp', ('https://wa.me/' ~ mr.whatsapp) if mr.whatsapp else ''),('telefon','Telefon', ('tel:' ~ kt.telefon|replace(' ', '')) if kt.telefon else '')] %}<li>{% if href %}<a class="ms-b ms-{{ k }}" href="{{ href }}"{% if k != 'telefon' %} target="_blank" rel="noopener"{% endif %} aria-label="{{ naziv }}" title="{{ naziv }}">{{ ico(k, 18) }}</a>{% else %}<span class="ms-b ms-{{ k }} ms-soon" role="img" aria-label="{{ naziv }}, uskoro" title="{{ naziv }} · uskoro">{{ ico(k, 18) }}<em aria-hidden="true">uskoro</em></span>{% endif %}</li>{% endfor %}
       </ul>
+      <div class="mprev" id="mprev" data-src="{{ root }}mreze.json" role="region" aria-label="Poslednje objave na mrežama" hidden><div class="mprev-in"><div class="mprev-box">
+        <div class="mp-head"><span class="mp-ic" aria-hidden="true"></span><span class="mp-who"><b></b><small></small></span><a class="mp-go" target="_blank" rel="noopener"><span>Otvori</span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button class="mp-x" type="button" aria-label="Zatvori pregled"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        <div class="mp-track" tabindex="0"></div>
+      </div></div></div>
       <div class="mast-actions">
         <button class="btn btn-primary nl-btn" type="button" data-open-news><span class="nl-ico" aria-hidden="true">{{ ico('mejl', 16) }}</span><span>Newsletter</span><span class="nl-more">najvažnije vesti svakog jutra na mejl</span></button>
       </div>
@@ -237,7 +241,7 @@
       <span class="pa-mark" aria-hidden="true">P<i>.</i></span>
       <div class="pa-ht"><h2 id="pa-h">Pitaj Prestonicu</h2><p>Pitaj glasom ili kucaj, odgovara odmah</p></div>
       <button class="pa-hb" type="button" data-pa-new aria-label="Novi razgovor" title="Novi razgovor"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <button class="pa-hb" type="button" data-pa-big aria-label="Uvećaj asistenta" title="Uvećaj"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="pa-i-big" d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path class="pa-i-sm" d="M10 4v6H4M14 20v-6h6M4 4l6 6M20 20l-6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="pa-hb" type="button" data-pa-big aria-label="Uvećaj asistenta" title="Uvećaj"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="pa-i-big" d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path class="pa-i-sm" d="M10 4v6H4M14 20v-6h6M4 4l6 6M20 20l-6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path class="pa-i-up" d="M6 14.5l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path class="pa-i-dn" d="M6 9.5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <button class="pa-hb" type="button" data-pa-close aria-label="Zatvori asistenta" title="Zatvori"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     </header>
     <div class="pa-stage" hidden>
