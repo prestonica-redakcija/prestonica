@@ -38,17 +38,31 @@
   "pančevo škole nevreme"
  ],
  "published": "2026-12-06T20:41:02.606503+00:00",
- "updated": "2026-12-06T20:41:02.606503+00:00",
+ "updated": "2026-12-06T20:55:50.373385+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/otkazana-nastava-na-filozofskom-u-beogradu-zbog-nevremena/",
    "title": "Otkazana nastava na Filozofskom u Beogradu zbog nevremena",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4446625-vise-fakulteta-univerziteta-u-beogradu-otkazalo-sutrasnju-nastavu-zbog-vremena",
+   "title": "Više fakulteta Univerziteta u Beogradu otkazalo sutrašnju nastavu zbog vremena",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10183735/obustava-nastave-na-filozofskom-fakultetu",
+   "title": "OBUSTAVA NASTAVE I NA FILOZOFSKOM FAKULTETU: Oglasila se uprava: Otkazuje se sve zbog zaleđenih ulica",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Otkazana nastava na Filozofskom u Beogradu zbog nevremena"
+  "Otkazana nastava na Filozofskom u Beogradu zbog nevremena",
+  "Više fakulteta Univerziteta u Beogradu otkazalo sutrašnju nastavu zbog vremena",
+  "OBUSTAVA NASTAVE I NA FILOZOFSKOM FAKULTETU: Oglasila se uprava: Otkazuje se sve zbog zaleđenih ulica"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +74,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Filozofski_fakultet_u_Zagrebu.jpg",
   "alt": "Filozofski fakultet u Beogradu otkazao svu nastavu u ponedeljak zbog nevremena"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
