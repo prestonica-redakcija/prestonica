@@ -39,7 +39,7 @@
   "mraz i poledica putevi"
  ],
  "published": "2026-12-05T06:16:10.061513+00:00",
- "updated": "2026-12-05T06:16:10.061513+00:00",
+ "updated": "2026-12-06T04:20:06.156708+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4445722-hladna-i-tmurna-subota-pred-nama-temperatura-tokom-celog-dana-u-minusu",
    "title": "Hladna i tmurna subota pred nama: Temperatura tokom celog dana u minusu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4446125-oblacna-i-tmurna-nedelja-temperatura-od-minus-1-do-3-stepena",
+   "title": "Oblačna i tmurna nedelja: Temperatura od minus 1 do 3 stepena",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "U Srbiji danas oblačno, hladno i tmurno, temperatura do četiri stepena",
-  "Hladna i tmurna subota pred nama: Temperatura tokom celog dana u minusu"
+  "Hladna i tmurna subota pred nama: Temperatura tokom celog dana u minusu",
+  "Oblačna i tmurna nedelja: Temperatura od minus 1 do 3 stepena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "alt": "person in black jacket standing on road during snow",
   "link": "https://unsplash.com/@joshhild"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
