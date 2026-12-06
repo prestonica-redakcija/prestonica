@@ -39,7 +39,7 @@
   "nestašica struje region"
  ],
  "published": "2026-12-06T14:14:44.548733+00:00",
- "updated": "2026-12-06T14:14:44.548733+00:00",
+ "updated": "2026-12-06T14:29:40.863866+00:00",
  "sources": [
   {
    "name": "N1",
@@ -52,11 +52,18 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1678166/eps-ponovo-poslao-hitan-apel-stedi-struja-hladnoca-otezala-rad-kolubari-cena-trzistu-premasila-500-evra",
    "title": "EPS PONOVO POSLAO HITAN APEL DA SE ŠTEDI STRUJA: Hladnoća otežala rad u Kolubari, cena na tržištu premašila 500 evra",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/eps-uputio-apel-gradjanima-da-stede-struju/",
+   "title": "EPS uputio hitan apel građanima da štede struju: Cena na tržištu prešla 500 evra po megavat satu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "EPS apeluje na racionalnu potrošnju struje: Otežana proizvodnja uglja, tržišne cene premašuju 500 evra po megavat-satu",
-  "EPS PONOVO POSLAO HITAN APEL DA SE ŠTEDI STRUJA: Hladnoća otežala rad u Kolubari, cena na tržištu premašila 500 evra"
+  "EPS PONOVO POSLAO HITAN APEL DA SE ŠTEDI STRUJA: Hladnoća otežala rad u Kolubari, cena na tržištu premašila 500 evra",
+  "EPS uputio hitan apel građanima da štede struju: Cena na tržištu prešla 500 evra po megavat satu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "EPS apeluje na štednju struje: tržišne cene preko 500 evra po megavat-satu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
