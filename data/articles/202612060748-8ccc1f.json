@@ -50,7 +50,7 @@
   "vimbldon 2022 ruski teniseri"
  ],
  "published": "2026-12-06T06:48:34.502683+00:00",
- "updated": "2026-12-06T10:01:55.980954+00:00",
+ "updated": "2026-12-06T10:17:03.288107+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -63,11 +63,18 @@
    "url": "https://www.telegraf.rs/sport/tenis/4446318-evropska-unija-sprema-zabranu-nastupa-za-ruske-i-beloruske-tenisere-sedam-zemalja-predalo-inicijativu",
    "title": "Evropska unija sprema zabranu nastupa za ruske i beloruske tenisere? Sedam zemalja predalo inicijativu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/tenis/1678063/stop-ruske-tenisere-evropa-trazi-zabranu-sabalenka-medvedev-udaru",
+   "title": "STOP ZA RUSKE TENISERE: Evropa traži zabranu, Sabalenka i Medvedev na udaru!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Sedam zemalja EU traži zabranu igranja Rusa i Belorusa",
-  "Evropska unija sprema zabranu nastupa za ruske i beloruske tenisere? Sedam zemalja predalo inicijativu"
+  "Evropska unija sprema zabranu nastupa za ruske i beloruske tenisere? Sedam zemalja predalo inicijativu",
+  "STOP ZA RUSKE TENISERE: Evropa traži zabranu, Sabalenka i Medvedev na udaru!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "alt": "green concrete court",
   "link": "https://unsplash.com/@orvastudio"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

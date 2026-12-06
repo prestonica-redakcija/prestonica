@@ -38,7 +38,7 @@
   "poledica povrede prelomi"
  ],
  "published": "2026-12-05T14:27:18.052962+00:00",
- "updated": "2026-12-05T19:54:29.101220+00:00",
+ "updated": "2026-12-06T10:17:03.288107+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -75,6 +75,12 @@
    "url": "https://nova.rs/vesti/drustvo/u-beogradskom-urgentnom-centru-400-pregleda-zbog-padova-na-ledu-povecan-broj-i-u-novom-sadu/",
    "title": "U beogradskom Urgentnom centru 400 pregleda zbog padova na ledu, povećan broj i u Novom Sadu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/i-u-novom-sadu-od-posledica-padova-povredjeno-vise-od-350-ljudi-ds-optuzuje-gradski-vlast/",
+   "title": "I u Novom Sadu od posledica padova povređeno više od 350 ljudi, DS optužuje gradski vlast",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -83,7 +89,8 @@
   "Univerzitetski klinički centar Vojvodine: Više od 350 pacijenata pregledano zbog povreda nastalih usled padova",
   "U beogradskom Urgentnom centru 400 pregleda zbog padova na ledu, povećan broj i u Novom Sadu",
   "U beogradskom Urgentnom centru 400 pregleda zbog padova na ledu, povećan broj i u Novom Sadu",
-  "U beogradskom Urgentnom centru 400 pregleda zbog padova na ledu, povećan broj i u Novom Sadu"
+  "U beogradskom Urgentnom centru 400 pregleda zbog padova na ledu, povećan broj i u Novom Sadu",
+  "I u Novom Sadu od posledica padova povređeno više od 350 ljudi, DS optužuje gradski vlast"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,8 +103,8 @@
   "link": "https://commons.wikimedia.org/wiki/File:Beach_in_Novi_Sad_-_%C5%A0trand_01.jpg",
   "alt": "Novi Sad: više od 350 pacijenata u Urgentnom centru zbog povreda od poledice"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-05T19:54:29.101220+00:00",
  "verzija": 2
 }
