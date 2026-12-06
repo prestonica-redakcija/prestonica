@@ -35,7 +35,7 @@
   "bpš transakcije"
  ],
  "published": "2026-12-05T10:29:13.956871+00:00",
- "updated": "2026-12-05T10:59:07.763548+00:00",
+ "updated": "2026-12-06T01:07:06.568079+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,13 +60,20 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1677876/vazno-obavestenje-bps-funkciji-98-83-odsto-bankomata-evidentirana-gotovina-2-482-100-000-dinara",
    "title": "VAŽNO OBAVEŠTENjE BPŠ: U funkciji 98,83 odsto bankomata, evidentirana gotovina 2.482.100.000 dinara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4445866-vazno-za-klijente-postanske-stedionice-bankomati-se-pune-i-vikendom-na-raspolaganju-248-milijardi-dinara",
+   "title": "Važno za klijente Poštanske štedionice: Bankomati se pune i vikendom, na raspolaganju 2,48 milijardi dinara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Banka Poštanska štedionica: U funkciji 98,83 odsto bankomata, evidentirana gotovina 2.482.100.000 dinara",
   "Poštanska štedionica: Gotovo 99 odsto bankomata u funkciji",
   "Banka Poštanska štedionica: U funkciji 98,83 odsto bankomata, evidentirana gotovina 2.482.100.000 dinara",
-  "VAŽNO OBAVEŠTENjE BPŠ: U funkciji 98,83 odsto bankomata, evidentirana gotovina 2.482.100.000 dinara"
+  "VAŽNO OBAVEŠTENjE BPŠ: U funkciji 98,83 odsto bankomata, evidentirana gotovina 2.482.100.000 dinara",
+  "Važno za klijente Poštanske štedionice: Bankomati se pune i vikendom, na raspolaganju 2,48 milijardi dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,6 +86,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Po%C5%A1tanska_%C5%A1tedionica_Pan%C4%8Devo.jpg",
   "alt": "Poštanska štedionica: u funkciji 98,83 odsto bankomata, u mreži 2,48 milijardi dinara"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
