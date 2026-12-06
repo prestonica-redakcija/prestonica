@@ -53,7 +53,7 @@
   "rubio nato rusija pregovori"
  ],
  "published": "2026-12-06T08:03:04.236849+00:00",
- "updated": "2026-12-06T18:56:53.723481+00:00",
+ "updated": "2026-12-06T19:11:49.843649+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -78,13 +78,20 @@
    "url": "https://www.telegraf.rs/vesti/svet/4446573-sef-cia-retklif-putin-dobija-ruzicase-procene-o-situaciji-na-bojnom-polju-u-ukrajini",
    "title": "Šef CIA Retklif: \"Putin dobija ružičase procene o situaciji na bojnom polju u Ukrajini\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/303992/retklif-putin-je-dobijao-ruzicaste-procene-o-situaciji-na-bojnom-polju-u-ukrajini/vest",
+   "title": "Retklif: Putin je dobijao ružičaste procene o situaciji na bojnom polju u Ukrajini",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Šef CIA otkrio kada bi Putin mogao da pristane na pregovore o Ukrajini: \"Moraće da razmotri diplomatske opcije\"",
   "Direktor CIA: Rusiji ne ide dobro, Putin bi mogao biti primoran da sedne za pregovarački sto",
   "Direktor CIA: Teško da će Putin razmatrati mirovne pregovore pre kraja zime",
-  "Šef CIA Retklif: \"Putin dobija ružičase procene o situaciji na bojnom polju u Ukrajini\""
+  "Šef CIA Retklif: \"Putin dobija ružičase procene o situaciji na bojnom polju u Ukrajini\"",
+  "Retklif: Putin je dobijao ružičaste procene o situaciji na bojnom polju u Ukrajini"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +103,6 @@
   "local": true,
   "alt": "Direktor CIA Retklif: Putin verovatno neće pregovarati o miru u Ukrajini pre proleća"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
