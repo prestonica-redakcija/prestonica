@@ -16,7 +16,7 @@ import time
 from datetime import timedelta
 from zoneinfo import ZoneInfo
 
-from . import build, cluster, config, fetch, pravila, rank, store, prati
+from . import build, cluster, config, fetch, pravila, provera, rank, store, prati
 from .images import Images
 from .telegram import Telegram, handle_commands
 from .util import age_hours, broken_body, fold, now_utc, paragraphs, parse_iso, quotes, sentence_case_caps, slugify
@@ -137,6 +137,7 @@ def main() -> None:
         if _fixed:
             log.info("Fotografije zamenjene u %d vesti", _fixed)
         now = now_utc()
+        imena_30 = provera.imena_30_dana(articles, age_hours) if provera.rezim() != "iskljuceno" else {}
 
         # 0. istekle oznake i teme
         state["pins"] = {k: v for k, v in (state.get("pins") or {}).items() if parse_iso(v) > now}
@@ -334,6 +335,13 @@ def main() -> None:
                 continue
             a["score_at_pub"] = score
             a["image"] = images.choose(a, out)
+            if provera.rezim() != "iskljuceno":
+                nalazi = provera.proveri(a, imena_30)
+                if nalazi:
+                    a["provera"] = nalazi
+                    log.warning("Provera pre objave, %s: %s", a["slug"], "; ".join(x["opis"] for x in nalazi))
+                    if provera.rezim() == "zameni" and any(x["tip"] == "slika" for x in nalazi):
+                        a["image"] = images._fallback(a["section"])
             store.save_article(a)
             articles.append(a)
             new_count += 1
