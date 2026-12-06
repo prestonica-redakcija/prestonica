@@ -39,7 +39,7 @@
   "sos telefon nasilje 0800 100 600"
  ],
  "published": "2026-12-06T11:01:13.843625+00:00",
- "updated": "2026-12-06T11:01:13.843625+00:00",
+ "updated": "2026-12-06T11:16:15.900256+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4446341-oglasila-se-ministarka-macura-povodom-dana-borbe-protiv-femicida-samo-zajedno-mozemo-spasiti-zivote",
    "title": "Oglasila se ministarka Macura povodom Dana borbe protiv femicida: Samo zajedno možemo spasiti živote",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257200-macura-femicid-hitno-uvesti-kao-posebno-krivicno-delo",
+   "title": "Macura: Femicid hitno uvesti kao posebno krivično delo",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Tatjana Macura: Samo zajedničkim delovanjem možemo sprečiti femicid",
-  "Oglasila se ministarka Macura povodom Dana borbe protiv femicida: Samo zajedno možemo spasiti živote"
+  "Oglasila se ministarka Macura povodom Dana borbe protiv femicida: Samo zajedno možemo spasiti živote",
+  "Macura: Femicid hitno uvesti kao posebno krivično delo"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "link": "https://commons.wikimedia.org/wiki/File:Macura_i_orlic_(cropped).jpg",
   "osoba": "Tatjana Macura",
   "alt": "Macura: Srbija da razmotri femicid kao posebno krivično delo sa kaznom doživotnog zatvora"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
