@@ -43,17 +43,24 @@
   "poverenje privrednika srbija"
  ],
  "published": "2026-12-05T16:11:32.068892+00:00",
- "updated": "2026-12-05T16:11:32.068892+00:00",
+ "updated": "2026-12-06T11:01:13.843625+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/ekonomija/napredna-dvomisao/",
    "title": "Napredna dvomisao",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/fudbal/vinisijus-mora-da-vrati-dug/",
+   "title": "Vinisijus mora da vrati dug",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Napredna dvomisao"
+  "Napredna dvomisao",
+  "Vinisijus mora da vrati dug"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +72,7 @@
   "local": false,
   "link": "https://unsplash.com/@borzenkov",
   "alt": "Danas u komentaru: nova Vlada mora da vrati poverenje privrednika"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
