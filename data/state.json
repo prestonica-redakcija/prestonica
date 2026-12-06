@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.kurir.rs/vesti/beograd/10176810/bez-vode-danas-u-beogradu": "2026-12-01T04:52:02.319230+00:00",
-  "https://www.kurir.rs/vesti/beograd/10176853/bez-struje-danas-u-beogradu": "2026-12-01T04:52:02.319230+00:00",
   "https://n1info.rs/vesti/na-danasnji-dan-1-decembar-portugalija-ponovo-stekla-nezavisnost-umro-ruski-car-aleksandar-i-romanov/": "2026-12-01T05:06:56.938643+00:00",
   "https://www.kurir.rs/vesti/srbija/10177177/sara-9-iz-zajecara-s-majkom-pravi-i-prodaje-ukrasne-sapune": "2026-12-01T05:06:56.938643+00:00",
   "https://www.kurir.rs/stars/10177468/paparaco-kako-izgleda-danilo-ikodinovic-u-beogradu": "2026-12-01T05:21:38.194269+00:00",
@@ -6901,18 +6899,13 @@
   "https://www.telegraf.rs/vesti/srbija/4446125-oblacna-i-tmurna-nedelja-temperatura-od-minus-1-do-3-stepena": "2026-12-06T04:20:06.156708+00:00",
   "https://www.kurir.rs/sport/kosarka/10182725/cedevita-olimpija-crvena-zvezda-najava-aba-liga": "2026-12-06T04:35:01.315664+00:00",
   "https://www.kurir.rs/vesti/beograd/10182458/iskljucenja-struje-na-vozdovcu": "2026-12-06T04:50:04.460550+00:00",
-  "https://www.kurir.rs/zabava/zena/10181855/kako-napraviti-posnu-glazuru": "2026-12-06T04:50:04.460550+00:00"
+  "https://www.kurir.rs/zabava/zena/10181855/kako-napraviti-posnu-glazuru": "2026-12-06T04:50:04.460550+00:00",
+  "https://www.telegraf.rs/zanimljivosti/svastara/4446238-da-li-je-ovo-neslana-sala-nesvakidasnja-pratnja-predsednika-malavija-izazvala-burna-reagovanja": "2026-12-06T05:04:44.283626+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-05T13:47+00:00",
-   "novih": 7,
-   "ukupno": 8203,
-   "sekundi": 313.9
-  },
   {
    "vreme": "2026-12-05T14:03+00:00",
    "novih": 7,
@@ -7266,6 +7259,12 @@
    "novih": 0,
    "ukupno": 8457,
    "sekundi": 175.0
+  },
+  {
+   "vreme": "2026-12-06T05:07+00:00",
+   "novih": 0,
+   "ukupno": 8457,
+   "sekundi": 144.8
   }
  ],
  "licnosti_foto": {
@@ -11163,7 +11162,7 @@
    },
    "duboka_drzava_": {
     "since_id": "2129337308931334394",
-    "t": 1796529054.2084663
+    "t": 1796533508.94784
    }
   },
   "posts": [
@@ -40172,7 +40171,8 @@
    "202612052224-58d1ad",
    "202612052239-9c57b4",
    "202612052209-f5b472",
-   "202612060008-10ccc5"
+   "202612060008-10ccc5",
+   "202612060207-0f8b31"
   ],
   "istorija": [
    {
@@ -41427,6 +41427,12 @@
     "t": 1796513983.178242,
     "id": "202612060008-10ccc5",
     "x": "2129360094974394551",
+    "link": false
+   },
+   {
+    "t": 1796533518.1404393,
+    "id": "202612060207-0f8b31",
+    "x": "2129442030384288125",
     "link": false
    }
   ],
@@ -49368,7 +49374,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-06T04:51:03.382457+00:00",
+  "provereno": "2026-12-06T05:05:36.742142+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
