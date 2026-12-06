@@ -389,6 +389,10 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         _mreze_json(cfg, out, by_date, videos, state)
     except Exception as e:  # pregled mreža nikad ne sme da obori izgradnju sajta
         log.warning("mreze.json nije napravljen: %s", e)
+    try:
+        _sada_json(cfg, out, by_date, videos, xposts, state, tz)
+    except Exception as e:  # živa traka nikad ne sme da obori izgradnju sajta
+        log.warning("sada.json nije napravljen: %s", e)
 
     _feeds(cfg, out, by_date, [v["_url"] for v in videos] + [v["_url"] for v in stari])
     _produkcija(cfg, out, by_date, state)
@@ -473,6 +477,65 @@ def _xtext(text: str):
         else:
             out.append(_h.escape(tok).replace("\n", "<br>"))
     return Markup("".join(out))
+
+
+def _sada_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict], xposts: list[dict], state: dict, tz) -> None:
+    """sada.json: živa traka "SRBIJA SADA" na naslovnoj i po rubrikama.
+
+    Jedan izmešan tok najaktuelnijeg: naše vesti sa fotografijom, naši snimci sa YouTubea,
+    objave sa X-a i prenos Skupštine kad je uživo. Stranica ga vrti sama, bez novog zahteva.
+    Svaka stavka nosi rubriku, pa rubrika na svojoj strani prikazuje samo svoje.
+    """
+    def kad(iso: str) -> str:
+        return iso
+
+    naziv = {k: v.get("naziv", k) for k, v in cfg.rubrike.items()}
+    st: list[dict] = []
+
+    # 1. vesti: najnovije, sa slikom kad je ima
+    for a in by_date[:26]:
+        if a.get("kind") not in ("vest", "analiza", "autorski"):
+            continue
+        img = a.get("image") or {}
+        st.append({
+            "k": "vest", "u": a["_url"], "t": a["headline"], "l": (a.get("lead") or "")[:190],
+            "i": _img_url(a, "", "m") if img.get("src") else "", "s": a.get("section", "politika"),
+            "sn": naziv.get(a.get("section", ""), ""), "d": a["published"],
+            "src": list(dict.fromkeys(x["name"] for x in a.get("sources") or [] if x.get("name")))[:3],
+            "il": bool(img.get("ilustracija")),
+        })
+
+    # 2. naši snimci (YouTube Shorts)
+    for v in sorted((v for v in videos if v.get("nas")), key=lambda v: v["published"], reverse=True)[:6]:
+        st.append({"k": "video", "u": v["_url"], "t": v["_h"].split(" | ", 1)[-1], "l": "",
+                   "i": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", "s": v.get("rubrika", "politika"),
+                   "sn": naziv.get(v.get("rubrika", ""), ""), "d": v["published"], "yt": v["id"], "src": []})
+
+    # 3. objave sa X-a koje smo mi objavili uz vest
+    po_id = {a["id"]: a for a in by_date}
+    nalog = ((cfg.portal.get("mreze") or {}).get("x") or "https://x.com/Prestonicars").rstrip("/").rsplit("/", 1)[-1]
+    for o in sorted((state.get("x_objave") or {}).get("istorija") or [], key=lambda o: o.get("t", 0), reverse=True)[:6]:
+        a = po_id.get(o.get("id", ""))
+        if not a or not o.get("x"):
+            continue
+        img = a.get("image") or {}
+        st.append({"k": "x", "u": f"https://x.com/{nalog}/status/{o['x']}", "t": a["headline"], "l": "",
+                   "i": _img_url(a, "", "m") if img.get("src") else "", "s": a.get("section", "politika"),
+                   "sn": naziv.get(a.get("section", ""), ""), "a": a["_url"],
+                   "d": datetime.fromtimestamp(o["t"], ZoneInfo("UTC")).isoformat(), "src": []})
+
+    # 4. Skupština uživo ide na prvo mesto
+    sk = state.get("skupstina") or {}
+    if sk.get("live") == "live" and not sk.get("nedostupan"):
+        st.insert(0, {"k": "skupstina", "u": "skupstina.html", "t": sk.get("naslov") or "Sednica Skupštine Srbije, prenos uživo",
+                      "l": "Prenos i rasprava na jednom mestu.", "i": f"https://i.ytimg.com/vi/{sk.get('yt','')}/hqdefault.jpg" if sk.get("yt") else "",
+                      "s": "politika", "sn": "Skupština", "d": now_utc().isoformat(), "uzivo": True, "src": []})
+
+    st.sort(key=lambda x: (not x.get("uzivo"), x["d"] < "0"), reverse=False)
+    st.sort(key=lambda x: (x.get("uzivo", False), x["d"]), reverse=True)
+    (out / "sada.json").write_text(
+        json.dumps({"gen": now_utc().isoformat(timespec="seconds"), "rub": naziv, "stavke": st[:40]},
+                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def _mreze_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict], state: dict) -> None:
