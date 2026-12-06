@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import logging
 import shutil
 from collections import Counter
@@ -384,6 +385,10 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         "i": f"https://i.ytimg.com/vi/{v['id']}/mqdefault.jpg",
     } for v in videos if v.get("naslov")]
     (out / "search.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    try:
+        _mreze_json(cfg, out, by_date, videos, state)
+    except Exception as e:  # pregled mreža nikad ne sme da obori izgradnju sajta
+        log.warning("mreze.json nije napravljen: %s", e)
 
     _feeds(cfg, out, by_date, [v["_url"] for v in videos] + [v["_url"] for v in stari])
     _produkcija(cfg, out, by_date, state)
@@ -468,6 +473,66 @@ def _xtext(text: str):
         else:
             out.append(_h.escape(tok).replace("\n", "<br>"))
     return Markup("".join(out))
+
+
+def _mreze_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict], state: dict) -> None:
+    """mreze.json: poslednje objave Prestonice po mrežama, za padajući pregled ispod imena (telefon).
+
+    Instagram: data/instagram.json (piše ga Instagram redakcija posle objave; svaka objava nosi link na tekst,
+    pa slika dolazi sa našeg sajta, a ne sa Instagramovog servera čiji linkovi ističu za nekoliko dana).
+    YouTube: naši snimci iz state.videos (nas=True). X: dnevnik objava portala (x_objave.istorija).
+    """
+    root = Path(__file__).resolve().parent.parent
+    po_url = {a["_url"]: a for a in by_date}
+    po_id = {a["id"]: a for a in by_date}
+    po_vid = {v["_url"]: v for v in videos}
+    po_naslov = {fold(v["_h"].split(" | ", 1)[-1]).strip(): v for v in videos if v.get("nas")}
+    mr =cfg.portal.get("mreze") or {}
+
+    def slika(a: dict | None) -> str:
+        u = _img_url(a, "", "m") if a else ""
+        # Wikimedia original je često više MB: za pregled uzima se umanjena verzija od 480 px
+        m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/([0-9a-f])/([0-9a-f]{2})/([^/?#]+)", u)
+        if m and not m.group(3).lower().endswith((".svg", ".tif", ".tiff")):
+            u = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{m.group(3)}/480px-{m.group(3)}"
+        return u
+
+    ig: list[dict] = []
+    p = root / "data" / "instagram.json"
+    if p.exists():
+        d = json.loads(p.read_text(encoding="utf-8"))
+        for o in (d.get("objave") or [])[:10]:
+            put = str(o.get("clanak", "")).split("prestonica.rs/", 1)[-1].lstrip("/")
+            a = po_url.get(put)
+            v = po_vid.get(put)
+            if not o.get("permalink", "").startswith("https://www.instagram.com/"):
+                continue
+            # isti snimak ide i na YouTube Shorts pod istim naslovom: tada se prikazuje prava naslovna snimka
+            yv = po_naslov.get(fold(o.get("naslov", "")).strip())
+            ig.append({"u": o["permalink"], "t": o.get("naslov") or (a or {}).get("headline") or (v or {}).get("_h", ""), "d": o.get("posted_at", ""),
+                       "i": (f"https://i.ytimg.com/vi/{yv['id']}/hqdefault.jpg" if yv else "") or slika(a) or (f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg" if v else "") or o.get("slika", ""),
+                       "a": put if (a or v) else "", "r": bool(o.get("reel", True)), "n": bool(yv),
+                       "l": int(o.get("likes") or 0), "c": int(o.get("comments") or 0)})
+        ig = [x for x in ig if x["t"]][:8]
+
+    yt = [{"u": f"https://www.youtube.com/shorts/{v['id']}", "t": v["_h"].split(" | ", 1)[-1], "d": v["published"],
+           "i": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", "a": v["_url"]}
+          for v in sorted((v for v in videos if v.get("nas")), key=lambda v: v["published"], reverse=True)[:8]]
+
+    xo = (state.get("x_objave") or {}).get("istorija") or []
+    nalog = (mr.get("x") or "https://x.com/Prestonicars").rstrip("/").rsplit("/", 1)[-1]
+    xs = []
+    for o in sorted(xo, key=lambda o: o.get("t", 0), reverse=True):
+        a = po_id.get(o.get("id", ""))
+        if not a or not o.get("x"):
+            continue
+        xs.append({"u": f"https://x.com/{nalog}/status/{o['x']}", "t": a["headline"], "d": datetime.fromtimestamp(o["t"], ZoneInfo("UTC")).isoformat(),
+                   "i": slika(a), "a": a["_url"], "s": cfg.rubrike.get(a.get("section"), {}).get("naziv", "")})
+        if len(xs) == 8:
+            break
+
+    (out / "mreze.json").write_text(json.dumps({"instagram": ig, "youtube": yt, "x": xs}, ensure_ascii=False, separators=(",", ":")),
+                                    encoding="utf-8")
 
 
 def _img_url(a: dict, root_rel: str, size: str = "m") -> str:
