@@ -43,7 +43,7 @@
   "vnukovo aerodrom američki avion"
  ],
  "published": "2026-12-06T18:12:17.369310+00:00",
- "updated": "2026-12-06T18:12:17.369310+00:00",
+ "updated": "2026-12-06T18:27:09.198452+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -62,12 +62,26 @@
    "url": "https://www.kurir.rs/planeta/10183620/americki-vladin-avion-nenajavljeno-sleteo-u-moskvu",
    "title": "MISTERIOZNI AMERIČKI AVION SLETEO U MOSKVU! Poseta nije najavljena, niko ne zna ko se nalazi u letelici Ministarstva pravde SAD",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4446542-avion-vlade-sad-sleteo-u-moskvu-bez-najavljene-posete-poznato-odakle-je-poleteo-boing-757-200",
+   "title": "Avion Vlade SAD sleteo u Moskvu bez najavljene posete: Poznato odakle je poleteo Boing 757-200",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/291170/vladin-avion-iz-amerike-sleteo-na-ruski-aerodrom/vest",
+   "title": "Šok na aerodromu Moskvi; Misteriozni američki avion je sleteo VIDEO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Rojters: Avion Vlade SAD sleteo u Moskvu bez najavljene posete",
   "Avion Ministarstva pravde SAD sleteo u Moskvu bez najave posete, ne zna se ko je u njemu",
-  "MISTERIOZNI AMERIČKI AVION SLETEO U MOSKVU! Poseta nije najavljena, niko ne zna ko se nalazi u letelici Ministarstva pravde SAD"
+  "MISTERIOZNI AMERIČKI AVION SLETEO U MOSKVU! Poseta nije najavljena, niko ne zna ko se nalazi u letelici Ministarstva pravde SAD",
+  "Avion Vlade SAD sleteo u Moskvu bez najavljene posete: Poznato odakle je poleteo Boing 757-200",
+  "Šok na aerodromu Moskvi; Misteriozni američki avion je sleteo VIDEO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,5 +99,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Vladimir Putin, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
