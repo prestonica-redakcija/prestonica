@@ -34,17 +34,31 @@
   "toplotna podstanica kvar beograd"
  ],
  "published": "2026-12-06T08:18:07.609903+00:00",
- "updated": "2026-12-06T08:18:07.609903+00:00",
+ "updated": "2026-12-06T08:32:53.968151+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/303862/prekidi-u-isporuci-toplotne-energije-na-vise-lokacija-u-beogradu-ekipe-na-terenu/vest",
    "title": "Prekidi u isporuci toplotne energije na više lokacija u Beogradu, ekipe na terenu",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4446279-prekidi-grejanja-i-tople-vode-sirom-beograda-detaljan-spisak-lokacija-na-kojima-su-kvarovi",
+   "title": "Prekidi grejanja i tople vode širom Beograda: Detaljan spisak lokacija na kojima su kvarovi",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10183118/delovi-beograda-bez-grejanja",
+   "title": "OVI DELOVI BEOGRADA NEMAJU GREJANJE: Evo šta su poručili iz toplana, objavljen spisak kvarova i adrese",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Prekidi u isporuci toplotne energije na više lokacija u Beogradu, ekipe na terenu"
+  "Prekidi u isporuci toplotne energije na više lokacija u Beogradu, ekipe na terenu",
+  "Prekidi grejanja i tople vode širom Beograda: Detaljan spisak lokacija na kojima su kvarovi",
+  "OVI DELOVI BEOGRADA NEMAJU GREJANJE: Evo šta su poručili iz toplana, objavljen spisak kvarova i adrese"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -55,5 +69,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Beograd: prekidi u isporuci toplotne energije i tople vode na više lokacija"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
