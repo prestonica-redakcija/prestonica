@@ -39,17 +39,24 @@
   "kandidati za premijera srbije"
  ],
  "published": "2026-12-06T13:15:10.745504+00:00",
- "updated": "2026-12-06T13:15:10.745504+00:00",
+ "updated": "2026-12-06T14:14:44.548733+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/politika/soskic-se-oglasio-o-navodima-da-je-vetiran-i-objasnio-kako-vidi-svoju-ulogu-u-novoj-vlasti/",
    "title": "Šoškić se oglasio o navodima da je vetiran i objasnio kako vidi svoju ulogu u novoj vlasti",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/sta-soskic-kaze-o-navodima-da-je-vetiran-i-kako-vidi-svoju-ulogu-u-novoj-vlasti/",
+   "title": "Šta Šoškić kaže o navodima da je vetiran i kako vidi svoju ulogu u novoj vlasti?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Šoškić se oglasio o navodima da je vetiran i objasnio kako vidi svoju ulogu u novoj vlasti"
+  "Šoškić se oglasio o navodima da je vetiran i objasnio kako vidi svoju ulogu u novoj vlasti",
+  "Šta Šoškić kaže o navodima da je vetiran i kako vidi svoju ulogu u novoj vlasti?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "local": false,
   "alt": "Rows of wooden chairs with cane backs and leather desks in a legislative chamber",
   "link": "https://unsplash.com/@kel_foto"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
