@@ -630,7 +630,7 @@
       }
       /* kratka pauza na kraju rečenice da se čuje kraj (ElevenLabs <break>), Daniel 6.12.2026 */
       /* izgovor imena koja glas kvari: samo za glas, tekst na ekranu ostaje isti. Dopuni kad Daniel javi novo ime. */
-      var IZGOVOR = [[/([Mm])ihajl(o|ov)/g, "$1ihail$2"]];
+      var IZGOVOR = []; /* Daniel 6.12.2026: "Mihajlović" se čita kako jeste (snimak m1) */
       function izgovor(t) { IZGOVOR.forEach(function (p) { t = t.replace(p[0], p[1]); }); return t; }
       function pauze(t) { return String(t).replace(/([^\d\s][.!?…])\s+(?=["„“]?[A-ZČĆĐŠŽ])/g, '$1 <break time="0.35s" /> '); }
       function dodaj(t) { t = String(t || "").replace(/\[\d{1,2}(?:\s*,\s*\d{1,2})*\]/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim(); if (!t) return; red.push(t); if (!svira) sledece(); }
