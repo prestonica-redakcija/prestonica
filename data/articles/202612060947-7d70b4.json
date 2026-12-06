@@ -39,7 +39,7 @@
   "primirje gaza hamas razoružanje"
  ],
  "published": "2026-12-06T08:47:42.900694+00:00",
- "updated": "2026-12-06T12:45:27.904530+00:00",
+ "updated": "2026-12-06T13:15:10.745504+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -70,6 +70,12 @@
    "url": "https://www.danas.rs/svet/ubijen-vojni-vodja-hamasa/",
    "title": "Ubijen vojni vođa Hamasa",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/izrael-u-vazdusnom-napadu-na-gazu-ubio-vodju-vojnog-krila-hamasa-organizacija-potvrdila-njegovu-smrt/",
+   "title": "Izrael u vazdušnom napadu na Gazu ubio vođu vojnog krila Hamasa, organizacija potvrdila njegovu smrt",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -77,7 +83,8 @@
   "Gotovo? Ubijen je i poslednji komandant",
   "IDF: Ubijen poslednji komandant vojnog krila Hamasa",
   "IDF: Ubijen poslednji komandant vojnog krila Hamasa",
-  "Ubijen vojni vođa Hamasa"
+  "Ubijen vojni vođa Hamasa",
+  "Izrael u vazdušnom napadu na Gazu ubio vođu vojnog krila Hamasa, organizacija potvrdila njegovu smrt"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +96,6 @@
   "local": true,
   "alt": "IDF tvrdi da je u napadu u Gazi ubijen Nafez Sabih, poslednji komandant vojnog krila Hamasa"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
