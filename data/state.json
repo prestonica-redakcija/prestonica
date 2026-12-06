@@ -6899,18 +6899,14 @@
   "https://www.telegraf.rs/vesti/beograd/4446122-krv-je-najvredniji-poklon-koji-mozete-da-date-dobrovoljni-davaoci-mogu-da-je-doniraju-u-bogaticu-i-beogradu": "2026-12-06T04:05:23.046549+00:00",
   "https://www.euronews.rs/biznis/novac/255148/kurs-evra-za-nedelju-i-ponedeljak/vest": "2026-12-06T04:05:23.046549+00:00",
   "https://www.telegraf.rs/vesti/srbija/4446125-oblacna-i-tmurna-nedelja-temperatura-od-minus-1-do-3-stepena": "2026-12-06T04:20:06.156708+00:00",
-  "https://www.kurir.rs/sport/kosarka/10182725/cedevita-olimpija-crvena-zvezda-najava-aba-liga": "2026-12-06T04:35:01.315664+00:00"
+  "https://www.kurir.rs/sport/kosarka/10182725/cedevita-olimpija-crvena-zvezda-najava-aba-liga": "2026-12-06T04:35:01.315664+00:00",
+  "https://www.kurir.rs/vesti/beograd/10182458/iskljucenja-struje-na-vozdovcu": "2026-12-06T04:50:04.460550+00:00",
+  "https://www.kurir.rs/zabava/zena/10181855/kako-napraviti-posnu-glazuru": "2026-12-06T04:50:04.460550+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-05T13:33+00:00",
-   "novih": 7,
-   "ukupno": 8196,
-   "sekundi": 361.6
-  },
   {
    "vreme": "2026-12-05T13:47+00:00",
    "novih": 7,
@@ -7264,6 +7260,12 @@
    "novih": 0,
    "ukupno": 8457,
    "sekundi": 150.4
+  },
+  {
+   "vreme": "2026-12-06T04:52+00:00",
+   "novih": 0,
+   "ukupno": 8457,
+   "sekundi": 175.0
   }
  ],
  "licnosti_foto": {
@@ -23552,110 +23554,6 @@
      "credit": "Wikimedia Commons / Валерий Дед / CC BY 3.0",
      "link": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B1%D1%83-%D0%94%D0%B0%D0%B1%D0%B8_(Abu_Dhabi)_-_panoramio_(1).jpg",
      "naslov": "Абу-Даби (Abu Dhabi) - panoramio (1).jpg"
-    }
-   ]
-  },
-  "t:crveni krst": {
-   "t": 1795927303.4300592,
-   "items": [
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Crveni_Krst_concentration_camp_%282024-09-05%29_02.jpg/1920px-Crveni_Krst_concentration_camp_%282024-09-05%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4080,
-     "h": 2296,
-     "god": 2024,
-     "credit": "Wikimedia Commons / Apokar / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_(2024-09-05)_02.jpg",
-     "naslov": "Crveni Krst concentration camp (2024-09-05) 02.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Crveni_Krst_concentration_camp_%282024-09-05%29_06.jpg/1920px-Crveni_Krst_concentration_camp_%282024-09-05%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 3488,
-     "h": 1962,
-     "god": 2024,
-     "credit": "Wikimedia Commons / Apokar / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_(2024-09-05)_06.jpg",
-     "naslov": "Crveni Krst concentration camp (2024-09-05) 06.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Crveni_Krst_concentration_camp_%282024-09-05%29_03.jpg/1920px-Crveni_Krst_concentration_camp_%282024-09-05%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4080,
-     "h": 2296,
-     "god": 2024,
-     "credit": "Wikimedia Commons / Apokar / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_(2024-09-05)_03.jpg",
-     "naslov": "Crveni Krst concentration camp (2024-09-05) 03.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Crveni_Krst_concentration_camp_%282024-09-05%29_01.jpg/1920px-Crveni_Krst_concentration_camp_%282024-09-05%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 3036,
-     "h": 1708,
-     "god": 2024,
-     "credit": "Wikimedia Commons / Apokar / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_(2024-09-05)_01.jpg",
-     "naslov": "Crveni Krst concentration camp (2024-09-05) 01.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Crveni_Krst_concentration_camp_%282024-09-05%29_04.jpg/1920px-Crveni_Krst_concentration_camp_%282024-09-05%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4080,
-     "h": 2296,
-     "god": 2024,
-     "credit": "Wikimedia Commons / Apokar / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_(2024-09-05)_04.jpg",
-     "naslov": "Crveni Krst concentration camp (2024-09-05) 04.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Crveni_Krst_concentration_camp_%282024-09-05%29_05.jpg/1920px-Crveni_Krst_concentration_camp_%282024-09-05%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 3828,
-     "h": 2153,
-     "god": 2024,
-     "credit": "Wikimedia Commons / Apokar / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_(2024-09-05)_05.jpg",
-     "naslov": "Crveni Krst concentration camp (2024-09-05) 05.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Crveni_Krst_concentration_camp.jpg/1920px-Crveni_Krst_concentration_camp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 2025,
-     "h": 1399,
-     "god": 0,
-     "credit": "Wikimedia Commons / Unknown authorUnknown author / Public domain",
-     "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp.jpg",
-     "naslov": "Crveni Krst concentration camp.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Crveni_Krst_concentration_camp_in_Ni%C5%A1%2C_pogled_na_glavnu_zgradu_19.jpg/1920px-Crveni_Krst_concentration_camp_in_Ni%C5%A1%2C_pogled_na_glavnu_zgradu_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 3648,
-     "h": 2736,
-     "god": 2015,
-     "credit": "Wikimedia Commons / Mickey Mystique / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_in_Ni%C5%A1,_pogled_na_glavnu_zgradu_19.jpg",
-     "naslov": "Crveni Krst concentration camp in Niš, pogled na glavnu zgradu 19.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Crveni_Krst_concentration_camp%2C_Ni%C5%A1%2C_Serbia.jpg/1920px-Crveni_Krst_concentration_camp%2C_Ni%C5%A1%2C_Serbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 5152,
-     "h": 3864,
-     "god": 2016,
-     "credit": "Wikimedia Commons / Pivari.com / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp,_Ni%C5%A1,_Serbia.jpg",
-     "naslov": "Crveni Krst concentration camp, Niš, Serbia.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ni%C5%A1%2C_Crveni_Krst%2C_koncentra%C4%8Dn%C3%AD_t%C3%A1bor.jpg/1920px-Ni%C5%A1%2C_Crveni_Krst%2C_koncentra%C4%8Dn%C3%AD_t%C3%A1bor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4770,
-     "h": 3178,
-     "god": 2011,
-     "credit": "Wikimedia Commons / I would appreciate being notified if you use my work outside / CC BY 3.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Ni%C5%A1,_Crveni_Krst,_koncentra%C4%8Dn%C3%AD_t%C3%A1bor.jpg",
-     "naslov": "Niš, Crveni Krst, koncentrační tábor.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Wiki.Ni%C5%A1_foto_I_Crveni_Krst_concentration_camp_36.jpg/1920px-Wiki.Ni%C5%A1_foto_I_Crveni_Krst_concentration_camp_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4000,
-     "h": 3000,
-     "god": 2023,
-     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Wiki.Ni%C5%A1_foto_I_Crveni_Krst_concentration_camp_36.jpg",
-     "naslov": "Wiki.Niš foto I Crveni Krst concentration camp 36.jpg"
     }
    ]
   },
@@ -49470,7 +49368,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-06T04:35:55.884333+00:00",
+  "provereno": "2026-12-06T04:51:03.382457+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
