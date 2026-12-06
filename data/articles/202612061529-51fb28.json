@@ -40,7 +40,7 @@
   "racionalna potrošnja struje"
  ],
  "published": "2026-12-06T14:29:40.863866+00:00",
- "updated": "2026-12-06T14:44:21.902749+00:00",
+ "updated": "2026-12-06T15:44:02.739558+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -53,11 +53,18 @@
    "url": "https://www.tanjug.rs/ekonomija/srbija/303942/eps-uputio-apel-svima-da-elektricnu-energiju-koriste-odgovorno-i-racionalno/vest",
    "title": "EPS uputio Apel svima da električnu energiju koriste odgovorno i racionalno",
    "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257211-eps-snabdevanje-elektricnom-energijom-stabilno-apel-za-ustedu-struje",
+   "title": "EPS: Snabdevanje električnom energijom stabilno, apel za uštedu struje",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Oglasio se EPS sa novim apelom svim građanima: Koristite struju racionalno, svaka ušteda je važna",
-  "EPS uputio Apel svima da električnu energiju koriste odgovorno i racionalno"
+  "EPS uputio Apel svima da električnu energiju koriste odgovorno i racionalno",
+  "EPS: Snabdevanje električnom energijom stabilno, apel za uštedu struje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +77,6 @@
   "alt": "a very tall metal structure with a clock on it's side",
   "link": "https://unsplash.com/@svenpiper"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
