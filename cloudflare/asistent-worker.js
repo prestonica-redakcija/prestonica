@@ -15,7 +15,7 @@
 // Obične promenljive (nije obavezno):
 //   MODEL (claude-sonnet-5-5: pametni odgovori i analize), MODEL_GLAS (claude-haiku-5-5: brz odgovor u razgovoru uživo)
 //   WEB ("1" = sme da traži po internetu kad naši tekstovi ne pokrivaju pitanje, "0" = ne), WEB_ALAT (web_search_20250305)
-//   VOICE_ID (tHu19AquETbqcD1EtlLX), TTS_MODEL (eleven_multilingual_v2), STT_MODEL (scribe_v1)
+//   VOICE_ID (tHu19AquETbqcD1EtlLX), TTS_MODEL (eleven_multilingual_v2), TTS_BRZINA (0.9 = 10 odsto sporije; 0.7 do 1.2), STT_MODEL (scribe_v1)
 //   DNEVNI_LIMIT (1500 pitanja dnevno za sajt), PO_SATU (30 pitanja po adresi na sat)
 //   GLAS_DNEVNO (60000 znakova govora dnevno za sajt), SLUSAJ_DNEVNO (600 snimaka dnevno za sajt)
 // Ruta (Settings > Domains & Routes):  prestonica.rs/api/asistent*
@@ -63,7 +63,9 @@ Sada razgovaraš GLASOM, uživo (kao Siri). Odgovor će biti izgovoren:
 - I dalje završi redom "PREDLOZI: ...".
 - Zvučiš kao živ čovek iz Beograda, topao i siguran, ne kao robot: prirodan red reči, kratke rečenice, ponekad "evo", "znači", "inače", bez ukočenih fraza.
 - Čist srpski, ekavica, nikad hrvatske reči i oblici: "šta" (ne "što" u pitanju), "ko" (ne "tko"), "hiljada" (ne "tisuća"), "tačno" (ne "točno"), "voz", "uopšte", "opština", "nedelja", "jun i jul", "kafa", "hleb", "uvek", "pre", "posle".
-- Kad pominješ sebe ili sajt, kaži "Prestonica" ili "prestonica tačka er es".`;
+- Kad pominješ sebe ili sajt, kaži "Prestonica" ili "prestonica tačka er es".
+- Ne počinji sa "Prema tekstu Prestonice" ni "Prema našim tekstovima": samo reci šta se desilo, oznake [n] pokazuju izvor. Bez nepotrebnog ograđivanja ("tekst ne kaže izričito", "to bih proverio"); ako nešto ne znaš, reci to jednom, kratko.
+- Prva rečenica odmah daje odgovor. Svaka rečenica ima jasan kraj, tačkom, da se čuje gde se završava.`;
 
 function hdr(origin, extra) {
   return Object.assign({
@@ -284,7 +286,7 @@ async function govor(req, env, origin, ip, url) {
     r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${env.VOICE_ID || GLAS}/stream?output_format=mp3_44100_64&optimize_streaming_latency=2`, {
       method: "POST",
       headers: { "xi-api-key": env.ELEVENLABS_KEY, "Content-Type": "application/json", Accept: "audio/mpeg" },
-      body: JSON.stringify(Object.assign({ text: t, model_id: model, voice_settings: { stability: 0.45, similarity_boost: 0.85, style: 0.25, use_speaker_boost: true } }, /^eleven_(v3|flash_v2_5|turbo_v2_5)/.test(model) ? { language_code: "sr" } : {})),
+      body: JSON.stringify(Object.assign({ text: t, model_id: model, voice_settings: { stability: 0.4, similarity_boost: 0.85, style: 0.3, use_speaker_boost: true, speed: Math.min(1.2, Math.max(0.7, parseFloat(env.TTS_BRZINA || "0.9") || 0.9)) } }, /^eleven_(v3|flash_v2_5|turbo_v2_5)/.test(model) ? { language_code: "sr" } : {})),
     });
   } catch (e) { return greska("Glas trenutno nije dostupan.", 502, origin); }
   if (!r.ok || !r.body) return greska("Glas trenutno nije dostupan.", 502, origin);

@@ -606,7 +606,7 @@
       var ui = $(".pa-uz", box), orb = ui && $(".pa-orb", ui), lbl = ui && $(".pa-ls", ui), trn = ui && $(".pa-lt", ui), micB = $("[data-pa-mic]", box);
       function podrzan() { return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder); }
       function postavi(x, txt) { stanjeG = x; if (ui) { ui.setAttribute("data-s", x); if (lbl) lbl.textContent = txt || { slusa: "Slušam…", misli: "Razmišljam…", govori: "Govorim", stoji: "Dodirni da pričaš" }[x] || ""; } }
-      function zvuk() { if (!au) { au = new Audio(); au.preload = "auto"; au.addEventListener("ended", sledece); au.addEventListener("error", sledece); } return au; }
+      function zvuk() { if (!au) { au = new Audio(); au.preload = "auto"; au.addEventListener("ended", function () { setTimeout(sledece, 220); }); au.addEventListener("error", sledece); } return au; }
       function tisinaWav() { var n = 800, b = new ArrayBuffer(44 + n), v = new DataView(b), w = function (o, t) { for (var i = 0; i < t.length; i++) v.setUint8(o + i, t.charCodeAt(i)); }; w(0, "RIFF"); v.setUint32(4, 36 + n, true); w(8, "WAVE"); w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); w(36, "data"); v.setUint32(40, n, true); for (var i = 0; i < n; i++) v.setUint8(44 + i, 128); return URL.createObjectURL(new Blob([b], { type: "audio/wav" })); }
       var TIHO = null;
       function otkljucaj() { var a = zvuk(); try { TIHO = TIHO || tisinaWav(); a.src = TIHO; var pr = a.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {} try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === "suspended") ctx.resume(); } catch (e) {} }
@@ -614,7 +614,7 @@
         if (!red.length) { svira = false; if (stanjeG === "govori" || stanjeG === "misli") { if (posle === "kraj") { posle = null; if (uzivo) slusajUzivo(); else postavi("stoji"); } } return; }
         svira = true; postavi("govori");
         var t = red.shift(), a = zvuk();
-        a.src = A + "/govor?t=" + encodeURIComponent(cir(t).slice(0, 900));
+        a.src = A + "/govor?t=" + encodeURIComponent(pauze(cir(t)).slice(0, 900));
         var pr = a.play(); if (pr && pr.catch) pr.catch(function () { sledece(); });
       }
       /* izgovor: ime sajta lepo izgovoreno; ćirilica je isprobana i isključena (CIR = false) */
@@ -628,6 +628,8 @@
           return c === lo ? r : r.charAt(0).toUpperCase() + r.slice(1);
         });
       }
+      /* kratka pauza na kraju rečenice da se čuje kraj (ElevenLabs <break>), Daniel 6.12.2026 */
+      function pauze(t) { return String(t).replace(/([^\d\s][.!?…])\s+(?=["„“]?[A-ZČĆĐŠŽ])/g, '$1 <break time="0.35s" /> '); }
       function dodaj(t) { t = String(t || "").replace(/\[\d{1,2}(?:\s*,\s*\d{1,2})*\]/g, "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim(); if (!t) return; red.push(t); if (!svira) sledece(); }
       function izgovori(t, rucno) { stani(true); if (rucno) otkljucaj(); var c = String(t || "").replace(/\s*\[w:[^\]]*\]/g, ""), dl = c.match(/[^.!?…]+[.!?…]*\s*/g) || [c], buf = ""; dl.forEach(function (x) { if ((buf + x).length > 380 && buf) { dodaj(buf); buf = ""; } buf += x; }); if (buf) dodaj(buf); posle = "kraj"; }
       function gotovo(poruka) { posle = "kraj"; if (poruka && uzivo) dodaj(poruka); if (!svira && !red.length) sledece(); }
