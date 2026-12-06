@@ -617,11 +617,12 @@
         a.src = A + "/govor?t=" + encodeURIComponent(cir(t).slice(0, 900));
         var pr = a.play(); if (pr && pr.catch) pr.catch(function () { sledece(); });
       }
-      /* izgovor: ćirilica da glas čita kao srpski, a ne kao hrvatski; ime sajta lepo izgovoreno */
-      var LAT = { "Lj": "Љ", "LJ": "Љ", "lj": "љ", "Nj": "Њ", "NJ": "Њ", "nj": "њ", "Dž": "Џ", "DŽ": "Џ", "dž": "џ" }, SL = { a: "а", b: "б", c: "ц", "č": "ч", "ć": "ћ", d: "д", "đ": "ђ", e: "е", f: "ф", g: "г", h: "х", i: "и", j: "ј", k: "к", l: "л", m: "м", n: "н", o: "о", p: "п", r: "р", s: "с", "š": "ш", t: "т", u: "у", v: "в", z: "з", "ž": "ж", q: "кју", w: "в", x: "кс", y: "ј" };
+      /* izgovor: ime sajta lepo izgovoreno; ćirilica je isprobana i isključena (CIR = false) */
+      var CIR = false, LAT = { "Lj": "Љ", "LJ": "Љ", "lj": "љ", "Nj": "Њ", "NJ": "Њ", "nj": "њ", "Dž": "Џ", "DŽ": "Џ", "dž": "џ" }, SL = { a: "а", b: "б", c: "ц", "č": "ч", "ć": "ћ", d: "д", "đ": "ђ", e: "е", f: "ф", g: "г", h: "х", i: "и", j: "ј", k: "к", l: "л", m: "м", n: "н", o: "о", p: "п", r: "р", s: "с", "š": "ш", t: "т", u: "у", v: "в", z: "з", "ž": "ж", q: "кју", w: "в", x: "кс", y: "ј" };
       function cir(t) {
         t = String(t || "").replace(/https?:\/\/\S+/g, "").replace(/(?:www\.)?prestonica\.rs/gi, "Prestonica tačka er es").replace(/@prestonica\.?rs/gi, "Prestonica tačka er es");
         t = t.replace(/\b(\d{1,2})\.\s?(\d{1,2})\.\s?(\d{4})\.?/g, "$1. $2. $3.");
+        if (!CIR) return t; /* Daniel 6.12.2026: latinica zvuči bolje (snimak L) */
         return t.replace(/Lj|LJ|lj|Nj|NJ|nj|Dž|DŽ|dž|[A-Za-zČčĆćĐđŠšŽž]/g, function (c) {
           if (LAT[c]) return LAT[c]; var lo = c.toLowerCase(), r = SL[lo]; if (!r) return c;
           return c === lo ? r : r.charAt(0).toUpperCase() + r.slice(1);

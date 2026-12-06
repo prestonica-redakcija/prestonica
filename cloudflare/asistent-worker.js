@@ -277,7 +277,7 @@ async function govor(req, env, origin, ip, url) {
   if (t.length > MAX_GOVOR) return greska("Tekst je predug.", 413, origin);
   const stop = await limit(env, ip, "g", t.length, 12000, parseInt(env.GLAS_DNEVNO || "60000", 10) || 60000);
   if (stop) return greska("Glas je za sada pun. Odgovor je ispisan.", 429, origin);
-  // 6.12.2026: sajt šalje ćirilicu, pa glas čita srpski, a ne hrvatski. Model menja promenljiva TTS_MODEL (npr. eleven_v3).
+  // Model menja promenljiva TTS_MODEL (npr. eleven_v3); sajt šalje latinicu (Daniel 6.12.2026: zvuči bolje od ćirilice).
   const model = env.TTS_MODEL || "eleven_multilingual_v2";
   let r;
   try {
