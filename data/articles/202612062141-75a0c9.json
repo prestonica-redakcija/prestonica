@@ -39,7 +39,7 @@
   "pančevo škole nevreme"
  ],
  "published": "2026-12-06T20:41:02.606503+00:00",
- "updated": "2026-12-07T06:20:55.843757+00:00",
+ "updated": "2026-12-07T06:35:35.588908+00:00",
  "sources": [
   {
    "name": "N1",
@@ -88,6 +88,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4446678-studenti-tri-fakulteta-danas-ne-idu-na-nastavu-otkazani-casovi-zbog-vremenskih-neprilika",
    "title": "Studenti tri fakulteta danas ne idu na nastavu: Otkazani časovi zbog vremenskih neprilika",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304055/vise-fakulteta-univerziteta-u-beogradu-otkazalo-danasnju-nastavu-u-zgradama-fakulteta-zbog-vremena/vest",
+   "title": "Više fakulteta Univerziteta u Beogradu otkazalo današnju nastavu u zgradama fakulteta zbog vremena",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -98,7 +104,8 @@
   "Studenti sutra ne dolaze na fakultete; Otkazana nastava na tri fakulteta u Beogradu",
   "Filozofski fakultet u Beogradu otkazao nastavu u ponedeljak zbog vremenskih neprilika",
   "Više fakulteta Univerziteta u Beogradu otkazalo sutrašnju nastavu zbog poledice",
-  "Studenti tri fakulteta danas ne idu na nastavu: Otkazani časovi zbog vremenskih neprilika"
+  "Studenti tri fakulteta danas ne idu na nastavu: Otkazani časovi zbog vremenskih neprilika",
+  "Više fakulteta Univerziteta u Beogradu otkazalo današnju nastavu u zgradama fakulteta zbog vremena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -110,8 +117,8 @@
   "local": true,
   "alt": "Filozofski fakultet u Beogradu otkazao svu nastavu u ponedeljak zbog nevremena"
  },
- "novo_od_pisanja": 0,
- "boost": 1.56,
+ "novo_od_pisanja": 1,
+ "boost": 1.6,
  "prepisano": "2026-12-07T06:20:55.843757+00:00",
  "verzija": 2
 }

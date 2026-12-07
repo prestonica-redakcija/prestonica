@@ -40,17 +40,24 @@
   "beogradske elektrane saopštenje grejanje"
  ],
  "published": "2026-12-05T18:54:58.348123+00:00",
- "updated": "2026-12-05T18:54:58.348123+00:00",
+ "updated": "2026-12-07T06:35:35.588908+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/beogradjani-se-zale-da-ceo-dan-nemaju-grejanje-struju-i-vodu-n1-pisao-nadleznima/",
    "title": "Beograđani se žale da ceo dan nemaju grejanje, struju i vodu - N1 pisao nadležnima",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10183802/novi-beograd-i-zemun-dobio-grejanje",
+   "title": "PONOVO RADI GREJANJE! BG Elektrane: Korisnicima u delovima Novog Beograda i Zemuna radijatori topli",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Beograđani se žale da ceo dan nemaju grejanje, struju i vodu - N1 pisao nadležnima"
+  "Beograđani se žale da ceo dan nemaju grejanje, struju i vodu - N1 pisao nadležnima",
+  "PONOVO RADI GREJANJE! BG Elektrane: Korisnicima u delovima Novog Beograda i Zemuna radijatori topli"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +69,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Junk,_1984,_Novi_Beograd,_2021.jpg",
   "alt": "Beograd: kvar na toplovodu u Bloku 30 ostavio delove Novog Beograda i Zemuna bez grejanja"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
