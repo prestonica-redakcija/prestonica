@@ -41,7 +41,7 @@
  "meta_desc": "Odbor Skupštine Srbije kaznio je poslanike zbog opomena: Vučić i Bakić po 13.078 dinara, Brnabić tri puta po 10 odsto plate, Tandir i Stojković po 26.156.",
  "searches": [],
  "published": "2026-12-07T11:03:15.189434+00:00",
- "updated": "2026-12-07T11:32:52.147655+00:00",
+ "updated": "2026-12-07T11:47:47.966201+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -72,6 +72,18 @@
    "url": "https://www.euronews.rs/srbija/politika/255423/ko-je-sve-kaznjen-u-skupstini-i-ko-ostaje-bez-dela-plate/vest",
    "title": "Novčane kazne za poslanike vlasti i opozicije: Ko je sve kažnjen u Skupštini i ko ostaje bez dela plate?",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/skupstinski-odbor-kaznio-bakica-i-vucica-sa-po-13078-dinara-zbog-opomena-na-konstitutivnoj-sednici/",
+   "title": "Skupštinski odbor kaznio Bakića i Vučića sa po 13.078 dinara zbog opomena na konstitutivnoj sednici",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257247-skupstina-srbije-kaznila-bakica-i-vucica-zbog-opomena",
+   "title": "Skupština Srbije kaznila Bakića i Vučića zbog opomena",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -79,7 +91,9 @@
   "Izrečene novčane kazne za poslanike; Evo bez koliko novca ostaju Vučić, Bakić, Brnabić...",
   "Zbog opomena skupštinski Odbor izrekao novčane kazne: Aleksandar Vučić i Jovo Bakić sankcionisani sa deset odsto plate",
   "VUČIĆ I BAKIĆ OSTALI BEZ DELA PLATE: Izrečene novčane kazne za poslanike, mera i za Brnabić i Jovanova",
-  "Novčane kazne za poslanike vlasti i opozicije: Ko je sve kažnjen u Skupštini i ko ostaje bez dela plate?"
+  "Novčane kazne za poslanike vlasti i opozicije: Ko je sve kažnjen u Skupštini i ko ostaje bez dela plate?",
+  "Skupštinski odbor kaznio Bakića i Vučića sa po 13.078 dinara zbog opomena na konstitutivnoj sednici",
+  "Skupština Srbije kaznila Bakića i Vučića zbog opomena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,6 +107,6 @@
   "osoba": "Jovo Bakić",
   "alt": "Skupštinski odbor kaznio Vučića i Bakića po 13.078 dinara zbog opomena"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

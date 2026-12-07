@@ -42,17 +42,24 @@
   "city expert analiza cene stanova"
  ],
  "published": "2026-12-07T07:05:16.360392+00:00",
- "updated": "2026-12-07T07:05:16.360392+00:00",
+ "updated": "2026-12-07T11:47:47.966201+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
    "url": "https://biznis.rs/novac/investicije/pad-cena-od-30-odsto-nije-realan-scenario-sta-ce-se-menjati-na-trzistu-nekretnina/",
    "title": "Pad cena od 30 odsto nije realan scenario: Šta će se menjati na tržištu nekretnina?",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/da-li-je-realan-pad-cena-nekretnina-od-30-odsto/",
+   "title": "Da li je realan pad cena nekretnina od 30 odsto?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Pad cena od 30 odsto nije realan scenario: Šta će se menjati na tržištu nekretnina?"
+  "Pad cena od 30 odsto nije realan scenario: Šta će se menjati na tržištu nekretnina?",
+  "Da li je realan pad cena nekretnina od 30 odsto?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Pad cena stanova od 30 odsto malo verovatan, ocenjuje City Expert; moguća korekcija"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
