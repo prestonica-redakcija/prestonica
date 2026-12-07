@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4443577-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-02T04:13:15.255527+00:00",
-  "https://www.euronews.rs/biznis/biznis-vesti/254580/zvanicni-kurs-dinara-za-sredu-evo-koliko-vrede-evro-i-dolar/vest": "2026-12-02T04:13:15.255527+00:00",
   "https://www.danas.rs/sport/srbija-francuska-mundijalito-prenos-online-uzivo-livestream/": "2026-12-02T04:28:07.508792+00:00",
   "https://www.telegraf.rs/vesti/srbija/4443589-jutro-u-srbiji-veoma-hladno-uz-jak-mraz-tokom-dana-pretezno-suncano-najvisa-dnevna-do-1-c": "2026-12-02T04:28:07.508792+00:00",
   "https://www.kurir.rs/vesti/srbija/10178071/ledena-suma-u-novom-sadu": "2026-12-02T04:28:07.508792+00:00",
@@ -7402,18 +7400,14 @@
   "https://www.euronews.rs/svet/planeta/255269/severna-koreja-i-kina-jacaju-strateske-odnose/vest": "2026-12-07T02:07:51.059626+00:00",
   "https://www.kurir.rs/planeta/10183139/hrvatski-fakulteti-uvode-pravila-za-koriscenje-vestacke-inteligencije-u-nastavi": "2026-12-07T03:07:18.819311+00:00",
   "https://www.euronews.rs/biznis/novac/255288/kurs-evra-za-ponedeljak-7-decembar/vest": "2026-12-07T04:06:44.333956+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4446614-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-07T04:06:44.333956+00:00"
+  "https://www.telegraf.rs/vesti/srbija/4446614-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-07T04:06:44.333956+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4446633-zima-ne-popusta-srbija-ce-se-smrzavati-najvisa-dnevna-temperatura-samo-3-stepena": "2026-12-07T04:21:42.509439+00:00",
+  "https://www.kurir.rs/vesti/beograd/10183270/prijava-za-besplatne-novogodisnje-paketice-na-vracaru": "2026-12-07T04:21:42.509439+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-06T13:36+00:00",
-   "novih": 10,
-   "ukupno": 8635,
-   "sekundi": 363.5
-  },
   {
    "vreme": "2026-12-06T13:51+00:00",
    "novih": 10,
@@ -7767,6 +7761,12 @@
    "novih": 0,
    "ukupno": 8847,
    "sekundi": 112.4
+  },
+  {
+   "vreme": "2026-12-07T04:24+00:00",
+   "novih": 2,
+   "ukupno": 8849,
+   "sekundi": 194.6
   }
  ],
  "licnosti_foto": {
@@ -8135,6 +8135,33 @@
    "skip": false,
    "viewers": null,
    "slug": "prestonica-ko-je-predao-potpise-za-27-decembar-saicic-9sm6ht-d2re"
+  },
+  {
+   "id": "r2M9RGAqaNM",
+   "title": "Steinmeier auf Abschiedstour. Aber die Gedanken sind in Sachsen-Anhalt",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-07T04:02:00+00:00",
+   "thumb": "https://i.ytimg.com/vi/r2M9RGAqaNM/hqdefault.jpg",
+   "live": "none",
+   "desc": "Bundespräsident Frank-Walter Steinmeier befindet sich auf seiner außenpolitischen Abschiedstour, jetzt im Nahen Osten. Doch während er in Jordanien über humanitäres Völkerrecht spricht, richtet sich sein, wenn auch versteckter Blick ebenfalls nach Magdeburg. Rasmus Buchsteiner begleitet Steinmeier und gibt Einblicke in die Reise, aber auch mit welchem protokollarischen Manöver das Staatsoberhaupt dann zurück in Berlin auf die mögliche Wahl des ersten AfD-Ministerpräsidenten reagieren würde.\n\nHinter der harmonischen Kulisse des Grünen-Parteitags tobt ein inhaltlicher Kampf um den Kurs. Gleichzeitig rüstet sich die Partei personell für kommende Auseinandersetzungen. Im 200-Sekunden-Interview e",
+   "spektar": "centar",
+   "viewers": null,
+   "naslov": "Štajnmajer na oproštajnoj turneji na Bliskom istoku, misli mu su u Saksoniji-Anhalt",
+   "opis": "Nemački predsednik Frank-Valter Štajnmajer nalazi se na spoljnopolitičkoj oproštajnoj turneji, trenutno na Bliskom istoku. Novinar Rasmus Buksnajder ga prati i govori o tome kako bi šef države reagovao ako bi prvi premijer pokrajine iz redova AfD bio izabran.",
+   "tekst": [
+    "Prema opisu snimka, Štajnmajer je na oproštajnoj spoljnopolitičkoj turneji koja ga je odvela na Bliski istok. U Jordanu govori o humanitarnom međunarodnom pravu, dok se njegova pažnja, makar prikriveno, usmerava i ka Magdeburgu u Saksoniji-Anhalt.",
+    "Novinar Rasmus Buksnajder prati predsednika na putu i pruža uvid u posetu. Govori i o protokolarnom potezu kojim bi Štajnmajer, po povratku u Berlin, odgovorio na mogući izbor prvog premijera iz redova AfD.",
+    "U drugom delu snimka bavi se kongresom Zelenih. Navodi se da se iza skladne kulise odvija sadržinska borba oko političkog kursa i da se stranka istovremeno kadrovski priprema za predstojeće sukobe."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Frank-Valter Štajnmajer",
+    "AfD",
+    "Saksonija-Anhalt",
+    "Zeleni",
+    "Nemačka"
+   ],
+   "slug": "stajnmajer-na-oprostajnoj-turneji-na-bliskom-istoku-misli-r2m9rgaqanm"
   },
   {
    "id": "C6TcU4ZuyhE",
@@ -11244,31 +11271,9 @@
     "SPS"
    ],
    "slug": "ivica-dacic-moj-gospodar-je-narod-snimak-sa-kanala-qx8h0e-dghu"
-  },
-  {
-   "id": "vneW7KxoN3A",
-   "title": "Ivica Dačić - Poklon od sestre za brata",
-   "kanal": "Socijalistička partija Srbije",
-   "published": "2026-12-03T22:08:31+00:00",
-   "thumb": "https://i.ytimg.com/vi/vneW7KxoN3A/hqdefault.jpg",
-   "live": "none",
-   "desc": "",
-   "spektar": "stranka",
-   "naslov": "Ivica Dačić: Poklon od sestre za brata, snimak sa kanala Socijalističke partije Srbije",
-   "opis": "Snimak sa kanala Socijalističke partije Srbije nosi naslov „Ivica Dačić - Poklon od sestre za brata“. Opis nije naveden, pa povod i sadržaj snimka nisu poznati.",
-   "tekst": [
-    "Snimak je objavljen na kanalu Socijalističke partije Srbije i u naslovu pominje Ivicu Dačića. Iz naslova se ne može zaključiti o kakvom je tačno sadržaju reč."
-   ],
-   "rubrika": "politika",
-   "oznake": [
-    "Ivica Dačić",
-    "Socijalistička partija Srbije",
-    "SPS"
-   ],
-   "slug": "ivica-dacic-poklon-od-sestre-za-brata-snimak-sa-kanala-vnew7kxon3a"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -40458,6 +40463,10 @@
   "t:dom omladine beograda": {
    "t": 1796600407.3986225,
    "items": []
+  },
+  "t:gradska opstina vracar": {
+   "t": 1796617356.088141,
+   "items": []
   }
  },
  "x_objave": {
@@ -50701,7 +50710,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-07T04:07:28.606698+00:00",
+  "provereno": "2026-12-07T04:23:08.470452+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },
@@ -96463,6 +96472,29 @@
    ],
    "slug": "ivica-dacic-nema-povlacenja-zivela-srbija-c6tcu4zuyhe",
    "spektar": "stranka"
+  },
+  "r2M9RGAqaNM": {
+   "id": "r2M9RGAqaNM",
+   "title": "Steinmeier auf Abschiedstour. Aber die Gedanken sind in Sachsen-Anhalt",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-07T04:02:00+00:00",
+   "naslov": "Štajnmajer na oproštajnoj turneji na Bliskom istoku, misli mu su u Saksoniji-Anhalt",
+   "opis": "Nemački predsednik Frank-Valter Štajnmajer nalazi se na spoljnopolitičkoj oproštajnoj turneji, trenutno na Bliskom istoku. Novinar Rasmus Buksnajder ga prati i govori o tome kako bi šef države reagovao ako bi prvi premijer pokrajine iz redova AfD bio izabran.",
+   "tekst": [
+    "Prema opisu snimka, Štajnmajer je na oproštajnoj spoljnopolitičkoj turneji koja ga je odvela na Bliski istok. U Jordanu govori o humanitarnom međunarodnom pravu, dok se njegova pažnja, makar prikriveno, usmerava i ka Magdeburgu u Saksoniji-Anhalt.",
+    "Novinar Rasmus Buksnajder prati predsednika na putu i pruža uvid u posetu. Govori i o protokolarnom potezu kojim bi Štajnmajer, po povratku u Berlin, odgovorio na mogući izbor prvog premijera iz redova AfD.",
+    "U drugom delu snimka bavi se kongresom Zelenih. Navodi se da se iza skladne kulise odvija sadržinska borba oko političkog kursa i da se stranka istovremeno kadrovski priprema za predstojeće sukobe."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Frank-Valter Štajnmajer",
+    "AfD",
+    "Saksonija-Anhalt",
+    "Zeleni",
+    "Nemačka"
+   ],
+   "slug": "stajnmajer-na-oprostajnoj-turneji-na-bliskom-istoku-misli-r2m9rgaqanm",
+   "spektar": "centar"
   }
  }
 }
