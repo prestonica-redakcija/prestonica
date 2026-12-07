@@ -1221,6 +1221,8 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
       I_HEART = '<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor"/></svg>',
       I_COM = '<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="currentColor"/></svg>',
       I_ARR = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var I_MUTE = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9.5h3.4L12 5.6v12.8l-4.6-3.9H4z" fill="currentColor"/><path d="M16.5 9.5l4 4m0-4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+      I_SOUND = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9.5h3.4L12 5.6v12.8l-4.6-3.9H4z" fill="currentColor"/><path d="M15.6 9a4.2 4.2 0 0 1 0 6M18 6.6a7.6 7.6 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   function slika(x, cls) { return x.i ? '<img class="' + cls + '" src="' + esc(src(x.i)) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : ""; }
   function kartice(k, b) {
     var L = (data && data[k]) || [], h = "", naziv = b.getAttribute("data-naziv"), nalog = b.getAttribute("data-nalog");
@@ -1285,7 +1287,10 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
       lista = box.querySelector(".sada-lista"), rubEl = box.querySelector(".sada-rub"),
       stage = box.querySelector(".sada-stage"), timeEl = box.querySelector("[data-sada-time]");
   var RM = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var TRAJ = 9000, stavke = [], n = 0, t = 0, stop = false, krug = 0;
+  var I_MUTE = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9.5h3.4L12 5.6v12.8l-4.6-3.9H4z" fill="currentColor"/><path d="M16.5 9.5l4 4m0-4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+      I_SOUND = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9.5h3.4L12 5.6v12.8l-4.6-3.9H4z" fill="currentColor"/><path d="M15.6 9a4.2 4.2 0 0 1 0 6M18 6.6a7.6 7.6 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  var STEDI = !!(navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || "")));
+  var TRAJ = 9000, TRAJ_V = 16000, stavke = [], n = 0, t = 0, stop = false, krug = 0, ton = false;
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function kad(iso) {
@@ -1305,9 +1310,15 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
     a.className = "sada-c"; a.href = href(x);
     if (/^https?:/.test(x.u)) { a.target = "_blank"; a.rel = "noopener"; }
     var oznaka = OZNAKA[x.k] || x.sn || "Vest", kl = KLASA[x.k] ? " " + KLASA[x.k] : "";
-    a.innerHTML = '<span class="sada-ph">' + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : "") + "</span>"
+    var film = x.yt && !RM && !STEDI;
+    a.innerHTML = '<span class="sada-ph' + (film ? " sada-film" : "") + '">'
+      + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : "")
+      + (film ? '<iframe title="" tabindex="-1" aria-hidden="true" allow="autoplay; encrypted-media" frameborder="0" src="https://www.youtube-nocookie.com/embed/'
+          + esc(x.yt) + '?autoplay=1&mute=1&controls=0&loop=1&playlist=' + esc(x.yt)
+          + '&playsinline=1&modestbranding=1&rel=0&disablekb=1&fs=0&iv_load_policy=3&enablejsapi=1"></iframe>' : "")
+      + "</span>"
       + '<span class="sada-sh"></span>'
-      + (x.k === "video" ? '<span class="sada-play">' + I_PLAY + "</span>" : "")
+      + (x.k === "video" && !film ? '<span class="sada-play">' + I_PLAY + "</span>" : "")
       + '<span class="sada-b">'
       +   '<span class="sada-k"><b class="sada-tag' + kl + '">' + esc(oznaka) + "</b>"
       +     (x.k !== "vest" && x.sn ? '<b class="sada-tag" style="background:rgba(255,255,255,.14)">' + esc(x.sn) + "</b>" : "")
@@ -1316,15 +1327,36 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
       +   (x.l ? "<p>" + esc(x.l) + "</p>" : "")
       +   (x.src && x.src.length ? '<span class="sada-iz">Izvori: ' + esc(x.src.join(", ")) + "</span>" : "")
       + "</span>";
+    if (film) {
+      var zv = document.createElement("button");
+      zv.type = "button"; zv.className = "sada-ton"; zv.setAttribute("aria-label", "Uključi zvuk");
+      zv.innerHTML = I_MUTE;
+      zv.addEventListener("click", function (e) {
+        e.preventDefault(); e.stopPropagation();
+        var f = a.querySelector("iframe"); if (!f) return;
+        ton = !ton;
+        try { f.contentWindow.postMessage(JSON.stringify({ event: "command", func: ton ? "unMute" : "mute", args: [] }), "*"); } catch (x) {}
+        zv.innerHTML = ton ? I_SOUND : I_MUTE;
+        zv.setAttribute("aria-label", ton ? "Isključi zvuk" : "Uključi zvuk");
+        zv.classList.toggle("on", ton);
+        pauza(ton);
+      });
+      a.appendChild(zv);
+    }
     return a;
   }
   function prikazi(i, rucno) {
     if (!stavke.length) return;
     n = (i + stavke.length) % stavke.length;
-    var stara = slot.querySelector(".sada-c.on");
+    ton = false;
+    var stare = [].slice.call(slot.querySelectorAll(".sada-c"));
     var nova = karta(stavke[n]); slot.appendChild(nova);
-    requestAnimationFrame(function () { nova.classList.add("on"); });
-    if (stara) { stara.classList.remove("on"); setTimeout(function () { stara.remove(); }, 600); }
+    void nova.offsetWidth; nova.classList.add("on");
+    stare.forEach(function (st) {
+      st.classList.remove("on"); st.classList.add("sada-out");
+      var f = st.querySelector("iframe"); if (f) f.remove();
+      setTimeout(function () { st.remove(); }, 600);
+    });
     [].slice.call(bars.children).forEach(function (li, k) {
       li.classList.toggle("done", k < n); li.classList.remove("run");
       if (k === n) { var x = li.querySelector("i"); x.style.animation = "none"; void x.offsetWidth; x.style.animation = ""; li.classList.add("run"); }
@@ -1336,7 +1368,9 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   }
   function tajmer(rucno) {
     clearTimeout(t); if (RM && !rucno) return;
-    t = setTimeout(function () { if (!stop) prikazi(n + 1); else tajmer(); }, TRAJ);
+    var d = (stavke[n] && stavke[n].yt && !RM && !STEDI) ? TRAJ_V : TRAJ;
+    bars.style.setProperty("--dur", d + "ms");
+    t = setTimeout(function () { if (!stop) prikazi(n + 1); else tajmer(); }, d);
   }
   function crtaj() {
     bars.innerHTML = stavke.map(function () { return "<li><i></i></li>"; }).join("");
