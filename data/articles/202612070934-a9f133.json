@@ -40,7 +40,7 @@
   "refundacija naknade bankomat"
  ],
  "published": "2026-12-07T08:34:34.033357+00:00",
- "updated": "2026-12-07T08:34:34.033357+00:00",
+ "updated": "2026-12-07T08:49:21.886396+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,12 +59,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4446746-na-bankomatima-banke-postanska-stedionica-dostupno-vise-od-21-milijarde-5-bankomata-van-funkcije",
    "title": "Na bankomatima Banke Poštanska štedionica dostupno više od 2,1 milijarde, 5 bankomata van funkcije",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/291122/ovi-bankomati-postanske-stedionice-su-van-funkcije/vest",
+   "title": "Ovi bankomati Poštanske štedionice su van funkcije",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Na bankomatima Banke Poštanska štedionica dostupno više od 2,1 milijarde dinara",
   "Veselinović, barikade 2011. i slučaj 32 kamiona: Za šta se sudilo Milanu Radoičiću, koji je pokušao da podigne 1,1 milijardu dinara iz Poštanske štedionice posle izbora",
-  "Na bankomatima Banke Poštanska štedionica dostupno više od 2,1 milijarde, 5 bankomata van funkcije"
+  "Na bankomatima Banke Poštanska štedionica dostupno više od 2,1 milijarde, 5 bankomata van funkcije",
+  "Ovi bankomati Poštanske štedionice su van funkcije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,5 +83,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Banka_po%C5%A1tanska_%C5%A1tedionica,_Pan%C4%8Devo.jpg",
   "alt": "Poštanska štedionica: na bankomatima 2,1 milijarda dinara, pet bankomata van funkcije"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
