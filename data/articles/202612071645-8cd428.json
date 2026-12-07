@@ -36,17 +36,24 @@
   "apel starijima poledica"
  ],
  "published": "2026-12-07T15:45:44.592889+00:00",
- "updated": "2026-12-07T15:45:44.592889+00:00",
+ "updated": "2026-12-07T16:00:37.386968+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/vesti/srbija/4447166-ministarstvo-zdravlja-objavilo-brojke-za-vikend-zbog-poledice-zbrinuto-1838-pacijenata-lomili-kukove",
    "title": "Ministarstvo zdravlja objavilo brojke: Za vikend zbog poledice zbrinuto 1.838 pacijenata, lomili kukove",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304247/ministarstvo-zdravlja-zdravstvene-sluzbe-tokom-vikenda-zbrinule-1838-pacijenata-zbog-poledice/vest",
+   "title": "Ministarstvo zdravlja: Zdravstvene službe tokom vikenda zbrinule 1.838 pacijenata zbog poledice",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Ministarstvo zdravlja objavilo brojke: Za vikend zbog poledice zbrinuto 1.838 pacijenata, lomili kukove"
+  "Ministarstvo zdravlja objavilo brojke: Za vikend zbog poledice zbrinuto 1.838 pacijenata, lomili kukove",
+  "Ministarstvo zdravlja: Zdravstvene službe tokom vikenda zbrinule 1.838 pacijenata zbog poledice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "local": false,
   "alt": "A group of people walking down a snow covered street",
   "link": "https://unsplash.com/@d_ks11"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
