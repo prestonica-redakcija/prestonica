@@ -41,7 +41,7 @@
   "vreme beograd sutra"
  ],
  "published": "2026-12-07T06:05:44.933276+00:00",
- "updated": "2026-12-07T15:01:07.069075+00:00",
+ "updated": "2026-12-07T23:11:58.547986+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -60,12 +60,19 @@
    "url": "https://nova.rs/magazin/vremenska-prognoza/cuveni-norveski-meteo-institut-najavljuje-otopljenje-i-10-stepeni-u-beogradu-a-od-ovog-datuma-opet-ledeni-talas/",
    "title": "Čuveni norveški meteo-institut najavljuje otopljenje i 10 stepeni u Beogradu, a od ovog datuma opet ledeni talas",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1633808/ivan-ristic-o-snegu-i-poledici-u-srbiji",
+   "title": "Zna se tačan datum kada nestaje poledica: Stižu temperature iznad 5 stepeni, a onda sledi novi preokret!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Srbiju čeka novi udar zime! Nedeljko Todorović najavio otopljenje, a onda novi sneg i minus - evo šta će biti sa poledicom",
   "Meteorolog Todorović najavio otopljenje za ovaj datum: Spomenuo i novi ledeni udar - opet će padati sneg, evo kada",
-  "Čuveni norveški meteo-institut najavljuje otopljenje i 10 stepeni u Beogradu, a od ovog datuma opet ledeni talas"
+  "Čuveni norveški meteo-institut najavljuje otopljenje i 10 stepeni u Beogradu, a od ovog datuma opet ledeni talas",
+  "Zna se tačan datum kada nestaje poledica: Stižu temperature iznad 5 stepeni, a onda sledi novi preokret!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "alt": "A deer walks down a foggy road at dusk",
   "link": "https://unsplash.com/@toffeeposibilities"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
