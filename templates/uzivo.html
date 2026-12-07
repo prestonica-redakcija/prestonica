@@ -30,7 +30,7 @@
         <button type="button" class="uz-b" data-a="next" aria-label="Sledeća vest" title="Sledeća (strelica desno)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 5l9 7-9 7z"/></svg></button>
         <span class="uz-pos" id="uz-pos" aria-live="polite">1 / 1</span>
         <span class="uz-sp"></span>
-        <button type="button" class="uz-b" data-a="snd" aria-label="Uključi tihi zvuk sata" aria-pressed="false" title="Tihi zvuk sata"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="uz-i-on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="uz-i-off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+        <button type="button" class="uz-b" data-a="snd" aria-label="Uključi zvuk" aria-pressed="false" title="Zvuk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="uz-i-on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="uz-i-off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
         <button type="button" class="uz-b" data-a="full" aria-label="Ceo ekran" title="Ceo ekran (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
       </div>
 
@@ -423,8 +423,9 @@
   }
   function sound(k) {
     if (!snd || !ac || !playing || document.hidden) return;
-    if (k === "tick") tone(2400, 0.012, 0.025, "triangle");
-    else { tone(523.25, 0.03, 0.5, "sine"); tone(783.99, 0.022, 0.7, "sine", 0.12); }
+    // jači, "studijski" sat: klik + tihi udarac, i zvučni potpis kad stigne nova vest
+    if (k === "tick") { tone(2200, 0.05, 0.03, "triangle"); tone(140, 0.07, 0.06, "sine"); }
+    else { tone(392, 0.1, 0.35, "sine"); tone(523.25, 0.12, 0.5, "sine", 0.1); tone(783.99, 0.09, 0.8, "sine", 0.22); }
   }
   function clock() {
     var c = $("#uz-clock"); if (c) c.textContent = fmtClock.format(new Date());
