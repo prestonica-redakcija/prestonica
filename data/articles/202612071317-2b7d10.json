@@ -39,7 +39,7 @@
   "produženje pritvora subotica"
  ],
  "published": "2026-12-07T12:17:27.016464+00:00",
- "updated": "2026-12-07T12:32:22.062242+00:00",
+ "updated": "2026-12-07T12:47:13.763664+00:00",
  "sources": [
   {
    "name": "N1",
@@ -52,11 +52,25 @@
    "url": "https://www.tanjug.rs/srbija/hronika/304174/optuzena-grupa-za-transport-eksploziva-i-borbenih-dronova-iz-rusije-u-srbiju/vest",
    "title": "Optužena grupa za transport eksploziva i borbenih dronova iz Rusije u Srbiju",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/tuzilastvo-u-subotici-podiglo-optuznicu-protiv-sedmorice-zbog-transporta-dronova-iz-rusije/",
+   "title": "Tužilaštvo u Subotici podiglo optužnicu protiv sedmorice zbog transporta dronova iz Rusije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "BIRN",
+   "url": "https://birn.rs/optuznica-za-eksploziv-i-dronove-iz-rusije-obuhvata-i-slucaj-kanjiza/",
+   "title": "Optužnica za eksploziv iz Rusije obuhvata i Kanjižu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Podignuta optužnica protiv \"ruskih agenata\": Preko Srbije transportovali razorni eksploziv i borbene dronove u EU",
-  "Optužena grupa za transport eksploziva i borbenih dronova iz Rusije u Srbiju"
+  "Optužena grupa za transport eksploziva i borbenih dronova iz Rusije u Srbiju",
+  "Tužilaštvo u Subotici podiglo optužnicu protiv sedmorice zbog transporta dronova iz Rusije",
+  "Optužnica za eksploziv iz Rusije obuhvata i Kanjižu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,6 +82,6 @@
   "local": true,
   "alt": "Subotica: optužnica zbog prevoza eksploziva i FPV dronova iz Rusije preko Srbije u EU"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

@@ -34,7 +34,7 @@
   "opština prijepolje pomoć za decu"
  ],
  "published": "2026-12-07T12:17:27.016464+00:00",
- "updated": "2026-12-07T12:17:27.016464+00:00",
+ "updated": "2026-12-07T12:47:13.763664+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -47,11 +47,18 @@
    "url": "https://biznis.telegraf.rs/novcanik/4446994-jednokratna-novcana-pomoc-porodiljama-raste-za-15000-dinara-u-ovom-gradu",
    "title": "Jednokratna novčana pomoć porodiljama raste za 15.000 dinara u ovom gradu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1633731/od-januara-se-povecava-jednokratna-novcana-pomoc-za-porodilje-iz-prijepolja",
+   "title": "Ova pomoć od januara iznosi 60.000 dinara: Povećava se iznos, evo koji građani Srbije dobijaju pare",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Jednokratna pomoć porodiljama iz Prijepolja od 1. januara 60.000 dinara",
-  "Jednokratna novčana pomoć porodiljama raste za 15.000 dinara u ovom gradu"
+  "Jednokratna novčana pomoć porodiljama raste za 15.000 dinara u ovom gradu",
+  "Ova pomoć od januara iznosi 60.000 dinara: Povećava se iznos, evo koji građani Srbije dobijaju pare"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "local": false,
   "alt": "grayscale photo of woman hugging baby",
   "link": "https://unsplash.com/@isaacquesada"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
