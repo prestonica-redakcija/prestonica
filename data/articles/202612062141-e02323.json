@@ -41,16 +41,23 @@
   "izveštaj evropskog parlamenta pogranični regioni"
  ],
  "published": "2026-12-06T20:41:02.606503+00:00",
- "updated": "2026-12-06T20:41:02.606503+00:00",
+ "updated": "2026-12-07T10:33:34.659212+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/biznis/privredni-kolaps-pogranicnih-regiona-na-istoku-eu-ratne-pepeljuge/",
    "title": "Privredni kolaps pograničnih regiona na istoku EU: Ratne Pepeljuge",
    "spektar": "opozicija"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/privredni-kolaps-pogranicnih-regiona-na-istoku-eu-ratne-pepeljuge/",
+   "title": "Privredni kolaps pograničnih regiona na istoku EU: Ratne Pepeljuge",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
+  "Privredni kolaps pograničnih regiona na istoku EU: Ratne Pepeljuge",
   "Privredni kolaps pograničnih regiona na istoku EU: Ratne Pepeljuge"
  ],
  "author": "Redakcija Prestonice",
@@ -62,5 +69,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Pogranični regioni na istoku EU beleže privredni pad zbog rata u Ukrajini"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
