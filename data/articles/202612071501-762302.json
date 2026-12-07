@@ -45,7 +45,7 @@
   "uroš trifunović inđija put"
  ],
  "published": "2026-12-07T14:01:45.641826+00:00",
- "updated": "2026-12-07T14:01:45.641826+00:00",
+ "updated": "2026-12-07T14:16:24.764179+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -64,12 +64,33 @@
    "url": "https://www.telegraf.rs/4447093-predsednik-opstine-indjija-podneo-ostavku",
    "title": "Predsednik opštine Inđija podneo ostavku",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1633754/predsednik-opstine-indjija-podneo-ostavku-sutra-odluka-o-pritvoru",
+   "title": "Predsednik opštine Inđija podneo ostavku: Sutra odluka o pritvoru",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/291414/marko-gasic-podneo-ostavku/vest",
+   "title": "Mediji: \"Predsednik opštine Inđija podneo ostavku\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/predsednik-opstine-indjija-iz-pritvora-podneo-ostavku/",
+   "title": "Predsednik opštine Inđija iz pritvora podneo ostavku",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Predsednik opštine Inđija Marko Gašić podneo ostavku: Sutra odluka da li ostaje u pritvoru",
   "Predsednik opštine Inđija Marko Gašić podneo ostavku iz pritvora",
-  "Predsednik opštine Inđija podneo ostavku"
+  "Predsednik opštine Inđija podneo ostavku",
+  "Predsednik opštine Inđija podneo ostavku: Sutra odluka o pritvoru",
+  "Mediji: \"Predsednik opštine Inđija podneo ostavku\"",
+  "Predsednik opštine Inđija iz pritvora podneo ostavku"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +101,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Marko Gašić podneo ostavku na mesto predsednika opštine Inđija"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
