@@ -39,7 +39,7 @@
   "produženje pritvora subotica"
  ],
  "published": "2026-12-07T12:17:27.016464+00:00",
- "updated": "2026-12-07T14:46:40.548517+00:00",
+ "updated": "2026-12-07T15:30:59.918313+00:00",
  "sources": [
   {
    "name": "N1",
@@ -76,6 +76,12 @@
    "url": "https://www.b92.net/info/hronika/291425/optuzena-grupa-za-transport-eksploziva-i-borbenih-dronova-iz-rusije-u-srbiju/vest",
    "title": "Optužena grupa za transport eksploziva i borbenih dronova iz Rusije u Srbiju",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/birn-optuznica-za-eksploziv-i-dronove-iz-rusije-obuhvata-i-slucaj-kanjiza/",
+   "title": "BIRN: Optužnica za eksploziv i dronove iz Rusije obuhvata i slučaj Kanjiža",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -84,7 +90,8 @@
   "Tužilaštvo u Subotici podiglo optužnicu protiv sedmorice zbog transporta dronova iz Rusije",
   "Optužnica za eksploziv iz Rusije obuhvata i Kanjižu",
   "Tužilaštvo u Subotici podiglo optužnicu protiv sedam osoba koje se sumnjiče da su eksploziv i dronove iz Rusije prebacivali u zemlje EU",
-  "Optužena grupa za transport eksploziva i borbenih dronova iz Rusije u Srbiju"
+  "Optužena grupa za transport eksploziva i borbenih dronova iz Rusije u Srbiju",
+  "BIRN: Optužnica za eksploziv i dronove iz Rusije obuhvata i slučaj Kanjiža"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,8 +103,8 @@
   "local": true,
   "alt": "Subotica: optužnica zbog prevoza eksploziva i FPV dronova iz Rusije preko Srbije u EU"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-07T14:46:40.548517+00:00",
  "verzija": 2
 }
