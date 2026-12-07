@@ -40,17 +40,38 @@
   "više javno tužilaštvo beograd prijava vučić"
  ],
  "published": "2026-12-06T10:17:03.288107+00:00",
- "updated": "2026-12-06T10:17:03.288107+00:00",
+ "updated": "2026-12-07T15:01:07.069075+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/politika/postupa-se-po-krivicnoj-prijavi-protiv-vucica-milivojevic-objavio-dopis-vrhovnog-javnog-tuzilastva/",
    "title": "\"Postupa se po krivičnoj prijavi protiv Vučića\": Milivojević objavio dopis Vrhovnog javnog tužilaštva",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/stefanovic-podneo-krivicnu-prijavu-protiv-disciplinskog-tuzioca-vst-nakon-sto-je-protiv-njega-pokrenut-postupak/",
+   "title": "Stefanović podneo krivičnu prijavu protiv disciplinskog tužioca VST nakon što je protiv njega pokrenut postupak",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/291433/glavni-tuzilac-vjt-podneo-jtok-u-krivicnu-prijavu-protiv-disciplinskog-tuzioca-vst/vest",
+   "title": "Glavni tužilac VJT podneo JTOK-u krivičnu prijavu protiv Disciplinskog tužioca VST",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4447137-glavni-tuzilac-vjt-podneo-jtok-u-krivicnu-prijavu-protiv-disciplinskog-tuzioca-vst",
+   "title": "Glavni tužilac VJT podneo JTOK-u krivičnu prijavu protiv Disciplinskog tužioca VST",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "\"Postupa se po krivičnoj prijavi protiv Vučića\": Milivojević objavio dopis Vrhovnog javnog tužilaštva"
+  "\"Postupa se po krivičnoj prijavi protiv Vučića\": Milivojević objavio dopis Vrhovnog javnog tužilaštva",
+  "Stefanović podneo krivičnu prijavu protiv disciplinskog tužioca VST nakon što je protiv njega pokrenut postupak",
+  "Glavni tužilac VJT podneo JTOK-u krivičnu prijavu protiv Disciplinskog tužioca VST",
+  "Glavni tužilac VJT podneo JTOK-u krivičnu prijavu protiv Disciplinskog tužioca VST"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +85,7 @@
   "osoba": "Srđan Milivojević",
   "izvor_x": true,
   "alt": "Milivojević objavio dopis tužilaštva o postupanju po krivičnoj prijavi protiv Vučića"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
