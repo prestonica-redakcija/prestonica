@@ -44,7 +44,7 @@
   "sneg u beogradu 12. decembar"
  ],
  "published": "2026-12-05T23:23:13.889013+00:00",
- "updated": "2026-12-07T06:20:55.843757+00:00",
+ "updated": "2026-12-07T06:50:21.944361+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -69,13 +69,27 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/304042/u-srbiji-ujutro-slab-mraz-i-poledica-tokom-dana-oblacno-hladno-i-suvo-do-tri-stepena/vest",
    "title": "U Srbiji ujutro slab mraz i poledica, tokom dana oblačno, hladno i suvo, do tri stepena",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304063/rhmz-objavio-upozorenje-na-poledicu-za-danas-za-podrucje-srbije-ukljucujuci-beograd/vest",
+   "title": "RHMZ objavio upozorenje na poledicu za danas za područje Srbije uključujući Beograd",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/rhmz-upozorenje-na-snazi-ledeni-dan-u-najavi-a-evo-kad-se-ocekuje-razvedravanje-i-porast-temperature/",
+   "title": "RHMZ upozorenje na snazi, ledeni dan u najavi, a evo kad se očekuje razvedravanje i porast temperature",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ledeni talas ne popušta, RHMZ objavio šta nas čeka tokom noći i ranog jutra: Crveni meteoalarm na snazi i dalje na snazi",
   "Ovog dana popušta ledeni talas u Srbiji: Meteorološkinja RHMZ otkrila šta nas čeka i kada sneg stiže u Beograd",
   "U Srbiji danas hladno sa mrazom i poledicom, ponegde sa snegom",
-  "U Srbiji ujutro slab mraz i poledica, tokom dana oblačno, hladno i suvo, do tri stepena"
+  "U Srbiji ujutro slab mraz i poledica, tokom dana oblačno, hladno i suvo, do tri stepena",
+  "RHMZ objavio upozorenje na poledicu za danas za područje Srbije uključujući Beograd",
+  "RHMZ upozorenje na snazi, ledeni dan u najavi, a evo kad se očekuje razvedravanje i porast temperature"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +102,6 @@
   "alt": "a couple of people walking across a snow covered street",
   "link": "https://unsplash.com/@m_skalij"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
