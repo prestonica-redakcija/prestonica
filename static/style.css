@@ -2783,6 +2783,47 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
 .sada-c.on .sada-ton{animation:sada-up .5s .2s both}
 @media (min-width:900px){.sada-ton{right:calc(min(34%,330px) + 12px)}}
 
+/* === v9: ikone mreža čitljive u tamnom režimu, telefon bordo, "uskoro" kao nalepnica === */
+@media (max-width:760px){
+  .msoc .ms-telefon{--mc:#a3203a}
+  /* uskoro: ikona prigušena, preko donjeg dela kruga zalepljena nalepnica "uskoro" */
+  .msoc .ms-soon{background:color-mix(in srgb,var(--mc) 7%,var(--surface));border:1.5px dashed color-mix(in srgb,var(--mc) 55%,transparent)}
+  .msoc .ms-soon::before,.msoc .ms-soon::after{content:none;display:none}
+  .msoc .ms-soon svg{opacity:.5;transform:translateY(-3px)}
+  .msoc .ms-soon em{display:block;position:absolute;left:50%;bottom:-6px;top:auto;transform:translateX(-50%) rotate(-7deg);
+    padding:2px 5px 2px;border-radius:3px;background:var(--mc);color:#fff;
+    font:800 7.5px/1 var(--sans,system-ui);letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;
+    box-shadow:0 2px 5px -1px rgba(0,0,0,.35);border:0;opacity:1}
+  .msoc .ms-soon em::before,.msoc .ms-soon em::after{content:"";position:absolute;top:-2px;width:7px;height:5px;
+    background:color-mix(in srgb,#fff 55%,transparent);border-radius:1px}
+  .msoc .ms-soon em::before{left:-3px;transform:rotate(-30deg)}
+  .msoc .ms-soon em::after{right:-3px;transform:rotate(30deg)}
+  .msoc .ms-soon.ping em{animation:ms-tap .5s var(--ease)}
+  @keyframes ms-tap{40%{transform:translateX(-50%) rotate(-12deg) scale(1.12)}}
+  .msoc{padding-bottom:14px}
+}
+@media (max-width:760px) and (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .msoc .ms-x{--mc:#f4f1ea}
+  :root:not([data-theme="light"]) .msoc .ms-x em{color:#111}
+  :root:not([data-theme="light"]) .msoc .ms-facebook{--mc:#5aa2ff}
+  :root:not([data-theme="light"]) .msoc .ms-linkedin{--mc:#4fa8ee}
+  :root:not([data-theme="light"]) .msoc .ms-telefon{--mc:#e04a63}
+  :root:not([data-theme="light"]) .msoc .ms-tiktok{--mc:#25d4cf}
+  :root:not([data-theme="light"]) .msoc .ms-b{background:color-mix(in srgb,var(--mc) 16%,var(--surface));border-color:color-mix(in srgb,var(--mc) 55%,transparent)}
+  :root:not([data-theme="light"]) .msoc .ms-soon{border-color:color-mix(in srgb,var(--mc) 70%,transparent)}
+  :root:not([data-theme="light"]) .msoc .ms-soon svg{opacity:.7}
+}
+@media (max-width:760px){
+  :root[data-theme="dark"] .msoc .ms-x{--mc:#f4f1ea}
+  :root[data-theme="dark"] .msoc .ms-x em{color:#111}
+  :root[data-theme="dark"] .msoc .ms-facebook{--mc:#5aa2ff}
+  :root[data-theme="dark"] .msoc .ms-linkedin{--mc:#4fa8ee}
+  :root[data-theme="dark"] .msoc .ms-telefon{--mc:#e04a63}
+  :root[data-theme="dark"] .msoc .ms-tiktok{--mc:#25d4cf}
+  :root[data-theme="dark"] .msoc .ms-b{background:color-mix(in srgb,var(--mc) 16%,var(--surface));border-color:color-mix(in srgb,var(--mc) 55%,transparent)}
+  :root[data-theme="dark"] .msoc .ms-soon{border-color:color-mix(in srgb,var(--mc) 70%,transparent)}
+  :root[data-theme="dark"] .msoc .ms-soon svg{opacity:.7}
+}
 /* === v9: "Po temama, sada": po jedna glavna vest za svaku temu, kraći format === */
 .sada-teme{margin-top:14px}
 .st-h{margin:0 0 8px;font:800 10.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.62)}
