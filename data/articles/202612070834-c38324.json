@@ -47,7 +47,7 @@
   "zelenski danas vesti"
  ],
  "published": "2026-12-07T07:34:59.955525+00:00",
- "updated": "2026-12-07T07:49:54.940733+00:00",
+ "updated": "2026-12-07T08:04:47.157356+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -66,12 +66,33 @@
    "url": "https://nova.rs/vesti/svet/zelenski-upozorio-britance-na-rusku-pretnju-moskva-vas-smatra-neprijateljem/",
    "title": "Zelenski upozorio Britance na rusku pretnju: „Moskva vas smatra neprijateljem“",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/291226/zelenski-rusija-sprema-napad-na-britaniju/vest",
+   "title": "Britanci, Rusi će vas napasti",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/svet/planeta/1633673/zelenski-upozorio-london-na-ruske-pretnje-i-zatrazio-britansku-podrsku",
+   "title": "\"Rusija nas mrzi, mrzi mene, a mrzi i vas\" Zelenski upozorio London na ruske pretnje i zatražio britansku podršku",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/zelenski-upozorio-london-na-ruske-pretnje-i-zatrazio-britansku-podrsku-uoci-samita-g20/",
+   "title": "Zelenski upozorio London na ruske pretnje i zatražio britansku podršku uoči samita G20",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Zelenski upozorio Britaniju: Rusija priprema hibridne napade na finansijska tržišta",
   "Zelenski upozorio da Moskva priprema hibridne napade na Veliku Britaniju: „Rusija nas mrzi, mrzi mene, a mrzi i vas“",
-  "Zelenski upozorio Britance na rusku pretnju: „Moskva vas smatra neprijateljem“"
+  "Zelenski upozorio Britance na rusku pretnju: „Moskva vas smatra neprijateljem“",
+  "Britanci, Rusi će vas napasti",
+  "\"Rusija nas mrzi, mrzi mene, a mrzi i vas\" Zelenski upozorio London na ruske pretnje i zatražio britansku podršku",
+  "Zelenski upozorio London na ruske pretnje i zatražio britansku podršku uoči samita G20"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,6 +104,6 @@
   "local": true,
   "alt": "Zelenski u Londonu: Rusija priprema hibridne napade na britanska finansijska tržišta"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
