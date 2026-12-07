@@ -41,17 +41,24 @@
   "vreme beograd sutra"
  ],
  "published": "2026-12-07T06:05:44.933276+00:00",
- "updated": "2026-12-07T06:05:44.933276+00:00",
+ "updated": "2026-12-07T06:20:55.843757+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/drustvo/10183429/vremenska-prognoza-nedeljka-todorovica-stizu-otopljenje-kisa-sneg-i-nova-poledica-u-srbiji",
    "title": "Srbiju čeka novi udar zime! Nedeljko Todorović najavio otopljenje, a onda novi sneg i minus - evo šta će biti sa poledicom",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1633660/meteorolog-todorovic-najavio-otopljenje-u-decembru",
+   "title": "Meteorolog Todorović najavio otopljenje za ovaj datum: Spomenuo i novi ledeni udar - opet će padati sneg, evo kada",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Srbiju čeka novi udar zime! Nedeljko Todorović najavio otopljenje, a onda novi sneg i minus - evo šta će biti sa poledicom"
+  "Srbiju čeka novi udar zime! Nedeljko Todorović najavio otopljenje, a onda novi sneg i minus - evo šta će biti sa poledicom",
+  "Meteorolog Todorović najavio otopljenje za ovaj datum: Spomenuo i novi ledeni udar - opet će padati sneg, evo kada"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "local": false,
   "alt": "A deer walks down a foggy road at dusk",
   "link": "https://unsplash.com/@toffeeposibilities"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
