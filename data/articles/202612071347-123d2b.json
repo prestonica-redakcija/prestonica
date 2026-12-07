@@ -37,7 +37,7 @@
   "prokuplje internista pregled uput"
  ],
  "published": "2026-12-07T12:47:13.763664+00:00",
- "updated": "2026-12-07T12:47:13.763664+00:00",
+ "updated": "2026-12-07T13:16:59.484780+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,12 +56,19 @@
    "url": "https://www.kurir.rs/vesti/srbija/10184273/prokuplje-ambulanta-internog-odeljenja-od-danas-u-novoj-zgradi-zdravstvenog-centra",
    "title": "PROKUPLJE: Ambulanta internog odeljenja od danas u novoj zgradi Zdravstvenog centra",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/hi-tech/info-tech/4446862-da-li-medicinski-ai-moze-da-radi-bez-interneta",
+   "title": "Da li medicinski AI može da radi bez interneta?",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Ambulanta internog odeljenja od danas u novoj zgradi Zdravstvenog centra u Prokuplju",
   "Ambulanta internog odeljenja od danas u novoj zgradi Zdravstvenog centra u Prokuplju",
-  "PROKUPLJE: Ambulanta internog odeljenja od danas u novoj zgradi Zdravstvenog centra"
+  "PROKUPLJE: Ambulanta internog odeljenja od danas u novoj zgradi Zdravstvenog centra",
+  "Da li medicinski AI može da radi bez interneta?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +79,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Prokuplje: interna ambulanta od danas radi u novoj zgradi Zdravstvenog centra"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
