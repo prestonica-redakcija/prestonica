@@ -42,7 +42,7 @@
   "kros beograd danas"
  ],
  "published": "2026-12-06T21:40:27.909856+00:00",
- "updated": "2026-12-07T06:50:21.944361+00:00",
+ "updated": "2026-12-07T10:18:33.360063+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,19 @@
    "url": "https://www.telegraf.rs/sport/atletika/4446687-aldin-catovic-je-uzdanica-srbije-na-evropskom-prvenstvu-spektakl-u-beogradu-13-decembra",
    "title": "Aldin Ćatović je uzdanica Srbije na Evropskom prvenstvu, spektakl u Beogradu 13. decembra",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/ostali-sportovi/304118/milica-tomasevic-zelim-da-pruzim-maksimum-na-evropskom-prvenstvu-u-krosu/vest",
+   "title": "Milica Tomašević: Želim da pružim maksimum na Evropskom prvenstvu u krosu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Aldin Ćatović: Želim da osvojim medalju na Evropskom prvenstvu u krosu pred domaćom publikom",
   "BEOGRAD DOMAĆIN NAJBOLJIH KROS TRKAČA! Ćatović: Evropsko prvenstvo u krosu dočekujem u odličnoj formi",
-  "Aldin Ćatović je uzdanica Srbije na Evropskom prvenstvu, spektakl u Beogradu 13. decembra"
+  "Aldin Ćatović je uzdanica Srbije na Evropskom prvenstvu, spektakl u Beogradu 13. decembra",
+  "Milica Tomašević: Želim da pružim maksimum na Evropskom prvenstvu u krosu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "local": true,
   "alt": "Aldin Ćatović pred Evropsko prvenstvo u krosu u Beogradu: medalja je moguća"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

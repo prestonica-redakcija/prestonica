@@ -40,17 +40,24 @@
   "zavod za urgentnu medicinu beograd"
  ],
  "published": "2026-12-07T07:05:16.360392+00:00",
- "updated": "2026-12-07T07:05:16.360392+00:00",
+ "updated": "2026-12-07T10:18:33.360063+00:00",
  "sources": [
   {
    "name": "Espreso",
    "url": "https://www.espreso.co.rs/vesti/beograd/1633661/mladi-u-beogradu-padali-zbog-poledice",
    "title": "Mladi masovno padali u Beogradu zbog poledice! Hitnu zovu jer bolovi ne prolaze, dr Popović upozorila građane",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10184038/veliki-broj-padova-na-poledici-u-beogradu",
+   "title": "NOĆ U BEOGRADU: Veliki broj padova na poledici",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Mladi masovno padali u Beogradu zbog poledice! Hitnu zovu jer bolovi ne prolaze, dr Popović upozorila građane"
+  "Mladi masovno padali u Beogradu zbog poledice! Hitnu zovu jer bolovi ne prolaze, dr Popović upozorila građane",
+  "NOĆ U BEOGRADU: Veliki broj padova na poledici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Beograd: Hitna pomoć za noć obavila 120 intervencija, dominirali padovi mladih na poledici"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -44,17 +44,24 @@
   "euronews jutro 7. decembar"
  ],
  "published": "2026-12-06T21:10:42.659515+00:00",
- "updated": "2026-12-06T21:10:42.659515+00:00",
+ "updated": "2026-12-07T10:18:33.360063+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/srbija/politika/255366/emisija-probudite-se-uz-euronews-jutro/vest",
    "title": "Probudite se uz Euronews Jutro: Da li je Rusija pokušala da utiče na izbore u Srbiji?",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/sefica-mi6-rusija-je-pokusala-da-utice-na-izbore-u-srbiji-ali-nije-uspela/",
+   "title": "Šefica MI6: Rusija je pokušala da utiče na izbore u Srbiji, ali nije uspela",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Probudite se uz Euronews Jutro: Da li je Rusija pokušala da utiče na izbore u Srbiji?"
+  "Probudite se uz Euronews Jutro: Da li je Rusija pokušala da utiče na izbore u Srbiji?",
+  "Šefica MI6: Rusija je pokušala da utiče na izbore u Srbiji, ali nije uspela"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "local": false,
   "alt": "a computer screen with a news page on it",
   "link": "https://unsplash.com/@nisuda_nirmantha"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
