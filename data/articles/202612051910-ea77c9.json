@@ -37,17 +37,24 @@
  "meta_desc": "Beograd je u subotu osvanuo okovan ledom, Hitna pomoć je do pola devet intervenisala 50 puta, a DS i profesor Bešić govore o subverziji.",
  "searches": [],
  "published": "2026-12-05T18:10:27.038435+00:00",
- "updated": "2026-12-05T18:10:27.038435+00:00",
+ "updated": "2026-12-07T05:36:03.345549+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/od-zaledjenih-ulica-do-smeca-i-problema-sa-strujom-nemar-javnih-sluzbi-ili-opstrukcija-odlazeceg-rezima/",
    "title": "Od zaleđenih ulica do smeća i problema sa strujom: Nemar javnih službi ili opstrukcija odlazećeg režima?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4446673-hitna-pomoc-u-beogradu-20-nocnih-intervencija-na-javnim-mestima-zbog-padova-usled-poledice",
+   "title": "Hitna pomoć: U Beogradu 20 noćnih intervencija na javnim mestima zbog padova usled poledice",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Od zaleđenih ulica do smeća i problema sa strujom: Nemar javnih službi ili opstrukcija odlazećeg režima?"
+  "Od zaleđenih ulica do smeća i problema sa strujom: Nemar javnih službi ili opstrukcija odlazećeg režima?",
+  "Hitna pomoć: U Beogradu 20 noćnih intervencija na javnim mestima zbog padova usled poledice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Za_pravednu_Srbiju_%E2%80%93_Demokratska_stranka_1.jpg",
   "alt": "Beograd: poledica i 50 intervencija Hitne pomoći, DS tvrdi da je reč o subverziji"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
