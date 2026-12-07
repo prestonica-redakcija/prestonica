@@ -41,17 +41,24 @@
   "koliko košta ekspo 2027"
  ],
  "published": "2026-12-06T07:03:23.174681+00:00",
- "updated": "2026-12-06T07:03:23.174681+00:00",
+ "updated": "2026-12-07T07:20:22.363231+00:00",
  "sources": [
   {
    "name": "Forbes Srbija",
    "url": "https://forbes.n1info.rs/biznis/propisi/komentar-otkazite-ekspo-gotovo-je/",
    "title": "KOMENTAR Otkažite Ekspo, gotovo je",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/otkazite-ekspo-gotovo-je/",
+   "title": "Otkažite Ekspo, gotovo je",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "KOMENTAR Otkažite Ekspo, gotovo je"
+  "KOMENTAR Otkažite Ekspo, gotovo je",
+  "Otkažite Ekspo, gotovo je"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "local": false,
   "link": "https://unsplash.com/@antonlukin",
   "alt": "Forbes Srbija u komentaru traži da nova vlada otkaže Ekspo 2027 u Beogradu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -42,17 +42,24 @@
   "poledica srbija jutros"
  ],
  "published": "2026-12-07T07:05:16.360392+00:00",
- "updated": "2026-12-07T07:05:16.360392+00:00",
+ "updated": "2026-12-07T07:20:22.363231+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/vesti/srbija/4446691-minus-12-na-kopaoniku-minus-9-na-crnom-vrhu-rhmz-upozorio-na-poledicu-u-srbiji",
    "title": "Minus 12 na Kopaoniku, minus 9 na Crnom Vrhu: RHMZ upozorio na poledicu u Srbiji",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304065/rhmz-najhladnije-na-kopaoniku-minus-12-u-vise-gradova-minus-jedan/vest",
+   "title": "RHMZ: Najhladnije na Kopaoniku - minus 12, u više gradova minus jedan",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Minus 12 na Kopaoniku, minus 9 na Crnom Vrhu: RHMZ upozorio na poledicu u Srbiji"
+  "Minus 12 na Kopaoniku, minus 9 na Crnom Vrhu: RHMZ upozorio na poledicu u Srbiji",
+  "RHMZ: Najhladnije na Kopaoniku - minus 12, u više gradova minus jedan"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
   "local": false,
   "alt": "grayscale photo of bare trees during winter",
   "link": "https://unsplash.com/@kmile_ch"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
