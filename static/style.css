@@ -2685,3 +2685,100 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
 .sada-mt small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.06em}
 .sada-lista button{align-items:flex-start}
 .sada-mt{align-self:center}
+
+/* =====================================================================
+   v8 (7.12.2026): vrh zbijen, mreže u svojim bojama, uskoro kao polupun prsten,
+   brojke sklonjene sa vrha u tihu traku iznad podnožja, video u Srbiji sada
+   ===================================================================== */
+
+/* --- 1. vrh zbijen: sve bliže jedno drugom --- */
+@media (max-width:1100px){
+  .mast-in .msoc{margin:9px auto 0;padding:0 2px 11px;max-width:420px}
+  .msoc .ms-b{width:clamp(34px,9.4vw,40px);height:clamp(34px,9.4vw,40px)}
+  .msoc a.ms-b.on::after{bottom:-19px}
+  .mprev.on{margin-top:3px}
+  .mprev-box{padding:12px 0 14px}
+}
+@media (max-width:620px){
+  .mast-in{row-gap:7px;padding-block:10px 4px}
+  .mast .logo{padding-bottom:5px}
+  .slogan{font-size:13.5px}
+  .msearch{height:40px}
+  .mast.scrolled .mast-in{padding-block:6px 4px;row-gap:6px}
+  .nav-in{padding-block:0}
+  .nav-a{padding-block:12px}
+  .sada{padding:12px 0 12px}
+  .sada-h{margin-bottom:9px}
+}
+@media (max-width:440px){.mast-in{gap:8px}.msoc{gap:0}}
+
+/* --- 2. mreže u svojim bojama, uskoro kao polupun prsten --- */
+@media (max-width:1100px){
+  .msoc .ms-instagram{--mc:#d6336c}
+  .msoc .ms-youtube{--mc:#e62117}
+  .msoc .ms-x{--mc:#15181d}
+  .msoc .ms-tiktok{--mc:#0f9d9b}
+  .msoc .ms-facebook{--mc:#1877f2}
+  .msoc .ms-linkedin{--mc:#0a66c2}
+  .msoc .ms-whatsapp{--mc:#1da851}
+  .msoc .ms-telefon{--mc:var(--navy)}
+  .msoc .ms-b{color:var(--mc,var(--ink));border-color:color-mix(in srgb,var(--mc,var(--ink)) 26%,transparent);
+    background:linear-gradient(170deg,color-mix(in srgb,var(--mc,var(--ink)) 9%,var(--surface)),var(--surface))}
+  .msoc a.ms-b:hover{border-color:var(--mc);box-shadow:0 6px 16px -10px var(--mc)}
+  .msoc a.ms-b.on{background:var(--mc);border-color:var(--mc);color:#fff}
+  .msoc a.ms-b.on::after{background:var(--mp-bg,#fff)}
+  /* uskoro: prsten je pola u boji mreže, pola prazan, i ikona je prigušena */
+  .msoc .ms-soon{position:relative;border-color:transparent;background:color-mix(in srgb,var(--mc) 5%,var(--surface))}
+  .msoc .ms-soon svg{opacity:.42}
+  .msoc .ms-soon::before{content:"";position:absolute;inset:-2px;border-radius:50%;
+    background:conic-gradient(from -95deg,var(--mc) 0 48%,color-mix(in srgb,var(--ink) 14%,transparent) 48%);
+    -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 2px));
+            mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 2px));opacity:.85}
+  .msoc .ms-soon::after{content:"";position:absolute;left:50%;top:-2px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;
+    background:var(--mc);box-shadow:0 0 0 2px var(--surface)}
+  .msoc .ms-soon em{display:none}
+  .msoc .ms-soon.ping::before{animation:ms-spin .9s var(--ease)}
+  @keyframes ms-spin{from{transform:rotate(-24deg)}to{transform:rotate(0)}}
+}
+
+/* --- 3. brojke: tiha traka iznad podnožja, bez kartica --- */
+.puls{display:none}
+@media (max-width:1100px){
+  .puls{display:block;padding:18px 0 6px;background:transparent;border-top:1px solid var(--line)}
+  .puls .puls-h{display:flex;justify-content:space-between;align-items:center;padding:0 0 10px;
+    font:700 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);text-indent:.2em}
+  .puls-on{display:inline-flex;align-items:center;gap:7px;color:var(--ink-3)}
+  .puls-on i{width:5px;height:5px;border-radius:50%;background:var(--brand)}
+  .puls-row{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    padding:0 max(16px,env(safe-area-inset-left,0px)) 12px;scroll-snap-type:none}
+  .puls-row::-webkit-scrollbar{display:none}
+  .pk{--pc:var(--ink-2);flex:none;position:relative;display:flex;flex-direction:row;align-items:baseline;gap:7px;
+    width:auto;min-height:0;padding:9px 16px 9px 0;margin-right:16px;border:0;border-top:0;border-radius:0;background:none;text-align:left;
+    font:500 13px/1.2 var(--sans);color:var(--ink-2);text-decoration:none;white-space:nowrap}
+  .pk+.pk{border-left:1px solid var(--line);padding-left:16px;margin-left:0}
+  .pk:active{transform:none;opacity:.6}
+  .pk-k{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+  .pk-v{font-family:var(--sans);font-weight:700;font-size:14px;line-height:1;color:var(--ink);margin:0}
+  .pk-vs{font-size:13px;gap:6px}
+  .pk-s,.pk-s2,.pk-go,.pk-ico{display:none}
+  .pk-l{display:inline-flex;gap:5px;font-size:12.5px;color:var(--ink-2)}
+  .pk-l b{font-family:var(--sans);font-size:13.5px;font-weight:700;color:var(--ink)}
+  .pk-l span{color:var(--ink-3)}
+  .pk-q{font-family:var(--sans);font-weight:500;font-size:12.5px;color:var(--ink-2);max-width:30ch;overflow:hidden;text-overflow:ellipsis}
+  .pk-btn{margin:0;padding:4px 9px;border-radius:999px;font-size:10px;background:color-mix(in srgb,var(--brand) 10%,transparent);color:var(--brand)}
+  .pk-poll,.pk-nl,.pk-gas{width:auto}
+  .pk-live .pk-vs{color:var(--brand)}
+  .pk-dot{width:6px;height:6px;border-radius:50%;background:var(--brand);display:inline-block}
+}
+
+/* --- 4. snimak koji se pušta odmah u Srbiji sada --- */
+.sada-film iframe{position:absolute;top:50%;left:50%;width:177.78vh;height:100%;min-width:100%;min-height:56.25vw;
+  transform:translate(-50%,-50%);border:0;pointer-events:none}
+.sada-film img{opacity:0;transition:opacity .6s ease}
+.sada-ton{position:absolute;right:12px;top:12px;z-index:4;width:38px;height:38px;border-radius:50%;cursor:pointer;
+  display:grid;place-items:center;color:#fff;border:1px solid rgba(255,255,255,.3);background:rgba(8,13,28,.5);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .2s,transform .2s}
+.sada-ton:active{transform:scale(.92)}
+.sada-ton.on{background:var(--brand);border-color:var(--brand)}
+.sada-c.on .sada-ton{animation:sada-up .5s .2s both}
+@media (min-width:900px){.sada-ton{right:calc(min(34%,330px) + 12px)}}

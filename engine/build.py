@@ -506,7 +506,7 @@ def _sada_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict], 
         })
 
     # 2. naši snimci (YouTube Shorts)
-    for v in sorted((v for v in videos if v.get("nas")), key=lambda v: v["published"], reverse=True)[:6]:
+    for v in sorted((v for v in videos if v.get("nas")), key=lambda v: v["published"], reverse=True)[:12]:
         st.append({"k": "video", "u": v["_url"], "t": v["_h"].split(" | ", 1)[-1], "l": "",
                    "i": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", "s": v.get("rubrika", "politika"),
                    "sn": naziv.get(v.get("rubrika", ""), ""), "d": v["published"], "yt": v["id"], "src": []})
@@ -531,8 +531,25 @@ def _sada_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict], 
                       "l": "Prenos i rasprava na jednom mestu.", "i": f"https://i.ytimg.com/vi/{sk.get('yt','')}/hqdefault.jpg" if sk.get("yt") else "",
                       "s": "politika", "sn": "Skupština", "d": now_utc().isoformat(), "uzivo": True, "src": []})
 
-    st.sort(key=lambda x: (not x.get("uzivo"), x["d"] < "0"), reverse=False)
     st.sort(key=lambda x: (x.get("uzivo", False), x["d"]), reverse=True)
+
+    # preplet: na svake dve vesti ide jedan snimak ili objava sa mreže, da traka ne bude samo tekst
+    uzivo = [x for x in st if x.get("uzivo")]
+    vesti = [x for x in st if x["k"] == "vest"]
+    snimci = [x for x in st if x["k"] == "video"]
+    xovi = [x for x in st if x["k"] == "x"]
+    red: list[dict] = list(uzivo)
+    k = 0
+    while vesti or snimci or xovi:
+        for _ in range(2):
+            if vesti:
+                red.append(vesti.pop(0))
+        # snimak ima prednost: gleda se, a objava sa X-a dolazi na svaki drugi prolaz
+        izvor = snimci if (k % 2 == 0 and snimci) or not xovi else xovi
+        if izvor:
+            red.append(izvor.pop(0))
+        k += 1
+    st = red
     (out / "sada.json").write_text(
         json.dumps({"gen": now_utc().isoformat(timespec="seconds"), "rub": naziv, "stavke": st[:40]},
                    ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

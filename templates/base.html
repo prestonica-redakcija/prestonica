@@ -15,8 +15,8 @@
 {% block meta %}<meta property="og:title" content="{% if title %}{{ title }} · {% endif %}{{ portal.ime }}"><meta property="og:description" content="{{ portal.opis }}"><meta property="og:type" content="website">{% if domain %}<meta property="og:url" content="https://{{ domain }}/{{ '' if page_path == 'index.html' else page_path }}"><meta property="og:image" content="https://{{ domain }}/og/prestonica.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://{{ domain }}/og/prestonica.jpg">{% endif %}{% endblock %}
 {% if portal.google_verifikacija %}<meta name="google-site-verification" content="{{ portal.google_verifikacija }}">{% endif %}{% if portal.bing_verifikacija %}<meta name="msvalidate.01" content="{{ portal.bing_verifikacija }}">{% endif %}
 {% if page_path == 'index.html' and domain %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[{"@type":"NewsMediaOrganization","@id":"https://" ~ domain ~ "/#org","name":portal.ime,"alternateName":[portal.ime ~ ".rs","Prestonica portal","Portal Prestonica"],"url":"https://" ~ domain ~ "/","logo":{"@type":"ImageObject","url":"https://" ~ domain ~ "/og/logo.png","width":512,"height":512},"image":"https://" ~ domain ~ "/og/prestonica.jpg","description":portal.opis,"slogan":portal.slogan,"inLanguage":"sr-Latn","areaServed":"RS","foundingLocation":"Beograd","sameAs":portal.profili or ["https://x.com/Prestonicars"],"publishingPrinciples":"https://" ~ domain ~ "/o-nama.html","email":"redakcija@prestonica.rs"},{"@type":"WebSite","@id":"https://" ~ domain ~ "/#site","url":"https://" ~ domain ~ "/","name":portal.ime,"alternateName":portal.ime ~ ".rs","inLanguage":"sr-Latn","publisher":{"@id":"https://" ~ domain ~ "/#org"},"potentialAction":{"@type":"SearchAction","target":"https://" ~ domain ~ "/pretraga.html?q={search_term_string}","query-input":"required name=search_term_string"}}]}|tojson }}</script>{% endif %}
-<link rel="apple-touch-icon" href="{{ root }}og/logo.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230d1730'/%3E%3Ctext x='29' y='45' font-family='Georgia,serif' font-weight='900' font-size='38' fill='%23ffffff' text-anchor='middle'%3EP%3C/text%3E%3Ccircle cx='47' cy='42' r='5' fill='%23d3263a'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="{{ root }}og/apple-touch.png">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ root }}og/favicon-32.png"><link rel="icon" type="image/png" sizes="48x48" href="{{ root }}og/favicon-48.png"><link rel="icon" type="image/png" sizes="512x512" href="{{ root }}og/logo.png">
 <meta name="theme-color" content="#0d1730">
 <link rel="alternate" type="application/rss+xml" title="{{ portal.ime }}" href="{{ root }}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -117,18 +117,6 @@
     <ol class="sada-lista"></ol>
   </div>
 </section>
-<section class="puls" aria-label="Brojke dana" data-puls>
-  <div class="puls-h"><span class="puls-on"><i></i>Brojke sada</span><span class="puls-t" data-p-time>{{ updated }}</span></div>
-  <div class="puls-row">
-    <a class="pk pk-wx" href="{{ root }}beograd.html"><span class="pk-k">Beograd</span><span class="pk-ico" data-p-ico aria-hidden="true"></span><b class="pk-v" data-p-temp>{% if w.vreme %}{{ w.vreme.temp }}°{% else %}–{% endif %}</b><span class="pk-s" data-p-opis>{% if w.vreme %}{{ w.vreme.opis }}{% endif %}</span><span class="pk-s2" data-p-mm>{% if w.vreme %}{{ w.vreme.min }}° / {{ w.vreme.max }}°{% endif %}</span></a>
-    {% set eur = (w.kurs|selectattr('code','equalto','EUR')|list) %}<a class="pk pk-fx" href="{{ root }}ekonomija.html"><span class="pk-k">Evro · NBS</span><b class="pk-v" data-p-eur>{% if eur %}{{ ('%.2f'|format(eur[0].rate)).replace('.', ',') }}{% else %}–{% endif %}</b><span class="pk-s">dinara</span><span class="pk-s2" data-p-usd>{% for k in w.kurs if k.code == 'USD' %}USD {{ ('%.2f'|format(k.rate)).replace('.', ',') }}{% endfor %}</span></a>
-    {% if w.gorivo %}<a class="pk pk-gas" href="{{ root }}ekonomija.html"><span class="pk-k">Gorivo · litar</span>{% for g in w.gorivo.cene[:2] %}<span class="pk-l"><span>{{ g.naziv }}</span><b>{{ g.cena }}</b></span>{% endfor %}<span class="pk-s2">{% if w.gorivo.do %}do petka {{ w.gorivo.do }}{% else %}dinara{% endif %}</span></a>{% endif %}
-    <a class="pk pk-sk{% if sk_live %} pk-live{% endif %}" href="{{ root }}skupstina.html"><span class="pk-k">SKUPŠTINA</span><b class="pk-v pk-vs">{% if sk_live %}<i class="pk-dot"></i>Uživo{% else %}Prenos{% endif %}</b><span class="pk-s">{% if sk_live %}gledaj i komentariši{% else %}snimci i rasprave{% endif %}</span><span class="pk-go" aria-hidden="true">→</span></a>
-    {% if anketa %}<a class="pk pk-poll" href="{{ root }}ankete.html"><span class="pk-k">Pitanje dana</span><span class="pk-q">{{ anketa.pitanje|truncate(70, True, '…') }}</span><span class="pk-btn">Glasaj</span></a>{% endif %}
-    <button class="pk pk-nl" type="button" data-open-news><span class="pk-k">Svako jutro</span><span class="pk-q">Najvažnije vesti na mejl, pre kafe</span><span class="pk-btn">Prijavi se</span></button>
-  </div>
-</section>
-
 {% if ticker %}
 <div class="wrap">
   <div class="ticker" role="region" aria-label="Najnovije ukratko">
@@ -144,6 +132,8 @@
 <main id="sadrzaj" class="wrap main">
 {% block main %}{% endblock %}
 </main>
+
+
 
 <footer class="foot f5">
   {% set mr = portal.mreze or {} %}{% set kt = portal.kontakt or {} %}

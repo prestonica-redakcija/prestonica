@@ -174,16 +174,11 @@ def brand_card(cfg) -> bytes:
 
 
 def logo(size: int = 512) -> bytes:
-    """Znak portala (krug sa P.) za Google, X i strukturisane podatke."""
-    img = Image.new("RGB", (size, size), NAVY)
-    d = ImageDraw.Draw(img)
-    f = kx._font("display", int(size * .62), 900)
-    t = "P"
-    w = d.textlength(t, font=f)
-    d.text(((size - w) / 2 - size * .06, size * .1), t, font=f, fill=WHITE)
-    r = size * .075
-    cx, cy = size * .72, size * .7
-    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=RED)
+    """Znak portala: identičan profilnoj slici na Instagramu (static/brand/logo-1080.png).
+    Isti fajl ide na favicon, apple-touch, PWA ikone, strukturisane podatke i sve mreže."""
+    from pathlib import Path
+    izvor = Path(__file__).resolve().parent.parent / "static" / "brand" / "logo-1080.png"
+    img = Image.open(izvor).convert("RGB").resize((size, size), Image.LANCZOS)
     buf = io.BytesIO()
     img.save(buf, "PNG", optimize=True)
     return buf.getvalue()
@@ -246,7 +241,7 @@ def build_cards(cfg, arts: list[dict], out: Path) -> int:
     (out / "og" / "prestonica.jpg").write_bytes(brand_card(cfg))
     (out / "og" / "logo.png").write_bytes(logo())
     for ime, vel, mask in (("ikona-192.png", 192, False), ("ikona-512.png", 512, False),
-                           ("ikona-maskable.png", 512, True), ("apple-touch.png", 180, False)):
+                           ("ikona-maskable.png", 512, True), ("apple-touch.png", 180, False), ("favicon-32.png", 32, False), ("favicon-48.png", 48, False)):
         (out / "og" / ime).write_bytes(ikona(vel, mask))
     (out / "og" / "potpis.png").write_bytes(signature_banner(cfg))
     n, t0 = 0, time.time()
