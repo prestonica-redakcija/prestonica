@@ -508,8 +508,8 @@ def _sada_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict], 
     # 2. naši snimci (YouTube Shorts)
     for v in sorted((v for v in videos if v.get("nas")), key=lambda v: v["published"], reverse=True)[:12]:
         st.append({"k": "video", "u": v["_url"], "t": v["_h"].split(" | ", 1)[-1], "l": "",
-                   "i": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", "s": v.get("rubrika", "politika"),
-                   "sn": naziv.get(v.get("rubrika", ""), ""), "d": v["published"], "yt": v["id"], "src": []})
+                   "i": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", "s": v.get("rubrika") or "",
+                   "sn": naziv.get(v.get("rubrika") or "", ""), "d": v["published"], "yt": v["id"], "src": []})
 
     # 3. objave sa X-a koje smo mi objavili uz vest
     po_id = {a["id"]: a for a in by_date}
@@ -550,8 +550,35 @@ def _sada_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict], 
             red.append(izvor.pop(0))
         k += 1
     st = red
+
+    # teme: po jedna glavna vest za svaku temu ("Beograd sada", "Politika sada"...), sa snimkom kad ga ima
+    _bgc = cfg.portal.get("beograd") or {}
+    bg_k = [fold(k) for k in _bgc.get("kljucne", [])]
+    bg_d = [fold(k) for k in _bgc.get("drzavno", [])]
+    def _u_bg(a):
+        t = " " + fold(a["headline"] + " " + (a.get("lead") or "")) + " "
+        lok = [k for k in bg_k if not k.startswith("beograd")]
+        if any(f" {k}" in t for k in lok):
+            return True
+        return any(f" {k}" in t for k in bg_k if k.startswith("beograd")) and not any(f" {k}" in t for k in bg_d)
+    sveze = [a for a in by_date[:400] if a.get("kind") in ("vest", "analiza", "autorski") and age_hours(a["published"]) < 18]
+    sn = sorted((v for v in videos if v.get("nas")), key=lambda v: v["published"], reverse=True)
+    teme = []
+    for kljuc, ime in [("beograd", "Beograd")] + [(k, naziv.get(k, k)) for k in ("politika", "ekonomija", "drustvo", "svet", "hronika", "sport", "kultura")]:
+        kand = [a for a in sveze if (_u_bg(a) if kljuc == "beograd" else a.get("section") == kljuc)]
+        if not kand:
+            continue
+        sa_slikom = [a for a in kand if (a.get("image") or {}).get("src")] or kand
+        a = max(sa_slikom[:25], key=lambda a: a.get("_score", 0))
+        img = a.get("image") or {}
+        t = {"key": kljuc, "ime": ime, "u": a["_url"], "t": a["headline"], "i": _img_url(a, "", "m") if img.get("src") else "",
+             "d": a["published"], "n": len(kand)}
+        v = next((v for v in sn if v.get("rubrika") == kljuc and age_hours(v["published"]) < 30), None)
+        if v and kljuc != "beograd":
+            t.update({"yt": v["id"], "vt": v["_h"].split(" | ", 1)[-1], "vu": v["_url"]})
+        teme.append(t)
     (out / "sada.json").write_text(
-        json.dumps({"gen": now_utc().isoformat(timespec="seconds"), "rub": naziv, "stavke": st[:40]},
+        json.dumps({"gen": now_utc().isoformat(timespec="seconds"), "rub": naziv, "stavke": st[:40], "teme": teme},
                    ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 

@@ -1406,6 +1406,37 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   });
   document.addEventListener("visibilitychange", function () { pauza(document.hidden); });
 
+  // teme: "Beograd sada", "Politika sada"... po jedna glavna vest, kraći format; snimak se pušta samo kad je kartica na ekranu
+  var temeBox = box.querySelector("[data-sada-teme]"), temeKljuc = "", temeIo = null;
+  function teme(t) {
+    if (!temeBox || !t.length) return;
+    var kljuc = t.map(function (x) { return x.key + x.u + (x.yt || ""); }).join("|");
+    if (kljuc === temeKljuc) return; temeKljuc = kljuc;
+    var row = temeBox.querySelector(".st-row");
+    row.innerHTML = t.map(function (x) {
+      var href = x.yt ? (x.vu || x.u) : x.u;
+      return '<li><a class="st-c' + (x.yt ? " st-v" : "") + '" href="' + esc(href) + '" data-yt="' + esc(x.yt || "") + '">'
+        + '<span class="st-ph">' + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : "") + "</span>"
+        + '<span class="st-tag"><i></i>' + esc(x.ime) + " sada</span>"
+        + (x.yt ? '<span class="st-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>' : "")
+        + '<span class="st-t">' + esc(x.yt && x.vt ? x.vt : x.t) + "</span></a></li>";
+    }).join("");
+    temeBox.hidden = false;
+    if (RM || STEDI || !("IntersectionObserver" in window)) return;
+    if (temeIo) temeIo.disconnect();
+    temeIo = new IntersectionObserver(function (ul) {
+      ul.forEach(function (e) {
+        var a = e.target, id = a.getAttribute("data-yt"), ph = a.querySelector(".st-ph"), f = ph.querySelector("iframe");
+        if (e.isIntersecting && e.intersectionRatio > .7 && !f) {
+          ph.insertAdjacentHTML("beforeend", '<iframe title="" tabindex="-1" aria-hidden="true" allow="autoplay; encrypted-media" frameborder="0" src="https://www.youtube-nocookie.com/embed/'
+            + esc(id) + "?autoplay=1&mute=1&controls=0&loop=1&playlist=" + esc(id) + '&playsinline=1&modestbranding=1&rel=0&disablekb=1&fs=0&iv_load_policy=3"></iframe>');
+          ph.classList.add("st-film");
+        } else if ((!e.isIntersecting || e.intersectionRatio < .3) && f) { f.remove(); ph.classList.remove("st-film"); }
+      });
+    }, { threshold: [0, .3, .7, 1] });
+    [].slice.call(row.querySelectorAll(".st-v")).forEach(function (a) { temeIo.observe(a); });
+  }
+
   lista.innerHTML = '<li class="sada-skel"><span></span><span></span><span></span></li>';
   function ucitaj(prvi) {
     fetch(box.getAttribute("data-src"), { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
@@ -1414,6 +1445,13 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
       if (moje.length < 4) { moje = sve; rub = ""; }
       if (rub && d.rub && d.rub[rub]) { rubEl.textContent = d.rub[rub]; rubEl.hidden = false; }
       var nove = moje.slice(0, 12);
+      // naslovna: snimak ide prvi, da se odmah gleda (posle prenosa uživo, ako ga ima)
+      if (!rub || rub === "naslovna") {
+        var pocetak = nove.length && nove[0].uzivo ? 1 : 0;
+        var vi = -1; for (var q = pocetak; q < nove.length; q++) { if (nove[q].yt) { vi = q; break; } }
+        if (vi > pocetak) { var vid = nove.splice(vi, 1)[0]; nove.splice(pocetak, 0, vid); }
+      }
+      teme(d.teme || []);
       if (!nove.length) { box.remove(); return; }
       var isto = prvi ? false : nove.length === stavke.length && nove.every(function (x, i) { return x.u === stavke[i].u; });
       stavke = nove;
