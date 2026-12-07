@@ -35,7 +35,7 @@
   "evro dinar kurs ponedeljak"
  ],
  "published": "2026-12-06T04:05:23.046549+00:00",
- "updated": "2026-12-07T06:35:35.588908+00:00",
+ "updated": "2026-12-07T07:34:59.955525+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -54,12 +54,26 @@
    "url": "https://nova.rs/vesti/biznis/nbs-objavila-koliko-dinara-je-danas-potrebno-za-jedan-evro/",
    "title": "NBS objavila koliko dinara je danas potrebno za jedan evro",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/304072/srednji-kurs-dinara-za-evro-danas-1176471-dinara-za-dolar-1087111/vest",
+   "title": "Srednji kurs dinara za evro danas 117,6471 dinara, za dolar 108,7111",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1678276/srednji-kurs-dinar-evro-dolar-nbs-najnovije-vesti",
+   "title": "SREDNjI KURS DINARA: Ovo su vrednosti za 7. decembar",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Danas stabilno, od sutra promene na kursnoj listi: NBS objavila najnoviji kurs evra i dolara",
   "Kurs evra i dolara za ponedeljak, 7. decembar: Objavljena kursna lista NBS",
-  "NBS objavila koliko dinara je danas potrebno za jedan evro"
+  "NBS objavila koliko dinara je danas potrebno za jedan evro",
+  "Srednji kurs dinara za evro danas 117,6471 dinara, za dolar 108,7111",
+  "SREDNjI KURS DINARA: Ovo su vrednosti za 7. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,6 +86,6 @@
   "alt": "A scattered pile of various euro banknotes including twenty, one hundred, and two hundred denominations",
   "link": "https://unsplash.com/@ibrahimboran"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
