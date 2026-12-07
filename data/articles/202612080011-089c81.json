@@ -43,7 +43,7 @@
   "malaga poslednja la liga"
  ],
  "published": "2026-12-07T23:11:58.547986+00:00",
- "updated": "2026-12-07T23:11:58.547986+00:00",
+ "updated": "2026-12-07T23:49:41.317249+00:00",
  "sources": [
   {
    "name": "B92",
@@ -56,11 +56,32 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4447368-sestica-sevilje-protiv-malage",
    "title": "\"Šestica\" Sevilje protiv Malage",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/fudbal/304359/fudbaleri-sevilje-pobedili-malagu-sa-61-u-spanskom-prvenstvu/vest",
+   "title": "Fudbaleri Sevilje pobedili Malagu sa 6:1 u španskom prvenstvu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10184880/ubedljiva-pobeda-sevilje-protiv-malage",
+   "title": "POLA TUCETA GOLOVA U MREŽI FENJERAŠA: Ubedljiva pobeda Sevilje protiv Malage",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10184880/ubedljiva-pobeda-sevilje-protiv-malage",
+   "title": "POLA TUCETA GOLOVA U MREŽI FENJERAŠA: Ubedljiva pobeda Sevilje protiv Malage",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Spektakl u Sevilji – šest golova za ubedljivu pobedu protiv Malage",
-  "\"Šestica\" Sevilje protiv Malage"
+  "\"Šestica\" Sevilje protiv Malage",
+  "Fudbaleri Sevilje pobedili Malagu sa 6:1 u španskom prvenstvu",
+  "POLA TUCETA GOLOVA U MREŽI FENJERAŠA: Ubedljiva pobeda Sevilje protiv Malage",
+  "POLA TUCETA GOLOVA U MREŽI FENJERAŠA: Ubedljiva pobeda Sevilje protiv Malage"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +93,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Camp_Nou,_La_Liga_match_(Ank_Kumar)_09.jpg",
   "alt": "Sevilja pobedila Malagu 6:1 u 15. kolu La Lige, dva gola Rubena Vargasa"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
