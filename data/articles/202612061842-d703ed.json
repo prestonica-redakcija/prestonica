@@ -39,7 +39,7 @@
   "nezavisnost sindikat nastava na daljinu"
  ],
  "published": "2026-12-06T17:42:31.677316+00:00",
- "updated": "2026-12-07T07:49:54.940733+00:00",
+ "updated": "2026-12-07T09:19:13.988373+00:00",
  "sources": [
   {
    "name": "B92",
@@ -70,6 +70,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4446677-poledica-se-obnavlja-skole-u-smederevskoj-palanci-dobile-preporuku-da-obustave-nastavu",
    "title": "Poledica se obnavlja, škole u Smederevskoj Palanci dobile preporuku da obustave nastavu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1633689/obustavljena-nastava-u-svim-skolama-u-tutinu-na-dva-dana",
+   "title": "Na dva dana obustavljena nastava u svim školama u ovom srpskom gradu: Prati se situacija",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -77,7 +83,8 @@
   "Obustava nastave u svim školama zbog ledene kiše u ovom srpskom gradu! Štab doneo hitnu odluku",
   "Još jedan grad u Srbiji obustavio nastavu u svim osnovnim i srednjim školama",
   "Zbog poledice sutra bez nastave u školama u Smederevskoj Palanci i Pančevu: U novobeogradskoj školi đaci idu onlajn",
-  "Poledica se obnavlja, škole u Smederevskoj Palanci dobile preporuku da obustave nastavu"
+  "Poledica se obnavlja, škole u Smederevskoj Palanci dobile preporuku da obustave nastavu",
+  "Na dva dana obustavljena nastava u svim školama u ovom srpskom gradu: Prati se situacija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +97,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:043_Smederevska_Palanka,_Serbia.jpg",
   "alt": "Smederevska Palanka i Pančevo obustavljaju nastavu u ponedeljak zbog poledice"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

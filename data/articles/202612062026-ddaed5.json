@@ -28,7 +28,7 @@
  "meta_desc": "Aleksandar Vučić u autorskom tekstu za britanski Telegraf tvrdi da Srbija ulazi u opasno razdoblje i opisuje šta se dešavalo u izbornoj noći 25. oktobra.",
  "searches": [],
  "published": "2026-12-06T19:26:49.107069+00:00",
- "updated": "2026-12-07T08:49:21.886396+00:00",
+ "updated": "2026-12-07T09:19:13.988373+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -89,6 +89,12 @@
    "url": "https://www.telegraf.rs/4446764-vucic-u-autorskom-tekstu-za-britanske-medije-srbija-ulazi-u-mracan-period",
    "title": "Vučić u autorskom tekstu za britanske medije: \"Srbija ulazi u mračan period\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/aleksandar-vucic-britanski-telegraf-srbija/",
+   "title": "Vučićev tekst u britanskom Telegrafu i njegovo viđenje stanja u zemlji: Srbija ulazi u mračan period, ali ja je nikada neću napustiti",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -101,7 +107,8 @@
   "\"Srbija ulazi u mračno i opasno razdoblje\"! Autorski tekst Aleksandra Vučića za britanski Telegraf: Zemlja je danas u lošem stanju, ali je nikada neću napustiti",
   "Vučić: Srbija je danas u teškoj situaciji, ali je nikada neću napustiti",
   "Vučić: Srbija je u teškoj situaciji, ali je nikada neću napustiti",
-  "Vučić u autorskom tekstu za britanske medije: \"Srbija ulazi u mračan period\""
+  "Vučić u autorskom tekstu za britanske medije: \"Srbija ulazi u mračan period\"",
+  "Vučićev tekst u britanskom Telegrafu i njegovo viđenje stanja u zemlji: Srbija ulazi u mračan period, ali ja je nikada neću napustiti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -113,8 +120,8 @@
   "local": true,
   "alt": "Vučić u autorskom tekstu za britanski Telegraf: Srbija je u teškoj situaciji, neću je napustiti"
  },
- "novo_od_pisanja": 2,
- "boost": 1.56,
+ "novo_od_pisanja": 3,
+ "boost": 1.6,
  "prepisano": "2026-12-06T21:25:43.404310+00:00",
  "verzija": 2
 }
