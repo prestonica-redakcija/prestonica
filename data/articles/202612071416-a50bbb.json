@@ -43,7 +43,7 @@
   "starović vlajnić brisel"
  ],
  "published": "2026-12-07T13:16:59.484780+00:00",
- "updated": "2026-12-07T13:16:59.484780+00:00",
+ "updated": "2026-12-07T13:31:55.372716+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -68,13 +68,34 @@
    "url": "https://informer.rs/politika/vesti/1176619/sns-brisel-ana-brnabic-epp",
    "title": "SNS u Briselu na važnom političkom skupu! Brnabić predvodi delegaciju, očekuju je razgovori o statusu stranke u EPP-u",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/epp-sutra-odlucuje-o-jednogodisnjoj-suspenziji-sns-iz-svojih-aktivnosti-delegacija-stranke-u-briselu",
+   "title": "EPP sutra odlučuje o jednogodišnjoj suspenziji SNS iz svojih aktivnosti, delegacija stranke u Briselu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/epp-sutra-razmatra-jednogodisnju-suspenziju-sns/",
+   "title": "EPP sutra razmatra jednogodišnju suspenziju SNS-a iz aktivnosti te evropske političke grupacije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1678470/delegacija-sns-briselu-danas-sutra-ucestvuju-politickoj-skupstini-epp",
+   "title": "DELEGACIJA SNS U BRISELU: Danas i sutra učestvuju na Političkoj skupštini EPP",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Delegacija SNS u Briselu na Političkoj skupštini Evropske narodne stranke danas i sutra",
   "Ana Brnabić sutra u Briselu na raspravi o suspenziji SNS u EPP",
   "Delegacija SNS u Briselu; U utorak odluka o suspenziji iz EPP",
-  "SNS u Briselu na važnom političkom skupu! Brnabić predvodi delegaciju, očekuju je razgovori o statusu stranke u EPP-u"
+  "SNS u Briselu na važnom političkom skupu! Brnabić predvodi delegaciju, očekuju je razgovori o statusu stranke u EPP-u",
+  "EPP sutra odlučuje o jednogodišnjoj suspenziji SNS iz svojih aktivnosti, delegacija stranke u Briselu",
+  "EPP sutra razmatra jednogodišnju suspenziju SNS-a iz aktivnosti te evropske političke grupacije",
+  "DELEGACIJA SNS U BRISELU: Danas i sutra učestvuju na Političkoj skupštini EPP"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,5 +106,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "SNS u Briselu na skupštini EPP, sutra se razmatra jednogodišnja suspenzija stranke"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

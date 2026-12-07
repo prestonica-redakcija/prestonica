@@ -38,7 +38,7 @@
   "mask spajanje kompanija"
  ],
  "published": "2026-12-07T13:02:17.374110+00:00",
- "updated": "2026-12-07T13:02:17.374110+00:00",
+ "updated": "2026-12-07T13:31:55.372716+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,11 +51,18 @@
    "url": "https://ubrzanje.telegraf.rs/nauka-i-privreda/4447041-tesla-i-spacex-obustavile-pregovore-o-spajanju-odbori-dve-maskove-kompanije-bez-dogovora",
    "title": "Tesla i SpaceX obustavile pregovore o spajanju: Odbori dve Maskove kompanije bez dogovora",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/tesla-i-spejseks-prekinuli-pregovore-o-spajanju/",
+   "title": "Tesla i SpejsEks prekinuli pregovore o spajanju",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Maskove kompanije \"Tesla\" i \"Spejseks\" obustavile pregovore o spajanju",
-  "Tesla i SpaceX obustavile pregovore o spajanju: Odbori dve Maskove kompanije bez dogovora"
+  "Tesla i SpaceX obustavile pregovore o spajanju: Odbori dve Maskove kompanije bez dogovora",
+  "Tesla i SpejsEks prekinuli pregovore o spajanju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Tesla i SpaceX obustavile pregovore o spajanju, akcije Tesle pale 8,7 odsto"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
