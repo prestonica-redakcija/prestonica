@@ -40,7 +40,7 @@
   "kurs evra prema dolaru"
  ],
  "published": "2026-12-07T09:19:13.988373+00:00",
- "updated": "2026-12-07T09:34:00.094691+00:00",
+ "updated": "2026-12-07T20:55:17.453446+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,12 +59,19 @@
    "url": "https://insajder.net/prenosimo/evropske-berze-pod-pritiskom-nafta-brent-premasila-93-dolara-po-barelu",
    "title": "Evropske berze pod pritiskom, nafta Brent premašila 93 dolara po barelu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/304329/cene-nafte-stabilizovane-nakon-dvodnevnog-pada-brent-oko-915-dolara-po-barelu/vest",
+   "title": "Cene nafte stabilizovane nakon dvodnevnog pada, Brent oko 91,5 dolara po barelu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Evropske berze započele novu nedelju pod pritiskom, nafta Brent poskupela na 93 dolara",
   "Evropske berze započele novu nedelju pod pritiskom, nafta Brent poskupela na 93 dolara",
-  "Evropske berze pod pritiskom, nafta Brent premašila 93 dolara po barelu"
+  "Evropske berze pod pritiskom, nafta Brent premašila 93 dolara po barelu",
+  "Cene nafte stabilizovane nakon dvodnevnog pada, Brent oko 91,5 dolara po barelu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +83,6 @@
   "local": true,
   "alt": "Evropske berze počele nedelju u padu, nafta Brent skuplja od 93 dolara po barelu"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
