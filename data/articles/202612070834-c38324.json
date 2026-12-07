@@ -47,7 +47,7 @@
   "zelenski danas vesti"
  ],
  "published": "2026-12-07T07:34:59.955525+00:00",
- "updated": "2026-12-07T07:34:59.955525+00:00",
+ "updated": "2026-12-07T07:49:54.940733+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,11 +60,18 @@
    "url": "https://www.danas.rs/svet/zelenski-britanija-rusija-pretnja/",
    "title": "Zelenski upozorio da Moskva priprema hibridne napade na Veliku Britaniju: „Rusija nas mrzi, mrzi mene, a mrzi i vas“",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/zelenski-upozorio-britance-na-rusku-pretnju-moskva-vas-smatra-neprijateljem/",
+   "title": "Zelenski upozorio Britance na rusku pretnju: „Moskva vas smatra neprijateljem“",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Zelenski upozorio Britaniju: Rusija priprema hibridne napade na finansijska tržišta",
-  "Zelenski upozorio da Moskva priprema hibridne napade na Veliku Britaniju: „Rusija nas mrzi, mrzi mene, a mrzi i vas“"
+  "Zelenski upozorio da Moskva priprema hibridne napade na Veliku Britaniju: „Rusija nas mrzi, mrzi mene, a mrzi i vas“",
+  "Zelenski upozorio Britance na rusku pretnju: „Moskva vas smatra neprijateljem“"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,5 +82,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Zelenski u Londonu: Rusija priprema hibridne napade na britanska finansijska tržišta"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
