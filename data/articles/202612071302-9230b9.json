@@ -39,7 +39,7 @@
   "euro 2028 kvalifikacije srbija"
  ],
  "published": "2026-12-07T12:02:48.616603+00:00",
- "updated": "2026-12-07T12:02:48.616603+00:00",
+ "updated": "2026-12-07T12:17:27.016464+00:00",
  "sources": [
   {
    "name": "B92",
@@ -64,13 +64,27 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4446990-srbija-saznala-raspored-meceva-u-kvalifikacijama-za-euro-bolje-nismo-mogli-ni-da-zamislimo",
    "title": "Srbija saznala raspored mečeva u kvalifikacijama za EURO: Bolje nismo mogli ni da zamislimo!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/sport/fudbal/255437/izrael-gostuje-srbiji-na-startu-kvalifikacija-za-euro/vest",
+   "title": "Izrael gostuje Srbiji na startu kvalifikacija za EURO",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/raspored-srbije-kvalifikacije-euro-2028/",
+   "title": "Najvažniji meč na startu: Poznat raspored Srbije u kvalifikacijama za EURO 2028",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Objavljen raspored Srbije u kvalifikacijama za EURO",
   "Srbija saznala raspored mečeva kvalifikacija za EURO: Prvi meč kod kuće, spektakl 14. novembra",
   "Srbija dobila raspored u kvalifikacijama za EP 2028, teško da je moglo bolje!",
-  "Srbija saznala raspored mečeva u kvalifikacijama za EURO: Bolje nismo mogli ni da zamislimo!"
+  "Srbija saznala raspored mečeva u kvalifikacijama za EURO: Bolje nismo mogli ni da zamislimo!",
+  "Izrael gostuje Srbiji na startu kvalifikacija za EURO",
+  "Najvažniji meč na startu: Poznat raspored Srbije u kvalifikacijama za EURO 2028"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,5 +96,7 @@
   "local": false,
   "alt": "soccer field",
   "link": "https://unsplash.com/@viennachanges"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

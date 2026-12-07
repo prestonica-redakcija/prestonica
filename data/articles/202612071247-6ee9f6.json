@@ -47,17 +47,38 @@
   "rok za izbor vlade srbije"
  ],
  "published": "2026-12-07T11:47:47.966201+00:00",
- "updated": "2026-12-07T11:47:47.966201+00:00",
+ "updated": "2026-12-07T12:17:27.016464+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/baucal-cetri-kandidata-premijer-dejan-soskic/",
    "title": "Baucal: Imamo četiri kandidata za premijera, diskutuje se i o opciji da Dejan Šoškić bude jedan od njih",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/aleksandar-baucal-razmatra-se-da-i-dejan-soskic-bude-kandidat-za-premijera/",
+   "title": "Aleksandar Baucal: Razmatra se da i Dejan Šoškić bude kandidat za premijera",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10184228/aleksandar-baucal-potvrdio-da-je-dejan-soskic-medju-kandidatima-za-premijera",
+   "title": "4 KANDIDATA U IGRI ZA NOVOG PREMIJERA SRBIJE: Baucal odgovorio da li je i Dejan Šoškić jedan od njih",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4447012-baucal-o-kandidovanju-soskica-za-premijera-o-toj-opciji-se-razgovara",
+   "title": "Baucal o kandidovanju Šoškića za premijera: O toj opciji se razgovara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Baucal: Imamo četiri kandidata za premijera, diskutuje se i o opciji da Dejan Šoškić bude jedan od njih"
+  "Baucal: Imamo četiri kandidata za premijera, diskutuje se i o opciji da Dejan Šoškić bude jedan od njih",
+  "Aleksandar Baucal: Razmatra se da i Dejan Šoškić bude kandidat za premijera",
+  "4 KANDIDATA U IGRI ZA NOVOG PREMIJERA SRBIJE: Baucal odgovorio da li je i Dejan Šoškić jedan od njih",
+  "Baucal o kandidovanju Šoškića za premijera: O toj opciji se razgovara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +90,7 @@
   "local": false,
   "alt": "man in black jacket standing near flag of us a during daytime",
   "link": "https://unsplash.com/@ivalex"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
