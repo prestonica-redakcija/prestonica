@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4443645-centa-do-srede-u-podne-bez-vode": "2026-12-02T00:00:05.794084+00:00",
-  "https://www.kurir.rs/vesti/drustvo/10178618/kako-su-nastali-medenjaci-i-koje-zdravstvene-koristi-imaju-sastojci": "2026-12-02T00:00:05.794084+00:00",
-  "https://www.danas.rs/zivot/zdravlje/praznicna-poslastica-koja-moze-da-vam-smanji-holesterol-i-krvni-pritisak/": "2026-12-02T00:00:05.794084+00:00",
-  "https://www.tanjug.rs/svet/politika/302714/nove-nato-snage-za-arktik-prvi-put-izvode-vezbu-sa-finskim-trupama/vest": "2026-12-02T00:00:05.794084+00:00",
-  "https://www.telegraf.rs/vesti/svet/4443546-celik-laponije-nove-nato-snage-za-arktik-zapocele-vojnu-vezbu-kod-granice-sa-rusijom": "2026-12-02T00:00:05.794084+00:00",
   "https://www.kurir.rs/vesti/beograd/10178559/lokacije-za-dobrovoljno-davanje-krvi-u-srbiji": "2026-12-02T00:14:58.634010+00:00",
   "https://biznis.telegraf.rs/info-biz/4443260-sve-vise-ruskog-gasa-stize-u-evropu-preko-turske-izvoz-dostigao-164-milijarde-kubnih-metara": "2026-12-02T00:14:58.634010+00:00",
   "https://www.kurir.rs/planeta/10177857/usporavanje-ljudskog-razvoja-izvestaj-un-a": "2026-12-02T00:14:58.634010+00:00",
@@ -7404,18 +7399,14 @@
   "https://n1info.rs/kultura/festival-slobodna-zona-od-7-do-11-decembra-u-cetiri-grada-na-programu-36-filmova-iz-25-zemalja/": "2026-12-06T23:39:25.162438+00:00",
   "https://insajder.net/prenosimo/filmski-festival-slobodna-zona-od-sutra-do-11-decembra-u-beogradu-novom-sadu-nisu-i-kragujevcu": "2026-12-06T23:39:25.162438+00:00",
   "https://www.telegraf.rs/sport/ostali-sportovi/4446612-reprezentativke-srbije-zale-nakon-debakla-da-se-izdignemo-iz-ovoga-ceka-nas-jak-mec": "2026-12-06T23:39:25.162438+00:00",
-  "https://www.kurir.rs/zabava/pop-kultura/10180365/dzo-pesi-odbio-da-snimi-cuvenu-scenu-u-sam-u-kuci-dok-to-nije-uradilo-devetogodisnje-dete": "2026-12-06T23:54:07.511727+00:00"
+  "https://www.kurir.rs/zabava/pop-kultura/10180365/dzo-pesi-odbio-da-snimi-cuvenu-scenu-u-sam-u-kuci-dok-to-nije-uradilo-devetogodisnje-dete": "2026-12-06T23:54:07.511727+00:00",
+  "https://www.telegraf.rs/vesti/svet/4446481-talas-nasilja-u-nigeriji-najmanje-72-ljudi-ubijeno-u-napadima-na-civile-za-tri-dana": "2026-12-07T00:08:53.222141+00:00",
+  "https://www.euronews.rs/svet/planeta/255270/sad-testiraju-svemirsko-naoruzanje-detalji-tajni/vest": "2026-12-07T00:08:53.222141+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-06T09:08+00:00",
-   "novih": 9,
-   "ukupno": 8531,
-   "sekundi": 360.9
-  },
   {
    "vreme": "2026-12-06T09:20+00:00",
    "novih": 0,
@@ -7769,6 +7760,12 @@
    "novih": 0,
    "ukupno": 8846,
    "sekundi": 142.3
+  },
+  {
+   "vreme": "2026-12-07T00:11+00:00",
+   "novih": 0,
+   "ukupno": 8846,
+   "sekundi": 161.8
   }
  ],
  "licnosti_foto": {
@@ -11361,15 +11358,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2128601526918955469",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "parandilovicnls": {
     "since_id": "2129692661724708921",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -11377,15 +11374,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2126051971056427211",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "dragandjilas": {
     "since_id": "2128164081056035292",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "marinikatepic": {
     "since_id": "2129574365641511144",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "radomirlazovic": {
     "since_id": null,
@@ -11425,11 +11422,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "studentblokade": {
     "since_id": "2129639623978606911",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -11485,11 +11482,11 @@
    },
    "borkostef": {
     "since_id": "2127856854600466553",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "dobrinacelnik": {
     "since_id": "2129486694487322761",
@@ -11501,7 +11498,7 @@
    },
    "boristadic58": {
     "since_id": "2126405214248870256",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "srdjanmil037": {
     "since_id": "2129452233582334131",
@@ -11552,8 +11549,8 @@
     "t": 1796598749.6999335
    },
    "borakonj": {
-    "since_id": "2129618658498675064",
-    "t": 1796597814.8172457
+    "since_id": "2129712893322985593",
+    "t": 1796602154.0322113
    },
    "narodnipokrets": {
     "since_id": "2129318121076883833",
@@ -11561,51 +11558,51 @@
    },
    "direktnors": {
     "since_id": "2128955214254444953",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "crtars": {
     "since_id": "2129213209903292684",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "veceivan": {
     "since_id": "2129541835106456021",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "repjoewilson": {
     "since_id": "2128965642355126667",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "jugoslavcosic": {
     "since_id": "2127412515479171416",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "tvnova_s": {
     "since_id": "2129647536445030589",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "srdjan_nogo": {
     "since_id": "2129348553700991084",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "agrifblokira": {
     "since_id": "2129504315593388173",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "etfblokada": {
     "since_id": "2128957537202647529",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "nastraninaroda": {
     "since_id": "2129671463531958318",
@@ -11613,15 +11610,15 @@
    },
    "bcenzure": {
     "since_id": "2129682596233723951",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "bezstraha26279": {
     "since_id": "2129664252432822609",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "lazidetektor": {
-    "since_id": "2129702579802382668",
-    "t": 1796597814.8172457
+    "since_id": "2129729210545561854",
+    "t": 1796602154.0322113
    },
    "nedeljniknin": {
     "since_id": "2129652098728128947",
@@ -11633,15 +11630,15 @@
    },
    "stateinl": {
     "since_id": "2124882590389924146",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "tvbalkaninfo": {
     "since_id": "2129564442970972307",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "1152justice": {
     "since_id": "2127817845945860230",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "zatrijebacki": {
     "since_id": "2128488744055427442",
@@ -11673,7 +11670,7 @@
    },
    "masinars": {
     "since_id": "2129666451493527719",
-    "t": 1796597814.8172457
+    "t": 1796602154.0322113
    },
    "claudedevs": {
     "since_id": "2128934725549224160",
@@ -11684,11 +11681,121 @@
     "t": 1796598749.6999335
    },
    "duboka_drzava_": {
-    "since_id": "2129692737637089724",
-    "t": 1796597814.8172457
+    "since_id": "2129722582597259463",
+    "t": 1796602154.0322113
    }
   },
   "posts": [
+   {
+    "id": "2129729210545561854",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "PLAŠE SE VUČIĆA I IZ OPOZICIJE: \"Ne smemo ga potceniti, veoma su jaki i dobro organizovani!\"\n\nDanica Popović:\n\n\"​\"Mi ne smemo ni u jednom trenutku da potcenimo SNS u bilo kojoj formi njihove, da kažem, političke smrti. Veoma su jaki. Odlično su bili organizovani. Znači oni su https://t.co/os15SFOvpp",
+    "published": "2026-12-07T00:06:26.000+00:00",
+    "lajk": 2,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2129729176584290304/img/7cHTMCuoBplkVAbr.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Danica Popović: opozicija ne sme da potceni SNS, jaki i organizovani"
+   },
+   {
+    "id": "2129724395224473821",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "MILAN ĆULIBRK OTVORENO PRIZNAJE DA NEĆE ZAVRŠITI EXPO: \"Nemamo ni vremena a ni novca za to!\"\n\n\"Ja mislim da EXPO ne može da se završi. Znači mi sada to do 15. maja čak i kad bi hteli ne možemo da završimo. A realno nema vremena. Drugo, nema para. Jer od 1. januara sledi nam https://t.co/Rq2NqtfYJV",
+    "published": "2026-12-06T23:47:18.000+00:00",
+    "lajk": 2,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2129724346742587392/img/nqara4ibzPZPCSi-.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "ekonomija",
+    "tema": "Ćulibrk: EXPO ne može da se završi do 15. maja, nema vremena ni novca"
+   },
+   {
+    "id": "2129722582597259463",
+    "x": "duboka_drzava_",
+    "ime": "Čovek iz senke",
+    "grupa": "",
+    "uloga": "",
+    "text": "Марсовци су у последњим минутима пред поноћ ипак помогли Бранимиру Несторовићу да преда потписе РИК-у!  👽\nЗа сада имамо четири и по кандидата, да ли ће независни СНС кандидат Зорана успети да исправи недостатке у наредних 48 сати, видећемо. 🤷‍♂️ https://t.co/SoJLN7tTQf",
+    "published": "2026-12-06T23:40:06.000+00:00",
+    "lajk": 3,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2129722559054659585/img/oS3xWDqsce1DZTdP.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Nestorović predao potpise RIK-u, rok za dopune kandidature",
+    "vest": "202612070024-a6a84c"
+   },
+   {
+    "id": "2129720175322599570",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "HOĆE LI POLICIJA DA HAPSI UREDNIKA N1 A REM DA ZABRANI EMITOVANJE ZBOG ŠIRENJA PANIKE?\n\nDanica Popović - plagijatorka, diže paniku oko gradnje Nacionalnog stadiona:\n\n\"Ono što se desilo da onaj stadion koji grade tamo da klizi, da je ispod neki pesak, da su stavljali, pokušavali https://t.co/mGXF0hXMEk",
+    "published": "2026-12-06T23:30:32.000+00:00",
+    "lajk": 23,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2129720132343648257/img/ZLTKOGo6raCPaoIq.jpg"
+    ],
+    "prikazi": false,
+    "rubrika": "politika",
+    "tema": "Napad na Danicu Popović zbog izjave o gradnji Nacionalnog stadiona"
+   },
+   {
+    "id": "2129718738572230984",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "BLOKADERKA BI DA OTERA EXPO IZ SRBIJE I PRITOM DIŽE PANIKU: \"EXPO treba otkačiti, mogu te građevine nekome da TRESNU NA GLAVU!\"\n\nDanica Popović - plagijatorka:\n\n\"Ti kad živiš u zemlji gde je pala nadstrešnica. I znaš kako se gradi, a EXPO su gradili bez građevinskih dozvola. E https://t.co/dgDlA2re7N",
+    "published": "2026-12-06T23:24:50.000+00:00",
+    "lajk": 12,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2129718692510420992/img/trgbUVuPvIKgMKVW.jpg"
+    ],
+    "prikazi": false,
+    "rubrika": "politika",
+    "tema": "Napad na Danicu Popović zbog izjava o EXPO i bezbednosti gradnje"
+   },
+   {
+    "id": "2129717222268600394",
+    "x": "duboka_drzava_",
+    "ime": "Čovek iz senke",
+    "grupa": "",
+    "uloga": "",
+    "text": "Ортопедија у Новом Саду пуна грађана са преломима, а градоначелник Жарко Мићин тек ноћас обилази школе и вртиће да глуми посипање соли за камере! Касно паљење напредњачког маркетинга док се народ ломи по улицама! 🤷‍♂️ https://t.co/Kbqh1LdVr9",
+    "published": "2026-12-06T23:18:48.000+00:00",
+    "lajk": 8,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2129717191276650496/img/OaJrbyUWYlvZCOot.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "drustvo",
+    "tema": "Kritika gradonačelnika Novog Sada zbog kasne reakcije na poledicu"
+   },
+   {
+    "id": "2129712893322985593",
+    "x": "BoraKonj",
+    "ime": "Bora",
+    "grupa": "novinari",
+    "uloga": "",
+    "text": "Stigoh kući nakon dinamičnog vikenda... \n\nBila je velika čast biti na usluzi akademiku Saičiću i njegovom timu.\n\nMislim da je ova kampanja pun pogodak, s obzirom na reakcije građana u gradovima koje smo obišli.",
+    "published": "2026-12-06T23:01:36.000+00:00",
+    "lajk": 387,
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Kampanja akademika Saičića, obilazak gradova i reakcije građana"
+   },
    {
     "id": "2129707464891179374",
     "x": "izlaz_dot_com",
@@ -23272,105 +23379,6 @@
     "rubrika": "mediji",
     "tema": "Crta: žig \"Da se ne lažemo\" korišćen bez dozvole",
     "vest": "202612031531-ecd90e"
-   },
-   {
-    "id": "2128480229748527260",
-    "x": "CRTArs",
-    "ime": "CRTA",
-    "grupa": "",
-    "uloga": "",
-    "text": "Televizija Informer emituje sadržaj pod nazivom „Da se ne lažemo“ uprkos činjenici da je Crta nosilac individualnog kombinovanog žiga „Da se ne lažemo“, upisanog u Registar žigova Zavoda za zaštitu intelektualne svojine još 2017. godine.",
-    "published": "2026-12-03T13:23:26.000+00:00",
-    "lajk": 9,
-    "prikazi": true,
-    "rubrika": "mediji",
-    "tema": "Informer emituje \"Da se ne lažemo\" uprkos žigu Crte",
-    "vest": "202612031531-ecd90e"
-   },
-   {
-    "id": "2128480226472501552",
-    "x": "CRTArs",
-    "ime": "CRTA",
-    "grupa": "",
-    "uloga": "",
-    "text": "Po osnovu Zakona o žigovima, Crta je protiv izdavača Informera, firme Insajder tim, Privrednom sudu u Beogradu podnela tužbu s predlogom za određivanje privremene mere.",
-    "published": "2026-12-03T13:23:25.000+00:00",
-    "lajk": 10,
-    "prikazi": true,
-    "rubrika": "mediji",
-    "tema": "Crta podnela tužbu protiv izdavača Informera Privrednom sudu",
-    "vest": "202612031531-ecd90e"
-   },
-   {
-    "id": "2128480222945370330",
-    "x": "CRTArs",
-    "ime": "CRTA",
-    "grupa": "",
-    "uloga": "",
-    "text": "Ko hoće, može da čestita! https://t.co/xR5mQyAB6H",
-    "published": "2026-12-03T13:23:25.000+00:00",
-    "lajk": 447,
-    "slike": [
-     "https://pbs.twimg.com/media/HYng0eaX0AAKRPL.png"
-    ],
-    "prikazi": false,
-    "rubrika": "mediji",
-    "tema": "Ironična poruka bez sadržaja"
-   },
-   {
-    "id": "2128479348684435548",
-    "x": "MasinaRS",
-    "ime": "Mašina",
-    "grupa": "",
-    "uloga": "",
-    "text": "„Mojih 20“ je onlajn aplikacija koja poziva korisnike da zamisle kako bi izgledala vlada ili vodeće pozicije u državi kada bi ih zauzele žene sa Studentske liste ili one koje su bile u prvim redovima na protestima.\n\nSaznajte više na našem sajtu👇\nhttps://t.co/69n8XkY9CG",
-    "published": "2026-12-03T13:19:56.000+00:00",
-    "lajk": 0,
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "Aplikacija Mojih 20 o ženama sa Studentske liste na vlasti"
-   },
-   {
-    "id": "2128478400176111974",
-    "x": "Svimasamdavala",
-    "ime": "ℝ𝕍𝕀 𝕔𝕣𝕧𝕖𝕟𝕠 𝕀 ™",
-    "grupa": "",
-    "uloga": "",
-    "text": "Činjenice su da ste vi, republičkosrpski zlikovci, izvršili genocid, palili žive ljude, imali koncentracione logore, držali zarobljenje Bošnjakinje kao seksualne robinje, ubijali djecu snajperima i granatama, fašisti koji ste stavljali ljudima trake na rukave, bacali ljude u https://t.co/OFVP02odTY",
-    "published": "2026-12-03T13:16:10.000+00:00",
-    "lajk": 3,
-    "prikazi": false,
-    "rubrika": "politika",
-    "tema": "Uvrede i optužbe upućene Srbima u Republici Srpskoj"
-   },
-   {
-    "id": "2128476573904801795",
-    "x": "izlaz_dot_com",
-    "ime": "IZLAZ.com",
-    "grupa": "",
-    "uloga": "",
-    "text": "Posebno odeljenje za suzbijanje korupcije Višeg javnog tužilaštva u Nišu zatražilo je jedinstvenu kaznu zatvora od 14 godina i obavezno oduzimanje imovinske koristi za bivšu gradonačelnicu Niša Draganu Sotirovski.\n\nTužiteljka Aleksandra Vujisić navela je da predložena kazna https://t.co/0cSt5JoHKe",
-    "published": "2026-12-03T13:08:55.000+00:00",
-    "lajk": 23,
-    "slike": [
-     "https://pbs.twimg.com/amplify_video_thumb/2128472002193182720/img/4JK-puqRHmlIstc6.jpg"
-    ],
-    "prikazi": true,
-    "rubrika": "hronika",
-    "tema": "Tužilaštvo traži 14 godina za Draganu Sotirovski"
-   },
-   {
-    "id": "2128475065562050736",
-    "x": "srbininfo",
-    "ime": "СРБИН инфо",
-    "grupa": "",
-    "uloga": "",
-    "text": "👇 Najbahatiji traže čak i hapšenje Oskara, Malog, Jorgovanke... \n\nMasa balkanskih robova 24/7 piše \"ćuti, sedi dole, ne diši, sagni glavu, ne mogu promene sada i bilo kada\". https://t.co/NI8QmNvFdF",
-    "published": "2026-12-03T13:02:55.000+00:00",
-    "lajk": 10,
-    "prikazi": false,
-    "rubrika": "politika",
-    "tema": "Uvredljiv komentar o građanima i opoziciji"
    }
   ],
   "pratim": [
@@ -23741,7 +23749,7 @@
     "uloga": ""
    }
   ],
-  "pratim_t": 1796515706.7913318,
+  "pratim_t": 1796602154.0118883,
   "profil": {
    "markodjuric": {
     "img": "https://pbs.twimg.com/profile_images/1707667706005106688/zQTpxjeE_200x200.jpg",
@@ -40451,7 +40459,7 @@
  },
  "x_objave": {
   "nalog": "Prestonicars",
-  "nalog_t": 1796515725.531204,
+  "nalog_t": 1796602173.334397,
   "objavljeno": [
    "202611121347-1c4e1c",
    "202611121900-700450",
@@ -50690,7 +50698,7 @@
   "yt": "RdPk6Vq7MJE",
   "live": "none",
   "naslov": "",
-  "provereno": "2026-12-06T23:54:58.033455+00:00",
+  "provereno": "2026-12-07T00:09:46.691925+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false
  },

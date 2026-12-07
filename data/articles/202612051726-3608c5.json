@@ -38,17 +38,24 @@
   "nigerija danas vesti"
  ],
  "published": "2026-12-05T16:26:22.774238+00:00",
- "updated": "2026-12-05T16:26:22.774238+00:00",
+ "updated": "2026-12-07T00:08:53.222141+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/svet/naoruzane-grupe-ubile-30-ljudi-i-zapalile-desetine-kuca-u-nigeriji/",
    "title": "Naoružane grupe ubile 30 ljudi i zapalile desetine kuća u Nigeriji",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4446481-talas-nasilja-u-nigeriji-najmanje-72-ljudi-ubijeno-u-napadima-na-civile-za-tri-dana",
+   "title": "Talas nasilja u Nigeriji: Najmanje 72 ljudi ubijeno u napadima na civile za tri dana",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Naoružane grupe ubile 30 ljudi i zapalile desetine kuća u Nigeriji"
+  "Naoružane grupe ubile 30 ljudi i zapalile desetine kuća u Nigeriji",
+  "Talas nasilja u Nigeriji: Najmanje 72 ljudi ubijeno u napadima na civile za tri dana"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Ibaas_cultural_dancers_of_Barkin_Ladi_LGA_Plateau_State_display_at_Afan_2026_02.jpg",
   "alt": "Nigerija: u napadima naoružanih grupa u državi Plato ubijeno najmanje 30 ljudi"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
