@@ -41,7 +41,7 @@
   "rem ispitni postupak beograd"
  ],
  "published": "2026-12-07T10:33:34.659212+00:00",
- "updated": "2026-12-07T10:33:34.659212+00:00",
+ "updated": "2026-12-07T11:03:15.189434+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,12 +60,33 @@
    "url": "https://www.b92.net/info/politika/291316/savet-rem-a-odlucuje-o-opostupcima-protiv-tv-pink-informer-k1-i-tanjug/vest",
    "title": "Savet REM-a se sastao ponovo; Čeka se odluka opostupcima protiv TV Pink, Informer, K1 i Tanjug",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4446890-rem-odlucuje-o-postupcima-protiv-televizija-pink-informer-k1-i-tanjug-na-sednici-i-predstavnici-eu-i-oebs-a",
+   "title": "REM odlučuje o postupcima protiv televizija Pink, Informer, K1 i Tanjug: Na sednici i predstavnici EU i OEBS-a",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1633714/rem-danas-odlucuje-o-postupcima-protiv-televizija-pink-informer-k1-i-tanjug",
+   "title": "REM danas odlučuje o postupcima protiv televizija Pink, Informer, K1 i Tanjug: Na sednici predstavnici EU i OEBS-a",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Srbin.info",
+   "url": "https://www.youtube.com/watch?v=Gfmg9W_qdgU",
+   "title": "Počela sednica REM-a: Tema su Informer, Pink, K1 i Tanjug, stigao i Željko Mitrović",
+   "spektar": "desnica"
   }
  ],
  "source_titles": [
   "Sednica Saveta REM-a, odluke o ispitnim postupcima protiv TV Pink, Informer, K1 i Tanjug",
   "Počela sednica REM-a: Tema su Informer, Pink, K1 i Tanjug, stigao i Željko Mitrović",
-  "Savet REM-a se sastao ponovo; Čeka se odluka opostupcima protiv TV Pink, Informer, K1 i Tanjug"
+  "Savet REM-a se sastao ponovo; Čeka se odluka opostupcima protiv TV Pink, Informer, K1 i Tanjug",
+  "REM odlučuje o postupcima protiv televizija Pink, Informer, K1 i Tanjug: Na sednici i predstavnici EU i OEBS-a",
+  "REM danas odlučuje o postupcima protiv televizija Pink, Informer, K1 i Tanjug: Na sednici predstavnici EU i OEBS-a",
+  "Počela sednica REM-a: Tema su Informer, Pink, K1 i Tanjug, stigao i Željko Mitrović"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,5 +106,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Željko Mitrović, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
