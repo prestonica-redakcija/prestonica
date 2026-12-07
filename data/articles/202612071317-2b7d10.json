@@ -39,17 +39,24 @@
   "produženje pritvora subotica"
  ],
  "published": "2026-12-07T12:17:27.016464+00:00",
- "updated": "2026-12-07T12:17:27.016464+00:00",
+ "updated": "2026-12-07T12:32:22.062242+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/podignuta-optuznica-protiv-ruskih-agenata-preko-srbije-transportovali-razorni-eksploziv-i-borbene-dronove-u-eu/",
    "title": "Podignuta optužnica protiv \"ruskih agenata\": Preko Srbije transportovali razorni eksploziv i borbene dronove u EU",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/304174/optuzena-grupa-za-transport-eksploziva-i-borbenih-dronova-iz-rusije-u-srbiju/vest",
+   "title": "Optužena grupa za transport eksploziva i borbenih dronova iz Rusije u Srbiju",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Podignuta optužnica protiv \"ruskih agenata\": Preko Srbije transportovali razorni eksploziv i borbene dronove u EU"
+  "Podignuta optužnica protiv \"ruskih agenata\": Preko Srbije transportovali razorni eksploziv i borbene dronove u EU",
+  "Optužena grupa za transport eksploziva i borbenih dronova iz Rusije u Srbiju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Subotica: optužnica zbog prevoza eksploziva i FPV dronova iz Rusije preko Srbije u EU"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
