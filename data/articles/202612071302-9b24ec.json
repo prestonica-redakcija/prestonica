@@ -37,7 +37,7 @@
   "tornik bob na šinama"
  ],
  "published": "2026-12-07T12:02:48.616603+00:00",
- "updated": "2026-12-07T23:49:41.317249+00:00",
+ "updated": "2026-12-08T08:39:29.872424+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,12 +56,26 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4446853-na-zlatiboru-u-petak-pocinje-skijaska-sezona-radno-vreme-od-9-do-16-casova",
    "title": "Na Zlatiboru u petak počinje skijaška sezona: Radno vreme od 9 do 16 časova",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/besplatno-skijanje-na-torniku-11-decembra/",
+   "title": "Besplatno skijanje na Torniku 11. decembra",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ski-centar-tornik-sezona-11-decembar-besplatno-skijanje/",
+   "title": "Ski-centar Tornik otvara sezonu: Besplatno skijanje, vožnja žičarom i bobom 11. decembra",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ski centar Tornik na Zlatiboru u petak otvara skijašku sezonu",
   "ZLATIBOR: Ski centar Tornik u petak otvara skijašku sezonu, vožnja žičarom i bobom besplatna za sve",
-  "Na Zlatiboru u petak počinje skijaška sezona: Radno vreme od 9 do 16 časova"
+  "Na Zlatiboru u petak počinje skijaška sezona: Radno vreme od 9 do 16 časova",
+  "Besplatno skijanje na Torniku 11. decembra",
+  "Ski-centar Tornik otvara sezonu: Besplatno skijanje, vožnja žičarom i bobom 11. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,6 +88,6 @@
   "alt": "cable train over snowy field",
   "link": "https://unsplash.com/@peter_mc_greats"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

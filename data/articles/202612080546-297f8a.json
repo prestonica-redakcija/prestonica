@@ -35,17 +35,31 @@
   "koliko vredi evro danas"
  ],
  "published": "2026-12-08T04:46:39.599943+00:00",
- "updated": "2026-12-08T04:46:39.599943+00:00",
+ "updated": "2026-12-08T08:39:29.872424+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/biznis/biznis-vesti/255495/kurs-dinara-prema-evru-danas-1176460-dinara/vest",
    "title": "Koliko danas vrede evro i dolar? Objavljeni zvanični kursevi Narodne banke Srbije",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/304410/srednji-kurs-dinara-za-evro-danas-1176460-dinara-za-dolar-1081902/vest",
+   "title": "Srednji kurs dinara za evro danas 117,6460 dinara, za dolar 108,1902",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1678635/kursna-lista-8-dcembar-narodna-banka-srbije-najnovije-vesti",
+   "title": "NBS SAOPŠTILA: Ovo su današnje vrednosti dinara prema evru i dolaru",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Koliko danas vrede evro i dolar? Objavljeni zvanični kursevi Narodne banke Srbije"
+  "Koliko danas vrede evro i dolar? Objavljeni zvanični kursevi Narodne banke Srbije",
+  "Srednji kurs dinara za evro danas 117,6460 dinara, za dolar 108,1902",
+  "NBS SAOPŠTILA: Ovo su današnje vrednosti dinara prema evru i dolaru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +71,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Beograd_Narodna_banka_Srbije_Kralja_Petra_12_04.jpg",
   "alt": "Kurs evra danas 117,6460 dinara, dolar 108,2798 dinara prema podacima NBS"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
