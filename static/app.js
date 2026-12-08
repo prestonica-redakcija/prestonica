@@ -461,12 +461,29 @@
         var w = web[+i]; if (!w) return "";
         return '<a class="pa-cite pa-wc" href="' + esc(w.u) + '" target="_blank" rel="noopener nofollow" title="' + esc(w.n) + '">' + esc(w.u.replace(/^https:\/\/(www\.)?/, "").split("/")[0].slice(0, 22)) + "</a>";
       });
-      return h.split(/\n{2,}/).map(function (p) {
-        p = p.trim(); if (!p) return "";
-        var lines = p.split("\n");
-        if (lines.every(function (l) { return /^\s*([-•]|\d+\.)\s+/.test(l); })) return "<ul>" + lines.map(function (l) { return "<li>" + l.replace(/^\s*([-•]|\d+\.)\s+/, "") + "</li>"; }).join("") + "</ul>";
-        return "<p>" + lines.join("<br>") + "</p>";
-      }).join("");
+      // struktura: vodeća rečenica, oznake blokova, tačke i numerisani koraci; mešani redovi se grupišu
+      var out = [], lista = null, prvi = true;
+      function zatvori() { if (lista) { out.push(lista.tag === "ol" ? '<ol class="pa-ol">' + lista.li.join("") + "</ol>" : '<ul class="pa-ul">' + lista.li.join("") + "</ul>"); lista = null; } }
+      h.split("\n").forEach(function (l) {
+        var r = l.trim();
+        if (!r) { zatvori(); return; }
+        var mb = r.match(/^([-•])\s+(.*)$/), mn = r.match(/^(\d+)[.)]\s+(.*)$/);
+        if (mb || mn) {
+          var tag = mn ? "ol" : "ul";
+          if (!lista || lista.tag !== tag) { zatvori(); lista = { tag: tag, li: [] }; }
+          lista.li.push("<li>" + (mn ? mn[2] : mb[2]) + "</li>"); prvi = false; return;
+        }
+        zatvori();
+        if (/^<b>[^<]{1,40}:<\/b>$/.test(r) || /^<b>[^<]{1,40}<\/b>:$/.test(r)) {
+          var nz = r.replace(/<\/?b>/g, "").replace(/:$/, "");
+          out.push('<p class="pa-sec' + (/^ukratko$/i.test(nz) ? " pa-sec-k" : "") + '">' + nz + "</p>"); prvi = false; return;
+        }
+        var mk = r.match(/^<b>(Ukratko):<\/b>\s*(.+)$/i);
+        if (mk) { out.push('<p class="pa-kraj"><span>' + mk[1] + "</span>" + mk[2] + "</p>"); prvi = false; return; }
+        out.push('<p' + (prvi ? ' class="pa-lead"' : "") + ">" + r + "</p>"); prvi = false;
+      });
+      zatvori();
+      return out.join("");
     }
     function kartice(src, samo) {
       var lista = samo && samo.length ? samo.map(function (n) { return { n: n, x: src[n - 1] }; }) : src.map(function (x, i) { return { n: i + 1, x: x }; });
