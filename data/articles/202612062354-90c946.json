@@ -39,7 +39,7 @@
   "kurs evra danas"
  ],
  "published": "2026-12-06T22:54:42.460701+00:00",
- "updated": "2026-12-07T16:30:23.689792+00:00",
+ "updated": "2026-12-08T02:05:57.079779+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -52,11 +52,18 @@
    "url": "https://beta.rs/content/257269-devizni-kurs-evro-sutra-117-64-dinara",
    "title": "Devizni kurs: Evro sutra 117,64 dinara",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4447265-srednji-kurs-dinara-za-evro-u-utorak-1176460-dinara",
+   "title": "Srednji kurs dinara za evro u utorak 117,6460 dinara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Narod u panici nakon pobede Studentske liste: Država izgubila dve milijarde evra da bi održala kurs! (VIDEO)",
-  "Devizni kurs: Evro sutra 117,64 dinara"
+  "Devizni kurs: Evro sutra 117,64 dinara",
+  "Srednji kurs dinara za evro u utorak 117,6460 dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,6 +76,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Beograd_-_Narodna_banka_Srbije_(44377815534).jpg",
   "alt": "Petrović: devizne rezerve manje za preko dve milijarde evra posle izbora"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
