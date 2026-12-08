@@ -40,7 +40,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-08T20:54:10.726973+00:00",
+ "updated": "2026-12-08T23:08:01.165183+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -95,6 +95,12 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1633963/putevi-srbije-o-opasnosti-od-snega-i-poledice",
    "title": "Hitno upozorenje za vozače! Na ovim deonicama ima snega i odrona, a tu je i jedna opasna pojava",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/291847/vremenska-prognoza-za-srbiju-stizu-sneg-i-zahladjenje-temperature-padaju-ispod-nule/vest",
+   "title": "RHMZ se hitno oglasio: \"Upozorenje!\"; Srbija pred novim zahlađenjem",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -106,7 +112,8 @@
   "Putevi Srbije upozorili na opasnu pojavu, očekuje se večeras: Ekipe će biti u pripravnosti 24 sata",
   "Kreće još jedan ledeni talas! Oglasio se RHMZ: Večeras kiša koja se ledi na tlu, a ujutru kolaps zbog poledice i magle",
   "Putevi Srbije upozoravaju vozače na oprez zbog snega i ledene kiše tokom večeri i noći",
-  "Hitno upozorenje za vozače! Na ovim deonicama ima snega i odrona, a tu je i jedna opasna pojava"
+  "Hitno upozorenje za vozače! Na ovim deonicama ima snega i odrona, a tu je i jedna opasna pojava",
+  "RHMZ se hitno oglasio: \"Upozorenje!\"; Srbija pred novim zahlađenjem"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -118,8 +125,8 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 2,
- "boost": 1.56,
+ "novo_od_pisanja": 3,
+ "boost": 1.6,
  "prepisano": "2026-12-08T14:53:13.642335+00:00",
  "verzija": 2
 }
