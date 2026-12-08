@@ -50,7 +50,7 @@
   "tramp povlačenje trupa pomoć ukrajini"
  ],
  "published": "2026-12-08T10:55:13.130650+00:00",
- "updated": "2026-12-08T23:22:51.050090+00:00",
+ "updated": "2026-12-08T23:52:30.110060+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -81,6 +81,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4447444-tramp-nisam-ni-razmisljao-da-pozovem-zelenskog-na-samit-g20",
    "title": "Tramp: \"Nisam ni razmišljao da pozovem Zelenskog na samit G20\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/tramp-zelenski-ce-dobiti-poziv-za-samit-g20-sledece-nedelje-na-floridi-ukoliko-okonca-rat-u-ukrajini/",
+   "title": "Tramp: Zelenski će dobiti poziv za samit G20 sledeće nedelje na Floridi, ukoliko okonča rat u Ukrajini",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -88,7 +94,8 @@
   "Tramp o samitu G20 na Floridi: Zelenski bi mogao da bude pozvan ako okonča rat",
   "Tramp: Nisam ni razmišljao o tome da Zelenskog zovem na G20, ako okonča rat - može da dođe",
   "Tramp: Zelenski će dobiti poziv za samit G20 sledeće nedelje na Floridi, ukoliko okonča rat u Ukrajini",
-  "Tramp: \"Nisam ni razmišljao da pozovem Zelenskog na samit G20\""
+  "Tramp: \"Nisam ni razmišljao da pozovem Zelenskog na samit G20\"",
+  "Tramp: Zelenski će dobiti poziv za samit G20 sledeće nedelje na Floridi, ukoliko okonča rat u Ukrajini"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,6 +107,6 @@
   "local": true,
   "alt": "Tramp: Zelenski može na samit G20 na Floridi tek ako okonča rat"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
