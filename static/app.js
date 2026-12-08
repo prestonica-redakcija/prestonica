@@ -1526,3 +1526,10 @@ document.addEventListener("error", function (e) {
   i.dataset.pal = "2"; i.removeAttribute("srcset"); i.style.visibility = "hidden";
   var p = i.parentElement; if (p) p.classList.add("bez-slike");
 }, true);
+
+/* 8.12.2026: komentari (Hyvor). Ako servis ne radi (npr. istekla licenca), sekcija se tiho sklanja, bez kruga koji se večno vrti. */
+(function () { var h = document.querySelector("hyvor-talk-comments"); if (!h) return; var sek = h.closest("section") || h, k = 0;
+  var t = setInterval(function () { k++; var s = h.shadowRoot ? h.shadowRoot.textContent : "";
+    if (/disabled|expired|license/i.test(s)) { sek.hidden = true; clearInterval(t); }
+    else if (h.shadowRoot && h.shadowRoot.querySelector("iframe, .comments, [class*=comment]")) clearInterval(t);
+    else if (k > 40) clearInterval(t); }, 500); })();

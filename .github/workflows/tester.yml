@@ -1,0 +1,57 @@
+name: Tester (automatska provera portala)
+# Na svaka 3 sata otvara portal na telefonu, tabletu i računaru (svetlo i tamno) i upisuje nalaze u data/qa/izvestaj.json.
+# Bez AI-ja i bez tokena. AI agent "Tester" (zakazani zadatak u Claudeu) jednom dnevno čita samo NOVE nalaze i ispravlja ih.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: tester
+  cancel-in-progress: true
+jobs:
+  proveri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pregledač
+        run: |
+          pip install -q playwright==1.49.1
+          python -m playwright install --with-deps chromium
+      - name: Provera
+        run: python tools/qa/proveri.py
+      - name: Komanda (ako je podešen ključ KOMANDA_INGEST_KEY)
+        env:
+          KLJUC: ${{ secrets.KOMANDA_INGEST_KEY }}
+        run: |
+          test -n "$KLJUC" || { echo "Nema ključa za Komandu, preskačem"; exit 0; }
+          python - <<'EOF'
+          import json, os, urllib.request
+          d = json.load(open("data/qa/izvestaj.json", encoding="utf-8"))
+          kratko = {k: d[k] for k in ("vreme", "stranica", "kvar", "upozorenje", "novih")}
+          kratko["nalazi"] = [{k: x[k] for k in ("tezina", "vrsta", "stranica", "uredjaj", "opis", "novo")} for x in d["nalazi"][:60]]
+          kratko["istorija"] = d["istorija"][:20]
+          body = json.dumps({"docs": [{"col": "agenti", "id": "tester-provera", "data": kratko}]}).encode()
+          r = urllib.request.Request("https://komanda.daniel-a2f.workers.dev/api/ingest", data=body, method="POST",
+                                     headers={"content-type": "application/json", "x-ingest-key": os.environ["KLJUC"]})
+          print(urllib.request.urlopen(r, timeout=20).read()[:200])
+          EOF
+      - name: Upis izveštaja
+        run: |
+          git config user.name "Redakcija"
+          git config user.email "redakcija@users.noreply.github.com"
+          git add data/qa/izvestaj.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Tester: provera $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 7))
+          done
+          exit 1
