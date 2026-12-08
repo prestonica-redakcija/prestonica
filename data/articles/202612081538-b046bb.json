@@ -42,7 +42,7 @@
   "koliko škola radi redovno danas"
  ],
  "published": "2026-12-08T14:38:24.678416+00:00",
- "updated": "2026-12-08T14:53:13.642335+00:00",
+ "updated": "2026-12-08T15:08:13.846626+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -67,13 +67,27 @@
    "url": "https://www.b92.net/info/drustvo/291744/ministarstvo-prosvete-o-tome-kako-su-danas-radile-skole/vest",
    "title": "Oglasilo se Ministarstvo prosvete; Evo kako su danas radile škole",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304572/ministarstvo-u-najvecem-broju-skola-nastava-danas-u-redovnom-rezimu/vest",
+   "title": "Ministarstvo: U najvećem broju škola nastava danas u redovnom režimu",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ministarstvo-prosvete-u-najvecem-broju-skola-u-srbiji-nastava-se-danas-odvijala-u-redovnom-rezimu/",
+   "title": "Ministarstvo prosvete: U najvećem broju škola u Srbiji nastava se danas odvijala u redovnom režimu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ministarstvo prosvete objavilo koliko škola je danas radilo normalno, a gde se izvodi nastava na daljinu",
   "Ministarstvo prosvete objavilo koliko je škola radilo normalno danas, a gde se izvodi nastava na daljinu",
   "Oglasilo se Ministarstvo prosvete: Evo koliko škola danas radi redovno, a gde još nema nastave zbog poledice",
-  "Oglasilo se Ministarstvo prosvete; Evo kako su danas radile škole"
+  "Oglasilo se Ministarstvo prosvete; Evo kako su danas radile škole",
+  "Ministarstvo: U najvećem broju škola nastava danas u redovnom režimu",
+  "Ministarstvo prosvete: U najvećem broju škola u Srbiji nastava se danas odvijala u redovnom režimu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -86,6 +100,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:%C5%BDivorad_Nastasijevi%C4%87_kao_%C4%91ak_Umetni%C4%8Dko-zanatske_%C5%A1kole_u_Beogradu,_1908.jpg",
   "alt": "Beograd: 166 škola radi redovno, nastava na daljinu u 109 škola nakon poledice"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
