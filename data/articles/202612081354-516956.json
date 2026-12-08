@@ -42,7 +42,7 @@
   "svetski dug 2026"
  ],
  "published": "2026-12-08T12:54:20.979410+00:00",
- "updated": "2026-12-08T13:09:10.106530+00:00",
+ "updated": "2026-12-08T13:39:00.389668+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4447684-globalni-dug-dostigao-rekordnih-372-biliona-dolara",
    "title": "Globalni dug dostigao rekordnih 372 biliona dolara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/255590/globalni-dug-dostigao-rekordnih-372-biliona-dolara/vest",
+   "title": "Globalni dug oborio rekord: dostigao 372 biliona dolara, kamate sve veći teret",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "IIF: Globalni dug dostigao rekordnih 372 biliona dolara, rastu troškovi kamata",
   "IIF: Globalni dug dostigao rekordnih 372 biliona dolara, rastu troškovi kamata",
-  "Globalni dug dostigao rekordnih 372 biliona dolara"
+  "Globalni dug dostigao rekordnih 372 biliona dolara",
+  "Globalni dug oborio rekord: dostigao 372 biliona dolara, kamate sve veći teret"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "local": true,
   "alt": "IIF: Globalni dug dostigao rekordnih 372 biliona dolara, rastu troškovi kamata"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

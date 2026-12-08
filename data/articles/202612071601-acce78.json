@@ -35,7 +35,7 @@
   "marihuana i kokain zaplenjeni beograd"
  ],
  "published": "2026-12-07T15:01:07.069075+00:00",
- "updated": "2026-12-07T16:00:37.386968+00:00",
+ "updated": "2026-12-08T13:39:00.389668+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -54,12 +54,33 @@
    "url": "https://www.tanjug.rs/srbija/hronika/304235/uhapsene-tri-osobe-zbog-21-kilograma-marihuane-i-pola-kilograma-kokaina/vest",
    "title": "Uhapšene tri osobe zbog 21 kilograma marihuane i pola kilograma kokaina",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/304529/policija-u-kraljevu-zaplenila-vise-od-dva-kilograma-kokaina-uhapsen-muskarac/vest",
+   "title": "Policija u Kraljevu zaplenila više od dva kilograma kokaina, uhapšen muškarac",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/304533/pancevacka-policija-zaplenila-skoro-dva-kilograma-marihune-uhapsen-muskarac/vest",
+   "title": "Pančevačka policija zaplenila skoro dva kilograma marihune, uhapšen muškarac",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4447688-u-stanu-u-pancevu-pronadjena-marihuana-i-kokain-uhapsen-mladic",
+   "title": "U stanu u Pančevu pronađena marihuana i kokain: Uhapšen mladić",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "MUP: U Beogradu uhapšene tri osobe, zaplenjeno 21 kilogram marihuane i 500 grama kokaina",
   "Policija u Beogradu zaplenila 21 kilogram marihuane i oko 500 grama kokaina, uhapšene tri osobe FOTO",
-  "Uhapšene tri osobe zbog 21 kilograma marihuane i pola kilograma kokaina"
+  "Uhapšene tri osobe zbog 21 kilograma marihuane i pola kilograma kokaina",
+  "Policija u Kraljevu zaplenila više od dva kilograma kokaina, uhapšen muškarac",
+  "Pančevačka policija zaplenila skoro dva kilograma marihune, uhapšen muškarac",
+  "U stanu u Pančevu pronađena marihuana i kokain: Uhapšen mladić"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +92,6 @@
   "local": true,
   "alt": "Policija u Beogradu zaplenila 21 kilogram marihuane i 500 grama kokaina"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

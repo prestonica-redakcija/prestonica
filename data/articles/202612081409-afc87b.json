@@ -37,7 +37,7 @@
   "požar dom za stare 11 poginulih suđenje"
  ],
  "published": "2026-12-08T13:09:10.106530+00:00",
- "updated": "2026-12-08T13:09:10.106530+00:00",
+ "updated": "2026-12-08T13:39:00.389668+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -50,11 +50,32 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4447689-optuznica-protiv-inspektora-u-slucaju-doma-u-barajevu-licenca-nije-oduzeta-pa-u-pozaru-poginulo-8-ljudi",
    "title": "Optužnica protiv inspektora u slučaju doma u Barajevu: Licenca nije oduzeta, pa u požaru poginulo 8 ljudi",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/304532/petoro-iz-ministarstva-optuzeno-zbog-doma-ivanovic-u-kom-je-nastradalo-11-osoba/vest",
+   "title": "Petoro iz Ministarstva optuženo zbog doma \"Ivanović\" u kom je nastradalo 11 osoba",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10185492/optuzeni-zaposleni-u-ministarstvu-za-rad-zbog-zloupotreba-oko-doma-ivanovic",
+   "title": "OPTUŽENI SLUŽBENICI MINISTARSTVA ZA RAD: Omogućili vlasnicima staračkog doma u kom je stradalo 11 ljudi da produže licencu i zarade 3,9 miliona dinara!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/291712/podignute-optuznice-protiv-troje-inspektora-socijalne-zastite-zbog-slucaja-doma-za-stare-ivanovic/vest",
+   "title": "Podignute optužnice protiv troje inspektora socijalne zaštite zbog slučaja Doma za stare \"Ivanović\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Podignuta optužnica protiv petoro inspektora u Ministarstvu rada: Domu \"Ivanović\", u kojem je izbio požar, nezakonito produžavali licence",
-  "Optužnica protiv inspektora u slučaju doma u Barajevu: Licenca nije oduzeta, pa u požaru poginulo 8 ljudi"
+  "Optužnica protiv inspektora u slučaju doma u Barajevu: Licenca nije oduzeta, pa u požaru poginulo 8 ljudi",
+  "Petoro iz Ministarstva optuženo zbog doma \"Ivanović\" u kom je nastradalo 11 osoba",
+  "OPTUŽENI SLUŽBENICI MINISTARSTVA ZA RAD: Omogućili vlasnicima staračkog doma u kom je stradalo 11 ljudi da produže licencu i zarade 3,9 miliona dinara!",
+  "Podignute optužnice protiv troje inspektora socijalne zaštite zbog slučaja Doma za stare \"Ivanović\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +87,7 @@
   "local": false,
   "alt": "low angle photography of beige building",
   "link": "https://unsplash.com/@pichler_sebastian"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

@@ -40,7 +40,7 @@
   "jagodina opšta bolnica devojčica"
  ],
  "published": "2026-12-08T12:54:20.979410+00:00",
- "updated": "2026-12-08T13:09:10.106530+00:00",
+ "updated": "2026-12-08T13:39:00.389668+00:00",
  "sources": [
   {
    "name": "N1",
@@ -53,11 +53,25 @@
    "url": "https://www.danas.rs/vesti/drustvo/smrt-devojcice-u-jagodini-dom-zdravlja/",
    "title": "Slučaj smrti devojčice u Jagodini: Formirana komisija za unutrašnji stručni nadzor u Domu zdravlja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/ministarstvo-zdravlja-proverava-uzrok-smrti-devojcice-u-jagodini-zdravstvena-inspekcija-odmah-otisla-u-dom-zdravlja/",
+   "title": "Ministarstvo zdravlja proverava uzrok smrti devojčice u Jagodini: Zdravstvena inspekcija odmah otišla u Dom zdravlja",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/ministarstvo-zdravlja-proverava-uzrok-smrti-devojcice-u-jagodini/",
+   "title": "Ministarstvo zdravlja proverava uzrok smrti devojčice u Jagodini",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Smrt dvoipogodišnje devojčice u Jagodini: Ispituju se eventualni propusti, direktor tvrdi da vozila Hitne pomoći nije nedostajalo",
-  "Slučaj smrti devojčice u Jagodini: Formirana komisija za unutrašnji stručni nadzor u Domu zdravlja"
+  "Slučaj smrti devojčice u Jagodini: Formirana komisija za unutrašnji stručni nadzor u Domu zdravlja",
+  "Ministarstvo zdravlja proverava uzrok smrti devojčice u Jagodini: Zdravstvena inspekcija odmah otišla u Dom zdravlja",
+  "Ministarstvo zdravlja proverava uzrok smrti devojčice u Jagodini"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +84,6 @@
   "alt": "an ambulance is driving down a busy city street",
   "link": "https://unsplash.com/@albertstoynov"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
