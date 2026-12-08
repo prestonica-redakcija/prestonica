@@ -1,0 +1,109 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@500;600;700;800;900&display=swap');
+*{margin:0;box-sizing:border-box}html,body{width:540px;height:960px;overflow:hidden;background:#0b1428}
+#s{position:relative;width:540px;height:960px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#fff}
+.bg{position:absolute;inset:-60px;filter:blur(14px) brightness(.55);background-size:cover;background-position:center;opacity:0;will-change:transform}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,13,30,.85) 0,rgba(8,13,30,.1) 20%,rgba(8,13,30,.2) 40%,rgba(8,13,30,.93) 70%,#080d1e 100%)}
+.sweep{position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.10) 48%,transparent 62%);mix-blend-mode:screen}
+.grain{position:absolute;inset:0;opacity:.07;background-image:radial-gradient(rgba(255,255,255,.8) .6px,transparent .7px);background-size:3px 3px}
+.top{position:absolute;left:24px;right:24px;top:30px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.live{display:flex;align-items:center;gap:10px;font-weight:800;font-size:14px;letter-spacing:.22em}
+.live i{width:11px;height:11px;border-radius:50%;background:#ff3b4e}
+.clk{font:800 21px/1 Inter;font-variant-numeric:tabular-nums;background:rgba(8,13,30,.55);padding:8px 12px;border-radius:9px;border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px)}
+.bars{position:absolute;left:24px;right:24px;top:80px;display:flex;gap:6px;z-index:6}
+.bars b{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}.bars b i{display:block;height:100%;width:0;background:#fff}
+.card{position:absolute;left:28px;right:28px;bottom:206px;z-index:5;opacity:0}
+.cat{display:flex;align-items:center;gap:10px}
+.pill{background:#d6263a;font-weight:900;font-size:14px;letter-spacing:.18em;text-transform:uppercase;padding:8px 13px;border-radius:5px}
+.cnt{font-weight:700;font-size:13px;color:rgba(255,255,255,.6);letter-spacing:.1em}
+.h{font:900 41px/1.1 'Playfair Display',Georgia,serif;margin-top:16px;text-shadow:0 2px 20px rgba(0,0,0,.55)}
+.w{display:inline-block;opacity:0;transform:translateY(22px)}
+.fact{display:inline-flex;align-items:baseline;gap:10px;margin-top:16px;padding:10px 16px 10px 14px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);opacity:0;transform:scale(.8);transform-origin:left center}
+.fv{font:900 30px/1 Inter;color:#fff;display:inline-flex;align-items:center;gap:6px}.fv.sc{letter-spacing:.06em;color:#ffd166}
+.fact small{font-weight:600;font-size:14px;color:rgba(255,255,255,.7)}
+.src{margin-top:14px;font-weight:600;font-size:14px;color:rgba(255,255,255,.62)}
+.wipe{position:absolute;top:-20%;bottom:-20%;width:160%;left:-180%;z-index:7;background:linear-gradient(90deg,#d6263a 0 30%,#0d1730 30% 100%);transform:skewX(-14deg)}
+.sub{position:absolute;left:28px;right:28px;bottom:128px;z-index:6;text-align:center;font:800 23px/1.3 Inter;min-height:30px}
+.sub span{padding:2px 4px;border-radius:5px}.sub span.on{background:#ffd166;color:#0b1428}
+.tick{position:absolute;left:0;right:0;bottom:84px;height:32px;z-index:6;background:rgba(214,38,58,.92);overflow:hidden;display:flex;align-items:center}
+.tick b{position:relative;z-index:2;background:#0b1428;height:100%;display:flex;align-items:center;padding:0 12px;font-size:12px;letter-spacing:.18em}
+.tick div{white-space:nowrap;font-weight:700;font-size:14px;padding-left:14px}
+.foot{position:absolute;left:24px;right:24px;bottom:22px;z-index:6;display:flex;align-items:center;gap:12px;font-weight:800;font-size:17px}
+.foot img{width:42px;height:42px;border-radius:50%}.foot small{display:block;font-weight:500;font-size:12.5px;color:rgba(255,255,255,.6)}
+.intro,.outro{position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 42%,#1d2f66,#0b1428 72%);opacity:0;overflow:hidden}
+.ring{position:absolute;width:300px;height:300px;border-radius:50%;border:2px solid rgba(255,255,255,.18);top:calc(42% - 150px)}
+.intro img,.outro img{width:180px;height:180px;border-radius:50%;position:relative}
+.wm{font:900 52px/1 'Playfair Display',Georgia,serif;margin-top:30px;display:flex}.wm span{display:inline-block;opacity:0;transform:translateY(30px)}.wm em{color:#e0485f;font-style:normal}
+.line{height:3px;width:0;background:linear-gradient(90deg,#fff 70%,#d6263a 70%);margin-top:14px}
+.sb{margin-top:18px;display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.26em;font-size:15px;opacity:0}.sb i{width:10px;height:10px;border-radius:50%;background:#ff3b4e}
+.cta{margin-top:28px;font-weight:800;font-size:21px;padding:15px 24px;border-radius:999px;background:#d6263a;box-shadow:0 10px 30px -8px rgba(214,38,58,.8)}
+.url{margin-top:16px;font-weight:700;font-size:17px;color:rgba(255,255,255,.8);letter-spacing:.04em}
+.scene{position:absolute;left:0;top:108px;width:540px;height:430px;z-index:4;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+.card{bottom:172px}.h{font-size:31px}.fact{margin-top:12px}.fact .fv{font-size:24px}.sub{bottom:118px;font-size:21px}
+</style></head><body><div id="s">
+%BGS%<div class="sweep" id="sweep"></div><div class="sh"></div><div class="grain"></div>
+<div class="top"><span class="live"><i id="dot"></i>PRESTONICA UŽIVO</span><span class="clk" id="clk">01:05</span></div>
+<div class="bars">%BARS%</div>
+%CARDS%
+<canvas class="scene" id="sc" width="1080" height="860"></canvas><div class="sub" id="sub"></div>
+<div class="tick"><b>NAJNOVIJE</b><div id="tk">%TICK%</div></div>
+<div class="foot"><img src="%LOGO%"><span>prestonica.rs<small>Vesti iz Srbije, bez buke.</small></span></div>
+<div class="wipe" id="wipe"></div>
+<div class="intro" id="intro"><div class="ring" id="ring1"></div><div class="ring" id="ring2"></div><img id="ilogo" src="%LOGO%"><div class="wm" id="iwm"></div><div class="line" id="iline"></div><div class="sb" id="isb"><i></i>UŽIVO · %DATUM%</div></div>
+<div class="outro" id="outro"><img id="ologo" src="%LOGO%"><div class="wm" style="margin-top:24px"><span style="opacity:1;transform:none">PRESTONICA<em>.</em></span></div><div class="cta" id="cta">Sve vesti uživo</div><div class="url" id="url"></div></div>
+</div><script>window.SRB_PATH=%SRB%;</script><script>%SCENEJS%</script><script>window.SPEC=%SPEC%;</script><script>
+const C=%CFG%, WORDS=%WORDS%, SUBS=window.SUBS!==false;
+const $=id=>document.getElementById(id), cl=x=>x<0?0:x>1?1:x, eo=x=>1-Math.pow(1-cl(x),3), eb=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+$('iwm').innerHTML='PRESTONICA'.split('').map(c=>'<span>'+c+'</span>').join('')+'<span><em>.</em></span>';
+const S=C.SEG, N=C.SEG.length, END_AT=i=>i<N-1?S[i+1]:C.OUT;
+function render(t){
+ // intro
+ const io=t<S[0]-0.35?1:1-cl((t-(S[0]-0.35))/0.35); $('intro').style.opacity=io;
+ $('ilogo').style.transform='scale('+(0.6+0.4*eb(t/0.7))+') rotate('+(-20*(1-eo(t/0.7)))+'deg)';
+ $('ring1').style.transform='scale('+(0.6+1.2*eo(t/1.6))+')';$('ring1').style.opacity=1-cl(t/1.6);
+ $('ring2').style.transform='scale('+(0.6+1.2*eo((t-0.6)/1.6))+')';$('ring2').style.opacity=t<0.6?0:1-cl((t-0.6)/1.6);
+ [...$('iwm').children].forEach((s,k)=>{const a=eo((t-0.5-k*0.05)/0.45);s.style.opacity=a;s.style.transform='translateY('+(30*(1-a))+'px)'});
+ $('iline').style.width=(320*eo((t-1.1)/0.8))+'px'; $('isb').style.opacity=eo((t-1.5)/0.5);
+ // outro
+ const ot=t-C.OUT; $('outro').style.opacity=cl(ot/0.4);
+ $('ologo').style.transform='scale('+(0.7+0.3*eb(ot/0.6))+')';
+ $('cta').style.transform='scale('+(ot<0.5?eb(ot/0.5):1+0.04*Math.sin((ot-0.5)*6))+')';
+ const u='prestonica.rs/uzivo'; $('url').textContent=u.slice(0,Math.floor(cl((ot-0.7)/1.2)*u.length));
+ // clock / dot / ticker / sweep
+ const sec=Math.floor(C.T0+t); $('clk').textContent=String(sec/3600|0).padStart(2,'0')+':'+String((sec/60|0)%60).padStart(2,'0')+':'+String(sec%60).padStart(2,'0');
+ $('dot').style.transform='scale('+(1+0.35*Math.max(0,Math.sin(t*Math.PI*2)))+')';
+ $('tk').style.transform='translateX('+(-((t*70)%($('tk').scrollWidth/2)))+'px)';
+ $('sweep').style.transform='translateX('+(((t*0.35)%1.6)*900-700)+'px)';
+ // wipe na prelazima
+ let wp=-1; for(let i=1;i<N;i++){const a=(t-(S[i]-0.32))/0.64; if(a>=0&&a<=1) wp=a;}
+ $('wipe').style.left = wp<0?'-200%':(-180+340*eo(wp))+'%';
+ // kartice
+ for(let i=0;i<N;i++){
+  const st=S[i]-0.2, en=END_AT(i), a=t-st, len=en-st;
+  const op = a<0? 0 : (t<en? 1 : 0);
+  const bg=$('bg'+i); bg.style.opacity= (t>S[i]-0.05 && t<en+0.05)?1:0;
+  const dir=i%2?-1:1, p=cl(a/len);
+  bg.style.transform='scale('+(1.06+0.12*p)+') translate('+(dir*28*p)+'px,'+(-18*p)+'px)';
+  const c=$('c'+i); c.style.opacity=op*(t>en-0.25?cl((en-t)/0.25):1);
+  [...c.querySelectorAll('.w')].forEach((w,k)=>{const b=eo((a-0.25-k*0.06)/0.45);w.style.opacity=b;w.style.transform='translateY('+(22*(1-b))+'px)'});
+  const f=$('f'+i), fb=eb((a-1.0)/0.5); f.style.opacity=cl((a-1.0)/0.3); f.style.transform='scale('+(0.8+0.2*fb)+')';
+  const n=f.querySelector('[data-n]'); if(n){n.textContent=Math.round(+n.dataset.n*eo((a-1.0)/0.9))+n.dataset.suf}
+  $('bar'+i).style.width=(100*cl(a/len))+'%';
+ }
+ // titl reč po reč
+ if(SUBS){ const cur=WORDS.findIndex(w=>t>=w.s-0.05&&t<w.e+0.25);
+  if(t>S[0]-0.2&&t<C.OUT&&cur>=0){ const g=Math.floor(cur/4)*4; $('sub').innerHTML=WORDS.slice(g,g+4).map((w,k)=>'<span class="'+(g+k===cur?'on':'')+'">'+w.w+'</span>').join(' ');}
+  else $('sub').innerHTML=''; }
+}
+
+const SC=document.getElementById('sc'),X=SC.getContext('2d');
+const _r=render; render=function(t){_r(t);
+ X.setTransform(2,0,0,2,0,0);X.clearRect(0,0,540,430);
+ let shown=false;
+ for(let i=0;i<N;i++){const st=S[i]-0.2,en=END_AT(i);if(t>=st&&t<en){
+   const a=t-st, al=Math.min(1,a/0.35, (en-t)/0.3); X.globalAlpha=1; const sp=SPEC.stories[i].scene||{type:'quote',params:{}}; (window.SCENE_TYPES[sp.type]||window.SCENE_TYPES.quote)(X,a,en-st,sp.params||{});
+   SC.style.opacity=Math.max(0,al); shown=true}}
+ if(!shown) SC.style.opacity=0;
+};
+render(0);
+</script></body></html>
