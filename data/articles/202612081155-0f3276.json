@@ -37,7 +37,7 @@
   "služba za borbu protiv korupcije kragujevac"
  ],
  "published": "2026-12-08T10:55:13.130650+00:00",
- "updated": "2026-12-08T10:55:13.130650+00:00",
+ "updated": "2026-12-08T11:10:07.648510+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -56,12 +56,47 @@
    "url": "https://www.danas.rs/vesti/drustvo/zloupotreba-sluzbenog-polozaja-komunalna-milicija/",
    "title": "Uhapšeni osumnjičeni za zloupotrebu službenog položaja u Komunalnoj miliciji Kragujevca",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1633854/uhapseni-sefovi-komunalne-milicije-u-kragujevcu",
+   "title": "Uhapšeni šefovi Komunalne milicije u Kragujevcu: Izdavali pisane naloge da se ne pišu kazne",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/novo-hapsenje-u-kragujevcu-zbog-zloupotrebe-polozaja-uhapseni-bivsi-nacelnici-komunalne-milicije/",
+   "title": "Novo hapšenje u Kragujevcu zbog zloupotrebe položaja: Uhapšeni bivši načelnici komunalne milicije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/304459/mup-dvojica-funkcionera-komunalne-milicije-u-kragujevcu-uhapseni-zbog-zloupotrebe-polozaja/vest",
+   "title": "MUP: Dvojica funkcionera komunalne milicije u Kragujevcu uhapšeni zbog zloupotrebe položaja",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10185153/hapsenje-nacelnice-komunalne-milicije-u-kragujevcu",
+   "title": "OVO JE UHAPŠENA NAČELNICA KOMUNALNE MILICIJE: Osumnjičena da je opraštala kazne za parkiranje (foto)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1633870/ovo-je-nacelnica-komunalne-milicije-uhapsena-u-kragujevcu-foto",
+   "title": "Ovo je načelnica Komunalne milicije uhapšena u Kragujevcu: Osumnjičena da je opraštala kazne sa kolegom (FOTO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Hapšenje u Kragujevcu: Načelnik komunalne milicije osumnjičen za zloupotrebu službenog položaja",
   "Hapšenja u Kragujevcu zbog zloupotrebe službenog položaja u Komunalnoj miliciji - omogućavali pojedincima da izbegnu plaćanje kazni",
-  "Uhapšeni osumnjičeni za zloupotrebu službenog položaja u Komunalnoj miliciji Kragujevca"
+  "Uhapšeni osumnjičeni za zloupotrebu službenog položaja u Komunalnoj miliciji Kragujevca",
+  "Uhapšeni šefovi Komunalne milicije u Kragujevcu: Izdavali pisane naloge da se ne pišu kazne",
+  "Novo hapšenje u Kragujevcu zbog zloupotrebe položaja: Uhapšeni bivši načelnici komunalne milicije",
+  "MUP: Dvojica funkcionera komunalne milicije u Kragujevcu uhapšeni zbog zloupotrebe položaja",
+  "OVO JE UHAPŠENA NAČELNICA KOMUNALNE MILICIJE: Osumnjičena da je opraštala kazne za parkiranje (foto)",
+  "Ovo je načelnica Komunalne milicije uhapšena u Kragujevcu: Osumnjičena da je opraštala kazne sa kolegom (FOTO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +107,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Kragujevac: uhapšena dva službenika komunalne milicije zbog zloupotrebe položaja"
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
