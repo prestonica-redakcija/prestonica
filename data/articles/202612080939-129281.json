@@ -39,7 +39,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-08T08:39:29.872424+00:00",
+ "updated": "2026-12-08T14:23:33.185946+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -52,11 +52,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1633733/vremenska-prognoza-za-utorak-8-decembar-2026",
    "title": "Poledica, mraz, magla i ledara od ranog jutra: Padaće kiša i sneg - RHMZ objavio kolika će biti najviša temperatura",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304565/rhmz-upozorenje-za-beograd-i-srbiju-na-kisu-koja-ce-se-veceras-i-tokom-noci-lediti-na-tlu/vest",
+   "title": "RHMZ: Upozorenje za Beograd i Srbiju na kišu koja će se večeras i tokom noći lediti na tlu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Mraz i poledica ujutru, uveče sneg i kiša koja se može lediti na tlu",
-  "Poledica, mraz, magla i ledara od ranog jutra: Padaće kiša i sneg - RHMZ objavio kolika će biti najviša temperatura"
+  "Poledica, mraz, magla i ledara od ranog jutra: Padaće kiša i sneg - RHMZ objavio kolika će biti najviša temperatura",
+  "RHMZ: Upozorenje za Beograd i Srbiju na kišu koja će se večeras i tokom noći lediti na tlu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
