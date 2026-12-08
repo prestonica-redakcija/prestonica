@@ -2881,3 +2881,195 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
   .f5-nl-field input,#ms-q{min-height:40px}
   a.more,.vc-a{padding-inline:4px;margin-inline:-4px}
 }
+
+/* =====================================================================
+   v10 (8.12.2026): SRBIJA SADA, novi izgled. Bez mreže kockica: tamna scena,
+   živa svetlost koja polako diše, staklo, filmski prelazi, sat sa sekundama.
+   Crvena samo kao akcenat.
+   ===================================================================== */
+.sada{--s-ink:#05070e;--s-glass:rgba(255,255,255,.055);--s-hair:rgba(255,255,255,.09);--s-ez:cubic-bezier(.22,1,.36,1);
+  background:var(--s-ink);isolation:isolate;padding:26px 0 28px;margin:0 0 14px}
+.sada::before{content:"";inset:0;opacity:.06;z-index:0;background-size:180px 180px;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.sada::after{content:"";position:absolute;left:0;right:0;top:0;height:1px;z-index:1;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.18) 30%,rgba(211,38,58,.55) 50%,rgba(255,255,255,.18) 70%,transparent)}
+.sada-aur{position:absolute;inset:-20% -10%;z-index:0;pointer-events:none;filter:blur(70px) saturate(120%);opacity:.9}
+.sada-aur i{position:absolute;border-radius:50%;will-change:transform}
+.sada-aur i:nth-child(1){width:52%;height:70%;left:2%;top:-8%;background:radial-gradient(closest-side,rgba(38,72,170,.75),transparent);animation:sada-a1 26s ease-in-out infinite alternate}
+.sada-aur i:nth-child(2){width:46%;height:62%;right:4%;top:12%;background:radial-gradient(closest-side,rgba(70,48,150,.55),transparent);animation:sada-a2 32s ease-in-out infinite alternate}
+.sada-aur i:nth-child(3){width:34%;height:46%;left:38%;bottom:-6%;background:radial-gradient(closest-side,rgba(211,38,58,.26),transparent);animation:sada-a3 22s ease-in-out infinite alternate}
+@keyframes sada-a1{to{transform:translate3d(18%,10%,0) scale(1.15)}}
+@keyframes sada-a2{to{transform:translate3d(-22%,-6%,0) scale(.9)}}
+@keyframes sada-a3{to{transform:translate3d(-30%,-14%,0) scale(1.2)}}
+.sada-in{z-index:2}
+
+/* zaglavlje */
+.sada-h{gap:14px;margin-bottom:16px;min-height:34px}
+.sada-live{font:800 11.5px/1 var(--sans);letter-spacing:.24em;color:#fff}
+.sada-live i{width:8px;height:8px;background:#ff3b4e;box-shadow:0 0 0 0 rgba(255,59,78,.6),0 0 14px rgba(255,59,78,.8)}
+.sada-sat{display:inline-flex;align-items:baseline;gap:8px;padding-left:14px;border-left:1px solid rgba(255,255,255,.16)}
+.sada-sat b{font:600 13px/1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.04em;color:#fff}
+.sada-sat small{font:600 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.sada-t{gap:14px}
+.sada-cnt{font:500 11.5px/1 var(--sans);letter-spacing:.08em;color:rgba(255,255,255,.4);font-variant-numeric:tabular-nums}
+.sada-cnt b{color:#fff;font-weight:700}
+.sada-upd{font:500 11px/1 var(--sans);letter-spacing:.04em;color:rgba(255,255,255,.42)}
+.sada-t a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;font:700 10.5px/1 var(--sans);letter-spacing:.16em;
+  background:var(--s-glass);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);
+  transition:background .3s var(--s-ez),border-color .3s,transform .3s var(--s-ez)}
+.sada-t a i{width:6px;height:6px;border-radius:50%;background:#ff3b4e;animation:sada-puls 2s infinite}
+.sada-t a:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);transform:translateY(-1px)}
+
+/* glavni kadar */
+.sada-stage{border-radius:26px;background:#090d1a;isolation:isolate;
+  box-shadow:0 40px 80px -40px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.07) inset}
+.sada-stage::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:5;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.1),inset 0 0 0 1px rgba(255,255,255,.06)}
+.sada-c{transition:opacity .9s var(--s-ez)}
+.sada-c .sada-ph{transform:scale(1.035);filter:blur(6px) saturate(115%);transition:transform 1.2s var(--s-ez),filter .9s var(--s-ez)}
+.sada-c.on .sada-ph{transform:none;filter:none}
+.sada-c.sada-out{opacity:0}
+.sada-c.sada-out .sada-ph{transform:scale(.985);filter:blur(4px)}
+.sada-ph{background:radial-gradient(120% 90% at 30% 20%,#1c2a5e,#0a0f1f 70%)}
+.sada-ph img{opacity:1;transform:scale(1.02)}
+.sada-c.on .sada-ph img{animation:sada-zoom 14s linear both}
+@keyframes sada-zoom{from{transform:scale(1.02)}to{transform:scale(1.12) translate3d(-1%,-1%,0)}}
+.sada-sh{background:
+  linear-gradient(180deg,rgba(5,7,14,.55) 0%,rgba(5,7,14,0) 22%),
+  linear-gradient(0deg,rgba(5,7,14,.96) 0%,rgba(5,7,14,.72) 26%,rgba(5,7,14,.12) 58%,rgba(5,7,14,0) 72%),
+  linear-gradient(90deg,rgba(5,7,14,.55) 0%,rgba(5,7,14,0) 55%)}
+.sada-no{position:absolute;right:clamp(18px,2.4vw,30px);bottom:clamp(14px,2vw,22px);z-index:2;pointer-events:none;
+  font:800 clamp(64px,8vw,120px)/.8 var(--display);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.16)}
+.sada-b{padding:24px clamp(18px,3vw,36px) clamp(20px,3vw,32px);gap:12px;max-width:min(820px,88%);z-index:3}
+.sada-k{gap:8px}
+.sada-tag{font:700 10px/1 var(--sans);letter-spacing:.16em;padding:7px 10px;border-radius:999px;text-indent:0;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.sada-tag.v,.sada-tag.s{background:#d3263a;border-color:transparent;box-shadow:0 6px 18px -6px rgba(211,38,58,.8)}
+.sada-tag.x{background:rgba(0,0,0,.55)}
+.sada-when{font:500 11.5px/1 var(--sans);color:rgba(255,255,255,.66)}
+.sada-c h3{font:800 clamp(24px,2.9vw,42px)/1.08 var(--display);letter-spacing:-.012em;text-wrap:balance;text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.sada-c p{font:400 15.5px/1.5 "Source Serif 4",Georgia,serif;color:rgba(255,255,255,.78);max-width:62ch}
+.sada-iz{font:500 11px/1 var(--sans);color:rgba(255,255,255,.46);letter-spacing:.05em}
+.sada-c.on .sada-b>*{animation:sada-up .9s var(--s-ez) both}
+.sada-c.on .sada-b>*:nth-child(2){animation-delay:.08s}
+.sada-c.on .sada-b>*:nth-child(3){animation-delay:.16s}
+.sada-c.on .sada-b>*:nth-child(4){animation-delay:.22s}
+@keyframes sada-up{from{opacity:0;transform:translateY(18px);filter:blur(6px)}}
+.sada-c.on .sada-no{animation:sada-no 1.1s var(--s-ez) both}
+@keyframes sada-no{from{opacity:0;transform:translateX(24px)}}
+.sada-play{width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 20px 40px -16px rgba(0,0,0,.8)}
+
+/* video: slika ostaje dok snimak stvarno ne krene */
+.sada-film img,.st-film img{opacity:1}
+.sada-film iframe,.st-film iframe{opacity:0;transition:opacity .8s var(--s-ez)}
+.igra iframe{opacity:1}
+.igra img{opacity:0!important;transition:opacity .8s ease}
+.sada-ton{right:16px;top:20px;width:40px;height:40px;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2)}
+@media (min-width:900px){.sada-ton{right:18px}}
+
+/* segmenti */
+.sada-bars{left:18px;right:18px;top:14px;gap:5px}
+.sada-bars li{height:2.5px;background:rgba(255,255,255,.18)}
+.sada-bars i{background:linear-gradient(90deg,#fff,#fff);box-shadow:0 0 8px rgba(255,255,255,.6)}
+.sada-nav{width:44px;height:44px;margin-top:-22px;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);
+  -webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);transition:opacity .3s,transform .3s var(--s-ez),background .2s}
+.sada-nav:hover{background:rgba(255,255,255,.2);transform:scale(1.06)}
+.sada-p{left:16px}.sada-n{right:16px}
+
+/* lista sledećih */
+.sada-lista button{position:relative;overflow:hidden;gap:12px;padding:10px 12px 10px 10px;border-radius:16px;background:transparent;border:1px solid transparent;
+  transition:background .35s var(--s-ez),border-color .35s,transform .35s var(--s-ez)}
+.sada-lista button:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.08)}
+.sada-lista button.on{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.14)}
+.sada-ix{flex:none;align-self:center;width:20px;font:600 11px/1 var(--sans);letter-spacing:.04em;color:rgba(255,255,255,.32);font-variant-numeric:tabular-nums}
+.sada-lista button.on .sada-ix{color:#ff5a6c}
+.sada-mi{width:58px;height:58px;border-radius:12px;box-shadow:0 0 0 1px rgba(255,255,255,.08) inset}
+.sada-mi img{transition:transform .6s var(--s-ez)}
+.sada-lista button:hover .sada-mi img{transform:scale(1.08)}
+.sada-mt b{font:700 13.5px/1.3 var(--display);color:rgba(255,255,255,.86)}
+.sada-lista button.on .sada-mt b{color:#fff}
+.sada-mt small{color:rgba(255,255,255,.42)}
+.sada-pr{position:absolute;left:12px;right:12px;bottom:0;height:2px;border-radius:2px;overflow:hidden;opacity:0;transition:opacity .3s}
+.sada-pr i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff3b4e,#ff8a96)}
+.sada-lista button.on .sada-pr{opacity:1}
+.sada-lista button.on .sada-pr i{animation:sada-bar var(--dur,9s) linear both}
+.sada-pause .sada-lista button.on .sada-pr i{animation-play-state:paused}
+.sada-lista button.done .sada-ix{color:rgba(255,255,255,.22)}
+
+/* po temama */
+.sada-teme{margin-top:22px}
+.st-h{display:flex;align-items:center;gap:12px;font:700 10.5px/1 var(--sans);letter-spacing:.2em;color:rgba(255,255,255,.55);margin-bottom:12px}
+.st-h::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.14),transparent)}
+.st-row{gap:14px;padding-bottom:6px}
+.st-c{aspect-ratio:16/10;border-radius:18px;background:#0d1326;
+  box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 18px 40px -24px rgba(0,0,0,.9);transition:transform .5s var(--s-ez),box-shadow .5s var(--s-ez)}
+.st-c:hover{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(255,255,255,.16) inset,0 26px 50px -24px rgba(0,0,0,.95)}
+.st-ph img{transition:transform 1.1s var(--s-ez),opacity .8s ease}
+.st-c:hover .st-ph img{transform:scale(1.06)}
+.st-ph::after{background:linear-gradient(180deg,rgba(5,7,14,.45) 0,rgba(5,7,14,0) 30%,rgba(5,7,14,.1) 50%,rgba(5,7,14,.94) 100%)}
+.st-tag{left:10px;top:10px;padding:5px 9px 5px 8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);
+  -webkit-backdrop-filter:blur(12px) saturate(160%);backdrop-filter:blur(12px) saturate(160%);font:700 9.5px/1 var(--sans);letter-spacing:.14em}
+.st-play{right:10px;top:10px;width:28px;height:28px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.st-t{left:12px;right:12px;bottom:11px;font:700 14.5px/1.25 var(--display);letter-spacing:-.003em}
+
+/* skelet */
+.sada-skel span{border-radius:16px;background:linear-gradient(90deg,rgba(255,255,255,.04),rgba(255,255,255,.09),rgba(255,255,255,.04));background-size:200% 100%}
+
+/* desktop */
+@media (min-width:900px){
+  .sada{padding:30px 0 34px}
+  .sada-in{grid-template-columns:minmax(0,1fr) min(31%,350px);column-gap:18px}
+  .sada-slot{height:clamp(380px,34vw,500px)}
+  .sada-lista{height:clamp(380px,34vw,500px);padding:8px;gap:4px;border-radius:26px;border:1px solid rgba(255,255,255,.08);
+    background:rgba(255,255,255,.035);-webkit-backdrop-filter:blur(24px) saturate(150%);backdrop-filter:blur(24px) saturate(150%);
+    scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.18) transparent;-webkit-mask:linear-gradient(180deg,#000 0,#000 calc(100% - 28px),transparent);mask:linear-gradient(180deg,#000 0,#000 calc(100% - 28px),transparent)}
+  .st-row li{flex-basis:calc((100% - 42px)/4)}
+}
+/* tablet i telefon: kadar kao priča, lista ispod kao traka */
+@media (max-width:899px){
+  .sada{padding:18px 0 20px}
+  .sada-h{flex-wrap:wrap;row-gap:8px}
+  .sada-upd,.sada-cnt{display:none}
+  .sada-stage{border-radius:22px}
+  .sada-slot{height:auto;aspect-ratio:4/5;max-height:min(72vh,600px);min-height:360px}
+  .sada-b{max-width:none}
+  .sada-no{display:none}
+  .sada-nav{display:none}
+  .sada-lista{gap:8px;margin-top:12px}
+  .sada-lista button{width:250px;background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.08)}
+  .sada-ix{display:none}
+}
+@media (min-width:600px) and (max-width:899px){.sada-slot{aspect-ratio:16/11}}
+@media (max-width:420px){.sada-sat small{display:none}.sada-c h3{font-size:25px}}
+@media (prefers-reduced-motion:reduce){
+  .sada-aur i,.sada-t a i,.sada-c.on .sada-no,.sada-lista button.on .sada-pr i{animation:none!important}
+  .sada-c .sada-ph{filter:none;transform:none;transition:none}
+}
+/* šablon: naš vertikalni snimak u ramu telefona */
+.sada-vt .sada-bgi{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;filter:blur(38px) saturate(140%) brightness(.55);transform:none!important;animation:none!important}
+.sada-fon{position:absolute;z-index:1;top:7%;bottom:7%;right:clamp(76px,9%,130px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;
+  box-shadow:0 40px 80px -30px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.14),0 0 0 6px rgba(255,255,255,.04)}
+.sada-fon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sada-c.on .sada-fon img{animation:none;transform:none}
+.sada-fon iframe{position:absolute!important;inset:0!important;top:0!important;left:0!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;transform:none!important}
+.sada-c:has(.sada-vt:not(.sada-vt-no)) .sada-no{display:none}
+.sada-c:has(.sada-vt:not(.sada-vt-no)) .sada-b{max-width:min(620px,56%)}
+
+.sada-vt-no .sada-bgi{display:none}
+.sada-vt-no .sada-fon{inset:0;aspect-ratio:auto;border-radius:0;box-shadow:none}
+@media (max-width:899px){
+  .sada-fon{top:12%;bottom:auto;height:52%;right:50%;transform:translateX(50%);border-radius:18px}
+  .sada-c:has(.sada-vt:not(.sada-vt-no)) .sada-b{max-width:none}
+}
+@media (max-width:899px){
+  .sada-h{flex-wrap:nowrap;gap:10px;margin-bottom:12px}
+  .sada-live{letter-spacing:.18em;font-size:10.5px}
+  .sada-sat{padding-left:10px}
+  .sada-sat b{font-size:12px}
+  .sada-t a{padding:7px 10px;font-size:9.5px;letter-spacing:.1em;gap:6px}
+  .sada-fon{top:9%;height:46%;border-radius:16px}
+  .sada-c:has(.sada-vt:not(.sada-vt-no)) .sada-b p{display:none}
+}
+@media (max-width:360px){.sada-sat{display:none}}
+.sada-c h3,.sada-c p{margin:0}

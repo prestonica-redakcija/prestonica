@@ -1335,7 +1335,33 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   var ROOT = document.documentElement.getAttribute("data-root") || "";
   var slot = box.querySelector(".sada-slot"), bars = box.querySelector(".sada-bars"),
       lista = box.querySelector(".sada-lista"), rubEl = box.querySelector(".sada-rub"),
-      stage = box.querySelector(".sada-stage"), timeEl = box.querySelector("[data-sada-time]");
+      stage = box.querySelector(".sada-stage"), timeEl = box.querySelector("[data-sada-time]"),
+      cntEl = box.querySelector("[data-sada-n]"), satEl = box.querySelector("[data-sada-sat]");
+  // živi sat sa sekundama, beogradsko vreme
+  function sat() {
+    if (!satEl) return;
+    try { satEl.textContent = new Date().toLocaleTimeString("sr-RS", { timeZone: "Europe/Belgrade", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }); } catch (e) {}
+  }
+  sat(); setInterval(sat, 1000);
+  // snimak: slika ostaje dok YouTube stvarno ne krene; ako snimak ne može da se pusti (greška, blokada), ostaje slika, bez crnog ekrana
+  function yt(f, ph) {
+    if (!f || !ph) return;
+    f.addEventListener("load", function () {
+      try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*"); } catch (e) {}
+    });
+    setTimeout(function () { if (f.isConnected && !ph.classList.contains("igra")) { f.remove(); ph.classList.remove("sada-film", "st-film"); } }, 7000);
+  }
+  window.addEventListener("message", function (e) {
+    if (!/youtube(-nocookie)?\.com$/.test((e.origin || "").replace(/^https?:\/\/(www\.)?/, ""))) return;
+    var d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    if (!d || !d.event) return;
+    var fs = document.querySelectorAll(".sada-ph iframe, .st-ph iframe"), f = null;
+    for (var i = 0; i < fs.length; i++) if (fs[i].contentWindow === e.source) { f = fs[i]; break; }
+    if (!f) return;
+    var ph = f.parentNode, st = d.event === "onStateChange" ? d.info : (d.info && d.info.playerState);
+    if (d.event === "onError") { f.remove(); ph.classList.remove("sada-film", "st-film", "igra"); return; }
+    if (st === 1 || (d.info && d.info.currentTime > 0.2)) ph.classList.add("igra");
+  });
   var RM = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var I_MUTE = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9.5h3.4L12 5.6v12.8l-4.6-3.9H4z" fill="currentColor"/><path d="M16.5 9.5l4 4m0-4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
       I_SOUND = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9.5h3.4L12 5.6v12.8l-4.6-3.9H4z" fill="currentColor"/><path d="M15.6 9a4.2 4.2 0 0 1 0 6M18 6.6a7.6 7.6 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
@@ -1361,14 +1387,19 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
     if (/^https?:/.test(x.u)) { a.target = "_blank"; a.rel = "noopener"; }
     var oznaka = OZNAKA[x.k] || x.sn || "Vest", kl = KLASA[x.k] ? " " + KLASA[x.k] : "";
     var film = x.yt && !RM && !STEDI;
-    a.innerHTML = '<span class="sada-ph' + (film ? " sada-film" : "") + '">'
-      + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : "")
+    // šablon za naše snimke (vertikalni format): zamućena podloga + snimak u ramu telefona
+    var vt = !!x.yt, ifr = "";
+    a.innerHTML = '<span class="sada-ph' + (film ? " sada-film" : "") + (vt ? " sada-vt" : "") + '">'
+      + (vt ? '<img class="sada-bgi" src="' + esc(src(x.i || ("https://i.ytimg.com/vi/" + x.yt + "/hqdefault.jpg"))) + '" alt="" decoding="async" onerror="this.remove()">'
+            + '<span class="sada-fon"><img src="https://i.ytimg.com/vi/' + esc(x.yt) + '/oar2.jpg" alt="" decoding="async" onerror="var p=this.closest(\'.sada-ph\');if(p)p.classList.add(\'sada-vt-no\');this.onerror=null;this.src=\'' + esc(src(x.i || "")) + '\'">'
+        : (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : ""))
       + (film ? '<iframe title="" tabindex="-1" aria-hidden="true" allow="autoplay; encrypted-media" frameborder="0" src="https://www.youtube-nocookie.com/embed/'
           + esc(x.yt) + '?autoplay=1&mute=1&controls=0&loop=1&playlist=' + esc(x.yt)
-          + '&playsinline=1&modestbranding=1&rel=0&disablekb=1&fs=0&iv_load_policy=3&enablejsapi=1"></iframe>' : "")
-      + "</span>"
+          + '&playsinline=1&modestbranding=1&rel=0&disablekb=1&fs=0&iv_load_policy=3&enablejsapi=1&origin=' + encodeURIComponent(location.origin) + '"></iframe>' : "")
+      + (vt ? "</span>" : "") + "</span>"
       + '<span class="sada-sh"></span>'
       + (x.k === "video" && !film ? '<span class="sada-play">' + I_PLAY + "</span>" : "")
+      + '<span class="sada-no" aria-hidden="true">' + ("0" + (stavke.indexOf(x) + 1)).slice(-2) + "</span>"
       + '<span class="sada-b">'
       +   '<span class="sada-k"><b class="sada-tag' + kl + '">' + esc(oznaka) + "</b>"
       +     (x.k !== "vest" && x.sn ? '<b class="sada-tag" style="background:rgba(255,255,255,.14)">' + esc(x.sn) + "</b>" : "")
@@ -1392,6 +1423,7 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
         pauza(ton);
       });
       a.appendChild(zv);
+      var fr = a.querySelector("iframe"); if (fr) yt(fr, fr.parentNode);
     }
     return a;
   }
@@ -1411,7 +1443,8 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
       li.classList.toggle("done", k < n); li.classList.remove("run");
       if (k === n) { var x = li.querySelector("i"); x.style.animation = "none"; void x.offsetWidth; x.style.animation = ""; li.classList.add("run"); }
     });
-    [].slice.call(lista.querySelectorAll("button")).forEach(function (b, k) { b.classList.toggle("on", k === n); });
+    [].slice.call(lista.querySelectorAll("button")).forEach(function (b, k) { b.classList.toggle("on", k === n); b.classList.toggle("done", k < n); });
+    if (cntEl) cntEl.innerHTML = "<b>" + ("0" + (n + 1)).slice(-2) + "</b> / " + ("0" + stavke.length).slice(-2);
     var akt = lista.children[n];
     // samo traka sa listom se pomera vodoravno; stranica ostaje gde ju je čitalac ostavio
     if (akt && lista.scrollWidth > lista.clientWidth) {
@@ -1423,18 +1456,20 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   function tajmer(rucno) {
     clearTimeout(t); if (RM && !rucno) return;
     var d = (stavke[n] && stavke[n].yt && !RM && !STEDI) ? TRAJ_V : TRAJ;
-    bars.style.setProperty("--dur", d + "ms");
+    box.style.setProperty("--dur", d + "ms");
     t = setTimeout(function () { if (!stop) prikazi(n + 1); else tajmer(); }, d);
   }
   function crtaj() {
     bars.innerHTML = stavke.map(function () { return "<li><i></i></li>"; }).join("");
-    bars.style.setProperty("--dur", TRAJ + "ms");
+    box.style.setProperty("--dur", TRAJ + "ms");
     lista.innerHTML = "";
     stavke.forEach(function (x, k) {
       var li = document.createElement("li"), b = document.createElement("button");
       b.type = "button";
-      b.innerHTML = '<span class="sada-mi">' + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" onerror="this.remove()">' : "") + "</span>"
-        + '<span class="sada-mt"><b>' + esc(x.t) + "</b><small>" + esc(OZNAKA[x.k] || x.sn || "Vest") + " · " + esc(kad(x.d)) + "</small></span>";
+      b.innerHTML = '<span class="sada-ix" aria-hidden="true">' + ("0" + (k + 1)).slice(-2) + "</span>"
+        + '<span class="sada-mi">' + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" onerror="this.remove()">' : "") + "</span>"
+        + '<span class="sada-mt"><b>' + esc(x.t) + "</b><small>" + esc(OZNAKA[x.k] || x.sn || "Vest") + " · " + esc(kad(x.d)) + "</small></span>"
+        + '<span class="sada-pr" aria-hidden="true"><i></i></span>';
       b.addEventListener("click", function () { prikazi(k, true); });
       li.appendChild(b); lista.appendChild(li);
     });
@@ -1483,9 +1518,9 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
         var a = e.target, id = a.getAttribute("data-yt"), ph = a.querySelector(".st-ph"), f = ph.querySelector("iframe");
         if (e.isIntersecting && e.intersectionRatio > .7 && !f) {
           ph.insertAdjacentHTML("beforeend", '<iframe title="" tabindex="-1" aria-hidden="true" allow="autoplay; encrypted-media" frameborder="0" src="https://www.youtube-nocookie.com/embed/'
-            + esc(id) + "?autoplay=1&mute=1&controls=0&loop=1&playlist=" + esc(id) + '&playsinline=1&modestbranding=1&rel=0&disablekb=1&fs=0&iv_load_policy=3"></iframe>');
-          ph.classList.add("st-film");
-        } else if ((!e.isIntersecting || e.intersectionRatio < .3) && f) { f.remove(); ph.classList.remove("st-film"); }
+            + esc(id) + "?autoplay=1&mute=1&controls=0&loop=1&playlist=" + esc(id) + '&playsinline=1&modestbranding=1&rel=0&disablekb=1&fs=0&iv_load_policy=3&enablejsapi=1&origin=' + encodeURIComponent(location.origin) + '"></iframe>');
+          ph.classList.add("st-film"); yt(ph.querySelector("iframe"), ph);
+        } else if ((!e.isIntersecting || e.intersectionRatio < .3) && f) { f.remove(); ph.classList.remove("st-film", "igra"); }
       });
     }, { threshold: [0, .3, .7, 1] });
     [].slice.call(row.querySelectorAll(".st-v")).forEach(function (a) { temeIo.observe(a); });

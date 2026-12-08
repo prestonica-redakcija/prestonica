@@ -102,11 +102,13 @@
   </nav>
 </header>
 <section class="sada" data-sada data-src="{{ root }}sada.json" data-rub="{{ active or '' }}" aria-label="Srbija sada">
+  <div class="sada-aur" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap sada-in">
     <div class="sada-h">
       <span class="sada-live"><i></i>Srbija sada</span>
       <span class="sada-rub" hidden></span>
-      <span class="sada-t"><em data-sada-time>{{ updated }}</em><a href="{{ root }}uzivo.html">Uživo <span aria-hidden="true">→</span></a></span>
+      <span class="sada-sat" aria-hidden="true"><b data-sada-sat>{{ updated }}</b><small>Beograd</small></span>
+      <span class="sada-t"><span class="sada-cnt" data-sada-n aria-hidden="true"></span><em class="sada-upd">Ažurirano <span data-sada-time>{{ updated }}</span></em><a href="{{ root }}uzivo.html"><i aria-hidden="true"></i>Uživo 24/7 <span aria-hidden="true">→</span></a></span>
     </div>
     <div class="sada-stage" tabindex="0">
       <ol class="sada-bars" aria-hidden="true"></ol>
