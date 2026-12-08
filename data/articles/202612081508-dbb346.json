@@ -62,19 +62,11 @@
  "hidden": false,
  "score_at_pub": 3.02,
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Oliver_Ivanovi%C4%87_%282011%29.jpg/500px-Oliver_Ivanovi%C4%87_%282011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "credit": "Wikimedia Commons / Medija centar Beograd / CC BY-SA 3.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Oliver_Ivanovi%C4%87_(2011).jpg",
-  "osoba": "Oliver Ivanović",
+  "src": "foto/tv-ekrani.jpg",
+  "credit": "Pexels",
+  "ilustracija": true,
+  "local": true,
   "alt": "TV Most: nemamo originalni spot protiv Olivera Ivanovića ni podatke o naručiocu"
  },
- "provera": [
-  {
-   "tip": "slika",
-   "ozbiljnost": "visoka",
-   "opis": "Na slici je Oliver Ivanović, a ta osoba nije u naslovu ni leadu"
-  }
- ]
+ "provera": []
 }
