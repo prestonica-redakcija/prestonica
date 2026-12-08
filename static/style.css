@@ -2812,7 +2812,7 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
   @keyframes ms-tap{40%{transform:translateX(-50%) rotate(-12deg) scale(1.12)}}
   .msoc{padding-bottom:14px}
 }
-@media (max-width:760px) and (prefers-color-scheme: dark){
+@media (max-width:1100px) and (prefers-color-scheme: dark){
   :root:not([data-theme="light"]) .msoc .ms-x{--mc:#f4f1ea}
   :root:not([data-theme="light"]) .msoc .ms-x em{color:#111}
   :root:not([data-theme="light"]) .msoc .ms-facebook{--mc:#5aa2ff}
@@ -2823,7 +2823,7 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
   :root:not([data-theme="light"]) .msoc .ms-soon{border-color:color-mix(in srgb,var(--mc) 70%,transparent)}
   :root:not([data-theme="light"]) .msoc .ms-soon svg{opacity:.7}
 }
-@media (max-width:760px){
+@media (max-width:1100px){
   :root[data-theme="dark"] .msoc .ms-x{--mc:#f4f1ea}
   :root[data-theme="dark"] .msoc .ms-x em{color:#111}
   :root[data-theme="dark"] .msoc .ms-facebook{--mc:#5aa2ff}
