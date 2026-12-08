@@ -40,7 +40,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-08T14:53:13.642335+00:00",
+ "updated": "2026-12-08T15:52:57.496944+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -83,6 +83,12 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10185663/upozorenje-rhmz-ledena-kisa-i-poledica-u-srbiji",
    "title": "Kreće još jedan ledeni talas! Oglasio se RHMZ: Večeras kiša koja se ledi na tlu, a ujutru kolaps zbog poledice i magle",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/1-putevi-srbije-upozoravaju-vozace-na-oprez-zbog-snega-i-ledene-kise-tokom-veceri-i-noci",
+   "title": "Putevi Srbije upozoravaju vozače na oprez zbog snega i ledene kiše tokom večeri i noći",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -92,7 +98,8 @@
   "Upozorenje RHMZ-a: Večeras i tokom noći očekuje se kiša koja će se lediti na tlu",
   "Putevi Srbije: Upozorenje na sneg i kišu koja će se lediti na tlu",
   "Putevi Srbije upozorili na opasnu pojavu, očekuje se večeras: Ekipe će biti u pripravnosti 24 sata",
-  "Kreće još jedan ledeni talas! Oglasio se RHMZ: Večeras kiša koja se ledi na tlu, a ujutru kolaps zbog poledice i magle"
+  "Kreće još jedan ledeni talas! Oglasio se RHMZ: Večeras kiša koja se ledi na tlu, a ujutru kolaps zbog poledice i magle",
+  "Putevi Srbije upozoravaju vozače na oprez zbog snega i ledene kiše tokom večeri i noći"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,8 +111,8 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-08T14:53:13.642335+00:00",
  "verzija": 2
 }
