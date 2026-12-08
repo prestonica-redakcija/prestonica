@@ -37,7 +37,7 @@
   "vremenska prognoza za sutra"
  ],
  "published": "2026-12-07T04:21:42.509439+00:00",
- "updated": "2026-12-08T04:46:39.599943+00:00",
+ "updated": "2026-12-08T05:56:54.835307+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -56,12 +56,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4447266-ujutru-mraz-i-poledica-tokom-dana-naoblacenje-uvece-sneg-i-kisa-najvisa-dnevna-do-6-c",
    "title": "Ujutru mraz i poledica, tokom dana naoblačenje, uveče sneg i kiša: Najviša dnevna do 6 °C",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304386/ujutro-mraz-i-poledica-tokom-dana-oblacno-uz-slabe-padavine-uvece-do-6-stepeni/vest",
+   "title": "Ujutro mraz i poledica, tokom dana oblačno uz slabe padavine uveče, do 6 stepeni",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Zima ne popušta: Srbija će se smrzavati, najviša dnevna temperatura samo 3 stepena",
   "Danas u Srbiji jutarnji mraz i poledica, uveče sneg i kiša: Temperatura do šest stepeni",
-  "Ujutru mraz i poledica, tokom dana naoblačenje, uveče sneg i kiša: Najviša dnevna do 6 °C"
+  "Ujutru mraz i poledica, tokom dana naoblačenje, uveče sneg i kiša: Najviša dnevna do 6 °C",
+  "Ujutro mraz i poledica, tokom dana oblačno uz slabe padavine uveče, do 6 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,6 +81,6 @@
   "alt": "Golden sunrise over misty fields with distant trees",
   "link": "https://unsplash.com/@philhearing"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

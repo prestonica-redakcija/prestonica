@@ -42,7 +42,7 @@
   "poledica srbija jutros"
  ],
  "published": "2026-12-07T07:05:16.360392+00:00",
- "updated": "2026-12-07T08:34:34.033357+00:00",
+ "updated": "2026-12-08T05:56:54.835307+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -61,12 +61,19 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/304084/rhmz-u-devet-sati-najhladnije-na-kopaoniku-minus-11-u-loznici-i-negotinu-0/vest",
    "title": "RHMZ: U devet sati najhladnije na Kopaoniku - minus 11, u Loznici i Negotinu 0",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304393/rhmz-upozorenje-na-poledicu-u-srbiji-i-dalje-na-snazi-najhladnije-u-sjenici-sa-17/vest",
+   "title": "RHMZ: Upozorenje na poledicu u Srbiji i dalje na snazi, najhladnije u Sjenici sa - 17",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Minus 12 na Kopaoniku, minus 9 na Crnom Vrhu: RHMZ upozorio na poledicu u Srbiji",
   "RHMZ: Najhladnije na Kopaoniku - minus 12, u više gradova minus jedan",
-  "RHMZ: U devet sati najhladnije na Kopaoniku - minus 11, u Loznici i Negotinu 0"
+  "RHMZ: U devet sati najhladnije na Kopaoniku - minus 11, u Loznici i Negotinu 0",
+  "RHMZ: Upozorenje na poledicu u Srbiji i dalje na snazi, najhladnije u Sjenici sa - 17"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,6 +86,6 @@
   "alt": "grayscale photo of bare trees during winter",
   "link": "https://unsplash.com/@kmile_ch"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
