@@ -39,7 +39,7 @@
   "sukob interesa dri rts"
  ],
  "published": "2026-12-08T14:53:13.642335+00:00",
- "updated": "2026-12-08T14:53:13.642335+00:00",
+ "updated": "2026-12-08T17:25:31.798798+00:00",
  "sources": [
   {
    "name": "N1",
@@ -52,11 +52,25 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4447786-drzavni-revizori-objavili-revizija-rts-a-planirana-po-propisanom-postupku-odluku-ne-donosi-pojedinac",
    "title": "Državni revizori objavili: Revizija RTS-a planirana po propisanom postupku, odluku ne donosi pojedinac",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/dri-revizija-rts-a-planirana-po-propisanom-postupku-odluku-ne-donosi-pojedinac",
+   "title": "DRI: Revizija RTS-a planirana po propisanom postupku, odluku ne donosi pojedinac",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10185863/dri-revizija-rts-a-planirana-po-propisanom-postupku",
+   "title": "DRI odgovorila na optužbe: Revizija RTS-a planirana po propisanom postupku, odluku ne donosi pojedinac",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "DRI: Revizija RTS-a planirana po propisanom postupku, odluku donosi Savet, a ne pojedinac",
-  "Državni revizori objavili: Revizija RTS-a planirana po propisanom postupku, odluku ne donosi pojedinac"
+  "Državni revizori objavili: Revizija RTS-a planirana po propisanom postupku, odluku ne donosi pojedinac",
+  "DRI: Revizija RTS-a planirana po propisanom postupku, odluku ne donosi pojedinac",
+  "DRI odgovorila na optužbe: Revizija RTS-a planirana po propisanom postupku, odluku ne donosi pojedinac"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +82,7 @@
   "local": false,
   "alt": "white and blue glass walled building",
   "link": "https://unsplash.com/@kenrick"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
