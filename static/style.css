@@ -2685,6 +2685,16 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
 .sada-mt small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.06em}
 .sada-lista button{align-items:flex-start}
 .sada-mt{align-self:center}
+/* 8.12.2026: lista "Srbija sada" više ne leži preko naslova "Uživo" i reda "Po temama, sada": prava kolona pored plejera */
+@media (min-width:900px){
+  .sada-in{grid-template-columns:minmax(0,1fr) min(32%,330px);column-gap:14px}
+  .sada-h,.sada-teme{grid-column:1/-1}
+  .sada-stage{grid-column:1;grid-row:2}
+  .sada-lista{position:static;width:auto;grid-column:2;grid-row:2;height:clamp(340px,30vw,440px);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:10px}
+  .sada-c{right:0}
+  .sada-bars{right:14px}
+  .sada-n{right:12px}
+}
 
 /* =====================================================================
    v8 (7.12.2026): vrh zbijen, mreže u svojim bojama, uskoro kao polupun prsten,
@@ -2861,3 +2871,13 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
 .pa-txt li b{color:var(--ink);background:color-mix(in srgb,var(--brand) 10%,transparent);padding:0 3px;border-radius:3px}
 .pa-txt .pa-kraj{margin:10px 0 0;padding:9px 11px;border-radius:10px;background:color-mix(in srgb,var(--navy) 7%,transparent);border-left:3px solid var(--brand);line-height:1.4}
 .pa-txt .pa-kraj span{display:block;font:800 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin-bottom:4px}
+
+/* 8.12.2026: slika koja nije stigla -> podloga u boji rubrike sa znakom Prestonice, nikad prazno polje */
+.bez-slike{background:linear-gradient(135deg,color-mix(in srgb,var(--c,#0d1730) 78%,#000),#0d1730)!important;position:relative}
+.bez-slike::after{content:"P.";position:absolute;inset:0;display:grid;place-items:center;font:900 42px/1 var(--display,Georgia,serif);color:rgba(255,255,255,.22)}
+/* 8.12.2026: na telefonu svaki link i dugme ima dovoljno mesta za palac (najmanje 40 px), bez promene izgleda */
+@media (max-width:760px){
+  a.more,.vc-a,.xc-link,.xc-open,.f5 nav a,.f5 a{display:inline-flex;align-items:center;min-height:40px}
+  .f5-nl-field input,#ms-q{min-height:40px}
+  a.more,.vc-a{padding-inline:4px;margin-inline:-4px}
+}

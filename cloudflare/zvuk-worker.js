@@ -7,7 +7,7 @@
 // Veze (Settings > Bindings):  R2 bucket "prestonica-zvuk" kao ZVUK
 // Tajna (Settings > Variables, tip Secret):  ELEVENLABS_KEY
 // Glas: "Prestonica, glas za Instagram" (ElevenLabs tHu19AquETbqcD1EtlLX), isti kao u rilsovima; VOICE_ID ga menja
-// Obične promenljive (nije obavezno):  MODEL (podrazumevano eleven_multilingual_v2), DNEVNI_LIMIT (podrazumevano 10000 znakova, oko 6 tekstova)
+// Obične promenljive (nije obavezno):  glas zaključan na eleven_v4 kao u rilsovima (8.12.2026), DNEVNI_LIMIT (podrazumevano 10000 znakova, oko 6 tekstova)
 
 const SAJT = "https://prestonica.rs";
 const MAX_ZNAKOVA = 4500;   // najviše po tekstu
@@ -74,7 +74,7 @@ export default {
     if (req.method !== "GET" && req.method !== "HEAD") return odg("", 405);
     const put = (url.searchParams.get("u") || "").replace(/^\/+/, "");
     if (!/^vesti\/[a-z0-9-]+\.html$/.test(put)) return odg("los zahtev", 400);
-    const kljuc = put.replace(/^vesti\//, "").replace(/\.html$/, "") + ".mp3";
+    const kljuc = "v4/" + put.replace(/^vesti\//, "").replace(/\.html$/, "") + ".mp3"; // v4/: novi snimci u glasu rilsova (8.12.2026)
     const ima = await env.ZVUK.head(kljuc);
     if (ima) return posalji({ bucket: env.ZVUK, key: kljuc, size: ima.size }, req);
 
@@ -83,12 +83,16 @@ export default {
     if (s.length < 40) return odg("nema teksta", 404);
     if (!(await limitOk(env, s.length))) return odg("dnevni limit", 429);
 
-    const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${env.VOICE_ID || GLAS}?output_format=mp3_44100_128`, {
-      method: "POST",
-      headers: { "xi-api-key": env.ELEVENLABS_KEY, "Content-Type": "application/json", Accept: "audio/mpeg" },
-      body: JSON.stringify({ text: s, model_id: env.MODEL || "eleven_multilingual_v2", voice_settings: { stability: 0.5, similarity_boost: 0.8, style: 0.15, use_speaker_boost: true } }),
-    });
-    if (!r.ok) return odg("glas nije dostupan", 502);
+    let r = null;
+    for (const model of ["eleven_v4", "eleven_v3", "eleven_multilingual_v2"]) {
+      r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${GLAS}?output_format=mp3_44100_128`, {
+        method: "POST",
+        headers: { "xi-api-key": env.ELEVENLABS_KEY, "Content-Type": "application/json", Accept: "audio/mpeg" },
+        body: JSON.stringify(Object.assign({ text: s, model_id: model, voice_settings: { stability: 0.45, similarity_boost: 0.85, style: 0.3, use_speaker_boost: true } }, model === "eleven_multilingual_v2" ? {} : { language_code: "sr" })),
+      }).catch(() => null);
+      if (r && r.ok) break;
+    }
+    if (!r || !r.ok) return odg("glas nije dostupan", 502);
     const buf = await r.arrayBuffer();
     await env.ZVUK.put(kljuc, buf, { httpMetadata: { contentType: "audio/mpeg" }, customMetadata: { znakova: String(s.length), napravljeno: new Date().toISOString() } });
     return posalji({ bucket: env.ZVUK, key: kljuc, size: buf.byteLength }, req);
