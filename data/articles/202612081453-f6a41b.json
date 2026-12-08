@@ -37,7 +37,7 @@
   "ministarstvo prosvete esdnevnik napad"
  ],
  "published": "2026-12-08T13:53:47.158105+00:00",
- "updated": "2026-12-08T15:08:13.846626+00:00",
+ "updated": "2026-12-08T15:23:06.445361+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -56,12 +56,26 @@
    "url": "https://www.b92.net/info/hronika/291750/vjt-istrazuje-upad-u-esdnevnik-po-krivicnoj-prijavi-tesla-software/vest",
    "title": "VJT istražuje upad u esDnevnik po krivičnoj prijavi \"Tesla Software\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/304578/vjt-istrazuje-upad-u-esdnevnik-po-krivicnoj-prijavi-tesla-software/vest",
+   "title": "VJT istražuje upad u esDnevnik po krivičnoj prijavi \"Tesla Software\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/obrazovanje/vjt-istrazuje-ko-je-upao-u-elektronski-dnevnik/",
+   "title": "VJT istražuje ko je upao u elektronski dnevnik",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "VJT istražuje ko je upao u elektronski dnevnik: “Tesla Software” podnela krivičnu prijavu",
   "VJT istražuje ko je upao u elektronski dnevnik: Podneta krivična prijava",
-  "VJT istražuje upad u esDnevnik po krivičnoj prijavi \"Tesla Software\""
+  "VJT istražuje upad u esDnevnik po krivičnoj prijavi \"Tesla Software\"",
+  "VJT istražuje upad u esDnevnik po krivičnoj prijavi \"Tesla Software\"",
+  "VJT istražuje ko je upao u elektronski dnevnik"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,6 +88,6 @@
   "alt": "person using black laptop computer",
   "link": "https://unsplash.com/@freestocks"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
