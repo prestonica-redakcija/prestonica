@@ -38,7 +38,7 @@
   "beograd led ulice"
  ],
  "published": "2026-12-06T19:41:30.211958+00:00",
- "updated": "2026-12-08T05:56:54.835307+00:00",
+ "updated": "2026-12-08T07:12:00.089560+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -63,13 +63,34 @@
    "url": "https://www.tanjug.rs/srbija/hronika/304390/hitna-pomoc-muskarac-lakse-povreden-u-udesu/vest",
    "title": "Hitna pomoć: Muškarac lakše povređen u udesu",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/291560/hitna-pomoc-muskarac-lakse-povredjen-u-udesu/vest",
+   "title": "Hitna pomoć: Muškarac lakše povređen u udesu",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/hitna-pomoc-muskarac-lakse-povredjen-u-saobracajnoj-nezgodi-u-beogradu/",
+   "title": "Hitna pomoć: Muškarac lakše povređen u saobraćajnoj nezgodi u Beogradu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/muskarac-lakse-povredjen-u-saobracajnoj-nezgodi-u-beogradu/",
+   "title": "Muškarac lakše povređen u saobraćajnoj nezgodi u Beogradu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "DRAMATIČAN APEL SA VOŽDOVCA Muškarac (35) pao na glavu, Hitna pomoć ne može da priđe od leda! Cela ulica odsečena (VIDEO)",
   "Dramatičan snimak sa Voždovca: Ulica pod ledom, Hitna ne može da se probije po povređenog mladića, upućen apel",
   "Dramatičan apel MUP-a Srbije",
-  "Hitna pomoć: Muškarac lakše povređen u udesu"
+  "Hitna pomoć: Muškarac lakše povređen u udesu",
+  "Hitna pomoć: Muškarac lakše povređen u udesu",
+  "Hitna pomoć: Muškarac lakše povređen u saobraćajnoj nezgodi u Beogradu",
+  "Muškarac lakše povređen u saobraćajnoj nezgodi u Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,6 +103,6 @@
   "alt": "a couple of cars that are sitting in the snow",
   "link": "https://unsplash.com/@vzletkaguy"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
