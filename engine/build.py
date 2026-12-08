@@ -648,6 +648,14 @@ def _img_url(a: dict, root_rel: str, size: str = "m") -> str:
     if img.get("local"):
         name = src.split("/", 1)[1]
         return f"{root_rel}foto/{'' if size == 'l' else size + '/'}{name}"
+    # 8.12.2026: Wikimedia originali (često više MB, sa ?utm_ parametrima) pregledači blokiraju (429/ORB), pa slika ostaje prazna.
+    # Umesto originala ide umanjena verzija bez parametara; sajt u app.js ima i rezervu ako umanjena ne postoji.
+    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/([0-9a-f])/([0-9a-f]{2})/([^/?#]+)", src)
+    if m and not m.group(3).lower().endswith((".svg", ".tif", ".tiff", ".gif")):
+        w = {"s": 330, "m": 800}.get(size, 1280)
+        return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{m.group(3)}/{w}px-{m.group(3)}"
+    if "upload.wikimedia.org" in src and "?" in src:
+        return src.split("?", 1)[0]
     return src
 
 

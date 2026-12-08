@@ -13,9 +13,9 @@
 // Veze (Settings > Bindings):  KV namespace "prestonica-asistent" kao ASISTENT_KV (ograničenja; obavezno)
 // Tajne (Settings > Variables, tip Secret):  ANTHROPIC_API_KEY, ELEVENLABS_KEY
 // Obične promenljive (nije obavezno):
-//   MODEL (claude-sonnet-5-5: pametni odgovori i analize), MODEL_GLAS (claude-haiku-5-5: brz odgovor u razgovoru uživo)
+//   MODEL (claude-sonnet-5-5: i tekst i razgovor glasom; MODEL_GLAS se više ne koristi)
 //   WEB ("1" = sme da traži po internetu kad naši tekstovi ne pokrivaju pitanje, "0" = ne), WEB_ALAT (web_search_20250305)
-//   VOICE_ID (tHu19AquETbqcD1EtlLX), TTS_MODEL (eleven_multilingual_v2), TTS_BRZINA (0.9 = 10 odsto sporije; 0.7 do 1.2), STT_MODEL (scribe_v1)
+//   Glas je zaključan: tHu19AquETbqcD1EtlLX + eleven_v4, isto kao rilsovi (VOICE_ID i TTS_MODEL se ne koriste); TTS_BRZINA (0.9 = 10 odsto sporije; 0.7 do 1.2), STT_MODEL (scribe_v1)
 //   DNEVNI_LIMIT (1500 pitanja dnevno za sajt), PO_SATU (30 pitanja po adresi na sat)
 //   GLAS_DNEVNO (60000 znakova govora dnevno za sajt), SLUSAJ_DNEVNO (600 snimaka dnevno za sajt)
 // Ruta (Settings > Domains & Routes):  prestonica.rs/api/asistent*
@@ -219,13 +219,13 @@ async function pitanje(req, env, origin, ip) {
   if (stop) return greska("Postavili ste mnogo pitanja za kratko vreme. Probajte ponovo za sat vremena.", 429, origin, { "Retry-After": "3600" });
 
   const telo2 = {
-    model: glas ? (env.MODEL_GLAS || "claude-haiku-5-5") : (env.MODEL || "claude-sonnet-5-5"),
+    model: env.MODEL || "claude-sonnet-5-5", // Daniel 8.12.2026: "ultra pametno" i u razgovoru glasom, isti model kao za tekst
     max_tokens: glas ? 450 : 1400,
     stream: true,
     system: SISTEM + (glas ? SISTEM_GLAS : ""),
     messages: poruke,
   };
-  // glasovni režim: bez razmišljanja, inače haiku potroši tokene pre odgovora (prazan "…"), a odgovor stiže za ~2,5 s
+  // glasovni režim: bez razmišljanja, da prva rečenica krene odmah
   if (glas) telo2.thinking = { type: "disabled" };
   if ((env.WEB || "1") === "1") {
     telo2.tools = [{ type: env.WEB_ALAT || "web_search_20250305", name: "web_search", max_uses: glas ? 1 : 3, user_location: { type: "approximate", city: "Belgrade", timezone: TZ } }];
@@ -285,17 +285,21 @@ async function govor(req, env, origin, ip, url) {
   if (t.length > MAX_GOVOR) return greska("Tekst je predug.", 413, origin);
   const stop = await limit(env, ip, "g", t.length, 12000, parseInt(env.GLAS_DNEVNO || "60000", 10) || 60000);
   if (stop) return greska("Glas je za sada pun. Odgovor je ispisan.", 429, origin);
-  // Model menja promenljiva TTS_MODEL (npr. eleven_v3); sajt šalje latinicu (Daniel 6.12.2026: zvuči bolje od ćirilice).
-  const model = env.TTS_MODEL || "eleven_multilingual_v2";
-  let r;
-  try {
-    r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${env.VOICE_ID || GLAS}/stream?output_format=mp3_44100_64&optimize_streaming_latency=2`, {
-      method: "POST",
-      headers: { "xi-api-key": env.ELEVENLABS_KEY, "Content-Type": "application/json", Accept: "audio/mpeg" },
-      body: JSON.stringify(Object.assign({ text: t, model_id: model, voice_settings: { stability: 0.4, similarity_boost: 0.85, style: 0.3, use_speaker_boost: true, speed: Math.min(1.2, Math.max(0.7, parseFloat(env.TTS_BRZINA || "0.9") || 0.9)) } }, /^eleven_(v3|flash_v2_5|turbo_v2_5)/.test(model) ? { language_code: "sr" } : {})),
-    });
-  } catch (e) { return greska("Glas trenutno nije dostupan.", 502, origin); }
-  if (!r.ok || !r.body) return greska("Glas trenutno nije dostupan.", 502, origin);
+  // Daniel 8.12.2026: identičan glas kao "Prestonica uživo" rilsovi: isti glas I isti model (eleven_v4).
+  // Promenljiva TTS_MODEL se namerno ne koristi, da niko slučajno ne vrati drugi model; rezervni modeli samo ako v4 ne odgovori.
+  const brz = Math.min(1.2, Math.max(0.7, parseFloat(env.TTS_BRZINA || "0.9") || 0.9));
+  let r = null;
+  for (const model of ["eleven_v4", "eleven_v3", "eleven_multilingual_v2"]) {
+    try {
+      r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${GLAS}/stream?output_format=mp3_44100_64&optimize_streaming_latency=3`, {
+        method: "POST",
+        headers: { "xi-api-key": env.ELEVENLABS_KEY, "Content-Type": "application/json", Accept: "audio/mpeg" },
+        body: JSON.stringify(Object.assign({ text: model === "eleven_multilingual_v2" ? t : t.replace(/<break[^>]*>/g, ""), model_id: model, voice_settings: { stability: 0.45, similarity_boost: 0.85, style: 0.3, use_speaker_boost: true, speed: brz } }, model === "eleven_multilingual_v2" ? {} : { language_code: "sr" })),
+      });
+    } catch (e) { r = null; }
+    if (r && r.ok && r.body) break;
+  }
+  if (!r || !r.ok || !r.body) return greska("Glas trenutno nije dostupan.", 502, origin);
   return new Response(r.body, { status: 200, headers: hdr(origin, { "Content-Type": "audio/mpeg" }) });
 }
 
