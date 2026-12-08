@@ -40,7 +40,7 @@
   "kamatne stope evro krediti"
  ],
  "published": "2026-12-07T12:47:13.763664+00:00",
- "updated": "2026-12-07T12:47:13.763664+00:00",
+ "updated": "2026-12-08T01:15:24.468063+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,18 @@
    "url": "https://www.b92.net/biz/svet/vesti/291319/ecb-verovatno-povecati-kamate-u-decembru/vest",
    "title": "\"ECB verovatno povećati kamate u decembru\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4447071-veruje-se-da-ce-ecb-povecati-kamate-u-decembru",
+   "title": "Veruje se da će ECB povećati kamate u decembru",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Guverner Banke Francuske smatra da će Evropska centralna banka verovatno povećati kamate u decembru",
-  "\"ECB verovatno povećati kamate u decembru\""
+  "\"ECB verovatno povećati kamate u decembru\"",
+  "Veruje se da će ECB povećati kamate u decembru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "local": false,
   "alt": "city buildings under white sky during daytime",
   "link": "https://unsplash.com/@cmophoto"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
