@@ -35,7 +35,7 @@
   "marihuana i kokain zaplenjeni beograd"
  ],
  "published": "2026-12-07T15:01:07.069075+00:00",
- "updated": "2026-12-08T15:23:06.445361+00:00",
+ "updated": "2026-12-08T15:38:02.318599+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -78,6 +78,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4447816-pronadjena-improvizovana-laboratorija-marihuane-u-sapcu-uhapsen-muskarac",
    "title": "Pronađena improvizovana laboratorija marihuane u Šapcu: Uhapšen muškarac",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/304585/sabacka-policija-otkrila-laboratoriju-za-uzgoj-marihuane-i-uhapsila-muskarca/vest",
+   "title": "Šabačka policija otkrila laboratoriju za uzgoj marihuane i uhapsila muškarca",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10185738/u-sapcu-otkrivena-laboratorija-droge",
+   "title": "U ŠAPCU OTKRIVENA LABORATORIJA DROGE: Evo šta je sve pronađeno unutra!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -87,7 +99,9 @@
   "Policija u Kraljevu zaplenila više od dva kilograma kokaina, uhapšen muškarac",
   "Pančevačka policija zaplenila skoro dva kilograma marihune, uhapšen muškarac",
   "U stanu u Pančevu pronađena marihuana i kokain: Uhapšen mladić",
-  "Pronađena improvizovana laboratorija marihuane u Šapcu: Uhapšen muškarac"
+  "Pronađena improvizovana laboratorija marihuane u Šapcu: Uhapšen muškarac",
+  "Šabačka policija otkrila laboratoriju za uzgoj marihuane i uhapsila muškarca",
+  "U ŠAPCU OTKRIVENA LABORATORIJA DROGE: Evo šta je sve pronađeno unutra!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +113,6 @@
   "local": true,
   "alt": "Policija u Beogradu zaplenila 21 kilogram marihuane i 500 grama kokaina"
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }

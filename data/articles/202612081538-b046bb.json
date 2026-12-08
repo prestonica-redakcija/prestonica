@@ -42,7 +42,7 @@
   "koliko škola radi redovno danas"
  ],
  "published": "2026-12-08T14:38:24.678416+00:00",
- "updated": "2026-12-08T15:23:06.445361+00:00",
+ "updated": "2026-12-08T15:38:02.318599+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -85,6 +85,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4447784-ministarstvo-prosvete-o-danasnjem-radu-skola-u-srbiji-evo-kako-se-odvijala-nastava",
    "title": "Ministarstvo prosvete o današnjem radu škola u Srbiji: Evo kako se odvijala nastava",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/ministarstvo-prosvete-sve-vise-skola-u-srbiji-vraca-se-redovnoj-nastavi-broj-skola-koje-rade-onlajn-smanjen-na-205",
+   "title": "Ministarstvo prosvete: Sve više škola u Srbiji vraća se redovnoj nastavi, broj škola koje rade onlajn smanjen na 205",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -94,7 +100,8 @@
   "Oglasilo se Ministarstvo prosvete; Evo kako su danas radile škole",
   "Ministarstvo: U najvećem broju škola nastava danas u redovnom režimu",
   "Ministarstvo prosvete: U najvećem broju škola u Srbiji nastava se danas odvijala u redovnom režimu",
-  "Ministarstvo prosvete o današnjem radu škola u Srbiji: Evo kako se odvijala nastava"
+  "Ministarstvo prosvete o današnjem radu škola u Srbiji: Evo kako se odvijala nastava",
+  "Ministarstvo prosvete: Sve više škola u Srbiji vraća se redovnoj nastavi, broj škola koje rade onlajn smanjen na 205"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -107,6 +114,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:%C5%BDivorad_Nastasijevi%C4%87_kao_%C4%91ak_Umetni%C4%8Dko-zanatske_%C5%A1kole_u_Beogradu,_1908.jpg",
   "alt": "Beograd: 166 škola radi redovno, nastava na daljinu u 109 škola nakon poledice"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
