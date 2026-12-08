@@ -36,7 +36,7 @@
   "kosovska policija saobraćaj poseta"
  ],
  "published": "2026-12-07T12:02:48.616603+00:00",
- "updated": "2026-12-08T16:07:47.642229+00:00",
+ "updated": "2026-12-08T16:23:17.579163+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -49,11 +49,25 @@
    "url": "https://www.kosovo-online.com/vesti/politika/zoran-milanovic-sutra-i-prekosutra-u-zvanicnoj-poseti-kosovu-8-12-2026",
    "title": "Zoran Milanović 9. i 10. decembra u zvaničnoj poseti Kosovu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4447852-zoran-milanovic-9-i-10-decembra-u-poseti-kosovu",
+   "title": "Zoran Milanović 9. i 10. decembra u poseti Kosovu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/region/zoran-milanovic-od-sutra-u-dvodnevnoj-poseti-kosovu/",
+   "title": "Zoran Milanović od sutra u dvodnevnoj poseti Kosovu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Policija najavila privremene obustave saobraćaja zbog posete Marte Kos",
-  "Zoran Milanović 9. i 10. decembra u zvaničnoj poseti Kosovu"
+  "Zoran Milanović 9. i 10. decembra u zvaničnoj poseti Kosovu",
+  "Zoran Milanović 9. i 10. decembra u poseti Kosovu",
+  "Zoran Milanović od sutra u dvodnevnoj poseti Kosovu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,6 +80,6 @@
   "alt": "a police officer standing next to a van",
   "link": "https://unsplash.com/@kyantijhuis"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
