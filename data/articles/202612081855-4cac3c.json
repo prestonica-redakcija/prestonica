@@ -46,7 +46,7 @@
   "napad na izbornu komisiju severna mitrovica"
  ],
  "published": "2026-12-08T17:55:17.285158+00:00",
- "updated": "2026-12-08T19:54:18.196335+00:00",
+ "updated": "2026-12-08T20:09:09.639723+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -65,12 +65,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4447965-umro-miodrag-brkljac",
    "title": "Umro Miodrag Brkljač",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1633958/umro-miodrag-brkljac",
+   "title": "Umro Miodrag Brkljač!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Preminuo advokat Miodrag Brkljač – „Blistavi pravnički um“",
   "Preminuo advokat Miodrag Brkljač – „Blistavi pravnički um“",
-  "Umro Miodrag Brkljač"
+  "Umro Miodrag Brkljač",
+  "Umro Miodrag Brkljač!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,6 +90,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Severna_Mitrovica.jpg",
   "alt": "Preminuo advokat Miodrag Brkljač, nekadašnji sudija i tužilac na Kosovu i Metohiji"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
