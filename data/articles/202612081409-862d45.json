@@ -57,19 +57,11 @@
  "hidden": false,
  "score_at_pub": 3.04,
  "image": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dragoslav_Bokan_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "credit": "Wikimedia Commons / Pidge Copetti / CC BY-SA 4.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Dragoslav_Bokan_(2013).jpg",
-  "osoba": "Dragoslav Bokan",
+  "src": "foto/skupstina.jpg",
+  "credit": "Pexels / Esma Nur Büyükgüçlü",
+  "ilustracija": true,
+  "local": true,
   "alt": "Jovanov tvrdi da se u Skupštini Srbije zbog selidbe kancelarija ne radi"
  },
- "provera": [
-  {
-   "tip": "slika",
-   "ozbiljnost": "visoka",
-   "opis": "Na slici je Dragoslav Bokan, a ta osoba nije u naslovu ni leadu"
-  }
- ]
+ "provera": []
 }
