@@ -43,17 +43,31 @@
   "model koji spaja a ne deli"
  ],
  "published": "2026-12-08T11:25:05.049491+00:00",
- "updated": "2026-12-08T11:25:05.049491+00:00",
+ "updated": "2026-12-08T11:39:51.331399+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/politika/saznajemo-sastanak-predstavnika-studentskog-pokreta-i-studentske-liste-oko-izbora-mandatara-sutra-u-18-sati/",
    "title": "SAZNAJEMO Sastanak predstavnika Studentskog pokreta i Studentske liste oko izbora mandatara sutra u 18 sati",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10185333/kako-bi-se-po-predlogu-studentske-liste-birao-mandatar-za-sastav-nove-vlade-srbije",
+   "title": "SASTAJU SE STUDENTSKI POKRET I STUDENTSKA LISTA: Na dnevnom redu model izbora mandatara, Šoškić se vraća u trku za premijera?",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4447628-nova-sutra-sastanak-studentskog-pokreta-i-studentske-liste-oko-izbora-mandatara-poznata-u-satnica",
+   "title": "Nova: Sutra sastanak Studentskog pokreta i Studentske liste oko izbora mandatara, poznata satnica",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "SAZNAJEMO Sastanak predstavnika Studentskog pokreta i Studentske liste oko izbora mandatara sutra u 18 sati"
+  "SAZNAJEMO Sastanak predstavnika Studentskog pokreta i Studentske liste oko izbora mandatara sutra u 18 sati",
+  "SASTAJU SE STUDENTSKI POKRET I STUDENTSKA LISTA: Na dnevnom redu model izbora mandatara, Šoškić se vraća u trku za premijera?",
+  "Nova: Sutra sastanak Studentskog pokreta i Studentske liste oko izbora mandatara, poznata satnica"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +80,7 @@
   "link": "https://commons.wikimedia.org/wiki/File:Dejan_%C5%A0o%C5%A1ki%C4%87.png",
   "osoba": "Dejan Šoškić",
   "alt": "Studentski pokret i Studentska lista sutra o izboru mandatara, u igri i Dejan Šoškić"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
