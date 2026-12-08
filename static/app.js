@@ -1363,7 +1363,11 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
     });
     [].slice.call(lista.querySelectorAll("button")).forEach(function (b, k) { b.classList.toggle("on", k === n); });
     var akt = lista.children[n];
-    if (akt && akt.scrollIntoView) akt.scrollIntoView({ block: "nearest", inline: "nearest", behavior: RM ? "auto" : "smooth" });
+    // samo traka sa listom se pomera vodoravno; stranica ostaje gde ju je čitalac ostavio
+    if (akt && lista.scrollWidth > lista.clientWidth) {
+      var cilj = akt.offsetLeft - (lista.clientWidth - akt.offsetWidth) / 2;
+      try { lista.scrollTo({ left: Math.max(0, cilj), behavior: RM ? "auto" : "smooth" }); } catch (e) { lista.scrollLeft = Math.max(0, cilj); }
+    }
     tajmer(rucno);
   }
   function tajmer(rucno) {
