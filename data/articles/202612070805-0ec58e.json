@@ -42,7 +42,7 @@
   "city expert analiza cene stanova"
  ],
  "published": "2026-12-07T07:05:16.360392+00:00",
- "updated": "2026-12-08T07:12:00.089560+00:00",
+ "updated": "2026-12-08T09:52:26.740575+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
@@ -61,12 +61,19 @@
    "url": "https://forbes.n1info.rs/novac/preokret-na-trzistu-nekretnina-cene-starogradnje-u-sad-blizu-su-pada/",
    "title": "Preokret na tržištu nekretnina? Cene starogradnje u SAD „blizu“ su pada",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1678662/vesti-trzista-ovo-cene-nafte-danas",
+   "title": "VESTI SA TRŽIŠTA: Ovo su cene nafte danas",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Pad cena od 30 odsto nije realan scenario: Šta će se menjati na tržištu nekretnina?",
   "Da li je realan pad cena nekretnina od 30 odsto?",
-  "Preokret na tržištu nekretnina? Cene starogradnje u SAD „blizu“ su pada"
+  "Preokret na tržištu nekretnina? Cene starogradnje u SAD „blizu“ su pada",
+  "VESTI SA TRŽIŠTA: Ovo su cene nafte danas"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "local": true,
   "alt": "Pad cena stanova od 30 odsto malo verovatan, ocenjuje City Expert; moguća korekcija"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
