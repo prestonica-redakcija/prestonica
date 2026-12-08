@@ -41,7 +41,7 @@
   "vrtlarska ulica grejanje"
  ],
  "published": "2026-12-08T12:24:36.727139+00:00",
- "updated": "2026-12-08T12:24:36.727139+00:00",
+ "updated": "2026-12-08T12:54:20.979410+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -54,11 +54,18 @@
    "url": "https://www.kurir.rs/vesti/beograd/10185216/centar-zemuna-bez-grejanja",
    "title": "OVI DELOVI ZEMUNA OPET SU BEZ GREJANJA: Kvar je sada u Aleksandra Dubčeka",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/delovi-zemuna-bez-grejanja-zbog-kvara-na-magistralnom-cevovodu/",
+   "title": "Delovi Zemuna bez grejanja zbog kvara na magistralnom cevovodu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Kvar na cevovodu ostavio delove Zemuna bez grejanja",
-  "OVI DELOVI ZEMUNA OPET SU BEZ GREJANJA: Kvar je sada u Aleksandra Dubčeka"
+  "OVI DELOVI ZEMUNA OPET SU BEZ GREJANJA: Kvar je sada u Aleksandra Dubčeka",
+  "Delovi Zemuna bez grejanja zbog kvara na magistralnom cevovodu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,5 +77,7 @@
   "local": false,
   "alt": "a blue pipe laying on top of a pile of dirt",
   "link": "https://unsplash.com/@rgreen"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
