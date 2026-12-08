@@ -2845,3 +2845,19 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 8px rgba(0,0,0,.5)}
 @media (min-width:761px){.st-row li{flex-basis:23%}}
 @media (prefers-reduced-motion:reduce){.st-tag i{animation:none}}
+
+/* === v9: AI asistent, pregledni odgovori: vodeća rečenica, oznake blokova, tačke sa crvenim markerom === */
+.pa-txt .pa-lead{font-size:15.5px;line-height:1.45;margin-bottom:10px}
+.pa-txt .pa-lead b{font-weight:700}
+.pa-txt .pa-sec{margin:12px 0 5px;font:800 10.5px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brand);display:flex;align-items:center;gap:8px}
+.pa-txt .pa-sec::after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--brand) 25%,transparent)}
+.pa-txt .pa-ul,.pa-txt .pa-ol{margin:0 0 6px;padding:0;list-style:none}
+.pa-txt .pa-ul li,.pa-txt .pa-ol li{position:relative;padding:5px 0 5px 20px;line-height:1.42;border-bottom:1px dashed color-mix(in srgb,var(--ink) 9%,transparent)}
+.pa-txt .pa-ul li:last-child,.pa-txt .pa-ol li:last-child{border-bottom:0}
+.pa-txt .pa-ul li::before{content:"";position:absolute;left:4px;top:12px;width:7px;height:7px;border-radius:2px;background:var(--brand);transform:rotate(45deg)}
+.pa-txt .pa-ol{counter-reset:k}
+.pa-txt .pa-ol li{counter-increment:k;padding-left:28px}
+.pa-txt .pa-ol li::before{content:counter(k);position:absolute;left:0;top:5px;width:19px;height:19px;border-radius:50%;background:var(--navy);color:#fff;font:800 10.5px/19px var(--sans);text-align:center}
+.pa-txt li b{color:var(--ink);background:color-mix(in srgb,var(--brand) 10%,transparent);padding:0 3px;border-radius:3px}
+.pa-txt .pa-kraj{margin:10px 0 0;padding:9px 11px;border-radius:10px;background:color-mix(in srgb,var(--navy) 7%,transparent);border-left:3px solid var(--brand);line-height:1.4}
+.pa-txt .pa-kraj span{display:block;font:800 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin-bottom:4px}
