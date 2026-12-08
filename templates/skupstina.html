@@ -3,27 +3,28 @@
 {% block desc %}Skupština Srbije uživo: prenos sednica, razgovor čitalaca i sve vesti, objave i snimci o radu parlamenta na jednom mestu.{% endblock %}
 {% block main %}
 <section class="sk-top">
+  {% set uzivo = sk.yt and sk.live == 'live' and not sk.nedostupan %}
+  {% set snimak = sk.yt and not uzivo and not sk.nedostupan %}
+  {% set zamena = sk_nas if (not uzivo and not snimak and sk_nas) else None %}
   <div class="sk-head">
-    <span class="eyebrow" id="sk-stanje">{% if sk.live == 'live' and not sk.nedostupan %}<i class="pulse"></i> Uživo{% elif sk.nedostupan and sk_nas %}Skupština danas · snimak Prestonice{% elif sk.nedostupan %}Prenos nije dostupan{% else %}Snimak poslednjeg prenosa{% endif %}</span>
+    <span class="eyebrow" id="sk-stanje">{% if uzivo %}<i class="pulse"></i> Uživo{% elif snimak %}Poslednji snimak Skupštine{% if sk_datum %} · {{ sk_datum }}{% endif %}{% elif zamena %}Skupština danas · snimak Prestonice{% else %}Prenos nije dostupan{% endif %}</span>
     <h1>Skupština Srbije</h1>
-    <p id="sk-naslov">{{ sk.naslov or 'Prenos sednica Narodne skupštine i razgovor čitalaca u realnom vremenu.' }}</p>
+    <p id="sk-naslov">{{ sk.naslov if (uzivo or snimak) and sk.naslov else 'Prenos sednica Narodne skupštine i razgovor čitalaca u realnom vremenu.' }}</p>
   </div>
   <div class="sk-stage">
     <div class="sk-player">
-      {% set prenos = sk.yt and not sk.nedostupan %}
-      {% set zamena = sk_nas if (not prenos and sk_nas) else None %}
-      <div class="sk-frame" id="sk-frame" data-yt="{{ sk.yt if prenos else '' }}" data-live="{{ '1' if sk.live == 'live' else '0' }}">
-        {% if prenos %}
-        <iframe id="sk-iframe" src="https://www.youtube-nocookie.com/embed/{{ sk.yt }}?rel=0&amp;playsinline=1{% if sk.live == 'live' %}&amp;autoplay=1&amp;mute=1{% endif %}" title="Prenos sednice Narodne skupštine" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <div class="sk-frame" id="sk-frame" data-yt="{{ sk.yt if (uzivo or snimak) else '' }}" data-live="{{ '1' if uzivo else '0' }}">
+        {% if uzivo or snimak %}
+        <iframe id="sk-iframe" src="https://www.youtube-nocookie.com/embed/{{ sk.yt }}?rel=0&amp;playsinline=1{% if uzivo %}&amp;autoplay=1&amp;mute=1{% endif %}" title="{{ 'Prenos sednice Narodne skupštine uživo' if uzivo else sk.naslov or 'Poslednji snimak Narodne skupštine' }}" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         {% elif zamena %}
         <iframe src="https://www.youtube-nocookie.com/embed/{{ zamena.id }}?rel=0&amp;playsinline=1" title="{{ zamena.naslov }}" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         {% else %}
-        <div class="sk-empty">{% if sk.nedostupan %}Skupština je uklonila snimak ovog prenosa sa svog kanala. Sednicu možete pratiti na zvaničnoj stranici prenosa, a ispod su vesti i objave sa sednice.{% else %}Sednica trenutno nije u toku. Stranica se sama osvežava čim prenos počne.{% endif %}</div>
+        <div class="sk-empty">Sednica trenutno nije u toku. Stranica sama prelazi na prenos uživo čim Skupština počne da emituje.</div>
         {% endif %}
       </div>
       <div class="sk-credit">
-        <span>{% if zamena %}Snimak sednice: <b>Prestonica</b>{% else %}Prenos: Narodna skupština Republike Srbije{% endif %}</span>
-        <a href="https://www.parlament.gov.rs/prenosi/sednice-narodne-skupstine.2083.html" target="_blank" rel="noopener">Zvanična stranica prenosa ↗</a>
+        <span id="sk-izvor">{% if zamena %}Snimak sednice: <b>Prestonica</b>{% elif snimak %}Snimak: Narodna skupština Republike Srbije{% else %}Prenos: Narodna skupština Republike Srbije{% endif %}</span>
+        <a href="https://www.youtube.com/@ParlamentSrbija" target="_blank" rel="noopener">Kanal Skupštine na YouTube-u ↗</a>
       </div>
     </div>
     <aside class="sk-chat" id="sk-chat" data-api="/api/ankete/chat" aria-label="Razgovor uživo">
@@ -188,21 +189,49 @@ form.addEventListener("submit",function(e){
 });
 ucitaj();
 
-// prenos: proverava da li je Skupština postavila novi snimak, bez ponovnog učitavanja stranice
-var fr=document.getElementById("sk-frame");
-function prenos(){
+// Glavni plejer: uživo čim Skupština počne da emituje, a kad prenosa nema, poslednji snimak sa kanala.
+// 1) Stanje portala (uzivo.json, osvežava se na svakih nekoliko minuta).
+// 2) Brza provera u pregledaču: skriveni YouTube plejer za "trenutni prenos kanala" javlja čim kanal krene uživo.
+var fr=document.getElementById("sk-frame"), KANAL="UCghngrfQwzJ4aaPZ-UgNIZQ";
+var stanje=document.getElementById("sk-stanje"), naslovEl=document.getElementById("sk-naslov"), izvor=document.getElementById("sk-izvor");
+function postavi(yt,uzivo,naslov){
+  if(!yt||!/^[A-Za-z0-9_-]{11}$/.test(yt))return;
+  var bio=fr.getAttribute("data-live")==="1";
+  if(yt===fr.getAttribute("data-yt")&&bio===!!uzivo)return;
+  if(bio&&!uzivo&&brzoLive&&Date.now()-brzoLive<300000)return; // brza provera je upravo videla prenos; sačekaj da portal sustigne
+  fr.setAttribute("data-yt",yt); fr.setAttribute("data-live",uzivo?"1":"0");
+  fr.innerHTML='<iframe id="sk-iframe" src="https://www.youtube-nocookie.com/embed/'+yt+'?rel=0&playsinline=1'+(uzivo?'&autoplay=1&mute=1':'')+'" title="'+(uzivo?'Prenos sednice Narodne skupštine uživo':'Poslednji snimak Narodne skupštine')+'" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+  stanje.innerHTML=uzivo?'<i class="pulse"></i> Uživo':'Poslednji snimak Skupštine';
+  if(naslov)naslovEl.textContent=naslov.charAt(0).toUpperCase()+naslov.slice(1);
+  izvor.textContent=uzivo?"Prenos: Narodna skupština Republike Srbije":"Snimak: Narodna skupština Republike Srbije";
+}
+function portal(){
   if(document.hidden)return;
-  fetch("/api/ankete/prenos",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){
-    if(!j||!j.yt)return;
-    if(j.naslov)document.getElementById("sk-naslov").textContent=j.naslov.charAt(0).toUpperCase()+j.naslov.slice(1);
-    if(j.yt!==fr.getAttribute("data-yt")){
-      fr.setAttribute("data-yt",j.yt);
-      fr.innerHTML='<iframe id="sk-iframe" src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(j.yt)+'?rel=0&playsinline=1&autoplay=1&mute=1" title="Prenos sednice Narodne skupštine" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
-      document.getElementById("sk-stanje").innerHTML='<i class="pulse"></i> Novi prenos';
-    }
+  fetch("{{ root }}uzivo.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){
+    var s=j&&j.sk; if(!s||!s.yt||s.nedostupan)return;
+    postavi(s.yt,!!s.live,s.naslov);
   }).catch(function(){});
 }
-setInterval(prenos,90000);
+var brzoLive=0, proba=null, probaBox=null;
+function brzo(){
+  if(document.hidden||fr.getAttribute("data-live")==="1"||!(window.YT&&YT.Player))return;
+  if(proba){try{proba.destroy()}catch(e){} proba=null}
+  if(!probaBox){probaBox=document.createElement("div");probaBox.style.cssText="position:absolute;width:1px;height:1px;overflow:hidden;left:-9999px;top:0";document.body.appendChild(probaBox)}
+  var d=document.createElement("div"); probaBox.innerHTML=""; probaBox.appendChild(d);
+  proba=new YT.Player(d,{width:1,height:1,host:"https://www.youtube-nocookie.com",
+    videoId:"live_stream",playerVars:{channel:KANAL,mute:1,playsinline:1,autoplay:0},
+    events:{onReady:function(e){
+      var v={}; try{v=e.target.getVideoData()||{}}catch(x){}
+      if(v.isLive&&v.video_id){brzoLive=Date.now();postavi(v.video_id,true,v.title||"")}
+      setTimeout(function(){try{e.target.destroy()}catch(x){} proba=null},1500);
+    },onError:function(e){try{e.target.destroy()}catch(x){} proba=null}}});
+}
+(function(){var t=document.createElement("script");t.src="https://www.youtube.com/iframe_api";t.async=true;
+  var stari=window.onYouTubeIframeAPIReady; window.onYouTubeIframeAPIReady=function(){if(stari)stari();brzo()};
+  document.head.appendChild(t)})();
+setInterval(portal,60000);
+setInterval(brzo,120000);
+document.addEventListener("visibilitychange",function(){if(!document.hidden){portal();brzo()}});
 
 var rm=document.getElementById("sk-rows-more");if(rm)rm.addEventListener("click",function(){document.getElementById("sk-rows").classList.remove("zatvoreno");rm.parentNode.hidden=true});
 document.querySelectorAll("[data-sk-more]").forEach(function(b){b.addEventListener("click",function(){var c=[].slice.call(document.querySelectorAll(b.getAttribute("data-sk-more")+"[hidden]"));c.slice(0,12).forEach(function(x){x.hidden=false});if(c.length<=12)b.parentNode.hidden=true})});

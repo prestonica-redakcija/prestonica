@@ -298,7 +298,14 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     # Videoteka Skupštine: svi snimci od 1. novembra (Skupština briše svoje prenose, ovo je trajan zapis)
     from . import videoteka as _vt
     _vtk = _vt.sastavi(root, state, tz, pravila.blokira)
-    render("skupstina.html", "skupstina.html", sk=state.get("skupstina") or {}, sk_vesti=_ski["vesti"][:40], sk_objave=_ski["objave"][:30],
+    _skd = ""
+    if _sks.get("objavljen"):
+        try:
+            _o = parse_iso(_sks["objavljen"]).astimezone(tz)
+            _skd = f"{_o.day}. {_vt._MESECI_G[_o.month - 1]} u {_o:%H:%M}"
+        except Exception:
+            _skd = ""
+    render("skupstina.html", "skupstina.html", sk=_sks, sk_datum=_skd, sk_vesti=_ski["vesti"][:40], sk_objave=_ski["objave"][:30],
            sk_nasi=_ski["nasi"][:9], sk_nas=_sk_nas, sk_vteka=_vtk[:6], sk_vteka_n=len(_vtk),
            sk_snimci=_ski["snimci"][:12], active="skupstina", title="Skupština uživo", kom=cfg.portal.get("komentari") or {})
     if _vtk:
@@ -428,7 +435,7 @@ def uzivo_podaci(arts: list[dict], rubrike: dict, state: dict, tz, n: int = 30) 
         "gen": now_utc().isoformat(timespec="seconds"),
         "rub": {k: v.get("naziv", k) for k, v in rubrike.items()},
         "sk": {"live": bool(sk.get("yt")) and sk.get("live") == "live" and not sk.get("nedostupan"), "yt": sk.get("yt", ""),
-               "naslov": sk.get("naslov", "")},
+               "naslov": sk.get("naslov", ""), "nedostupan": bool(sk.get("nedostupan"))},
         "items": items,
     }
 
