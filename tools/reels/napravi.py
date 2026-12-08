@@ -103,6 +103,21 @@ html = ((AL / "tpl.html").read_text(encoding="utf-8")
         .replace("%CFG%", json.dumps(cfg)).replace("%WORDS%", json.dumps(reci, ensure_ascii=False)))
 (RAD / "rils.html").write_text(html, encoding="utf-8")
 
+
+# PREGLED=2,9,16 : samo kadrovi u tim sekundama (pregled_XX.jpg), bez videa
+if os.environ.get("PREGLED"):
+    async def pregled():
+        from playwright.async_api import async_playwright
+        async with async_playwright() as p:
+            b = await p.chromium.launch(args=["--no-sandbox"])
+            pg = await (await b.new_context(viewport={"width": 540, "height": 960}, device_scale_factor=2)).new_page()
+            await pg.goto((RAD / "rils.html").as_uri()); await pg.wait_for_timeout(2500); await pg.evaluate("document.fonts.ready")
+            print("dno kartica (mora <= 750):", await pg.evaluate("fit()"))
+            for k, s in enumerate(os.environ["PREGLED"].split(",")):
+                await pg.evaluate(f"render({float(s)})"); await pg.screenshot(path=str(RAD / f"pregled_{k:02d}.jpg"), type="jpeg", quality=90)
+            await b.close()
+    asyncio.run(pregled()); sys.exit(0)
+
 # 4. kadrovi, u tri paralelna procesa
 okviri = RAD / "fr"; okviri.mkdir(exist_ok=True)
 ukupno = int(END * FPS)
@@ -113,7 +128,7 @@ async def renderuj(od, do):
         if os.path.exists("/usr/bin/google-chrome"): kw["executable_path"] = "/usr/bin/google-chrome"
         b = await p.chromium.launch(**kw)
         pg = await (await b.new_context(viewport={"width": 540, "height": 960}, device_scale_factor=2)).new_page()
-        await pg.goto((RAD / "rils.html").as_uri()); await pg.wait_for_timeout(2500); await pg.evaluate("document.fonts.ready")
+        await pg.goto((RAD / "rils.html").as_uri()); await pg.wait_for_timeout(2500); await pg.evaluate("document.fonts.ready"); await pg.evaluate("fit()")
         for f in range(od, do):
             await pg.evaluate(f"render({f/FPS})")
             await pg.screenshot(path=str(okviri / f"{f:05d}.jpg"), type="jpeg", quality=92)
