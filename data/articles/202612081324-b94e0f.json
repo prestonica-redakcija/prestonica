@@ -41,17 +41,31 @@
   "banca intesa prognoza bdp"
  ],
  "published": "2026-12-08T12:24:36.727139+00:00",
- "updated": "2026-12-08T12:24:36.727139+00:00",
+ "updated": "2026-12-08T12:39:24.267559+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
    "url": "https://biznis.rs/vesti/srbija/srbija-ulazi-u-2027-sa-rastom-od-cetiri-odsto-ali-i-skupljim-novcem/",
    "title": "Srbija ulazi u 2027. sa rastom od četiri odsto, ali i skupljim novcem",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/304444/nemacke-kompanije-ulaze-u-2027-bez-optimizma-samo-16-odsto-ocekuje-poboljsanje/vest",
+   "title": "Nemačke kompanije ulaze u 2027. bez optimizma, samo 16 odsto očekuje poboljšanje",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/291622/nemacke-kompanije-ulaze-u-2027-bez-optimizma-samo-16-odsto-ocekuje-poboljsanje/vest",
+   "title": "Nemačke kompanije očekuju pogoršanje situacije",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Srbija ulazi u 2027. sa rastom od četiri odsto, ali i skupljim novcem"
+  "Srbija ulazi u 2027. sa rastom od četiri odsto, ali i skupljim novcem",
+  "Nemačke kompanije ulaze u 2027. bez optimizma, samo 16 odsto očekuje poboljšanje",
+  "Nemačke kompanije očekuju pogoršanje situacije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +77,7 @@
   "local": false,
   "alt": "A harbor with boats and a city in the background",
   "link": "https://unsplash.com/@marishphoto"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

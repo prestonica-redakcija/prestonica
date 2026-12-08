@@ -43,7 +43,7 @@
   "afd premijer nemačka"
  ],
  "published": "2026-12-08T12:09:30.073479+00:00",
- "updated": "2026-12-08T12:24:36.727139+00:00",
+ "updated": "2026-12-08T12:39:24.267559+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -74,6 +74,48 @@
    "url": "https://www.telegraf.rs/vesti/svet/4447646-ljubazan-i-samouveren-prodavac-ko-je-ulrih-zigmund-prvi-desnicarski-premijer-nemacke-od-rusenja-nacizma",
    "title": "Ljubazan i samouveren prodavac: Ko je Ulrih Zigmund, prvi desničarski premijer Nemačke od rušenja nacizma",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/world/2026/12/8/kandidat-desnice-preuzeo-vlast-u-njemackoj-pokrajini-prvi-put-od-drugog-svjetskog-rata?traffic_source=rss",
+   "title": "Kandidat desnice preuzeo vlast u njemačkoj pokrajini prvi put od Drugog svjetskog rata",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/krajnje-desnicarska-stranka-afd-blizu-vlasti-u-istocnoj-nemackoj-pokrajini/",
+   "title": "Krajnje desničarska stranka AfD blizu vlasti u istočnoj nemačkoj pokrajini",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/krajnje-desnicarska-stranka-afd-preuzela-vlast-u-istocnoj-nemackoj-pokrajini/",
+   "title": "Krajnje desničarska stranka AfD preuzela vlast u istočnoj nemačkoj pokrajini",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/jedan-glas-nedostajao-za-politicki-zemljotres-u-nemackoj-krajnja-desnica-ima-jos-jednu-sansu-u-saksoniji-anhalt/",
+   "title": "Jedan glas nedostajao za politički zemljotres u Nemačkoj: Krajnja desnica ima još jednu šansu u Saksoniji-Anhalt",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/svet/planeta/1633882/afd-uzela-vlast-u-jednoj-od-pokrajina",
+   "title": "ISTORIJSKI PREOKRET: AfD uzela vlast u jednoj od pokrajina! Krajnja desnica dobila premijera",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10185423/ko-je-ulrih-zigmund-prvi-pokrajinski-premijer-afd-a-u-nemackoj",
+   "title": "UGLAĐENI TRGOVAC SA TEŠKIM OPTUŽBAMA IZA SEBE: Ko je Ulrih Zigmund, prvi ultradesničarski premijer u Nemačkoj od kraja Drugog svetskog rata?",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/ko-je-ulrih-zigmund-prvi-pokrajinski-premijer-afd/",
+   "title": "Ko je Ulrih Zigmund, prvi pokrajinski premijer AfD-a u Nemačkoj",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -81,7 +123,14 @@
   "AfD preuzela vlast u Saksoniji-Anhaltu: Ulrih Zigmund novi premijer",
   "AfD prvi put ima premijera: Ulrih Zigmund na čelu vlade Saksonije-Anhalt",
   "Pao politički tabu u Nemačkoj: AfD preuzima vlast, Zigmund postao premijer Saksonije-Anhalt",
-  "Ljubazan i samouveren prodavac: Ko je Ulrih Zigmund, prvi desničarski premijer Nemačke od rušenja nacizma"
+  "Ljubazan i samouveren prodavac: Ko je Ulrih Zigmund, prvi desničarski premijer Nemačke od rušenja nacizma",
+  "Kandidat desnice preuzeo vlast u njemačkoj pokrajini prvi put od Drugog svjetskog rata",
+  "Krajnje desničarska stranka AfD blizu vlasti u istočnoj nemačkoj pokrajini",
+  "Krajnje desničarska stranka AfD preuzela vlast u istočnoj nemačkoj pokrajini",
+  "Jedan glas nedostajao za politički zemljotres u Nemačkoj: Krajnja desnica ima još jednu šansu u Saksoniji-Anhalt",
+  "ISTORIJSKI PREOKRET: AfD uzela vlast u jednoj od pokrajina! Krajnja desnica dobila premijera",
+  "UGLAĐENI TRGOVAC SA TEŠKIM OPTUŽBAMA IZA SEBE: Ko je Ulrih Zigmund, prvi ultradesničarski premijer u Nemačkoj od kraja Drugog svetskog rata?",
+  "Ko je Ulrih Zigmund, prvi pokrajinski premijer AfD-a u Nemačkoj"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +143,6 @@
   "alt": "A river running through a city next to tall buildings",
   "link": "https://unsplash.com/@mijulshewrote"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 8,
+ "boost": 1.6
 }
