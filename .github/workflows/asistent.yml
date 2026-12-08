@@ -1,0 +1,27 @@
+name: Objava AI asistenta (Cloudflare)
+# Svaka izmena cloudflare/asistent-worker.js na main se sama objavi na Cloudflare.
+# Menja se samo kod; ključevi (ANTHROPIC_API_KEY, ELEVENLABS_KEY), KV baza i ruta ostaju kako su podešeni u Cloudflare-u.
+on:
+  push:
+    branches: [main]
+    paths: ["cloudflare/asistent-worker.js"]
+  workflow_dispatch: {}
+jobs:
+  objavi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Provera sintakse
+        run: node --check cloudflare/asistent-worker.js
+      - name: Objava koda
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_TOKEN }}
+        run: |
+          test -n "$CF_TOKEN" || { echo "Nedostaje tajna CLOUDFLARE_WORKERS_TOKEN"; exit 1; }
+          out=$(curl -sS -X PUT \
+            "https://api.cloudflare.com/client/v4/accounts/5a2f5052ce1d83d1cec90ecf15c0b6fa/workers/scripts/prestonica-asistent/content" \
+            -H "Authorization: Bearer $CF_TOKEN" \
+            -F 'metadata={"main_module":"worker.js"};type=application/json' \
+            -F "worker.js=@cloudflare/asistent-worker.js;type=application/javascript+module")
+          echo "$out" | head -c 600
+          echo "$out" | grep -q '"success":true'
