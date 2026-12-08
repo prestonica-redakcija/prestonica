@@ -40,7 +40,7 @@
   "vrtlarska ulica grejanje"
  ],
  "published": "2026-12-08T14:38:24.678416+00:00",
- "updated": "2026-12-08T14:38:24.678416+00:00",
+ "updated": "2026-12-08T14:53:13.642335+00:00",
  "sources": [
   {
    "name": "N1",
@@ -53,11 +53,18 @@
    "url": "https://nova.rs/vesti/drustvo/u-delu-zemunu-ponovo-hladni-radijatori-posle-visednevnog-smrzavanja-grejanje-smo-imali-samo-30-sati/",
    "title": "U delu Zemunu ponovo hladni radijatori: \"Posle višednevnog smrzavanja grejanje smo imali samo 30 sati\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/beograd/1633872/zemun-ponovo-bez-grejanja",
+   "title": "Ovaj deo Beograda ponovo bez grejanja: Kvar se desio u jednoj ulici",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "\"Posle višednevnog smrzavanja grejanje smo imali samo 30 sati\": U delu Zemunu ponovo hladni radijatori",
-  "U delu Zemunu ponovo hladni radijatori: \"Posle višednevnog smrzavanja grejanje smo imali samo 30 sati\""
+  "U delu Zemunu ponovo hladni radijatori: \"Posle višednevnog smrzavanja grejanje smo imali samo 30 sati\"",
+  "Ovaj deo Beograda ponovo bez grejanja: Kvar se desio u jednoj ulici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "local": false,
   "alt": "Apartment building in a snowy, winter landscape",
   "link": "https://unsplash.com/@panchiosd"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
