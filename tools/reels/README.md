@@ -26,3 +26,5 @@ Daniel, 8.12.2026: svaki dan bar jedan rils od 60 s i jedan od 30 s, sa glasom, 
 - Nikad AI lik stvarne osobe, nikad TV snimci. Likovi u storyline su generičke figure; scena ima oznaku "Ilustracija".
 - Brojevi i citati samo iz članka. Pretnja/navod uvek sa "prema navodima".
 - Bez zvona i otkucaja sata u zvuku. Muzika tiha ispod glasa.
+- SIGURNA ZONA INSTAGRAMA (Daniel, 8.12.2026: "da nikad ne sečemo"): sve bitno (tekst, scena, titl, sat) samo u okviru x 30..468, y 116..750 u 540x960 (x2 = 1080x1920). Gore je zaglavlje Reels i kamera, desno dugmad (lajk, komentar, deli), dole opis, ime i muzika. tpl.html to već poštuje; fit() smanjuje naslov ako bi kartica prešla y 750. Ne pomerati elemente van tog okvira.
+- Brz pregled bez videa: PREGLED=10,22,40 python3 tools/reels/napravi.py <folder> (pravi pregled_XX.jpg i ispisuje dno kartica; mora biti do 750).
