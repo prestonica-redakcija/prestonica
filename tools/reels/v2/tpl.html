@@ -3,7 +3,7 @@
 /* Prestonica uživo v2 (9.12.2026). Platno 540x960 (x2 = 1080x1920).
    SIGURNA ZONA INSTAGRAMA (izmereno na iPhone-u 9.12.2026): telefon je uži od 9:16, pa Instagram odseca ~49 px levo i desno.
    Gornji deo (y 116..560): x 56..484. Donji deo (y 560..750): desno su ikone (lajk, komentar, deli) od x ~435, pa sve centrirano u x 105..435.
-   Raspored je simetričan oko x 270: traka 116..164 · grafika 182..480 · titl 512..556 · naslov 572..750. proveri() to proverava. */
+   Raspored je simetričan oko x 270: traka 116..164 · grafika 182..480 · titl u dva reda 496..578 · naslov 594..750. proveri() to proverava. */
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:540px;height:960px;overflow:hidden;background:#05070d}
 #s{position:relative;width:540px;height:960px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
@@ -32,10 +32,10 @@ html,body{width:540px;height:960px;overflow:hidden;background:#05070d}
 .glass{background:linear-gradient(160deg,rgba(14,22,44,.84),rgba(7,11,24,.80));border:1px solid rgba(255,255,255,.13);border-radius:16px;box-shadow:0 20px 50px -20px rgba(0,0,0,.6)}
 .lbl{font:800 10.5px/1 Inter;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.66)}
 /* titl */
-.sub{position:absolute;left:105px;width:330px;top:512px;height:44px;z-index:15;display:flex;align-items:center;justify-content:center;gap:6px;font:800 25px/1 Inter;letter-spacing:-.01em;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.7)}
-.sub span{padding:5px 6px 6px;border-radius:7px}.sub span.on{background:var(--yel);color:var(--navy);text-shadow:none}
+.sub{position:absolute;left:105px;width:330px;top:496px;height:82px;z-index:15;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;font:800 25px/1 Inter;letter-spacing:-.01em;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.sub .red{display:flex;justify-content:center;gap:5px;height:38px;align-items:center}.sub span{padding:4px 6px 5px;border-radius:7px;transition:none}.sub span.posle{opacity:.5}.sub span.on{background:var(--yel);color:var(--navy);text-shadow:none}
 /* naslov */
-.card{position:absolute;left:105px;width:330px;top:572px;z-index:14;opacity:0;text-align:center}
+.card{position:absolute;left:105px;width:330px;top:594px;z-index:14;opacity:0;text-align:center}
 .kick{display:flex;align-items:center;justify-content:center;gap:9px;font:800 11px/1 Inter;letter-spacing:.2em;text-transform:uppercase}
 .kick .bar{width:22px;height:3px;background:var(--red)}.kick .n{font:900 13px/1 Inter;letter-spacing:.04em}.kick .n small{color:rgba(255,255,255,.5);font-size:13px}
 .kick .rub{color:var(--yel)}
@@ -162,7 +162,7 @@ function render(t){
  }
  // ---- titl (grupe do ~22 znaka)
  const cur=WORDS.findIndex(w=>t>=w.s-0.04&&t<w.e+0.22);
- if(t>S[0]-0.1&&t<C.OUT&&cur>=0){ const g=WORDS[cur].g; $('sub').innerHTML=WORDS.filter(w=>w.g===g).map(w=>'<span class="'+(w===WORDS[cur]?'on':'')+'">'+w.w+'</span>').join(''); }
+ if(t>S[0]-0.1&&t<C.OUT&&cur>=0){ const p=WORDS[cur].p, ws=WORDS.filter(w=>w.p===p), gs=[...new Set(ws.map(w=>w.g))]; $('sub').innerHTML=gs.map(g=>'<div class="red">'+ws.filter(w=>w.g===g).map(w=>'<span class="'+(w===WORDS[cur]?'on':(WORDS.indexOf(w)>cur?'posle':''))+'">'+w.w+'</span>').join('')+'</div>').join(''); }
  else $('sub').innerHTML='';
  // ---- prelaz između vesti: crveno + teget sa brojem
  let wp=-1,wi=0; for(let i=1;i<N;i++){const q=(t-(S[i]-0.36))/0.72; if(q>=0&&q<=1){wp=q;wi=i}}

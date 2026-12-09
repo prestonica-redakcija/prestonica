@@ -46,7 +46,7 @@ OUT = pocetak[N + 1] - 0.15
 END = t + 1.4
 print(f"trajanje {END:.1f} s; vesti počinju u {[round(x,2) for x in SEG]}, odjava {OUT:.2f}")
 
-# titl: grupe od nekoliko reči koje staju u jedan red (do ~20 znakova), lomi se posle interpunkcije
+# titl: grupe od nekoliko reči koje staju u jedan red (do ~20 znakova); strana "p" = dva reda titla, vidi tpl.html, lomi se posle interpunkcije
 for w in reci:
     w["w"] = w["w"] if (w["w"].endswith("?") or re.fullmatch(r"\d+\.", w["w"])) else w["w"].rstrip(",.:;")
 # oznaka kraja rečenice iz originalnih reči
@@ -59,6 +59,12 @@ for i, w in enumerate(reci):
     if i > 0 and (reci[i-1]["seg"] != w["seg"] or duz + len(w["w"]) + 1 > 20 or re.search(r"[.:?!,;]$", orig[i-1])):
         g += 1; duz = 0
     w["g"] = g; duz += len(w["w"]) + 1
+# titl u dva reda (Daniel 9.12.): strana = dve grupe iste vesti; prvi red ostaje vidljiv dok se čita drugi
+p = -1; prev = None; ured = 0
+for w in reci:
+    if prev is None or w["seg"] != prev["seg"] or (w["g"] != prev["g"] and ured == 1): p += 1; ured = 0
+    elif w["g"] != prev["g"]: ured = 1
+    w["p"] = p; prev = w
 
 # 2. mediji: snimci u kadrove (1080x1920, 30 fps), fotografije sa dimenzijama
 from PIL import Image
