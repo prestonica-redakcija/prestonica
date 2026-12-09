@@ -41,7 +41,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T12:17:41.514678+00:00",
+ "updated": "2026-12-09T12:32:25.845501+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -234,6 +234,18 @@
    "url": "https://insajder.net/prenosimo/putevi-srbije-veceras-se-ocekuje-led-na-putevima-u-banatu-i-branicevu-sutra-juzno-od-save-i-dunava",
    "title": "Putevi Srbije: Večeras se očekuje led na putevima u Banatu i Braničevu, sutra južno od Save i Dunava",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634010/sneg-i-minus-u-srbiji-sredinom-decembra",
+   "title": "Prvo otopljenje, pa onda drastično zahlađenje: Najavljen novi minus i sneg u Srbiji od ovog datuma",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304809/putevi-srbije-apeluju-na-vozace-da-budu-oprezni-zbog-ledene-kise/vest",
+   "title": "Putevi Srbije apeluju na vozače da budu oprezni zbog ledene kiše",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -268,7 +280,9 @@
   "Marko Čubrilo najavio toplije dane: Temperatura uskoro ide i na 10 stepeni",
   "Putevi Srbije uputili \"poseban oprez\" u vožnji, u delovima Srbije se očekuju ledene padavine",
   "Temperatura ide i do minus 40 – oglasili se stručnjaci, izdata upozorenja VIDEO",
-  "Putevi Srbije: Večeras se očekuje led na putevima u Banatu i Braničevu, sutra južno od Save i Dunava"
+  "Putevi Srbije: Večeras se očekuje led na putevima u Banatu i Braničevu, sutra južno od Save i Dunava",
+  "Prvo otopljenje, pa onda drastično zahlađenje: Najavljen novi minus i sneg u Srbiji od ovog datuma",
+  "Putevi Srbije apeluju na vozače da budu oprezni zbog ledene kiše"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -280,7 +294,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 10,
+ "novo_od_pisanja": 12,
  "boost": 1.6,
  "prepisano": "2026-12-09T08:03:17.726287+00:00",
  "verzija": 5
