@@ -40,7 +40,7 @@
   "zloupotreba službenog položaja novi bečej"
  ],
  "published": "2026-12-09T13:03:02.617413+00:00",
- "updated": "2026-12-09T13:03:02.617413+00:00",
+ "updated": "2026-12-09T13:47:43.551299+00:00",
  "sources": [
   {
    "name": "N1",
@@ -65,13 +65,27 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4448347-tuzilastvo-trazi-pritvor-za-predsednika-opstine-novi-becej-sasu-maksimovica-i-zeljka-malicevica",
    "title": "Tužilaštvo traži pritvor za predsednika opštine Novi Bečej Sašu Maksimovića i Željka Maličevića",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/304828/tuzilastvo-trazi-pritvor-za-predsednika-opstine-novi-becej/vest",
+   "title": "Tužilaštvo traži pritvor za predsednika opštine Novi Bečej",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ukinut-pritvor-trojici-osumnjicenih-iz-vodogradnje/",
+   "title": "Ukinut pritvor trojici osumnjičenih iz Vodogradnje, među njima sin i bratanac predsednika Opštine Doljevac",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Novosadsko tužilaštvo traži pritvor za predsednika Opštine Novi Bečej i još jednog osumnjičenog",
   "VJT u Novom Sadu traži pritvor za predsednika opštine Novi Bečej",
   "Posle hapšenja predsednika opštine Novi Bečej policija traga za još jednom osobom: Tužilaštvo traži da im se odredi pritvor",
-  "Tužilaštvo traži pritvor za predsednika opštine Novi Bečej Sašu Maksimovića i Željka Maličevića"
+  "Tužilaštvo traži pritvor za predsednika opštine Novi Bečej Sašu Maksimovića i Željka Maličevića",
+  "Tužilaštvo traži pritvor za predsednika opštine Novi Bečej",
+  "Ukinut pritvor trojici osumnjičenih iz Vodogradnje, među njima sin i bratanac predsednika Opštine Doljevac"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,5 +97,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Mladunci_kukuvije_(Tyto_alba)_Novi_Be%C4%8Dej.jpg",
   "alt": "Tužilaštvo traži pritvor do 30 dana za predsednika opštine Novi Bečej Sašu Maksimovića"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

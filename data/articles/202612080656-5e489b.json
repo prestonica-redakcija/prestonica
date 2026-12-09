@@ -47,7 +47,7 @@
   "eds beograd satnica isključenja"
  ],
  "published": "2026-12-08T05:56:54.835307+00:00",
- "updated": "2026-12-09T13:33:09.258428+00:00",
+ "updated": "2026-12-09T13:47:43.551299+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -84,6 +84,12 @@
    "url": "https://insajder.net/prenosimo/delovi-vozdovca-i-zemuna-bez-vode-u-cetvrtak",
    "title": "Delovi Voždovca i Zemuna bez vode u četvrtak",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/beogradski-vodovod-bez-vode-vozdovac-zemun/",
+   "title": "Beogradski vodovod: Sutra bez vode delovi Voždovca i Zemuna",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -92,7 +98,8 @@
   "BEZ STRUJE DANAS U BEOGRADU: Dve ulice u centru i delovi još 6 opština",
   "Delovi Voždovca i Zemuna sutra bez vode",
   "U delovima Voždovca i Zemuna sutra bez vode zbog radova",
-  "Delovi Voždovca i Zemuna bez vode u četvrtak"
+  "Delovi Voždovca i Zemuna bez vode u četvrtak",
+  "Beogradski vodovod: Sutra bez vode delovi Voždovca i Zemuna"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +111,6 @@
   "local": true,
   "alt": "Struja u Beogradu 8. decembra: isključenja na Slaviji, u Zemunu i još šest opština"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
