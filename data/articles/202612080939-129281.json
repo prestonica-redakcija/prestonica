@@ -41,7 +41,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T11:46:35.503321+00:00",
+ "updated": "2026-12-09T12:02:39.754019+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -204,6 +204,24 @@
    "url": "https://www.b92.net/info/drustvo/291997/vremenska-prognoza-10-decembar/vest",
    "title": "RHMZ najavljuje promenu vremena; Sutra nam stiže preokret",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304776/rhmz-upozorio-na-padavine-koje-ce-se-lediti-pri-tlu/vest",
+   "title": "RHMZ upozorio na padavine koje će se lediti pri tlu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634046/vremenska-prognoza-marko-cubrilo-najavio-toplije-dane",
+   "title": "Marko Čubrilo najavio toplije dane: Temperatura uskoro ide i na 10 stepeni",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/putevi-srbije-uputili-poseban-oprez-u-voznji-u-delovima-srbije-se-ocekuju-ledene-padavine/",
+   "title": "Putevi Srbije uputili \"poseban oprez\" u vožnji, u delovima Srbije se očekuju ledene padavine",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -233,7 +251,10 @@
   "Sneg do pet centimetara na putevima u više delova Srbije: Zabrane za šlepere, magla i odroni otežavaju vožnju",
   "RHMZ upozorio delove Srbije! Čekaju nas padavine koje će se lediti pri tlu",
   "RHMZ upravo izdao upozorenje za celu Srbiju: Evo šta se dešava, stiže nam jako opasna pojava",
-  "RHMZ najavljuje promenu vremena; Sutra nam stiže preokret"
+  "RHMZ najavljuje promenu vremena; Sutra nam stiže preokret",
+  "RHMZ upozorio na padavine koje će se lediti pri tlu",
+  "Marko Čubrilo najavio toplije dane: Temperatura uskoro ide i na 10 stepeni",
+  "Putevi Srbije uputili \"poseban oprez\" u vožnji, u delovima Srbije se očekuju ledene padavine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -245,7 +266,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 5,
+ "novo_od_pisanja": 8,
  "boost": 1.6,
  "prepisano": "2026-12-09T08:03:17.726287+00:00",
  "verzija": 5
