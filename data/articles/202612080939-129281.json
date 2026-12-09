@@ -41,7 +41,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T08:48:06.486570+00:00",
+ "updated": "2026-12-09T09:47:41.006239+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -180,6 +180,12 @@
    "url": "https://www.b92.net/info/svet/291917/kolaps-atlantske-struje-predstavlja-egzistencijalnu-pretnju/vest",
    "title": "\"Pripremite se, sledi kolaps AMOC-a\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448139-sneg-do-pet-centimetara-na-putevima-u-vise-delova-srbije-zabrane-za-slepere-magla-i-odroni-otezavaju-voznju",
+   "title": "Sneg do pet centimetara na putevima u više delova Srbije: Zabrane za šlepere, magla i odroni otežavaju vožnju",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -205,7 +211,8 @@
   "AMSS: I dalje opasnost od poledice, posebno ujutro i uveče",
   "Danas toplije, stižu kiša i sneg: RHMZ upozorava na poledicu, od vikenda zahlađenje",
   "Upozorenje vozačima širom regije zbog opasnosti od ‘crnog leda’ na cestama",
-  "\"Pripremite se, sledi kolaps AMOC-a\""
+  "\"Pripremite se, sledi kolaps AMOC-a\"",
+  "Sneg do pet centimetara na putevima u više delova Srbije: Zabrane za šlepere, magla i odroni otežavaju vožnju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -217,7 +224,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 1,
+ "novo_od_pisanja": 2,
  "boost": 1.6,
  "prepisano": "2026-12-09T08:03:17.726287+00:00",
  "verzija": 5

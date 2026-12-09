@@ -39,7 +39,7 @@
   "rak želuca lečenje"
  ],
  "published": "2026-12-08T12:24:36.727139+00:00",
- "updated": "2026-12-08T12:24:36.727139+00:00",
+ "updated": "2026-12-09T09:47:41.006239+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4447653-u-srbiji-godisnje-1000-novih-slucajeva-raka-zeluca-lekari-upozoravaju-na-simptome-koje-ne-treba-zanemariti",
    "title": "U Srbiji godišnje 1.000 novih slučajeva raka želuca: Lekari upozoravaju na simptome koje ne treba zanemariti",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/zdravlje/u-srbiji-svake-godine-1000-ljudi-oboli-od-raka-zeluca/",
+   "title": "U Srbiji svake godine 1.000 ljudi oboli od raka želuca: Nove terapije menjaju perspektivu lečenja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Srbiji oko 1.000 ljudi godišnje oboli od karcinoma želuca",
-  "U Srbiji godišnje 1.000 novih slučajeva raka želuca: Lekari upozoravaju na simptome koje ne treba zanemariti"
+  "U Srbiji godišnje 1.000 novih slučajeva raka želuca: Lekari upozoravaju na simptome koje ne treba zanemariti",
+  "U Srbiji svake godine 1.000 ljudi oboli od raka želuca: Nove terapije menjaju perspektivu lečenja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "alt": "Doctor writing on a patient's chart",
   "link": "https://unsplash.com/@silverkblack"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

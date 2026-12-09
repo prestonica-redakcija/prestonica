@@ -39,7 +39,7 @@
   "avganistan vazdušni udari pakistan"
  ],
  "published": "2026-12-08T22:53:23.030485+00:00",
- "updated": "2026-12-08T22:53:23.030485+00:00",
+ "updated": "2026-12-09T09:47:41.006239+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4448048-avganistan-izveo-vazdusne-udare-na-ciljeve-u-pakistanu",
    "title": "Avganistan izveo vazdušne udare na ciljeve u Pakistanu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/avganistan-saopstio-da-je-napao-pakistan/",
+   "title": "Avganistan saopštio da je napao Pakistan",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Avganistan izveo vazdušne udare na ciljeve u pakistanskoj provinciji Beludžistan",
-  "Avganistan izveo vazdušne udare na ciljeve u Pakistanu"
+  "Avganistan izveo vazdušne udare na ciljeve u Pakistanu",
+  "Avganistan saopštio da je napao Pakistan"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Avganistan saopštio da je izveo vazdušne udare u pakistanskom Beludžistanu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
