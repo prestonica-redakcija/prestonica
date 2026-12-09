@@ -131,7 +131,57 @@ async function nalog(env) {
   await kvPut(env, "dm:composio-nalog", out, 86400);
   return out;
 }
+// Ključ "ck_..." je Composio ključ za MCP (connect.composio.dev/mcp, zaglavlje x-consumer-api-key):
+// tada alat zovemo kroz MCP meta-alat COMPOSIO_MULTI_EXECUTE_TOOL, isti nalog kao u Claude-u.
+const MCP_URL = "https://connect.composio.dev/mcp";
+let MCP_SESIJA = null;
+async function mcpZahtev(env, telo, sesija) {
+  const h = { "content-type": "application/json", accept: "application/json, text/event-stream", "x-consumer-api-key": ckey(env) };
+  if (sesija) h["mcp-session-id"] = sesija;
+  const r = await fetch(env.COMPOSIO_MCP_URL || MCP_URL, { method: "POST", headers: h, body: JSON.stringify(telo) });
+  const tx = await r.text();
+  if (!r.ok) throw new Error(`Composio MCP ${r.status}: ${s(tx, 300)}`);
+  let j = null;
+  if (/^\s*[{[]/.test(tx)) j = JSON.parse(tx);
+  else for (const l of tx.split("\n")) if (l.startsWith("data:")) { try { const d = JSON.parse(l.slice(5)); if (d && (d.result || d.error)) j = d; } catch (e) {} }
+  return { j, sesija: r.headers.get("mcp-session-id") || sesija };
+}
+async function mcpPoziv(env, alat, args) {
+  for (let pokusaj = 0; pokusaj < 2; pokusaj++) {
+    if (!MCP_SESIJA) {
+      const i = await mcpZahtev(env, { jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "redakcija-dm", version: "1.0" } } });
+      MCP_SESIJA = i.sesija || "";
+      await mcpZahtev(env, { jsonrpc: "2.0", method: "notifications/initialized" }, MCP_SESIJA).catch(() => {});
+    }
+    try {
+      const { j } = await mcpZahtev(env, { jsonrpc: "2.0", id: 2, method: "tools/call", params: { name: alat, arguments: args } }, MCP_SESIJA);
+      if (!j) throw new Error("Composio MCP: prazan odgovor");
+      if (j.error) throw new Error("Composio MCP: " + s(JSON.stringify(j.error), 300));
+      const tekst = ((j.result && j.result.content) || []).filter((c) => c.type === "text").map((c) => c.text).join("");
+      let d; try { d = JSON.parse(tekst); } catch (e) { d = { tekst }; }
+      if (j.result && j.result.isError) throw new Error("Composio MCP alat: " + s(tekst, 300));
+      return d;
+    } catch (e) {
+      if (pokusaj === 0 && /40[04]|session/i.test(String(e && e.message))) { MCP_SESIJA = null; continue; }
+      throw e;
+    }
+  }
+}
+const ckey = (env) => String(env.COMPOSIO_API_KEY || "").trim().replace(/^["']|["']$/g, "");
+async function composioMcp(env, slug, args) {
+  const d = await mcpPoziv(env, "COMPOSIO_MULTI_EXECUTE_TOOL", {
+    tools: [{ tool_slug: slug, arguments: args }], sync_response_to_workbench: false, thought: "Instagram poruke redakcije", current_step: slug,
+  });
+  const rez = d && d.data && d.data.results && d.data.results[0];
+  if (!rez) throw new Error(`${slug}: neočekivan odgovor ${s(JSON.stringify(d), 300)}`);
+  const odg = rez.response || rez;
+  if (odg.successful === false || rez.error) throw new Error(`${slug}: ${s(JSON.stringify(odg.error || rez.error), 300)}`);
+  if (!odg.data && odg.data_preview) throw new Error(`${slug}: odgovor prevelik za MCP`);
+  return odg.data;
+}
+
 async function composio(env, slug, args) {
+  if (ckey(env).startsWith("ck_")) return composioMcp(env, slug, args);
   const n = await nalog(env);
   const telo = { connected_account_id: n.id, arguments: args };
   if (n.user) telo.user_id = n.user;
@@ -284,7 +334,7 @@ async function krug(env, rucno) {
   if (stat.odgovora >= dnevno) return { stop: "dnevni limit" };
 
   const d = await composio(env, "INSTAGRAM_LIST_ALL_CONVERSATIONS", {
-    limit: 15, fields: "id,updated_time,participants,messages.limit(10){id,from,message,created_time}",
+    limit: 10, fields: "id,updated_time,participants,messages.limit(6){id,from,message,created_time}",
   });
   const sad = Date.now(), rezultat = [];
   let uradjeno = 0;
