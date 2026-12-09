@@ -6,7 +6,7 @@ Daniel, 9.12.2026: stari rils je izgledao "previše AI, kao loša igrica". Novi 
 - Pozadina: snimak ili fotografija preko celog ekrana (Ken Burns, udar zumom na početku vesti), gradacija, zrno.
 - Traka gore y 116 (UŽIVO, PRESTONICA., sat), trake napretka y 154, potpis fotografije y 164.
 - Sve je centrirano i simetrično oko x 270. iPhone odseca ~49 px levo i desno (telefon je uži od 9:16), a ikone Instagrama su desno od x ~435 ispod y ~560. Gornji deo x 56..484, donji deo (titl, naslov) x 105..435.
-- Grafika y 182..480 (okvir 438x316, skaliran 0,94), titl y 512..556, naslov vesti y 572..750, centriran, text-wrap balance.
+- Grafika y 182..480 (okvir 438x316, skaliran 0,94), titl u dva reda y 496..578 (prvi red ostaje dok se čita drugi, izgovorene reči bele, sledeće prigušene, aktivna žuta), naslov vesti y 594..750, centriran, text-wrap balance.
 - Uvod: 4 trake sa kadrovima vesti, pojas sa "PRESTONICA." i datumom, prva traka se širi u prvu vest.
 - Prelaz između vesti: crveni i teget kos sa velikim brojem. Odjava: logo, prestonica.rs, "Link je u biografiji".
 
