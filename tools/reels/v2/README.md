@@ -27,3 +27,8 @@ Daniel, 9.12.2026: stari rils je izgledao "previše AI, kao loša igrica". Novi 
 - Svi mediji su u #mw (z-index 1); ne davati sloju preko z-index koji bi prešao gornju traku.
 - Bez backdrop-filter na panelima (Chromium pravi mrlje na snimku ekrana).
 - Ulaz delova grafike samo skaliranjem iz centra (inn), ne pomeranjem van okvira.
+
+## Vizual (Daniel, 9.12.2026, obavezno)
+- Osoba iz vesti: pravi snimak ili prava fotografija baš te osobe (zvanični nalog, sajt institucije, Commons sa slobodnom licencom), pa prava slika institucije (tužilaštvo, sud, MUP, Skupština) iz foto-banke /mnt/project-files/foto-banka/katalog.json.
+- Sport: pravi snimak sa te utakmice i igrača sa zvaničnih naloga lige i klubova (EuroLeague, KK Crvena zvezda, KK Partizan, Olympiacos BC, ABA liga, FSS, UEFA, FIBA), preuzet preko Composio sandboxa i yt-dlp, kredit "Video: <nalog>". Grafike terena i prazni tereni su zabranjeni. TV prenos sa logom TV kuće i dalje ne.
+- Ceo spisak: /mnt/project-files/redakcija-alati/PRAVILA-VIZUAL.md.
