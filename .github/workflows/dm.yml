@@ -1,0 +1,47 @@
+name: Instagram poruke (AI odgovori)
+# Proba na svakoj grani (ništa se ne šalje), objava na Cloudflare samo sa main.
+# Ključevi dolaze iz GitHub Secrets: ANTHROPIC_API_KEY (već postoji), COMPOSIO_API_KEY (Composio > Settings > API Keys).
+on:
+  push:
+    paths: ["cloudflare/dm-worker.js", "tools/dm-proba.mjs", ".github/workflows/dm.yml"]
+  workflow_dispatch: {}
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Provera sintakse
+        run: node --check cloudflare/dm-worker.js
+      - name: Probni odgovori (bez slanja)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+        run: node tools/dm-proba.mjs
+  objavi:
+    needs: proba
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Objava Workera i raspored (svakog minuta)
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+        run: |
+          test -n "$CF_TOKEN" || { echo "Nedostaje tajna CLOUDFLARE_WORKERS_TOKEN"; exit 1; }
+          test -n "$COMPOSIO_API_KEY" || { echo "Nedostaje tajna COMPOSIO_API_KEY: bot se ne objavljuje dok je nema"; exit 1; }
+          A=https://api.cloudflare.com/client/v4/accounts/5a2f5052ce1d83d1cec90ecf15c0b6fa/workers/scripts/prestonica-dm
+          meta=$(python3 -c 'import json,os; print(json.dumps({"main_module":"worker.js","compatibility_date":"2026-12-01","keep_bindings":["secret_text","plain_text"],"bindings":[{"type":"kv_namespace","name":"ASISTENT_KV","namespace_id":"6bc991b4b84d4de7bb2a86993d25b87c"},{"type":"secret_text","name":"ANTHROPIC_API_KEY","text":os.environ["ANTHROPIC_API_KEY"]},{"type":"secret_text","name":"COMPOSIO_API_KEY","text":os.environ["COMPOSIO_API_KEY"]}]}))')
+          printf '%s' "$meta" > /tmp/meta.json
+          out=$(curl -sS -X PUT "$A" -H "Authorization: Bearer $CF_TOKEN" \
+            -F "metadata=@/tmp/meta.json;type=application/json" \
+            -F "worker.js=@cloudflare/dm-worker.js;type=application/javascript+module")
+          rm -f /tmp/meta.json
+          echo "$out" | python3 -c 'import json,sys; j=json.load(sys.stdin); print("uspeh:", j.get("success"), j.get("errors"))'
+          echo "$out" | grep -q '"success":true'
+          out=$(curl -sS -X PUT "$A/schedules" -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" --data '[{"cron":"* * * * *"}]')
+          echo "$out" | head -c 400; echo
+          echo "$out" | grep -q '"success":true'

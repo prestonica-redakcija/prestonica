@@ -392,6 +392,10 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         "i": f"https://i.ytimg.com/vi/{v['id']}/mqdefault.jpg",
     } for v in videos if v.get("naslov")]
     (out / "search.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    try:  # mali indeks za AI odgovore na Instagram poruke (cloudflare/dm-worker.js): poslednja 3 dana + autorski i analize 30 dana
+        _asistent_indeks(out, idx)
+    except Exception as e:
+        log.warning("asistent-indeks.json nije napravljen: %s", e)
     try:
         _mreze_json(cfg, out, by_date, videos, state)
     except Exception as e:  # pregled mreža nikad ne sme da obori izgradnju sajta
@@ -788,3 +792,28 @@ def _indexnow_spisak(cfg: Config, out: Path, visible: list[dict]) -> None:
     Path(os.environ.get("INDEXNOW_SPISAK", "/tmp/indexnow_urls.json")).write_text(
         json.dumps({"host": dom, "key": key, "keyLocation": f"https://{dom}/{key}.txt", "urlList": urls[:10000]}, ensure_ascii=False),
         encoding="utf-8")
+
+
+def _asistent_indeks(out, idx):
+    import unicodedata
+    cir = dict(zip("абвгдђежзијклљмнњопрстћуфхцчџш", ["a","b","v","g","d","dj","e","z","z","i","j","k","l","lj","m","n","nj","o","p","r","s","t","c","u","f","h","c","c","dz","s"]))
+
+    def f(t):
+        t = "".join(cir.get(c, c) for c in str(t or "").lower()).replace("đ", "dj")
+        t = "".join(c for c in unicodedata.normalize("NFD", t) if not unicodedata.combining(c))
+        return " ".join("".join(c if c.isalnum() else " " for c in t).split())
+
+    sad = now_utc()
+    izbor = []
+    for x in idx:
+        try:
+            dani = (sad - parse_iso(x["d"])).total_seconds() / 86400
+        except Exception:
+            continue
+        if dani <= 2 or (x["k"] in ("analiza", "autorski") and dani <= 30):
+            izbor.append({
+                "u": x["u"], "t": x["t"], "l": (x.get("l") or "")[:220], "s": x.get("s"), "k": x["k"], "d": x["d"][:16],
+                "w_t": f(x["t"]), "w": " ".join(dict.fromkeys(w for w in f(" ".join([x.get("l") or "", " ".join(x.get("g") or []), " ".join(x.get("p") or [])])).split() if len(w) > 2)),
+            })
+    izbor.sort(key=lambda x: x["d"], reverse=True)
+    (out / "asistent-indeks.json").write_text(json.dumps(izbor[:900], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
