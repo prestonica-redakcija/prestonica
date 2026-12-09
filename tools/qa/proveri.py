@@ -48,7 +48,7 @@ PROVERA = r"""() => {
      if (ix > 8 && iy > 6 && !tekst[i].contains(tekst[j]) && !tekst[j].contains(tekst[i]))
        out.preklop.push(ime(tekst[i]) + ' "' + tekst[i].textContent.trim().slice(0, 30) + '" preko ' + ime(tekst[j]) + ' "' + tekst[j].textContent.trim().slice(0, 30) + '"'); } }
  if (W < 600) for (const e of document.querySelectorAll('a,button,input,[role=button]')) { const r = e.getBoundingClientRect();
-   if (r.width > 0 && vid(e) && !lebdi(e) && (r.height < 32 || r.width < 32) && e.textContent.trim().length < 40) out.sitno.push(ime(e) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height)); }
+   if (r.width > 0 && vid(e) && !lebdi(e) && !(e.tagName === 'A' && getComputedStyle(e).display === 'inline' && e.parentElement.closest('p,figcaption')) && (r.height < 32 || r.width < 32) && e.textContent.trim().length < 40) out.sitno.push(ime(e) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height)); }
  for (const i of document.images) if (i.complete && i.naturalWidth === 0 && (i.currentSrc || i.src) && i.getBoundingClientRect().width > 30 && i.dataset.pal !== '2') out.slike.push((i.currentSrc || i.src).slice(0, 140));
  for (const c of document.querySelectorAll('.card,.sada-c,.vc,.poll')) if (vid(c) && c.getBoundingClientRect().height > 20 && !c.textContent.trim()) out.prazno.push(ime(c));
  out.siroki = [...new Set(out.siroki)].slice(0, 8); out.sitno = [...new Set(out.sitno)]; out.slike = [...new Set(out.slike)].slice(0, 8); return out; }"""
@@ -59,7 +59,7 @@ def kljuc(*x):
 
 
 def nalaz(n, tezina, vrsta, stranica, uredjaj, opis, detalji=None):
-    n.append({"id": kljuc(vrsta, stranica, uredjaj, re.sub(r"\d+", "#", opis)), "tezina": tezina, "vrsta": vrsta,
+    n.append({"id": kljuc(vrsta, re.sub(r"^(vesti|video)/.+", r"\1/*", stranica), uredjaj, re.sub(r"\d+", "#", opis)), "tezina": tezina, "vrsta": vrsta,
               "stranica": stranica, "uredjaj": uredjaj, "opis": opis, "detalji": (detalji or [])[:8]})
 
 
