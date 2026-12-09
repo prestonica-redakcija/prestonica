@@ -70,6 +70,7 @@
     <div><b>Uvek sveže</b><p>Na svaki minut proveravamo da li je stigla nova vest. Nova vest ide odmah u program i na vrh dnevnika.</p></div>
   </section>
 </section>
+<script>{% include "_muzika.js" %}</script>
 <script type="application/json" id="uz-data">{{ uz|tojson }}</script>
 <script>
 (function () {
@@ -333,7 +334,7 @@
     kind = "news"; sinceBrief++;
     var el = sceneNews(it, d, fr);
     transition(el, it.s === "hronika" ? "page" : (flip++ % 2 ? "page" : "wipe"));
-    startProg(d); schedule(d); setPos(); markAir(it.u); crawlTo(); sound("seg");
+    startProg(d); schedule(d); setPos(); markAir(it.u); crawlTo(); sound("seg"); muzika(it);
     var nx = list[(idx + 1) % list.length]; if (nx && nx.i) { var im = new Image(); im.src = /^https?:/.test(nx.i) ? nx.i : ROOT + nx.i; }
   }
   function advance(dir) {
@@ -361,6 +362,7 @@
     if (b) b.setAttribute("aria-label", v ? "Pauziraj" : "Pusti");
     if (!v) { clearTimeout(timer); left = Math.max(400, left - (Date.now() - t0)); if (progA) progA.pause(); }
     else { t0 = Date.now(); clearTimeout(timer); timer = setTimeout(advance, left); if (progA) progA.play(); }
+    if (typeof muzika === "function") muzika(undefined, true);
   }
 
   /* ---------- dnevnik ---------- */
@@ -445,6 +447,29 @@
   }
   clock(); setInterval(clock, 1000);
 
+  /* ---------- pozadinska muzika: prati temu vesti, meko pretapanje ---------- */
+  var muz = null, muzTema = "", muzOd = 0, muzIt = null;
+  function temaZa(it) {
+    if (!it) return muzTema || "puls";
+    if (it.k === "analiza" || it.k === "autorski") return "istraga";
+    var s = it.s || "";
+    if (/^(politika|hronika|mediji|skupstina)$/.test(s)) return "istraga";
+    if (/^(kultura|sport|drustvo|zabava|lifestyle)$/.test(s)) return "noc";
+    return "puls";
+  }
+  function muzika(it, odmah) {
+    if (it !== undefined) muzIt = it;
+    var sme = snd && ac && playing && !document.hidden && window.PrestonicaMuzika;
+    if (!sme) { if (muz) { muz.stop(1.2); muz = null; muzTema = ""; } return; }
+    var t = temaZa(muzIt), sad = Date.now();
+    if (muz && t === muzTema) { muz.duck(); return; }
+    // tema se menja najranije posle 20 s, da program ne zvuči isprekidano
+    if (muz && !odmah && sad - muzOd < 20000) { muz.duck(); return; }
+    if (muz) muz.stop(2.8);
+    muz = window.PrestonicaMuzika(ac, ac.destination, t); muz.start(0, muzTema ? 2.8 : 2.5);
+    muzTema = t; muzOd = sad;
+  }
+
   /* ---------- Skupština uživo (zvanični YouTube prenos) ---------- */
   var pip = $("#uz-pip"), pipClosed = false, pipYt = "";
   function pipSet(sk) {
@@ -481,9 +506,10 @@
       if (snd && !ac) { var AC = window.AudioContext || window.webkitAudioContext; if (AC) ac = new AC(); }
       if (ac && ac.state === "suspended") ac.resume();
       var b = player.querySelector('[data-a="snd"]');
-      b.setAttribute("aria-pressed", snd ? "true" : "false"); b.setAttribute("aria-label", snd ? "Isključi zvuk sata" : "Uključi tihi zvuk sata");
+      b.setAttribute("aria-pressed", snd ? "true" : "false"); b.setAttribute("aria-label", snd ? "Isključi zvuk i muziku" : "Uključi zvuk i muziku");
       player.classList.toggle("uz-snd", snd);
       try { localStorage.setItem("uz_zvuk", snd ? "1" : "0"); } catch (e) {}
+      muzika(undefined, true);
     }
     poke();
   }
