@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4444928-srednji-kurs-dinara-za-evro-u-petak-1176479-dinara": "2026-12-04T02:13:59.174773+00:00",
   "https://www.telegraf.rs/vesti/svet/4444981-rubio-rusija-nije-ozbiljna-u-nameri-da-se-postigne-mir-u-ukrajini": "2026-12-04T03:13:28.203096+00:00",
   "https://www.telegraf.rs/vesti/srbija/4444935-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-04T04:13:03.351002+00:00",
   "https://www.kurir.rs/vesti/srbija/10180276/subotica-otvara-prihvatni-centar-za-beskucnike": "2026-12-04T04:13:03.351002+00:00",
@@ -9501,12 +9500,6 @@
  "fokus": [],
  "runs": [
   {
-   "vreme": "2026-12-08T11:16+00:00",
-   "novih": 12,
-   "ukupno": 9277,
-   "sekundi": 394.6
-  },
-  {
    "vreme": "2026-12-08T11:32+00:00",
    "novih": 10,
    "ukupno": 9287,
@@ -9859,6 +9852,12 @@
    "novih": 0,
    "ukupno": 9606,
    "sekundi": 193.5
+  },
+  {
+   "vreme": "2026-12-09T02:25+00:00",
+   "novih": 0,
+   "ukupno": 9606,
+   "sekundi": 232.2
   }
  ],
  "licnosti_foto": {
@@ -13475,15 +13474,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2130217294085382215",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "parandilovicnls": {
     "since_id": "2130404121685717213",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -13491,15 +13490,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2126051971056427211",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "dragandjilas": {
     "since_id": "2128164081056035292",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "marinikatepic": {
     "since_id": "2130381884077027423",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "radomirlazovic": {
     "since_id": null,
@@ -13523,15 +13522,15 @@
    },
    "avucic": {
     "since_id": "2129515899636060514",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "anabrnabic": {
     "since_id": "2130401342086689088",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "milos_vucevic": {
     "since_id": "2130262047027773470",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "sns_srbija": {
     "since_id": "2130416368478478632",
@@ -13539,11 +13538,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "studentblokade": {
     "since_id": "2130398351531336010",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -13579,19 +13578,19 @@
    },
    "markodjuric": {
     "since_id": "2129612950050906531",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "nstarovic": {
     "since_id": "2122967633863565451",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "milenkojovanov": {
     "since_id": "2129662849555292528",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "vladimir_orlic": {
     "since_id": null,
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "acasapic": {
     "since_id": null,
@@ -13599,11 +13598,11 @@
    },
    "borkostef": {
     "since_id": "2130271435369087335",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "dobrinacelnik": {
     "since_id": "2129486694487322761",
@@ -13615,7 +13614,7 @@
    },
    "boristadic58": {
     "since_id": "2126405214248870256",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "srdjanmil037": {
     "since_id": "2130328304221671478",
@@ -13667,7 +13666,7 @@
    },
    "borakonj": {
     "since_id": "2130462433277874404",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "narodnipokrets": {
     "since_id": "2130218700477243505",
@@ -13675,51 +13674,51 @@
    },
    "direktnors": {
     "since_id": "2130402308152344890",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "crtars": {
     "since_id": "2130341169896870198",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "veceivan": {
     "since_id": "2130350309583041015",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "repjoewilson": {
-    "since_id": "2130406976756805874",
-    "t": 1796778427.119045
+    "since_id": "2130476917736309197",
+    "t": 1796782910.9310853
    },
    "jugoslavcosic": {
     "since_id": "2130367277648277762",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "tvnova_s": {
     "since_id": "2130400170139341052",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "srdjan_nogo": {
     "since_id": "2129921529550930390",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "agrifblokira": {
     "since_id": "2129504315593388173",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "etfblokada": {
     "since_id": "2130336417985204430",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "nastraninaroda": {
     "since_id": "2130376271951483047",
@@ -13727,15 +13726,15 @@
    },
    "bcenzure": {
     "since_id": "2130427361258508701",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "bezstraha26279": {
     "since_id": "2130403484143075649",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "lazidetektor": {
-    "since_id": "2130401307668127867",
-    "t": 1796778427.119045
+    "since_id": "2130479089345520065",
+    "t": 1796782910.9310853
    },
    "nedeljniknin": {
     "since_id": "2130437274265346228",
@@ -13747,15 +13746,15 @@
    },
    "stateinl": {
     "since_id": "2130314803008745601",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "tvbalkaninfo": {
     "since_id": "2130420458998857769",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "1152justice": {
     "since_id": "2127817845945860230",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "zatrijebacki": {
     "since_id": "2130368475440775286",
@@ -13787,7 +13786,7 @@
    },
    "masinars": {
     "since_id": "2130401798875754701",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "claudedevs": {
     "since_id": "2130377920824877172",
@@ -13799,14 +13798,95 @@
    },
    "duboka_drzava_": {
     "since_id": "2130379659472687593",
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    },
    "pavewayiv": {
     "since_id": null,
-    "t": 1796778427.119045
+    "t": 1796782910.9310853
    }
   },
   "posts": [
+   {
+    "id": "2130479089345520065",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "OD BLATA ĆEMO VUČIĆA PRAVITI! Siniša Mali: \"Vi ste nama 2012. na računu ostavili 8,5 milijardi dinara a mi vama između 250 i 300 milijardi!\" https://t.co/SAz5DfHsG4",
+    "published": "2026-12-09T01:46:11.000+00:00",
+    "lajk": 12,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2130479033397788672/img/QkGWF6uTiJXNoE1Y.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Siniša Mali o stanju budžeta 2012. i danas, Vučić"
+   },
+   {
+    "id": "2130476917736309197",
+    "x": "RepJoeWilson",
+    "ime": "Joe Wilson",
+    "grupa": "",
+    "uloga": "",
+    "text": "Two years ago on a Sunday morning, I was in my office with my staff celebrating the fall of the brutal Assad regime, which had declared me enemy of the state. Last night I celebrated the second aniversary of liberation with the Syrian Embassy in Washington DC. I am grateful to https://t.co/yHjLf5yR1h",
+    "published": "2026-12-09T01:37:34.000+00:00",
+    "lajk": 216,
+    "slike": [
+     "https://pbs.twimg.com/media/HZD5dujXgAAwxBV.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "svet",
+    "tema": "Džo Vilson slavi drugu godišnjicu pada Asada sa sirijskom ambasadom",
+    "vest": "202612082139-5bfb80"
+   },
+   {
+    "id": "2130474823784788000",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "I lik kome na profilu piše 'Studenti pobeđuju' - U NEVERICI KO MU JE PREMIJER! https://t.co/s7ljmFh5Mq",
+    "published": "2026-12-09T01:29:14.000+00:00",
+    "lajk": 0,
+    "slike": [
+     "https://pbs.twimg.com/media/HZD3jvAWkAAY_6l.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Komentar o korisniku sa 'Studenti pobeđuju' i premijeru"
+   },
+   {
+    "id": "2130473075086926182",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "🤡 https://t.co/H2hxycDZsH",
+    "published": "2026-12-09T01:22:18.000+00:00",
+    "lajk": 9,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2130473021525614595/img/MadZfCCYmW3irxGi.jpg"
+    ],
+    "prikazi": false,
+    "rubrika": "politika",
+    "tema": "Emotikon bez sadržaja"
+   },
+   {
+    "id": "2130471279262097790",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "Kojem Nemanji Karoviću verovati - onom koji 18.01.2025. kaže da je 'N1 nije medij, nego ispostava zapadnih interesa' ili onda kada ode da gostuje na istoj toj ispostavi zapadnih interesa? https://t.co/eR5uU4SRPY",
+    "published": "2026-12-09T01:15:09.000+00:00",
+    "lajk": 6,
+    "slike": [
+     "https://pbs.twimg.com/media/HZD0VWJWAAAjifR.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "mediji",
+    "tema": "Nemanja Karović o N1 i gostovanju na toj televiziji"
+   },
    {
     "id": "2130462433277874404",
     "x": "BoraKonj",
@@ -25484,80 +25564,6 @@
     "prikazi": true,
     "rubrika": "drustvo",
     "tema": "Dina Vučinić prodaje kuću, odlazak u Pulu"
-   },
-   {
-    "id": "2129257892339478948",
-    "x": "LaziDetektor",
-    "ime": "DETEKTOR LAŽI",
-    "grupa": "",
-    "uloga": "",
-    "text": "VLADIMIR GAJIĆ OTKRIO KO KONTROLIŠE TUŽILAŠTVO I POLICIJU: \"Nova vlast i neko spolja!\"\n\nMinja Miletić: \"Ko kontroliše tužilaštvo i policiju sad u ovom trenutku?\"\n\nVladimir Gajić: \"Ja mislim nova vlast. Delimično. A bojim se da postoji kontrola i spolja nad tužilaštvom.\"\n\nMinja https://t.co/feWexXiOCS",
-    "published": "2026-12-05T16:53:35.000+00:00",
-    "lajk": 7,
-    "slike": [
-     "https://pbs.twimg.com/amplify_video_thumb/2129257843937173504/img/vQ6EVOF-RnKNeZvl.jpg"
-    ],
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "Gajić o kontroli nad tužilaštvom i policijom"
-   },
-   {
-    "id": "2129256000654090298",
-    "x": "LaziDetektor",
-    "ime": "DETEKTOR LAŽI",
-    "grupa": "",
-    "uloga": "",
-    "text": "BOLJEVIĆ OTKRILA KO JE PRAVIO PRITISKE ZBOG USTAVNIH PROMENA: \"Kolegama je smetalo da zasluga za pravosuđe pripadne Vučiću!\"\n\nMinja Miletić: \"Ali gospođo Boljević, evo pomenuli ste u toku razgovora te izmene Ustava 2022. godine koje su usvojene dakle za vreme vlasti Aleksandra https://t.co/mrRQGyIwrf",
-    "published": "2026-12-05T16:46:04.000+00:00",
-    "lajk": 8,
-    "slike": [
-     "https://pbs.twimg.com/amplify_video_thumb/2129255961034391552/img/nvEaAwkWqoie_vNE.jpg"
-    ],
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "Boljević o pritiscima zbog ustavnih promena 2022. i pravosuđu"
-   },
-   {
-    "id": "2129254389080633836",
-    "x": "LaziDetektor",
-    "ime": "DETEKTOR LAŽI",
-    "grupa": "",
-    "uloga": "",
-    "text": "PALO U VODU JOŠ JEDNO LAŽNO OBEĆANJE PLENUMAŠA: \"Od lustracije nema NIŠTA!\"\n\nDragana Boljević - sudija Vrhovnog suda u penziji:\n\n\"Ja vidim ovi koji se zalažu za lustraciju, u stvari ne znaju šta da rade, jer ako hoćeš da uradiš totalni veting ili lustraciju, ti moraš da promeniš https://t.co/Ch4IZPpizU",
-    "published": "2026-12-05T16:39:40.000+00:00",
-    "lajk": 11,
-    "slike": [
-     "https://pbs.twimg.com/amplify_video_thumb/2129254353139552256/img/kK3B4iLQug9Zb0qE.jpg"
-    ],
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "Boljević o lustraciji i vetingu u pravosuđu"
-   },
-   {
-    "id": "2129254151452582199",
-    "x": "srbininfo",
-    "ime": "СРБИН инфо",
-    "grupa": "",
-    "uloga": "",
-    "text": "Budžetaši u Javnim preduzećima rezonuju:\n\nAko tužioci ne rade sa ogromnim platama, što bismo mi radili? Neće da nas hapse jer smo ugrozili zakon, živote i bezbednost ljudi... pa što da poštujemo zakone i narod koji nas hlebom hrani. https://t.co/ZrsculOqJg",
-    "published": "2026-12-05T16:38:43.000+00:00",
-    "lajk": 4,
-    "prikazi": true,
-    "rubrika": "drustvo",
-    "tema": "Kritika zaposlenih u javnim preduzećima i tužilaca"
-   },
-   {
-    "id": "2129253423489171688",
-    "x": "ZoranLutovac",
-    "ime": "Zoran Lutovac",
-    "grupa": "opozicija",
-    "uloga": "Demokratska stranka",
-    "text": "Socijalistička partija Srbije predala je 17.396 potpisa za Dačićevu kandidaturu.\n\nNeki među njima su potpisali da ga podrže, a drugi da uđe u trku i izblamira se.\n\n#izbori",
-    "published": "2026-12-05T16:35:50.000+00:00",
-    "lajk": 43,
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "SPS predala potpise za Dačićevu kandidaturu"
    }
   ],
   "pratim": [
@@ -53143,7 +53149,7 @@
   "yt": "d5VVXnVeeMo",
   "live": "none",
   "naslov": "Konferencija za novinare narodnih poslanika Katarine Stanković, Maje Krstić i Miroslava Andrića",
-  "provereno": "2026-12-09T02:07:32.731811+00:00",
+  "provereno": "2026-12-09T02:22:34.688376+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-08T16:56:47+00:00",
