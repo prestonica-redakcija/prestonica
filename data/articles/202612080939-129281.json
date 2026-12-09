@@ -41,7 +41,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T14:49:22.399693+00:00",
+ "updated": "2026-12-09T17:09:09.243754+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -264,6 +264,24 @@
    "url": "https://n1info.rs/najave-emisija/novi-dan-izazovi-za-mandatara/",
    "title": "Novi dan: Izazovi za mandatara",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/putevi-srbije-snega-ima-u-pojedinim-mestima-moguca-pojava-poledice-i-magle",
+   "title": "Putevi Srbije: Snega ima u pojedinim mestima, moguća pojava poledice i magle",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/putevi-srbije-snega-ima-u-pojedinim-mestima-moguca-pojava-poledice-i-magle/",
+   "title": "Putevi Srbije: Snega ima u pojedinim mestima, moguća pojava poledice i magle",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/putevi-srbije-apelovali-na-poseban-oprez-u-voznji-u-delovima-srbije-se-ocekuju-ledene-padavine/",
+   "title": "Putevi Srbije apelovali na „poseban oprez“ u vožnji, u delovima Srbije se očekuju ledene padavine",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -303,7 +321,10 @@
   "Putevi Srbije apeluju na vozače da budu oprezni zbog ledene kiše",
   "Kiša i sneg sve bliži jednom delu Srbije, spremite se i za poledicu: Pred nama česte temperaturne oscilacije",
   "Kiša i sneg sve bliži ovom delu Srbije: Spremite se i za poledicu, evo kada kreće novi haos",
-  "Novi dan: Izazovi za mandatara"
+  "Novi dan: Izazovi za mandatara",
+  "Putevi Srbije: Snega ima u pojedinim mestima, moguća pojava poledice i magle",
+  "Putevi Srbije: Snega ima u pojedinim mestima, moguća pojava poledice i magle",
+  "Putevi Srbije apelovali na „poseban oprez“ u vožnji, u delovima Srbije se očekuju ledene padavine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -315,7 +336,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 15,
+ "novo_od_pisanja": 18,
  "boost": 1.6,
  "prepisano": "2026-12-09T08:03:17.726287+00:00",
  "verzija": 5
