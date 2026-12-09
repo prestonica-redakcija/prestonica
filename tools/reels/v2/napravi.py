@@ -1,0 +1,159 @@
+"""Prestonica uživo v2 (od 9.12.2026): rils preko celog ekrana sa pravim snimcima i fotografijama, grafikama i uvodom.
+
+Upotreba:
+  python3 tools/reels/v2/napravi.py <radni_folder>                 ceo rils -> <radni_folder>/rils.mp4
+  PREGLED=1,6,12 python3 tools/reels/v2/napravi.py <radni_folder>  samo kadrovi pregled_XX.jpg
+  PROVERA=1 python3 tools/reels/v2/napravi.py <radni_folder>       samo provera sigurne zone / sečenja / preklapanja
+Radni folder: spec.json (vidi primer-spec.json), glas_00.mp3 .. glas_NN.mp3 (+ .words.json), mediji na koje spec pokazuje.
+Potrebno: ffmpeg, node sa playwright (već postoji u okruženju), Pillow.
+"""
+import json, os, sys, subprocess, base64, math, shutil, re
+from pathlib import Path
+
+AL = Path(__file__).resolve().parent
+REPO = AL.parent.parent.parent
+RAD = Path(sys.argv[1]).resolve()
+spec = json.loads((RAD / "spec.json").read_text(encoding="utf-8"))
+ST = spec["stories"]; N = len(ST)
+PAUZA = 0.35; FPS = 30
+
+def run(*a, **k): return subprocess.run([str(x) for x in a], check=True, **k)
+def trajanje(p):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout)
+
+# 1. glas
+segs = sorted(RAD.glob("glas_[0-9][0-9].mp3"))
+assert len(segs) == N + 2, f"treba {N+2} segmenata glasa, ima {len(segs)}"
+t = 0.25; pocetak = []; reci = []
+run("ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", PAUZA, RAD / "tisina.wav")
+run("ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "0.25", RAD / "tisina0.wav")
+delovi = [f"file '{RAD / 'tisina0.wav'}'"]
+for k, sg in enumerate(segs):
+    wav = RAD / f"_g{k:02d}.wav"
+    run("ffmpeg", "-v", "error", "-y", "-i", sg, "-ar", "44100", "-ac", "1", wav)
+    d = trajanje(wav); pocetak.append(t)
+    wj = sg.with_suffix(".words.json")
+    if wj.exists() and k > 0:  # uvod nema titl (na ekranu je uvodna špica)
+        for w in json.loads(wj.read_text(encoding="utf-8")):
+            if w["w"].startswith("["): continue
+            reci.append({"w": w["w"], "s": round(t + w["s"], 3), "e": round(t + w["e"], 3), "seg": k})
+    delovi += [f"file '{wav}'", f"file '{RAD / 'tisina.wav'}'"]
+    t += d + PAUZA
+(RAD / "glas_lista.txt").write_text("\n".join(delovi))
+run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", RAD / "glas_lista.txt", "-c", "copy", RAD / "glas.wav")
+SEG = [pocetak[i] - 0.1 for i in range(1, N + 1)]
+OUT = pocetak[N + 1] - 0.15
+END = t + 1.4
+print(f"trajanje {END:.1f} s; vesti počinju u {[round(x,2) for x in SEG]}, odjava {OUT:.2f}")
+
+# titl: grupe od nekoliko reči koje staju u jedan red (do ~20 znakova), lomi se posle interpunkcije
+for w in reci:
+    w["w"] = w["w"] if (w["w"].endswith("?") or re.fullmatch(r"\d+\.", w["w"])) else w["w"].rstrip(",.:;")
+# oznaka kraja rečenice iz originalnih reči
+orig = []
+for k, sg in enumerate(segs):
+    wj = sg.with_suffix(".words.json")
+    if wj.exists() and k > 0: orig += [x["w"] for x in json.loads(wj.read_text(encoding="utf-8")) if not x["w"].startswith("[")]
+g = 0; duz = 0
+for i, w in enumerate(reci):
+    if i > 0 and (reci[i-1]["seg"] != w["seg"] or duz + len(w["w"]) + 1 > 20 or re.search(r"[.:?!,;]$", orig[i-1])):
+        g += 1; duz = 0
+    w["g"] = g; duz += len(w["w"]) + 1
+
+# 2. mediji: snimci u kadrove (1080x1920, 30 fps), fotografije sa dimenzijama
+from PIL import Image
+MED = RAD / "_med"; MED.mkdir(exist_ok=True)
+def kraj_vesti(i): return (SEG[i + 1] if i < N - 1 else OUT)
+html_med = ""
+for i, s in enumerate(ST):
+    for j, k in enumerate(s["kadrovi"]):
+        a = SEG[i] + k["od"]; b = (SEG[i] + s["kadrovi"][j + 1]["od"]) if j < len(s["kadrovi"]) - 1 else kraj_vesti(i) + 0.45
+        dur = b - a + 0.6
+        src = (RAD / k["src"]) if not os.path.isabs(k["src"]) else Path(k["src"])
+        if src.suffix.lower() in (".mp4", ".mov", ".webm", ".m4v"):
+            d = MED / f"k{i}_{j}"
+            if d.exists(): shutil.rmtree(d)
+            d.mkdir()
+            run("ffmpeg", "-v", "error", "-y", "-ss", k.get("ss", 0), "-i", src, "-t", f"{dur:.2f}",
+                "-vf", f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps={FPS},tpad=stop_mode=clone:stop_duration=5,eq=contrast=1.06:saturation=0.92",
+                "-frames:v", str(int(dur * FPS) + 2), "-q:v", "3", d / "%04d.jpg")
+            k["tip"] = "video"; k["dir"] = d.as_uri(); k["n"] = len(list(d.glob("*.jpg")))
+            html_med += f'<div class="med" id="m{i}_{j}"><img class="v" src="{(d / "0001.jpg").as_uri()}"></div>'
+        else:
+            im = Image.open(src).convert("RGB")
+            if max(im.size) > 2600: im.thumbnail((2600, 2600))
+            p = MED / f"f{i}_{j}.jpg"; im.save(p, quality=92)
+            k["tip"] = "foto"; k["w"], k["h"] = im.size
+            html_med += f'<div class="med" id="m{i}_{j}"><img src="{p.as_uri()}"></div>'
+
+# 3. HTML
+def b64(p, m="png"): return f"data:image/{m};base64," + base64.b64encode(Path(p).read_bytes()).decode()
+# zrno
+import random
+gr = Image.new("L", (620, 1040)); px = gr.load(); random.seed(7)
+for y in range(1040):
+    for x in range(620): px[x, y] = random.randint(0, 255)
+gr.save(MED / "grain.png")
+cards = ""; graf = ""; strips = ""
+for i, s in enumerate(ST):
+    words = " ".join(f'<span class="w"><i>{w}</i></span>' for w in s["naslov"].split())
+    cards += (f'<div class="card z" data-z="card" id="c{i}"><div class="kick"><span class="bar"></span><span class="n">0{i+1}<small>/0{N}</small></span><span class="rub">{s["rubrika"]}</span></div>'
+              f'<div class="h">{words}</div><div class="src">Izvori: {s["izvori"]}</div></div>')
+    graf += f'<div class="g" id="g{i}"></div>'
+    k0 = s["kadrovi"][s.get("uvod_kadar", 0)]
+    img = (Path(k0["dir"].replace("file://", "")) / "0001.jpg").as_uri() if k0["tip"] == "video" else (MED / f"f{i}_{s.get('uvod_kadar',0)}.jpg").as_uri()
+    strips += f'<div class="strip"><img src="{img}"><div class="sh"></div><div class="sl"><b>0{i+1}</b><small>{s["rubrika"]}</small></div></div>'
+bars = "".join(f'<b><i id="bar{i}"></i></b>' for i in range(N))
+cfg = {"SEG": SEG, "OUT": OUT, "END": END, "T0": spec.get("sat_pocetak", 12 * 3600)}
+stj = [{"kadrovi": [{kk: vv for kk, vv in k.items() if kk in ("od", "tip", "dir", "n", "w", "h", "pan", "potpis")} for k in s["kadrovi"]], "grafika": s["grafika"]} for s in ST]
+html = ((AL / "tpl.html").read_text(encoding="utf-8")
+        .replace("%GCSS%", (AL / "grafike.css").read_text(encoding="utf-8"))
+        .replace("%GJS%", (AL / "grafike.js").read_text(encoding="utf-8"))
+        .replace("%MEDIA%", html_med).replace("%CARDS%", cards).replace("%GRAF%", graf).replace("%STRIPS%", strips)
+        .replace("%BARS%", bars).replace("%DATUM%", spec.get("datum", ""))
+        .replace("%GRAIN%", (MED / "grain.png").as_uri())
+        .replace("%LOGO%", b64(REPO / "static/brand/logo-512.png"))
+        .replace("%SRB%", json.dumps((AL.parent / "srbija.svgpath").read_text().strip()))
+        .replace("%CFG%", json.dumps(cfg)).replace("%WORDS%", json.dumps(reci, ensure_ascii=False))
+        .replace("%STORIES%", json.dumps(stj, ensure_ascii=False)))
+(RAD / "rils.html").write_text(html, encoding="utf-8")
+(RAD / "vreme.json").write_text(json.dumps(cfg))
+
+R = AL / "render.js"
+if os.environ.get("PREGLED"):
+    run("node", R, RAD / "rils.html", RAD, "--pregled", os.environ["PREGLED"]); sys.exit(0)
+if os.environ.get("PROVERA"):
+    run("node", R, RAD / "rils.html", RAD, "--proveri", END); sys.exit(0)
+
+# 4. kadrovi (4 paralelna procesa)
+FR = RAD / "fr"
+ukupno = int(END * FPS); P = int(os.environ.get("PROCESI", "4")); kk = math.ceil(ukupno / P)
+if os.environ.get("SAMO_ZVUK") and FR.exists(): P = 0  # kadrovi već postoje, ponovo samo zvuk i spajanje
+else:
+    if FR.exists(): shutil.rmtree(FR)
+    FR.mkdir()
+procs = [subprocess.Popen(["node", str(R), str(RAD / "rils.html"), str(FR), str(i * kk), str(min(ukupno, (i + 1) * kk))]) for i in range(P)]
+for p in procs:
+    assert p.wait() == 0, "render nije uspeo"
+
+# 5. zvuk: podloga (petlja do kraja), ducking ispod glasa, whoosh na prelazima, logo na uvodu i odjavi
+Z = Path(spec["zvuk"]["dir"])
+muz = Path(spec["zvuk"]["podloga"])
+run("ffmpeg", "-v", "error", "-y", "-stream_loop", "3", "-i", muz, "-t", f"{END:.2f}", "-af", f"afade=t=in:d=0.4,afade=t=out:st={END-1.6:.2f}:d=1.6", "-ar", "48000", "-ac", "2", RAD / "_bed.wav")
+fx = [("logo-sting.mp3", 0.12, -8), ("whoosh.mp3", SEG[0] - 0.45, -11)] + [("whoosh.mp3", x - 0.42, -11) for x in SEG[1:]] + [("logo-sting.mp3", OUT + 0.05, -7)]
+fx += [(n, SEG[int(i)] + float(tt), db) for i, tt, n, db in spec["zvuk"].get("udari", [])]
+inp = []; flt = []
+for n_, (f, at, db) in enumerate(fx):
+    inp += ["-i", str(Z / f)]
+    flt.append(f"[{n_+3}:a]aresample=48000,aformat=channel_layouts=stereo,volume={db}dB,adelay={int(max(0,at)*1000)}|{int(max(0,at)*1000)}[f{n_}]")
+nf = len(fx)
+filt = (";".join(flt) + ";" +
+    f"[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur={END:.2f},highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-16:TP=-2,asplit=2[vo1][vo2];"
+    "[1:a]highpass=f=75,equalizer=f=250:t=q:w=1:g=-3,equalizer=f=1200:t=q:w=1:g=-2,equalizer=f=2800:t=q:w=1:g=-4,volume=" + str(spec["zvuk"].get("podloga_db", -15)) + "dB[bd];"
+    "[bd][vo1]sidechaincompress=threshold=0.03:ratio=8:attack=15:release=450[bdd];"
+    "[bdd][vo2]" + "".join(f"[f{n_}]" for n_ in range(nf)) + f"amix=inputs={nf+2}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[out]")
+run("ffmpeg", "-v", "error", "-y", "-i", RAD / "glas.wav", "-i", RAD / "_bed.wav", "-i", RAD / "_bed.wav", *inp, "-filter_complex", filt,
+    "-map", "[out]", "-ar", "48000", "-t", f"{END:.2f}", RAD / "zvuk.wav")
+run("ffmpeg", "-v", "error", "-y", "-framerate", FPS, "-i", FR / "%05d.jpg", "-i", RAD / "zvuk.wav", "-c:v", "libx264", "-preset", "medium",
+    "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", RAD / "rils.mp4")
+print(json.dumps({"rils": str(RAD / "rils.mp4"), "trajanje": round(END, 1), "kadrova": ukupno}))
