@@ -37,7 +37,7 @@
   "autobuska stanica beograd nestao"
  ],
  "published": "2026-12-08T23:52:30.110060+00:00",
- "updated": "2026-12-08T23:52:30.110060+00:00",
+ "updated": "2026-12-09T13:17:56.027818+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -50,11 +50,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4448027-nikola-petrovic-29-nestao-u-beogradu-poslednji-put-vidjen-na-autobuskoj-stanici-nosio-crno-crvenu-jaknu",
    "title": "Nikola Petrović (29) nestao u Beogradu: Poslednji put viđen na autobuskoj stanici, nosio crno-crvenu jaknu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634067/nikola-petrovic-29-nestao-u-beogradu-foto",
+   "title": "Nikola Petrović (29) nestao u Beogradu: Hitno se oglasila njegova sestra Anđela (FOTO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Nikola Petrović nestao u Beogradu: Sestra moli za pomoć",
-  "Nikola Petrović (29) nestao u Beogradu: Poslednji put viđen na autobuskoj stanici, nosio crno-crvenu jaknu"
+  "Nikola Petrović (29) nestao u Beogradu: Poslednji put viđen na autobuskoj stanici, nosio crno-crvenu jaknu",
+  "Nikola Petrović (29) nestao u Beogradu: Hitno se oglasila njegova sestra Anđela (FOTO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "local": false,
   "alt": "cars parked on sidewalk during night time",
   "link": "https://unsplash.com/@ilyuza"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -43,7 +43,7 @@
   "operacija ekonomski izopštenik"
  ],
  "published": "2026-12-09T10:02:25.489778+00:00",
- "updated": "2026-12-09T10:02:25.489778+00:00",
+ "updated": "2026-12-09T13:17:56.027818+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,11 +56,18 @@
    "url": "https://www.danas.rs/bbc-news-serbian/iran-obustavlja-javni-zivot-zbog-epidemije-gripa-i-nestasice-gasa/",
    "title": "Iran obustavlja javni život zbog epidemije gripa i nestašice gasa",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/iran-zatvara-drzavne-ustanove-i-skole-zbog-epidemije-gripa-i-nestasice-gasa/",
+   "title": "Iran zatvara državne ustanove i škole zbog epidemije gripa i nestašice gasa",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "BBC: Iran obustavio rad javnih ustanova zbog epidemije gripa i nestašice gasa",
-  "Iran obustavlja javni život zbog epidemije gripa i nestašice gasa"
+  "Iran obustavlja javni život zbog epidemije gripa i nestašice gasa",
+  "Iran zatvara državne ustanove i škole zbog epidemije gripa i nestašice gasa"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Iran obustavio rad državnih službi zbog gripa i nestašice gasa"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
