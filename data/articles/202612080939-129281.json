@@ -40,7 +40,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T06:19:18.151945+00:00",
+ "updated": "2026-12-09T06:34:12.292415+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -113,6 +113,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4448065-odroni-magla-i-sneg-na-vise-pravaca-vozaci-moraju-da-uspore-poledica-je-moguca-neophodan-oprez",
    "title": "Odroni, magla i sneg na više pravaca: Vozači moraju da uspore, poledica je moguća, neophodan oprez",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304708/vozacima-se-savetuje-oprez-zbog-pojave-crnog-leda/vest",
+   "title": "Vozačima se savetuje oprez zbog pojave crnog leda",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -127,7 +133,8 @@
   "Hitno upozorenje za vozače! Na ovim deonicama ima snega i odrona, a tu je i jedna opasna pojava",
   "RHMZ se hitno oglasio: \"Upozorenje!\"; Srbija pred novim zahlađenjem",
   "Ujutru mraz i poledica, uveče novo naoblačenje sa snegom i kišom: Najviša dnevna do 7 °C",
-  "Odroni, magla i sneg na više pravaca: Vozači moraju da uspore, poledica je moguća, neophodan oprez"
+  "Odroni, magla i sneg na više pravaca: Vozači moraju da uspore, poledica je moguća, neophodan oprez",
+  "Vozačima se savetuje oprez zbog pojave crnog leda"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -139,7 +146,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 1,
+ "novo_od_pisanja": 2,
  "boost": 1.6,
  "prepisano": "2026-12-09T04:20:12.618510+00:00",
  "verzija": 3

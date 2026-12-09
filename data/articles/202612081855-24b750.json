@@ -40,7 +40,7 @@
   "horgoš granični prelaz čekanje"
  ],
  "published": "2026-12-08T17:55:17.285158+00:00",
- "updated": "2026-12-09T05:49:35.782471+00:00",
+ "updated": "2026-12-09T06:34:12.292415+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,12 +59,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4448063-amss-naplatne-stanice-su-prohodne-ali-teretnjaci-na-granici-cekaju-do-dva-sata",
    "title": "AMSS: Naplatne stanice su prohodne, ali teretnjaci na granici čekaju do dva sata",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304706/teretna-vozila-na-granicnim-prelazima-zadrzavaju-se-do-dva-sata/vest",
+   "title": "Teretna vozila na graničnim prelazima zadržavaju se do dva sata",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "AMSS: Bez zadržavanja na naplatnim rampama auto-puteva i na putničkim terminalima granica",
   "Bez zadržavanja na naplatnim rampama auto-puteva i na putničkim terminalima granica",
-  "AMSS: Naplatne stanice su prohodne, ali teretnjaci na granici čekaju do dva sata"
+  "AMSS: Naplatne stanice su prohodne, ali teretnjaci na granici čekaju do dva sata",
+  "Teretna vozila na graničnim prelazima zadržavaju se do dva sata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +83,6 @@
   "local": true,
   "alt": "Nema zadržavanja na naplatnim rampama, kamioni na Šidu čekaju četiri sata"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
