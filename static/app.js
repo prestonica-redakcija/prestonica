@@ -1135,7 +1135,7 @@
     q = 0;
     if (!mq.matches || !L || !R) return;
     var cw = de.clientWidth, gw = (cw - 1240) / 2, mr = m.getBoundingClientRect(), mb = Math.max(0, mr.bottom), vh = window.innerHeight;
-    var fc = w && w.firstElementChild, ft = fc ? fc.getBoundingClientRect().top : mb + 24, top = Math.round(Math.max(mb + 16, ft));
+    var fc = document.querySelector(".sada .sada-in") || (w && w.firstElementChild), ft = fc ? fc.getBoundingClientRect().top : mb + 24, top = Math.round(Math.max(mb + 16, ft));
     var hR = R.offsetHeight || 1;
     L.style.minHeight = hR + "px";
     var h = Math.max(hR, L.offsetHeight), sc = Math.min((gw - 64) / 360, (vh - mb - 44) / h, 1.3), tiny = sc < 0.58;
@@ -1332,6 +1332,7 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
 /* ---------- SRBIJA SADA: živi tok najaktuelnijeg, vrti se sam (Daniel 6.12.2026) ---------- */
 (function () {
   var box = document.querySelector("[data-sada]"); if (!box) return;
+  if (document.documentElement.classList.contains("uz-ekran")) return;
   var ROOT = document.documentElement.getAttribute("data-root") || "";
   var slot = box.querySelector(".sada-slot"), bars = box.querySelector(".sada-bars"),
       lista = box.querySelector(".sada-lista"), rubEl = box.querySelector(".sada-rub"),
@@ -1526,26 +1527,121 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
     [].slice.call(row.querySelectorAll(".st-v")).forEach(function (a) { temeIo.observe(a); });
   }
 
+  /* EKRAN (Daniel 9.12.2026): na naslovnoj se u kadru vrti program "Prestonica uživo"
+     (animacija, skice, prelaz stranice, tih zvuk na prelazu), a lista pored je njegov red vesti */
+  if (box.hasAttribute("data-ekran")) {
+    filEl = box.querySelector("[data-sada-fil]");
+    box.classList.add("sada-ek");
+    var fr = document.createElement("iframe");
+    fr.className = "sada-uz"; fr.title = "Prestonica uživo, program vesti"; fr.setAttribute("allow", "autoplay; fullscreen");
+    fr.src = ROOT + "uzivo.html?ekran=1";
+    slot.appendChild(fr);
+    var uzi = [], sviU = [], ekFil = "";
+    function posalji(m) { try { fr.contentWindow.postMessage(m, location.origin); } catch (e) {} }
+    function ekLista() {
+      lista.innerHTML = "";
+      uzi.forEach(function (x, k) {
+        var li = document.createElement("li"), b = document.createElement("button");
+        b.type = "button"; b.setAttribute("data-u", x.u);
+        b.innerHTML = '<span class="sada-ix" aria-hidden="true">' + ("0" + (k + 1)).slice(-2) + "</span>"
+          + '<span class="sada-mi">' + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" onerror="this.remove()">' : "") + "</span>"
+          + '<span class="sada-mt"><b>' + esc(x.t) + "</b><small>" + esc((zadnjiU && zadnjiU.rub && zadnjiU.rub[x.s]) || x.s || "Vest") + " · " + esc(x.h || kad(x.d)) + "</small></span>"
+          + '<span class="sada-pr" aria-hidden="true"><i></i></span>';
+        b.addEventListener("click", function () { posalji({ uz: "go", u: x.u }); });
+        li.appendChild(b); lista.appendChild(li);
+      });
+    }
+    var zadnjiU = null;
+    function ekFilteri() {
+      if (!filEl) return;
+      var br = {}; sviU.forEach(function (x) { if (x.s) br[x.s] = (br[x.s] || 0) + 1; });
+      var red = Object.keys(zadnjiU.rub || {}).filter(function (k) { return br[k] >= 2; });
+      filEl.innerHTML = ['<button type="button" data-k="" class="' + (ekFil ? "" : "on") + '">Sve <i>' + sviU.length + "</i></button>"].concat(red.map(function (k) {
+        return '<button type="button" data-k="' + esc(k) + '" class="' + (ekFil === k ? "on" : "") + '">' + esc(zadnjiU.rub[k]) + " <i>" + br[k] + "</i></button>";
+      })).join("");
+      filEl.hidden = !red.length;
+    }
+    if (filEl) filEl.addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return; e.stopImmediatePropagation();
+      ekFil = b.getAttribute("data-k") || "";
+      [].slice.call(filEl.children).forEach(function (x) { x.classList.toggle("on", x === b); });
+      uzi = ekFil ? sviU.filter(function (x) { return x.s === ekFil; }) : sviU.slice();
+      ekLista(); posalji({ uz: "fil", s: ekFil });
+    }, true);
+    window.addEventListener("message", function (e) {
+      if (e.origin !== location.origin || !e.data || e.data.uz !== "air" || e.source !== fr.contentWindow) return;
+      var u = e.data.u, bs = [].slice.call(lista.querySelectorAll("button")), k = -1;
+      box.style.setProperty("--dur", (e.data.dur || 10000) + "ms");
+      bs.forEach(function (b, j) { var on = b.getAttribute("data-u") === u; b.classList.toggle("on", on); if (on) k = j; b.classList.remove("done"); });
+      bs.forEach(function (b, j) { if (k >= 0 && j < k) b.classList.add("done"); var i = b.querySelector(".sada-pr i"); if (i && b.classList.contains("on")) { i.style.animation = "none"; void i.offsetWidth; i.style.animation = ""; } });
+      if (cntEl) cntEl.innerHTML = k >= 0 ? "<b>" + ("0" + (k + 1)).slice(-2) + "</b> / " + ("0" + bs.length).slice(-2) : "";
+      var akt = bs[k];
+      if (akt) {
+        var li = akt.parentNode;
+        if (lista.scrollHeight > lista.clientHeight + 4) { var top = li.offsetTop - lista.clientHeight / 2 + li.offsetHeight / 2; try { lista.scrollTo({ top: Math.max(0, top), behavior: RM ? "auto" : "smooth" }); } catch (x) { lista.scrollTop = top; } }
+        else if (lista.scrollWidth > lista.clientWidth + 4) { var lf = li.offsetLeft - (lista.clientWidth - li.offsetWidth) / 2; try { lista.scrollTo({ left: Math.max(0, lf), behavior: RM ? "auto" : "smooth" }); } catch (x) { lista.scrollLeft = lf; } }
+      }
+    });
+    function ekUcitaj() {
+      fetch(ROOT + "uzivo.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+        zadnjiU = d; var nove = (d.items || []).slice(0, 20);
+        if (sviU.length && nove.length === sviU.length && nove.every(function (x, i) { return x.u === sviU[i].u; })) return;
+        sviU = nove; uzi = ekFil ? sviU.filter(function (x) { return x.s === ekFil; }) : sviU.slice();
+        ekFilteri(); ekLista();
+        if (timeEl && d.gen) { var g = new Date(d.gen); if (!isNaN(g)) timeEl.textContent = ("0" + g.getHours()).slice(-2) + ":" + ("0" + g.getMinutes()).slice(-2); }
+      }).catch(function () {});
+      fetch(box.getAttribute("data-src"), { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) { teme(d.teme || []); }).catch(function () {});
+    }
+    lista.innerHTML = '<li class="sada-skel"><span></span><span></span><span></span></li>';
+    ekUcitaj(); setInterval(ekUcitaj, 60000);
+    return;
+  }
   lista.innerHTML = '<li class="sada-skel"><span></span><span></span><span></span></li>';
+  // filter po rubrikama (naslovna): Sve, Politika, Beograd... samo rubrike koje trenutno imaju bar 2 stavke
+  var filEl = box.querySelector("[data-sada-fil]"), fil = "", zadnji = null;
+  function filteri(d, sve) {
+    if (!filEl) return;
+    var br = {}; sve.forEach(function (x) { if (x.s) br[x.s] = (br[x.s] || 0) + 1; });
+    var red = Object.keys(d.rub || {}).filter(function (k) { return br[k] >= 2; });
+    if (!red.length) { filEl.hidden = true; return; }
+    filEl.innerHTML = ['<button type="button" data-k="" class="' + (fil ? "" : "on") + '">Sve <i>' + sve.length + "</i></button>"].concat(red.map(function (k) {
+      return '<button type="button" data-k="' + esc(k) + '" class="' + (fil === k ? "on" : "") + '">' + esc(d.rub[k]) + " <i>" + br[k] + "</i></button>";
+    })).join("");
+    filEl.hidden = false;
+  }
+  if (filEl) filEl.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    fil = b.getAttribute("data-k") || "";
+    [].slice.call(filEl.children).forEach(function (x) { x.classList.toggle("on", x === b); });
+    if (zadnji) primeni(zadnji, false, true);
+  });
+  function primeni(d, prvi, rucno) {
+    var rub = box.getAttribute("data-rub") || "", sve = (d && d.stavke) || [];
+    if (rub === "naslovna") rub = "";
+    var moje = rub && rub !== "naslovna" ? sve.filter(function (x) { return x.s === rub; }) : sve;
+    if (moje.length < 4) { moje = sve; rub = ""; }
+    if (rub && d.rub && d.rub[rub]) { rubEl.textContent = d.rub[rub]; rubEl.hidden = false; }
+    if (!rub && fil) { var f = moje.filter(function (x) { return x.s === fil; }); if (f.length) moje = f; }
+    var nove = moje.slice(0, 16);
+    // naslovna: snimak ide prvi, da se odmah gleda (posle prenosa uživo, ako ga ima)
+    if ((!rub || rub === "naslovna") && !fil) {
+      var pocetak = nove.length && nove[0].uzivo ? 1 : 0;
+      var vi = -1; for (var q = pocetak; q < nove.length; q++) { if (nove[q].yt) { vi = q; break; } }
+      if (vi > pocetak) { var vid = nove.splice(vi, 1)[0]; nove.splice(pocetak, 0, vid); }
+    }
+    if (!nove.length) { if (prvi) box.remove(); return; }
+    var isto = prvi || rucno ? false : nove.length === stavke.length && nove.every(function (x, i) { return x.u === stavke[i].u; });
+    stavke = nove;
+    if (!isto) { krug = 0; crtaj(); }
+  }
   function ucitaj(prvi) {
     fetch(box.getAttribute("data-src"), { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
-      var rub = box.getAttribute("data-rub") || "", sve = (d && d.stavke) || [];
-      var moje = rub && rub !== "naslovna" ? sve.filter(function (x) { return x.s === rub; }) : sve;
-      if (moje.length < 4) { moje = sve; rub = ""; }
-      if (rub && d.rub && d.rub[rub]) { rubEl.textContent = d.rub[rub]; rubEl.hidden = false; }
-      var nove = moje.slice(0, 12);
-      // naslovna: snimak ide prvi, da se odmah gleda (posle prenosa uživo, ako ga ima)
-      if (!rub || rub === "naslovna") {
-        var pocetak = nove.length && nove[0].uzivo ? 1 : 0;
-        var vi = -1; for (var q = pocetak; q < nove.length; q++) { if (nove[q].yt) { vi = q; break; } }
-        if (vi > pocetak) { var vid = nove.splice(vi, 1)[0]; nove.splice(pocetak, 0, vid); }
-      }
+      zadnji = d;
+      var rub = box.getAttribute("data-rub") || "";
+      if (!rub || rub === "naslovna") filteri(d, (d && d.stavke) || []);
       teme(d.teme || []);
-      if (!nove.length) { box.remove(); return; }
-      var isto = prvi ? false : nove.length === stavke.length && nove.every(function (x, i) { return x.u === stavke[i].u; });
-      stavke = nove;
       if (timeEl && d.gen) { var g = new Date(d.gen); if (!isNaN(g)) timeEl.textContent = ("0" + g.getHours()).slice(-2) + ":" + ("0" + g.getMinutes()).slice(-2); }
-      if (!isto) { krug = 0; crtaj(); }
+      primeni(d, prvi, false);
     }, function () { if (prvi) box.remove(); });
   }
   ucitaj(true);
@@ -1561,3 +1657,28 @@ document.addEventListener("error", function (e) {
   i.dataset.pal = "2"; i.removeAttribute("srcset"); i.style.visibility = "hidden";
   var p = i.parentElement; if (p) p.classList.add("bez-slike");
 }, true);
+
+/* 9.12.2026: KADAR. Svaka slika se prilagođava kadru u koji ide:
+   uspravna fotografija se ne seče preko glave (ceo kadar na zamućenoj podlozi),
+   premala slika se ne razvlači u mutnu (prikazuje se oštra, u punoj veličini, na zamućenoj podlozi od nje same),
+   a obična se seče sa težištem u gornjoj trećini, gde su lica. */
+(function () {
+  var SEL = ".sada-ph,.st-ph,.card-ph,.sl-th,.op-ph,.sada-mi,.row-th";
+  function kadar(i) {
+    if (!i || i.tagName !== "IMG" || i.classList.contains("sada-bgi") || i.closest(".sada-fon")) return;
+    var k = i.closest(SEL); if (!k || !i.naturalWidth) return;
+    var nw = i.naturalWidth, nh = i.naturalHeight, r = nw / nh, kw = k.clientWidth, kh = k.clientHeight || 1, kr = kw / kh;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), velik = kw >= 260;
+    k.classList.remove("k-ceo");
+    if (velik && ((r < 0.9 && kr > 1.25) || nw < kw * dpr * 0.5)) {
+      // uspravna u širokom kadru ili premala: ceo kadar, oštar, na podlozi od same slike
+      k.classList.add("k-ceo");
+      k.style.setProperty("--k-src", 'url("' + (i.currentSrc || i.src).replace(/"/g, "%22") + '")');
+    } else if (r < 0.95) {
+      i.style.objectPosition = "50% 12%";
+    }
+  }
+  document.addEventListener("load", function (e) { kadar(e.target); }, true);
+  function sve() { [].slice.call(document.querySelectorAll(SEL.split(",").map(function (x) { return x + " img"; }).join(","))).forEach(function (i) { if (i.complete) kadar(i); }); }
+  if (document.readyState !== "loading") sve(); else document.addEventListener("DOMContentLoaded", sve);
+})();

@@ -101,13 +101,14 @@
     </div>
   </nav>
 </header>
-<section class="sada" data-sada data-src="{{ root }}sada.json" data-rub="{{ active or '' }}" aria-label="Srbija sada">
+<section class="sada sada--c" data-sada{% if not active or active == 'naslovna' %} data-ekran{% endif %} data-src="{{ root }}sada.json" data-rub="{{ active or '' }}" aria-label="Srbija sada">
   <div class="sada-aur" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap sada-in">
     <div class="sada-h">
       <span class="sada-live"><i></i>Srbija sada</span>
       <span class="sada-rub" hidden></span>
       <span class="sada-sat" aria-hidden="true"><b data-sada-sat>{{ updated }}</b><small>Beograd</small></span>
+      {% if not active or active == 'naslovna' %}<nav class="sada-fil" data-sada-fil aria-label="Po rubrikama" hidden></nav>{% endif %}
       <span class="sada-t"><span class="sada-cnt" data-sada-n aria-hidden="true"></span><em class="sada-upd">Ažurirano <span data-sada-time>{{ updated }}</span></em><a href="{{ root }}uzivo.html"><i aria-hidden="true"></i>Uživo 24/7 <span aria-hidden="true">→</span></a></span>
     </div>
     <div class="sada-stage" tabindex="0">
@@ -277,7 +278,7 @@
 </div>
 <template id="share-tpl">{{ _share("", "") }}</template>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-{% if domain %}<script>(function(){try{if(!/(^|\.)prestonica\.rs$/.test(location.hostname)||navigator.webdriver)return;try{if(localStorage.getItem("prestonica_ne_broji")==="1")return}catch(e){}
+{% if domain %}<script>(function(){try{if(!/(^|\.)prestonica\.rs$/.test(location.hostname)||navigator.webdriver||/[?&]ekran=1/.test(location.search))return;try{if(localStorage.getItem("prestonica_ne_broji")==="1")return}catch(e){}
 var A="/api/stat",id=(Date.now().toString(36)+Math.random().toString(36).slice(2,12)).slice(0,20),q=new URLSearchParams(location.search),m=document.querySelector('meta[property="article:section"]');
 function s(p,o){var b=JSON.stringify(o);try{if(navigator.sendBeacon&&navigator.sendBeacon(A+p,new Blob([b],{type:"text/plain"})))return}catch(e){}fetch(A+p,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/plain"}}).catch(function(){})}
 function ck(k){var x=document.cookie.match(new RegExp("(?:^|; )"+k+"=([^;]*)"));return x?x[1]:""}

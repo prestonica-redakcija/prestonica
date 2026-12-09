@@ -3073,3 +3073,190 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
 }
 @media (max-width:360px){.sada-sat{display:none}}
 .sada-c h3,.sada-c p{margin:0}
+
+/* 9.12.2026: bočna polja (mapa, berze, kripto) vidljiva odmah, uz vrh "Srbija sada", iznad pozadine bloka */
+@media (min-width:1680px) and (hover:hover) and (pointer:fine){
+  .gutters{z-index:30}
+  .g-side,.g-live{opacity:1!important;animation:none!important}
+}
+
+/* =====================================================================
+   PREDLOZI 9.12.2026: tri varijante bloka "Srbija sada" (klasa na .sada)
+   ===================================================================== */
+/* zajedničko: bez ljubičaste svetlosti i zrna, oštrije ivice kao ostatak sajta */
+.sada--a .sada-aur,.sada--b .sada-aur,.sada--c .sada-aur{display:none}
+.sada--a::before,.sada--b::before,.sada--c::before{display:none}
+.sada--a .sada-no,.sada--b .sada-no,.sada--c .sada-no{font-family:var(--display)}
+
+/* ---------- A: PAPIR. Ista boja papira kao sajt, crno-belo novinsko uređenje, crvena kao akcenat ---------- */
+.sada--a{background:var(--bg);color:var(--ink);padding:26px 0 30px}
+.sada--a::after{left:50%;width:min(1240px,calc(100% - 32px));transform:translateX(-50%);height:3px;top:0;background:linear-gradient(90deg,var(--ink) 0 88%,var(--brand) 88%)}
+.sada--a .sada-live{color:var(--ink)}
+.sada--a .sada-sat{border-color:var(--line)}
+.sada--a .sada-sat b{color:var(--ink);font-family:var(--display);font-size:17px;font-weight:800}
+.sada--a .sada-sat small,.sada--a .sada-upd,.sada--a .sada-cnt{color:var(--ink-3)}
+.sada--a .sada-cnt b{color:var(--ink)}
+.sada--a .sada-t a{color:var(--ink)!important;background:transparent;border:1.5px solid var(--ink);border-radius:2px;-webkit-backdrop-filter:none;backdrop-filter:none}
+.sada--a .sada-t a:hover{background:var(--ink);color:var(--bg)!important}
+.sada--a .sada-stage{border-radius:3px;box-shadow:0 30px 60px -40px rgba(0,0,0,.55)}
+.sada--a .sada-stage::after{border-radius:3px;box-shadow:none}
+.sada--a .sada-lista{background:transparent!important;border:0!important;border-radius:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding:0 0 0 4px!important;gap:0!important;
+  border-top:3px solid var(--ink)!important}
+.sada--a .sada-lista li{border-bottom:1px solid var(--line)}
+.sada--a .sada-lista button{color:var(--ink);border-radius:0;padding:12px 4px;border:0}
+.sada--a .sada-lista button:hover{background:var(--surface-2)}
+.sada--a .sada-lista button.on{background:transparent}
+.sada--a .sada-ix{font:800 24px/1 var(--display);width:30px;color:color-mix(in srgb,var(--ink) 22%,transparent)}
+.sada--a .sada-lista button.on .sada-ix{color:var(--brand)}
+.sada--a .sada-lista button.done .sada-ix{color:color-mix(in srgb,var(--ink) 14%,transparent)}
+.sada--a .sada-mi{border-radius:2px;width:64px;height:48px;box-shadow:none}
+.sada--a .sada-mt b{color:var(--ink);font-size:14.5px}
+.sada--a .sada-lista button.on .sada-mt b{color:var(--ink)}
+.sada--a .sada-mt small{color:var(--ink-3)}
+.sada--a .sada-pr{left:4px;right:4px;height:2px}
+.sada--a .sada-pr i{background:var(--brand)}
+.sada--a .st-h{color:var(--ink)}
+.sada--a .st-h::after{background:var(--line)}
+.sada--a .st-c{aspect-ratio:auto;border-radius:0;background:transparent;box-shadow:none;overflow:visible;color:var(--ink)}
+.sada--a .st-c:hover{transform:none;box-shadow:none}
+.sada--a .st-ph{position:relative;display:block;aspect-ratio:16/10;border-radius:2px;overflow:hidden}
+.sada--a .st-ph::after{background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 40%)}
+.sada--a .st-t{position:static;display:-webkit-box;margin-top:10px;color:var(--ink);text-shadow:none;font-size:16px}
+.sada--a .st-tag{border-radius:2px}
+.sada--a .sada-skel span{background:linear-gradient(90deg,var(--surface-2),var(--line),var(--surface-2));background-size:200% 100%}
+
+/* ---------- B: PONOĆ. Ista teget boja kao gornja traka sajta, smireno, bez sjaja ---------- */
+.sada--b{background:linear-gradient(180deg,var(--navy,#0d1730) 0%,#0a1226 100%);padding:28px 0 32px}
+.sada--b::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.12) 20%,rgba(255,255,255,.12) 80%,transparent)}
+.sada--b .sada-in::before{content:"";position:absolute;left:0;right:0;top:46px;height:1px;background:rgba(255,255,255,.1)}
+.sada--b .sada-h{margin-bottom:22px}
+.sada--b .sada-sat b{font-family:var(--display);font-size:17px;font-weight:800}
+.sada--b .sada-t a{border-radius:2px;background:transparent}
+.sada--b .sada-stage{border-radius:4px;box-shadow:0 30px 70px -40px rgba(0,0,0,.9)}
+.sada--b .sada-stage::after{border-radius:4px}
+.sada--b .sada-tag{border-radius:2px}
+.sada--b .sada-lista{border-radius:4px!important;background:rgba(255,255,255,.03)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding:4px 14px!important;gap:0!important}
+.sada--b .sada-lista li{border-bottom:1px solid rgba(255,255,255,.08)}
+.sada--b .sada-lista button{border-radius:0;padding:12px 0;border:0}
+.sada--b .sada-lista button.on,.sada--b .sada-lista button:hover{background:transparent;border:0}
+.sada--b .sada-ix{font:800 22px/1 var(--display);width:30px;color:rgba(255,255,255,.18)}
+.sada--b .sada-lista button.on .sada-ix{color:#ff5a6c}
+.sada--b .sada-mi{border-radius:2px;width:64px;height:48px}
+.sada--b .sada-pr{left:0;right:0}
+.sada--b .st-c{border-radius:4px}
+.sada--b .st-tag{border-radius:2px}
+
+/* ---------- C: EKRAN U NOVINAMA. Papir oko, a vesti uživo u jednom tamnom ekranu kao TV modul ---------- */
+.sada--c{background:var(--bg);color:var(--ink);padding:24px 0 30px}
+.sada--c::after{display:none}
+.sada--c .sada-live{color:var(--ink)}
+.sada--c .sada-sat{border-color:var(--line)}
+.sada--c .sada-sat b{color:var(--ink);font-family:var(--display);font-size:17px;font-weight:800}
+.sada--c .sada-sat small,.sada--c .sada-upd,.sada--c .sada-cnt{color:var(--ink-3)}
+.sada--c .sada-cnt b{color:var(--ink)}
+.sada--c .sada-t a{color:#fff!important;background:var(--navy,#0d1730);border-color:var(--navy,#0d1730);border-radius:999px}
+.sada--c .sada-t a:hover{background:var(--brand);border-color:var(--brand)}
+@media (min-width:900px){
+  .sada--c .sada-in{column-gap:0}
+  .sada--c .sada-stage{border-radius:10px 0 0 10px}
+  .sada--c .sada-stage::after{border-radius:10px 0 0 10px}
+  .sada--c .sada-lista{border-radius:0 10px 10px 0!important;border:0!important;background:#0b1224!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+    box-shadow:0 30px 60px -40px rgba(0,0,0,.6);-webkit-mask:none!important;mask:none!important;padding:10px!important}
+  .sada--c .sada-stage{box-shadow:0 30px 60px -40px rgba(0,0,0,.6)}
+}
+.sada--c .sada-stage{background:#0b1224}
+.sada--c .sada-lista button{border-radius:8px}
+.sada--c .st-h{color:var(--ink)}
+.sada--c .st-h::after{background:var(--line)}
+.sada--c .st-c{border-radius:10px;box-shadow:0 18px 40px -28px rgba(0,0,0,.6)}
+.sada--c .sada-skel span{background:linear-gradient(90deg,var(--surface-2),var(--line),var(--surface-2));background-size:200% 100%}
+@media (max-width:899px){
+  .sada--c .sada-lista button{background:var(--surface);border-color:var(--line);color:var(--ink)}
+  .sada--c .sada-mt b{color:var(--ink)}.sada--c .sada-mt small{color:var(--ink-3)}
+  .sada--a .sada-lista{border-top:0!important;padding:0!important}
+  .sada--a .sada-lista li{border:0}
+  .sada--a .sada-lista button{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:8px}
+}
+
+/* =====================================================================
+   C+ (9.12.2026): "Ekran u novinama", izabrana varijanta, dorađena:
+   filter po rubrikama, gušća lista (više vesti na prvi pogled), mirni prelazi
+   ===================================================================== */
+.sada--c .sada-h{display:flex;align-items:center;gap:14px}
+.sada-fil{display:flex;gap:6px;min-width:0;flex:1;overflow-x:auto;scrollbar-width:none;padding:2px 0;margin:0 4px;
+  -webkit-mask:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+.sada-fil::-webkit-scrollbar{display:none}
+.sada-fil button{flex:none;display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;cursor:pointer;
+  font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);background:transparent;border:1px solid var(--line);
+  transition:background .25s var(--s-ez,ease),color .25s,border-color .25s,transform .25s var(--s-ez,ease)}
+.sada-fil button i{font-style:normal;font-weight:600;letter-spacing:0;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.sada-fil button:hover{border-color:var(--ink-3);color:var(--ink)}
+.sada-fil button:active{transform:scale(.96)}
+.sada-fil button.on{background:var(--navy,#0d1730);border-color:var(--navy,#0d1730);color:#fff}
+.sada-fil button.on i{color:rgba(255,255,255,.6)}
+.sada--c .sada-t{margin-left:0}
+/* ekran */
+.sada--c .sada-stage{background:#0b1224}
+.sada--c .sada-c h3{font-size:clamp(24px,2.5vw,38px)}
+@media (min-width:900px){
+  .sada--c .sada-in{grid-template-columns:minmax(0,1fr) min(34%,400px)}
+  .sada--c .sada-slot,.sada--c .sada-lista{height:clamp(400px,33vw,500px)}
+  .sada--c .sada-stage,.sada--c .sada-stage::after{border-radius:12px 0 0 12px}
+  .sada--c .sada-lista{border-radius:0 12px 12px 0!important;padding:6px!important;gap:2px!important;border-left:1px solid rgba(255,255,255,.07)!important;
+    scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.15) transparent}
+  .sada--c .sada-lista button{padding:7px 10px 7px 8px;gap:10px;border-radius:8px}
+  .sada--c .sada-mi{width:60px;height:44px;border-radius:6px}
+  .sada--c .sada-mt b{font-size:13px;-webkit-line-clamp:2}
+  .sada--c .sada-mt small{font-size:9.5px}
+  .sada--c .sada-ix{width:18px;font-size:10.5px}
+}
+.sada--c .sada-lista button.on{background:rgba(255,255,255,.08);border-color:transparent}
+.sada--c .sada-lista button.on::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:0 3px 3px 0;background:#ff3b4e}
+/* po temama: kartice ispod ekrana, slika gore i naslov ispod, kao ostatak sajta */
+.sada--c .sada-teme{margin-top:26px}
+.sada--c .st-c{aspect-ratio:auto;border-radius:10px;background:var(--surface);color:var(--ink);overflow:hidden;
+  box-shadow:0 0 0 1px var(--line) inset,0 14px 30px -26px rgba(0,0,0,.5)}
+.sada--c .st-c:hover{box-shadow:0 0 0 1px var(--ink-3) inset,0 22px 40px -26px rgba(0,0,0,.55)}
+.sada--c .st-ph{position:relative;display:block;aspect-ratio:16/9;overflow:hidden}
+.sada--c .st-ph::after{background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 42%)}
+.sada--c .st-t{position:static;display:-webkit-box;margin:0;padding:11px 13px 13px;color:var(--ink);text-shadow:none;font-size:15.5px;line-height:1.3;-webkit-line-clamp:2}
+.sada--c .st-tag{background:rgba(10,15,30,.55);border-color:rgba(255,255,255,.18)}
+@media (max-width:899px){
+  .sada--c .sada-h{flex-wrap:wrap}
+  .sada-fil{order:5;flex:1 1 100%;margin:4px -16px 0;padding:0 16px}
+  .sada--c .st-row li{flex-basis:70%}
+}
+
+/* KADAR: težište u gornjoj trećini (lica), uspravna i premala slika ceo kadar na podlozi od same sebe */
+.sada-ph img,.st-ph img,.card-ph img,.sl-th img,.op-ph img,.row-th img{object-position:50% 30%}
+.k-ceo{background:#0b1224}
+.k-ceo::before{content:"";position:absolute;inset:-12%;z-index:0;background:var(--k-src) center/cover no-repeat;filter:blur(26px) saturate(120%) brightness(.62);transform:scale(1.05)}
+.k-ceo img{object-fit:contain!important;object-position:50% 50%!important;position:relative;z-index:1}
+.sada-ph.k-ceo img,.st-ph.k-ceo img{position:absolute}
+.sada-c.on .sada-ph.k-ceo img{animation:none;transform:none}
+.card-ph.k-ceo,.st-ph.k-ceo,.sada-ph.k-ceo{isolation:isolate}
+.sada--c .st-tag{color:#fff}
+.sada--c .st-t{padding:0;margin:11px 13px 13px;overflow:hidden}
+
+/* =====================================================================
+   EKRAN (9.12.2026): program "Prestonica uživo" ugrađen u Srbija sada na naslovnoj
+   ===================================================================== */
+/* strana uzivo.html?ekran=1: samo ekran, preko celog okvira */
+html.uz-ekran,html.uz-ekran body{background:transparent!important;overflow:hidden!important;height:100%}
+html.uz-ekran body{visibility:hidden}
+html.uz-ekran #uz-player{visibility:visible;position:fixed;inset:0;z-index:2147483000;margin:0;background:#0b1224}
+html.uz-ekran .uz-stage{width:100vw;height:100vh;aspect-ratio:auto;border-radius:0!important;box-shadow:none!important}
+html.uz-ekran .uz-ctrl{position:absolute;left:50%;bottom:44px;top:auto;margin:0;width:min(460px,calc(100% - 32px));transform:translate(-50%,8px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:9}
+html.uz-ekran .uz-player.uz-show .uz-ctrl,html.uz-ekran .uz-player.uz-paused .uz-ctrl{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+html.uz-ekran .uz-player:hover .uz-ctrl{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+html.uz-ekran .pa,html.uz-ekran .toast,html.uz-ekran .gutters{display:none!important}
+/* naslovna: kadar je 16:9 ekran programa, lista pored je red vesti */
+.sada-ek .sada-bars,.sada-ek .sada-nav,.sada-ek .sada-c{display:none!important}
+.sada-ek .sada-slot{height:auto!important;aspect-ratio:16/9;min-height:0;max-height:none}
+.sada-uz{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#0b1224}
+@media (min-width:900px){
+  .sada-ek .sada-lista{height:0!important;min-height:100%}
+  .sada--c.sada-ek .sada-in{grid-template-columns:minmax(0,1fr) min(30%,370px)}
+}
+@media (max-width:899px){.sada-ek .sada-slot{aspect-ratio:16/9;max-height:none;min-height:0}}
+@media (max-width:620px){.sada-ek .sada-slot{aspect-ratio:3/4!important}}

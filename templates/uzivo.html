@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block desc %}Prestonica uživo: neprekidan program najnovijih vesti iz naše redakcije, sa izvorima i vremenom objave, i dnevnik događaja koji se sam dopunjuje.{% endblock %}
 {% block main %}
+<script>if(/[?&]ekran=1/.test(location.search))document.documentElement.classList.add("uz-ekran")</script>
 <section class="uz" id="uz" data-src="{{ root }}uzivo.json">
   <header class="uz-top">
     <div class="uz-ttl">
@@ -105,9 +106,12 @@
   /* Uvod ide od reči do reči; kad je dug, prikazuje se prva cela rečenica (ništa se ne prepravlja). */
   function leadText(l) {
     l = String(l || "").trim();
-    if (l.length <= 210) return l;
-    var m = l.match(/^([\s\S]{60,}?[.!?])\s+(?=[A-ZČĆŠĐŽ„"])/);
-    return m && m[1].length <= 260 ? m[1] : l;
+    if (l.length <= 300) return l;
+    // dve rečenice: naslov + jedna informacija više (Daniel 9.12.2026)
+    var m = l.match(/^([\s\S]{60,}?[.!?])\s+(?=[A-ZČĆŠĐŽ„"])([\s\S]*?[.!?])(?=\s+[A-ZČĆŠĐŽ„"]|$)/);
+    if (m && (m[1] + " " + m[2]).length <= 330) return m[1] + " " + m[2];
+    m = l.match(/^([\s\S]{60,}?[.!?])\s+(?=[A-ZČĆŠĐŽ„"])/);
+    return m && m[1].length <= 300 ? m[1] : l;
   }
 
   /* ---------- skica: grube linije kao rukom vučene ---------- */
@@ -272,7 +276,7 @@
     return nov;
   }
   function newest(n) { return list.slice().sort(function (a, b) { return a.d < b.d ? 1 : -1; }).slice(0, n); }
-  function segDur(it) { return Math.max(7000, Math.min(9000, 6200 + it.t.length * 14 + Math.min(leadText(it.l).length, 220) * 4)); }
+  function segDur(it) { return Math.max(9000, Math.min(12500, 7400 + it.t.length * 14 + Math.min(leadText(it.l).length, 330) * 6)); }
 
   function transition(el, mode) {
     var old = cur; cur = el;
@@ -424,8 +428,16 @@
   function sound(k) {
     if (!snd || !ac || !playing || document.hidden) return;
     // jači, "studijski" sat: klik + tihi udarac, i zvučni potpis kad stigne nova vest
-    if (k === "tick") { tone(2200, 0.05, 0.03, "triangle"); tone(140, 0.07, 0.06, "sine"); }
-    else { tone(392, 0.1, 0.35, "sine"); tone(523.25, 0.12, 0.5, "sine", 0.1); tone(783.99, 0.09, 0.8, "sine", 0.22); }
+    // samo na prelazu: tih, mekan "šum stranice" i jedan nežan ton (bez kucanja sata)
+    if (k === "tick") return;
+    try {
+      var t = ac.currentTime, n = Math.floor(ac.sampleRate * 0.42), buf = ac.createBuffer(1, n, ac.sampleRate), d = buf.getChannelData(0);
+      for (var i = 0; i < n; i++) { var x = i / n; d[i] = (Math.random() * 2 - 1) * Math.pow(Math.sin(Math.PI * x), 2) * 0.5; }
+      var src = ac.createBufferSource(), bp = ac.createBiquadFilter(), g = ac.createGain();
+      src.buffer = buf; bp.type = "bandpass"; bp.Q.value = 0.8; bp.frequency.setValueAtTime(700, t); bp.frequency.exponentialRampToValueAtTime(2600, t + 0.4);
+      g.gain.value = 0.035; src.connect(bp); bp.connect(g); g.connect(ac.destination); src.start(t);
+    } catch (e) {}
+    tone(659.25, 0.028, 0.9, "sine", 0.16); tone(987.77, 0.012, 1.1, "sine", 0.2);
   }
   function clock() {
     var c = $("#uz-clock"); if (c) c.textContent = fmtClock.format(new Date());
@@ -471,6 +483,7 @@
       var b = player.querySelector('[data-a="snd"]');
       b.setAttribute("aria-pressed", snd ? "true" : "false"); b.setAttribute("aria-label", snd ? "Isključi zvuk sata" : "Uključi tihi zvuk sata");
       player.classList.toggle("uz-snd", snd);
+      try { localStorage.setItem("uz_zvuk", snd ? "1" : "0"); } catch (e) {}
     }
     poke();
   }
@@ -520,6 +533,26 @@
   }
   setInterval(refresh, 60000);
   setInterval(relTick, 30000);
+
+  /* ---------- ugrađen ekran (naslovna, Srbija sada): poruke sa stranom oko njega ---------- */
+  var EKRAN = document.documentElement.classList.contains("uz-ekran"), sviList = null;
+  function javi(u) { if (EKRAN && window.parent !== window) try { window.parent.postMessage({ uz: "air", u: u || "", i: idx, n: list.length, dur: dur }, location.origin); } catch (e) {} }
+  var _mark = markAir; markAir = function (u) { _mark(u); javi(u); };
+  window.addEventListener("message", function (e) {
+    if (e.origin !== location.origin || !e.data || !e.data.uz) return;
+    var m = e.data;
+    if (m.uz === "go") {
+      var j = list.findIndex(function (x) { return x.u === m.u; });
+      if (j < 0) { var it = (D.items || []).find(function (x) { return x.u === m.u; }); if (!it) return; list.splice(idx + 1, 0, it); j = idx + 1; }
+      idx = j; play(list[idx], false); if (!playing) setPlaying(true);
+    } else if (m.uz === "fil") {
+      if (!sviList) sviList = list.slice();
+      var f = m.s ? sviList.filter(function (x) { return x.s === m.s; }) : sviList;
+      if (!f.length) return;
+      list = f.slice(); if (!m.s) sviList = null; idx = 0; play(list[0], false);
+    } else if (m.uz === "pauza") { setPlaying(!m.da); }
+  });
+  try { if (localStorage.getItem("uz_zvuk") === "1") { var pal = function () { document.removeEventListener("pointerdown", pal, true); if (!snd) act("snd"); }; document.addEventListener("pointerdown", pal, true); } } catch (e) {}
 
   /* ---------- početak ---------- */
   ingest(D.items, true);
