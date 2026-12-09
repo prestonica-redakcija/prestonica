@@ -1,0 +1,205 @@
+{
+ "datum": "Sreda · 9. decembar",
+ "sat_pocetak": 56160,
+ "zvuk": {
+  "dir": "/mnt/user-data/uploads/Prestonica/Prestonica - Grok Bot/Dizajn/Sabloni/video/zvuk/stingers",
+  "podloga": "/mnt/project-files/muzika-uzivo/A-puls.mp3",
+  "podloga_db": -15,
+  "udari": [
+   [
+    0,
+    6.4,
+    "hit-neutralno.mp3",
+    -12
+   ],
+   [
+    1,
+    5.5,
+    "hit-hitno.mp3",
+    -14
+   ]
+  ]
+ },
+ "stories": [
+  {
+   "rubrika": "Politika",
+   "naslov": "Ko je mandatar? Zvanične potvrde još nema",
+   "izvori": "Beta, Danas, N1, Euronews Srbija",
+   "kadrovi": [
+    {
+     "src": "media/v_bg_beograd.mp4",
+     "od": 0,
+     "ss": 2,
+     "potpis": "Snimak: Beograd, K / Pexels"
+    },
+    {
+     "src": "media/f_skupstina.jpg",
+     "od": 4.6,
+     "pan": "in",
+     "potpis": "Foto: Dom Narodne skupštine, Eticangaaa / Wikimedia, CC BY-SA 4.0"
+    }
+   ],
+   "grafika": {
+    "tip": "imena",
+    "naslov": "U medijima se pominju dva imena",
+    "imena": [
+     "Jugoslav Gašić",
+     "Vesna Spasojević Brkić"
+    ],
+    "t_imena": [
+     3.6,
+     4.2
+    ],
+    "pecat": "NIJE ZVANIČNO",
+    "t_pecat": 6.4,
+    "rok": {
+     "mesec": "FEB",
+     "dan": "15",
+     "label": "Rok za novu vladu",
+     "value": "15. februar 2027.",
+     "sub": "još 68 dana",
+     "t": 8.0
+    }
+   }
+  },
+  {
+   "rubrika": "Ekonomija",
+   "naslov": "EPS prvi put pominje restrikcije struje",
+   "izvori": "Politika, B92",
+   "kadrovi": [
+    {
+     "src": "media/v_dim.mp4",
+     "od": 0,
+     "ss": 2,
+     "potpis": "Snimak: Selim Karadayı / Pexels · ilustracija"
+    },
+    {
+     "src": "media/v_dalekovod.mp4",
+     "od": 4.3,
+     "ss": 0,
+     "potpis": "Snimak: Washi / Pexels · ilustracija"
+    },
+    {
+     "src": "media/f_tent.jpg",
+     "od": 7.6,
+     "pan": "l",
+     "potpis": "Foto: TENT, Obrenovac, Mickey Mystique / Wikimedia, CC BY-SA 3.0"
+    }
+   ],
+   "grafika": {
+    "tip": "struja",
+    "a": {
+     "lbl": "EPS traži od države",
+     "ttl": "Naknadu štete zbog niskih cena",
+     "t": 1.4
+    },
+    "b": {
+     "ttl": "Moguće restrikcije struje",
+     "sub": "Prvi put pominje EPS · januar",
+     "t": 5.5
+    },
+    "c": {
+     "value": 20,
+     "unit": "dana",
+     "lbl": "Koliko mogu da potraju zalihe uglja",
+     "sub": "Procena prof. Slobodana Ružića · 1,93 mil. t na deponijama",
+     "t": 7.5,
+     "blokova": 20
+    }
+   }
+  },
+  {
+   "rubrika": "Hronika",
+   "naslov": "Bombe na restoran i dve firme u Obrenovcu",
+   "izvori": "N1, Insajder",
+   "kadrovi": [
+    {
+     "src": "media/f_obrenovac.jpg",
+     "od": 0,
+     "pan": "r",
+     "potpis": "Foto: Obrenovac, arhiva / Wikimedia, javno vlasništvo"
+    },
+    {
+     "src": "media/v_noc.mp4",
+     "od": 5.2,
+     "ss": 0,
+     "potpis": "Snimak: Phát Trương / Pexels · ilustracija"
+    }
+   ],
+   "grafika": {
+    "tip": "mapa",
+    "grad": "Obrenovac",
+    "x": 238,
+    "y": 310,
+    "t_pin": 1.3,
+    "stats": [
+     [
+      "3",
+      "napadnuta objekta tokom noći",
+      2.9
+     ],
+     [
+      "1",
+      "osoba povređena",
+      6.5
+     ],
+     [
+      "20",
+      "dana pretnji, prema vlasniku",
+      9.2
+     ]
+    ]
+   }
+  },
+  {
+   "rubrika": "Svet",
+   "naslov": "Herem: sukob NATO-a i Rusije moguć već 2028.",
+   "izvori": "Danas, B92",
+   "kadrovi": [
+    {
+     "src": "media/v_vojnici.mp4",
+     "od": 0,
+     "ss": 1,
+     "potpis": "Snimak: Mikhail Nilov / Pexels · ilustracija"
+    },
+    {
+     "src": "media/f_narva2.jpg",
+     "od": 4.8,
+     "pan": "l",
+     "potpis": "Foto: Narva, granica Estonije i Rusije, A. Kaasik / Wikimedia, CC BY-SA 4.0"
+    }
+   ],
+   "grafika": {
+    "tip": "linija",
+    "lbl": "Procena estonskog ministra odbrane",
+    "tacke": [
+     [
+      "2026",
+      "danas",
+      false,
+      1.0
+     ],
+     [
+      "2028",
+      "Herem: sukob je moguć",
+      true,
+      6.7
+     ],
+     [
+      "2030",
+      "plan spremnosti evropskih saveznika",
+      false,
+      4.5
+     ]
+    ],
+    "c": {
+     "value": 22,
+     "unit": "km",
+     "lbl": "Rovova na estonskom delu linije",
+     "sub": "Cilj: oko 200 bunkera do kraja 2027.",
+     "t": 8.9
+    }
+   }
+  }
+ ]
+}
