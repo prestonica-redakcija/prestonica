@@ -37,17 +37,24 @@
   "vremenska prognoza srbija"
  ],
  "published": "2026-12-09T04:20:12.618510+00:00",
- "updated": "2026-12-09T04:20:12.618510+00:00",
+ "updated": "2026-12-09T06:04:41.709173+00:00",
  "sources": [
   {
    "name": "Espreso",
    "url": "https://www.espreso.co.rs/vesti/drustvo/1633887/vremenska-prognoza-za-9-decembar-2026",
    "title": "Oblačno i hladno sa poledicom: Budimo se u debelom minusu, evo kakvo vreme nas očekuje tokom dana",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304705/u-srbiji-ujutru-mraz-i-poledica-tokom-dana-od-4-do-7-stepeni/vest",
+   "title": "U Srbiji ujutru mraz i poledica, tokom dana od - 4 do 7 stepeni",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Oblačno i hladno sa poledicom: Budimo se u debelom minusu, evo kakvo vreme nas očekuje tokom dana"
+  "Oblačno i hladno sa poledicom: Budimo se u debelom minusu, evo kakvo vreme nas očekuje tokom dana",
+  "U Srbiji ujutru mraz i poledica, tokom dana od - 4 do 7 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "local": false,
   "alt": "cars on road between high rise buildings during daytime",
   "link": "https://unsplash.com/@clayleconey"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
