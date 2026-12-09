@@ -582,6 +582,7 @@
 
   /* ---------- početak ---------- */
   ingest(D.items, true);
+  if (!(D.items || []).length) setTimeout(refresh, 200); // prazni podaci u stranici: odmah povuci uzivo.json
   tl.querySelectorAll(".uz-di").forEach(decorate); relTick(); crawlTo(); pipSet(D.sk);
   kind = "id"; transition(sceneIdent(), "page"); startProg(3200); schedule(3200); setPos();
   if (document.hidden) { autoPaused = true; setPlaying(false); }
