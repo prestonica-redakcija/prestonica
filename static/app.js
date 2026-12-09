@@ -1196,9 +1196,16 @@ function kripto(){fetch("https://api.coingecko.com/api/v3/simple/price?ids=bitco
 var c=d.usd_24h_change||0;e.textContent=(c>=0?"+":"")+c.toFixed(2).replace(".",",")+"%";e.className=c>=0?"up":"dn"})}).catch(function(){})}
 kripto();setInterval(kripto,60000)}
 var ft=g.querySelector("[data-g-ft]");
-if(ft){function osvezi(){var lige={};ft.querySelectorAll("[data-ev]").forEach(function(li){lige[li.getAttribute("data-ev").split(":")[0]]=1});
-Object.keys(lige).forEach(function(k){fetch("https://site.api.espn.com/apis/site/v2/sports/soccer/"+k+"/scoreboard").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.events)return;j.events.forEach(function(e){var li=ft.querySelector('[data-ev="'+k+":"+e.id+'"]');if(!li)return;var c=e.competitions[0],t={};c.competitors.forEach(function(x){t[x.homeAway]=x});var st=e.status.type,s=st.state==="in"?"uzivo":st.completed?"kraj":"uskoro";
-li.className="g-m g-"+s;if(s!=="uskoro")li.querySelector(".g-sc").textContent=(t.home.score||"0")+":"+(t.away.score||"0");li.querySelector(".g-st").textContent=s==="uzivo"?(e.status.displayClock||"uživo"):s==="kraj"?"kraj":""})}).catch(function(){})})}
+if(ft){/* Fudbal danas v2: jedna liga otvorena u isto vreme; rezultati i brojaci uzivo osvezavaju se svakog minuta */
+var lgs=[].slice.call(ft.querySelectorAll("details.g-lg"));
+lgs.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)lgs.forEach(function(x){if(x!==d&&x.open)x.open=false})})});
+function bedz(n){return '<em class="g-lv"><i></i>'+n+' uživo</em>'}
+function brojaci(){var uk=0,uz=0;lgs.forEach(function(d){var n=d.querySelectorAll(".g-m").length,l=d.querySelectorAll(".g-uzivo").length,c=d.querySelector("[data-lg-c]");uk+=n;uz+=l;if(c)c.innerHTML=l?bedz(l):'<span class="g-n">'+n+'</span>'});
+var su=ft.querySelector("[data-g-ft-sum]");if(su&&uz)su.innerHTML=bedz(uz)}
+function osvezi(){if(document.hidden)return;var lige={};ft.querySelectorAll("[data-ev]").forEach(function(li){lige[li.getAttribute("data-ev").split(":")[0]]=1});
+Object.keys(lige).forEach(function(k){fetch("https://site.api.espn.com/apis/site/v2/sports/soccer/"+k+"/scoreboard").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.events)return;j.events.forEach(function(e){var li=ft.querySelector('[data-ev="'+k+":"+e.id+'"]');if(!li)return;var c=e.competitions[0],t={};c.competitors.forEach(function(x){t[x.homeAway]=x});var st=e.status.type,s=st.state==="in"?"uzivo":st.completed?"kraj":"uskoro";if(s==="uskoro"&&/POSTPONED|CANCELED/.test(st.name||""))s="odlozeno";
+li.className="g-m g-"+s;var sc=li.querySelector(".g-sc");if(s==="uzivo"||s==="kraj")sc.innerHTML=(t.home.score||"0")+"<i>:</i>"+(t.away.score||"0");li.querySelector(".g-st").textContent=s==="uzivo"?(e.status.displayClock||"uživo"):s==="kraj"?"kraj":s==="odlozeno"?"odloženo":"";
+if(s==="kraj"){li.querySelector(".g-td").classList.toggle("g-w",!!t.home.winner);li.querySelector(".g-tg").classList.toggle("g-w",!!t.away.winner)}});brojaci()}).catch(function(){})})}
 setInterval(osvezi,60000);setTimeout(osvezi,3000)}})();
 
 /* SLUŠAJ TEKST: glas Prestonice (ElevenLabs preko /api/zvuk, pravi se na prvi klik i čuva);

@@ -1322,17 +1322,6 @@ img.img-bad{content:url("data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAA
 .g-clocks li{display:grid;justify-items:center;gap:2px;padding:7px 2px;background:var(--bg);font:600 9.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
 .g-clocks b{font:700 15px var(--sans);color:var(--ink);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
 .g-clocks .g-me{background:var(--navy);color:rgba(255,255,255,.7)} .g-clocks .g-me b{color:#fff}
-.g-mt{list-style:none;margin:0;padding:0;display:grid;gap:2px}
-.g-m{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 8px;padding:6px 8px;background:var(--bg);border-left:3px solid var(--line)}
-.g-ml{grid-column:1/-1;font:700 9px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
-.g-mr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;font:600 12.5px var(--sans);color:var(--ink-2)}
-.g-mr .g-tm:first-child{text-align:right}
-.g-tm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.g-sc{font:700 13.5px var(--sans);color:var(--ink);font-variant-numeric:tabular-nums;min-width:40px;text-align:center}
-.g-st{font:700 10px var(--sans);font-style:normal;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em}
-.g-uzivo{border-left-color:#1d8a4e;background:color-mix(in srgb,#1d8a4e 9%,var(--bg))}
-.g-uzivo .g-st{color:#1d8a4e} .g-uzivo .g-sc{color:#1d8a4e}
-.g-kraj{opacity:.75}
 .g-tabs{display:inline-flex;gap:2px;margin-left:auto;order:2}
 .g-h:has(.g-tabs)::after{display:none}
 .g-tabs i{font:700 9.5px var(--sans);font-style:normal;letter-spacing:.1em;padding:3px 6px;color:var(--ink-3);background:var(--bg)}
@@ -1345,7 +1334,66 @@ img.img-bad{content:url("data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAA
 .g-mk li.g-flash b{animation:g-fl 1s}
 @keyframes g-fl{0%{color:var(--brand)}}
 }
-@media (min-width:1680px) and (prefers-color-scheme: dark){:root:not([data-theme="light"]) .g-uzivo .g-st,:root:not([data-theme="light"]) .g-uzivo .g-sc,:root:not([data-theme="light"]) .g-mk em.up{color:#5fd08a}:root:not([data-theme="light"]) .g-mk em.dn{color:#ff7a70}:root:not([data-theme="light"]) .g-clocks .g-me,:root:not([data-theme="light"]) .g-tabs i.on{background:#24407a}}
+@media (min-width:1680px) and (prefers-color-scheme: dark){:root:not([data-theme="light"]) .g-mk em.up{color:#5fd08a}:root:not([data-theme="light"]) .g-mk em.dn{color:#ff7a70}:root:not([data-theme="light"]) .g-clocks .g-me,:root:not([data-theme="light"]) .g-tabs i.on{background:#24407a}}
+
+/* ---------- Fudbal danas v2 (Daniel 9.12.2026): lige kao kartice sa grbom, klik otvara ligu, klubovi sa grbom u krugu ---------- */
+@media (min-width:1680px) and (hover:hover) and (pointer:fine){
+.g-ft{pointer-events:auto;--ok:#12864b}
+.g-ft .g-h{display:flex;align-items:center;gap:8px}
+.g-ft .g-h::after{display:none}
+.g-ft-t{display:inline-flex;align-items:center;gap:7px}
+.g-ft-bl{font-size:15px;letter-spacing:0;line-height:1;filter:saturate(1.1)}
+.g-ft-sum{margin-left:auto;font:700 10px var(--sans);letter-spacing:.06em;text-transform:none;color:var(--ink-3)}
+.g-ft-in{display:grid;gap:6px;max-height:384px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent;margin-right:-4px;padding-right:4px}
+.g-lg{border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.g-lg[open]{border-color:color-mix(in srgb,var(--navy) 35%,var(--line));box-shadow:0 6px 18px -12px rgba(15,30,60,.45)}
+.g-lg>summary{list-style:none;display:grid;grid-template-columns:30px 1fr auto 16px;align-items:center;gap:9px;padding:8px 10px;cursor:pointer;user-select:none;transition:background-color .15s}
+.g-lg>summary::-webkit-details-marker{display:none}
+.g-lg>summary:hover{background:color-mix(in srgb,var(--navy) 5%,var(--bg))}
+.g-lg>summary:focus-visible{outline:2px solid var(--navy);outline-offset:-2px;border-radius:12px}
+.g-lg[open]>summary{background:color-mix(in srgb,var(--navy) 6%,var(--bg));border-bottom:1px solid var(--line)}
+.g-lgn{display:grid;gap:1px;min-width:0;line-height:1.15}
+.g-lgn b{font:800 13px var(--sans);color:var(--ink);letter-spacing:-.005em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g-lgn small{font:700 9px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.g-lgc{display:flex;align-items:center}
+.g-n{min-width:22px;height:20px;padding:0 6px;box-sizing:border-box;display:grid;place-items:center;border-radius:999px;background:var(--surface-2,#eef1f6);font:800 10.5px var(--sans);color:var(--ink-2);font-variant-numeric:tabular-nums}
+.g-chev{width:16px;height:16px;fill:none;stroke:var(--ink-3);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s var(--ease,ease)}
+.g-lg[open] .g-chev{transform:rotate(180deg);stroke:var(--ink)}
+.g-lv{display:inline-flex;align-items:center;gap:5px;padding:3px 8px 3px 7px;border-radius:999px;background:var(--ok);color:#fff;font:800 9.5px var(--sans);font-style:normal;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.g-lv i{width:6px;height:6px;border-radius:50%;background:#fff;animation:g-lvp 1.4s ease-in-out infinite}
+@keyframes g-lvp{50%{opacity:.25;transform:scale(.7)}}
+/* grb u krugu: logo na belom krugu; ako logo ne stigne, inicijali u boji kluba */
+.g-cr{position:relative;flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--c,#1f3a6b);box-shadow:0 0 0 1px rgba(10,20,40,.10),0 1px 3px rgba(10,20,40,.12);overflow:hidden}
+.g-cr i{font:800 7px/1 var(--sans);font-style:normal;letter-spacing:.02em;color:#fff}
+.g-cr img{position:absolute;inset:0;width:100%;height:100%;box-sizing:border-box;padding:2px;object-fit:contain;background:#fff;border-radius:50%}
+.g-cr-lg{width:30px;height:30px}
+.g-cr-lg i{font-size:9px}
+.g-cr-lg img{padding:4px}
+/* utakmica: domacin | rezultat ili sat | gost */
+.g-mt{list-style:none;margin:0;padding:4px 0;display:grid}
+.g-m{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr);align-items:center;gap:6px;padding:7px 10px;position:relative}
+.g-m+.g-m::before{content:"";position:absolute;top:0;left:10px;right:10px;border-top:1px dashed var(--line)}
+.g-t{display:flex;align-items:center;gap:7px;min-width:0}
+.g-td{justify-content:flex-end;text-align:right}
+.g-tn{font:600 12px var(--sans);color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g-w .g-tn{font-weight:800;color:var(--ink)}
+.g-mid{display:grid;justify-items:center;gap:2px}
+.g-sc{font:800 14px/1 var(--sans);color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.g-sc i{font-style:normal;margin:0 2px;color:var(--ink-3)}
+.g-uskoro .g-sc,.g-odlozeno .g-sc{font:800 11.5px/1 var(--sans);padding:4px 7px;border-radius:999px;background:var(--surface-2,#eef1f6);color:var(--ink)}
+.g-st{font:800 8.5px/1 var(--sans);font-style:normal;color:var(--ink-3);text-transform:uppercase;letter-spacing:.1em}
+.g-st:empty{display:none}
+.g-uzivo{background:color-mix(in srgb,var(--ok) 8%,transparent)}
+.g-uzivo .g-sc{padding:4px 8px;border-radius:999px;background:var(--ok);color:#fff}
+.g-uzivo .g-sc i{color:rgba(255,255,255,.7)}
+.g-uzivo .g-st{color:var(--ok);display:inline-flex;align-items:center;gap:4px}
+.g-uzivo .g-st::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;animation:g-lvp 1.4s ease-in-out infinite}
+.g-kraj .g-t:not(.g-w) .g-tn{color:var(--ink-3)}
+.g-odlozeno .g-tn{text-decoration:line-through;color:var(--ink-3)}
+}
+@media (min-width:1680px) and (prefers-color-scheme: dark){:root:not([data-theme="light"]) .g-ft{--ok:#1fa463}:root:not([data-theme="light"]) .g-lg[open]{border-color:#2c4a82}}
+@media (min-width:1680px) and (prefers-reduced-motion:reduce){.g-lv i,.g-uzivo .g-st::before{animation:none}}
+:root[data-theme="dark"] .g-ft{--ok:#1fa463}
 
 /* ---------- SLUŠAJ TEKST: plejer u članku ---------- */
 .zv{width:100%;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 14px;background:var(--surface-2);border-top:3px solid var(--navy);text-align:left}
