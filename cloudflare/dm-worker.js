@@ -167,7 +167,7 @@ async function sastaviOdgovor(env, razgovor, pitanje) {
   const { dan, sat } = danas();
   const blok = clanci.length
     ? clanci.map((c, i) => `[${i + 1}] ${c.t}\nObjavljeno: ${s(c.d, 16).replace("T", " ")} · Rubrika: ${c.s || "vesti"}\nLink: ${SAJT}${c.u}\nLid: ${s(c.l, 400)}`).join("\n\n")
-    : "(Nema naših tekstova o ovoj temi.)";
+    : (INDEKS && INDEKS.length ? "(Među našim tekstovima iz poslednja dva dana nismo našli ovu temu.)" : "(Pretraga naših tekstova trenutno nije dostupna: ne tvrdi da o temi nismo pisali, po potrebi pretraži prestonica.rs.)");
   const ist = razgovor.slice(0, -1).map((m) => `${m.ja ? "Prestonica" : "Čitalac"}: ${s(m.tekst, 700) || "(prilog bez teksta)"}`).join("\n");
   const sadrzaj = `Danas je ${dan}, ${sat} po beogradskom vremenu.\n\n<tekstovi_prestonice>\n${blok}\n</tekstovi_prestonice>\n\n` +
     (ist ? `<ranije_u_razgovoru>\n${ist}\n</ranije_u_razgovoru>\n\n` : "") +
