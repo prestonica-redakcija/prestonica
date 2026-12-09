@@ -216,6 +216,8 @@ def post_video(cfg, state: dict, videos: list[dict]) -> int:
     done = set(st.setdefault("objavljeno", []))
     hist = st.setdefault("istorija", [])
     from . import skupstina as _sk
+    vid = st.get("video_vidjen") or {}
+    st["video_vidjen"] = {k: t for k, t in vid.items() if time.time() - t < 3 * 86400}
 
     n = 0
     for v in videos:
@@ -223,6 +225,15 @@ def post_video(cfg, state: dict, videos: list[dict]) -> int:
             continue
         kljuc = "video:" + v["id"]
         if kljuc in done or age_hours(v["published"]) > 24:
+            continue
+        # stranica snimka nastaje u ovom osvežavanju i izlazi na sajt tek posle objave na X-u, pa je X-ov
+        # čitač linka dobijao 404 i pamtio objavu bez pregleda (Grok Bot, 9.12.2026). Zato snimak ide na X
+        # tek kad ga je videlo neko ranije osvežavanje, kao i tekstovi.
+        vidjen = st.setdefault("video_vidjen", {})
+        if v["id"] not in vidjen:
+            vidjen[v["id"]] = time.time()
+            continue
+        if time.time() - vidjen[v["id"]] < 20 * 60:
             continue
         sednica = _sk.o_skupstini(" ".join([v.get("naslov", ""), v.get("title", "")]))
         url = (f"https://{domain}/skupstina.html" if sednica
