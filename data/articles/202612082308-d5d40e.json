@@ -45,17 +45,24 @@
   "nautička sezona beograd"
  ],
  "published": "2026-12-08T22:08:26.895308+00:00",
- "updated": "2026-12-08T22:08:26.895308+00:00",
+ "updated": "2026-12-09T08:48:06.486570+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/klimatske-promene/zbog-suse-uplovila-70-osto-manje-brodova/",
    "title": "Zbog suše u Srbiju uplovilo 70 odsto manje brodova od uobičajenog broja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/zbog-suse-u-srbiju-uplovilo-70-odsto-manje-brodova/",
+   "title": "Zbog suše u Srbiju uplovilo 70 odsto manje brodova",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Zbog suše u Srbiju uplovilo 70 odsto manje brodova od uobičajenog broja"
+  "Zbog suše u Srbiju uplovilo 70 odsto manje brodova od uobičajenog broja",
+  "Zbog suše u Srbiju uplovilo 70 odsto manje brodova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Zbog niskog vodostaja Dunava u Srbiju stiglo 70 odsto manje turističkih brodova"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
