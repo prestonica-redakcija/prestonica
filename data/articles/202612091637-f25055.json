@@ -42,7 +42,7 @@
   "đorđe rakić crvena zvezda omladinci"
  ],
  "published": "2026-12-09T15:37:25.466011+00:00",
- "updated": "2026-12-09T15:37:25.466011+00:00",
+ "updated": "2026-12-09T15:52:34.781675+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -67,13 +67,34 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4448481-zvezda-eliminisana-iz-lige-sampiona-austrijanci-izbacili-crveno-bele-ukupnim-rezultatom-71",
    "title": "Zvezda eliminisana iz Lige šampiona: Austrijanci izbacili crveno-bele ukupnim rezultatom 7:1",
    "spektar": "vlast"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Fudbal/a2323614/omladinci-crvene-zvezde-ispali-iz-lige-sampiona.html",
+   "title": "Crvena zvezda ispala iz Lige šampiona: Ubedljiv poraz od Salcburga za kraj",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10186892/omladinci-crvene-zvezde-eliminisani-u-trecem-kolu-lige-sampiona-za-mlade",
+   "title": "ZVEZDA ELIMINISANA IZ LIGE ŠAMPIONA: Omladinci novim porazom od Salcburga završili takmičenje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10186892/omladinci-crvene-zvezde-eliminisani-u-trecem-kolu-lige-sampiona-za-mlade",
+   "title": "ZVEZDA ELIMINISANA IZ LIGE ŠAMPIONA: Omladinci novim porazom od Salcburga završili takmičenje",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Omladinci Crvene zvezde eliminisani od Salcburga u Ligi šampiona",
   "Zvezda se oprostila od Lige šampiona",
   "Zvezda se oprostila od Lige šampiona: Crveno-beli i u revanšu izgubili od Salcburga",
-  "Zvezda eliminisana iz Lige šampiona: Austrijanci izbacili crveno-bele ukupnim rezultatom 7:1"
+  "Zvezda eliminisana iz Lige šampiona: Austrijanci izbacili crveno-bele ukupnim rezultatom 7:1",
+  "Crvena zvezda ispala iz Lige šampiona: Ubedljiv poraz od Salcburga za kraj",
+  "ZVEZDA ELIMINISANA IZ LIGE ŠAMPIONA: Omladinci novim porazom od Salcburga završili takmičenje",
+  "ZVEZDA ELIMINISANA IZ LIGE ŠAMPIONA: Omladinci novim porazom od Salcburga završili takmičenje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,5 +106,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:FK_Crvena_zvezda_-_Bate_Borisov.jpg",
   "alt": "Omladinci Crvene zvezde ispali iz Lige šampiona, Salcburg slavio i u Beogradu"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
