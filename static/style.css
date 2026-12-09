@@ -3307,3 +3307,6 @@ html.uz-ekran .pa,html.uz-ekran .toast,html.uz-ekran .gutters{display:none!impor
 }
 @media (max-width:899px){.sada-ek .sada-slot{aspect-ratio:16/9;max-height:none;min-height:0}}
 @media (max-width:620px){.sada-ek .sada-slot{aspect-ratio:3/4!important}}
+
+/* Tester 9.12.2026: veca dugmad za prst na telefonu (najmanje 34 px) */
+@media (max-width:620px){.sada-fil button,.crumbs a,.pa-ask,.sada-t a{min-height:34px;display:inline-flex;align-items:center}}
