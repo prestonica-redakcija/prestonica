@@ -65,6 +65,44 @@ def text_for(a: dict, url: str | None) -> str:
     return "\n\n".join(parts)
 
 
+def _jedan_izvor(a: dict) -> str | None:
+    """Ime izvora kad tekst ima samo jedan izvor (Grok Bot, 9.12.2026: takva objava to mora da kaže)."""
+    imena = {str(s.get("name") or "").strip() for s in (a.get("sources") or []) if s.get("name")}
+    return next(iter(imena)) if len(imena) == 1 else None
+
+
+def text_b(a: dict) -> str:
+    """Stil B (Grok Bot, 9.12.2026): objava sama nosi vest, bez linka i bez prefiksa.
+    Prva rečenica je vest (kuka), zatim ključne činjenice iz uvoda, ukupno do 280 znakova.
+    Kad tekst ima jedan izvor, objava to kaže ("prema <izvor>")."""
+    head = " ".join(str(a["headline"]).split())
+    if not head.endswith((".", "?", "!", "…")):
+        head += "."
+    lead = " ".join(str(a.get("lead", "")).split())
+    izvor = _jedan_izvor(a)
+    tail = ""
+    if izvor and izvor.lower() not in (head + " " + lead).lower():
+        tail = f" (prema {izvor})"
+    room = 278 - len(head) - 2 - len(tail)
+    if room > 60 and lead:
+        body = _cut(lead, room)
+        return head + "\n\n" + body + tail
+    return (head[:-1] + tail + ".") if tail else head
+
+
+def _stil(oc: dict, imp: int, day: list) -> str:
+    """A = stari stil (link u objavi), B = novi stil (link u prvom odgovoru).
+    U režimu "test" stilovi se smenjuju (X test Grok Bota, 9. do 16.12.2026); udarne vesti idu u stilu A."""
+    mode = str(oc.get("stil", "A")).upper()
+    if mode in ("A", "B"):
+        return mode
+    if imp >= int(oc.get("hitno_od_vaznosti", 99)):
+        return "A"
+    na = sum(1 for h in day if h.get("stil") == "A")
+    nb = sum(1 for h in day if h.get("stil") == "B")
+    return "B" if nb <= na else "A"
+
+
 def _upload(png: bytes, auth) -> str | None:
     try:
         r = requests.post(f"{API}/media/upload", auth=auth, timeout=60,
@@ -189,14 +227,16 @@ def post_video(cfg, state: dict, videos: list[dict]) -> int:
         sednica = _sk.o_skupstini(" ".join([v.get("naslov", ""), v.get("title", "")]))
         url = (f"https://{domain}/skupstina.html" if sednica
                else f"https://{domain}/video/{v['slug']}.html")
+        import re as _re
         naslov = " ".join(str(v.get("naslov") or "").split())
-        uvod = "Skupština danas" if sednica else "Dnevnik"
-        # naši naslovi često već nose oznaku emisije; ne ponavljamo je
-        glava = naslov if uvod.lower() in naslov.lower() else f"{uvod} | {naslov}"
+        # bez prefiksa "Dnevnik |", "Prestonica |" (Grok Bot, 9.12.2026: naslov se ponavljao dvaput)
+        naslov = _re.sub(r"^(?:(?:dnevnik|prestonica|skup[sš]tina danas)\s*[|:]\s*)+", "", naslov, flags=_re.I).strip() or naslov
+        glava = naslov if naslov.endswith((".", "?", "!", "…")) else naslov + "."
         prostor = 275 - _xlen(glava) - 25 - 4
         delovi = [glava]
-        if prostor > 60 and v.get("opis"):
-            delovi.append(_cut(v["opis"], prostor))
+        opis = _re.sub(r"^(?:(?:dnevnik|prestonica|skup[sš]tina danas)\s*[|:]\s*)+", "", " ".join(str(v.get("opis") or "").split()), flags=_re.I)
+        if prostor > 60 and opis and opis.rstrip(".") != naslov.rstrip("."):
+            delovi.append(_cut(opis, prostor))
         delovi.append(url)
         try:
             r = requests.post(f"{API}/tweets", json={"text": "\n\n".join(delovi)}, auth=auth, timeout=30)
@@ -283,19 +323,22 @@ def _post_one(a: dict, cfg, oc: dict, st: dict, hist: list, day: list, auth, dom
     links_today = sum(1 for h in day + hist[-50:] if h.get("link") and time.time() - h["t"] < 86400)
     imp = int(a.get("importance") or 0)
     link = (a.get("kind") == "analiza" or imp >= int(oc.get("link_od_vaznosti", 9))) and links_today < int(oc.get("linkova_dnevno", 4))
-    url = f"https://{domain}/vesti/{a['slug']}.html" if link else None
+    stil = _stil(oc, imp, day)
+    page = f"https://{domain}/vesti/{a['slug']}.html"
+    url = page if (link and stil == "A") else None
 
-    body = {"text": text_for(a, url)}
-    if not link or oc.get("kartica_i_uz_link", False):
+    body = {"text": text_b(a) if stil == "B" else text_for(a, url)}
+    if stil == "B" or not link or oc.get("kartica_i_uz_link", False):
         from . import kartica_x
         try:
-            mid = _upload(kartica_x.render(a, cfg), auth)
+            png = kartica_x.render_b(a, cfg) if stil == "B" else kartica_x.render(a, cfg)
+            mid = _upload(png, auth)
         except Exception as e:
             log.warning("X objave: kartica: %s", e)
             mid = None
         if mid:
             body["media"] = {"media_ids": [mid]}
-        elif not link:
+        elif not url:
             return False           # bez kartice i bez linka objava nema smisla
     try:
         r = requests.post(f"{API}/tweets", json=body, auth=auth, timeout=30)
@@ -310,6 +353,21 @@ def _post_one(a: dict, cfg, oc: dict, st: dict, hist: list, day: list, auth, dom
             st["objavljeno"].append(a["id"])      # ne pokušavaj istu vest u krug
         return False
     st["objavljeno"] = (st["objavljeno"] + [a["id"]])[-2000:]
-    hist.append({"t": time.time(), "id": a["id"], "x": tid, "link": bool(link)})
-    log.info("X objave: objavljeno %s (%s) %s", tid, "link" if link else "kartica", a["headline"][:80])
+    odgovor = None
+    if stil == "B" and link:
+        # link ide u prvi odgovor na sopstvenu objavu
+        uvod = "Analiza:" if a.get("kind") == "analiza" else "Ceo tekst:"
+        try:
+            time.sleep(2)
+            r2 = requests.post(f"{API}/tweets", auth=auth, timeout=30,
+                               json={"text": f"{uvod} {page}", "reply": {"in_reply_to_tweet_id": tid}})
+            odgovor = ((r2.json() or {}).get("data") or {}).get("id")
+            if not odgovor:
+                log.warning("X objave: odgovor sa linkom odbijen: %s %s", r2.status_code, r2.text[:300])
+        except Exception as e:
+            log.warning("X objave: odgovor sa linkom: %s", e)
+    hist.append({"t": time.time(), "id": a["id"], "x": tid, "link": bool(url or odgovor), "stil": stil,
+                 **({"odgovor": odgovor} if odgovor else {})})
+    log.info("X objave: objavljeno %s stil %s (%s) %s", tid, stil,
+             "link u objavi" if url else ("link u odgovoru" if odgovor else "kartica"), a["headline"][:80])
     return True

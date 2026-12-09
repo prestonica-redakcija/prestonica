@@ -191,3 +191,112 @@ def render(a: dict, cfg) -> bytes:
     buf = io.BytesIO()
     img.save(buf, "PNG", optimize=True)
     return buf.getvalue()
+
+
+# ---------------------------------------------------------------------------
+# Kartica v2 za stil B (Grok Bot, 9.12.2026, Analize/SPECIFIKACIJA.md):
+# 1200 x 675; levo tamnoplava sa tekstom, desno fotografija iz članka sa prelivom ka tamnoplavoj;
+# pilula rubrike gore levo, naslov Playfair 800/900, napomena sa zelenom tačkom, dole znak "P." i
+# PRESTONICA., dole desno kredit fotografije. Kartica mora da se razume i bez teksta objave.
+BW, BH = 1200, 675
+B_NAVY, B_RED, B_TXT, B_GREEN = (13, 23, 48), (211, 38, 58), (231, 236, 247), (47, 196, 138)
+
+
+def _photo_b(a: dict) -> Image.Image | None:
+    src = a.get("image") or {}
+    try:
+        if src.get("local"):
+            f = ROOT / "uploads" / src["src"]
+            return Image.open(f).convert("RGB") if f.exists() else None
+        u = str(src.get("src") or "")
+        if u.startswith("http"):
+            r = requests.get(u, timeout=25, headers={"User-Agent": "PrestonicaBot/1.0 (redakcija@prestonica.rs)"})
+            r.raise_for_status()
+            im = Image.open(io.BytesIO(r.content)).convert("RGB")
+            return im if min(im.size) >= 400 else None
+    except Exception as e:
+        log.warning("X kartica v2: fotografija: %s", e)
+    return None
+
+
+def render_b(a: dict, cfg) -> bytes:
+    img = Image.new("RGB", (BW, BH), B_NAVY)
+    photo = _photo_b(a)
+    split = 700                                   # odavde počinje fotografija
+    if photo:
+        pw = BW - split + 160
+        s = max(pw / photo.width, BH / photo.height)
+        ph = photo.resize((int(photo.width * s) + 1, int(photo.height * s) + 1), Image.LANCZOS)
+        l, t = (ph.width - pw) // 2, int((ph.height - BH) * 0.38)
+        img.paste(ph.crop((l, t, l + pw, t + BH)), (BW - pw, 0))
+        # preliv: fotografija se levo topi u tamnoplavu
+        m = Image.new("L", (BW, 1))
+        for x in range(BW):
+            k = (x - (split - 160)) / 360
+            m.putpixel((x, 0), int(255 * max(0.0, min(1.0, 1 - k))))
+        img = Image.composite(Image.new("RGB", (BW, BH), B_NAVY), img, m.resize((BW, BH)))
+    d = ImageDraw.Draw(img)
+    M = 56
+    d.rectangle((0, 0, 300, 7), fill=B_RED)
+    # pilula rubrike
+    rub = (cfg.rubrike.get(a.get("section", "")) or {})
+    label = "ANALIZA" if a.get("kind") == "analiza" else str(rub.get("naziv", "Vesti")).upper()
+    color = B_RED if a.get("kind") == "analiza" else _hex(rub.get("boja", "#d3263a"))
+    pf = _font("sans", 22, 800)
+    tw = _spaced_w(d, label, pf, 2.5)
+    d.rounded_rectangle((M, 48, M + tw + 58, 90), radius=21, fill=color)
+    d.ellipse((M + 18, 64, M + 28, 74), fill=WHITE)
+    _spaced(d, (M + 38, 56), label, pf, WHITE, 2.5)
+    # naslov: najveći font pri kom staje u 4 reda, u levoj koloni
+    tw_max = (split - M - 10) if photo else (BW - 2 * M)
+    head = " ".join(str(a.get("headline", "")).split())
+    for size in range(64, 36, -2):
+        hf = _font("display", size, 850)
+        lines = _wrap(d, head, hf, tw_max)
+        if len(lines) <= 4:
+            break
+    lines = lines[:4]
+    lh = int(size * 1.12)
+    y = 122
+    for ln in lines:
+        d.text((M, y), ln, font=hf, fill=WHITE)
+        y += lh
+    # napomena sa zelenom tačkom: jedan izvor ili vreme objave
+    izvori = {str(s.get("name") or "") for s in (a.get("sources") or []) if s.get("name")}
+    if len(izvori) == 1:
+        note = f"Prema pisanju: {next(iter(izvori))}"
+    else:
+        try:
+            from zoneinfo import ZoneInfo
+            dt = datetime.fromisoformat(a["published"]).astimezone(ZoneInfo("Europe/Belgrade"))
+            note = f"{dt.day}. {MESECI[dt.month - 1]} {dt.year}, {dt:%H:%M}"
+        except Exception:
+            note = ""
+    if note:
+        nf = _font("sans", 22, 700)
+        y += 18
+        d.ellipse((M, y + 8, M + 12, y + 20), fill=B_GREEN)
+        d.text((M + 24, y), note, font=nf, fill=B_TXT)
+    # dole levo: znak P. i PRESTONICA.
+    cx, cy, r = M + 30, BH - 74, 30
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=B_NAVY, outline=(120, 136, 170), width=2)
+    sf = _font("display", 34, 900)
+    d.text((cx - 13, cy - 24), "P", font=sf, fill=WHITE)
+    d.ellipse((cx + 9, cy + 8, cx + 15, cy + 14), fill=B_RED)
+    lf = _font("display", 34, 900)
+    d.text((cx + r + 18, cy - 30), "PRESTONICA", font=lf, fill=WHITE)
+    lw = d.textlength("PRESTONICA", font=lf)
+    d.text((cx + r + 18 + lw + 1, cy - 30), ".", font=lf, fill=B_RED)
+    _spaced(d, (cx + r + 20, cy + 12), "PRESTONICA.RS", _font("sans", 17, 700), (150, 162, 190), 3)
+    # dole desno: kredit fotografije
+    cr = (a.get("image") or {}).get("credit") if photo else None
+    if cr:
+        ilu = (a.get("image") or {}).get("ilustracija")
+        t = ("Ilustracija: " if ilu else "Foto: ") + str(cr)
+        cf = _font("sans", 15, 600)
+        w = d.textlength(t, font=cf)
+        d.rectangle((BW - w - 24, BH - 30, BW, BH), fill=(0, 0, 0))
+        d.text((BW - w - 12, BH - 25), t, font=cf, fill=(220, 224, 234))
+    buf = io.BytesIO()
+    img.save(buf, "PNG", optimize=True)
+    return buf.getvalue()

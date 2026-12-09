@@ -105,7 +105,7 @@ x:
 x_objave:
   nalog: Prestonicars
   ukljuceno: true
-  dnevno_najvise: 30          # najviše objava u 24 sata (kontrola troška)
+  dnevno_najvise: 16          # manje, a jače (Grok Bot, 9.12.2026; ranije 30)
   razmak_minuta: 25            # najmanji razmak od poslednje objave
   po_osvezavanju: 1            # jedna objava po osvežavanju
   hitno_od_vaznosti: 9          # udarne vesti (važnost 9 i 10) idu odmah, bez razmaka i bez tihih sati
@@ -117,6 +117,7 @@ x_objave:
   link_od_vaznosti: 7          # link za važnije vesti (7 i više) i analize; ostalo grafička kartica
   linkova_dnevno: 8            # najviše 8 objava sa linkom dnevno (link je ~13x skuplji)
   kartica_i_uz_link: false     # uz link X sam pravi pregled stranice
+  stil: test                   # A = link u objavi, B = vest bez linka + kartica v2 + link u prvom odgovoru; test = smenjuju se (X test Grok Bota 9. do 16.12.2026)
 
 # Ličnosti: profil dobija svako ko se pojavi u najmanje min_tekstova tekstova za poslednjih dana (sport, kultura, svet...)
 licnosti_auto:
