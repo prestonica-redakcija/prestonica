@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/svet/4444979-zelensk-kritikuje-vasington-ukrajina-jos-ceka-potpis-pentagona-u-vezi-sa-antibalistickim-presretacima": "2026-12-03T23:58:43.734986+00:00",
-  "https://www.danas.rs/vesti/politika/un-duboko-zabrinute-sto-je-kosovo-dva-clana-osoblja-un-proglasilo-nepozeljnim/": "2026-12-03T23:58:43.734986+00:00",
-  "https://www.tanjug.rs/svet/drustvo/303365/teksas-otvorena-istraga-o-pozarima-u-dve-dzamije-nagrada-od-20000-dolara-za-informacije/vest": "2026-12-03T23:58:43.734986+00:00",
-  "https://www.kurir.rs/planeta/10181229/pozari-u-dve-dzamije-u-teksasu-nagrada-od-20-000-dolara-za-informacije": "2026-12-03T23:58:43.734986+00:00",
-  "https://www.kurir.rs/vesti/srbija/10181068/u-dve-akcije-68-davalaca-krvi-u-loznici": "2026-12-03T23:58:43.734986+00:00",
   "https://biznis.telegraf.rs/novcanik/4444853-mladi-ne-stede-za-praznike-generacija-z-i-milenijalci-trose-sve-vise-luksuz-im-postaje-prioritet": "2026-12-04T00:13:36.928157+00:00",
   "https://www.kurir.rs/vesti/srbija/10180171/juniorska-liga-srbije-u-sahu-ovog-vikenda-u-loznici-ocekuje-se-oko-90-mladih-takmicara": "2026-12-04T00:13:36.928157+00:00",
   "https://biznis.telegraf.rs/info-biz/4444855-novi-udar-na-kinesku-auto-industriju-amerikanci-planiraju-potpunu-zabranu-vozila-kineskih-proizvodjaca": "2026-12-04T01:14:17.005355+00:00",
@@ -9482,7 +9477,14 @@
   "https://www.telegraf.rs/vesti/srbija/4448045-delovi-branicevskog-okruga-u-sredu-i-cetvrtak-bez-struje-iskljucenja-u-golupcu-petrovcu-na-mlavi-pozarevcu": "2026-12-08T23:52:30.110060+00:00",
   "https://www.kurir.rs/zabava/zena/10185421/kuhinjske-makaze-metalni-zupci-izmedju-drski-cemu-sluze": "2026-12-08T23:52:30.110060+00:00",
   "https://www.kurir.rs/vesti/srbija/10186062/dodeljena-nagrada-bagdalin-prsten-despot-stefan-lazarevic-draganu-lakicevicu": "2026-12-08T23:52:30.110060+00:00",
-  "https://www.kurir.rs/stars/10186060/indi-otkrila-istinu-o-vezi-sa-hristijanom": "2026-12-08T23:52:30.110060+00:00"
+  "https://www.kurir.rs/stars/10186060/indi-otkrila-istinu-o-vezi-sa-hristijanom": "2026-12-08T23:52:30.110060+00:00",
+  "https://nova.rs/sport/kosarka/novi-problemi-za-barselonu-pred-partizan-prekinuli-seriju-poraza-ali-vazan-igrac-pod-znakom-pitanja/": "2026-12-09T00:07:24.534987+00:00",
+  "https://www.danas.rs/vesti/politika/jugoslav-gasic-izabran-za-mandatara/": "2026-12-09T00:07:24.534987+00:00",
+  "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-danas-pretezno-oblacno-i-hladno-sa-poledicom/": "2026-12-09T00:07:24.534987+00:00",
+  "https://www.danas.rs/vesti/drustvo/danas-pretezno-oblacno-i-hladno-sa-poledicom/": "2026-12-09T00:07:24.534987+00:00",
+  "https://sportske.net/vest/medjunarodni-fudbal/video-liga-sampiona-589883": "2026-12-09T00:07:24.534987+00:00",
+  "https://www.euronews.rs/svet/fokus/255638/kaja-kalas-eu-jaca-veze-sa-obalom-slonovace/vest": "2026-12-09T00:07:24.534987+00:00",
+  "https://www.kurir.rs/zabava/zena/10185811/kako-da-proja-bude-vazdusasta": "2026-12-09T00:07:24.534987+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9490,12 +9492,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-08T02:09+00:00",
-   "novih": 0,
-   "ukupno": 9203,
-   "sekundi": 205.7
-  },
   {
    "vreme": "2026-12-08T02:28+00:00",
    "novih": 0,
@@ -9849,6 +9845,12 @@
    "novih": 6,
    "ukupno": 9603,
    "sekundi": 264.7
+  },
+  {
+   "vreme": "2026-12-09T00:11+00:00",
+   "novih": 3,
+   "ukupno": 9606,
+   "sekundi": 275.4
   }
  ],
  "licnosti_foto": {
@@ -26291,7 +26293,7 @@
    "duboka_drzava_": {
     "img": "https://pbs.twimg.com/profile_images/2114057725554434048/AWSd2oVm_200x200.jpg",
     "ime_x": "Čovek iz senke",
-    "t": 1796515706.9437466
+    "t": 1796774936.5310943
    },
    "pavewayiv": {
     "img": "https://pbs.twimg.com/profile_images/1518396224587669504/m859Qr9v_200x200.jpg",
@@ -42208,6 +42210,10 @@
   "t:knjizevni klub bagdala": {
    "t": 1796774056.760825,
    "items": []
+  },
+  "t:obala slonovace": {
+   "t": 1796774909.2542193,
+   "items": []
   }
  },
  "x_objave": {
@@ -53157,7 +53163,7 @@
   "yt": "d5VVXnVeeMo",
   "live": "none",
   "naslov": "Konferencija za novinare narodnih poslanika Katarine Stanković, Maje Krstić i Miroslava Andrića",
-  "provereno": "2026-12-08T23:55:04.138660+00:00",
+  "provereno": "2026-12-09T00:09:32.973724+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-08T16:56:47+00:00",
