@@ -1575,7 +1575,19 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
       uzi = ekFil ? sviU.filter(function (x) { return x.s === ekFil; }) : sviU.slice();
       ekLista(); posalji({ uz: "fil", s: ekFil });
     }, true);
+    // ceo ekran: pravi fullscreen kad pregledač dozvoli, inače (iPhone) kadar preko celog ekrana
+    function punEkran() {
+      var fs = document.fullscreenElement || document.webkitFullscreenElement;
+      if (fs) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+      if (slot.classList.contains("sada-full")) { slot.classList.remove("sada-full"); document.documentElement.classList.remove("sada-lock"); return; }
+      var rq = slot.requestFullscreen || slot.webkitRequestFullscreen;
+      var pseudo = function () { slot.classList.add("sada-full"); document.documentElement.classList.add("sada-lock"); };
+      if (rq) { try { var pr = rq.call(slot); if (pr && pr.catch) pr.catch(pseudo); return; } catch (x) {} }
+      pseudo();
+    }
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && slot.classList.contains("sada-full")) punEkran(); });
     window.addEventListener("message", function (e) {
+      if (e.origin === location.origin && e.data && e.data.uz === "full" && e.source === fr.contentWindow) { punEkran(); return; }
       if (e.origin !== location.origin || !e.data || e.data.uz !== "air" || e.source !== fr.contentWindow) return;
       var u = e.data.u, bs = [].slice.call(lista.querySelectorAll("button")), k = -1;
       box.style.setProperty("--dur", (e.data.dur || 10000) + "ms");
@@ -1624,6 +1636,8 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   });
   function primeni(d, prvi, rucno) {
     var rub = box.getAttribute("data-rub") || "", sve = (d && d.stavke) || [];
+    // naši Shorts su uspravni: u vodoravnom kadru bi bili samo mali telefon na sredini, pa ih ovde ne prikazujemo
+    sve = sve.filter(function (x) { return !(x.yt && x.k === "video"); });
     if (rub === "naslovna") rub = "";
     var moje = rub && rub !== "naslovna" ? sve.filter(function (x) { return x.s === rub; }) : sve;
     if (moje.length < 4) { moje = sve; rub = ""; }
