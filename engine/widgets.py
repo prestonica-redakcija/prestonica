@@ -1,6 +1,8 @@
 """Podaci za bočne module: kursna lista NBS i vreme u Beogradu (javni, besplatni API-ji)."""
 from __future__ import annotations
 
+import re
+
 import requests
 
 WMO = {0: "Vedro", 1: "Pretežno vedro", 2: "Delimično oblačno", 3: "Oblačno", 45: "Magla", 48: "Magla", 51: "Rosulja", 53: "Rosulja",
@@ -179,37 +181,73 @@ def trzista() -> list[dict]:
         return []
 
 
-FUDBAL_LIGE = (("srb.1", "Superliga"), ("uefa.champions", "Liga šampiona"), ("uefa.europa", "Liga Evrope"),
-               ("uefa.europa.conf", "Liga konferencije"), ("eng.1", "Premijer liga"), ("esp.1", "La Liga"),
-               ("ita.1", "Serija A"), ("ger.1", "Bundesliga"), ("fra.1", "Liga 1"))
+# Fudbal danas po ligama, sa grbovima (Daniel 9.12.2026): grupe po ligi, grb u krugu, klik otvara ligu
+FUDBAL_LIGE = (("srb.1", "Superliga", "Srbija", "SL"), ("uefa.champions", "Liga šampiona", "UEFA", "LŠ"),
+               ("uefa.europa", "Liga Evrope", "UEFA", "LE"), ("uefa.europa.conf", "Liga konferencije", "UEFA", "LK"),
+               ("eng.1", "Premijer liga", "Engleska", "PL"), ("esp.1", "La Liga", "Španija", "LL"),
+               ("ita.1", "Serija A", "Italija", "SA"), ("ger.1", "Bundesliga", "Nemačka", "BL"),
+               ("fra.1", "Liga 1", "Francuska", "L1"))
 SRB_KLUBOVI = ("Crvena zvezda", "Red Star", "Partizan", "Vojvodina", "TSC", "Čukarički", "Radnički")
 
 
+def _tim(x: dict) -> dict:
+    t = x.get("team", {}) or {}
+    boja = (t.get("color") or "").strip("#")
+    if not re.fullmatch(r"[0-9a-fA-F]{6}", boja) or boja.lower() in ("ffffff", "000000"):
+        boja = "1f3a6b"
+    ime = t.get("shortDisplayName") or t.get("displayName", "")
+    logo = t.get("logo") or ""
+    return {"ime": ime, "ab": (t.get("abbreviation") or ime[:3]).upper()[:3], "boja": boja,
+            "logo": logo if logo.startswith("https://") else "", "gol": x.get("score", ""), "pob": bool(x.get("winner"))}
+
+
 def fudbal() -> list[dict]:
-    """Današnje utakmice glavnih liga (ESPN, javni podaci). Uživo prvo, pa srpski klubovi, pa po vremenu."""
+    """Današnje utakmice glavnih liga (ESPN, javni podaci), grupisane po ligi.
+    Svaka grupa: liga, zemlja, grb lige, broj utakmica i uživo; u grupi uživo prvo, pa po vremenu, pa završene."""
     from datetime import datetime
     from zoneinfo import ZoneInfo
     tz = ZoneInfo("Europe/Belgrade")
     dan = datetime.now(tz).strftime("%Y%m%d")
-    out = []
-    for kod, liga in FUDBAL_LIGE:
+    red = {"uzivo": 0, "uskoro": 1, "kraj": 2}
+    grupe = []
+    for kod, liga, zemlja, kratko in FUDBAL_LIGE:
         try:
             r = requests.get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{kod}/scoreboard", params={"dates": dan}, timeout=6)
-            for e in r.json().get("events", []):
+            j = r.json()
+        except Exception:
+            continue
+        logo = ""
+        try:
+            logo = (j.get("leagues") or [{}])[0].get("logos", [{}])[0].get("href", "") or ""
+        except Exception:
+            pass
+        mecevi = []
+        for e in j.get("events", []):
+            try:
                 c = e["competitions"][0]
                 tim = {x["homeAway"]: x for x in c["competitors"]}
                 st = e["status"]["type"]
                 stanje = "uzivo" if st.get("state") == "in" else ("kraj" if st.get("completed") else "uskoro")
+                if st.get("name") in ("STATUS_POSTPONED", "STATUS_CANCELED"):
+                    stanje = "odlozeno"
                 pocetak = datetime.fromisoformat(e["date"].replace("Z", "+00:00")).astimezone(tz)
-                d, g = tim.get("home", {}), tim.get("away", {})
-                out.append({"liga": liga, "kod": kod, "id": e.get("id"), "stanje": stanje,
-                            "min": e["status"].get("displayClock", "") if stanje == "uzivo" else "",
-                            "sat": pocetak.strftime("%H:%M"),
-                            "d": d.get("team", {}).get("shortDisplayName") or d.get("team", {}).get("displayName", ""),
-                            "g": g.get("team", {}).get("shortDisplayName") or g.get("team", {}).get("displayName", ""),
-                            "dg": d.get("score", ""), "gg": g.get("score", "")})
-        except Exception:
+                mecevi.append({"kod": kod, "id": e.get("id"), "stanje": stanje,
+                               "min": e["status"].get("displayClock", "") if stanje == "uzivo" else "",
+                               "sat": pocetak.strftime("%H:%M"),
+                               "d": _tim(tim.get("home", {})), "g": _tim(tim.get("away", {}))})
+            except Exception:
+                continue
+        if not mecevi:
             continue
-    red = {"uzivo": 0, "uskoro": 1, "kraj": 2}
-    out.sort(key=lambda m: (red[m["stanje"]], 0 if any(k in m["d"] + m["g"] for k in SRB_KLUBOVI) or m["kod"] == "srb.1" else 1, m["sat"]))
-    return out[:12]
+        mecevi.sort(key=lambda m: (red.get(m["stanje"], 3), m["sat"]))
+        srb = kod == "srb.1" or any(k in m["d"]["ime"] + m["g"]["ime"] for m in mecevi for k in SRB_KLUBOVI)
+        grupe.append({"kod": kod, "liga": liga, "zemlja": zemlja, "kratko": kratko,
+                      "logo": logo if logo.startswith("https://") else "", "mecevi": mecevi[:12], "n": len(mecevi),
+                      "uzivo": sum(m["stanje"] == "uzivo" for m in mecevi),
+                      "uskoro": sum(m["stanje"] == "uskoro" for m in mecevi), "srb": srb})
+    # otvorena na ucitavanju: liga sa utakmicom uzivo, pa srpska, pa prva koja tek igra, pa prva
+    cilj = (next((g for g in grupe if g["uzivo"]), None) or next((g for g in grupe if g["srb"] and g["uskoro"]), None)
+            or next((g for g in grupe if g["uskoro"]), None) or (grupe[0] if grupe else None))
+    for g in grupe:
+        g["otvori"] = g is cilj
+    return grupe
