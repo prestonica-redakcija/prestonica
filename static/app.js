@@ -1527,25 +1527,51 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   }
 
   lista.innerHTML = '<li class="sada-skel"><span></span><span></span><span></span></li>';
+  // filter po rubrikama (naslovna): Sve, Politika, Beograd... samo rubrike koje trenutno imaju bar 2 stavke
+  var filEl = box.querySelector("[data-sada-fil]"), fil = "", zadnji = null;
+  function filteri(d, sve) {
+    if (!filEl) return;
+    var br = {}; sve.forEach(function (x) { if (x.s) br[x.s] = (br[x.s] || 0) + 1; });
+    var red = Object.keys(d.rub || {}).filter(function (k) { return br[k] >= 2; });
+    if (!red.length) { filEl.hidden = true; return; }
+    filEl.innerHTML = ['<button type="button" data-k="" class="' + (fil ? "" : "on") + '">Sve <i>' + sve.length + "</i></button>"].concat(red.map(function (k) {
+      return '<button type="button" data-k="' + esc(k) + '" class="' + (fil === k ? "on" : "") + '">' + esc(d.rub[k]) + " <i>" + br[k] + "</i></button>";
+    })).join("");
+    filEl.hidden = false;
+  }
+  if (filEl) filEl.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    fil = b.getAttribute("data-k") || "";
+    [].slice.call(filEl.children).forEach(function (x) { x.classList.toggle("on", x === b); });
+    if (zadnji) primeni(zadnji, false, true);
+  });
+  function primeni(d, prvi, rucno) {
+    var rub = box.getAttribute("data-rub") || "", sve = (d && d.stavke) || [];
+    if (rub === "naslovna") rub = "";
+    var moje = rub && rub !== "naslovna" ? sve.filter(function (x) { return x.s === rub; }) : sve;
+    if (moje.length < 4) { moje = sve; rub = ""; }
+    if (rub && d.rub && d.rub[rub]) { rubEl.textContent = d.rub[rub]; rubEl.hidden = false; }
+    if (!rub && fil) { var f = moje.filter(function (x) { return x.s === fil; }); if (f.length) moje = f; }
+    var nove = moje.slice(0, 16);
+    // naslovna: snimak ide prvi, da se odmah gleda (posle prenosa uživo, ako ga ima)
+    if ((!rub || rub === "naslovna") && !fil) {
+      var pocetak = nove.length && nove[0].uzivo ? 1 : 0;
+      var vi = -1; for (var q = pocetak; q < nove.length; q++) { if (nove[q].yt) { vi = q; break; } }
+      if (vi > pocetak) { var vid = nove.splice(vi, 1)[0]; nove.splice(pocetak, 0, vid); }
+    }
+    if (!nove.length) { if (prvi) box.remove(); return; }
+    var isto = prvi || rucno ? false : nove.length === stavke.length && nove.every(function (x, i) { return x.u === stavke[i].u; });
+    stavke = nove;
+    if (!isto) { krug = 0; crtaj(); }
+  }
   function ucitaj(prvi) {
     fetch(box.getAttribute("data-src"), { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
-      var rub = box.getAttribute("data-rub") || "", sve = (d && d.stavke) || [];
-      var moje = rub && rub !== "naslovna" ? sve.filter(function (x) { return x.s === rub; }) : sve;
-      if (moje.length < 4) { moje = sve; rub = ""; }
-      if (rub && d.rub && d.rub[rub]) { rubEl.textContent = d.rub[rub]; rubEl.hidden = false; }
-      var nove = moje.slice(0, 12);
-      // naslovna: snimak ide prvi, da se odmah gleda (posle prenosa uživo, ako ga ima)
-      if (!rub || rub === "naslovna") {
-        var pocetak = nove.length && nove[0].uzivo ? 1 : 0;
-        var vi = -1; for (var q = pocetak; q < nove.length; q++) { if (nove[q].yt) { vi = q; break; } }
-        if (vi > pocetak) { var vid = nove.splice(vi, 1)[0]; nove.splice(pocetak, 0, vid); }
-      }
+      zadnji = d;
+      var rub = box.getAttribute("data-rub") || "";
+      if (!rub || rub === "naslovna") filteri(d, (d && d.stavke) || []);
       teme(d.teme || []);
-      if (!nove.length) { box.remove(); return; }
-      var isto = prvi ? false : nove.length === stavke.length && nove.every(function (x, i) { return x.u === stavke[i].u; });
-      stavke = nove;
       if (timeEl && d.gen) { var g = new Date(d.gen); if (!isNaN(g)) timeEl.textContent = ("0" + g.getHours()).slice(-2) + ":" + ("0" + g.getMinutes()).slice(-2); }
-      if (!isto) { krug = 0; crtaj(); }
+      primeni(d, prvi, false);
     }, function () { if (prvi) box.remove(); });
   }
   ucitaj(true);
@@ -1561,3 +1587,28 @@ document.addEventListener("error", function (e) {
   i.dataset.pal = "2"; i.removeAttribute("srcset"); i.style.visibility = "hidden";
   var p = i.parentElement; if (p) p.classList.add("bez-slike");
 }, true);
+
+/* 9.12.2026: KADAR. Svaka slika se prilagođava kadru u koji ide:
+   uspravna fotografija se ne seče preko glave (ceo kadar na zamućenoj podlozi),
+   premala slika se ne razvlači u mutnu (prikazuje se oštra, u punoj veličini, na zamućenoj podlozi od nje same),
+   a obična se seče sa težištem u gornjoj trećini, gde su lica. */
+(function () {
+  var SEL = ".sada-ph,.st-ph,.card-ph,.sl-th,.op-ph,.sada-mi,.row-th";
+  function kadar(i) {
+    if (!i || i.tagName !== "IMG" || i.classList.contains("sada-bgi") || i.closest(".sada-fon")) return;
+    var k = i.closest(SEL); if (!k || !i.naturalWidth) return;
+    var nw = i.naturalWidth, nh = i.naturalHeight, r = nw / nh, kw = k.clientWidth, kh = k.clientHeight || 1, kr = kw / kh;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), velik = kw >= 260;
+    k.classList.remove("k-ceo");
+    if (velik && ((r < 0.9 && kr > 1.25) || nw < kw * dpr * 0.5)) {
+      // uspravna u širokom kadru ili premala: ceo kadar, oštar, na podlozi od same slike
+      k.classList.add("k-ceo");
+      k.style.setProperty("--k-src", 'url("' + (i.currentSrc || i.src).replace(/"/g, "%22") + '")');
+    } else if (r < 0.95) {
+      i.style.objectPosition = "50% 12%";
+    }
+  }
+  document.addEventListener("load", function (e) { kadar(e.target); }, true);
+  function sve() { [].slice.call(document.querySelectorAll(SEL.split(",").map(function (x) { return x + " img"; }).join(","))).forEach(function (i) { if (i.complete) kadar(i); }); }
+  if (document.readyState !== "loading") sve(); else document.addEventListener("DOMContentLoaded", sve);
+})();

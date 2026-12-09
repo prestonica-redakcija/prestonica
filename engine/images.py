@@ -444,8 +444,10 @@ class Images:
         # 2. mreza, samo ako je potrebno
         if self.live and najbolji() < self.PRAG_MREZA:
             tema = self._topic_photo(a, avoid)
-            if tema:
-                dodaj(tema, self.P_TEMA - (3.0 if self._sumnjiv_commons(tema, a) else 0.0))
+            # nula rizika (Daniel 9.12.2026): fotografija koja možda prikazuje drugu osobu istog prezimena
+            # ne ulazi ni kao slab kandidat; tekst tada dobija stok ilustraciju bez lica ili tipografsku karticu
+            if tema and not self._sumnjiv_commons(tema, a):
+                dodaj(tema, self.P_TEMA)
         if self.live and najbolji() < self.PRAG_STOK:
             dodaj(self._unsplash(hint.get("foto_upit_en", "")) or self._pexels(hint.get("foto_upit_en", "")), self.P_STOK)
 
