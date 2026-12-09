@@ -45,7 +45,7 @@
   "crvena zvezda tbilisi sudija"
  ],
  "published": "2026-12-08T11:10:07.648510+00:00",
- "updated": "2026-12-09T19:45:51.463680+00:00",
+ "updated": "2026-12-09T20:01:06.947240+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -1534,6 +1534,456 @@
    "url": "https://sportske.net/vest/medjunarodni-fudbal/euforija-u-slaviji-posle-cuda-u-minhenu-bice-potrebno-malo-vremena-da-sve-ovo-shvatim-589909",
    "title": "Euforija u Slaviji posle \"čuda\" u Minhenu: \"Biće potrebno malo vremena da sve ovo shvatim\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/nba-stojakovic-joksimovic-murinen/",
+   "title": "NBA draft: Stojaković skače, otimačina oko Joksimovića, slobodan pad Murinena",
+   "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/svet/samo-jedno-radno-mesto-na-135-miliona-funti-ulozenih-u-data-centar/",
+   "title": "Samo jedno radno mesto na 13,5 miliona funti uloženih u data centar",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/fudbal/304799/trener-slavije-fudbal-je-prelep-i-prkosi-logici-jurasek-utakmica-mog-zivota/vest",
+   "title": "Trener Slavije: Fudbal je prelep i prkosi logici; Jurasek: Utakmica mog života",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/champions-league/trener-slavije-posle-cuda-fudbal-je-lep-i-nema-logike/",
+   "title": "Trener Slavije posle čuda: Fudbal je lep i nema logike",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/hronika/304797/dw-sudenje-albanskim-narko-bosovima-otkriva-veze-mafije-i-politike/vest",
+   "title": "DW: Suđenje albanskim narko-bosovima otkriva veze mafije i politike",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/ostali-sportovi/1679062/luk-litler-svetsko-prvenstvo-pikadu-najnovije-vesti-luk-hamfris-djan-van-ven-stiven-banting-majkl-van-gerven",
+   "title": "SPEKTAKL U LONDONU MOŽE DA POČNE: Kreće Svetsko prvenstvo u pikadu, Littler u borbi da ispiše istoriju!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/fudbal/liga-sampiona-uzivo-6-kolo-prenos-live-arsenal-real-madrid/",
+   "title": "Spektakl u Londonu, ludnica u Dortmundu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Tenis/a2323460/nadal-naljutio-djokovica-napravio-istu-gresku-kao-federer.html",
+   "title": "Da li je Nadal svestan šta je uradio? Ovo se ne govori Novaku, Federer se kaje već 18 godina",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/255747/ekspo-2027-sef-bie-dolazi-u-beograd-zbog-radova-i-rokova/vest",
+   "title": "Šta se dešava sa Ekspom 2027? Šef BIE dolazi u Beograd, na stolu rokovi i nastavak radova",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10186525/plan-studentske-liste-za-reformu-srpskog-sporta-sportski-funkcioneri",
+   "title": "ČEŠLJA SE IMOVINA SVIH SPORTSKIH FUNKCIONERA! Studentska lista najavila revoluciju u srpskom sportu: Svaki dinar će morati da se objasni...",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/fudbal-ostalo/christian-eriksen-zavrsio-profesionalnu-karijeru-stalo-srce-ljubv-prema-fudbalu-nije/",
+   "title": "Srce mu je stalo, ljubav prema fudbalu nije: Povukao se Eriksen",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fight-club/1679132/najnovije-sportske-vesti-boks-tajson-fjuri-zivotna-prica-boks-antoni-dzosua-najava",
+   "title": "Uspon, Vrhunac, Pad, Depresija, Borba, Povratak - Tajson Fjuri",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1679139/predsednik-besiktasa-reagovao-odlazak-dusana-vlahovica-serdal-adali-prelasku-srbina-galatasaraj",
+   "title": "Progovorio zbog Vlahovića: \"Trebalo bi da se pozabavi...\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/showbiz/zvezde/1634088/edita-progovorila-o-stanju-nakon-porodjaja",
+   "title": "\"TELO MI NIJE U FORMI, PLUĆA NISU...\" Edita progovorila o stanju nakon porođaja, jedna stvar joj najteže pada",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/9/italija-i-sad-ce-zajedno-graditi-prvo-staniste-za-ljude-na-mjesecu?traffic_source=rss",
+   "title": "Italija i SAD će zajedno graditi prvo stanište za ljude na Mjesecu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/drustvo/304900/italija-i-sad-ce-zajedno-graditi-prvo-staniste-za-ljude-na-mesecu/vest",
+   "title": "Italija i SAD će zajedno graditi prvo stanište za ljude na Mesecu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634093/apel-za-bogdana-nedica",
+   "title": "Bogdan ima cerebralnu paralizu, svaki dan se bori za svoj dah: Pomozimo mu da napravi svoj prvi korak (FOTO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177253/ana-brnabic-studentska-lista-inostranstvo",
+   "title": "''Mi nismo kao oni, neću po svetu da pljujem ljude iz Srbije'' - Brnabić: Sve znaju u Briselu - i za hapšenja novinara, i za bezakonje, i za nasilje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/hrvatski-evroparlamentarac-suspenzija-vucic-sns-epp/",
+   "title": "Hrvatski evroparlamentarac o suspenziji Vučićevog SNS-a: Sve je jasno i precizno definisano, sve što je sporno u vezi sa strukturama unutar stranke",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1679190/semi-odzelej-crvena-zvezda-najava-valensija-evroliga-16-kolo",
+   "title": "Zvezdin Nigerijac ima jasnu poruku: Ne slušam sr**a i glupe priče sa strane, to mi ne pomaže da igram bolje!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/showbiz/zvezde/1634103/magdalena-subotic-zeli-da-promeni-majku",
+   "title": "HAOS NA INTERNETU ZBOG SNIMKA ALEKSANDRE SUBOTIĆ I NJENE ĆERKE! Narod u šoku zbog male, ONO ŠTO JE REKLA ZA KEVU...",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Fudbal/a2323654/oskar-kubijak-radio-na-gradilistu-sad-srusio-bajern.html",
+   "title": "\"Ustajao sam u 5 ujutru da zakucavam eksere\": Do juče radio na gradilištu, sad srušio Bajern u Ligi šampiona",
+   "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/fudbal/bio-rezerva-risticu-patio-po-pozajmicama-vratio-se-kuci-i-postao-hit-lige-sampiona-za-juraseka-upornost-je-sve/",
+   "title": "Bio rezerva Ristiću, patio po pozajmicama, vratio se kući i postao hit Lige šampiona: Za Jurašeka upornost je sve",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/medjunarodni-dan-ljudskih-prava-2/",
+   "title": "Beriša: Ljudska i manjinska prava moraju biti deo svakodnevnog života, a ne mrtvo slovo na papiru",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/fudbal/srpski-dzin-u-italijanskom-sestoligasu-nastavak-ludog-trenda-nasih-fudbalera-na-cizmi/",
+   "title": "Srpski džin u italijanskom šestoligašu – nastavak ludog trenda naših fudbalera na Čizmi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1634106/ko-snosi-troskove-popravke-pukle-cevi",
+   "title": "Ko plaća nastalu štetu i koliko će vas koštati dolazak majstora? Sve što treba da znate ako vam pukne cev u stanu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/kultura/dina-treci-deo-stize-u-bioskope-15-decembra/",
+   "title": "Spektakularno finale epske trilogije: „Dina: Treći deo“ stiže u bioskope 15. decembra",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/magazin/showbiz/dina-treci-deo-od-15-decembra-u-bioskopima-u-srbiji/",
+   "title": "\"Dina: Treći deo\" od 15. decembra u bioskopima u Srbiji",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1679213/haos-bajernu-olise-zestokom-udaru-kritika-nemacki-mediji-pisu-nezadovoljstvu-svlacionici",
+   "title": "HAOS U BAJERNU: Olise na žestokom udaru kritika, nemački mediji pišu o nezadovoljstvu u svlačionici!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/zabava/showbiz/borio-sam-se-sam-sa-sobom-protiv-te-pesme-boban-rajovic-otkrio-zasto-je-svoj-najveci-hit-zeleo-da-izbaci-iz-repertoara/",
+   "title": "\"Borio sam se sam sa sobom protiv te pesme\": Boban Rajović otkrio zašto je svoj najveći hit želeo da izbaci iz repertoara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/hronika/advokat-97-kraljevcana-odgovorio-informeru-najavio-postupak-protiv-sukala/",
+   "title": "Advokat 97 Kraljevčana odgovorio Informeru, najavio postupak protiv Šukala",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/showbiz/zvezde/1634128/anja-tejlor-dzoj-u-istoj-haljini-kao-karleusa",
+   "title": "SVETSKA ZVEZDA UKRALA STAJLING OD KARLEUŠE! Iskopirala čak i FLEKE OD KRVI, ljudi zumiraju u neverici",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/304947/stranka-nacionalno-okupljanje-ne-namerava-da-podnese-predlog-za-izglasavanje-nepoverenja-francuskoj-vladi/vest",
+   "title": "Stranka Nacionalno okupljanje ne namerava da podnese predlog za izglasavanje nepoverenja francuskoj vladi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/kosarka/euroleague/daniel-theis-kazna-maccabi-tel-aviv-euroleague-vesti-kosarka-evroliga-tabela/",
+   "title": "Tajs kažnjen, ali se ne buni: Mala je to cena",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/stars/10187036/kaja-o-hejt-komentarima",
+   "title": "\"UŽA IM JE SPECIJALNOST DA SE BAVE TUĐIM ŽIVOTIMA\" Kaja progovorila o hejt komentarima, a evo šta kaže o honorarima svojih kolega",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/europa-conference-league/tim-zvezda-ibrija-sastav-prvih-11/",
+   "title": "Tim Zvezde za Iberiju: Gaštarov uz Gudelja, mala dilema u špicu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177322/marija-zaharova-karen-pirs-srbija-velika-britanija",
+   "title": "Zaharova o poseti Karen Pirs Beogradu: Pomoć Velike Britanije se ne završava dobro",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/ostali-sportovi/304958/u-subotu-takmicenje-skole-plivanja-pk-novi-sad-i-nastup-klubova-u-sinhronom-plivanju/vest",
+   "title": "U subotu takmičenje škole plivanja PK Novi Sad i nastup klubova u sinhronom plivanju",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/zabava/zena/10186665/da-li-kapsule-za-ves-idu-u-masinu-ispod-ili-preko-odece",
+   "title": "Da li kapsule za veš idu u mašinu ispod ili preko odeće? Mnogi greše, pa ostaju fleke na stvarima!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ne-igrati-se-gradcem-selo-dobija-kanalizaciju-koja-treba-da-zavrsi-u-jednoj-od-najcistijih-reka-u-srbiji/",
+   "title": "\"Ne igrati se Gradcem\": Selo dobija kanalizaciju koja treba da završi u jednoj od najčistijih reka u Srbiji",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/zivotni-stil/konzolna-ili-podna-wc-solja-sta-izabrati-za-malo-kupatilo/",
+   "title": "Konzolna ili podna WC šolja: šta izabrati za malo kupatilo?",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/zabava/kultura/10186603/ko-je-bio-jovan-grcic-milenko",
+   "title": "Zbog smrti voljene devojke promenio je ime, a život završio u manastiru: Danas po njemu nosi naziv poznata beogradska ulica",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/zabava/showbiz/rts-u-problemu-pred-evroviziju-hteli-da-promene-uslove-na-pze-ali-mnogi-koji-su-pozvani-ne-zele-da-ucestvuju/",
+   "title": "RTS u problemu pred Evroviziju: Hteli da promene uslove na PZE, ali mnogi koji su pozvani - ne žele da učestvuju",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/stars/10187077/skandal-aleksandre-subotic-i-cerke",
+   "title": "SKANDAL ZBOG SNIMKA KOJI JE ALEKSANDRA SUBOTIĆ OBJAVILA SA ĆERKOM! Izrečeno je nešto zbog čega bruji ceo Balkan, ovo su detalji drame",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/304939/jelisejska-palata-odlozena-sutrasnja-poseta-zelenskog-parizu-i-susret-sa-makronom/vest",
+   "title": "Jelisejska palata: Odložena sutrašnja poseta Zelenskog Parizu i susret sa Makronom",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10187126/odlozena-poseta-zelenskog-parizu-i-sastanak-sa-makronom",
+   "title": "ŠOK ZA ZELENSKOG U PARIZU! Odložen sastanak sa Makronom! Jelisejska palata ne otkriva razlog",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://aero.telegraf.rs/aerodromi/4448598-rekordna-godina-za-kargo-saobracaj-u-nisu-novembar-najslabiji-mesec-po-broju-putnika",
+   "title": "Rekordna godina za kargo saobraćaj u Nišu, novembar najslabiji mesec po broju putnika",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/zabava/showbiz/nekada-su-bili-omiljeni-televizijski-par-a-danas-gotovo-da-ne-razgovaraju-razocarao-me-je/",
+   "title": "Nekada su bili omiljeni televizijski par, a danas gotovo da ne razgovaraju: \"Razočarao me je\"",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257419-golman-celsija-martines-birmingem-je-kao-groblje-ruzan-grad",
+   "title": "Golman Čelsija Martines: Birmingem je kao groblje, ružan grad",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10187117/birmingem-je-kao-groblje-ruzan-grad",
+   "title": "LEGENDARNI ARGENTINAC BRUTALNO ISKREN: Birmingem je kao groblje, ružan grad",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10187117/birmingem-je-kao-groblje-ruzan-grad",
+   "title": "LEGENDARNI ARGENTINAC BRUTALNO ISKREN: Birmingem je kao groblje, ružan grad",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/kosarka/304972/kosarkasi-spartaka-pobedili-hapoel-holon-i-obezbedili-plasman-u-top-16-fiba-lige-sampiona/vest",
+   "title": "Košarkaši Spartaka pobedili Hapoel Holon i obezbedili plasman u TOP 16 FIBA Lige šampiona",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/spartak-hapoel-holon-top-16-faza-lige-sampiona/",
+   "title": "Veliki uspeh šampiona Srbije: Spartak pobedio Hapoel Holon za plasman u TOP 16 Lige šampiona",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/teme/radnik-poginuo-na-gradilistu-ekspa-u-junu-tuzilastvo-zatrazilo-da-policija-pribavi-informacije-od-firmi-power-china-legas-group-i-milenijum-tim-video",
+   "title": "Radnik poginuo na gradilištu Ekspa u junu: Tužilaštvo zatražilo da policija pribavi informacije od firmi Power China, Legas Group i Milenijum tim (VIDEO)",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/kosarka/ostale-lige-kosarka/video-bravo-suboticani-istorijski-uspeh-sampiona-srbije/",
+   "title": "(VIDEO) Bravo, Subotičani! Istorijski uspeh šampiona Srbije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1679240/saudijci-krecu-mancester-junajted-sprema-posao-vredan-cak-10-milijardi-dolara",
+   "title": "SAUDIJCI KREĆU PO MANČESTER JUNAJTED: Sprema se posao vredan čak 10 milijardi dolara!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/304976/obrknezev-nacini-biranja-mandatara-unutar-plenuma-apsolutno-nisu-po-ustavu-ni-zakonu/vest",
+   "title": "Obrknežev: Načini biranja mandatara unutar plenuma apsolutno nisu po Ustavu ni zakonu",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/evrokupovi/292171/drama-u-sevilji-betis-pogodio-dve-stative-i-precku-pa-zamalo-izgubio/vest",
+   "title": "Drama u Sevilji – Betis pogodio dve stative i prečku, pa zamalo izgubio!",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/prelevic-za-n1-prisluskivanje-prismotra-milivojevic/",
+   "title": "Prelević za N1: Nemam informacije da mi je kancelarija pod nadzorom - ali znam u šta sam se upustio otkako je SNS došao na vlast",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10187115/zorana-mihajlovic-odgovorila-miroslavu-aleksicu",
+   "title": "\"JAO, ALEKSIĆU, NIKO TE NEĆE\" Zorana Mihajlović odgovorila predsedniku NPS: Neće ti napadi na mene pomoći kod Studentske liste, odavno si \"vetiran\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/video/fudbal-video/video-uefa-champions-league-betis-como-sanse-nije-bilo-golova-hl-utakmice/",
+   "title": "(VIDEO) Zanimljiv meč Betisa i Koma, ali bez golova",
+   "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257422-sahtjor-ubedljiv-protiv-slovana-u-bratislavi-bez-golova-u-mecu-betisa-i-koma-u-ls",
+   "title": "Šahtjor ubedljiv protiv Slovana u Bratislavi, bez golova u meču Betisa i Koma u LŠ",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448343-darovala-kucu-narodu-a-danas-oko-nje-bruje-bageri-telegraf-ispred-doma-milene-pavlovic-barili-u-pozarevcu",
+   "title": "Darovala kuću narodu, a danas oko nje bruje bageri: Telegraf ispred doma Milene Pavlović Barili u Požarevcu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177347/aleksandar-vucic-informer-tv-obracanje",
+   "title": "Udarno! Aleksandar Vučić govori za Informer TV u 22.15 časova",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Fudbal/a2323732/sahtjor-pobedio-slovan-u-ligi-sampiona.html",
+   "title": "Svi gledali u Španiju, a golovi padali u Slovačkoj: Dva Srbina nisu zaustavila armiju Brazilaca u LŠ",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10187124/kongresmen-vilson-se-oglasio-posle-razgovora-sa-cupicem",
+   "title": "KONGRESMEN VILSON SE OGLASIO POSLE RAZGOVORA SA ČUPIĆEM: \"Studentska lista može da povrati suverenitet i demokratiju u Srbiji\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1679242/crvena-zvezda-kosarkaske-sudije-evroliga-saso-pukl-najnovije-vesti",
+   "title": "Zvezda ga odlično poznaje: Evroliga odlučila ko sudi crveno-belima u Valensiji",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/champions-league/uzivo-liga-sampiona-champions-league-6-kolo-live-stream-arsenal-real-madrid-liverpool-liverpul-inter/",
+   "title": "UŽIVO: Sledi spektakl u Londonu – Arsenal vs Real Madrid",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/nova-pise-hoce-li-srbija-dobiti-mandatara-i-novu-vladu-do-nove-godine/",
+   "title": "\"Nova\" piše: Hoće li Srbija dobiti mandatara i novu vladu do Nove godine",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/zabava/showbiz/jedna-bila-u-braku-sa-ninom-druga-snimila-duet-sa-poznatim-glumcem-a-treca-se-odselila-iz-srbije-ove-pevacice-zam-a-su-nestale-sa-estrade-video/",
+   "title": "Jedna bila u braku sa Ninom, druga snimila duet sa poznatim glumcem, a treća se odselila iz Srbije: Ove pevačice ZaM-a su nestale sa estrade VIDEO",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/na-37-strana-izvestaja-vlade-o-expo-2027-ni-rec-o-potrosenom-novcu-analiza-profesora-radonjica-i-obradovica/",
+   "title": "Na 37 strana izveštaja Vlade o EXPO 2027 ni reč o potrošenom novcu: Analiza profesora Radonjića i Obradovića",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/brentford-zavrsio-vazan-posao-589901",
+   "title": "Brentford završio važan posao",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/video-samo-ovo-nismo-ocekivali-betis-i-komo-miroljubivo-na-korak-do-1-8-finala-arda-turan-nadigrao-jaju-turea-589945",
+   "title": "(VIDEO) Samo ovo nismo očekivali, Betis i Komo miroljubivo na korak do 1/8 finala, Arda Turan nadigrao Jaju Turea",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/uzivo-sastavi-kvote-vinisijus-ostao-na-klupi-inter-ce-napasti-u-dortmundu-589943",
+   "title": "UŽIVO (SASTAVI, KVOTE) - Vinisijus ostao na klupi, Inter će napasti u Dortmundu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/transferi/bajern-ne-zeli-da-ponovo-zimski-fijasko-nista-od-pojacanja-u-januaru-589926",
+   "title": "Bajern ne želi da ponovi zimski fijasko, ništa od pojačanja u januaru!?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -1784,7 +2234,82 @@
   "Nadal ljubomoran na Novaka: \"Imao je privilegiju i pomoć majke prirode\"",
   "Povratak Vilijamsa-Gosa koji neće obradovati Partizan",
   "Zamislite ovaj trio? Kažu da ne bi mogli zajedno...",
-  "Euforija u Slaviji posle \"čuda\" u Minhenu: \"Biće potrebno malo vremena da sve ovo shvatim\""
+  "Euforija u Slaviji posle \"čuda\" u Minhenu: \"Biće potrebno malo vremena da sve ovo shvatim\"",
+  "NBA draft: Stojaković skače, otimačina oko Joksimovića, slobodan pad Murinena",
+  "Samo jedno radno mesto na 13,5 miliona funti uloženih u data centar",
+  "Trener Slavije: Fudbal je prelep i prkosi logici; Jurasek: Utakmica mog života",
+  "Trener Slavije posle čuda: Fudbal je lep i nema logike",
+  "DW: Suđenje albanskim narko-bosovima otkriva veze mafije i politike",
+  "SPEKTAKL U LONDONU MOŽE DA POČNE: Kreće Svetsko prvenstvo u pikadu, Littler u borbi da ispiše istoriju!",
+  "Spektakl u Londonu, ludnica u Dortmundu",
+  "Da li je Nadal svestan šta je uradio? Ovo se ne govori Novaku, Federer se kaje već 18 godina",
+  "Šta se dešava sa Ekspom 2027? Šef BIE dolazi u Beograd, na stolu rokovi i nastavak radova",
+  "ČEŠLJA SE IMOVINA SVIH SPORTSKIH FUNKCIONERA! Studentska lista najavila revoluciju u srpskom sportu: Svaki dinar će morati da se objasni...",
+  "Srce mu je stalo, ljubav prema fudbalu nije: Povukao se Eriksen",
+  "Uspon, Vrhunac, Pad, Depresija, Borba, Povratak - Tajson Fjuri",
+  "Progovorio zbog Vlahovića: \"Trebalo bi da se pozabavi...\"",
+  "\"TELO MI NIJE U FORMI, PLUĆA NISU...\" Edita progovorila o stanju nakon porođaja, jedna stvar joj najteže pada",
+  "Italija i SAD će zajedno graditi prvo stanište za ljude na Mjesecu",
+  "Italija i SAD će zajedno graditi prvo stanište za ljude na Mesecu",
+  "Bogdan ima cerebralnu paralizu, svaki dan se bori za svoj dah: Pomozimo mu da napravi svoj prvi korak (FOTO)",
+  "''Mi nismo kao oni, neću po svetu da pljujem ljude iz Srbije'' - Brnabić: Sve znaju u Briselu - i za hapšenja novinara, i za bezakonje, i za nasilje",
+  "Hrvatski evroparlamentarac o suspenziji Vučićevog SNS-a: Sve je jasno i precizno definisano, sve što je sporno u vezi sa strukturama unutar stranke",
+  "Zvezdin Nigerijac ima jasnu poruku: Ne slušam sr**a i glupe priče sa strane, to mi ne pomaže da igram bolje!",
+  "HAOS NA INTERNETU ZBOG SNIMKA ALEKSANDRE SUBOTIĆ I NJENE ĆERKE! Narod u šoku zbog male, ONO ŠTO JE REKLA ZA KEVU...",
+  "\"Ustajao sam u 5 ujutru da zakucavam eksere\": Do juče radio na gradilištu, sad srušio Bajern u Ligi šampiona",
+  "Bio rezerva Ristiću, patio po pozajmicama, vratio se kući i postao hit Lige šampiona: Za Jurašeka upornost je sve",
+  "Beriša: Ljudska i manjinska prava moraju biti deo svakodnevnog života, a ne mrtvo slovo na papiru",
+  "Srpski džin u italijanskom šestoligašu – nastavak ludog trenda naših fudbalera na Čizmi",
+  "Ko plaća nastalu štetu i koliko će vas koštati dolazak majstora? Sve što treba da znate ako vam pukne cev u stanu",
+  "Spektakularno finale epske trilogije: „Dina: Treći deo“ stiže u bioskope 15. decembra",
+  "\"Dina: Treći deo\" od 15. decembra u bioskopima u Srbiji",
+  "HAOS U BAJERNU: Olise na žestokom udaru kritika, nemački mediji pišu o nezadovoljstvu u svlačionici!",
+  "\"Borio sam se sam sa sobom protiv te pesme\": Boban Rajović otkrio zašto je svoj najveći hit želeo da izbaci iz repertoara",
+  "Advokat 97 Kraljevčana odgovorio Informeru, najavio postupak protiv Šukala",
+  "SVETSKA ZVEZDA UKRALA STAJLING OD KARLEUŠE! Iskopirala čak i FLEKE OD KRVI, ljudi zumiraju u neverici",
+  "Stranka Nacionalno okupljanje ne namerava da podnese predlog za izglasavanje nepoverenja francuskoj vladi",
+  "Tajs kažnjen, ali se ne buni: Mala je to cena",
+  "\"UŽA IM JE SPECIJALNOST DA SE BAVE TUĐIM ŽIVOTIMA\" Kaja progovorila o hejt komentarima, a evo šta kaže o honorarima svojih kolega",
+  "Tim Zvezde za Iberiju: Gaštarov uz Gudelja, mala dilema u špicu",
+  "Zaharova o poseti Karen Pirs Beogradu: Pomoć Velike Britanije se ne završava dobro",
+  "U subotu takmičenje škole plivanja PK Novi Sad i nastup klubova u sinhronom plivanju",
+  "Da li kapsule za veš idu u mašinu ispod ili preko odeće? Mnogi greše, pa ostaju fleke na stvarima!",
+  "\"Ne igrati se Gradcem\": Selo dobija kanalizaciju koja treba da završi u jednoj od najčistijih reka u Srbiji",
+  "Konzolna ili podna WC šolja: šta izabrati za malo kupatilo?",
+  "Zbog smrti voljene devojke promenio je ime, a život završio u manastiru: Danas po njemu nosi naziv poznata beogradska ulica",
+  "RTS u problemu pred Evroviziju: Hteli da promene uslove na PZE, ali mnogi koji su pozvani - ne žele da učestvuju",
+  "SKANDAL ZBOG SNIMKA KOJI JE ALEKSANDRA SUBOTIĆ OBJAVILA SA ĆERKOM! Izrečeno je nešto zbog čega bruji ceo Balkan, ovo su detalji drame",
+  "Jelisejska palata: Odložena sutrašnja poseta Zelenskog Parizu i susret sa Makronom",
+  "ŠOK ZA ZELENSKOG U PARIZU! Odložen sastanak sa Makronom! Jelisejska palata ne otkriva razlog",
+  "Rekordna godina za kargo saobraćaj u Nišu, novembar najslabiji mesec po broju putnika",
+  "Nekada su bili omiljeni televizijski par, a danas gotovo da ne razgovaraju: \"Razočarao me je\"",
+  "Golman Čelsija Martines: Birmingem je kao groblje, ružan grad",
+  "LEGENDARNI ARGENTINAC BRUTALNO ISKREN: Birmingem je kao groblje, ružan grad",
+  "LEGENDARNI ARGENTINAC BRUTALNO ISKREN: Birmingem je kao groblje, ružan grad",
+  "Košarkaši Spartaka pobedili Hapoel Holon i obezbedili plasman u TOP 16 FIBA Lige šampiona",
+  "Veliki uspeh šampiona Srbije: Spartak pobedio Hapoel Holon za plasman u TOP 16 Lige šampiona",
+  "Radnik poginuo na gradilištu Ekspa u junu: Tužilaštvo zatražilo da policija pribavi informacije od firmi Power China, Legas Group i Milenijum tim (VIDEO)",
+  "(VIDEO) Bravo, Subotičani! Istorijski uspeh šampiona Srbije",
+  "SAUDIJCI KREĆU PO MANČESTER JUNAJTED: Sprema se posao vredan čak 10 milijardi dolara!",
+  "Obrknežev: Načini biranja mandatara unutar plenuma apsolutno nisu po Ustavu ni zakonu",
+  "Drama u Sevilji – Betis pogodio dve stative i prečku, pa zamalo izgubio!",
+  "Prelević za N1: Nemam informacije da mi je kancelarija pod nadzorom - ali znam u šta sam se upustio otkako je SNS došao na vlast",
+  "\"JAO, ALEKSIĆU, NIKO TE NEĆE\" Zorana Mihajlović odgovorila predsedniku NPS: Neće ti napadi na mene pomoći kod Studentske liste, odavno si \"vetiran\"",
+  "(VIDEO) Zanimljiv meč Betisa i Koma, ali bez golova",
+  "Šahtjor ubedljiv protiv Slovana u Bratislavi, bez golova u meču Betisa i Koma u LŠ",
+  "Darovala kuću narodu, a danas oko nje bruje bageri: Telegraf ispred doma Milene Pavlović Barili u Požarevcu",
+  "Udarno! Aleksandar Vučić govori za Informer TV u 22.15 časova",
+  "Svi gledali u Španiju, a golovi padali u Slovačkoj: Dva Srbina nisu zaustavila armiju Brazilaca u LŠ",
+  "KONGRESMEN VILSON SE OGLASIO POSLE RAZGOVORA SA ČUPIĆEM: \"Studentska lista može da povrati suverenitet i demokratiju u Srbiji\"",
+  "Zvezda ga odlično poznaje: Evroliga odlučila ko sudi crveno-belima u Valensiji",
+  "UŽIVO: Sledi spektakl u Londonu – Arsenal vs Real Madrid",
+  "\"Nova\" piše: Hoće li Srbija dobiti mandatara i novu vladu do Nove godine",
+  "Jedna bila u braku sa Ninom, druga snimila duet sa poznatim glumcem, a treća se odselila iz Srbije: Ove pevačice ZaM-a su nestale sa estrade VIDEO",
+  "Na 37 strana izveštaja Vlade o EXPO 2027 ni reč o potrošenom novcu: Analiza profesora Radonjića i Obradovića",
+  "Brentford završio važan posao",
+  "(VIDEO) Samo ovo nismo očekivali, Betis i Komo miroljubivo na korak do 1/8 finala, Arda Turan nadigrao Jaju Turea",
+  "UŽIVO (SASTAVI, KVOTE) - Vinisijus ostao na klupi, Inter će napasti u Dortmundu",
+  "Bajern ne želi da ponovi zimski fijasko, ništa od pojačanja u januaru!?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -1797,7 +2322,7 @@
   "link": "https://commons.wikimedia.org/wiki/File:FK_Crvena_zvezda-%C5%A1ampioni.jpg",
   "alt": "Marek Radina sudi meč Iberija – Crvena zvezda u Ligi konferencije"
  },
- "novo_od_pisanja": 229,
+ "novo_od_pisanja": 304,
  "boost": 1.6,
  "prepisano": "2026-12-09T10:32:08.623554+00:00",
  "verzija": 3
