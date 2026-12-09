@@ -47,7 +47,7 @@
   "eds beograd satnica isključenja"
  ],
  "published": "2026-12-08T05:56:54.835307+00:00",
- "updated": "2026-12-09T05:19:55.719026+00:00",
+ "updated": "2026-12-09T11:16:47.376152+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -66,12 +66,19 @@
    "url": "https://www.kurir.rs/vesti/beograd/10185050/bez-struje-danas-u-beogradu",
    "title": "BEZ STRUJE DANAS U BEOGRADU: Dve ulice u centru i delovi još 6 opština",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vozdovac-zemun-sutra-bez-vode/",
+   "title": "Delovi Voždovca i Zemuna sutra bez vode",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "SLAVIJA DANAS BEZ STRUJE: I još nekoliko centralnih ulica u Beogradu, isključenja u 8 opština kreću od 8.30 sati",
   "Veliki deo Beograda danas ostaje bez struje: EDS objavila i satnice isključenja - ovo je spisak ulica",
-  "BEZ STRUJE DANAS U BEOGRADU: Dve ulice u centru i delovi još 6 opština"
+  "BEZ STRUJE DANAS U BEOGRADU: Dve ulice u centru i delovi još 6 opština",
+  "Delovi Voždovca i Zemuna sutra bez vode"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,6 +90,6 @@
   "local": true,
   "alt": "Struja u Beogradu 8. decembra: isključenja na Slaviji, u Zemunu i još šest opština"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
