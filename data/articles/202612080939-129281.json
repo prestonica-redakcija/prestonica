@@ -40,7 +40,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T04:20:12.618510+00:00",
+ "updated": "2026-12-09T06:19:18.151945+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -107,6 +107,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4447986-ujutru-mraz-i-poledica-uvece-novo-naoblacenje-sa-snegom-i-kisom-najvisa-dnevna-do-7-c",
    "title": "Ujutru mraz i poledica, uveče novo naoblačenje sa snegom i kišom: Najviša dnevna do 7 °C",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448065-odroni-magla-i-sneg-na-vise-pravaca-vozaci-moraju-da-uspore-poledica-je-moguca-neophodan-oprez",
+   "title": "Odroni, magla i sneg na više pravaca: Vozači moraju da uspore, poledica je moguća, neophodan oprez",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -120,7 +126,8 @@
   "Putevi Srbije upozoravaju vozače na oprez zbog snega i ledene kiše tokom večeri i noći",
   "Hitno upozorenje za vozače! Na ovim deonicama ima snega i odrona, a tu je i jedna opasna pojava",
   "RHMZ se hitno oglasio: \"Upozorenje!\"; Srbija pred novim zahlađenjem",
-  "Ujutru mraz i poledica, uveče novo naoblačenje sa snegom i kišom: Najviša dnevna do 7 °C"
+  "Ujutru mraz i poledica, uveče novo naoblačenje sa snegom i kišom: Najviša dnevna do 7 °C",
+  "Odroni, magla i sneg na više pravaca: Vozači moraju da uspore, poledica je moguća, neophodan oprez"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -132,7 +139,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 0,
+ "novo_od_pisanja": 1,
  "boost": 1.6,
  "prepisano": "2026-12-09T04:20:12.618510+00:00",
  "verzija": 3
