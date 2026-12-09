@@ -40,7 +40,7 @@
   "holandska banka izlazak iz rusije"
  ],
  "published": "2026-12-08T10:55:13.130650+00:00",
- "updated": "2026-12-08T10:55:13.130650+00:00",
+ "updated": "2026-12-09T08:03:17.726287+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4447583-putin-odobrio-prodaju-ruske-banke-posao-od-700-miliona-evra-ponovo-se-vraca-na-sto",
    "title": "Putin odobrio prodaju ruske banke: Posao od 700 miliona evra ponovo se vraća na sto",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/291755/spor-unutar-banke-ruska-podruznica-trazi-523-miliona-evra-od-nemacke/vest",
+   "title": "Spor unutar banke: Ruska podružnica traži 523 miliona evra od nemačke",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Putin odobrio prodaju ruskog poslovanja holandske ING banke kompaniji iz Moskve",
-  "Putin odobrio prodaju ruske banke: Posao od 700 miliona evra ponovo se vraća na sto"
+  "Putin odobrio prodaju ruske banke: Posao od 700 miliona evra ponovo se vraća na sto",
+  "Spor unutar banke: Ruska podružnica traži 523 miliona evra od nemačke"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Putin odobrio prodaju ruske podružnice holandske banke ING kompaniji iz Moskve"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
