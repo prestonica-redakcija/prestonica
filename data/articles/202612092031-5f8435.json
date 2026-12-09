@@ -32,7 +32,7 @@
   "inđija news nesreća"
  ],
  "published": "2026-12-09T19:31:07.804597+00:00",
- "updated": "2026-12-09T19:31:07.804597+00:00",
+ "updated": "2026-12-09T19:45:51.463680+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -45,11 +45,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4448583-u-zmaj-jovinoj-ulici-u-indjiji-poginuo-biciklista",
    "title": "U Zmaj Jovinoj ulici u Inđiji poginuo biciklista",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1634146/biciklista-poginuo-u-teskoj-nesreci-u-indjiji",
+   "title": "Biciklista poginuo u teškoj nesreći u Inđiji: Podlegao povredama!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "TRAGEDIJA U INĐIJI! Poginuo biciklista u teškoj saobraćajnoj nesreći u Zmaj Jovinoj ulici!",
-  "U Zmaj Jovinoj ulici u Inđiji poginuo biciklista"
+  "U Zmaj Jovinoj ulici u Inđiji poginuo biciklista",
+  "Biciklista poginuo u teškoj nesreći u Inđiji: Podlegao povredama!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Zmaj_Jovina_ulica_-_panoramio.jpg",
   "alt": "Inđija: u saobraćajnoj nesreći u Zmaj Jovinoj ulici poginuo stariji biciklista"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

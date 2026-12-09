@@ -36,7 +36,7 @@
   "auto-put beograd niš požar saobraćaj"
  ],
  "published": "2026-12-09T19:31:07.804597+00:00",
- "updated": "2026-12-09T19:31:07.804597+00:00",
+ "updated": "2026-12-09T19:45:51.463680+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -49,11 +49,25 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4448596-veliki-pozar-u-beogradu-vatra-se-vidi-iz-razlicitih-delova-grada",
    "title": "Veliki požar u Beogradu: Vatra se vidi iz različitih delova grada",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1634144/buknuo-veliki-pozar-duz-auto-puta-beogradnis",
+   "title": "\"Izgleda kao da gori nebo!\" Buknuo veliki požar duž auto-puta Beograd-Niš, plamen se vidi iz više delova grada!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/292169/ogroman-pozar-u-beogradu-dramaticne-scene-izgleda-kao-da-gori-nebo/vest",
+   "title": "Ogroman požar u Beogradu; Dramatične scene: \"Izgleda kao da gori nebo\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "DRAMATIČAN PRIZOR U BEOGRADU, PLAMEN SE VIDI IZ VIŠE DELOVA GRADA! Buknuo veliki požar duž auto-puta Beograd–Niš: \"Izgleda kao da gori nebo!\"",
-  "Veliki požar u Beogradu: Vatra se vidi iz različitih delova grada"
+  "Veliki požar u Beogradu: Vatra se vidi iz različitih delova grada",
+  "\"Izgleda kao da gori nebo!\" Buknuo veliki požar duž auto-puta Beograd-Niš, plamen se vidi iz više delova grada!",
+  "Ogroman požar u Beogradu; Dramatične scene: \"Izgleda kao da gori nebo\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +79,7 @@
   "local": false,
   "alt": "Headlights of a truck at night",
   "link": "https://unsplash.com/@paws_and_prints"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

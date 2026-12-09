@@ -43,7 +43,7 @@
   "đorđe đukić fed"
  ],
  "published": "2026-12-08T17:25:31.798798+00:00",
- "updated": "2026-12-08T17:25:31.798798+00:00",
+ "updated": "2026-12-09T19:45:51.463680+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,11 +56,18 @@
    "url": "https://biznis.rs/vesti/svet/fed-pred-novim-povecanjem-kamatnih-stopa-za-25-baznih-poena/",
    "title": "Fed pred novim povećanjem kamatnih stopa za 25 baznih poena",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/304970/fed-povecao-kamatne-stope-za-025-odsto-na-raspon-od-400-do-425-odsto/vest",
+   "title": "FED povećao kamatne stope za 0,25 odsto, na raspon od 4,00 do 4,25 odsto",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "CNBC: Analitičari očekuju da Fed poveća kamatne stope u decembru, ali i na proleće",
-  "Fed pred novim povećanjem kamatnih stopa za 25 baznih poena"
+  "Fed pred novim povećanjem kamatnih stopa za 25 baznih poena",
+  "FED povećao kamatne stope za 0,25 odsto, na raspon od 4,00 do 4,25 odsto"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Fed u sredu odlučuje o kamatama: očekuje se povećanje od 25 baznih poena"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

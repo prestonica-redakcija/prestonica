@@ -42,7 +42,7 @@
   "ukcs porodilište višegradska"
  ],
  "published": "2026-12-09T13:17:56.027818+00:00",
- "updated": "2026-12-09T15:19:07.353737+00:00",
+ "updated": "2026-12-09T19:45:51.463680+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -67,13 +67,20 @@
    "url": "https://nova.rs/vesti/drustvo/potvrdjeno-da-se-porodiliste-seli-u-stari-urgentni-centar/",
    "title": "Direktor GAK Višegradska potvrdio da se porodilište seli u zgradu starog Urgentnog centra",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448615-porodiliste-gak-visegradska-privremeno-se-seli-u-zgradu-starog-urgentnog-centra",
+   "title": "Porodilište GAK Višegradska privremeno se seli u zgradu starog Urgentnog centra",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "SAZNAJEMO Na sastanku u Kliničkom centru Srbije doneta odluka gde se seli porodilište GAK Višegradska",
   "Doneta je odluka: Evo gde se privremeno seli porodilište GAK Višegradska",
   "Doneta odluka gde se seli porodilište GAK Višegradska",
-  "Direktor GAK Višegradska potvrdio da se porodilište seli u zgradu starog Urgentnog centra"
+  "Direktor GAK Višegradska potvrdio da se porodilište seli u zgradu starog Urgentnog centra",
+  "Porodilište GAK Višegradska privremeno se seli u zgradu starog Urgentnog centra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,6 +100,6 @@
    "opis": "Aleksandar Stefanović se razlikuje od češće verzije Aleksandar Stevanović (9 tekstova)"
   }
  ],
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
