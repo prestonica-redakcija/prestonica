@@ -40,16 +40,30 @@
   "fed odluka danas"
  ],
  "published": "2026-12-09T20:01:06.947240+00:00",
- "updated": "2026-12-09T20:01:06.947240+00:00",
+ "updated": "2026-12-09T20:30:42.195136+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/biznis/americka-centralna-banka-povecala-referentnu-kamatnu-stopu/",
    "title": "Američka Centralna banka povećala referentnu kamatnu stopu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/svet/fed-povecao-kamatne-stope-za-025-procentnih-poena/",
+   "title": "Fed povećao kamatne stope za 0,25 procentnih poena",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/americka-centralna-banka-povecala-referentnu-kamatnu-stopu/",
+   "title": "Američka Centralna banka povećala referentnu kamatnu stopu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Američka Centralna banka povećala referentnu kamatnu stopu",
+  "Fed povećao kamatne stope za 0,25 procentnih poena",
   "Američka Centralna banka povećala referentnu kamatnu stopu"
  ],
  "author": "Redakcija Prestonice",
@@ -61,5 +75,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "FED povećao referentnu kamatnu stopu na raspon od četiri do 4,25 odsto"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

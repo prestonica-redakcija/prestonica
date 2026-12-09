@@ -49,17 +49,24 @@
   "ovk presuda hag"
  ],
  "published": "2026-12-09T14:18:27.875054+00:00",
- "updated": "2026-12-09T14:18:27.875054+00:00",
+ "updated": "2026-12-09T20:30:42.195136+00:00",
  "sources": [
   {
    "name": "KoSSev",
    "url": "https://kossev.info/od-dika-martija-do-suzavca-na-ulicama-pristine-anatomija-jednog-narativa/",
    "title": "Od Dika Martija do suzavca na ulicama Prištine: Anatomija jednog narativa",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/od-dika-martija-do-suzavca-na-ulicama-pristine-anatomija-jednog-narativa/",
+   "title": "Od Dika Martija do suzavca na ulicama Prištine - anatomija jednog narativa",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Od Dika Martija do suzavca na ulicama Prištine: Anatomija jednog narativa"
+  "Od Dika Martija do suzavca na ulicama Prištine: Anatomija jednog narativa",
+  "Od Dika Martija do suzavca na ulicama Prištine - anatomija jednog narativa"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,5 +86,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Hašim Tači, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
