@@ -102,14 +102,14 @@ for i, s in enumerate(ST):
     graf += f'<div class="g" id="g{i}"></div>'
     k0 = s["kadrovi"][s.get("uvod_kadar", 0)]
     img = (Path(k0["dir"].replace("file://", "")) / "0001.jpg").as_uri() if k0["tip"] == "video" else (MED / f"f{i}_{s.get('uvod_kadar',0)}.jpg").as_uri()
-    strips += f'<div class="strip"><img src="{img}"><div class="sh"></div><div class="sl"><b>0{i+1}</b><small>{s["rubrika"]}</small></div></div>'
+    strips += f'<div class="strip"><img src="{img}"><div class="sh"></div><div class="sl"><b>0{i+1}</b></div></div>'
 bars = "".join(f'<b><i id="bar{i}"></i></b>' for i in range(N))
 cfg = {"SEG": SEG, "OUT": OUT, "END": END, "T0": spec.get("sat_pocetak", 12 * 3600)}
 stj = [{"kadrovi": [{kk: vv for kk, vv in k.items() if kk in ("od", "tip", "dir", "n", "w", "h", "pan", "potpis")} for k in s["kadrovi"]], "grafika": s["grafika"]} for s in ST]
 html = ((AL / "tpl.html").read_text(encoding="utf-8")
         .replace("%GCSS%", (AL / "grafike.css").read_text(encoding="utf-8"))
         .replace("%GJS%", (AL / "grafike.js").read_text(encoding="utf-8"))
-        .replace("%MEDIA%", html_med).replace("%CARDS%", cards).replace("%GRAF%", graf).replace("%STRIPS%", strips)
+        .replace("%MEDIA%", html_med).replace("%CARDS%", cards).replace("%GRAF%", graf).replace("%STRIPS%", strips).replace("%RUBRIKE%", " · ".join(x["rubrika"].upper() for x in ST))
         .replace("%BARS%", bars).replace("%DATUM%", spec.get("datum", ""))
         .replace("%GRAIN%", (MED / "grain.png").as_uri())
         .replace("%LOGO%", b64(REPO / "static/brand/logo-512.png"))
