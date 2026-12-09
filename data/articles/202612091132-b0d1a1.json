@@ -42,7 +42,7 @@
   "ministarstvo prosvete sindikati esdnevnik"
  ],
  "published": "2026-12-09T10:32:08.623554+00:00",
- "updated": "2026-12-09T15:52:34.781675+00:00",
+ "updated": "2026-12-09T18:04:06.733514+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -55,11 +55,18 @@
    "url": "https://www.tanjug.rs/srbija/politika/304889/odbor-za-obrazovanje-o-problemima-u-funkcionisanju-esdnevnika/vest",
    "title": "Odbor za obrazovanje o problemima u funkcionisanju esDnevnika",
    "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/255795/odbor-zatrazio-procenu-zastite-podataka-u-esdnevniku/vest",
+   "title": "Odbor za obrazovanje o problemima u funkcionisanju esDnevnika: Kakva je procena uticaja na zaštitu podataka o ličnosti",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "\"Usred školske godine i bez prethodne najave\": Šta kažu prosvetari o novom načinu funkcionisanja esDnevnika",
-  "Odbor za obrazovanje o problemima u funkcionisanju esDnevnika"
+  "Odbor za obrazovanje o problemima u funkcionisanju esDnevnika",
+  "Odbor za obrazovanje o problemima u funkcionisanju esDnevnika: Kakva je procena uticaja na zaštitu podataka o ličnosti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +78,6 @@
   "local": true,
   "alt": "EsDnevnik: sindikati prosvetara kritikuju dvofaktorsku autentifikaciju, Odbor za obrazovanje danas o problemu"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
