@@ -36,7 +36,7 @@
   "niš vesti danas policija"
  ],
  "published": "2026-12-09T10:32:08.623554+00:00",
- "updated": "2026-12-09T10:32:08.623554+00:00",
+ "updated": "2026-12-09T10:47:01.214876+00:00",
  "sources": [
   {
    "name": "N1",
@@ -49,11 +49,32 @@
    "url": "https://www.kurir.rs/crna-hronika/10186392/uhapsen-osumnjiceni-za-podmetanje-pozara-u-tehnomaniji-u-nisu",
    "title": "UHAPŠEN OSUMNJIČENI ZA PODMETANJE POŽARA U TEHNOMANIJI U NIŠU Oglasio se MUP",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1634033/uhapsen-osumnjiceni-za-podmetanje-pozara-u-tehnomaniji-u-nisu",
+   "title": "Oglasio se MUP: Uhapšen osumnjičeni za podmetanje požara u Tehnomaniji u Nišu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4448261-uhapsen-osumnjiceni-za-pozar-u-tehnomaniji-u-nisu-razbio-izlog-pa-podmetnuo-vatru-u-lokalu",
+   "title": "Uhapšen osumnjičeni za požar u \"Tehnomaniji\" u Nišu: Razbio izlog, pa podmetnuo vatru u lokalu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Južne vesti",
+   "url": "https://www.juznevesti.com/hronika/uhapsen-kraljevcanin-zbog-sumnje-da-je-podmetnuo-pozar-u-prodavnici-tehnomanije/",
+   "title": "Uhapšen Kraljevčanin zbog sumnje da je podmetnuo požar u prodavnici „Tehnomanije“",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Uhapšen osumnjičeni za podmetanje požara u prodavnici Tehnomanije u Nišu",
-  "UHAPŠEN OSUMNJIČENI ZA PODMETANJE POŽARA U TEHNOMANIJI U NIŠU Oglasio se MUP"
+  "UHAPŠEN OSUMNJIČENI ZA PODMETANJE POŽARA U TEHNOMANIJI U NIŠU Oglasio se MUP",
+  "Oglasio se MUP: Uhapšen osumnjičeni za podmetanje požara u Tehnomaniji u Nišu",
+  "Uhapšen osumnjičeni za požar u \"Tehnomaniji\" u Nišu: Razbio izlog, pa podmetnuo vatru u lokalu",
+  "Uhapšen Kraljevčanin zbog sumnje da je podmetnuo požar u prodavnici „Tehnomanije“"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +86,7 @@
   "local": false,
   "alt": "2 men in black helmet standing near fire",
   "link": "https://unsplash.com/@doso7"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

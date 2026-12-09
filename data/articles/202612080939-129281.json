@@ -41,7 +41,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T10:17:19.325323+00:00",
+ "updated": "2026-12-09T10:47:01.214876+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -192,6 +192,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4448232-rhmz-upozorio-delove-srbije-cekaju-nas-padavine-koje-ce-se-lediti-pri-tlu",
    "title": "RHMZ upozorio delove Srbije! Čekaju nas padavine koje će se lediti pri tlu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634030/rhmz-izdao-upozorenje-na-ledenu-kisu-u-celoj-srbiji",
+   "title": "RHMZ upravo izdao upozorenje za celu Srbiju: Evo šta se dešava, stiže nam jako opasna pojava",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -219,7 +225,8 @@
   "Upozorenje vozačima širom regije zbog opasnosti od ‘crnog leda’ na cestama",
   "\"Pripremite se, sledi kolaps AMOC-a\"",
   "Sneg do pet centimetara na putevima u više delova Srbije: Zabrane za šlepere, magla i odroni otežavaju vožnju",
-  "RHMZ upozorio delove Srbije! Čekaju nas padavine koje će se lediti pri tlu"
+  "RHMZ upozorio delove Srbije! Čekaju nas padavine koje će se lediti pri tlu",
+  "RHMZ upravo izdao upozorenje za celu Srbiju: Evo šta se dešava, stiže nam jako opasna pojava"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -231,7 +238,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 3,
+ "novo_od_pisanja": 4,
  "boost": 1.6,
  "prepisano": "2026-12-09T08:03:17.726287+00:00",
  "verzija": 5

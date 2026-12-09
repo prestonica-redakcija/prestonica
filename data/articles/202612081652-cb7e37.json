@@ -35,7 +35,7 @@
   "kada će proraditi esdnevnik"
  ],
  "published": "2026-12-08T15:52:57.496944+00:00",
- "updated": "2026-12-08T18:25:06.823905+00:00",
+ "updated": "2026-12-09T10:47:01.214876+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -54,12 +54,19 @@
    "url": "https://www.b92.net/info/drustvo/291789/ministartsvo-pravde-deo-esdnevnika-namenjen-nastavnom-osoblju-ponovo-dostupan/vest",
    "title": "Deo esDnevnika namenjen nastavnom osoblju ponovo dostupan",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448265-ponovo-ne-radi-esdnevnik",
+   "title": "Ponovo ne radi esDnevnik",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Deo esDnevnika namenjen nastavnom osoblju ponovo dostupan",
   "Deo esDnevnika namenjen nastavnom osoblju ponovo dostupan",
-  "Deo esDnevnika namenjen nastavnom osoblju ponovo dostupan"
+  "Deo esDnevnika namenjen nastavnom osoblju ponovo dostupan",
+  "Ponovo ne radi esDnevnik"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +78,6 @@
   "local": true,
   "alt": "EsDnevnik ponovo dostupan nastavnom osoblju, portal za učenike i roditelje još ne radi"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

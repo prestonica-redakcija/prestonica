@@ -37,7 +37,7 @@
   "nezavisnost eu energetika"
  ],
  "published": "2026-12-09T09:02:49.093464+00:00",
- "updated": "2026-12-09T09:02:49.093464+00:00",
+ "updated": "2026-12-09T10:47:01.214876+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -50,11 +50,18 @@
    "url": "https://insajder.net/prenosimo/istrazivanje-evrobarometra-gradani-eu-sve-pesimisticniji-u-pogledu-buducnosti-najveca-briga-rast-cena-i-troskovi-zivota",
    "title": "Istraživanje Evrobarometra: Građani EU sve pesimističniji u pogledu budućnosti, najveća briga rast cena i troškovi života",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/291916/evropljani-sve-ocajniji-najvise-ih-brinu-troskovi-zivota/vest",
+   "title": "Evropljani sve očajniji: Najviše ih brinu troškovi života",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Anketa Evrobarometra: Evropljani sve pesimističniji, najviše ih brinu troškovi života",
-  "Istraživanje Evrobarometra: Građani EU sve pesimističniji u pogledu budućnosti, najveća briga rast cena i troškovi života"
+  "Istraživanje Evrobarometra: Građani EU sve pesimističniji u pogledu budućnosti, najveća briga rast cena i troškovi života",
+  "Evropljani sve očajniji: Najviše ih brinu troškovi života"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +72,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Evrobarometar: građani EU sve pesimističniji, najviše ih brine rast cena i troškova života"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
