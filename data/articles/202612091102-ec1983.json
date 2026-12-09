@@ -37,17 +37,24 @@
   "privredna komora srbije bdp"
  ],
  "published": "2026-12-09T10:02:25.489778+00:00",
- "updated": "2026-12-09T10:02:25.489778+00:00",
+ "updated": "2026-12-09T10:17:19.325323+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/304766/mat-realni-rast-bdp-srbije-u-3-tromesecju-44-odsto-posle-malte-najbolji-rezultat-u-evropi/vest",
    "title": "MAT: Realni rast BDP Srbije u 3. tromesečju 4,4 odsto, posle Malte najbolji rezultat u Evropi",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4448226-srbija-ostvarila-drugi-najveci-privredni-rast-u-evropi-bdp-u-trecem-kvartalu-porastao-za-44-odsto",
+   "title": "Srbija ostvarila drugi najveći privredni rast u Evropi: BDP u trećem kvartalu porastao za 4,4 odsto",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "MAT: Realni rast BDP Srbije u 3. tromesečju 4,4 odsto, posle Malte najbolji rezultat u Evropi"
+  "MAT: Realni rast BDP Srbije u 3. tromesečju 4,4 odsto, posle Malte najbolji rezultat u Evropi",
+  "Srbija ostvarila drugi najveći privredni rast u Evropi: BDP u trećem kvartalu porastao za 4,4 odsto"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +66,7 @@
   "local": false,
   "alt": "a view of a city with lots of tall buildings",
   "link": "https://unsplash.com/@milica90"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

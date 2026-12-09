@@ -41,7 +41,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T09:47:41.006239+00:00",
+ "updated": "2026-12-09T10:17:19.325323+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -186,6 +186,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4448139-sneg-do-pet-centimetara-na-putevima-u-vise-delova-srbije-zabrane-za-slepere-magla-i-odroni-otezavaju-voznju",
    "title": "Sneg do pet centimetara na putevima u više delova Srbije: Zabrane za šlepere, magla i odroni otežavaju vožnju",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448232-rhmz-upozorio-delove-srbije-cekaju-nas-padavine-koje-ce-se-lediti-pri-tlu",
+   "title": "RHMZ upozorio delove Srbije! Čekaju nas padavine koje će se lediti pri tlu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -212,7 +218,8 @@
   "Danas toplije, stižu kiša i sneg: RHMZ upozorava na poledicu, od vikenda zahlađenje",
   "Upozorenje vozačima širom regije zbog opasnosti od ‘crnog leda’ na cestama",
   "\"Pripremite se, sledi kolaps AMOC-a\"",
-  "Sneg do pet centimetara na putevima u više delova Srbije: Zabrane za šlepere, magla i odroni otežavaju vožnju"
+  "Sneg do pet centimetara na putevima u više delova Srbije: Zabrane za šlepere, magla i odroni otežavaju vožnju",
+  "RHMZ upozorio delove Srbije! Čekaju nas padavine koje će se lediti pri tlu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -224,7 +231,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 2,
+ "novo_od_pisanja": 3,
  "boost": 1.6,
  "prepisano": "2026-12-09T08:03:17.726287+00:00",
  "verzija": 5
