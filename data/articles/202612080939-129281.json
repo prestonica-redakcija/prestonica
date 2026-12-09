@@ -41,7 +41,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T12:32:25.845501+00:00",
+ "updated": "2026-12-09T14:18:27.875054+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -246,6 +246,18 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/304809/putevi-srbije-apeluju-na-vozace-da-budu-oprezni-zbog-ledene-kise/vest",
    "title": "Putevi Srbije apeluju na vozače da budu oprezni zbog ledene kiše",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4447739-kisa-i-sneg-sve-blizi-jednom-delu-srbije-spremite-se-i-za-poledicu-pred-nama-ceste-temperaturne-oscilacije",
+   "title": "Kiša i sneg sve bliži jednom delu Srbije, spremite se i za poledicu: Pred nama česte temperaturne oscilacije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634085/kisa-i-sneg-u-srbiji-devetog-decembra-2026",
+   "title": "Kiša i sneg sve bliži ovom delu Srbije: Spremite se i za poledicu, evo kada kreće novi haos",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -282,7 +294,9 @@
   "Temperatura ide i do minus 40 – oglasili se stručnjaci, izdata upozorenja VIDEO",
   "Putevi Srbije: Večeras se očekuje led na putevima u Banatu i Braničevu, sutra južno od Save i Dunava",
   "Prvo otopljenje, pa onda drastično zahlađenje: Najavljen novi minus i sneg u Srbiji od ovog datuma",
-  "Putevi Srbije apeluju na vozače da budu oprezni zbog ledene kiše"
+  "Putevi Srbije apeluju na vozače da budu oprezni zbog ledene kiše",
+  "Kiša i sneg sve bliži jednom delu Srbije, spremite se i za poledicu: Pred nama česte temperaturne oscilacije",
+  "Kiša i sneg sve bliži ovom delu Srbije: Spremite se i za poledicu, evo kada kreće novi haos"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -294,7 +308,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 12,
+ "novo_od_pisanja": 14,
  "boost": 1.6,
  "prepisano": "2026-12-09T08:03:17.726287+00:00",
  "verzija": 5
