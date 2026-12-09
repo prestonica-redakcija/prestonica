@@ -35,7 +35,7 @@
   "mayekawa smederevo nesreća"
  ],
  "published": "2026-12-09T09:32:47.990886+00:00",
- "updated": "2026-12-09T09:32:47.990886+00:00",
+ "updated": "2026-12-09T10:02:25.489778+00:00",
  "sources": [
   {
    "name": "N1",
@@ -72,6 +72,24 @@
    "url": "https://www.espreso.co.rs/vesti/hronika/1634007/u-smederevu-u-fabrici-tri-radnika-pala-sa-8-metara-visine",
    "title": "Tri radnika pala sa osam metara visine: Stravična nesreća u fabrici u Smederevu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/304761/tri-radnika-tesko-povredena-u-firmi-u-smederevu-tuzilac-nalozio-uvidaj/vest",
+   "title": "Tri radnika teško povređena u firmi u Smederevu, tužilac naložio uviđaj",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/trojica-radnika-radnici-pad-fabrika-smederevo/",
+   "title": "Trojica radnika pala sa osam metara u fabrici u Smederevu, teško povređeni",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/ojt-u-smederevu-trojica-radnika-pala-sa-osam-metara-u-fabrici-u-smederevu",
+   "title": "OJT u Smederevu: Trojica radnika pala sa osam metara u fabrici u Smederevu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -80,7 +98,10 @@
   "Nesreća u fabrici u Smederevu: Kran udario u platformu, tri radnika pala sa osam metara",
   "TEŠKA NESREĆA U SMEDEREVU, POVREĐENA TRI RADNIKA: Pali sa visine od osam metara u krugu fabrike",
   "Teška nezgoda u fabrici u Smederevu: Kran udario u platformu, tri radnika pala sa osam metara",
-  "Tri radnika pala sa osam metara visine: Stravična nesreća u fabrici u Smederevu"
+  "Tri radnika pala sa osam metara visine: Stravična nesreća u fabrici u Smederevu",
+  "Tri radnika teško povređena u firmi u Smederevu, tužilac naložio uviđaj",
+  "Trojica radnika pala sa osam metara u fabrici u Smederevu, teško povređeni",
+  "OJT u Smederevu: Trojica radnika pala sa osam metara u fabrici u Smederevu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,5 +113,7 @@
   "local": false,
   "alt": "an ambulance is driving down the street with its lights on",
   "link": "https://unsplash.com/@shellingfordyu"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

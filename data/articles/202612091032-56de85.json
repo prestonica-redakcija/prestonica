@@ -37,7 +37,7 @@
   "kruševac molotovljev koktel danas"
  ],
  "published": "2026-12-09T09:32:47.990886+00:00",
- "updated": "2026-12-09T09:32:47.990886+00:00",
+ "updated": "2026-12-09T10:02:25.489778+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -50,11 +50,32 @@
    "url": "https://informer.rs/politika/vesti/1177112/bomba-bratislav-gasic-restoran",
    "title": "Teror traje! Saznajemo: Bačena bomba na restoran brata Bratislava Gašića (FOTO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4448236-bacen-molotovljev-koktel-na-restoran-u-krusevcu-razbijeno-staklo-lokal-pun-cadji",
+   "title": "Bačen Molotovljev koktel na restoran u Kruševcu: Razbijeno staklo, lokal pun čađi",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/291962/bacen-molotovljev-koktel-na-restoran-u-krusevcu-mediji-objekat-u-vlasnistvu-brata-bratislava-gasica-foto/vest",
+   "title": "Bačen Molotovljev koktel na restoran u Kruševcu; Mediji: Objekat u vlasništvu brata Bratislava Gašića FOTO",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/na-restoran-brata-bratislava-gasica-bacen-molotovljev-koktel-foto/",
+   "title": "Na restoran brata Bratislava Gašića bačen Molotovljev koktel FOTO",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "BAČEN MOLOTOVLJEV KOKTEL NA RESTORAN BRATA BRATISLAVA GAŠIĆA: Pričinjena velika materijalna šteta u Kruševcu",
-  "Teror traje! Saznajemo: Bačena bomba na restoran brata Bratislava Gašića (FOTO)"
+  "Teror traje! Saznajemo: Bačena bomba na restoran brata Bratislava Gašića (FOTO)",
+  "Bačen Molotovljev koktel na restoran u Kruševcu: Razbijeno staklo, lokal pun čađi",
+  "Bačen Molotovljev koktel na restoran u Kruševcu; Mediji: Objekat u vlasništvu brata Bratislava Gašića FOTO",
+  "Na restoran brata Bratislava Gašića bačen Molotovljev koktel FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +95,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Bratislav Gašić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

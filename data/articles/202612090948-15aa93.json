@@ -44,7 +44,7 @@
   "vjt beograd hapšenje policajaca"
  ],
  "published": "2026-12-09T08:48:06.486570+00:00",
- "updated": "2026-12-09T08:48:06.486570+00:00",
+ "updated": "2026-12-09T10:02:25.489778+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -81,6 +81,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4448132-privedena-bojana-otovic-pjanovic",
    "title": "Privedena Bojana Otović Pjanović: Majorka osumnjičena za opstrukciju rada VJT u Beogradu u slučaju \"Senjak\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10186287/ko-je-uhapsena-bojana-otovic-pjanovic",
+   "title": "KO JE UHAPŠENA BOJANA OTOVIĆ PJANOVIĆ? Majorka policije javnosti postala poznata po slučaju Danke Ilić, bila u \"Ribnikaru\", radila i na slučaju \"Senjak\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257374-uhapsena-majorka-policije-bojana-otovic-pjanovic-u-slucaju-senjak",
+   "title": "Uhapšena majorka policije Bojana Otović Pjanović u slučaju Senjak",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -89,7 +101,9 @@
   "Privedena Bojana Otović Pjanović: Majorka osumnjičena za opstrukciju rada VJT u Beogradu u slučaju \"Senjak\"",
   "SAZNAJEMO: Zbog opstrukcije rada VJT u Beogradu u slučaju “Senjak”, uhapšena i majorka policije Bojana Otović Pjanović",
   "Uhapšena Bojana Otović Pjanović, major policije!",
-  "Privedena Bojana Otović Pjanović: Majorka osumnjičena za opstrukciju rada VJT u Beogradu u slučaju \"Senjak\""
+  "Privedena Bojana Otović Pjanović: Majorka osumnjičena za opstrukciju rada VJT u Beogradu u slučaju \"Senjak\"",
+  "KO JE UHAPŠENA BOJANA OTOVIĆ PJANOVIĆ? Majorka policije javnosti postala poznata po slučaju Danke Ilić, bila u \"Ribnikaru\", radila i na slučaju \"Senjak\"",
+  "Uhapšena majorka policije Bojana Otović Pjanović u slučaju Senjak"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,5 +114,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Beograd: uhapšena majorka Bojana Otović Pjanović zbog opstrukcije VJT u slučaju Senjak"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

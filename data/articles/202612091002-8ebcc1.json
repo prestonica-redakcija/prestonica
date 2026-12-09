@@ -34,7 +34,7 @@
   "požar niš 9. decembar"
  ],
  "published": "2026-12-09T09:02:49.093464+00:00",
- "updated": "2026-12-09T09:32:47.990886+00:00",
+ "updated": "2026-12-09T10:02:25.489778+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -53,12 +53,26 @@
    "url": "https://www.juznevesti.com/hronika/pozar-na-krovu-zgrade-u-donjovrezinskoj-u-nisu-zena-evakuisana/",
    "title": "Požar na krovu zgrade u Donjovrežinskoj u Nišu, žena evakuisana",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448222-vatrogasci-izvlacili-zenu-iz-zgrade-koju-je-zahvatila-vatra-detalji-pozara-u-nisu-jos-se-bore-sa-stihijom",
+   "title": "Vatrogasci izvlačili ženu iz zgrade koju je zahvatila vatra: Detalji požara u Nišu, još se bore sa stihijom",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/vatrogasci-spasili-zenu-iz-zgrade-zahvacene-pozarom-u-nisu/",
+   "title": "Vatrogasci spasili ženu iz zgrade zahvaćene požarom u Nišu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Gori zgrada u Nišu: Na terenu 10 vatrogasaca FOTO",
   "Gori velika kuća u Nišu: Vatrogasci se bore sa stihijom, dim se širi naseljem",
-  "Požar na krovu zgrade u Donjovrežinskoj u Nišu, žena evakuisana"
+  "Požar na krovu zgrade u Donjovrežinskoj u Nišu, žena evakuisana",
+  "Vatrogasci izvlačili ženu iz zgrade koju je zahvatila vatra: Detalji požara u Nišu, još se bore sa stihijom",
+  "Vatrogasci spasili ženu iz zgrade zahvaćene požarom u Nišu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +85,6 @@
   "alt": "a house on fire with the sun in the background",
   "link": "https://unsplash.com/@jentheodore"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
