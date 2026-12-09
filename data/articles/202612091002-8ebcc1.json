@@ -34,7 +34,7 @@
   "požar niš 9. decembar"
  ],
  "published": "2026-12-09T09:02:49.093464+00:00",
- "updated": "2026-12-09T09:02:49.093464+00:00",
+ "updated": "2026-12-09T09:32:47.990886+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -47,11 +47,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4448167-gori-velika-kuca-u-nisu-vatrogasci-se-bore-sa-stihijom-dim-se-siri-naseljem",
    "title": "Gori velika kuća u Nišu: Vatrogasci se bore sa stihijom, dim se širi naseljem",
    "spektar": "vlast"
+  },
+  {
+   "name": "Južne vesti",
+   "url": "https://www.juznevesti.com/hronika/pozar-na-krovu-zgrade-u-donjovrezinskoj-u-nisu-zena-evakuisana/",
+   "title": "Požar na krovu zgrade u Donjovrežinskoj u Nišu, žena evakuisana",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Gori zgrada u Nišu: Na terenu 10 vatrogasaca FOTO",
-  "Gori velika kuća u Nišu: Vatrogasci se bore sa stihijom, dim se širi naseljem"
+  "Gori velika kuća u Nišu: Vatrogasci se bore sa stihijom, dim se širi naseljem",
+  "Požar na krovu zgrade u Donjovrežinskoj u Nišu, žena evakuisana"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "local": false,
   "alt": "a house on fire with the sun in the background",
   "link": "https://unsplash.com/@jentheodore"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

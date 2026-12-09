@@ -37,7 +37,7 @@
   "bačena bomba obrenovac"
  ],
  "published": "2026-12-09T09:17:56.794950+00:00",
- "updated": "2026-12-09T09:17:56.794950+00:00",
+ "updated": "2026-12-09T09:32:47.990886+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -62,13 +62,27 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4448156-dve-eksplozivne-naprave-bacene-na-firme-u-obrenovcu-policija-pregleda-snimke-sa-nadzornih-kamera",
    "title": "Dve eksplozivne naprave bačene na firme u Obrenovcu: Policija pregleda snimke sa nadzornih kamera",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1634002/bacene-bombe-na-dve-firme-u-obrenovcu",
+   "title": "Bačene bombe na dve firme u Obrenovcu: Policiaj gleda snimke sa nadzornih kamera",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10186222/eksplozivne-naprave-bacene-na-firme-u-obrenovcu",
+   "title": "DVE EKSPLOZIVNE NAPRAVE BAČENE NA FIRME U OBRENOVCU: Jake detonacije probudile meštane, policija juri napadače!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Na dve firme u Obrenovcu noćas bačene eksplozivne naprave",
   "U dvorištu dve firme u Obrenovcu bačene eksplozivne naprave",
   "\"Kašikare\" bačene na dve firme u Obrenovcu",
-  "Dve eksplozivne naprave bačene na firme u Obrenovcu: Policija pregleda snimke sa nadzornih kamera"
+  "Dve eksplozivne naprave bačene na firme u Obrenovcu: Policija pregleda snimke sa nadzornih kamera",
+  "Bačene bombe na dve firme u Obrenovcu: Policiaj gleda snimke sa nadzornih kamera",
+  "DVE EKSPLOZIVNE NAPRAVE BAČENE NA FIRME U OBRENOVCU: Jake detonacije probudile meštane, policija juri napadače!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +94,7 @@
   "local": false,
   "alt": "cars parked in front of store during night time",
   "link": "https://unsplash.com/@hiepdaiduong93"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
