@@ -40,17 +40,31 @@
   "pasivizacija adresa preševo bujanovac"
  ],
  "published": "2026-12-09T18:34:11.073514+00:00",
- "updated": "2026-12-09T18:34:11.073514+00:00",
+ "updated": "2026-12-09T18:50:59.367813+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/vesti/politika/1679228/imam-drzavljanstvo-republike-kosovo-predsednik-skupstinskog-odbora-saip-kamberi-potvrdio-pisanje-medija",
    "title": "\"IMAM DRŽAVLjANSTVO REPUBLIKE KOSOVO\" Predsednik skupštinskog odbora Šaip Kamberi potvrdio pisanje medija",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10187062/saip-kamberi-uzeo-drzavljanstvo-tzv-kosova-pominje-i-druge-poslanike",
+   "title": "ŠAIP KAMBERI POTVRDIO DA JE DOBIO DRŽAVLJANSTVO TZV. KOSOVA! Tvrdi da ga imaju još najmanje četiri poslanika Skupštine Srbije, ali odbija da kaže ko su!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1634136/saip-kamberi-potvrdio-da-je-dobio-drzavljanstvo-tzv-kosova",
+   "title": "Šaip Kamberi potvrdio da je dobio državljanstvo tzv. Kosova! Tvrdi da ga imaju još najmanje četiri poslanika Srbije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "\"IMAM DRŽAVLjANSTVO REPUBLIKE KOSOVO\" Predsednik skupštinskog odbora Šaip Kamberi potvrdio pisanje medija"
+  "\"IMAM DRŽAVLjANSTVO REPUBLIKE KOSOVO\" Predsednik skupštinskog odbora Šaip Kamberi potvrdio pisanje medija",
+  "ŠAIP KAMBERI POTVRDIO DA JE DOBIO DRŽAVLJANSTVO TZV. KOSOVA! Tvrdi da ga imaju još najmanje četiri poslanika Skupštine Srbije, ali odbija da kaže ko su!",
+  "Šaip Kamberi potvrdio da je dobio državljanstvo tzv. Kosova! Tvrdi da ga imaju još najmanje četiri poslanika Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +76,7 @@
   "local": false,
   "alt": "National assembly building with traffic and clear sky",
   "link": "https://unsplash.com/@borzenkov"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

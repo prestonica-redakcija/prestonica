@@ -3319,3 +3319,11 @@ html.uz-ekran .uz-ctrl .uz-b-play{width:34px;height:34px;background:#f4f1ea;colo
 html.uz-ekran .uz-ctrl .uz-b-play:hover{background:var(--brand);color:#fff}
 html.uz-ekran .uz-ctrl,html.uz-ekran .uz-ctrl *{color:#f4f1ea}
 html.uz-ekran .uz-ctrl .uz-b-play,html.uz-ekran .uz-ctrl .uz-b-play *{color:#0d1730}
+
+/* naslovna: program uživo preko celog ekrana (telefon bez pravog fullscreen-a) */
+.sada-ek .sada-slot.sada-full,.sada-ek .sada-slot:fullscreen{position:fixed!important;inset:0;z-index:2147483000;width:100vw;height:100vh;height:100dvh;aspect-ratio:auto!important;max-height:none;margin:0;border-radius:0!important;background:#0b1224;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+.sada-ek .sada-slot.sada-full .sada-uz,.sada-ek .sada-slot:fullscreen .sada-uz{width:100%;height:100%;border-radius:0}
+html.sada-lock,html.sada-lock body{overflow:hidden!important}
+/* kontrole u ugrađenom ekranu uvek ostaju traka na dnu, i posle uvećanja */
+html.uz-ekran .uz-player.uz-full .uz-ctrl,html.uz-ekran .uz-player:fullscreen .uz-ctrl{left:0;right:0;width:auto;bottom:0;transform:translateY(100%)}
+html.uz-ekran .uz-player.uz-full.uz-show .uz-ctrl,html.uz-ekran .uz-player.uz-full.uz-paused .uz-ctrl,html.uz-ekran .uz-player.uz-full:hover .uz-ctrl{transform:translateY(0)}
