@@ -3237,3 +3237,26 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
 .card-ph.k-ceo,.st-ph.k-ceo,.sada-ph.k-ceo{isolation:isolate}
 .sada--c .st-tag{color:#fff}
 .sada--c .st-t{padding:0;margin:11px 13px 13px;overflow:hidden}
+
+/* =====================================================================
+   EKRAN (9.12.2026): program "Prestonica uživo" ugrađen u Srbija sada na naslovnoj
+   ===================================================================== */
+/* strana uzivo.html?ekran=1: samo ekran, preko celog okvira */
+html.uz-ekran,html.uz-ekran body{background:transparent!important;overflow:hidden!important;height:100%}
+html.uz-ekran body{visibility:hidden}
+html.uz-ekran #uz-player{visibility:visible;position:fixed;inset:0;z-index:2147483000;margin:0;background:#0b1224}
+html.uz-ekran .uz-stage{width:100vw;height:100vh;aspect-ratio:auto;border-radius:0!important;box-shadow:none!important}
+html.uz-ekran .uz-ctrl{position:absolute;left:50%;bottom:44px;top:auto;margin:0;width:min(460px,calc(100% - 32px));transform:translate(-50%,8px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:9}
+html.uz-ekran .uz-player.uz-show .uz-ctrl,html.uz-ekran .uz-player.uz-paused .uz-ctrl{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+html.uz-ekran .uz-player:hover .uz-ctrl{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+html.uz-ekran .pa,html.uz-ekran .toast,html.uz-ekran .gutters{display:none!important}
+/* naslovna: kadar je 16:9 ekran programa, lista pored je red vesti */
+.sada-ek .sada-bars,.sada-ek .sada-nav,.sada-ek .sada-c{display:none!important}
+.sada-ek .sada-slot{height:auto!important;aspect-ratio:16/9;min-height:0;max-height:none}
+.sada-uz{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#0b1224}
+@media (min-width:900px){
+  .sada-ek .sada-lista{height:0!important;min-height:100%}
+  .sada--c.sada-ek .sada-in{grid-template-columns:minmax(0,1fr) min(30%,370px)}
+}
+@media (max-width:899px){.sada-ek .sada-slot{aspect-ratio:16/9;max-height:none;min-height:0}}
+@media (max-width:620px){.sada-ek .sada-slot{aspect-ratio:3/4!important}}
