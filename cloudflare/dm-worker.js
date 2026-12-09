@@ -104,15 +104,26 @@ const stem = (w) => (w.length >= 7 ? w.slice(0, -2) : w.length >= 5 ? w.slice(0,
 const reci = (t) => [...new Set(fold(t).split(" ").filter((w) => w && (w.length > 2 || /\d/.test(w)) && !STOP.has(w)).map(stem))];
 
 // ---------------------------------------------------------------- Composio
+// Composio prima ključ projekta (x-api-key) ili lični ključ (x-user-api-key): probamo oba i pamtimo koji radi
+let ZAGLAVLJE = null;
+async function cfetch(env, url, opt) {
+  const redom = ZAGLAVLJE ? [ZAGLAVLJE] : ["x-api-key", "x-user-api-key"];
+  let r;
+  for (const h of redom) {
+    r = await fetch(url, Object.assign({}, opt, { headers: Object.assign({}, opt.headers || {}, { [h]: env.COMPOSIO_API_KEY }) }));
+    if (r.status !== 401 && r.status !== 403) { ZAGLAVLJE = h; return r; }
+  }
+  return r;
+}
 async function nalog(env) {
   if (env.COMPOSIO_NALOG) return { id: env.COMPOSIO_NALOG, user: env.COMPOSIO_KORISNIK || "" };
   const kes = await kvJson(env, "dm:composio-nalog", null);
   if (kes && kes.id) return kes;
-  const r = await fetch("https://backend.composio.dev/api/v3/connected_accounts?toolkit_slugs=instagram&statuses=ACTIVE&limit=20", { headers: { "x-api-key": env.COMPOSIO_API_KEY } });
+  const r = await cfetch(env, "https://backend.composio.dev/api/v3.1/connected_accounts?toolkit_slugs=instagram&statuses=ACTIVE&limit=20", {});
   const j = await r.json().catch(() => null);
   const st = (j && j.items) || [];
   const n = st.find((a) => JSON.stringify(a).includes(JA)) || st[0];
-  if (!n) throw new Error("Composio: nema aktivnog Instagram naloga (" + r.status + ")");
+  if (!n) throw new Error("Composio: nema aktivnog Instagram naloga (" + r.status + " " + s(JSON.stringify(j), 300) + ")");
   const out = { id: n.id, user: n.user_id || "" };
   await kvPut(env, "dm:composio-nalog", out, 86400);
   return out;
@@ -121,8 +132,8 @@ async function composio(env, slug, args) {
   const n = await nalog(env);
   const telo = { connected_account_id: n.id, arguments: args };
   if (n.user) telo.user_id = n.user;
-  const r = await fetch(`https://backend.composio.dev/api/v3.1/tools/execute/${slug}`, {
-    method: "POST", headers: { "x-api-key": env.COMPOSIO_API_KEY, "content-type": "application/json" }, body: JSON.stringify(telo),
+  const r = await cfetch(env, `https://backend.composio.dev/api/v3.1/tools/execute/${slug}`, {
+    method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(telo),
   });
   const j = await r.json().catch(() => null);
   if (!r.ok || !j || !j.successful) {
@@ -204,10 +215,38 @@ async function sastaviOdgovor(env, razgovor, pitanje) {
     const j = await r.json();
     if (j.stop_reason === "pause_turn") { poruke.push({ role: "assistant", content: j.content }); continue; }
     if (j.stop_reason === "refusal") return { tekst: "", odbijeno: true };
-    const tekst = (j.content || []).filter((b) => b.type === "text").map((b) => b.text).join("");
-    return { tekst, clanci: clanci.length, upotreba: j.usage };
+    let tekst = (j.content || []).filter((b) => b.type === "text").map((b) => b.text).join("");
+    if (!tekst.trim()) return { tekst: "", clanci: clanci.length, kraj: j.stop_reason, blokovi: (j.content || []).map((b) => b.type) };
+    if (!/\[BEZ_ODGOVORA\]/.test(tekst) && (env.LEKTOR || "1") === "1") tekst = await lektor(env, pitanje, tekst, posalji, beta);
+    return { tekst, clanci: clanci.length, upotreba: j.usage, kraj: j.stop_reason };
   }
   throw new Error("Odgovor nije završen posle 4 kruga.");
+}
+
+const LEKTOR = `Ti si lektor srpskog jezika u redakciji. Dobijaš poruku čitaoca i nacrt odgovora redakcije. Vrati isti odgovor sa ispravljenim jezikom i ništa drugo: bez objašnjenja, bez navodnika, bez uvoda.
+Proveri i ispravi:
+- padež posle svakog predloga i glagola, deklinaciju imena, mesta i institucija ("u Vladičinom Hanu", "opštini Vladičin Han");
+- slaganje subjekta i predikata po rodu i broju ("zahtevi se predaju", ne "zahteve se predaju"), brojeve i imenice ("dve poruke", "pet poruka");
+- doslednost obraćanja: ako čitalac piše sa "Vi" ili množinom ("pošaljite"), ceo odgovor je na "Vi" (veliko V u obraćanju jednoj osobi); inače ceo odgovor je na "ti". Nikad mešano;
+- ekavica, bez hrvatskih i bosanskih oblika, pravopis i interpunkcija;
+- pismo: zadrži pismo nacrta (latinica ili ćirilica).
+Ne menjaj smisao, činjenice, brojeve, datume, linkove (ni jedan znak u URL-u), red redova ni oznake u uglastim zagradama. Ako je nacrt već ispravan, vrati ga identičnog.`;
+
+async function lektor(env, pitanje, nacrt, posalji, beta) {
+  try {
+    const r = await posalji(Object.assign({
+      model: env.MODEL || "claude-opus-5-5", max_tokens: 3000, system: LEKTOR, output_config: { effort: "low" },
+      messages: [{ role: "user", content: `<poruka_citaoca>\n${pitanje}\n</poruka_citaoca>\n\n<nacrt>\n${nacrt}\n</nacrt>` }],
+    }, beta ? { fallbacks: "default" } : {}), beta);
+    if (!r.ok) return nacrt;
+    const j = await r.json();
+    if (j.stop_reason !== "end_turn") return nacrt;
+    const out = (j.content || []).filter((b) => b.type === "text").map((b) => b.text).join("").trim();
+    // zaštita: lektor ne sme da izgubi link ni da prepolovi odgovor
+    const linkovi = (x) => (x.match(/https?:\/\/\S+/g) || []).join(" ");
+    if (!out || out.length < nacrt.length * 0.6 || linkovi(out) !== linkovi(nacrt)) return nacrt;
+    return out;
+  } catch (e) { return nacrt; }
 }
 
 function ocisti(t) {
@@ -366,7 +405,7 @@ export default {
       const razgovor = (Array.isArray(b.ranije) ? b.ranije : []).map((m) => ({ ja: !!m.ja, tekst: s(m.tekst, 700) }));
       razgovor.push({ ja: false, tekst: s(b.poruka, 1500) });
       const o = await sastaviOdgovor(env, razgovor, s(b.poruka, 1500));
-      return json({ odgovor: ocisti(o.tekst), clanci: o.clanci, upotreba: o.upotreba });
+      return json({ odgovor: ocisti(o.tekst), clanci: o.clanci, kraj: o.kraj, blokovi: o.blokovi });
     }
     if (p.endsWith("/krug") && req.method === "POST") return json(await krug(env, true));
     return json({ greska: "Nije pronađeno." }, 404);

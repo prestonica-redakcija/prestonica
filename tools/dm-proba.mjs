@@ -38,11 +38,14 @@ for (const p of PITANJA) {
   if (!r.ok || j.greska) greske++;
   console.log("\n=== ČITALAC: " + p.poruka + `  (${((Date.now() - t) / 1000).toFixed(1)} s, tekstova: ${j.clanci})`);
   console.log(j.odgovor || JSON.stringify(j));
+  if (!j.odgovor) greske++;
 }
 if (env.COMPOSIO_API_KEY) {
   console.log("\n=== INBOX (bez slanja) ===");
-  const r = await zahtev("krug");
-  console.log(JSON.stringify(await r.json(), null, 1));
+  try {
+    const r = await zahtev("krug");
+    console.log(JSON.stringify(await r.json(), null, 1));
+  } catch (e) { console.log("Inbox greška: " + e.message); greske++; }
   const dnevnik = [...mapa.entries()].filter(([k]) => k.startsWith("dm:dnevnik:")).flatMap(([, v]) => JSON.parse(v));
   for (const z of dnevnik) console.log(`\n--- @${z.ko}: ${z.pitanje}\n${z.odgovor}`);
 } else console.log("\nNema COMPOSIO_API_KEY: inbox nije proveren.");
