@@ -1135,7 +1135,7 @@
     q = 0;
     if (!mq.matches || !L || !R) return;
     var cw = de.clientWidth, gw = (cw - 1240) / 2, mr = m.getBoundingClientRect(), mb = Math.max(0, mr.bottom), vh = window.innerHeight;
-    var fc = w && w.firstElementChild, ft = fc ? fc.getBoundingClientRect().top : mb + 24, top = Math.round(Math.max(mb + 16, ft));
+    var fc = document.querySelector(".sada .sada-in") || (w && w.firstElementChild), ft = fc ? fc.getBoundingClientRect().top : mb + 24, top = Math.round(Math.max(mb + 16, ft));
     var hR = R.offsetHeight || 1;
     L.style.minHeight = hR + "px";
     var h = Math.max(hR, L.offsetHeight), sc = Math.min((gw - 64) / 360, (vh - mb - 44) / h, 1.3), tiny = sc < 0.58;
