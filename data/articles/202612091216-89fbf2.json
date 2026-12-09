@@ -71,22 +71,13 @@
  "hidden": false,
  "score_at_pub": 3.599,
  "image": {
-  "src": "https://pbs.twimg.com/media/HZFL3aLWwAAK487.jpg",
-  "credit": "Foto: @NaStraniNaroda / X",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://x.com/NaStraniNaroda/status/2130567520361074926",
-  "osoba": "Vukša Dragović",
-  "izvor_x": true,
+  "src": "foto/skupstina.jpg",
+  "credit": "Pexels / Esma Nur Büyükgüçlü",
+  "ilustracija": true,
+  "local": true,
   "alt": "Vučić poručio da teror u Srbiji nije postojao ni 1945. godine"
  },
- "provera": [
-  {
-   "tip": "slika",
-   "ozbiljnost": "visoka",
-   "opis": "Na slici je Vukša Dragović, a ta osoba nije u naslovu ni leadu"
-  }
- ],
+ "provera": [],
  "novo_od_pisanja": 1,
  "boost": 1.08
 }
