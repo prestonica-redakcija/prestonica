@@ -500,7 +500,7 @@
     if (a === "play") setPlaying(!playing);
     else if (a === "next") { advance(1); }
     else if (a === "prev") { advance(-1); }
-    else if (a === "full") toggleFull();
+    else if (a === "full") { if (document.documentElement.classList.contains("uz-ekran") && window.parent !== window) { try { window.parent.postMessage({ uz: "full" }, location.origin); } catch (e) {} } else toggleFull(); }
     else if (a === "snd") {
       snd = !snd;
       if (snd && !ac) { var AC = window.AudioContext || window.webkitAudioContext; if (AC) ac = new AC(); }
@@ -562,6 +562,8 @@
 
   /* ---------- ugrađen ekran (naslovna, Srbija sada): poruke sa stranom oko njega ---------- */
   var EKRAN = document.documentElement.classList.contains("uz-ekran"), sviList = null;
+  // u ugrađenom ekranu vest se otvara na celoj stranici, nikad unutar malog kadra
+  if (EKRAN) document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[href]"); if (a) a.target = "_top"; }, true);
   function javi(u) { if (EKRAN && window.parent !== window) try { window.parent.postMessage({ uz: "air", u: u || "", i: idx, n: list.length, dur: dur }, location.origin); } catch (e) {} }
   var _mark = markAir; markAir = function (u) { _mark(u); javi(u); };
   window.addEventListener("message", function (e) {
