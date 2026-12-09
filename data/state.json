@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.kurir.rs/planeta/10181002/indonezija-otkrila-nova-nalazista-retkih-metala": "2026-12-04T05:12:30.564275+00:00",
-  "https://www.kurir.rs/stars/10180685/marija-mikic-o-novom-decku": "2026-12-04T05:12:30.564275+00:00",
   "https://www.telegraf.rs/vesti/srbija/4445084-pronadjena-natalija-koja-je-nestala-iz-bolnice-u-kovinu-oglasila-se-cerka-upravo-sam-izasla-iz-policije": "2026-12-04T05:42:12.814079+00:00",
   "https://www.euronews.rs/svet/planeta/254930/amerikanci-se-odricu-hrane-da-bi-platili-zdravstvenu-zastitu/vest": "2026-12-04T05:42:12.814079+00:00",
   "https://www.telegraf.rs/vesti/srbija/4445088-vozace-jutros-cekaju-vlazni-kolovozi-i-do-pet-centimetara-snega-na-vise-puteva": "2026-12-04T05:42:12.814079+00:00",
@@ -9495,7 +9493,14 @@
   "https://www.kurir.rs/vesti/srbija/10185365/vandalizam-na-odmoristu-kod-sombora": "2026-12-09T04:35:19.174220+00:00",
   "https://www.kurir.rs/vesti/beograd/10185288/kupus-najprodavaniji-na-veletrznici-beograd-prosle-nedelje": "2026-12-09T04:49:58.693299+00:00",
   "https://www.kurir.rs/zabava/zena/10185354/kako-da-vam-slavski-kolac-ne-pukne-pri-pecenju": "2026-12-09T04:49:58.693299+00:00",
-  "https://www.novosti.rs/sport/ostali-sportovi/1678763/kaca-glas-razuma-golman-nase-zenske-rukometne-reprezentacije-gordana-petkovic-debiju-trenerima-cerki": "2026-12-09T05:04:57.359976+00:00"
+  "https://www.novosti.rs/sport/ostali-sportovi/1678763/kaca-glas-razuma-golman-nase-zenske-rukometne-reprezentacije-gordana-petkovic-debiju-trenerima-cerki": "2026-12-09T05:04:57.359976+00:00",
+  "https://www.espreso.co.rs/vesti/politika/1633979/jugoslav-gasic-izabran-za-mandatara-za-sastav-vlade": "2026-12-09T05:19:55.719026+00:00",
+  "https://www.kurir.rs/vesti/beograd/10185050/bez-struje-danas-u-beogradu": "2026-12-09T05:19:55.719026+00:00",
+  "https://n1info.rs/vesti/na-danasnji-dan-9-decembar-sps-pobedila-na-prvim-visestranackim-izborima-preminuo-pisac-laza-kostic/": "2026-12-09T05:19:55.719026+00:00",
+  "https://www.kurir.rs/vesti/srbija/10185121/snimak-stare-srpske-svadbe-iz-1930-godine": "2026-12-09T05:19:55.719026+00:00",
+  "https://www.kurir.rs/sport/fudbal/10186030/evo-gde-mozete-pratiti-prenos-meceva-lige-sampiona": "2026-12-09T05:19:55.719026+00:00",
+  "https://www.telegraf.rs/sport/fudbal/4447815-evo-gde-mozete-da-gledate-uzivo-tv-prenos-meca-arsenal-real-madrid-u-ligi-sampiona": "2026-12-09T05:19:55.719026+00:00",
+  "https://www.kurir.rs/stars/10185057/boki-13-proziva-karleusu-a-sada-umesao-i-duska-tosica": "2026-12-09T05:19:55.719026+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9503,12 +9508,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-08T14:28+00:00",
-   "novih": 3,
-   "ukupno": 9362,
-   "sekundi": 306.9
-  },
   {
    "vreme": "2026-12-08T14:45+00:00",
    "novih": 11,
@@ -9862,6 +9861,12 @@
    "novih": 1,
    "ukupno": 9610,
    "sekundi": 244.3
+  },
+  {
+   "vreme": "2026-12-09T05:24+00:00",
+   "novih": 1,
+   "ukupno": 9611,
+   "sekundi": 283.8
   }
  ],
  "licnosti_foto": {
@@ -13392,7 +13397,7 @@
    "skip": true
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -13511,23 +13516,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "bibislav": {
     "since_id": "2127861017510137969",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "savomanojlovic": {
     "since_id": "2130030080231694392",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "zdravkoponos": {
     "since_id": "2130205052178481500",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "pavlegrbovic": {
     "since_id": "2130391063139406270",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "avucic": {
     "since_id": "2129515899636060514",
@@ -13543,7 +13548,7 @@
    },
    "sns_srbija": {
     "since_id": "2130416368478478632",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "vlada_srbije": {
     "since_id": null,
@@ -13603,7 +13608,7 @@
    },
    "acasapic": {
     "since_id": null,
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "borkostef": {
     "since_id": "2130271435369087335",
@@ -13615,11 +13620,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2129486694487322761",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "jeremic_vuk": {
     "since_id": "2130301773671751925",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "boristadic58": {
     "since_id": "2126405214248870256",
@@ -13627,51 +13632,51 @@
    },
    "srdjanmil037": {
     "since_id": "2130328304221671478",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "zoranlutovac": {
     "since_id": "2130396762850623998",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "pajticbojan": {
     "since_id": "2129383295494336781",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "n_zelenovic": {
     "since_id": "2129536861173383357",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "boskoobradovic": {
     "since_id": "2129907300966015121",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "sasaradulovich": {
     "since_id": "2130266750377681290",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "zaklina_prva": {
     "since_id": "2130433550562513250",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "stevanoccrp": {
     "since_id": "2129997305650844053",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "igorbrakus": {
     "since_id": "2129530110759882913",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "radoholicar": {
     "since_id": "2130313145079955472",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "borakonj": {
     "since_id": "2130462433277874404",
@@ -13679,7 +13684,7 @@
    },
    "narodnipokrets": {
     "since_id": "2130218700477243505",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "direktnors": {
     "since_id": "2130402308152344890",
@@ -13731,7 +13736,7 @@
    },
    "nastraninaroda": {
     "since_id": "2130376271951483047",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "bcenzure": {
     "since_id": "2130503759360835951",
@@ -13747,11 +13752,11 @@
    },
    "nedeljniknin": {
     "since_id": "2130437274265346228",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "trajkovic_rada": {
     "since_id": "2129631440534933659",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "stateinl": {
     "since_id": "2130314803008745601",
@@ -13767,19 +13772,19 @@
    },
    "zatrijebacki": {
     "since_id": "2130368475440775286",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "srbininfo": {
     "since_id": "2130417739252855147",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "mfaserbia": {
     "since_id": "2129543823701459297",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "izlaz_dot_com": {
     "since_id": "2130433499786072094",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "tihinavezi": {
     "since_id": "2127384227024932944",
@@ -13787,11 +13792,11 @@
    },
    "relativizacija": {
     "since_id": "2130376927110160571",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "seanmilanovic": {
     "since_id": "2130330761479745837",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "masinars": {
     "since_id": "2130401798875754701",
@@ -13799,11 +13804,11 @@
    },
    "claudedevs": {
     "since_id": "2130377920824877172",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "svimasamdavala": {
     "since_id": "2130294285090033745",
-    "t": 1796790057.7273164
+    "t": 1796793659.6106076
    },
    "duboka_drzava_": {
     "since_id": "2130379659472687593",
@@ -26342,10 +26347,6 @@
      "naslov": "Абу-Даби (Abu Dhabi) - panoramio (1).jpg"
     }
    ]
-  },
-  "t:dan zalosti": {
-   "t": 1796188408.0605423,
-   "items": []
   },
   "t:stara moravica": {
    "t": 1796192070.8439813,
@@ -53159,7 +53160,7 @@
   "yt": "d5VVXnVeeMo",
   "live": "none",
   "naslov": "Konferencija za novinare narodnih poslanika Katarine Stanković, Maje Krstić i Miroslava Andrića",
-  "provereno": "2026-12-09T05:06:17.939263+00:00",
+  "provereno": "2026-12-09T05:21:39.101244+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-08T16:56:47+00:00",
