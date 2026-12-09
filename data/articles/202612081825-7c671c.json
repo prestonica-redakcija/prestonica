@@ -42,17 +42,24 @@
   "vučić danas vesti"
  ],
  "published": "2026-12-08T17:25:31.798798+00:00",
- "updated": "2026-12-08T17:25:31.798798+00:00",
+ "updated": "2026-12-09T09:02:49.093464+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/vesti/politika/1678888/skandalozni-napadi-hrvatskih-medija-vucica-zaboleo-autorski-tekst-britanski-telegraf",
    "title": "SKANDALOZNI NAPADI HRVATSKIH MEDIJA NA VUČIĆA: Zaboleo ih autorski tekst za britanski \"Telegraf\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177104/hrvatksa-uvrede-aleksandar-vucic-the-telegraph",
+   "title": "Hrvati u totalnoj histeriji zbog Vučićevog teksta za britanski \"The Telegraph\": Sasuli najbrutalnije uvrede - Ovo ih je najviše zabolelo!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "SKANDALOZNI NAPADI HRVATSKIH MEDIJA NA VUČIĆA: Zaboleo ih autorski tekst za britanski \"Telegraf\""
+  "SKANDALOZNI NAPADI HRVATSKIH MEDIJA NA VUČIĆA: Zaboleo ih autorski tekst za britanski \"Telegraf\"",
+  "Hrvati u totalnoj histeriji zbog Vučićevog teksta za britanski \"The Telegraph\": Sasuli najbrutalnije uvrede - Ovo ih je najviše zabolelo!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Vučićev autorski tekst za The Telegraph izazvao reakcije u hrvatskim medijima"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
