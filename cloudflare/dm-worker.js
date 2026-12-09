@@ -108,11 +108,14 @@ const reci = (t) => [...new Set(fold(t).split(" ").filter((w) => w && (w.length 
 let ZAGLAVLJE = null;
 async function cfetch(env, url, opt) {
   const redom = ZAGLAVLJE ? [ZAGLAVLJE] : ["x-api-key", "x-user-api-key"];
-  let r;
+  const kljuc = String(env.COMPOSIO_API_KEY || "").trim().replace(/^["']|["']$/g, "");
+  let r, prva = "";
   for (const h of redom) {
-    r = await fetch(url, Object.assign({}, opt, { headers: Object.assign({}, opt.headers || {}, { [h]: env.COMPOSIO_API_KEY }) }));
+    r = await fetch(url, Object.assign({}, opt, { headers: Object.assign({}, opt.headers || {}, { [h]: kljuc }) }));
     if (r.status !== 401 && r.status !== 403) { ZAGLAVLJE = h; return r; }
+    if (!prva) prva = h + ": " + s(await r.clone().text(), 200);
   }
+  if (prva) console.log("Composio odbio ključ. " + prva + " | dužina ključa " + kljuc.length + ", počinje sa " + kljuc.slice(0, 3));
   return r;
 }
 async function nalog(env) {
