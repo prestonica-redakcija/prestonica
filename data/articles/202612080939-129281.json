@@ -39,7 +39,7 @@
   "temperatura u beogradu danas"
  ],
  "published": "2026-12-08T08:39:29.872424+00:00",
- "updated": "2026-12-09T07:18:42.722076+00:00",
+ "updated": "2026-12-09T07:48:26.964966+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -154,6 +154,18 @@
    "url": "https://www.tanjug.rs/svet/drustvo/304729/ledena-kisa-i-do-pet-centimetara-snega-ocekuju-se-danas-u-francuskoj/vest",
    "title": "Ledena kiša i do pet centimetara snega očekuju se danas u Francuskoj",
    "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257362-amss-i-dalje-opasnost-od-poledice-posebno-ujutro-i-uvece",
+   "title": "AMSS: I dalje opasnost od poledice, posebno ujutro i uveče",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/rhmz-vreme-prognoza-poledica-kisa-sneg/",
+   "title": "Danas toplije, stižu kiša i sneg: RHMZ upozorava na poledicu, od vikenda zahlađenje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -175,7 +187,9 @@
   "AMSS: Vozačima se savetuje oprez zbog pojave crnog leda",
   "AMSS UPOZORAVA VOZAČE NA CRNI LED! Spisak puteva na kojima ima raskvašenog snega do 5 centimetara",
   "I dalje opasnost od poledice, posebno ujutro i uveče",
-  "Ledena kiša i do pet centimetara snega očekuju se danas u Francuskoj"
+  "Ledena kiša i do pet centimetara snega očekuju se danas u Francuskoj",
+  "AMSS: I dalje opasnost od poledice, posebno ujutro i uveče",
+  "Danas toplije, stižu kiša i sneg: RHMZ upozorava na poledicu, od vikenda zahlađenje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -187,7 +201,7 @@
   "local": true,
   "alt": "Vremenska prognoza za Beograd i Srbiju: jutros mraz i poledica, uveče sneg i kiša"
  },
- "novo_od_pisanja": 1,
+ "novo_od_pisanja": 3,
  "boost": 1.6,
  "prepisano": "2026-12-09T07:03:59.700396+00:00",
  "verzija": 4
