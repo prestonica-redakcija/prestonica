@@ -3,8 +3,9 @@
 Bez sva četiri ključa (X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET) ništa se ne objavljuje.
 Pravila (config/portal.yaml, x_objave): najviše jedna objava po osvežavanju, razmak između objava,
 dnevni maksimum, tihi sati noću, samo važne vesti i sve autorske analize.
-Objava sa linkom košta na X-u znatno više od objave bez linka, pa link dobijaju samo analize i najvažnije vesti;
-ostale idu kao grafička kartica sa naslovom i kratkim tekstom.
+Pravilo vlasnika i Grok Bota (9.12.2026): link NIKAD ne ide u glavnu objavu. Glavna objava sama nosi vest
+(kartica ili slika uz nju), a link na prestonica.rs ide u prvi odgovor na sopstvenu objavu, uz SVAKU objavu:
+tekstove, snimke i ankete. Tako X ne smanjuje doseg glavne objave.
 Objavljuju se samo tekstovi iz ranijih osvežavanja, da bi stranica već bila na sajtu kad X učita pregled linka.
 """
 from __future__ import annotations
@@ -103,17 +104,18 @@ def _stil(oc: dict, imp: int, day: list) -> str:
     return "B" if nb <= na else "A"
 
 
-def _upload(png: bytes, auth) -> str | None:
+def _upload(png: bytes, auth, mime: str = "image/png") -> str | None:
+    ime = "kartica.png" if mime == "image/png" else "slika.jpg"
     try:
         r = requests.post(f"{API}/media/upload", auth=auth, timeout=60,
-                          files={"media": ("kartica.png", png, "image/png")},
-                          data={"media_category": "tweet_image", "media_type": "image/png"})
+                          files={"media": (ime, png, mime)},
+                          data={"media_category": "tweet_image", "media_type": mime})
         d = r.json()
         mid = (d.get("data") or {}).get("id") or d.get("media_id_string")
         if not mid:
             log.warning("X objave: slika nije otpremljena (v2): %s %s", r.status_code, str(d)[:300])
             r = requests.post("https://upload.twitter.com/1.1/media/upload.json", auth=auth, timeout=60,
-                              files={"media": ("kartica.png", png, "image/png")})
+                              files={"media": (ime, png, mime)})
             mid = (r.json() if r.content else {}).get("media_id_string")
             if not mid:
                 log.warning("X objave: slika nije otpremljena (v1.1): %s %s", r.status_code, r.text[:200])
@@ -122,6 +124,26 @@ def _upload(png: bytes, auth) -> str | None:
         log.warning("X objave: slika: %s", e)
         return None
 
+
+
+def _odgovor_link(tid: str, uvod: str, url: str, auth) -> str | None:
+    """Link ide u prvi odgovor na sopstvenu objavu (Grok Bot i vlasnik, 9.12.2026)."""
+    try:
+        time.sleep(2)
+        r2 = requests.post(f"{API}/tweets", auth=auth, timeout=30,
+                           json={"text": f"{uvod} {url}", "reply": {"in_reply_to_tweet_id": tid}})
+        odg = ((r2.json() or {}).get("data") or {}).get("id")
+        if not odg:
+            log.warning("X objave: odgovor sa linkom odbijen: %s %s", r2.status_code, r2.text[:300])
+        return odg
+    except Exception as e:
+        log.warning("X objave: odgovor sa linkom: %s", e)
+        return None
+
+
+def _vrsta(h: dict) -> str:
+    i = str(h.get("id", ""))
+    return "video" if i.startswith("video:") else ("anketa" if i.startswith("anketa:") else "tekst")
 
 
 def _account_ok(cfg, st: dict, auth) -> bool:
@@ -178,7 +200,8 @@ def post_poll(cfg, state: dict, p: dict) -> str | None:
     opts = [o if len(o) <= 25 else o[:24].rstrip() + "…" for o in p["opcije"][:4]]
     domain = cfg.portal.get("domen") or "prestonica.rs"
     eyebrow = "Pitanje dana" if p.get("izvor") == "dnevna" else "Anketa"
-    text = f"{eyebrow}: {p['pitanje']}\n\nGlasajte i na portalu: https://{domain}/ankete.html"
+    text = f"{eyebrow}: {p['pitanje']}"
+    url = f"https://{domain}/ankete.html"
     try:
         from datetime import datetime as _dt
         mins = int((_dt.fromisoformat(p["kraj"]) - _dt.fromisoformat(p["start"])).total_seconds() // 60)
@@ -195,16 +218,17 @@ def post_poll(cfg, state: dict, p: dict) -> str | None:
         log.warning("X anketa odbijena: %s %s", r.status_code, r.text[:300])
         return None
     done[p["id"]] = tid
-    st.setdefault("istorija", []).append({"t": time.time(), "id": "anketa:" + p["id"], "x": tid, "link": True})
+    odg = _odgovor_link(tid, "Glasajte i na portalu:", url, auth)
+    st.setdefault("istorija", []).append({"t": time.time(), "id": "anketa:" + p["id"], "x": tid, "link": bool(odg),
+                                          "stil": "B", **({"odgovor": odg} if odg else {})})
     log.info("X anketa objavljena: %s", tid)
     return tid
 
 def post_video(cfg, state: dict, videos: list[dict]) -> int:
-    """Naši snimci na X: uvek sa punim linkom ka našoj stranici gde se snimak gleda.
-
-    Nikada ka YouTube-u. Sednice vode na stranu Skupštine, gde pored snimka stoje
-    i prenos, razgovor čitalaca, vesti i objave; ostali snimci na svoju stranu.
-    Ove objave ne troše dnevnu kvotu linkova: naš sadržaj uvek ide sa linkom."""
+    """Naši snimci na X: glavna objava bez linka (naslov, opis i sličica snimka), a link ka našoj
+    stranici gde se snimak gleda ide u prvi odgovor. Nikada ka YouTube-u. Sednice vode na stranu
+    Skupštine, ostali snimci na svoju stranu. Snimci imaju svoju dnevnu kvotu (video_dnevno),
+    da ne bi pojeli mesta tekstovima (9.12.2026: snimci su popunili kvotu i tekstovi nisu izlazili 15 sati)."""
     oc = cfg.portal.get("x_objave") or {}
     if not oc.get("ukljuceno", False):
         return 0
@@ -220,7 +244,11 @@ def post_video(cfg, state: dict, videos: list[dict]) -> int:
     st["video_vidjen"] = {k: t for k, t in vid.items() if time.time() - t < 3 * 86400}
 
     n = 0
+    sad = time.time()
+    vdan = sum(1 for h in hist if _vrsta(h) == "video" and sad - h["t"] < 86400)
     for v in videos:
+        if vdan + n >= int(oc.get("video_dnevno", 3)):
+            break
         if not v.get("nas") or not v.get("slug"):
             continue
         kljuc = "video:" + v["id"]
@@ -243,14 +271,27 @@ def post_video(cfg, state: dict, videos: list[dict]) -> int:
         # bez prefiksa "Dnevnik |", "Prestonica |" (Grok Bot, 9.12.2026: naslov se ponavljao dvaput)
         naslov = _re.sub(r"^(?:(?:dnevnik|prestonica|skup[sš]tina danas)\s*[|:]\s*)+", "", naslov, flags=_re.I).strip() or naslov
         glava = naslov if naslov.endswith((".", "?", "!", "…")) else naslov + "."
-        prostor = 275 - _xlen(glava) - 25 - 4
+        prostor = 278 - len(glava) - 2
         delovi = [glava]
         opis = _re.sub(r"^(?:(?:dnevnik|prestonica|skup[sš]tina danas)\s*[|:]\s*)+", "", " ".join(str(v.get("opis") or "").split()), flags=_re.I)
+        if opis.rstrip(".") == naslov.rstrip("."):
+            # opis je često isti kao naslov; tada vest nosi prvi pravi pasus iz teksta snimka
+            opis = next((" ".join(str(t).split()) for t in (v.get("tekst") or [])
+                         if str(t).strip().rstrip(".") != naslov.rstrip(".")), "")
         if prostor > 60 and opis and opis.rstrip(".") != naslov.rstrip("."):
             delovi.append(_cut(opis, prostor))
-        delovi.append(url)
+        telo = {"text": "\n\n".join(delovi)}
+        if v.get("thumb"):
+            try:
+                rt = requests.get(v["thumb"], timeout=20)
+                if rt.status_code == 200 and rt.content:
+                    mid = _upload(rt.content, auth, "image/jpeg")
+                    if mid:
+                        telo["media"] = {"media_ids": [mid]}
+            except Exception as e:
+                log.warning("X objave: sličica snimka: %s", e)
         try:
-            r = requests.post(f"{API}/tweets", json={"text": "\n\n".join(delovi)}, auth=auth, timeout=30)
+            r = requests.post(f"{API}/tweets", json=telo, auth=auth, timeout=30)
             d = r.json()
         except Exception as e:
             log.warning("X objave: snimak: %s", e)
@@ -262,8 +303,10 @@ def post_video(cfg, state: dict, videos: list[dict]) -> int:
                 st["objavljeno"] = (st["objavljeno"] + [kljuc])[-2000:]
             continue
         st["objavljeno"] = (st["objavljeno"] + [kljuc])[-2000:]
-        hist.append({"t": time.time(), "id": kljuc, "x": tid, "link": True})
-        log.info("X objave: snimak objavljen %s -> %s", tid, url)
+        odg = _odgovor_link(tid, "Pogledajte snimak:", url, auth)
+        hist.append({"t": time.time(), "id": kljuc, "x": tid, "link": bool(odg), "stil": "B",
+                     **({"odgovor": odg} if odg else {})})
+        log.info("X objave: snimak objavljen %s, link u odgovoru %s -> %s", tid, odg, url)
         n += 1
     return n
 
@@ -283,13 +326,14 @@ def run(cfg, state: dict, articles: list[dict], run_start: float) -> int:
     hist = [h for h in st.setdefault("istorija", []) if time.time() - h["t"] < 7 * 86400]
     st["istorija"] = hist
     now = time.time()
-    day = [h for h in hist if now - h["t"] < 86400]
+    day = [h for h in hist if now - h["t"] < 86400 and _vrsta(h) == "tekst"]
     if len(day) >= int(oc.get("dnevno_najvise", 16)):
         return 0
     hour = datetime.now(ZoneInfo("Europe/Belgrade")).hour
     tiho = oc.get("tiho_od_do", [1, 6])
     # udarne vesti (važnost >= hitno_od_vaznosti) idu odmah: bez razmaka između objava i bez tihih sati
-    samo_hitne = bool(hist and now - hist[-1]["t"] < float(oc.get("razmak_minuta", 40)) * 60) or bool(tiho and tiho[0] <= hour < tiho[1])
+    poslednji_tekst = max((h["t"] for h in hist if _vrsta(h) == "tekst"), default=0)
+    samo_hitne = bool(now - poslednji_tekst < float(oc.get("razmak_minuta", 40)) * 60) or bool(tiho and tiho[0] <= hour < tiho[1])
     hitno = int(oc.get("hitno_od_vaznosti", 99))
 
     prag = int(oc.get("prag_vaznosti", 7))
@@ -333,8 +377,10 @@ def run(cfg, state: dict, articles: list[dict], run_start: float) -> int:
 def _post_one(a: dict, cfg, oc: dict, st: dict, hist: list, day: list, auth, domain: str) -> bool:
     links_today = sum(1 for h in day + hist[-50:] if h.get("link") and time.time() - h["t"] < 86400)
     imp = int(a.get("importance") or 0)
-    link = (a.get("kind") == "analiza" or imp >= int(oc.get("link_od_vaznosti", 9))) and links_today < int(oc.get("linkova_dnevno", 4))
     stil = _stil(oc, imp, day)
+    # stil B: link uvek u prvom odgovoru, uz svaku objavu (vlasnik, 9.12.2026); stari stil A zadržava kvotu linkova
+    link = stil == "B" or ((a.get("kind") == "analiza" or imp >= int(oc.get("link_od_vaznosti", 9)))
+                           and links_today < int(oc.get("linkova_dnevno", 4)))
     page = f"https://{domain}/vesti/{a['slug']}.html"
     url = page if (link and stil == "A") else None
 
@@ -368,15 +414,7 @@ def _post_one(a: dict, cfg, oc: dict, st: dict, hist: list, day: list, auth, dom
     if stil == "B" and link:
         # link ide u prvi odgovor na sopstvenu objavu
         uvod = "Analiza:" if a.get("kind") == "analiza" else "Ceo tekst:"
-        try:
-            time.sleep(2)
-            r2 = requests.post(f"{API}/tweets", auth=auth, timeout=30,
-                               json={"text": f"{uvod} {page}", "reply": {"in_reply_to_tweet_id": tid}})
-            odgovor = ((r2.json() or {}).get("data") or {}).get("id")
-            if not odgovor:
-                log.warning("X objave: odgovor sa linkom odbijen: %s %s", r2.status_code, r2.text[:300])
-        except Exception as e:
-            log.warning("X objave: odgovor sa linkom: %s", e)
+        odgovor = _odgovor_link(tid, uvod, page, auth)
     hist.append({"t": time.time(), "id": a["id"], "x": tid, "link": bool(url or odgovor), "stil": stil,
                  **({"odgovor": odgovor} if odgovor else {})})
     log.info("X objave: objavljeno %s stil %s (%s) %s", tid, stil,
