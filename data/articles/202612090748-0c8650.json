@@ -42,7 +42,7 @@
   "sneg vranje danas"
  ],
  "published": "2026-12-09T06:48:59.646748+00:00",
- "updated": "2026-12-10T06:25:40.670749+00:00",
+ "updated": "2026-12-10T07:10:28.262150+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,11 +55,25 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/305030/putevi-u-srbiji-prohodni-na-nekim-deonicama-ima-raskvasenog-snega-do-pet-centimetara/vest",
    "title": "Putevi u Srbiji prohodni, na nekim deonicama ima raskvašenog snega do pet centimetara",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/putevi-srbije-objavili-stanje-na-putevima-magla-odroni-i-vlazni-kolovozi-na-pojedinim-deonicama",
+   "title": "Putevi Srbije objavili stanje na putevima: Magla, odroni i vlažni kolovozi na pojedinim deonicama",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/292212/stanje-na-putevima-u-srbiji/vest",
+   "title": "Putevi u Srbiji prohodni, na nekim deonicama ima raskvašenog snega FOTO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Putevi u Srbiji prohodni, na pojedinim deonicama ima raskvašenog snega do pet centimetara",
-  "Putevi u Srbiji prohodni, na nekim deonicama ima raskvašenog snega do pet centimetara"
+  "Putevi u Srbiji prohodni, na nekim deonicama ima raskvašenog snega do pet centimetara",
+  "Putevi Srbije objavili stanje na putevima: Magla, odroni i vlažni kolovozi na pojedinim deonicama",
+  "Putevi u Srbiji prohodni, na nekim deonicama ima raskvašenog snega FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,6 +86,6 @@
   "alt": "time lapse photography of cars on road between trees during night time",
   "link": "https://unsplash.com/@ljubazarkovic"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
