@@ -27,6 +27,8 @@ Rezime pravi Claude isključivo iz prepisa, bez ocena i bez brojeva koji nisu iz
 
 ## Pokretanje na serveru
 
+Najlakše: GitHub tajne `TV_SERVER`, `TV_SSH_KEY`, `YOUTUBE_STREAM_KEY`, `ELEVENLABS_KEY`, pa Actions > Prestonica TV > Run workflow (posle toga se server sam ažurira sa svakom izmenom u `tv/`). Ručno:
+
 1. Server: Debian 12 ili Ubuntu 24.04, najmanje 8 vCPU i 16 GB RAM (Chromium bez grafičke karte + kodiranje 1080p30), 160 GB disk.
 2. Kao root: `curl -fsSL https://raw.githubusercontent.com/prestonica-redakcija/prestonica/main/tv/postavi.sh | bash`
 3. Upisati ključeve u `/opt/prestonica/tv/.env` (vidi `.env.primer`):
