@@ -43,7 +43,7 @@ jobs:
             -F "worker.js=@cloudflare/dm-worker.js;filename=worker.js;type=application/javascript+module")
           rm -f /tmp/meta.json
           echo "$out" | python3 -c 'import json,sys; j=json.load(sys.stdin); print("uspeh:", j.get("success"), j.get("errors"))'
-          echo "$out" | grep -q '"success":true'
+          echo "$out" | python3 -c 'import json,sys; sys.exit(0 if json.load(sys.stdin).get("success") else 1)'
           out=$(curl -sS -X PUT "$A/schedules" -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" --data '[{"cron":"* * * * *"}]')
           echo "$out" | head -c 400; echo
           echo "$out" | tr -d ' \n' | grep -q '"success":true'

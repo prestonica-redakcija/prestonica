@@ -24,7 +24,7 @@ jobs:
             -F 'metadata={"main_module":"worker.js"};type=application/json' \
             -F "worker.js=@cloudflare/asistent-worker.js;filename=worker.js;type=application/javascript+module")
           echo "$out" | head -c 600
-          echo "$out" | grep -q '"success":true'
+          echo "$out" | python3 -c 'import json,sys; sys.exit(0 if json.load(sys.stdin).get("success") else 1)'
       - name: Objava "Slušaj tekst" (isti glas kao rilsovi)
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_TOKEN }}
@@ -35,4 +35,4 @@ jobs:
             -F 'metadata={"main_module":"worker.js"};type=application/json' \
             -F "worker.js=@cloudflare/zvuk-worker.js;filename=worker.js;type=application/javascript+module")
           echo "$out" | head -c 600
-          echo "$out" | grep -q '"success":true'
+          echo "$out" | python3 -c 'import json,sys; sys.exit(0 if json.load(sys.stdin).get("success") else 1)'
