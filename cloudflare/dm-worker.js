@@ -13,7 +13,7 @@
 //
 // Veze (podešava ih .github/workflows/dm.yml pri svakoj objavi):
 //   KV  ASISTENT_KV ("prestonica-asistent", ključevi sa prefiksom dm:)
-//   Tajne: ANTHROPIC_API_KEY, COMPOSIO_API_KEY (iz GitHub Secrets)
+//   Tajne: ANTHROPIC_API_KEY, COMPOSIO_API_KEY (čitanje), OOTTO_KEY (slanje, Ootto je vlasnik razgovora) iz GitHub Secrets
 //   Promenljive (nije obavezno): REZIM ("uzivo" | "proba": pravi odgovore, ne šalje), MODEL (claude-opus-5-5),
 //     COMPOSIO_NALOG (id povezanog Instagram naloga; prazno = sam ga nađe), DM_DNEVNO (400), PO_OSOBI_SAT (12),
 //     OTKRIVANJE ("prvi" = u prvom odgovoru razgovora kratka napomena da odgovara AI asistent, "ne" = bez nje),
@@ -134,27 +134,30 @@ async function nalog(env) {
 // Ključ "ck_..." je Composio ključ za MCP (connect.composio.dev/mcp, zaglavlje x-consumer-api-key):
 // tada alat zovemo kroz MCP meta-alat COMPOSIO_MULTI_EXECUTE_TOOL, isti nalog kao u Claude-u.
 const MCP_URL = "https://connect.composio.dev/mcp";
-let MCP_SESIJA = null;
-async function mcpZahtev(env, telo, sesija) {
-  const h = { "content-type": "application/json", accept: "application/json, text/event-stream", "x-consumer-api-key": ckey(env) };
+async function mcpZahtev(env, telo, sesija, server) {
+  const sv = server || { url: env.COMPOSIO_MCP_URL || MCP_URL, h: { "x-consumer-api-key": ckey(env) }, ime: "Composio MCP" };
+  const h = Object.assign({ "content-type": "application/json", accept: "application/json, text/event-stream" }, sv.h);
   if (sesija) h["mcp-session-id"] = sesija;
-  const r = await fetch(env.COMPOSIO_MCP_URL || MCP_URL, { method: "POST", headers: h, body: JSON.stringify(telo) });
+  const r = await fetch(sv.url, { method: "POST", headers: h, body: JSON.stringify(telo) });
   const tx = await r.text();
-  if (!r.ok) throw new Error(`Composio MCP ${r.status}: ${s(tx, 300)}`);
+  if (!r.ok && r.status !== 202) throw new Error(`${sv.ime} ${r.status}: ${s(tx, 300)}`);
   let j = null;
   if (/^\s*[{[]/.test(tx)) j = JSON.parse(tx);
   else for (const l of tx.split("\n")) if (l.startsWith("data:")) { try { const d = JSON.parse(l.slice(5)); if (d && (d.result || d.error)) j = d; } catch (e) {} }
   return { j, sesija: r.headers.get("mcp-session-id") || sesija };
 }
-async function mcpPoziv(env, alat, args) {
+const SESIJE = {};
+async function mcpPoziv(env, alat, args, server) {
+  const ime = server ? server.ime : "composio";
   for (let pokusaj = 0; pokusaj < 2; pokusaj++) {
-    if (!MCP_SESIJA) {
-      const i = await mcpZahtev(env, { jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "redakcija-dm", version: "1.0" } } });
-      MCP_SESIJA = i.sesija || "";
-      await mcpZahtev(env, { jsonrpc: "2.0", method: "notifications/initialized" }, MCP_SESIJA).catch(() => {});
+    if (!SESIJE[ime]) {
+      const i = await mcpZahtev(env, { jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "redakcija-dm", version: "1.0" } } }, null, server);
+      SESIJE[ime] = i.sesija || "-";
+      await mcpZahtev(env, { jsonrpc: "2.0", method: "notifications/initialized" }, SESIJE[ime], server).catch(() => {});
     }
+    const MCP_SESIJA = SESIJE[ime] === "-" ? "" : SESIJE[ime];
     try {
-      const { j } = await mcpZahtev(env, { jsonrpc: "2.0", id: 2, method: "tools/call", params: { name: alat, arguments: args } }, MCP_SESIJA);
+      const { j } = await mcpZahtev(env, { jsonrpc: "2.0", id: 2, method: "tools/call", params: { name: alat, arguments: args } }, MCP_SESIJA, server);
       if (!j) throw new Error("Composio MCP: prazan odgovor");
       if (j.error) throw new Error("Composio MCP: " + s(JSON.stringify(j.error), 300));
       const tekst = ((j.result && j.result.content) || []).filter((c) => c.type === "text").map((c) => c.text).join("");
@@ -162,7 +165,7 @@ async function mcpPoziv(env, alat, args) {
       if (j.result && j.result.isError) throw new Error("Composio MCP alat: " + s(tekst, 300));
       return d;
     } catch (e) {
-      if (pokusaj === 0 && /40[04]|session/i.test(String(e && e.message))) { MCP_SESIJA = null; continue; }
+      if (pokusaj === 0 && /40[04]|session/i.test(String(e && e.message))) { delete SESIJE[ime]; continue; }
       throw e;
     }
   }
@@ -178,6 +181,22 @@ async function composioMcp(env, slug, args) {
   if (odg.successful === false || rez.error) throw new Error(`${slug}: ${s(JSON.stringify(odg.error || rez.error), 300)}`);
   if (!odg.data && odg.data_preview) throw new Error(`${slug}: odgovor prevelik za MCP`);
   return odg.data;
+}
+
+// Slanje ide kroz Ootto: njegova aplikacija je "vlasnik" Instagram razgovora (Meta handover), pa Composio dobija
+// grešku 2534037 "not the thread owner". Čitanje ide kroz Composio.
+async function posaljiDM(env, primalac, tekst, odgovorNa) {
+  if (env.OOTTO_KEY) {
+    const k = String(env.OOTTO_KEY).trim();
+    const server = { url: env.OOTTO_MCP_URL || "https://mcp.ootto.ai/mcp", h: { authorization: "Bearer " + k }, ime: "Ootto MCP" };
+    const d = await mcpPoziv(env, "instagram_dm", { account_id: env.OOTTO_NALOG || "acc_d2ccb06b791f", recipient_id: primalac, text: tekst, key: k }, server);
+    const r = d && d.result ? (typeof d.result === "string" ? JSON.parse(d.result) : d.result) : d;
+    if (!r || r.status !== "ok") throw new Error("Ootto slanje: " + s(JSON.stringify(d), 300));
+    return r;
+  }
+  const args = { recipient_id: primalac, text: tekst };
+  if (odgovorNa) args.reply_to_message_id = odgovorNa;
+  return composio(env, "INSTAGRAM_SEND_TEXT_MESSAGE", args);
 }
 
 async function composio(env, slug, args) {
@@ -392,9 +411,7 @@ async function krug(env, rucno) {
       const delovi = podeli(tekst);
       if (!proba) {
         for (let k = 0; k < delovi.length; k++) {
-          const args = { recipient_id: citalac.id, text: delovi[k] };
-          if (k === 0 && delovi.length === 1 && nove.length > 1) args.reply_to_message_id = poslednja.id;
-          await composio(env, "INSTAGRAM_SEND_TEXT_MESSAGE", args);
+          await posaljiDM(env, citalac.id, delovi[k], k === 0 && delovi.length === 1 && nove.length > 1 ? poslednja.id : "");
         }
       }
       for (const dp of delovi) nasi.add(await otisak(dp));
