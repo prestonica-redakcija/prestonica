@@ -42,7 +42,7 @@
   "tužilaštvo za visokotehnološki kriminal pretnje novinarima"
  ],
  "published": "2026-12-09T11:31:45.922481+00:00",
- "updated": "2026-12-10T13:26:30.769077+00:00",
+ "updated": "2026-12-10T13:38:30.617809+00:00",
  "sources": [
   {
    "name": "N1",
@@ -97,6 +97,24 @@
    "url": "https://n1info.rs/vesti/nuns-hitno-procesuirati-odgovorne-za-pretnje-zoranu-gavrilovicu-i-ivanu-radaku/",
    "title": "NUNS: Hitno procesuirati odgovorne za pretnje Zoranu Gavriloviću i Ivanu Radaku",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/pretnje-smrcu-novinaru-ivanu-radaku-zbog-izvestavanja-o-ekspu/",
+   "title": "Pretnje smrću novinaru Ivanu Radaku zbog izveštavanja o Ekspu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/nove-pretnje-smrcu-uredniku-forbsa-ivanu-radaku-zbog-stavova-o-ekspu-anem-zahteva-hitnu-reakciju-nadleznih/",
+   "title": "Nove pretnje smrću uredniku Forbsa Ivanu Radaku zbog stavova o Ekspu, ANEM zahteva hitnu reakciju nadležnih",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/ivan-radak-pretnje-smrcu-ekspo/",
+   "title": "Pretnje smrću novinaru Ivanu Radaku zbog izveštavanja o Ekspu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -108,7 +126,10 @@
   "UNS: Kazniti odgovornog za pretnje redakciji portala Kosovo onlajn",
   "Pretnje smrću Zoranu Gavriloviću zbog prijava protiv TV Informer",
   "ANEM: Pretnje smrću Zoranu Gavriloviću zbog prijava protiv Informera, tražimo hitnu reakciju nadležnih",
-  "NUNS: Hitno procesuirati odgovorne za pretnje Zoranu Gavriloviću i Ivanu Radaku"
+  "NUNS: Hitno procesuirati odgovorne za pretnje Zoranu Gavriloviću i Ivanu Radaku",
+  "Pretnje smrću novinaru Ivanu Radaku zbog izveštavanja o Ekspu",
+  "Nove pretnje smrću uredniku Forbsa Ivanu Radaku zbog stavova o Ekspu, ANEM zahteva hitnu reakciju nadležnih",
+  "Pretnje smrću novinaru Ivanu Radaku zbog izveštavanja o Ekspu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -121,6 +142,6 @@
   "alt": "The New York Times",
   "link": "https://unsplash.com/@visuals"
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 8,
+ "boost": 1.6
 }
