@@ -38,7 +38,7 @@ jobs:
           printf '%s' "$meta" > /tmp/meta.json
           out=$(curl -sS -X PUT "$A" -H "Authorization: Bearer $CF_TOKEN" \
             -F "metadata=@/tmp/meta.json;type=application/json" \
-            -F "worker.js=@cloudflare/dm-worker.js;type=application/javascript+module")
+            -F "worker.js=@cloudflare/dm-worker.js;filename=worker.js;type=application/javascript+module")
           rm -f /tmp/meta.json
           echo "$out" | python3 -c 'import json,sys; j=json.load(sys.stdin); print("uspeh:", j.get("success"), j.get("errors"))'
           echo "$out" | grep -q '"success":true'
