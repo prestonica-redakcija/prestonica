@@ -37,7 +37,7 @@
   "alta banka deponenti"
  ],
  "published": "2026-12-09T11:01:46.519629+00:00",
- "updated": "2026-12-10T09:55:06.900257+00:00",
+ "updated": "2026-12-10T10:10:03.384838+00:00",
  "sources": [
   {
    "name": "B92",
@@ -74,6 +74,12 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1679345/novac-stigao-vise-22-600-klijenata-alta-banke-postanska-stedionica-objavila-najnovije-podatke",
    "title": "NOVAC STIGAO DO VIŠE OD 22.600 KLIJENATA ALTA BANKE: Poštanska štedionica objavila najnovije podatke",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305096/banka-postanska-stedionica-isplaceno-8420-odsto-osiguranih-sredstava-alta-banke-28631-milion-evra/vest",
+   "title": "Banka Poštanska štedionica: Isplaćeno 84,20 odsto osiguranih sredstava Alta banke - 286,31 milion evra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -82,7 +88,8 @@
   "Banka Poštanska štedionica: Isplaćeno 83,14 odsto osiguranih sredstava Alta banke u stačaju - 282,71 milion evra",
   "OGLASILA SE POŠTANSKA ŠTEDIONICA: Više od 83 odsto osiguranih depozita Alta banke već je isplaćeno",
   "Klijentima Alta banke dosad isplaćeno 286,3 miliona evra osiguranih sredstava",
-  "NOVAC STIGAO DO VIŠE OD 22.600 KLIJENATA ALTA BANKE: Poštanska štedionica objavila najnovije podatke"
+  "NOVAC STIGAO DO VIŠE OD 22.600 KLIJENATA ALTA BANKE: Poštanska štedionica objavila najnovije podatke",
+  "Banka Poštanska štedionica: Isplaćeno 84,20 odsto osiguranih sredstava Alta banke - 286,31 milion evra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +101,6 @@
   "local": true,
   "alt": "Poštanska štedionica isplatila 282,71 milion evra osiguranih depozita Alta banke"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
