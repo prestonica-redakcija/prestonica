@@ -35,17 +35,31 @@
   "kada stiže penzija"
  ],
  "published": "2026-12-10T08:55:39.614708+00:00",
- "updated": "2026-12-10T08:55:39.614708+00:00",
+ "updated": "2026-12-10T09:10:29.780357+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/ekonomija/vesti/1679321/banka-postanska-stedionica-bankomati-isplata-novca-penzije-srbija-najnovije-vesti",
    "title": "BPŠ SAOPŠTILA VAŽNE VESTI: Dostupno više od 1.740 lokacija i preko 700 bankomata za isplatu penzija",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305077/banka-postanska-stedionica-dostupno-vise-od-1740-lokacija-i-preko-700-bankomata-za-isplatu-penzija/vest",
+   "title": "Banka Poštanska štedionica: Dostupno više od 1.740 lokacija i preko 700 bankomata za isplatu penzija",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/novcanik/4448813-vazna-informacija-za-penzionere-za-isplatu-penzija-bps-dostupno-vise-od-1740-lokacija-i-preko-700-bankomata",
+   "title": "Važna informacija za penzionere: Za isplatu penzija BPŠ dostupno više od 1.740 lokacija i preko 700 bankomata",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "BPŠ SAOPŠTILA VAŽNE VESTI: Dostupno više od 1.740 lokacija i preko 700 bankomata za isplatu penzija"
+  "BPŠ SAOPŠTILA VAŽNE VESTI: Dostupno više od 1.740 lokacija i preko 700 bankomata za isplatu penzija",
+  "Banka Poštanska štedionica: Dostupno više od 1.740 lokacija i preko 700 bankomata za isplatu penzija",
+  "Važna informacija za penzionere: Za isplatu penzija BPŠ dostupno više od 1.740 lokacija i preko 700 bankomata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,5 +70,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Isplata penzija: BPŠ i Pošta Srbije nude više od 1.740 isplatnih lokacija"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
