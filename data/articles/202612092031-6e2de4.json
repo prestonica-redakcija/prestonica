@@ -34,7 +34,7 @@
   "akutne respiratorne infekcije decembar 2026"
  ],
  "published": "2026-12-09T19:31:07.804597+00:00",
- "updated": "2026-12-09T21:15:12.235533+00:00",
+ "updated": "2026-12-10T06:25:40.670749+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,13 +59,20 @@
    "url": "https://beta.rs/content/257429-respiratorne-infekcije-u-beogradu-u-porastu-opao-broj-obolelih-od-gripa",
    "title": "Respiratorne infekcije u Beogradu u porastu, opao broj obolelih od gripa",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448717-respiratorne-infekcije-u-beogradu-porasle-6-odsto-najvise-obolelih-medju-decom-i-mladima",
+   "title": "Respiratorne infekcije u Beogradu porasle 6 odsto: Najviše obolelih među decom i mladima",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Tokom prve nedelje decembra u Beogradu 9.661 obolela osoba od respiratornih infekcija",
   "U Beogradu porastao broj obolelih od respiratornih infekcija, opao broj oboljenja sličnih gripu",
   "U Beogradu porastao broj obolelih od respiratornih infekcija, opao broj oboljenja sličnih gripu",
-  "Respiratorne infekcije u Beogradu u porastu, opao broj obolelih od gripa"
+  "Respiratorne infekcije u Beogradu u porastu, opao broj obolelih od gripa",
+  "Respiratorne infekcije u Beogradu porasle 6 odsto: Najviše obolelih među decom i mladima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "alt": "A doctor in a white coat talking to a patient in a hospital bed",
   "link": "https://unsplash.com/@nci"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

@@ -42,17 +42,24 @@
   "sneg vranje danas"
  ],
  "published": "2026-12-09T06:48:59.646748+00:00",
- "updated": "2026-12-09T06:48:59.646748+00:00",
+ "updated": "2026-12-10T06:25:40.670749+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/drustvo/304711/putevi-u-srbiji-prohodni-na-pojedinim-deonicama-ima-raskvasenog-snega-do-pet-centimetara/vest",
    "title": "Putevi u Srbiji prohodni, na pojedinim deonicama ima raskvašenog snega do pet centimetara",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/305030/putevi-u-srbiji-prohodni-na-nekim-deonicama-ima-raskvasenog-snega-do-pet-centimetara/vest",
+   "title": "Putevi u Srbiji prohodni, na nekim deonicama ima raskvašenog snega do pet centimetara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Putevi u Srbiji prohodni, na pojedinim deonicama ima raskvašenog snega do pet centimetara"
+  "Putevi u Srbiji prohodni, na pojedinim deonicama ima raskvašenog snega do pet centimetara",
+  "Putevi u Srbiji prohodni, na nekim deonicama ima raskvašenog snega do pet centimetara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
   "local": false,
   "alt": "time lapse photography of cars on road between trees during night time",
   "link": "https://unsplash.com/@ljubazarkovic"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

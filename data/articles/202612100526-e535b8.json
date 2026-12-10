@@ -38,7 +38,7 @@
   "temperatura beograd danas"
  ],
  "published": "2026-12-10T04:26:49.578198+00:00",
- "updated": "2026-12-10T04:26:49.578198+00:00",
+ "updated": "2026-12-10T06:25:40.670749+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -51,11 +51,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4448565-danas-oblacno-mestimicno-sa-kisom-najvisa-dnevna-do-8-c",
    "title": "Danas oblačno, mestimično sa kišom: Najviša dnevna do 8 °C",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/305022/u-srbiji-danas-oblacno-i-toplije-najvisa-temperatura-do-osam-stepeni/vest",
+   "title": "U Srbiji danas oblačno i toplije, najviša temperatura do osam stepeni",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U Srbiji danas oblačno sa kišom, u pojedinim krajevima moguća poledica, na planinama sneg",
-  "Danas oblačno, mestimično sa kišom: Najviša dnevna do 8 °C"
+  "Danas oblačno, mestimično sa kišom: Najviša dnevna do 8 °C",
+  "U Srbiji danas oblačno i toplije, najviša temperatura do osam stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +81,7 @@
    "ozbiljnost": "srednja",
    "opis": "Broj 8 iz naslova nema u tekstu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

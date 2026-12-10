@@ -32,7 +32,7 @@
   "isplata penzija zaposleni"
  ],
  "published": "2026-12-09T16:54:20.081040+00:00",
- "updated": "2026-12-10T05:26:15.664255+00:00",
+ "updated": "2026-12-10T06:25:40.670749+00:00",
  "sources": [
   {
    "name": "N1",
@@ -75,6 +75,12 @@
    "url": "https://biznis.telegraf.rs/novcanik/4448709-danas-pocinje-isplata-novembarskih-penzija-posta-spremna-za-saltere-i-dostavu",
    "title": "Danas počinje isplata novembarskih penzija: Pošta spremna za šaltere i dostavu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305023/danas-pocinje-isplata-novembarskih-penzija-korisnicima-iz-kategorije-zaposlenih/vest",
+   "title": "Danas počinje isplata novembarskih penzija korisnicima iz kategorije zaposlenih",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -84,7 +90,8 @@
   "Oglasila se Pošta Srbije uoči sutrašnje isplate penzija!",
   "Sutra počinje isplata novembarskih penzija korisnicima iz kategorije zaposlenih",
   "Pošta Srbije spremna za isplatu novembarskih penzija",
-  "Danas počinje isplata novembarskih penzija: Pošta spremna za šaltere i dostavu"
+  "Danas počinje isplata novembarskih penzija: Pošta spremna za šaltere i dostavu",
+  "Danas počinje isplata novembarskih penzija korisnicima iz kategorije zaposlenih"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,8 +104,8 @@
   "link": "https://commons.wikimedia.org/wiki/File:Banka_po%C5%A1tanska_%C5%A1tedionica,_Pan%C4%8Devo.jpg",
   "alt": "Pošta Srbije i Poštanska štedionica: isplata novembarskih penzija počinje sutra"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-10T05:26:15.664255+00:00",
  "verzija": 2
 }
