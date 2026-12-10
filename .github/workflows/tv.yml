@@ -1,0 +1,41 @@
+# Prestonica TV: postavlja i ažurira 24/7 kanal na serveru (tv/).
+# Pokreće se ručno (Actions > Prestonica TV > Run workflow) i sam posle svake izmene u tv/ na main.
+# Tajne: TV_SERVER (IP adresa servera), TV_SSH_KEY (privatni SSH ključ za root), YOUTUBE_STREAM_KEY,
+# ELEVENLABS_KEY; ANTHROPIC_API_KEY i YOUTUBE_API_KEY već postoje.
+name: Prestonica TV
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tv/**", ".github/workflows/tv.yml"]
+concurrency: { group: tv, cancel-in-progress: false }
+jobs:
+  postavi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Postavljanje na server
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+          YOUTUBE_STREAM_KEY: ${{ secrets.YOUTUBE_STREAM_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+        run: |
+          if [ -z "$TV_SERVER" ] || [ -z "$TV_SSH_KEY" ]; then echo "Server još nije podešen (TV_SERVER, TV_SSH_KEY): preskačem."; exit 0; fi
+          if [ -z "$YOUTUBE_STREAM_KEY" ]; then echo "::error::Nema YOUTUBE_STREAM_KEY"; exit 1; fi
+          mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
+          ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
+          {
+            echo "YOUTUBE_STREAM_KEY=$YOUTUBE_STREAM_KEY"
+            echo "YOUTUBE_API_KEY=$YOUTUBE_API_KEY"
+            echo "ANTHROPIC_API_KEY=$ANTHROPIC_API_KEY"
+            echo "ELEVENLABS_KEY=$ELEVENLABS_KEY"
+            echo "KANALI=UCghngrfQwzJ4aaPZ-UgNIZQ:zvanični prenos Narodne skupštine"
+            echo "BITRATE=6000k"
+          } > tv.env
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" 'curl -fsSL https://raw.githubusercontent.com/prestonica-redakcija/prestonica/main/tv/postavi.sh | bash'
+          scp -i ~/.ssh/tv tv.env root@"$TV_SERVER":/opt/prestonica/tv/.env
+          rm -f tv.env
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cd /opt/prestonica/tv && chmod 600 .env && docker compose up -d --build && sleep 20 && docker compose ps && docker compose logs --tail 30'

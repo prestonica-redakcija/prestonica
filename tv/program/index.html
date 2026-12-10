@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="sr" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<title>Prestonica TV - program</title>
+<!-- Izlaz kanala: Chromium na serveru prikazuje ovu stranicu u 1920x1080, ffmpeg je šalje na YouTube.
+     Stanje (šta je na programu, vesti, rezime) čita iz /stanje.json koji piše tv/rezija.py. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#e0283e;--amber:#f2b233;--navy:#0b1430}
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#050913;cursor:none}
+.tv{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;color:#fff;font-family:"Inter Tight",Arial,sans-serif;background:#050913}
+#vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000;opacity:0;transition:opacity .6s}
+#vid.on{opacity:1}
+.cue{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.clipbox{position:absolute;right:64px;top:300px;width:760px;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.clipbox video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.clipbox p{margin:0;padding:18px 24px;font:700 28px/1.25 "Inter Tight";background:#0b1430}
+.clipbox p b{color:#ff8a98;margin-right:12px}
+
+.L{position:absolute;inset:0}
+.bgimg{position:absolute;inset:-4%;background-size:cover;background-position:center;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.08) translate(-1.5%,-1%)}}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,9,19,.55) 0,rgba(5,9,19,0) 22%,rgba(5,9,19,0) 60%,rgba(5,9,19,.85) 100%)}
+.bug{position:absolute;left:64px;top:52px;display:flex;align-items:center;gap:18px;z-index:5}
+.wm{font:800 44px/1 "Playfair Display",Georgia,serif;letter-spacing:.01em;text-shadow:0 2px 18px rgba(0,0,0,.4)}
+.wm i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--red);margin-left:4px}
+.tvtag{font:700 20px/1 "Inter Tight";padding:8px 10px;border:2px solid rgba(255,255,255,.85);border-radius:6px}
+.stat{position:absolute;right:64px;top:52px;display:flex;align-items:center;gap:14px;z-index:5}
+.pill{display:flex;align-items:center;gap:12px;font:800 26px/1 "Inter Tight";padding:12px 20px;border-radius:8px;background:var(--red)}
+.pill i{width:14px;height:14px;border-radius:50%;background:#fff;animation:bl 1.4s ease-in-out infinite}
+.pill.am{background:var(--amber);color:#1b1300}.pill.am i{background:#1b1300}
+.pill.nv{background:#223a7a}
+@keyframes bl{50%{opacity:.25}}
+.clk{font:600 30px/1 "Inter Tight";font-variant-numeric:tabular-nums;padding:12px 18px;border-radius:8px;background:rgba(5,9,19,.62)}
+.tick{position:absolute;left:0;right:0;bottom:0;height:76px;display:flex;background:#0b1430;z-index:6;border-top:3px solid var(--red)}
+.tick .lab{flex:none;display:flex;align-items:center;padding:0 30px;font:800 26px "Inter Tight";background:var(--red)}
+.tick .run{position:relative;flex:1;overflow:hidden}
+.tick .row{position:absolute;top:0;height:100%;display:flex;align-items:center;white-space:nowrap;font:500 28px "Inter Tight";animation:cr 90s linear infinite}
+.tick .row span{padding:0 28px}.tick .row b{color:#ff8a98;font-weight:700;margin-right:12px}
+.tick .row span+span{border-left:2px solid rgba(255,255,255,.25)}
+@keyframes cr{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tick .url{flex:none;display:flex;align-items:center;padding:0 30px;font:700 24px "Inter Tight";background:#16224a}
+/* live */
+.l3{position:absolute;left:64px;bottom:128px;z-index:5;animation:in .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateX(-40px)}}
+.l3 .nm{display:inline-block;font:800 64px/1 "Inter Tight";letter-spacing:-.01em;padding:22px 34px 20px 30px;background:#fff;color:#0b1430;border-left:12px solid var(--red)}
+.l3 .ro{display:block;width:max-content;font:600 30px/1 "Inter Tight";padding:16px 34px 16px 42px;background:#0b1430}
+.l3 .tp{display:block;width:max-content;font:700 26px/1 "Inter Tight";padding:12px 34px 12px 42px;background:var(--red)}
+.srcn{position:absolute;right:64px;bottom:100px;font:500 20px "Inter Tight";opacity:.8;z-index:5}
+.since{position:absolute;left:64px;top:122px;font:600 24px "Inter Tight";padding:8px 14px;background:rgba(5,9,19,.62);border-radius:6px;font-variant-numeric:tabular-nums;z-index:5}
+/* full-screen panels */
+.navybg{position:absolute;inset:0;background:radial-gradient(1200px 700px at 78% 30%,#1b2d63 0,#0b1430 55%,#060a17 100%)}
+.lines{position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 46px)}
+.kick{font:700 28px/1 "Inter Tight";color:#ff8a98}
+.big{font:800 84px/1.02 "Inter Tight";letter-spacing:-.02em;margin:18px 0 0}
+.cd{font:700 200px/1 "Inter Tight";font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.agenda{position:absolute;right:64px;top:210px;width:640px;padding:36px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px}
+.agenda h4{margin:0 0 18px;font:700 30px "Inter Tight"}
+.agenda li{font:500 28px/1.3 "Inter Tight";margin:0 0 18px;padding-left:6px}
+.agenda ol{margin:0;padding-left:36px}
+/* news */
+.nw{position:absolute;inset:0}
+.nw .bgimg{inset:-4% -4% -4% 34%}
+.nw .fade{position:absolute;inset:0;background:linear-gradient(90deg,#0b1430 0,#0b1430 36%,rgba(11,20,48,.75) 50%,rgba(11,20,48,0) 70%),linear-gradient(0deg,rgba(5,9,19,.7),transparent 40%)}
+.nw .txt{position:absolute;left:64px;top:220px;width:920px}
+.rub{display:inline-block;font:800 24px/1 "Inter Tight";padding:10px 14px;background:var(--red);border-radius:4px}
+.hl{font:800 64px/1.06 "Inter Tight";letter-spacing:-.015em;margin:24px 0 0;text-wrap:balance}
+.ld{font:500 30px/1.38 "Inter Tight";color:#cdd5ea;margin:24px 0 0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.prog{position:absolute;left:64px;top:174px;display:flex;gap:8px;width:920px}
+.prog span{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.22);overflow:hidden}
+.prog span.d{background:#fff}
+.prog span.c::after{content:"";display:block;height:100%;background:#fff;animation:pg var(--dur) linear forwards}
+@keyframes pg{from{width:0}to{width:100%}}
+.next{position:absolute;right:64px;bottom:128px;width:560px;padding:24px 28px;background:rgba(5,9,19,.78);border-radius:12px;border-left:6px solid var(--amber)}
+.next b{display:block;font:700 22px "Inter Tight";color:var(--amber);margin-bottom:10px}
+.next div{font:600 26px/1.3 "Inter Tight"}
+.brk{position:absolute;left:64px;top:122px;font:700 26px "Inter Tight";color:var(--amber);font-variant-numeric:tabular-nums}
+/* recap */
+.tl{position:absolute;left:64px;top:300px;width:1000px}
+.tl .ev{display:grid;grid-template-columns:130px 40px 1fr;align-items:start;margin-bottom:26px}
+.tl .t{font:700 32px "Inter Tight";font-variant-numeric:tabular-nums;color:#ff8a98}
+.tl .dot{width:18px;height:18px;border-radius:50%;background:#fff;margin-top:9px;box-shadow:0 0 0 6px rgba(255,255,255,.12)}
+.tl .x{font:600 34px/1.25 "Inter Tight"}
+.tl .x small{display:block;font:500 24px "Inter Tight";color:#aab6d3;margin-top:4px}
+.spk{position:absolute;right:64px;top:300px;width:700px;padding:36px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px}
+.spk h4{margin:0 0 26px;font:700 30px "Inter Tight"}
+.bar{display:grid;grid-template-columns:220px 1fr 90px;align-items:center;gap:16px;margin-bottom:22px;font:600 26px "Inter Tight"}
+.bar i{display:block;height:26px;border-radius:4px}
+.bar span{text-align:right;font-variant-numeric:tabular-nums}
+/* post */
+.cards{position:absolute;left:64px;right:64px;top:310px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.cd3{padding:36px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;}
+.cd3 h4{margin:0 0 20px;font:800 34px "Inter Tight";color:#fff}
+.cd3 h4::before{content:"";display:block;width:56px;height:6px;background:var(--red);margin-bottom:22px}
+.cd3 li{font:500 28px/1.32 "Inter Tight";margin-bottom:16px;color:#dbe2f3}
+.cd3 ul{margin:0;padding-left:30px}
+.clips{position:absolute;left:64px;right:64px;bottom:128px;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.clip{border-radius:12px;overflow:hidden;background:rgba(255,255,255,.07)}
+.clip div{position:relative;height:170px;background-size:cover;background-position:center}
+.clip span{position:absolute;left:16px;bottom:14px;font:800 24px "Inter Tight";padding:6px 12px;background:var(--red);border-radius:4px}
+.clip p{margin:0;padding:16px 20px;font:600 26px/1.25 "Inter Tight"}
+.clip.more{display:flex;align-items:center;border:2px dashed rgba(255,255,255,.25);background:none}
+.clip.more b{color:#ff8a98}
+.ttl{position:absolute;left:64px;top:170px}
+.ttl .big{font-size:72px;margin-top:12px}
+/* loop */
+.wall{position:absolute;left:64px;right:64px;top:170px;bottom:128px;display:grid;grid-template-columns:1.35fr 1fr;gap:28px}
+.hero{position:relative;border-radius:14px;overflow:hidden}
+.hero .bgimg{inset:0}
+.hero .g{position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,9,19,.92) 0,rgba(5,9,19,.2) 60%)}
+.hero .c{position:absolute;left:40px;right:40px;bottom:36px}
+.hero .hl{font-size:56px;margin-top:18px}
+.side{display:grid;grid-template-rows:repeat(4,1fr) auto;gap:14px}
+.it{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;background:rgba(255,255,255,.06);border-radius:12px;overflow:hidden}
+.it div:first-child{height:100%;background-size:cover;background-position:center}
+.it p{margin:0;padding:12px 20px 12px 0;font:600 27px/1.22 "Inter Tight"}
+.it p b{display:block;font:700 18px "Inter Tight";color:#ff8a98;margin-bottom:6px;text-transform:uppercase;letter-spacing:.04em}
+.sch{display:flex;align-items:center;gap:20px;padding:20px 24px;background:var(--red);border-radius:12px;font:700 28px "Inter Tight"}
+.sch small{font:600 22px "Inter Tight";opacity:.9;display:block}
+.wipe{position:absolute;inset:0;z-index:20;pointer-events:none;background:var(--red);transform:translateX(-101%)}
+.wipe.go{animation:wp .9s cubic-bezier(.7,0,.3,1)}
+@keyframes wp{0%{transform:translateX(-101%)}45%,55%{transform:translateX(0)}100%{transform:translateX(101%)}}
+@media(prefers-reduced-motion:reduce){.bgimg,.tick .row,.pill i,.l3{animation:none}.wipe.go{animation:none}}
+
+</style>
+</head>
+<body>
+<div class="tv" id="tv">
+  <video id="vid" muted playsinline></video>
+  <div id="scene" class="L"></div>
+  <div class="bug"><div class="wm">PRESTONICA<i></i></div><div class="tvtag">TV</div></div>
+  <div class="stat"><div id="pill" class="pill nv"><i></i><span>24/7</span></div><div class="clk" id="clk">--:--:--</div></div>
+  <div class="tick"><div class="lab">VESTI</div><div class="run"><div class="row" id="tickRow"></div></div><div class="url">prestonica.rs</div></div>
+  <div class="wipe" id="wipe"></div>
+</div>
+<audio id="muz" loop></audio>
+<script src="hls.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const two=n=>String(n).padStart(2,'0');
+const TZ='Europe/Belgrade';
+const hm=iso=>{try{return new Date(iso).toLocaleTimeString('sr-RS',{timeZone:TZ,hour:'2-digit',minute:'2-digit'})}catch(e){return ''}};
+const RUB={politika:'Politika',ekonomija:'Ekonomija',drustvo:'Društvo',svet:'Svet',mediji:'Mediji',hronika:'Hronika',kultura:'Kultura',sport:'Sport'};
+const img=u=>!u?'':(/^(https?:|slike\/)/.test(u)?u:'https://prestonica.rs/'+u.replace(/^\//,''));
+const bg=u=>u?`background-image:url('${esc(img(u))}')`:'background:linear-gradient(135deg,#16224a,#0b1430)';
+const MUZ=['muzika/A-puls.mp3','muzika/B-nocni-grad.mp3','muzika/C-istraga.mp3'];
+
+let S={stanje:'petlja',vesti:[]},cur='',sig='',nT=null,hls=null,vidSrc='';
+
+// sat i odbrojavanja: svaki element sa data-do (ISO vreme) prikazuje koliko je ostalo
+function tick(){const d=new Date();$('clk').textContent=d.toLocaleTimeString('sr-RS',{timeZone:TZ,hour12:false});
+ document.querySelectorAll('[data-do]').forEach(el=>{let s=Math.max(0,Math.floor((new Date(el.dataset.do)-d)/1000));
+  el.textContent=s>=3600?Math.floor(s/3600)+':'+two(Math.floor(s/60)%60)+':'+two(s%60):two(Math.floor(s/60))+':'+two(s%60)});
+ document.querySelectorAll('[data-od]').forEach(el=>{let s=Math.max(0,Math.floor((d-new Date(el.dataset.od))/1000));
+  el.textContent=Math.floor(s/3600)+':'+two(Math.floor(s/60)%60)+':'+two(s%60)})}
+setInterval(tick,1000);
+
+function ticker(v){const h=(v||[]).slice(0,14).map(a=>'<span><b>'+esc(RUB[a.s]||'Vesti')+'</b>'+esc(a.t)+'</span>').join('');
+ if(h&&$('tickRow').dataset.h!==h){$('tickRow').dataset.h=h;$('tickRow').innerHTML=h+h}}
+
+function video(src){const v=$('vid');
+ if(!src){if(hls){hls.destroy();hls=null}v.removeAttribute('src');v.load();v.classList.remove('on');vidSrc='';return}
+ if(src===vidSrc){v.classList.add('on');return}
+ vidSrc=src;if(hls){hls.destroy();hls=null}
+ if(window.Hls&&Hls.isSupported()){hls=new Hls({liveSyncDurationCount:3,maxBufferLength:20});hls.loadSource(src);hls.attachMedia(v);
+  hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal){setTimeout(()=>{vidSrc='';video(S.video)},5000)}})}
+ else v.src=src;
+ v.muted=false;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})});v.classList.add('on')}
+
+function muzika(on){const a=$('muz');
+ if(!on){a.pause();return}
+ if(!a.src||a.paused){a.src=MUZ[Math.floor(Date.now()/3.6e6)%MUZ.length];a.volume=.35;a.play().catch(()=>{})}}
+
+const sledi=()=>S.sledeci?`<div class="sch"><div><small>Sledeći prenos</small>${esc(S.sledeci.naslov)}, ${esc(S.sledeci.kada_tekst||hm(S.sledeci.kada))}</div></div>`:'';
+const pauzaRed=()=>S.nastavak?`Pauza u radu · nastavak za <span data-do="${esc(S.nastavak)}">--:--</span>`:'Pauza u radu Skupštine';
+
+const DRAW={
+ najava:()=>{const d=S.dogadjaj||{};return `
+  <div class="bgimg" style="${bg(d.slika||'slike/skupstina.jpg')};filter:brightness(.35) saturate(.7)"></div><div class="lines"></div>
+  <div style="position:absolute;left:64px;top:230px;width:1060px">
+   <div class="kick">${esc(d.najava||'Uskoro uživo')}</div>
+   <div class="big">${esc(d.naslov||'Prenos uživo')}</div>
+   ${d.pocetak?`<div style="display:flex;align-items:end;gap:36px;margin-top:40px"><div class="cd" data-do="${esc(d.pocetak)}">--:--</div><div style="font:600 34px/1.3 'Inter Tight';padding-bottom:26px;color:#cdd5ea">do početka<br>prenosa u ${esc(hm(d.pocetak))}</div></div>`:''}
+  </div>
+  ${(d.dnevni_red||[]).length?`<div class="agenda"><h4>Danas pratimo</h4><ol>${d.dnevni_red.slice(0,5).map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
+   <div style="font:500 24px/1.35 'Inter Tight';color:#aab6d3;margin-top:24px">Ceo prenos, tekst i rezime posle sednice na prestonica.rs</div></div>`:''}`},
+ uzivo:()=>{const d=S.dogadjaj||{},g=S.govornik;return `
+  <div class="shade"></div>
+  ${d.pocetak_prenosa?`<div class="since">${esc(d.kratko||'Uživo')} · u toku <span data-od="${esc(d.pocetak_prenosa)}">0:00:00</span></div>`:''}
+  <div class="l3" id="l3">${g&&g.ime?`<span class="nm">${esc(g.ime)}</span>${g.uloga?`<span class="ro">${esc(g.uloga)}</span>`:''}`:`<span class="nm" style="font-size:48px">${esc(d.naslov||'Uživo')}</span>`}${d.tema?`<span class="tp">${esc(d.tema)}</span>`:''}</div>
+  <div class="srcn">Snimak: ${esc(d.izvor||'zvanični prenos Narodne skupštine')}</div>`},
+ vesti:i=>{const N=(S.vesti||[]).slice(0,8);if(!N.length)return DRAW.petlja();const a=N[i%N.length];return `
+  <div class="nw"><div class="bgimg" style="${bg(a.i)}"></div><div class="fade"></div>
+  <div class="brk">${pauzaRed()}</div>
+  <div class="prog">${N.map((_,j)=>`<span class="${j<i%N.length?'d':j===i%N.length?'c':''}" style="--dur:9s"></span>`).join('')}</div>
+  <div class="txt"><div style="display:flex;gap:16px;align-items:center"><span class="rub" style="background:#fff;color:#0b1430">Srbija danas</span><span class="rub">${esc(RUB[a.s]||'Vesti')}</span></div>
+   <div class="hl">${esc(a.t)}</div><div class="ld">${esc(a.l)}</div></div>
+  <div class="next"><b>Sledi</b><div>${esc(N[(i+1)%N.length].t)}</div></div></div>`},
+ rezime:()=>{const r=S.rezime||{};const c=(r.isecci||[])[0];return `
+  <div class="navybg"></div><div class="lines"></div>
+  <div class="brk">${pauzaRed()}</div>
+  <div style="position:absolute;left:64px;top:182px"><div class="big" style="font-size:66px;margin:0">${esc(r.naslov||'Do sada u Skupštini')}</div></div>
+  <div class="tl" style="width:${c?960:1700}px">${(r.dogadjaji||[]).slice(0,5).map(e=>`<div class="ev"><div class="t">${esc(e.t)}</div><div class="dot"></div><div class="x">${esc(e.naslov)}${e.opis?`<small>${esc(e.opis)}</small>`:''}</div></div>`).join('')}</div>
+  ${c?`<div class="clipbox"><video id="clip" playsinline></video><p id="clipcap"></p></div>`:''}`},
+ posle:()=>{const r=S.rezime||{};return `
+  <div class="navybg"></div><div class="lines"></div>
+  <div class="ttl"><div class="kick">${esc(r.kraj_tekst||'Prenos je završen')}</div><div class="big">${esc(r.naslov_posle||'Šta se danas desilo u Skupštini')}</div></div>
+  <div class="cards">
+   <div class="cd3"><h4>Odlučeno</h4><ul>${(r.odluke||['Bez glasanja na ovoj sednici']).slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+   <div class="cd3"><h4>Ključni trenuci</h4><ul>${(r.dogadjaji||[]).slice(0,4).map(e=>`<li>${esc(e.t)} ${esc(e.naslov)}</li>`).join('')}</ul></div>
+   <div class="cd3"><h4>Šta sledi</h4><ul>${(r.sledi||['Ceo snimak i tekst na prestonica.rs']).slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+  </div>
+  ${(r.isecci||[]).length?`<div class="clipbox" style="top:auto;bottom:128px;left:64px;right:auto;width:600px"><video id="clip" playsinline></video><p id="clipcap"></p></div>`:''}`},
+ petlja:()=>{const V=(S.vesti||[]);if(!V.length)return '<div class="navybg"></div><div class="lines"></div>';const h=V[0],s=V.slice(1,5);return `
+  <div class="navybg"></div>
+  <div class="wall"><div class="hero"><div class="bgimg" style="${bg(h.i)}"></div><div class="g"></div><div class="c"><span class="rub">${esc(RUB[h.s]||'Vesti')}</span><div class="hl">${esc(h.t)}</div></div></div>
+   <div class="side" style="grid-template-rows:repeat(${s.length},1fr) auto">${s.map(a=>`<div class="it"><div style="${bg(a.i)}"></div><p><b>${esc(RUB[a.s]||'Vesti')}</b>${esc(a.t)}</p></div>`).join('')}
+   ${sledi()}</div></div>`}
+};
+const PILL={najava:['nv','USKORO'],uzivo:['','UŽIVO'],vesti:['am','PAUZA'],rezime:['am','PAUZA'],posle:['nv','POSLE PRENOSA'],petlja:['nv','24/7']};
+
+function klipovi(){const v=$('clip');if(!v)return;const L=(S.rezime||{}).isecci||[];let i=0;
+ const pusti=()=>{const c=L[i%L.length];$('clipcap').innerHTML=`<b>${esc(c.t)}</b>${esc(c.naslov)}`;v.src=c.src;v.muted=false;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})});i++};
+ v.onended=pusti;v.onerror=()=>setTimeout(pusti,2000);pusti()}
+
+function paint(k){clearTimeout(nT);
+ if(k==='vesti'){let i=0;const nx=()=>{$('scene').innerHTML=DRAW.vesti(i);tick();nT=setTimeout(()=>{i++;nx()},9000)};nx()}
+ else{$('scene').innerHTML=DRAW[k]();tick();klipovi();
+  if(k==='petlja'){nT=setTimeout(()=>paint('petlja'),60000)}}   // petlja se osvežava sa novim vestima
+ const p=$('pill');p.className='pill '+PILL[k][0];p.querySelector('span').textContent=PILL[k][1];
+ video(k==='uzivo'?S.video:null);
+ const zvuk=k==='uzivo'||((k==='rezime'||k==='posle')&&((S.rezime||{}).isecci||[]).length);
+ muzika(!zvuk)}
+
+function show(k){const w=$('wipe');w.classList.remove('go');void w.offsetWidth;w.classList.add('go');setTimeout(()=>paint(k),420)}
+
+async function poll(){try{const r=await fetch('/stanje.json?'+Date.now(),{cache:'no-store'});const n=await r.json();
+  const k=DRAW[n.stanje]?n.stanje:'petlja';const ns=n.v+'|'+k;
+  S=n;ticker(n.vesti);
+  if(k!==cur){cur=k;sig=ns;show(k)}
+  else if(ns!==sig){sig=ns;if(k==='uzivo'){const g=n.govornik;const l3=$('l3');if(l3){$('scene').innerHTML=DRAW.uzivo();tick()}video(n.video)}else if(k!=='vesti')paint(k)}
+ }catch(e){}
+ setTimeout(poll,2000)}
+poll();tick();
+}
+</script>
+</body>
+</html>
