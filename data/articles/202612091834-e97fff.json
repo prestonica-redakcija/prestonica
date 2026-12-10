@@ -34,16 +34,23 @@
   "narodna banka srbije kurs"
  ],
  "published": "2026-12-09T17:34:26.274382+00:00",
- "updated": "2026-12-09T17:34:26.274382+00:00",
+ "updated": "2026-12-10T02:13:00.396857+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/304924/srednji-kurs-dinara-za-evro-u-cetvrtak-1176728-dinara/vest",
    "title": "Srednji kurs dinara za evro u četvrtak 117,6728 dinara",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4448558-srednji-kurs-dinara-za-evro-u-cetvrtak-1176728-dinara",
+   "title": "Srednji kurs dinara za evro u četvrtak 117,6728 dinara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
+  "Srednji kurs dinara za evro u četvrtak 117,6728 dinara",
   "Srednji kurs dinara za evro u četvrtak 117,6728 dinara"
  ],
  "author": "Redakcija Prestonice",
@@ -55,5 +62,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Srednji kurs evra u četvrtak 117,6728 dinara, objavila NBS"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
