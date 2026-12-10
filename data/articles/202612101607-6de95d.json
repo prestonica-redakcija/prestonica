@@ -38,7 +38,7 @@
   "alta banka oduzeta dozvola"
  ],
  "published": "2026-12-10T15:07:59.659133+00:00",
- "updated": "2026-12-10T15:33:27.557921+00:00",
+ "updated": "2026-12-10T15:50:04.868029+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -63,13 +63,27 @@
    "url": "https://n1info.rs/biznis/zavrsena-promena-vlasnistva-nad-alta-bankom-bitolj-od-ponedeljka-redovno-radi/",
    "title": "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka redovno radi",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/10/alta-banka-bitolj-dobila-novog-vlasnika-od-ponedjeljka-radi-redovno?traffic_source=rss",
+   "title": "Alta banka Bitolj dobila novog vlasnika, od ponedjeljka radi redovno",
+   "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/novac/zavrsena-promena-vlasnistva-nad-alta-bankom-bitolj/",
+   "title": "Završena promena vlasništva nad Alta bankom Bitolj",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka normalno radi",
   "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka normalno radi",
   "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka normalno radi",
-  "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka redovno radi"
+  "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka redovno radi",
+  "Alta banka Bitolj dobila novog vlasnika, od ponedjeljka radi redovno",
+  "Završena promena vlasništva nad Alta bankom Bitolj"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +95,6 @@
   "local": true,
   "alt": "Komercijalna banka Skoplje postala vlasnik Alta banke Bitolj, rad od 14. decembra"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
