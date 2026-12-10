@@ -3327,3 +3327,6 @@ html.sada-lock,html.sada-lock body{overflow:hidden!important}
 /* kontrole u ugrađenom ekranu uvek ostaju traka na dnu, i posle uvećanja */
 html.uz-ekran .uz-player.uz-full .uz-ctrl,html.uz-ekran .uz-player:fullscreen .uz-ctrl{left:0;right:0;width:auto;bottom:0;transform:translateY(100%)}
 html.uz-ekran .uz-player.uz-full.uz-show .uz-ctrl,html.uz-ekran .uz-player.uz-full.uz-paused .uz-ctrl,html.uz-ekran .uz-player.uz-full:hover .uz-ctrl{transform:translateY(0)}
+
+/* Tester 10.12.2026: veca dugmad za prst na telefonu (najmanje 34 px; zamenjuje granu tester-2026-12-09) */
+@media (max-width:620px){.sada-fil button,.crumbs a,.pa-ask,.sada-t a,.poll-f a{min-height:34px;display:inline-flex;align-items:center}.f5-col li a{min-width:44px}}
