@@ -36,7 +36,7 @@
   "centar za lokalnu samoupravu"
  ],
  "published": "2026-12-10T07:56:10.410978+00:00",
- "updated": "2026-12-10T07:56:10.410978+00:00",
+ "updated": "2026-12-10T08:25:56.110661+00:00",
  "sources": [
   {
    "name": "N1",
@@ -55,12 +55,19 @@
    "url": "https://nova.rs/vesti/drustvo/radnici-komunalnih-preduzeca-bez-povecanja-zarada/",
    "title": "Radnici komunalnih preduzeća bez povećanja zarada",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/cls-i-sindikat-centar-beograd-odustao-od-povecanja-plata-komunalcima",
+   "title": "CLS i Sindikat Centar: Beograd odustao od povećanja plata komunalcima",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "CLS i Sindikat \"Centar\": Beograd odustao od povećanja zarada za radnike komunalnih preduzeća",
   "CLS i Sindikat Centar GSP: Bez dodatnih para za radnike komunalnih preduzeća",
-  "Radnici komunalnih preduzeća bez povećanja zarada"
+  "Radnici komunalnih preduzeća bez povećanja zarada",
+  "CLS i Sindikat Centar: Beograd odustao od povećanja plata komunalcima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Beograd: u četvrtom rebalansu budžeta nema povećanja zarada za komunalce"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

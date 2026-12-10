@@ -43,7 +43,7 @@
   "eps restrikcije struje decembar 2026"
  ],
  "published": "2026-12-09T07:48:26.964966+00:00",
- "updated": "2026-12-10T07:40:11.611375+00:00",
+ "updated": "2026-12-10T08:25:56.110661+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -80,6 +80,12 @@
    "url": "https://beta.rs/content/257436-vremenska-prognoza-za-cetvrtak-10-decembar-oblacno-mestimicno-kisa-upozorenje-na-led",
    "title": "Vremenska prognoza za četvrtak, 10. decembar: Oblačno, mestimično kiša, upozorenje na led",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448767-detaljna-prognoza-vremena-za-srbiju-do-20-decembra-poledica-i-dalje-preti-kisa-na-severu-a-padace-i-sneg",
+   "title": "Detaljna prognoza vremena za Srbiju do 20. decembra: Poledica i dalje preti! Kiša na severu, a padaće i sneg",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -88,7 +94,8 @@
   "Vremenska prognoza za danas: Oblačno i kišovito, u pojedinim krajevima poledica",
   "Danas hladno i kišovito, potreban oprez zbog poledice",
   "Naslovne strane za četvrtak, 10. decembar 2026. godine",
-  "Vremenska prognoza za četvrtak, 10. decembar: Oblačno, mestimično kiša, upozorenje na led"
+  "Vremenska prognoza za četvrtak, 10. decembar: Oblačno, mestimično kiša, upozorenje na led",
+  "Detaljna prognoza vremena za Srbiju do 20. decembra: Poledica i dalje preti! Kiša na severu, a padaće i sneg"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,8 +108,8 @@
   "alt": "Business newspaper article",
   "link": "https://unsplash.com/@codzilla_swiss"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-10T07:40:11.611375+00:00",
  "verzija": 2
 }
