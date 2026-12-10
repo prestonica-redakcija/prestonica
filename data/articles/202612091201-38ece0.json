@@ -37,7 +37,7 @@
   "alta banka deponenti"
  ],
  "published": "2026-12-09T11:01:46.519629+00:00",
- "updated": "2026-12-10T15:07:59.659133+00:00",
+ "updated": "2026-12-10T15:33:27.557921+00:00",
  "sources": [
   {
    "name": "B92",
@@ -110,6 +110,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4449072-oglasila-se-banka-postanska-stedionica-uspesno-zavrsena-dokapitalizacija",
    "title": "Oglasila se Banka Poštanska štedionica: Uspešno završena dokapitalizacija",
    "spektar": "vlast"
+  },
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/vesti/postanska-stedionica-uspesno-realizovana-dokapitalizacija-banke/",
+   "title": "Poštanska štedionica: Uspešno realizovana dokapitalizacija banke",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/postanska-stedionica-uspesno-realizovana-dokapitalizacija-banke",
+   "title": "Poštanska štedionica: Uspešno realizovana dokapitalizacija banke",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -124,7 +136,9 @@
   "Banka Poštanska štedionica uspešno realizovala dokapitalizaciju",
   "Banka Poštanska štedionica: Uspešno realizovana dokapitalizacija banke sprovođenjem 17. emisije običnih akcija",
   "Banka Poštanska štedionica: Uspešno realizovana dokapitalizacija banke sprovođenjem 17. emisije običnih akcija",
-  "Oglasila se Banka Poštanska štedionica: Uspešno završena dokapitalizacija"
+  "Oglasila se Banka Poštanska štedionica: Uspešno završena dokapitalizacija",
+  "Poštanska štedionica: Uspešno realizovana dokapitalizacija banke",
+  "Poštanska štedionica: Uspešno realizovana dokapitalizacija banke"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -136,6 +150,6 @@
   "local": true,
   "alt": "Poštanska štedionica isplatila 282,71 milion evra osiguranih depozita Alta banke"
  },
- "novo_od_pisanja": 10,
+ "novo_od_pisanja": 12,
  "boost": 1.6
 }
