@@ -42,7 +42,7 @@
   "ukcs porodilište višegradska"
  ],
  "published": "2026-12-09T13:17:56.027818+00:00",
- "updated": "2026-12-09T19:45:51.463680+00:00",
+ "updated": "2026-12-10T09:55:06.900257+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -73,6 +73,24 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4448615-porodiliste-gak-visegradska-privremeno-se-seli-u-zgradu-starog-urgentnog-centra",
    "title": "Porodilište GAK Višegradska privremeno se seli u zgradu starog Urgentnog centra",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/pacijentkinje-gak-visegradska-od-danas-ce-biti-operisane-u-ukcs/",
+   "title": "Pacijentkinje GAK Višegradska od danas će biti operisane u UKCS",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/danas-pocinju-operacije-pacijentkinja-iz-gak-visegradska-u-novoj-zgradi-ukcs/",
+   "title": "Danas počinju operacije pacijentkinja iz GAK Višegradska u novoj zgradi UKCS",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/pacijentkinje-iz-gak-visegradska-od-danas-ce-biti-operisane-u-novoj-zgradi-klinickog-centra/",
+   "title": "Pacijentkinje iz GAK Višegradska od danas će biti operisane u novoj zgradi Kliničkog centra",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -80,7 +98,10 @@
   "Doneta je odluka: Evo gde se privremeno seli porodilište GAK Višegradska",
   "Doneta odluka gde se seli porodilište GAK Višegradska",
   "Direktor GAK Višegradska potvrdio da se porodilište seli u zgradu starog Urgentnog centra",
-  "Porodilište GAK Višegradska privremeno se seli u zgradu starog Urgentnog centra"
+  "Porodilište GAK Višegradska privremeno se seli u zgradu starog Urgentnog centra",
+  "Pacijentkinje GAK Višegradska od danas će biti operisane u UKCS",
+  "Danas počinju operacije pacijentkinja iz GAK Višegradska u novoj zgradi UKCS",
+  "Pacijentkinje iz GAK Višegradska od danas će biti operisane u novoj zgradi Kliničkog centra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,6 +121,6 @@
    "opis": "Aleksandar Stefanović se razlikuje od češće verzije Aleksandar Stevanović (9 tekstova)"
   }
  ],
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }

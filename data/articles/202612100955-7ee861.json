@@ -35,7 +35,7 @@
   "kada stiže penzija"
  ],
  "published": "2026-12-10T08:55:39.614708+00:00",
- "updated": "2026-12-10T09:10:29.780357+00:00",
+ "updated": "2026-12-10T09:55:06.900257+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -54,12 +54,19 @@
    "url": "https://biznis.telegraf.rs/novcanik/4448813-vazna-informacija-za-penzionere-za-isplatu-penzija-bps-dostupno-vise-od-1740-lokacija-i-preko-700-bankomata",
    "title": "Važna informacija za penzionere: Za isplatu penzija BPŠ dostupno više od 1.740 lokacija i preko 700 bankomata",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/292265/bps-dostupno-vise-od-1740-lokacija-i-preko-700-bankomata-za-isplatu-penzija/vest",
+   "title": "Penzije dostupne na više od 1.740 lokacija širom Srbije: Evo gde možete podići novac",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "BPŠ SAOPŠTILA VAŽNE VESTI: Dostupno više od 1.740 lokacija i preko 700 bankomata za isplatu penzija",
   "Banka Poštanska štedionica: Dostupno više od 1.740 lokacija i preko 700 bankomata za isplatu penzija",
-  "Važna informacija za penzionere: Za isplatu penzija BPŠ dostupno više od 1.740 lokacija i preko 700 bankomata"
+  "Važna informacija za penzionere: Za isplatu penzija BPŠ dostupno više od 1.740 lokacija i preko 700 bankomata",
+  "Penzije dostupne na više od 1.740 lokacija širom Srbije: Evo gde možete podići novac"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +78,6 @@
   "local": true,
   "alt": "Isplata penzija: BPŠ i Pošta Srbije nude više od 1.740 isplatnih lokacija"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
