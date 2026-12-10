@@ -42,7 +42,7 @@
   "tužilaštvo za visokotehnološki kriminal pretnje novinarima"
  ],
  "published": "2026-12-09T11:31:45.922481+00:00",
- "updated": "2026-12-10T12:39:02.143406+00:00",
+ "updated": "2026-12-10T13:26:30.769077+00:00",
  "sources": [
   {
    "name": "N1",
@@ -79,6 +79,24 @@
    "url": "https://www.kosovo-online.com/vesti/drustvo/uns-kazniti-odgovornog-za-pretnje-redakciji-portala-kosovo-onlajn-10-12-2026",
    "title": "UNS: Kazniti odgovornog za pretnje redakciji portala Kosovo onlajn",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/pretnje-smrcu-zoranu-gavrilovicu-zbog-prijava-protiv-tv-informer/",
+   "title": "Pretnje smrću Zoranu Gavriloviću zbog prijava protiv TV Informer",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/anem-pretnje-smrcu-zoranu-gavrilovicu-zbog-prijava-protiv-informera-trazimo-hitnu-reakciju-nadleznih/",
+   "title": "ANEM: Pretnje smrću Zoranu Gavriloviću zbog prijava protiv Informera, tražimo hitnu reakciju nadležnih",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/nuns-hitno-procesuirati-odgovorne-za-pretnje-zoranu-gavrilovicu-i-ivanu-radaku/",
+   "title": "NUNS: Hitno procesuirati odgovorne za pretnje Zoranu Gavriloviću i Ivanu Radaku",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -87,7 +105,10 @@
   "Sentić: Nadležne institucije da reaguju povodom pretnji redakciji KoSSev",
   "UNS: Pronaći i kazniti odgovorne za zastrašivanje redakcije KoSSev",
   "UNS: Hitno pronaći i kazniti odgovorne za zastrašivanje redakcije KoSSeva",
-  "UNS: Kazniti odgovornog za pretnje redakciji portala Kosovo onlajn"
+  "UNS: Kazniti odgovornog za pretnje redakciji portala Kosovo onlajn",
+  "Pretnje smrću Zoranu Gavriloviću zbog prijava protiv TV Informer",
+  "ANEM: Pretnje smrću Zoranu Gavriloviću zbog prijava protiv Informera, tražimo hitnu reakciju nadležnih",
+  "NUNS: Hitno procesuirati odgovorne za pretnje Zoranu Gavriloviću i Ivanu Radaku"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,6 +121,6 @@
   "alt": "The New York Times",
   "link": "https://unsplash.com/@visuals"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
