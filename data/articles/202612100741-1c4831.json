@@ -36,7 +36,7 @@
   "envidija akcije huang 189 miliona dolara"
  ],
  "published": "2026-12-10T06:41:07.055949+00:00",
- "updated": "2026-12-10T06:55:29.584304+00:00",
+ "updated": "2026-12-10T08:11:02.889936+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -49,11 +49,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4448726-nvidija-smanjila-dzensenu-huangu-platu-na-jedan-dolar-milijarder-ostao-i-bez-bonusa",
    "title": "Nvidija smanjila Džensenu Huangu platu na jedan dolar: Milijarder ostao i bez bonusa",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/sefu-nvidije-dzensenu-huangu-plata-skresana-na-dolar-godisnje/",
+   "title": "Šefu Nvidije Džensenu Huangu plata skresana na dolar godišnje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Envidija smanjila Huangu platu na jedan dolar",
-  "Nvidija smanjila Džensenu Huangu platu na jedan dolar: Milijarder ostao i bez bonusa"
+  "Nvidija smanjila Džensenu Huangu platu na jedan dolar: Milijarder ostao i bez bonusa",
+  "Šefu Nvidije Džensenu Huangu plata skresana na dolar godišnje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,6 +72,6 @@
   "local": true,
   "alt": "Envidija smanjila platu direktora Džensena Huanga na jedan dolar godišnje"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

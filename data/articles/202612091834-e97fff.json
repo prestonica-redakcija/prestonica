@@ -35,7 +35,7 @@
   "narodna banka srbije kurs"
  ],
  "published": "2026-12-09T17:34:26.274382+00:00",
- "updated": "2026-12-10T07:56:10.410978+00:00",
+ "updated": "2026-12-10T08:11:02.889936+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -66,6 +66,12 @@
    "url": "https://www.espreso.co.rs/vesti/ekonomija/1634176/kursna-lista-za-10-decembar-2026",
    "title": "Kakvo je stanje u menjačnicama od jutros? Ovo je današnji kurs dinara prema evru",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305061/srednji-kurs-dinara-za-evro-danas-1176728-dinara-za-dolar-1081154/vest",
+   "title": "Srednji kurs dinara za evro danas 117,6728 dinara, za dolar 108,1154",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -73,7 +79,8 @@
   "Srednji kurs dinara za evro u četvrtak 117,6728 dinara",
   "Dinar stabilan prema evru, ali šta se dešava sa dolarom? Objavljen novi kurs NBS",
   "KURS DINARA PREMA EVRU: NBS saopštila današnje vrednosti",
-  "Kakvo je stanje u menjačnicama od jutros? Ovo je današnji kurs dinara prema evru"
+  "Kakvo je stanje u menjačnicama od jutros? Ovo je današnji kurs dinara prema evru",
+  "Srednji kurs dinara za evro danas 117,6728 dinara, za dolar 108,1154"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,8 +92,8 @@
   "local": true,
   "alt": "Srednji kurs evra u četvrtak 117,6728 dinara, objavila NBS"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-10T07:56:10.410978+00:00",
  "verzija": 2
 }
