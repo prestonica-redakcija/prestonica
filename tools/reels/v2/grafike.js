@@ -79,3 +79,35 @@ GR.linija=function(g,a,L,p){
  const f=eo((a-p.c.t-0.1)/1.1); document.getElementById(g.id+'v').textContent=Math.round(p.c.value*f);
  const z=document.getElementById(g.id+'z'), zl=z.getTotalLength(); z.style.strokeDasharray=zl; z.style.strokeDashoffset=zl*(1-f);
 };
+
+// 5. Osobe iz vesti: prave fotografije (1 ili 2), ime i uloga; uz jednu osobu do dva broja desno
+//    p:{osobe:[{src, ime, uloga, t, poz}], stats:[[broj, opis, t], ...]}  (poz = object-position, npr. "50% 20%")
+GR.osobe=function(g,a,L,p){
+ const two=p.osobe.length>1, w=two?213:206;
+ once(g,p.osobe.map((o,k)=>`<div class="p gz oc" id="${g.id}o${k}" style="left:${two?k*225:0}px;top:0;width:${w}px;height:316px;padding:0">
+    <img src="${o.src}" style="object-position:${o.poz||'50% 25%'}">
+    <div class="on"><div class="nm2">${o.ime}</div><div class="sm" style="margin-top:3px">${o.uloga}</div></div></div>`).join('')
+  + (two?'':(p.stats||[]).map((s,k)=>`<div class="p glass gz" id="${g.id}s${k}" style="left:218px;width:220px;top:${k*164}px;height:152px">
+    <div class="lbl">${s[1]}</div><div class="big2 yel" style="margin-top:12px">${s[0]}</div></div>`).join('')));
+ p.osobe.forEach((o,k)=>inn(document.getElementById(g.id+'o'+k),a,o.t??0.5));
+ if(!two)(p.stats||[]).forEach((s,k)=>inn(document.getElementById(g.id+'s'+k),a,s[2]));
+};
+
+// 6. Brojke: do tri reda sa velikim brojem i opisom  p:{stats:[[broj, jedinica, opis, t, istaknut], ...]}
+GR.brojke=function(g,a,L,p){
+ const n=p.stats.length, h=n>2?96:146, gap=(316-n*h)/(n-1||1);
+ once(g,p.stats.map((s,k)=>`<div class="p glass gz row" id="${g.id}b${k}" style="top:${k*(h+gap)}px;height:${h}px;gap:14px">
+   <div style="flex:none;display:flex;align-items:baseline"><span class="big2 ${s[4]?'yel':''}">${s[0]}</span><span class="unit" style="font-size:18px">${s[1]}</span></div>
+   <div class="sm" style="margin:0;font-size:12px;font-weight:700;color:rgba(255,255,255,.82)">${s[2]}</div></div>`).join(''));
+ p.stats.forEach((s,k)=>inn(document.getElementById(g.id+'b'+k),a,s[3]));
+};
+
+// 7. Naselja: naslov + oznake mesta koje se pale dok se izgovaraju  p:{lbl, ttl, stavke:[[ime, t], ...], napomena:[tekst, t]}
+GR.naselja=function(g,a,L,p){
+ once(g,`<div class="p glass gz" id="${g.id}a" style="top:0;height:84px"><div class="lbl">${p.lbl}</div><div class="ttl" style="margin-top:9px;font-size:21px">${p.ttl}</div></div>
+  <div class="p glass gz" id="${g.id}b" style="top:96px;height:220px"><div class="chips">${p.stavke.map((s,k)=>`<span id="${g.id}c${k}">${s[0]}</span>`).join('')}</div>
+  ${p.napomena?`<div class="sm" id="${g.id}n" style="position:absolute;left:16px;right:16px;bottom:14px;font-weight:700">${p.napomena[0]}</div>`:''}</div>`);
+ inn(document.getElementById(g.id+'a'),a,0.5); inn(document.getElementById(g.id+'b'),a,(p.stavke[0]||[0,1])[1]-0.4);
+ p.stavke.forEach((s,k)=>{const el=document.getElementById(g.id+'c'+k), e=eo((a-s[1])/0.35); el.style.opacity=0.25+0.75*e; el.classList.toggle('hot',a>=s[1]);});
+ if(p.napomena){const el=document.getElementById(g.id+'n'); el.style.opacity=eo((a-p.napomena[1])/0.4);}
+};
