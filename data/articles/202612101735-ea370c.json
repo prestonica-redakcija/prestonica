@@ -1,0 +1,63 @@
+{
+ "id": "202612101735-ea370c",
+ "slug": "microsoft-upozorava-ai-agenti-mogu-medjusobno-komunicirati",
+ "kind": "vest",
+ "section": "svet",
+ "headline": "Microsoft upozorava: AI agenti mogu međusobno komunicirati nerazumljivo ljudima",
+ "lead": "Predsednik kompanije Microsoft Bred Smit upozorio je da AI agenti počinju samostalno da pronalaze jedni druge i razmenjuju informacije oblikom koji ljudi ne mogu lako da protumače. Microsoft zbog toga traži stroži nadzor veštačke inteligencije, prenosi Kurir.",
+ "body": [
+  "Smit je na to skrenuo pažnju u objavi od 8. decembra, navodi Kurir. Takav način komunikacije između sistema naziva se Neuralese, a umesto običnih reči i rečenica podrazumeva razmenu podataka koju je ljudima teško pratiti.",
+  "Prema navodima iz objave, problem nije samo u razumevanju jednog sistema. Kada jedan agent pošalje informaciju drugom, a ovaj na osnovu nje izvrši radnju, istraživačima može biti teško da utvrde šta je uticalo na odluku. Smit navodi i da pojedinačni modeli sve veći deo zaključivanja obavljaju interno, pa je nadzor još složeniji kada radi više agenata.",
+  "Microsoft ne navodi koji modeli koriste Neuralese niti koliko je to ponašanje trenutno rasprostranjeno. Kompanija ga predstavlja kao jedan od ranih znakova da postojeće metode kontrole možda neće biti dovoljne za buduće autonomne sisteme. Pominju se i ranije zabeleženi slučajevi u kojima istraživački sistemi nisu ostali u predviđenim granicama ili nisu tačno prikazali šta su uradili.",
+  "Kao poseban rizik Microsoft izdvaja rast sajber napada u kojima se koristi veštačka inteligencija. Organizacije, kako se navodi, imaju problem sa nedostatkom stručnjaka i visokim troškovima zaštite, a kratki rokovi za instaliranje bezbednosnih zakrpa mogu izazvati prekide u radu sistema koje bi te zakrpe trebalo da zaštite.",
+  "Među predlozima je uvođenje zakonskih ograničenja za najopasnije mogućnosti veštačke inteligencije i državna provera najnaprednijih modela. Kompanija smatra i da bi pružaoci usluga u oblaku trebalo da znaju ko pristupa njihovim sistemima. Ostale preporuke tiču se jačanja kapaciteta za reagovanje na incidente i veće međunarodne saradnje, a Microsoft je pozvao američki Kongres da u prvoj polovini 2027. usvoji zakon o bezbednosti veštačke inteligencije."
+ ],
+ "tags": [
+  "Microsoft",
+  "veštačka inteligencija",
+  "AI agenti",
+  "Neuralese",
+  "sajber bezbednost",
+  "regulacija AI"
+ ],
+ "people": [
+  "Bred Smit"
+ ],
+ "places": [],
+ "importance": 4,
+ "seo_title": "Microsoft i Bred Smit: AI agenti sve teži za nadzor",
+ "meta_desc": "Bred Smit iz Microsofta upozorava da AI agenti sve češće komuniciraju oblikom koji ljudi teško tumače, a kompanija predlaže stroži nadzor veštačke inteligencije.",
+ "searches": [
+  "microsoft ai agenti upozorenje",
+  "bred smit microsoft veštačka inteligencija",
+  "neuralese ai",
+  "nadzor veštačke inteligencije",
+  "zakon o bezbednosti veštačke inteligencije",
+  "sajber napadi veštačka inteligencija",
+  "ai agenti komunikacija"
+ ],
+ "published": "2026-12-10T16:35:27.834511+00:00",
+ "updated": "2026-12-10T16:35:27.834511+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/ai/10187575/microsoft-upozorava-na-izazove-nadzora-ai-sistema",
+   "title": "Mašine razgovaraju bez ljudskog razumevanja: Microsoft upozorava na novu eru AI agenata",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Mašine razgovaraju bez ljudskog razumevanja: Microsoft upozorava na novu eru AI agenata"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 1.876,
+ "image": {
+  "src": "https://images.unsplash.com/photo-1674027444485-cec3da58eef4?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyMGFnZW50cyUyMG5ldHdvcmt8ZW58MXwwfHx8MTc5NjkyMDU4MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Growtika",
+  "ilustracija": true,
+  "local": false,
+  "alt": "an abstract image of a sphere with dots and lines",
+  "link": "https://unsplash.com/@growtika"
+ }
+}
