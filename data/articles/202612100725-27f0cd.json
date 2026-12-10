@@ -41,17 +41,31 @@
   "bijelo polje požar danas"
  ],
  "published": "2026-12-10T06:25:40.670749+00:00",
- "updated": "2026-12-10T06:25:40.670749+00:00",
+ "updated": "2026-12-10T08:55:39.614708+00:00",
  "sources": [
   {
    "name": "B92",
    "url": "https://www.b92.net/info/region/292205/pozar-u-fabrici-mesopromet-u-bijelom-polju/vest",
    "title": "Ogroman požar progutao fabriku; Apokaliptične scene u Bijelom Polju, odjekivale eksplozije FOTO",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/region/pozar-u-fabrici-mesopromet-u-bijelom-polju-zbog-velike-kolicine-masnoca-i-lako-zapaljivih-materija-jos-nije-lokalizovan/",
+   "title": "Požar u fabrici \"Mesopromet\" u Bijelom Polju: Zbog velike količine masnoća i lako zapaljivih materija još nije lokalizovan",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4448779-pozar-u-fabrici-mesopromet-lokalizovan-pricinjena-ogromna-materijalna-steta",
+   "title": "Veliki požar zahvatio fabriku u Bijelom Polju koja hrani 600 porodica: \"To su apokaliptične scene\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Ogroman požar progutao fabriku; Apokaliptične scene u Bijelom Polju, odjekivale eksplozije FOTO"
+  "Ogroman požar progutao fabriku; Apokaliptične scene u Bijelom Polju, odjekivale eksplozije FOTO",
+  "Požar u fabrici \"Mesopromet\" u Bijelom Polju: Zbog velike količine masnoća i lako zapaljivih materija još nije lokalizovan",
+  "Veliki požar zahvatio fabriku u Bijelom Polju koja hrani 600 porodica: \"To su apokaliptične scene\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +77,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Bijelo_Polje_Slobode.jpg",
   "alt": "Požar u fabrici Mesopromet u Bijelom Polju stavljen pod kontrolu, nema povređenih"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
