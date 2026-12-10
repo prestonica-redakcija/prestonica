@@ -38,7 +38,7 @@
   "vreme srbija sneg kiša"
  ],
  "published": "2026-12-09T00:07:24.534987+00:00",
- "updated": "2026-12-10T07:10:28.262150+00:00",
+ "updated": "2026-12-10T11:10:53.279924+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -69,6 +69,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4448737-rhmz-objavio-upozorenje-za-podrucje-srbije-na-kisu-koja-se-ledi-pri-tlu",
    "title": "RHMZ objavio upozorenje za područje Srbije na kišu koja se ledi pri tlu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/305086/rhmzslab-sneg-na-kopaoniku-u-sjenici-vranju-i-dimitrovgradu-u-ostatku-zemlje-kisa/vest",
+   "title": "RHMZ:Slab sneg na Kopaoniku, u Sjenici, Vranju i Dimitrovgradu, u ostatku zemlje kiša",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448836-kisa-sneg-sneg-kisa-rhmz-upozorio-na-padavine-koje-se-lede-pri-tlu",
+   "title": "Kiša-sneg-sneg-kiša: RHMZ upozorio na padavine koje se lede pri tlu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -76,7 +88,9 @@
   "U Srbiji danas pretežno oblačno i hladno sa poledicom",
   "Danas oblačno i hladno sa kišom koja će lediti pri tlu: RHMZ objavio i gde će padati sneg",
   "RHMZ objavio upozorenje za područje Srbije na kišu koja se ledi pri tlu",
-  "RHMZ objavio upozorenje za područje Srbije na kišu koja se ledi pri tlu"
+  "RHMZ objavio upozorenje za područje Srbije na kišu koja se ledi pri tlu",
+  "RHMZ:Slab sneg na Kopaoniku, u Sjenici, Vranju i Dimitrovgradu, u ostatku zemlje kiša",
+  "Kiša-sneg-sneg-kiša: RHMZ upozorio na padavine koje se lede pri tlu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +103,6 @@
   "alt": "person standing on pathway with grass",
   "link": "https://unsplash.com/@onmywayhome"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
