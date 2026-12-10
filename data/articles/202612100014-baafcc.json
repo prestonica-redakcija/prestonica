@@ -46,17 +46,59 @@
   "izbori srbija decembar 2026"
  ],
  "published": "2026-12-09T23:14:26.100026+00:00",
- "updated": "2026-12-09T23:14:26.100026+00:00",
+ "updated": "2026-12-10T13:08:51.413066+00:00",
  "sources": [
   {
    "name": "Radar",
    "url": "https://radar.nova.rs/politika/predsednicki-izbori-ko-ce-na-crtu-pobedniku/",
    "title": "Ko će na crtu pobedniku",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/305138/sutra-rok-za-utvrdivanje-liste-kandidata-za-predsednika-i-zreb-o-redosledu-na-listicu/vest",
+   "title": "Sutra rok za utvrđivanje liste kandidata za predsednika i žreb o redosledu na listiću",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/255918/predsednicki-izbori-27-decembra-rik-sutra-utvrduje-listu/vest",
+   "title": "RIK sutra utvrđuje konačnu listu kandidata i redosled na listiću za predsedničke izbore 27. decembra",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/292335/sutra-istice-rok-za-utvrdjivanje-liste-kandidata-za-predsednika-srbije/vest",
+   "title": "Sutra ističe rok za utvrđivanje liste kandidata za predsednika Srbije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/305161/dimitrijevic-sutra-oko-18-sati-zreb-za-redosled-predsednickih-kandidata/vest",
+   "title": "Dimitrijević: Sutra oko 18 sati žreb za redosled predsedničkih kandidata",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/rik-odbio-prigovor-na-resenje-o-kandidaturi-dacica-za-predsednika-srbije/",
+   "title": "RIK odbio prigovor na rešenje o kandidaturi Dačića za predsednika Srbije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/rik-odbio-prigovor-na-resenje-o-kandidaturi-dacica-za-predsednika-srbije/",
+   "title": "RIK odbio prigovor na rešenje o kandidaturi Dačića za predsednika Srbije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Ko će na crtu pobedniku"
+  "Ko će na crtu pobedniku",
+  "Sutra rok za utvrđivanje liste kandidata za predsednika i žreb o redosledu na listiću",
+  "RIK sutra utvrđuje konačnu listu kandidata i redosled na listiću za predsedničke izbore 27. decembra",
+  "Sutra ističe rok za utvrđivanje liste kandidata za predsednika Srbije",
+  "Dimitrijević: Sutra oko 18 sati žreb za redosled predsedničkih kandidata",
+  "RIK odbio prigovor na rešenje o kandidaturi Dačića za predsednika Srbije",
+  "RIK odbio prigovor na rešenje o kandidaturi Dačića za predsednika Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +110,7 @@
   "local": false,
   "alt": "Red handprint and text on a fence",
   "link": "https://unsplash.com/@lotharborispiltz"
- }
+ },
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
