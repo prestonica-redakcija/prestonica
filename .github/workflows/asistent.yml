@@ -22,7 +22,7 @@ jobs:
             "https://api.cloudflare.com/client/v4/accounts/5a2f5052ce1d83d1cec90ecf15c0b6fa/workers/scripts/prestonica-asistent/content" \
             -H "Authorization: Bearer $CF_TOKEN" \
             -F 'metadata={"main_module":"worker.js"};type=application/json' \
-            -F "worker.js=@cloudflare/asistent-worker.js;type=application/javascript+module")
+            -F "worker.js=@cloudflare/asistent-worker.js;filename=worker.js;type=application/javascript+module")
           echo "$out" | head -c 600
           echo "$out" | grep -q '"success":true'
       - name: Objava "Slušaj tekst" (isti glas kao rilsovi)
@@ -33,6 +33,6 @@ jobs:
             "https://api.cloudflare.com/client/v4/accounts/5a2f5052ce1d83d1cec90ecf15c0b6fa/workers/scripts/prestonica-zvuk/content" \
             -H "Authorization: Bearer $CF_TOKEN" \
             -F 'metadata={"main_module":"worker.js"};type=application/json' \
-            -F "worker.js=@cloudflare/zvuk-worker.js;type=application/javascript+module")
+            -F "worker.js=@cloudflare/zvuk-worker.js;filename=worker.js;type=application/javascript+module")
           echo "$out" | head -c 600
           echo "$out" | grep -q '"success":true'
