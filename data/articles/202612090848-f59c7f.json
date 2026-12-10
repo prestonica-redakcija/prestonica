@@ -43,7 +43,7 @@
   "eps restrikcije struje decembar 2026"
  ],
  "published": "2026-12-09T07:48:26.964966+00:00",
- "updated": "2026-12-09T07:48:26.964966+00:00",
+ "updated": "2026-12-10T06:55:29.584304+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -56,11 +56,25 @@
    "url": "https://beta.rs/content/257365-vremenska-prognoza-za-sredu-9-decembar-2026-danas-pretezno-oblacno-i-hladno-sa-poledicom",
    "title": "Vremenska prognoza za sredu 9. decembar 2026: Danas pretežno oblačno i hladno sa poledicom",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/vremenska-prognoza-za-danas-oblacno-i-kisovito-u-pojedinim-krajevima-poledica",
+   "title": "Vremenska prognoza za danas: Oblačno i kišovito, u pojedinim krajevima poledica",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/vremenska-prognoza-danas-upozorenje-poledica/",
+   "title": "Danas hladno i kišovito, potreban oprez zbog poledice",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Naslovne strane za sredu 9. decembar 2026. godine",
-  "Vremenska prognoza za sredu 9. decembar 2026: Danas pretežno oblačno i hladno sa poledicom"
+  "Vremenska prognoza za sredu 9. decembar 2026: Danas pretežno oblačno i hladno sa poledicom",
+  "Vremenska prognoza za danas: Oblačno i kišovito, u pojedinim krajevima poledica",
+  "Danas hladno i kišovito, potreban oprez zbog poledice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +86,7 @@
   "local": false,
   "alt": "Business newspaper article",
   "link": "https://unsplash.com/@codzilla_swiss"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
