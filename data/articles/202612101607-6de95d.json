@@ -38,7 +38,7 @@
   "alta banka oduzeta dozvola"
  ],
  "published": "2026-12-10T15:07:59.659133+00:00",
- "updated": "2026-12-10T16:04:45.508366+00:00",
+ "updated": "2026-12-10T16:19:48.406622+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -81,6 +81,12 @@
    "url": "https://biznis.telegraf.rs/info-biz/4449098-promena-vlasnistva-na-bankarskom-trzistu-komercijalna-banka-iz-skoplja-preuzela-alta-banku-iz-bitolja",
    "title": "Promena vlasništva na bankarskom tržištu: Komercijalna banka iz Skoplja preuzela Alta banku iz Bitolja",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/region/305258/komercijalna-banka-a-d-skoplje-preuzela-vlasnistvo-nad-alta-bankom-a-d-bitolj/vest",
+   "title": "Komercijalna banka a. d. Skoplje preuzela vlasništvo nad Alta bankom a. d. Bitolj",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -90,7 +96,8 @@
   "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka redovno radi",
   "Alta banka Bitolj dobila novog vlasnika, od ponedjeljka radi redovno",
   "Završena promena vlasništva nad Alta bankom Bitolj",
-  "Promena vlasništva na bankarskom tržištu: Komercijalna banka iz Skoplja preuzela Alta banku iz Bitolja"
+  "Promena vlasništva na bankarskom tržištu: Komercijalna banka iz Skoplja preuzela Alta banku iz Bitolja",
+  "Komercijalna banka a. d. Skoplje preuzela vlasništvo nad Alta bankom a. d. Bitolj"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,6 +109,6 @@
   "local": true,
   "alt": "Komercijalna banka Skoplje postala vlasnik Alta banke Bitolj, rad od 14. decembra"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
