@@ -45,7 +45,7 @@
   "ljubičanović advokat vučićević"
  ],
  "published": "2026-12-10T08:55:39.614708+00:00",
- "updated": "2026-12-10T09:25:30.435160+00:00",
+ "updated": "2026-12-10T09:40:19.354434+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -82,6 +82,18 @@
    "url": "https://www.espreso.co.rs/vesti/politika/1634201/dragan-j-vucicevic-izveden-iz-centralnog-zatvora",
    "title": "Dragan J. Vučićević izveden iz Centralnog zatvora: Poznato gde su ga sproveli",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4448837-dragan-j-vucicevic-doveden-u-palatu-pravde-u-toku-saslusanja-svedoka",
+   "title": "Dragan J. Vučićević doveden u Palatu pravde, u toku saslušanja svedoka",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/292273/dragan-j-vucicevic-doveden-u-palatu-pravde-prisustvuje-saslusanju-svedoka/vest",
+   "title": "Dragan J. Vučićević izveden iz pritvora; Doveden u Palatu pravde",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -90,7 +102,9 @@
   "Udarno! Vučićević izveden iz Centralnog zatvora (FOTO)",
   "Informer: Dragan J. Vučićević izveden iz Centralnog zatvora, ide na saslušanje",
   "DRAGAN J. VUČIĆEVIĆ IZVEDEN IZ CENTRALNOG ZATVORA: Poznato gde su ga sproveli pod pratnjom",
-  "Dragan J. Vučićević izveden iz Centralnog zatvora: Poznato gde su ga sproveli"
+  "Dragan J. Vučićević izveden iz Centralnog zatvora: Poznato gde su ga sproveli",
+  "Dragan J. Vučićević doveden u Palatu pravde, u toku saslušanja svedoka",
+  "Dragan J. Vučićević izveden iz pritvora; Doveden u Palatu pravde"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -103,6 +117,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Palata_pravde_Beograd.jpg",
   "alt": "Vučićević izveden iz Centralnog zatvora na saslušanje svedoka u Palati pravde"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
