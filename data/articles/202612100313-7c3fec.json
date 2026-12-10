@@ -40,17 +40,24 @@
   "temeljni modeli berza"
  ],
  "published": "2026-12-10T02:13:00.396857+00:00",
- "updated": "2026-12-10T02:13:00.396857+00:00",
+ "updated": "2026-12-10T07:56:10.410978+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/biznis/biznis-vesti/255790/moze-li-vestacka-inteligencija-da-predvidi-kretanje-berze/vest",
    "title": "Može li veštačka inteligencija da predvidi kretanje berze: Najveća američka banka pravi novi AI model",
    "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/novac/jp-morgan-razvija-vestacku-inteligenciju-za-predvidjanje-kretanja-na-berzi/",
+   "title": "JP Morgan razvija veštačku inteligenciju za predviđanje kretanja na berzi",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Može li veštačka inteligencija da predvidi kretanje berze: Najveća američka banka pravi novi AI model"
+  "Može li veštačka inteligencija da predvidi kretanje berze: Najveća američka banka pravi novi AI model",
+  "JP Morgan razvija veštačku inteligenciju za predviđanje kretanja na berzi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +69,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:JPMorgan_Chase_Tower_0.jpg",
   "alt": "JPMorgan Chase osnovao laboratoriju za veštačku inteligenciju koja treba da predviđa kretanja na tržištima"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
