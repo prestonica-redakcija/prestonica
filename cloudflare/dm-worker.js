@@ -233,7 +233,11 @@ async function izaberi(pitanje) {
   const ocena = idx.map((x) => {
     const naslov = " " + (x.w_t || fold(x.t)) + " ", ostalo = " " + (x.w || fold(x.l)) + " ";
     let p = 0;
-    for (const w of q) { if (naslov.includes(" " + w)) p += 3; else if (ostalo.includes(" " + w)) p += 1; }
+    for (const w of q) {
+      if (naslov.includes(" " + w)) p += 3; else if (ostalo.includes(" " + w)) p += 1;
+      // i unutar reči, za složenice i spojeno pisanje (dnevnik -> esdnevnik, ednevnik)
+      else if (w.length >= 5 && naslov.includes(w)) p += 2; else if (w.length >= 5 && ostalo.includes(w)) p += 1;
+    }
     const sati = (sad - vreme(x.d)) / 3600e3;
     return { x, p: p ? p + Math.max(0, 2 - sati / 24) : 0 };
   }).filter((o) => o.p > 0).sort((a, b) => b.p - a.p).slice(0, 6).map((o) => o.x);
