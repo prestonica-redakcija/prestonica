@@ -44,7 +44,7 @@
   "rubio kolumbija napad"
  ],
  "published": "2026-12-10T07:25:13.756628+00:00",
- "updated": "2026-12-10T07:25:13.756628+00:00",
+ "updated": "2026-12-10T07:40:11.611375+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -63,12 +63,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4448713-napad-levicara-dron-promasio-predsednicki-helikopter-u-kolumbiji-poginula-zena",
    "title": "Napad levičara? Dron promašio predsednički helikopter u Kolumbiji, poginula žena",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/305049/rubio-zabrinut-zbog-navodnog-napada-na-kolumbijskog-predsednika/vest",
+   "title": "Rubio zabrinut zbog navodnog napada na kolumbijskog predsednika",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Napad dronom u Kolumbiji: Predsednik tvrdi da je bio meta, jedna osoba poginula (VIDEO)",
   "ATENTAT DRONOM NA \"TIGRA\", PREDSEDNIK KOLUMBIJE PREŽIVEO, IMA MRTVIH! Tvrdi da je narko kartel ciljao njegov helikopter! Šef Pentagona: Naći ćemo vas i ubiti!",
-  "Napad levičara? Dron promašio predsednički helikopter u Kolumbiji, poginula žena"
+  "Napad levičara? Dron promašio predsednički helikopter u Kolumbiji, poginula žena",
+  "Rubio zabrinut zbog navodnog napada na kolumbijskog predsednika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,5 +95,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Marko Rubio, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
