@@ -40,7 +40,7 @@
   "elektronska naplata putarine"
  ],
  "published": "2026-12-09T12:17:41.514678+00:00",
- "updated": "2026-12-09T15:19:07.353737+00:00",
+ "updated": "2026-12-10T11:39:27.006492+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -71,6 +71,12 @@
    "url": "https://biznis.rs/vesti/srbija/srbija-planira-da-ukine-naplatne-rampe-ali-bez-uvodjenja-vinjeta/",
    "title": "Srbija planira da ukine naplatne rampe, ali bez uvođenja vinjeta",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4448883-velika-izmena-na-auto-putevima-u-srbiji-kako-ce-se-putarina-placati-bez-zaustavljanja-poznati-detalji",
+   "title": "Velika izmena na auto-putevima u Srbiji! Kako će se putarina plaćati bez zaustavljanja, poznati detalji",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -78,7 +84,8 @@
   "Srbija ukida naplatne rampe, ali ne uvodi vinjete: Poznato kako će funkcionisati novi sistem plaćanja",
   "SRBIJA UKIDA NAPLATNE RAMPE, ALI NE I PUTARINU: Vozači će auto-putem prolaziti bez zaustavljanja, evo šta se menja",
   "Putevi Srbije planiraju dalji razvoj naplate putarine bez zaustavljanja vozila",
-  "Srbija planira da ukine naplatne rampe, ali bez uvođenja vinjeta"
+  "Srbija planira da ukine naplatne rampe, ali bez uvođenja vinjeta",
+  "Velika izmena na auto-putevima u Srbiji! Kako će se putarina plaćati bez zaustavljanja, poznati detalji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +97,6 @@
   "local": true,
   "alt": "Putevi Srbije prelaze na naplatu putarine bez rampi, vinjete se ne uvode"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

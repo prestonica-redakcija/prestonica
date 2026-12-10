@@ -40,7 +40,7 @@
   "kamate krediti srbija"
  ],
  "published": "2026-12-09T07:03:59.700396+00:00",
- "updated": "2026-12-10T11:24:32.552822+00:00",
+ "updated": "2026-12-10T11:39:27.006492+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
@@ -53,11 +53,25 @@
    "url": "https://biznis.rs/novac/banke/referentna-kamatna-stopa-nbs-bez-promene-2/",
    "title": "Referentna kamatna stopa NBS bez promene",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4448898-nbs-donela-odluku-o-kamatnoj-stopi",
+   "title": "NBS donela odluku o kamatnoj stopi",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/nbs-zadrzala-referentnu-kamatnu-stopu-na-istom-nivou",
+   "title": "NBS zadržala referentnu kamatnu stopu na istom nivou",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Nije problem samo koliko brzo se odobravaju krediti, nego i kome i za šta",
-  "Referentna kamatna stopa NBS bez promene"
+  "Referentna kamatna stopa NBS bez promene",
+  "NBS donela odluku o kamatnoj stopi",
+  "NBS zadržala referentnu kamatnu stopu na istom nivou"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,6 +83,6 @@
   "local": true,
   "alt": "Pred sednicu NBS: profesor Fabris očekuje da referentna kamata ostane šest odsto"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
