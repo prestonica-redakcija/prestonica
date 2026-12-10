@@ -39,17 +39,31 @@
   "nba zapad tabela"
  ],
  "published": "2026-12-10T05:41:11.022429+00:00",
- "updated": "2026-12-10T05:41:11.022429+00:00",
+ "updated": "2026-12-10T09:25:30.435160+00:00",
  "sources": [
   {
    "name": "Sport Klub",
    "url": "https://sportklub.rs/kosarka/nba/nikola-jokic-brani-demar-derozan-denver-nuggets-nba-vesti-kosarka-rezultati/",
    "title": "On najbolje zna: Jokić brani saigrača od lavine kritika",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/nba/292237/nikola-jokic-brani-demara-derozana/vest",
+   "title": "Jokić brani Derozana",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Kosarka/a2323855/nikola-jokic-brani-derozana-i-kritikuje-sve-ostale.html",
+   "title": "\"To su samo izgovori\": Nikola Jokić branio novog saigrača, a sve druge naučio lekciju",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "On najbolje zna: Jokić brani saigrača od lavine kritika"
+  "On najbolje zna: Jokić brani saigrača od lavine kritika",
+  "Jokić brani Derozana",
+  "\"To su samo izgovori\": Nikola Jokić branio novog saigrača, a sve druge naučio lekciju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +83,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Demar Derozan, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
