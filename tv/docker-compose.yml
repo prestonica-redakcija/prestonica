@@ -1,0 +1,8 @@
+services:
+  tv:
+    build: .
+    restart: always
+    shm_size: 1gb
+    env_file: .env
+    volumes:
+      - ./podaci:/data
