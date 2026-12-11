@@ -40,7 +40,7 @@
   "ivica gavrilović dri"
  ],
  "published": "2026-12-11T07:37:20.068435+00:00",
- "updated": "2026-12-11T07:37:20.068435+00:00",
+ "updated": "2026-12-11T07:52:12.220376+00:00",
  "sources": [
   {
    "name": "N1",
@@ -53,11 +53,18 @@
    "url": "https://www.danas.rs/vesti/ekonomija/birodi-pozvao-dri-da-ispita-poslovanje-telekoma-posebno-ulaganje-u-medije/",
    "title": "BIRODI pozvao DRI da ispita poslovanje Telekoma, posebno ulaganje u medije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/birodi-trazi-od-dri-da-izvrsi-reviziju-poslovanja-telekoma-srbija/",
+   "title": "BIRODI traži od DRI da izvrši reviziju poslovanja Telekoma Srbija",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "BIRODI traži od DRI da izvrši reviziju poslovanja Telekoma Srbija",
-  "BIRODI pozvao DRI da ispita poslovanje Telekoma, posebno ulaganje u medije"
+  "BIRODI pozvao DRI da ispita poslovanje Telekoma, posebno ulaganje u medije",
+  "BIRODI traži od DRI da izvrši reviziju poslovanja Telekoma Srbija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Telekom_Srbija_TK_centar,_Vra%C4%8Dar.jpg",
   "alt": "BIRODI traži da DRI u 2027. reviduje Telekom Srbija, posebno ulaganja u medije"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
