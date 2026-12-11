@@ -42,7 +42,7 @@
   "predsednički izbori srbija 2026"
  ],
  "published": "2026-12-11T19:06:32.872172+00:00",
- "updated": "2026-12-11T19:21:27.089529+00:00",
+ "updated": "2026-12-11T19:46:45.493348+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -61,12 +61,26 @@
    "url": "https://www.novosti.rs/vesti/politika/1679961/saicic-novom-sadu-radicu-izgradnji-perspektivnije-srbije-skladu-ustavom-zakonom",
    "title": "SAIČIĆ U NOVOM SADU: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/305647/saicic-u-novom-sadu-radicu-na-izgradnji-perspektivnije-srbije-u-skladu-sa-ustavom-i-zakonom/vest",
+   "title": "Saičić u Novom Sadu: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/saicic-u-novom-sadu-predsednicku-funkciju-vracamo-u-okvire-ustava-krecemo-da-gradimo-bolju-srbiju/",
+   "title": "Saičić u Novom Sadu: Predsedničku funkciju vraćamo u okvire ustava, krećemo da gradimo bolju Srbiju",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Saičić u NS: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom",
   "SAIČIĆ U NOVOM SADU ODRŽAO PREDIZBORNI GOVOR Skup počeo minutom ćutanja, pa poručio: \"Ne osveta, ali pravda - Srbiji su potrebne snažne institucije\"",
-  "SAIČIĆ U NOVOM SADU: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom"
+  "SAIČIĆ U NOVOM SADU: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom",
+  "Saičić u Novom Sadu: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom",
+  "Saičić u Novom Sadu: Predsedničku funkciju vraćamo u okvire ustava, krećemo da gradimo bolju Srbiju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,6 +93,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Sad_mayor_office.jpg",
   "alt": "Saičić u Novom Sadu: ako postane predsednik, vratiće tu funkciju u okvire Ustava"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

@@ -48,7 +48,7 @@
   "ormuski moreuz nafta"
  ],
  "published": "2026-12-11T08:07:08.754658+00:00",
- "updated": "2026-12-11T08:07:08.754658+00:00",
+ "updated": "2026-12-11T19:46:45.493348+00:00",
  "sources": [
   {
    "name": "N1",
@@ -61,11 +61,18 @@
    "url": "https://www.b92.net/info/svet/292565/hamas-dolazak-ajzenkota-ne-menja-karakter-izraelske-politike/vest",
    "title": "Oglasio se Hamas: \"Promena vlasti u Izraelu ne menja ništa\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10189201/iran-promena-vlasti-u-izraelu-ne-menja-nista-za-teheran",
+   "title": "OGLASIO SE IRAN: Promena vlasti u Izraelu ne menja ništa za Teheran",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Cene nafte pale oko dva posto nakon promene vlasti u Izraelu",
-  "Oglasio se Hamas: \"Promena vlasti u Izraelu ne menja ništa\""
+  "Oglasio se Hamas: \"Promena vlasti u Izraelu ne menja ništa\"",
+  "OGLASIO SE IRAN: Promena vlasti u Izraelu ne menja ništa za Teheran"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,5 +90,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Gadi Ajzenkot, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
