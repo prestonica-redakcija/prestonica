@@ -37,7 +37,7 @@
   "rafinerija pančevo licenca"
  ],
  "published": "2026-12-11T06:52:41.628792+00:00",
- "updated": "2026-12-11T10:42:31.542185+00:00",
+ "updated": "2026-12-11T15:56:05.601164+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -74,6 +74,24 @@
    "url": "https://www.tanjug.rs/ekonomija/srbija/305436/jelica-putnikovic-trenutno-najvaznije-da-ofac-produzi-licencu-za-rad-nis-a/vest",
    "title": "Jelica Putniković: Trenutno najvažnije da OFAC produži licencu za rad NIS-a",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1679907/nis-produzena-operativna-licenca-ofac-15-januara",
+   "title": "NIS-u produžena operativna licenca OFAC-a do 15. januara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4449726-nis-dobio-zeleno-svetlo-iz-vasingtona-ofac-produzio-operativnu-licencu-do-15-januara",
+   "title": "NIS dobio zeleno svetlo iz Vašingtona: OFAC produžio operativnu licencu do 15. januara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/292753/naftnoj-industriji-srbije-produzena-operativna-licenca-ofac-a/vest",
+   "title": "NIS-u produžena operativna licenca OFAC-a",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -82,7 +100,10 @@
   "NIS-u danas ističe operativna licenca OFAC-a, neizvesno produženje rada Rafinerije u Pančevu",
   "Danas ističe operativna licenca za rad NIS-a: Čeka se odgovor Ministarstva finansija SAD",
   "Važan dan za NIS – ističu dozvole: Čeka se OFAC",
-  "Jelica Putniković: Trenutno najvažnije da OFAC produži licencu za rad NIS-a"
+  "Jelica Putniković: Trenutno najvažnije da OFAC produži licencu za rad NIS-a",
+  "NIS-u produžena operativna licenca OFAC-a do 15. januara",
+  "NIS dobio zeleno svetlo iz Vašingtona: OFAC produžio operativnu licencu do 15. januara",
+  "NIS-u produžena operativna licenca OFAC-a"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +116,6 @@
   "alt": "smoke coming out of a chimney in the middle of a forest",
   "link": "https://unsplash.com/@thestefankostic"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }

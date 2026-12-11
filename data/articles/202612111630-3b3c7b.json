@@ -38,7 +38,7 @@
   "nova vlada srbije rok 15. februar 2027"
  ],
  "published": "2026-12-11T15:30:43.961958+00:00",
- "updated": "2026-12-11T15:30:43.961958+00:00",
+ "updated": "2026-12-11T15:56:05.601164+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -51,11 +51,60 @@
    "url": "https://biznis.telegraf.rs/info-biz/4449713-uo-pks-prihvatio-ostavku-marka-cadeza-na-mesto-predsednika-privredne-komore-srbije",
    "title": "Upravni odbor Privredne komore Srbije prihvatio ostavku Marka Čadeža na mesto predsednika PKS",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/preduzetnik/1679899/pks-prihvatio-ostavku-marka-cadeza-mesto-predsednika-privredne-komore-srbije",
+   "title": "UO PKS prihvatio ostavku Marka Čadeža na mesto predsednika Privredne komore Srbije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305577/upravni-odbor-privredne-komore-srbije-prihvatio-ostavku-marka-cadeza-na-mesto-predsednika-privredne-komore-srbije/vest",
+   "title": "Upravni odbor Privredne komore Srbije prihvatio ostavku Marka Čadeža na mesto predsednika Privredne komore Srbije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/256128/marko-cadez-podneo-ostavku-na-celo-pks/vest",
+   "title": "Marko Čadež podneo ostavku na mesto predsednika Privredne komore Srbije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1634445/marko-cadez-podneo-ostavku",
+   "title": "Marko Čadež podneo ostavku na mesto predsednika Privredne komore Srbije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/292751/cadez-podneo-ostavku-na-mesto-predsednika-pks-uo-prihvatio/vest",
+   "title": "Čadež podneo ostavku na mesto predsednika PKS: UO prihvatio",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/upravni-odbor-prihvatio-ostavku-marka-cadeza-na-mesto-predsednika-pks/",
+   "title": "Upravni odbor prihvatio ostavku Marka Čadeža na mesto predsednika PKS",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257537-ostavku-marka-cadeza-prihvatio-uo-privredne-komore-srbije",
+   "title": "Ostavku Marka Čadeža prihvatio UO Privredne komore Srbije",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Marko Čadež podneo ostavku na mesto predsednika Privredne komore Srbije",
-  "Upravni odbor Privredne komore Srbije prihvatio ostavku Marka Čadeža na mesto predsednika PKS"
+  "Upravni odbor Privredne komore Srbije prihvatio ostavku Marka Čadeža na mesto predsednika PKS",
+  "UO PKS prihvatio ostavku Marka Čadeža na mesto predsednika Privredne komore Srbije",
+  "Upravni odbor Privredne komore Srbije prihvatio ostavku Marka Čadeža na mesto predsednika Privredne komore Srbije",
+  "Marko Čadež podneo ostavku na mesto predsednika Privredne komore Srbije",
+  "Marko Čadež podneo ostavku na mesto predsednika Privredne komore Srbije",
+  "Čadež podneo ostavku na mesto predsednika PKS: UO prihvatio",
+  "Upravni odbor prihvatio ostavku Marka Čadeža na mesto predsednika PKS",
+  "Ostavku Marka Čadeža prihvatio UO Privredne komore Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +115,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Upravni odbor PKS prihvatio ostavku Marka Čadeža, biće ubrzan izbor novog predsednika"
- }
+ },
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }
