@@ -40,7 +40,7 @@
   "viši javni tužilac kraljevo korupcija"
  ],
  "published": "2026-12-11T10:42:31.542185+00:00",
- "updated": "2026-12-11T10:57:28.269162+00:00",
+ "updated": "2026-12-11T11:22:42.782394+00:00",
  "sources": [
   {
    "name": "B92",
@@ -71,6 +71,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4449460-pogledajte-snimak-hapsenja-na-zlatiboru-direktoru-bolnice-i-sefu-recepcije-lisice-stavljene-na-poslu",
    "title": "Pogledajte snimak hapšenja na Zlatiboru: Direktoru bolnice i šefu recepcije lisice stavljene na poslu",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/uhapsen-vd-direktora-specijalne-bolnice-zlatibor-zbog-zloupotrebe-sluzbenog-polozaja/",
+   "title": "Uhapšen v.d. direktora Specijalne bolnice Zlatibor zbog zloupotrebe službenog položaja",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4449503-milenkovic-za-zloupotrebu-sluzbenog-polozaja-osudjen-na-kaznu-zatvora-od-dve-godine",
+   "title": "Milenković za zloupotrebu službenog položaja osuđen na kaznu zatvora od dve godine",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -78,7 +90,9 @@
   "Uhapšen bivši direktor Specijalne bolnice \"Zlatibor Čajetina\": Letovanja radnika u Bečićima delio drugima",
   "UHAPŠEN V.D. DIREKTORA SPECIJALNE BOLNICE ZLATIBOR ČAJETINA! Sumnja se da je nezaposlenima u bolnici omogućio pansion dane u hotelima u Bečićima",
   "Uhapšeni direktor bolnice na Zlatiboru i šef recepcije: Pansion dane radnika u Bečićima davali drugima",
-  "Pogledajte snimak hapšenja na Zlatiboru: Direktoru bolnice i šefu recepcije lisice stavljene na poslu"
+  "Pogledajte snimak hapšenja na Zlatiboru: Direktoru bolnice i šefu recepcije lisice stavljene na poslu",
+  "Uhapšen v.d. direktora Specijalne bolnice Zlatibor zbog zloupotrebe službenog položaja",
+  "Milenković za zloupotrebu službenog položaja osuđen na kaznu zatvora od dve godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +105,6 @@
   "alt": "Doctors discuss patient's condition near hospital bed",
   "link": "https://unsplash.com/@navymedicine"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

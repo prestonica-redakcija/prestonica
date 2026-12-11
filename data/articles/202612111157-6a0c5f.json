@@ -39,17 +39,31 @@
   "vanja vukić beogradske elektrane"
  ],
  "published": "2026-12-11T10:57:28.269162+00:00",
- "updated": "2026-12-11T10:57:28.269162+00:00",
+ "updated": "2026-12-11T11:22:42.782394+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/ekonomija/beogradske-elektrane-traze-novo-poskupljenje-grejanja-zbog-rasta-cene-gasa-grad-tom-preduzecu-duzan-pet-milijardi-dinara/",
    "title": "Beogradske elektrane traže novo poskupljenje grejanja zbog rasta cene gasa, Grad tom preduzeću dužan pet milijardi dinara",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/jkp-beogradske-elektrane-izmiri-obaveze/",
+   "title": "Sindikati Beogradskih elektrana traže od grada da izmiri dugovanja i spreči aktiviranje menice od 6,36 milijardi dinara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/sindikati-beogradskih-elektrana-traze-od-grada-da-izmiri-dugovanja-i-spreci-aktiviranje-menice-od-636-milijardi-dinara/",
+   "title": "Sindikati Beogradskih elektrana traže od grada da izmiri dugovanja i spreči aktiviranje menice od 6,36 milijardi dinara",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Beogradske elektrane traže novo poskupljenje grejanja zbog rasta cene gasa, Grad tom preduzeću dužan pet milijardi dinara"
+  "Beogradske elektrane traže novo poskupljenje grejanja zbog rasta cene gasa, Grad tom preduzeću dužan pet milijardi dinara",
+  "Sindikati Beogradskih elektrana traže od grada da izmiri dugovanja i spreči aktiviranje menice od 6,36 milijardi dinara",
+  "Sindikati Beogradskih elektrana traže od grada da izmiri dugovanja i spreči aktiviranje menice od 6,36 milijardi dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Beogradske elektrane traže novo poskupljenje grejanja, Grad duguje preduzeću oko pet milijardi dinara"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

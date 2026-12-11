@@ -43,17 +43,24 @@
   "sps kampanja potrošio"
  ],
  "published": "2026-12-11T09:02:51.166006+00:00",
- "updated": "2026-12-11T09:02:51.166006+00:00",
+ "updated": "2026-12-11T11:22:42.782394+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/bbc-news-serbian/ko-je-koliko-novca-dobio-u-kampanji-za-parlamentarne-izbore-u-srbiji-bbc-analiza/",
    "title": "Ko je koliko novca dobio u kampanji za parlamentarne izbore u Srbiji: BBC analiza",
    "spektar": "opozicija"
+  },
+  {
+   "name": "CINS",
+   "url": "https://www.cins.rs/parlamentarni-izbori-2026-sns-potrosio-rekordnih-milijardu-studentska-lista-od-gradjana-dobila-preko-255-miliona-dinara/",
+   "title": "Parlamentarni izbori 2026: SNS potrošio rekordnih milijardu, Studentska lista od građana dobila preko 255 miliona dinara",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Ko je koliko novca dobio u kampanji za parlamentarne izbore u Srbiji: BBC analiza"
+  "Ko je koliko novca dobio u kampanji za parlamentarne izbore u Srbiji: BBC analiza",
+  "Parlamentarni izbori 2026: SNS potrošio rekordnih milijardu, Studentska lista od građana dobila preko 255 miliona dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Rasim Ljajić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
