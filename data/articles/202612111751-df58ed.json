@@ -43,7 +43,7 @@
   "autoput kuzmin sremska rača"
  ],
  "published": "2026-12-11T16:51:01.865301+00:00",
- "updated": "2026-12-11T16:51:01.865301+00:00",
+ "updated": "2026-12-11T17:31:23.992425+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -56,11 +56,32 @@
    "url": "https://informer.rs/politika/vesti/1177872/aleksandar-vucic-kuzmin-gradjani",
    "title": "\"Naša prva pobeda biće da ne izađemo na izbore 27. decembra!\" Odjekuje snažna Vučićeva poruka iz Kuzmina (FOTO/VIDEO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177872/aleksandar-vucic-kuzmin-razgovor-gradjani",
+   "title": "\"Naša prva pobeda biće da ne izađemo na izbore 27. decembra!\" Odjeknula snažna Vučićeva poruka iz Kuzmina (FOTO/VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/305591/vucic-za-nas-izbori-27-decembra-ne-postoje-prva-pobeda-da-sto-manje-ljudi-izade/vest",
+   "title": "Vučić: Za nas izbori 27. decembra ne postoje, prva pobeda da što manje ljudi izađe",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4449771-vucic-za-nas-izbori-27-decembra-ne-postoje-nasa-prva-pobeda-bice-da-sto-manje-ljudi-izadje",
+   "title": "Vučić: \"Za nas izbori 27. decembra ne postoje, naša prva pobeda biće da što manje ljudi izađe\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "VUČIĆ U KUZMINU UOČI SKUPŠTINE SNS: Naša prva pobeda biće da ne izađemo na izbore, ponašaćemo se odgovornije",
-  "\"Naša prva pobeda biće da ne izađemo na izbore 27. decembra!\" Odjekuje snažna Vučićeva poruka iz Kuzmina (FOTO/VIDEO)"
+  "\"Naša prva pobeda biće da ne izađemo na izbore 27. decembra!\" Odjekuje snažna Vučićeva poruka iz Kuzmina (FOTO/VIDEO)",
+  "\"Naša prva pobeda biće da ne izađemo na izbore 27. decembra!\" Odjeknula snažna Vučićeva poruka iz Kuzmina (FOTO/VIDEO)",
+  "Vučić: Za nas izbori 27. decembra ne postoje, prva pobeda da što manje ljudi izađe",
+  "Vučić: \"Za nas izbori 27. decembra ne postoje, naša prva pobeda biće da što manje ljudi izađe\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +101,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Tomislav Nikolić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

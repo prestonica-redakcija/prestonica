@@ -35,7 +35,7 @@
   "zadržavanje do 48 sati kruševac"
  ],
  "published": "2026-12-11T15:30:43.961958+00:00",
- "updated": "2026-12-11T15:30:43.961958+00:00",
+ "updated": "2026-12-11T17:31:23.992425+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -54,12 +54,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4449712-drama-u-policijskoj-stanici-u-krusevcu-muskarac-47-izvadio-ostar-predmet-i-napao-sluzbenike-ima-povredjenih",
    "title": "Drama u policijskoj stanici u Kruševcu: Muškarac (47) izvadio oštar predmet i napao službenike, ima povređenih",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10189073/napao-policajce-usred-policijske-stanice",
+   "title": "NAPAO POLICAJCE USRED POLICIJSKE STANICE! Oštrim predmetom povredio četvoricu pre nego što su ga savladali",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Uhapšen osumnjičeni da je oštrim predmetom napao policajca u stanici u Kruševcu",
   "Drama u policijskoj stanici u Kruševcu: Muškarac napao policajce oštrim predmetom, jedan povređen",
-  "Drama u policijskoj stanici u Kruševcu: Muškarac (47) izvadio oštar predmet i napao službenike, ima povređenih"
+  "Drama u policijskoj stanici u Kruševcu: Muškarac (47) izvadio oštar predmet i napao službenike, ima povređenih",
+  "NAPAO POLICAJCE USRED POLICIJSKE STANICE! Oštrim predmetom povredio četvoricu pre nego što su ga savladali"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,5 +77,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Kruševac: uhapšen D.I. (47) zbog napada oštrim predmetom na policajce u stanici"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
