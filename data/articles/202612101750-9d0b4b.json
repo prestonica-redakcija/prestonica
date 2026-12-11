@@ -36,17 +36,24 @@
   "inflacija srbija nbs"
  ],
  "published": "2026-12-10T16:50:10.139499+00:00",
- "updated": "2026-12-10T16:50:10.139499+00:00",
+ "updated": "2026-12-11T20:16:30.227797+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/english/news/nbs-decides-to-keep-key-policy-rate-unchanged/",
    "title": "NBS decides to keep key policy rate unchanged",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/292816/stopa-zaposlenosti-u-eu-764-odsto/vest",
+   "title": "Stopa zaposlenosti u EU 76,4 odsto",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "NBS decides to keep key policy rate unchanged"
+  "NBS decides to keep key policy rate unchanged",
+  "Stopa zaposlenosti u EU 76,4 odsto"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "NBS ostavila referentnu kamatnu stopu na 6 odsto"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
