@@ -37,17 +37,38 @@
   "izbori nacionalne manjine 8. novembar"
  ],
  "published": "2026-12-11T14:35:33.710539+00:00",
- "updated": "2026-12-11T14:35:33.710539+00:00",
+ "updated": "2026-12-11T15:05:19.362730+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/rik-usvojio-izvestaj-o-izborima-za-savete-nacionalnih-manjina/",
    "title": "RIK usvojio izveštaj o izborima za savete nacionalnih manjina",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/305557/rik-utvrdio-izvestaj-o-sprovedenim-izborima-za-clanove-nacionalnih-saveta-manjina/vest",
+   "title": "RIK utvrdio Izveštaj o sprovedenim izborima za članove nacionalnih saveta manjina",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1679880/rik-utvrdio-rezultate-izbora-nacionalne-savete-manjina-evo-koliko-gradjana-izaslo-glasanje",
+   "title": "RIK UTVRDIO REZULTATE IZBORA ZA NACIONALNE SAVETE MANjINA: Evo koliko je građana izašlo na glasanje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4449687-rik-utvrdio-izvestaj-o-sprovedenim-izborima-za-clanove-nacionalnih-saveta-manjina",
+   "title": "RIK utvrdio Izveštaj o sprovedenim izborima za članove nacionalnih saveta manjina",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "RIK usvojio izveštaj o izborima za savete nacionalnih manjina"
+  "RIK usvojio izveštaj o izborima za savete nacionalnih manjina",
+  "RIK utvrdio Izveštaj o sprovedenim izborima za članove nacionalnih saveta manjina",
+  "RIK UTVRDIO REZULTATE IZBORA ZA NACIONALNE SAVETE MANjINA: Evo koliko je građana izašlo na glasanje",
+  "RIK utvrdio Izveštaj o sprovedenim izborima za članove nacionalnih saveta manjina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +79,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "RIK jednoglasno usvojio izveštaj o izborima za savete nacionalnih manjina"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

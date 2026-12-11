@@ -40,17 +40,31 @@
   "snsd koalicija vlada"
  ],
  "published": "2026-12-11T14:50:22.964300+00:00",
- "updated": "2026-12-11T14:50:22.964300+00:00",
+ "updated": "2026-12-11T15:05:19.362730+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/svet/igor-dodik-tvrdi-da-ima-vecinu-zatrazio-posebnu-sednicu-za-izbor-vlade-republike-srpske/",
    "title": "Igor Dodik tvrdi da ima većinu: Zatražio posebnu sednicu za izbor Vlade Republike Srpske",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/region/292727/igor-dodik-obezbedio-vecinu-za-glasanje-o-novoj-vladi-rs/vest",
+   "title": "Dodik: \"Obezbedio sam većinu za izbor nove vlade\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/igor-dodik-vecina-za-izbor-nove-vlade-rs/",
+   "title": "Igor Dodik obezbedio većinu za izbor nove Vlade RS",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Igor Dodik tvrdi da ima većinu: Zatražio posebnu sednicu za izbor Vlade Republike Srpske"
+  "Igor Dodik tvrdi da ima većinu: Zatražio posebnu sednicu za izbor Vlade Republike Srpske",
+  "Dodik: \"Obezbedio sam većinu za izbor nove vlade\"",
+  "Igor Dodik obezbedio većinu za izbor nove Vlade RS"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,5 +84,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Nenad Stevandić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
