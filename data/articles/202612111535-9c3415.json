@@ -42,7 +42,7 @@
   "evroliga tabela"
  ],
  "published": "2026-12-11T14:35:33.710539+00:00",
- "updated": "2026-12-11T14:35:33.710539+00:00",
+ "updated": "2026-12-11T14:50:22.964300+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -55,11 +55,32 @@
    "url": "https://meridiansport.rs/kosarka/olimpijakos-vezenkov-pao-derbi/",
    "title": "Olimpijakos bez Vezenkova protiv Panatinaikosa",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4449627-vezenkov-propusta-veliki-grcki-derbi-sjajne-vesti-za-zeljka-a-uzasne-za-olimpijakos-i-barcokasa",
+   "title": "Vezenkov propušta veliki grčki derbi: Sjajne vesti za Željka, a užasne za Olimpijakos i Barcokasa",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/sport/kosarka/256124/sasa-vezenkov-ne-igra-grcki-derbi-u-evroligi/vest",
+   "title": "Olimpijakos oslabljen pred grčki derbi u Evroligi: Povredio se Vezenkov",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/katastrofa-za-olimpijakos-pred-veliki-derbi-sampion-evrope-bez-najboljeg-protiv-obradovica-590080",
+   "title": "Katastrofa za Olimpijakos pred veliki derbi, šampion Evrope bez najboljeg protiv Obradovića!",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Loše vesti o Vezenkovu pred meč PAO – Olimpijakos",
-  "Olimpijakos bez Vezenkova protiv Panatinaikosa"
+  "Olimpijakos bez Vezenkova protiv Panatinaikosa",
+  "Vezenkov propušta veliki grčki derbi: Sjajne vesti za Željka, a užasne za Olimpijakos i Barcokasa",
+  "Olimpijakos oslabljen pred grčki derbi u Evroligi: Povredio se Vezenkov",
+  "Katastrofa za Olimpijakos pred veliki derbi, šampion Evrope bez najboljeg protiv Obradovića!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +92,7 @@
   "local": false,
   "alt": "people inside the basketball court",
   "link": "https://unsplash.com/@jcgellidon"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
