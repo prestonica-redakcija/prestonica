@@ -81,12 +81,12 @@ GR.linija=function(g,a,L,p){
 };
 
 // 5. Osobe iz vesti: prave fotografije (1 ili 2), ime i uloga; uz jednu osobu do dva broja desno
-//    p:{osobe:[{src, ime, uloga, t, poz}], stats:[[broj, opis, t], ...]}  (poz = object-position, npr. "50% 20%")
+//    p:{osobe:[{src, ime, uloga, t, poz}] (1 do 3 osobe), stats:[[broj, opis, t], ...]}  (poz = object-position, npr. "50% 20%")
 GR.osobe=function(g,a,L,p){
- const two=p.osobe.length>1, w=two?213:206;
- once(g,p.osobe.map((o,k)=>`<div class="p gz oc" id="${g.id}o${k}" style="left:${two?k*225:0}px;top:0;width:${w}px;height:316px;padding:0">
+ const two=p.osobe.length>1, tri=p.osobe.length>2, w=tri?138:(two?213:206);
+ once(g,p.osobe.map((o,k)=>`<div class="p gz oc" id="${g.id}o${k}" style="left:${tri?k*150:(two?k*225:0)}px;top:0;width:${w}px;height:316px;padding:0">
     <img src="${o.src}" style="object-position:${o.poz||'50% 25%'}">
-    <div class="on"><div class="nm2">${o.ime}</div><div class="sm" style="margin-top:3px">${o.uloga}</div></div></div>`).join('')
+    <div class="on"><div class="nm2"${tri?' style="font-size:13px;white-space:normal;line-height:1.1"':''}>${o.ime}</div><div class="sm" style="margin-top:3px">${o.uloga}</div></div></div>`).join('')
   + (two?'':(p.stats||[]).map((s,k)=>`<div class="p glass gz" id="${g.id}s${k}" style="left:218px;width:220px;top:${k*164}px;height:152px">
     <div class="lbl">${s[1]}</div><div class="big2 yel" style="margin-top:12px">${s[0]}</div></div>`).join('')));
  p.osobe.forEach((o,k)=>inn(document.getElementById(g.id+'o'+k),a,o.t??0.5));
