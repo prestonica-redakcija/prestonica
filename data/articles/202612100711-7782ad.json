@@ -37,7 +37,7 @@
   "koliko košta benzin 2006"
  ],
  "published": "2026-12-10T06:11:08.538263+00:00",
- "updated": "2026-12-11T11:37:30.083495+00:00",
+ "updated": "2026-12-11T12:03:13.045167+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -92,6 +92,18 @@
    "url": "https://biznis.rs/vesti/pojeftinili-dizel-i-benzin-3/",
    "title": "Pojeftinili dizel i benzin",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305475/u-narednih-sedam-dana-benzin-jeftiniji-za-tri-dinara-dizel-za-dinar/vest",
+   "title": "U narednih sedam dana benzin jeftiniji za tri dinara, dizel za dinar",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/292649/nove-cene-goriva-evo-koliko-cemo-placati/vest",
+   "title": "Nove cene goriva: Evo koliko ćemo plaćati",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -103,7 +115,9 @@
   "Nove cene goriva, jeftiniji i dizel i benzin",
   "Jeftiniji i dizel i benzin: Objavljene nove cene goriva koje će važiti do 18. decembra",
   "Stigle nove cene goriva: Jeftiniji i dizel i benzin",
-  "Pojeftinili dizel i benzin"
+  "Pojeftinili dizel i benzin",
+  "U narednih sedam dana benzin jeftiniji za tri dinara, dizel za dinar",
+  "Nove cene goriva: Evo koliko ćemo plaćati"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -116,6 +130,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Vlada_Srbije_ulaz_5.jpg",
   "alt": "Cene goriva u Srbiji: benzin 198 dinara, oko 2,5 puta skuplji nego pre 20 godina"
  },
- "novo_od_pisanja": 8,
+ "novo_od_pisanja": 10,
  "boost": 1.6
 }
