@@ -44,7 +44,7 @@
   "zimska oprema obavezna"
  ],
  "published": "2026-12-11T18:21:46.262520+00:00",
- "updated": "2026-12-11T18:21:46.262520+00:00",
+ "updated": "2026-12-11T18:51:42.155195+00:00",
  "sources": [
   {
    "name": "N1",
@@ -63,12 +63,19 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1634476/snezne-padavine-u-srbiji-u-petak-11-decembar-2026-godine",
    "title": "Kiša će preći u sneg: Hladni front stigao u Srbiju, noćas nas čeka totalni obrt",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10189153/zahladjenje-srbija-sneg-hladni-front",
+   "title": "HLADNI FRONT STIGAO U SRBIJU: U Beogradu prvo obilna kiša, a u ovim krajevima Srbije PADAĆE SNEG! Evo šta nas čeka",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "AMSS: Kiša i odroni na putevima, noćas i sneg",
   "Hladni front stigao u Srbiju! Večeras obilnije padavine, kiša prelazi u sneg: Noćas sledi totalni obrt vremena",
-  "Kiša će preći u sneg: Hladni front stigao u Srbiju, noćas nas čeka totalni obrt"
+  "Kiša će preći u sneg: Hladni front stigao u Srbiju, noćas nas čeka totalni obrt",
+  "HLADNI FRONT STIGAO U SRBIJU: U Beogradu prvo obilna kiša, a u ovim krajevima Srbije PADAĆE SNEG! Evo šta nas čeka"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +87,7 @@
   "local": false,
   "alt": "water dew on windshield",
   "link": "https://unsplash.com/@trnfica"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
