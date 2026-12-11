@@ -42,7 +42,7 @@
   "gerontološki centar niš direktor"
  ],
  "published": "2026-12-11T12:03:13.045167+00:00",
- "updated": "2026-12-11T12:57:54.130031+00:00",
+ "updated": "2026-12-11T13:12:53.084880+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -79,6 +79,18 @@
    "url": "https://www.juznevesti.com/hronika/ukinuta-presuda-od-9-godina-zatvora-bivsem-direktoru-gerontoloskog-centra-u-nisu-sudjenje-krece-ispocetka/",
    "title": "Ukinuta presuda od 9 godina zatvora bivšem direktoru Gerontološkog centra u Nišu, suđenje kreće ispočetka",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4449581-ukinuta-presuda-bivsem-direktoru-gerontoloskog-centra-u-nisu-optuzen-za-smrt-51-osobe",
+   "title": "Ukinuta presuda bivšem direktoru Gerontološkog centra u Nišu: Optužen za smrt 51 osobe",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/detalji-ukidanja-presude-za-smrt-49-korisnika-gerontoloskog-centra-nije-dokazano-da-je-direktor-kriv/",
+   "title": "Detalji ukidanja presude za smrt 49 korisnika Gerontološkog centra: Nije dokazano da je direktor kriv",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -87,7 +99,9 @@
   "Apelacioni sud u Nišu ukinuo presudu za smrt 51 korisnika Gerontološkog centra",
   "Ponavlja se suđenje bivšem direktoru Gerontološkog centra u Nišu",
   "Ukinuta presuda za smrt 51 korisnika Gerontološkog centra u Nišu: Bivšem direktoru će se ponovo suditi",
-  "Ukinuta presuda od 9 godina zatvora bivšem direktoru Gerontološkog centra u Nišu, suđenje kreće ispočetka"
+  "Ukinuta presuda od 9 godina zatvora bivšem direktoru Gerontološkog centra u Nišu, suđenje kreće ispočetka",
+  "Ukinuta presuda bivšem direktoru Gerontološkog centra u Nišu: Optužen za smrt 51 osobe",
+  "Detalji ukidanja presude za smrt 49 korisnika Gerontološkog centra: Nije dokazano da je direktor kriv"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +113,6 @@
   "local": true,
   "alt": "Apelacioni sud u Nišu ukinuo presudu bivšem direktoru Gerontološkog centra, suđenje se ponavlja"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

@@ -41,7 +41,7 @@
   "ko vodi žalgiris"
  ],
  "published": "2026-12-11T11:22:42.782394+00:00",
- "updated": "2026-12-11T12:43:08.934490+00:00",
+ "updated": "2026-12-11T13:12:53.084880+00:00",
  "sources": [
   {
    "name": "Meridian sport",
@@ -72,6 +72,18 @@
    "url": "https://mondo.rs/Sport/Kosarka/a2324528/trener-zalgirisa-tomas-masijulis-podneo-ostavku.html",
    "title": "Žalgiris ostao bez trenera: Izgubio u Evroligi, pa jutro posle podneo ostavku",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/evroliga/nova-smena-trenera-u-evroligi-posle-cetiri-poraza-zaredom-usledio-rez/",
+   "title": "Nova smena trenera u Evroligi: Posle četiri poraza zaredom usledio rez",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/evroliga-zalgiris-trener/",
+   "title": "Evroligaš ostao bez trenera posle četiri vezana poraza",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -79,7 +91,9 @@
   "Iznenadna promena u Žalgirisu: Tomas Masijulis podneo ostavku, poznato ko preuzima ekipu!",
   "Žalgiris ostao bez trenera, Masijulis nakon debakla podneo ostavku",
   "POTRES U EVROLIGI! Žalgiris ostao bez trenera posle četiri vezana poraza, poznato ko ga menja!",
-  "Žalgiris ostao bez trenera: Izgubio u Evroligi, pa jutro posle podneo ostavku"
+  "Žalgiris ostao bez trenera: Izgubio u Evroligi, pa jutro posle podneo ostavku",
+  "Nova smena trenera u Evroligi: Posle četiri poraza zaredom usledio rez",
+  "Evroligaš ostao bez trenera posle četiri vezana poraza"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +105,6 @@
   "local": true,
   "alt": "Masijulis podneo ostavku na mesto trenera Žalgirisa posle poraza od Baskonije"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
