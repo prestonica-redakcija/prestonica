@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4446129-niska-banja-raspisala-konkurs-za-najbolje-ucenike-i-studente-rok-za-prijavu-do-14-decembra": "2026-12-06T02:36:14.391863+00:00",
   "https://www.telegraf.rs/vesti/svet/4446086-kamenjem-i-flasama-na-liderku-opozicije-nema-mira-u-venecueli": "2026-12-06T03:05:52.542789+00:00",
   "https://www.kurir.rs/vesti/beograd/10182723/gde-danas-mozete-dobrovoljno-da-date-krv-u-beogradu-i-bogaticu": "2026-12-06T03:05:52.542789+00:00",
   "https://www.kurir.rs/sport/kosarka/10182893/ibon-navaro-izjava-cedevita-olimpija-crvena-zvezda": "2026-12-06T03:20:46.132680+00:00",
@@ -11265,18 +11264,13 @@
   "https://www.youtube.com/watch?v=_8QaA127yDE": "2026-12-11T01:30:09.238042+00:00",
   "https://www.telegraf.rs/vesti/srbija/4449130-nagradni-konkurs-nas-vojnik-nas-heroj-na-temu-vojni-sanitet": "2026-12-11T02:24:57.671079+00:00",
   "https://www.kurir.rs/sport/kosarka/evroliga/10188094/panatinaikos-pregovara-sa-centrom-virtusa": "2026-12-11T02:24:57.671079+00:00",
-  "https://www.kurir.rs/vesti/drustvo/10188062/zavrsena-selektivna-obuka-za-prijem-u-63-padobransku-brigadu": "2026-12-11T02:24:57.671079+00:00"
+  "https://www.kurir.rs/vesti/drustvo/10188062/zavrsena-selektivna-obuka-za-prijem-u-63-padobransku-brigadu": "2026-12-11T02:24:57.671079+00:00",
+  "https://biznis.telegraf.rs/info-biz/4449127-srednji-kurs-dinara-za-evro-u-petak-1177042-dinara": "2026-12-11T02:39:49.521674+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-10T08:47+00:00",
-   "novih": 9,
-   "ukupno": 10116,
-   "sekundi": 391.7
-  },
   {
    "vreme": "2026-12-10T08:59+00:00",
    "novih": 3,
@@ -11630,6 +11624,12 @@
    "novih": 0,
    "ukupno": 10196,
    "sekundi": 208.6
+  },
+  {
+   "vreme": "2026-12-11T02:43+00:00",
+   "novih": 0,
+   "ukupno": 10196,
+   "sekundi": 243.7
   }
  ],
  "licnosti_foto": {
@@ -15204,39 +15204,39 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "bibislav": {
     "since_id": "2130752767287329052",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "savomanojlovic": {
     "since_id": "2130991123179131337",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "zdravkoponos": {
     "since_id": "2130729792509005955",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "pavlegrbovic": {
     "since_id": "2131057835392057476",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "avucic": {
     "since_id": "2131003173334573309",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "anabrnabic": {
     "since_id": "2130695411593543850",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "milos_vucevic": {
     "since_id": "2130593960817033505",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "sns_srbija": {
     "since_id": "2131140045776040149",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "vlada_srbije": {
     "since_id": null,
@@ -15280,23 +15280,23 @@
    },
    "markodjuric": {
     "since_id": "2131046453305041334",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "nstarovic": {
     "since_id": "2122967633863565451",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "milenkojovanov": {
     "since_id": "2131119888802398472",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "vladimir_orlic": {
     "since_id": null,
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "acasapic": {
     "since_id": null,
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "borkostef": {
     "since_id": "2130987811700387946",
@@ -15308,11 +15308,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2130974970012406109",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "jeremic_vuk": {
     "since_id": "2130960783290802445",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "boristadic58": {
     "since_id": "2126405214248870256",
@@ -15320,51 +15320,51 @@
    },
    "srdjanmil037": {
     "since_id": "2130770418877251935",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "zoranlutovac": {
     "since_id": "2131147428585763197",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "pajticbojan": {
     "since_id": "2129383295494336781",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "n_zelenovic": {
     "since_id": "2131033502418125177",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "boskoobradovic": {
     "since_id": "2129907300966015121",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "sasaradulovich": {
     "since_id": "2130625241344799020",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "zaklina_prva": {
     "since_id": "2131132751344521417",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "stevanoccrp": {
     "since_id": "2131072758528282743",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "igorbrakus": {
     "since_id": "2130814483782148326",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "radoholicar": {
     "since_id": "2131151964075708750",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "borakonj": {
     "since_id": "2131131887636857244",
@@ -15372,7 +15372,7 @@
    },
    "narodnipokrets": {
     "since_id": "2131059200033783879",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "direktnors": {
     "since_id": "2131127980726407298",
@@ -15424,7 +15424,7 @@
    },
    "nastraninaroda": {
     "since_id": "2131106535518728674",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "bcenzure": {
     "since_id": "2131132179216204158",
@@ -15440,11 +15440,11 @@
    },
    "nedeljniknin": {
     "since_id": "2131162047677121006",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "trajkovic_rada": {
     "since_id": "2130603349431001172",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "stateinl": {
     "since_id": "2130314803008745601",
@@ -15460,19 +15460,19 @@
    },
    "zatrijebacki": {
     "since_id": "2131030493046931647",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "srbininfo": {
     "since_id": "2131196816112635939",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "mfaserbia": {
     "since_id": "2131044663528132936",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "izlaz_dot_com": {
     "since_id": "2131157016991179240",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "tihinavezi": {
     "since_id": "2131138665539875165",
@@ -15480,11 +15480,11 @@
    },
    "relativizacija": {
     "since_id": "2131131856208699897",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "seanmilanovic": {
     "since_id": "2131059518993780782",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "masinars": {
     "since_id": "2131116250793177253",
@@ -15492,11 +15492,11 @@
    },
    "claudedevs": {
     "since_id": "2131114535163658399",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "svimasamdavala": {
     "since_id": "2131072928296964173",
-    "t": 1796952634.9334505
+    "t": 1796956804.1755247
    },
    "duboka_drzava_": {
     "since_id": "2131078657066053946",
@@ -54773,7 +54773,7 @@
   "yt": "zBBUO1JTtwI",
   "live": "none",
   "naslov": "Druga sednica Odbora za kontrolu službi bezbednosti 10.12.2026.",
-  "provereno": "2026-12-11T02:25:49.738641+00:00",
+  "provereno": "2026-12-11T02:40:47.054494+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-10T15:17:05+00:00",
