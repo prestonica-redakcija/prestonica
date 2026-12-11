@@ -39,7 +39,7 @@
   "zagađenje vazduha decembar 2026"
  ],
  "published": "2026-12-11T08:21:58.630710+00:00",
- "updated": "2026-12-11T08:21:58.630710+00:00",
+ "updated": "2026-12-11T09:02:51.166006+00:00",
  "sources": [
   {
    "name": "N1",
@@ -52,11 +52,25 @@
    "url": "https://nova.rs/vesti/drustvo/stanovnici-arilja-vise-od-nedelju-dana-izlozeni-ekstremnom-zagadjenju-vazduha/",
    "title": "Stanovnici Arilja više od nedelju dana izloženi ekstremnom zagađenju vazduha",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/zeleni-kutak/udruzenje-gradjana-zagadjenje-vazduha-u-arilju-10-puta-iznad-zakonskog-limita-a-nije-izdato-upozorenje/",
+   "title": "Udruženje građana: Zagađenje vazduha u Arilju 10 puta iznad zakonskog limita, a nije izdato upozorenje",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/ekstremno-zagadjen-vazduh-u-arilju/",
+   "title": "Ekstremno zagađen vazduh u Arilju",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Udruženje građana: Zagađenje vazduha u Arilju 10 puta iznad zakonskog limita, a nije izdato upozorenje",
-  "Stanovnici Arilja više od nedelju dana izloženi ekstremnom zagađenju vazduha"
+  "Stanovnici Arilja više od nedelju dana izloženi ekstremnom zagađenju vazduha",
+  "Udruženje građana: Zagađenje vazduha u Arilju 10 puta iznad zakonskog limita, a nije izdato upozorenje",
+  "Ekstremno zagađen vazduh u Arilju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +81,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Arilje: zagađenje vazduha više od deset puta iznad limita, upozorenje nije izdato"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
