@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.kurir.rs/sport/kosarka/10182725/cedevita-olimpija-crvena-zvezda-najava-aba-liga": "2026-12-06T04:35:01.315664+00:00",
   "https://www.kurir.rs/vesti/beograd/10182458/iskljucenja-struje-na-vozdovcu": "2026-12-06T04:50:04.460550+00:00",
   "https://www.kurir.rs/zabava/zena/10181855/kako-napraviti-posnu-glazuru": "2026-12-06T04:50:04.460550+00:00",
   "https://www.telegraf.rs/zanimljivosti/svastara/4446238-da-li-je-ovo-neslana-sala-nesvakidasnja-pratnja-predsednika-malavija-izazvala-burna-reagovanja": "2026-12-06T05:04:44.283626+00:00",
@@ -11261,18 +11260,13 @@
   "https://www.euronews.rs/biznis/biznis-vesti/255991/kursna-lista-nbs-za-11-decembar/vest": "2026-12-11T04:09:10.322732+00:00",
   "https://www.kurir.rs/vesti/beograd/10187820/internacionalno-prvenstvo-beograda-jedan-od-najstarijih-turnira-vazdusnim-oruzjem-u-evropi": "2026-12-11T04:23:56.623843+00:00",
   "https://www.telegraf.rs/vesti/srbija/4449202-danas-oblacno-sa-kisom-i-snegom-na-planinama-temperatura-do-10-stepeni": "2026-12-11T04:23:56.623843+00:00",
-  "https://www.espreso.co.rs/vesti/drustvo/1634247/vremenska-prognoza-za-petak-11-decembar-2026": "2026-12-11T04:23:56.623843+00:00"
+  "https://www.espreso.co.rs/vesti/drustvo/1634247/vremenska-prognoza-za-petak-11-decembar-2026": "2026-12-11T04:23:56.623843+00:00",
+  "https://www.kurir.rs/vesti/beograd/10187506/bez-vode-danas-u-beogradu": "2026-12-11T04:38:42.508867+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-10T10:43+00:00",
-   "novih": 0,
-   "ukupno": 10119,
-   "sekundi": 228.6
-  },
   {
    "vreme": "2026-12-10T10:59+00:00",
    "novih": 0,
@@ -11626,6 +11620,12 @@
    "novih": 2,
    "ukupno": 10199,
    "sekundi": 277.5
+  },
+  {
+   "vreme": "2026-12-11T04:42+00:00",
+   "novih": 1,
+   "ukupno": 10200,
+   "sekundi": 219.4
   }
  ],
  "licnosti_foto": {
@@ -15080,7 +15080,7 @@
    "slug": "prestonica-hitna-pomoc-nocas-158-puta-u-subotu-241-rqcrzvu8diu"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -43358,6 +43358,74 @@
   "t:velika nagrada beograda": {
    "t": 1796963077.6748993,
    "items": []
+  },
+  "t:savski venac": {
+   "t": 1796963947.0198615,
+   "items": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_07.jpg/1920px-O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 5792,
+     "h": 4344,
+     "god": 2024,
+     "credit": "Wikimedia Commons / Nikolina Šepić / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_07.jpg",
+     "naslov": "OŠ Isidora Sekulić Savski venac 07.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/O%C5%A0_Stefan_Nemanja_Savski_venac_01.jpg/1920px-O%C5%A0_Stefan_Nemanja_Savski_venac_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 5792,
+     "h": 4344,
+     "god": 2024,
+     "credit": "Wikimedia Commons / Nikolina Šepić / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:O%C5%A0_Stefan_Nemanja_Savski_venac_01.jpg",
+     "naslov": "OŠ Stefan Nemanja Savski venac 01.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Beograd_-_Cukarica_-_Banovo_Brdo_and_Savski_Venac_-_Senjak_IMG_1745.JPG/1920px-Beograd_-_Cukarica_-_Banovo_Brdo_and_Savski_Venac_-_Senjak_IMG_1745.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 2276,
+     "h": 1376,
+     "god": 2015,
+     "credit": "Wikimedia Commons / Bjoertvedt / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Beograd_-_Cukarica_-_Banovo_Brdo_and_Savski_Venac_-_Senjak_IMG_1745.JPG",
+     "naslov": "Beograd - Cukarica - Banovo Brdo and Savski Venac - Senjak IMG 1745.JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_01.jpg/1920px-O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 5792,
+     "h": 4344,
+     "god": 2024,
+     "credit": "Wikimedia Commons / Nikolina Šepić / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_01.jpg",
+     "naslov": "OŠ Isidora Sekulić Savski venac 01.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/O%C5%A0_Stefan_Nemanja_Savski_venac_04.jpg/1920px-O%C5%A0_Stefan_Nemanja_Savski_venac_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 5792,
+     "h": 4344,
+     "god": 2024,
+     "credit": "Wikimedia Commons / Nikolina Šepić / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:O%C5%A0_Stefan_Nemanja_Savski_venac_04.jpg",
+     "naslov": "OŠ Stefan Nemanja Savski venac 04.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/O%C5%A0_Stefan_Nemanja_Savski_venac_06.jpg/1920px-O%C5%A0_Stefan_Nemanja_Savski_venac_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 5792,
+     "h": 4344,
+     "god": 2024,
+     "credit": "Wikimedia Commons / Nikolina Šepić / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:O%C5%A0_Stefan_Nemanja_Savski_venac_06.jpg",
+     "naslov": "OŠ Stefan Nemanja Savski venac 06.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_06.jpg/1920px-O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 4344,
+     "h": 5792,
+     "god": 2024,
+     "credit": "Wikimedia Commons / Nikolina Šepić / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:O%C5%A0_Isidora_Sekuli%C4%87_Savski_venac_06.jpg",
+     "naslov": "OŠ Isidora Sekulić Savski venac 06.jpg"
+    }
+   ]
   }
  },
  "x_objave": {
@@ -54781,7 +54849,7 @@
   "yt": "zBBUO1JTtwI",
   "live": "none",
   "naslov": "Druga sednica Odbora za kontrolu službi bezbednosti 10.12.2026.",
-  "provereno": "2026-12-11T04:25:31.729628+00:00",
+  "provereno": "2026-12-11T04:39:39.195615+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-10T15:17:05+00:00",
