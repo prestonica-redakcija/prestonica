@@ -44,7 +44,7 @@
   "ko je gadi ajzenkot"
  ],
  "published": "2026-12-11T13:12:53.084880+00:00",
- "updated": "2026-12-11T13:12:53.084880+00:00",
+ "updated": "2026-12-11T14:20:43.212469+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,11 +57,25 @@
    "url": "https://www.danas.rs/bbc-news-serbian/tramp-cestitao-novom-izraelskom-premijeru-ajzenkotu-netanjahu-poziva-na-protest/",
    "title": "Tramp čestitao novom izraelskom premijeru Ajzenkotu, Netanjahu poziva na protest",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/256047/medunarodne-reakcije-na-novu-vladu-u-izraelu/vest",
+   "title": "Tramp pružio podršku novom premijeru Izraela, EU očekuje obnovu odnosa: Stižu međunarodne reakcije na odlazak Netanjahua",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/putin-izrael-cestitka-ajzenkot/",
+   "title": "Putin čestitao novom premijeru Izraela Ajzenkotu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Tramp čestitao Ajzenkotu i pozvao ga u Belu kuću",
-  "Tramp čestitao novom izraelskom premijeru Ajzenkotu, Netanjahu poziva na protest"
+  "Tramp čestitao novom izraelskom premijeru Ajzenkotu, Netanjahu poziva na protest",
+  "Tramp pružio podršku novom premijeru Izraela, EU očekuje obnovu odnosa: Stižu međunarodne reakcije na odlazak Netanjahua",
+  "Putin čestitao novom premijeru Izraela Ajzenkotu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,5 +95,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je verovatno Donald Trump, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

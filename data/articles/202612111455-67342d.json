@@ -38,7 +38,7 @@
   "lažni onlajn poslovi telegram whatsapp"
  ],
  "published": "2026-12-11T13:55:22.618839+00:00",
- "updated": "2026-12-11T13:55:22.618839+00:00",
+ "updated": "2026-12-11T14:20:43.212469+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,11 +51,18 @@
    "url": "https://www.b92.net/biz/srbija/vesti/292698/banka-postanska-stedionica-upozorava-na-prevaru/vest",
    "title": "Banka Poštanska štedionica upozorava na prevaru",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4449596-lazne-ponude-za-posao-preko-onlajn-platforme-banka-postanska-stedionica-upozorava-gradjane-na-prevaru",
+   "title": "Lažne ponude za posao preko onlajn platforme: Banka Poštanska štedionica upozorava građane na prevaru",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Banka poštanska štedionica upozorava na prevaru na društvenim mrežama vezanu za poslove preko platforme CGT",
-  "Banka Poštanska štedionica upozorava na prevaru"
+  "Banka Poštanska štedionica upozorava na prevaru",
+  "Lažne ponude za posao preko onlajn platforme: Banka Poštanska štedionica upozorava građane na prevaru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Banka_po%C5%A1tanska_%C5%A1tedionica,_Pan%C4%8Devo.jpg",
   "alt": "Banka poštanska štedionica upozorava na prevaru sa onlajn poslovima preko platforme CGT"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
