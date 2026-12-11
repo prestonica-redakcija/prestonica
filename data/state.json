@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.espreso.co.rs/vesti/beograd/1633462/iskljucenje-struje-za-6-decembar-2026": "2026-12-06T05:34:27.112284+00:00",
-  "https://www.kurir.rs/sport/ostali-sportovi/10182733/srbija-nemacka-rukomet-najava": "2026-12-06T05:34:27.112284+00:00",
-  "https://www.kurir.rs/stars/10182377/sest-godina-bez-dzeja-ramadanovskoj": "2026-12-06T05:34:27.112284+00:00",
   "https://mondo.rs/Sport/Fudbal/a2321649/povredjeni-navijaci-zbog-haosa-u-mancesteru.html": "2026-12-06T05:49:13.700889+00:00",
   "https://www.danas.rs/dijalog/licni-stavovi/putari-sneg-led-zima/": "2026-12-06T05:49:13.700889+00:00",
   "https://www.kurir.rs/stars/rijaliti/10182343/branka-nevisic-bila-omiljeno-tv-lice-a-onda-se-udala-za-milionera": "2026-12-06T05:49:13.700889+00:00",
@@ -11262,18 +11259,17 @@
   "https://n1info.rs/vesti/na-danasnji-dan-11-decembar-rodjeni-nemacki-bakteriolog-robert-koh-italijanski-svestenik-djovani-de-medici/": "2026-12-11T05:08:31.034734+00:00",
   "https://www.kurir.rs/vesti/beograd/10187514/u-parku-ljubavi-zasadjeno-12-stabala": "2026-12-11T05:08:31.034734+00:00",
   "https://www.kurir.rs/sport/kosarka/evroliga/10187903/prenos-meca-partizan-barselona-16-kolo-evrolige": "2026-12-11T05:23:26.732339+00:00",
-  "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4449268-evo-gde-mozete-da-gledate-uzivo-prenos-meca-partizan-barselona-u-16-kolu-evrolige": "2026-12-11T05:23:26.732339+00:00"
+  "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4449268-evo-gde-mozete-da-gledate-uzivo-prenos-meca-partizan-barselona-u-16-kolu-evrolige": "2026-12-11T05:23:26.732339+00:00",
+  "https://sportklub.rs/fudbal/europa-conference-league/zvezda-liga-konferencije-nokaut-faza-termini-utakmice-rivali-zreb/": "2026-12-11T05:38:30.860873+00:00",
+  "https://www.novosti.rs/ekonomija/vesti/1679631/mol-korak-nis-madjarska-kompanija-postigla-dogovor-gaspromom-preuzimanju-ruskog-udela-naftnoj-industriji-srbije": "2026-12-11T05:38:30.860873+00:00",
+  "https://www.kurir.rs/stars/10188173/lepa-brena-u-velikom-problemu": "2026-12-11T05:38:30.860873+00:00",
+  "https://www.kurir.rs/stars/10187911/rade-jorovic-kleknuo-pred-ljiljanu-stanisic": "2026-12-11T05:38:30.860873+00:00",
+  "https://sportklub.rs/tenis/atp/alkarasu-je-potreban-provod-siner-bi-te-pitao-da-li-si-lud/": "2026-12-11T05:38:30.860873+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-10T11:43+00:00",
-   "novih": 0,
-   "ukupno": 10119,
-   "sekundi": 272.4
-  },
   {
    "vreme": "2026-12-10T11:57+00:00",
    "novih": 0,
@@ -11627,6 +11623,12 @@
    "novih": 1,
    "ukupno": 10203,
    "sekundi": 227.0
+  },
+  {
+   "vreme": "2026-12-11T05:43+00:00",
+   "novih": 3,
+   "ukupno": 10206,
+   "sekundi": 283.9
   }
  ],
  "licnosti_foto": {
@@ -44163,7 +44165,8 @@
    "202612102021-a6ab05",
    "202612102047-a66ce2",
    "202612102116-8b115f",
-   "202612110015-a64222"
+   "202612110015-a64222",
+   "202612110538-68262d"
   ],
   "istorija": [
    {
@@ -45293,6 +45296,14 @@
     "link": true,
     "stil": "B",
     "odgovor": "2131255057769263259"
+   },
+   {
+    "t": 1796967616.0057313,
+    "id": "202612110538-68262d",
+    "x": "2131262759233090035",
+    "link": true,
+    "stil": "B",
+    "odgovor": "2131262769597145133"
    }
   ],
   "ankete": {
@@ -54285,6 +54296,15 @@
    "t": 1796932213.0736585,
    "ok": true,
    "foto": null
+  },
+  "Karlos Alkaras": {
+   "ime": "Karlos Alkaras",
+   "uloga": "španski teniser",
+   "oblast": "sport",
+   "wd": "",
+   "t": 1796967644.573048,
+   "ok": true,
+   "foto": null
   }
  },
  "ankete": [
@@ -54859,7 +54879,7 @@
   "yt": "zBBUO1JTtwI",
   "live": "none",
   "naslov": "Druga sednica Odbora za kontrolu službi bezbednosti 10.12.2026.",
-  "provereno": "2026-12-11T05:24:36.253906+00:00",
+  "provereno": "2026-12-11T05:40:46.003158+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-10T15:17:05+00:00",
