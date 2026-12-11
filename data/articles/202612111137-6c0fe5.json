@@ -45,7 +45,7 @@
   "vladimir mandić poternica"
  ],
  "published": "2026-12-11T10:37:21.046658+00:00",
- "updated": "2026-12-11T10:37:21.046658+00:00",
+ "updated": "2026-12-11T10:42:31.542185+00:00",
  "sources": [
   {
    "name": "Istraga.ba (X)",
@@ -64,12 +64,33 @@
    "url": "https://www.rts.rs/lat/vesti/hronika/6097200/tuzilac-za-rts-o-dva-slucaja--kada-je-vladimir-mandic-napustio-srbiju-i-ko-ce-svedociti-na-sudjenju-dragani-sotirovski.html",
    "title": "Tužilac za RTS: kada je Vladimir Mandić napustio Srbiju",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/vladimir-mandic-uhapsen-u-istocnom-sarajevu/",
+   "title": "SAZNAJEMO Vladimir Mandić uhapšen u Istočnom Sarajevu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4449465-nova-vladimir-mandic-uhapsen-u-sarajevu",
+   "title": "Nova: Vladimir Mandić uhapšen u Istočnom Sarajevu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/nova-rs-uhapsen-vladimir-mandic/",
+   "title": "Nova.rs: Uhapšen Vladimir Mandić",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vladimir Mandić uhapšen u Istočnom Sarajevu",
   "Vladimir Mandić uhapšen u Republici Srpskoj",
-  "Tužilac za RTS: kada je Vladimir Mandić napustio Srbiju"
+  "Tužilac za RTS: kada je Vladimir Mandić napustio Srbiju",
+  "SAZNAJEMO Vladimir Mandić uhapšen u Istočnom Sarajevu",
+  "Nova: Vladimir Mandić uhapšen u Istočnom Sarajevu",
+  "Nova.rs: Uhapšen Vladimir Mandić"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +101,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Vladimir Mandić uhapšen u Istočnom Sarajevu po poternici Srbije, saznaje Istraga.ba"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
