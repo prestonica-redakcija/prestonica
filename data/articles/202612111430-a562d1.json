@@ -44,7 +44,7 @@
   "gasprom telegram saopštenje"
  ],
  "published": "2026-12-11T13:30:08.232665+00:00",
- "updated": "2026-12-11T13:30:08.232665+00:00",
+ "updated": "2026-12-11T13:55:22.618839+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,11 +57,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4449585-gas-u-evropskim-skladistima-pao-ispod-60-odsto-eu-ima-cak-13-milijardi-kubika-manje-nego-lani",
    "title": "Gas u evropskim skladištima pao ispod 60 odsto: EU ima čak 13 milijardi kubika manje nego lani",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/292683/gasprom-popunjenost-evropskih-skladista-gasa-pala-na-manje-od-60-odsto/vest",
+   "title": "Evropska skladišta gasa sve praznija: Gasprom upozorava na ozbiljnu situaciju",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Gasprom: Popunjenost evropskih skladišta gasa pala na manje od 60 odsto",
-  "Gas u evropskim skladištima pao ispod 60 odsto: EU ima čak 13 milijardi kubika manje nego lani"
+  "Gas u evropskim skladištima pao ispod 60 odsto: EU ima čak 13 milijardi kubika manje nego lani",
+  "Evropska skladišta gasa sve praznija: Gasprom upozorava na ozbiljnu situaciju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +79,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Gasprom: popunjenost evropskih skladišta gasa pala ispod 60 odsto"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -36,7 +36,7 @@
   "kašnjenje otplate kredita"
  ],
  "published": "2026-12-10T15:07:59.659133+00:00",
- "updated": "2026-12-11T11:37:30.083495+00:00",
+ "updated": "2026-12-11T13:55:22.618839+00:00",
  "sources": [
   {
    "name": "N1",
@@ -67,6 +67,12 @@
    "url": "https://biznis.telegraf.rs/novcanik/4449501-cene-u-srbiji-ponovo-porasle-evo-sta-je-najvise-poskupelo-u-novembru",
    "title": "Cene u Srbiji ponovo porasle: Evo šta je najviše poskupelo u novembru",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/292661/inflacija-u-novembru-veca-za-46-odsto-u-odnosu-na-isti-mesec-prosle-godine/vest",
+   "title": "Inflacija u Srbiji ponovo ubrzala: Poznato šta je najviše poskupelo",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -74,7 +80,8 @@
   "Udruženje banaka Srbije: U novembru najveći rast kredita preduzetnika",
   "Udruženje banaka Srbije: Najveći rast kredita preduzetnika na kraju novembra",
   "Udruženje banaka Srbije: U novembru najveći rast kredita preduzetnika",
-  "Cene u Srbiji ponovo porasle: Evo šta je najviše poskupelo u novembru"
+  "Cene u Srbiji ponovo porasle: Evo šta je najviše poskupelo u novembru",
+  "Inflacija u Srbiji ponovo ubrzala: Poznato šta je najviše poskupelo"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +94,6 @@
   "alt": "Two smiling cafe workers stand behind a counter",
   "link": "https://unsplash.com/@silverkblack"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
