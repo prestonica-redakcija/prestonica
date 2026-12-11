@@ -38,7 +38,7 @@
   "više javno tužilaštvo šabac istraga"
  ],
  "published": "2026-12-11T15:56:05.601164+00:00",
- "updated": "2026-12-11T15:56:05.601164+00:00",
+ "updated": "2026-12-11T16:11:08.100422+00:00",
  "sources": [
   {
    "name": "N1",
@@ -51,11 +51,25 @@
    "url": "https://www.tanjug.rs/srbija/hronika/305513/devetomesecna-beba-iz-okolnine-bogatica-preminula-u-sredu/vest",
    "title": "Devetomesečna beba iz okolnine Bogatića preminula u sredu",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/preminula-sedmomesecna-beba/",
+   "title": "Preminula devetomesečna beba, tužilaštvo pokrenulo istragu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257538-istraga-o-smrti-bebe-u-klenju-kod-bogatica-nalozena-obdukcija",
+   "title": "Istraga o smrti bebe u Klenju kod Bogatića: Naložena obdukcija",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Direktorka Doma zdravlja Bogatić: Preminula devetomesečna beba, naložena obdukcija",
-  "Devetomesečna beba iz okolnine Bogatića preminula u sredu"
+  "Devetomesečna beba iz okolnine Bogatića preminula u sredu",
+  "Preminula devetomesečna beba, tužilaštvo pokrenulo istragu",
+  "Istraga o smrti bebe u Klenju kod Bogatića: Naložena obdukcija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +81,7 @@
   "local": false,
   "alt": "Empty hospital corridor with benches and doors",
   "link": "https://unsplash.com/@tashakostyuk"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
