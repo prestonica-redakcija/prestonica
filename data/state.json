@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4446125-oblacna-i-tmurna-nedelja-temperatura-od-minus-1-do-3-stepena": "2026-12-06T04:20:06.156708+00:00",
   "https://www.kurir.rs/sport/kosarka/10182725/cedevita-olimpija-crvena-zvezda-najava-aba-liga": "2026-12-06T04:35:01.315664+00:00",
   "https://www.kurir.rs/vesti/beograd/10182458/iskljucenja-struje-na-vozdovcu": "2026-12-06T04:50:04.460550+00:00",
   "https://www.kurir.rs/zabava/zena/10181855/kako-napraviti-posnu-glazuru": "2026-12-06T04:50:04.460550+00:00",
@@ -11259,18 +11258,15 @@
   "https://www.telegraf.rs/vesti/svet/4449182-tramp-trazi-da-se-maloletnicima-za-nasilna-krivicna-dela-sudi-kao-punoletnima": "2026-12-11T03:09:44.422990+00:00",
   "https://www.kurir.rs/planeta/10187799/broj-vukova-u-francuskoj-porastao-za-25-odsto-za-godinu-dana": "2026-12-11T03:09:44.422990+00:00",
   "https://www.espreso.co.rs/showbiz/zvezde/1634196/nela-bijanic-na-zlatiboru": "2026-12-11T03:09:44.422990+00:00",
-  "https://www.euronews.rs/biznis/biznis-vesti/255991/kursna-lista-nbs-za-11-decembar/vest": "2026-12-11T04:09:10.322732+00:00"
+  "https://www.euronews.rs/biznis/biznis-vesti/255991/kursna-lista-nbs-za-11-decembar/vest": "2026-12-11T04:09:10.322732+00:00",
+  "https://www.kurir.rs/vesti/beograd/10187820/internacionalno-prvenstvo-beograda-jedan-od-najstarijih-turnira-vazdusnim-oruzjem-u-evropi": "2026-12-11T04:23:56.623843+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4449202-danas-oblacno-sa-kisom-i-snegom-na-planinama-temperatura-do-10-stepeni": "2026-12-11T04:23:56.623843+00:00",
+  "https://www.espreso.co.rs/vesti/drustvo/1634247/vremenska-prognoza-za-petak-11-decembar-2026": "2026-12-11T04:23:56.623843+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-10T10:28+00:00",
-   "novih": 0,
-   "ukupno": 10119,
-   "sekundi": 224.4
-  },
   {
    "vreme": "2026-12-10T10:43+00:00",
    "novih": 0,
@@ -11624,6 +11620,12 @@
    "novih": 1,
    "ukupno": 10197,
    "sekundi": 199.4
+  },
+  {
+   "vreme": "2026-12-11T04:28+00:00",
+   "novih": 2,
+   "ukupno": 10199,
+   "sekundi": 277.5
   }
  ],
  "licnosti_foto": {
@@ -11988,6 +11990,33 @@
    "skip": false,
    "viewers": null,
    "slug": "vrhovno-javno-tuzilastvo-tuzilo-upravnom-sudu-pomilovanja-avcu-o2i3u0"
+  },
+  {
+   "id": "00Rnhf_grao",
+   "title": "Wie gefährlich wird Schwesig für Merz?",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-11T04:06:00+00:00",
+   "thumb": "https://i.ytimg.com/vi/00Rnhf_grao/hqdefault.jpg",
+   "live": "none",
+   "desc": "Manuela Schwesig greift nach dem SPD-Vorsitz und bringt eine mögliche Regierungskoalition schon jetzt unter Hochspannung. Die Ministerpräsidentin von Mecklenburg-Vorpommern gilt als Kritikerin von Friedrich Merz. Ob sie auf Konfrontationskurs bleibt oder sich dem Koalitionsfrieden beugt, entscheidet über die künftige politische Stabilität.\n\nVöllig offen ist zudem, welcher Mann an Schwesigs Seite die künftige Doppelspitze bildet. Ulf Kämpfer, SPD-Spitzenkandidat in Schleswig-Holstein, im Interview ein, worauf es bei der personellen Neuaufstellung der Sozialdemokraten jetzt wirklich ankommt.\n\nEin überraschender Rückzieher aus Spanien sorgt derweil in Brüssel für ein handfestes Haushaltsbeben. ",
+   "spektar": "centar",
+   "viewers": null,
+   "naslov": "Koliko je Manuela Švezig opasna za Merca i koaliciju u Nemačkoj",
+   "opis": "U prilogu POLITICO Europe govori se o tome da Manuela Švezig, premijerka Meklenburg-Prednje Pomeranije, pretenduje na čelo SPD-a i da to unosi napetost u moguću vladajuću koaliciju. Navodi se i da je kritičarka Fridriha Merca, a pominje se i intervju sa Ulfom Kemferom, nosiocem liste SPD-a u Šlezvig-Holštajnu. Prilog se bavi i iznenadnim povlačenjem Španije, koje u Briselu izaziva budžetske potrese.",
+   "tekst": [
+    "U prilogu POLITICO Europe ocenjuje se kakav bi uticaj kandidatura Manuele Švezig za predsednicu SPD-a mogla imati na odnose u vladajućoj koaliciji. Ona je premijerka Meklenburg-Prednje Pomeranije i, kako se navodi, važi za kritičarku kancelara Fridriha Merca.",
+    "Otvara se pitanje da li će ostati na konfrontacionom kursu ili će se prilagoditi koalicionom miru, što će, prema opisu priloga, uticati na buduću političku stabilnost. Takođe je nejasno ko bi sa njom činio novo dvojno rukovodstvo stranke.",
+    "U prilogu se pominje i intervju sa Ulfom Kemferom, nosiocem liste SPD-a u Šlezvig-Holštajnu, o personalnom preustrojstvu socijaldemokrata. Na kraju se navodi da iznenadno povlačenje Španije u Briselu izaziva budžetske potrese."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Manuela Švezig",
+    "Fridrih Merc",
+    "SPD",
+    "Ulf Kemfer",
+    "Nemačka koalicija"
+   ],
+   "slug": "koliko-je-manuela-svezig-opasna-za-merca-i-koaliciju-u-00rnhf-grao"
   },
   {
    "id": "_8QaA127yDE",
@@ -14560,33 +14589,6 @@
    "slug": "prestonica-amss-poledica-na-mostovima-i-prevojima-m86kawkddgu"
   },
   {
-   "id": "dk7FiA8Ny3Q",
-   "title": "A delicate moment for António Costa | Brussels Playbook Podcast",
-   "kanal": "POLITICO Europe",
-   "published": "2026-12-08T05:30:33+00:00",
-   "thumb": "https://i.ytimg.com/vi/dk7FiA8Ny3Q/hqdefault.jpg",
-   "live": "none",
-   "desc": "As negotiations over the EU’s next seven-year budget intensify, the stakes are becoming increasingly personal for European Council President António Costa. Zoya Sheftalovich and Ian Wishart discuss why his chances of securing a second term could hinge on his ability to deliver a budget deal.\n\nIn Germany, the far-right AfD could take control of a regional government for the first time since World War II.\n\nAnd: Ahead of Thursday’s grand unveiling of the POLITICO 28, Kathryn Carlson offers an exclusive sneak peek at our annual ranking of the 28 most powerful people shaping European politics and policy. From the rise of the far right to the backlash against Donald Trump, we explore the big polit",
-   "spektar": "centar",
-   "viewers": null,
-   "naslov": "Delikatan trenutak za Antonija Kostu: budžet EU i mogući drugi mandat",
-   "opis": "U podkastu Brussels Playbook portala Politico Zoja Šeftalovič i Ijan Višart razgovaraju o pregovorima o sedmogodišnjem budžetu EU i o tome zašto bi šanse predsednika Evropskog saveta Antonija Koste za drugi mandat mogle zavisiti od postizanja dogovora. Govori se i o mogućem preuzimanju vlasti u jednoj nemačkoj pokrajini od strane AfD.",
-   "tekst": [
-    "U podkastu Brussels Playbook voditelji Zoja Šeftalovič i Ijan Višart govore o tome da pregovori o sledećem sedmogodišnjem budžetu Evropske unije postaju sve intenzivniji. Prema njihovoj oceni iz opisa snimka, ulozi za predsednika Evropskog saveta Antonija Kostu sve su više lični.",
-    "U snimku se tvrdi da bi njegove šanse za drugi mandat mogle zavisiti od toga da li će uspeti da obezbedi dogovor o budžetu.",
-    "Među temama je i mogućnost da ekstremno desna Alternativa za Nemačku (AfD) prvi put od Drugog svetskog rata preuzme kontrolu nad vladom jedne nemačke pokrajine. Ketrin Karlson, takođe, daje ekskluzivan uvid u godišnju listu POLITICO 28, rang listu 28 najuticajnijih ljudi u evropskoj politici, čije se predstavljanje najavljuje za četvrtak."
-   ],
-   "rubrika": "politika",
-   "oznake": [
-    "António Costa",
-    "Evropski savet",
-    "budžet EU",
-    "AfD",
-    "Politico 28"
-   ],
-   "slug": "delikatan-trenutak-za-antonija-kostu-budzet-eu-i-moguci-dk7fia8ny3q"
-  },
-  {
    "id": "2ugcyhUT9QM",
    "title": "Za bezbednije kretanje po zaleđenim trotoarima",
    "kanal": "Kreni-Promeni",
@@ -15078,7 +15080,7 @@
    "slug": "prestonica-hitna-pomoc-nocas-158-puta-u-subotu-241-rqcrzvu8diu"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -43344,6 +43346,18 @@
   "t:novi optimizam": {
    "t": 1796935655.4555025,
    "items": []
+  },
+  "t:internacionalno prvenstvo beograda": {
+   "t": 1796963076.2437975,
+   "items": []
+  },
+  "t:trofej beograda": {
+   "t": 1796963076.498934,
+   "items": []
+  },
+  "t:velika nagrada beograda": {
+   "t": 1796963077.6748993,
+   "items": []
   }
  },
  "x_objave": {
@@ -54767,7 +54781,7 @@
   "yt": "zBBUO1JTtwI",
   "live": "none",
   "naslov": "Druga sednica Odbora za kontrolu službi bezbednosti 10.12.2026.",
-  "provereno": "2026-12-11T04:10:23.545820+00:00",
+  "provereno": "2026-12-11T04:25:31.729628+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-10T15:17:05+00:00",
@@ -110620,6 +110634,29 @@
    ],
    "slug": "ivica-dacic-nismo-izdali-nacionalne-i-drzavne-interese--8qaa127yde",
    "spektar": "stranka"
+  },
+  "00Rnhf_grao": {
+   "id": "00Rnhf_grao",
+   "title": "Wie gefährlich wird Schwesig für Merz?",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-11T04:06:00+00:00",
+   "naslov": "Koliko je Manuela Švezig opasna za Merca i koaliciju u Nemačkoj",
+   "opis": "U prilogu POLITICO Europe govori se o tome da Manuela Švezig, premijerka Meklenburg-Prednje Pomeranije, pretenduje na čelo SPD-a i da to unosi napetost u moguću vladajuću koaliciju. Navodi se i da je kritičarka Fridriha Merca, a pominje se i intervju sa Ulfom Kemferom, nosiocem liste SPD-a u Šlezvig-Holštajnu. Prilog se bavi i iznenadnim povlačenjem Španije, koje u Briselu izaziva budžetske potrese.",
+   "tekst": [
+    "U prilogu POLITICO Europe ocenjuje se kakav bi uticaj kandidatura Manuele Švezig za predsednicu SPD-a mogla imati na odnose u vladajućoj koaliciji. Ona je premijerka Meklenburg-Prednje Pomeranije i, kako se navodi, važi za kritičarku kancelara Fridriha Merca.",
+    "Otvara se pitanje da li će ostati na konfrontacionom kursu ili će se prilagoditi koalicionom miru, što će, prema opisu priloga, uticati na buduću političku stabilnost. Takođe je nejasno ko bi sa njom činio novo dvojno rukovodstvo stranke.",
+    "U prilogu se pominje i intervju sa Ulfom Kemferom, nosiocem liste SPD-a u Šlezvig-Holštajnu, o personalnom preustrojstvu socijaldemokrata. Na kraju se navodi da iznenadno povlačenje Španije u Briselu izaziva budžetske potrese."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Manuela Švezig",
+    "Fridrih Merc",
+    "SPD",
+    "Ulf Kemfer",
+    "Nemačka koalicija"
+   ],
+   "slug": "koliko-je-manuela-svezig-opasna-za-merca-i-koaliciju-u-00rnhf-grao",
+   "spektar": "centar"
   }
  }
 }
