@@ -1,0 +1,68 @@
+{
+ "id": "202612110722-81bb1a",
+ "slug": "kineski-ai-alati-za-hakovanje-stoje-iza-naglog-rasta-sajber-napada",
+ "kind": "vest",
+ "section": "ekonomija",
+ "headline": "Kineski AI alati za hakovanje stoje iza naglog rasta sajber-napada, upozoravaju bezbednosne firme",
+ "lead": "Sajber-napadi uz pomoć veštačke inteligencije naglo su porasli, a bezbednosne firme to povezuju sa kineskim alatima Arteks i Sajberstrajk AI, piše Forbes Srbija. Među metama su banka iz Južne Amerike i američka kompanija za praćenje bitkoina Čejnalisis.",
+ "body": [
+  "Kako navodi Forbes Srbija, u oktobru je jedan AI agent provalio u sistem južnoameričke banke preko servisa koji pretvara dokumente u PDF format, ali prihvata i zlonamerne komande. Prema podacima singapurske sajber-bezbednosne firme Grup-IB, agent je tokom 54 sata ukrao 15,6 miliona finansijskih zapisa, među kojima su identiteti klijenata, podaci o plaćanjima i poreska dokumentacija. Nije poznato da li je banka izgubila novac klijenata.",
+  "Napad je, prema istom izvoru, izveo još neidentifikovani haker koji je koristio alate Sajberstrajk AI i Arteks. Oni kombinuju više modela veštačke inteligencije, često kineskih, kao što je Dip Sik. Grup-IB navodi da je u poslednjih pet meseci broj napada na finansijske organizacije uz pomoć AI bio 20 puta veći nego u prvoj polovini 2026. Kraud Strajk je saopštio da je u novembru registrovao upotrebu veštačke inteligencije u 457 napada, a u julu u pet.",
+  "Krajem oktobra hakeri koji su koristili Arteks napali su i Čejnalisis, kompaniju vrednu 8,6 milijardi dolara. Ukrali su korisnička imena, lozinke i aktivne tokene sesija, pa su potencijalno mogli da preuzmu naloge, a Čejnalisis je morao da isključi svoje alate na skoro nedelju dana. Ove nedelje se Arteks koristi i za masovno iskorišćavanje propusta u Majkrosoftovoj platformi za veb-servere IIS.",
+  "Prema izveštajima američkih bezbednosnih kompanija, alate su napravili anonimni programeri sa sedištem u Kini. Kompanija Team Cymru tvrdi da je drugi alat napravio programer povezan sa kineskim privatnim firmama koje su sarađivale sa kineskim Ministarstvom državne bezbednosti. Oba alata su prvobitno bila namenjena bezbednosnim timovima za testiranje zaštite mreža, ali su ih sajber-kriminalci masovno prihvatili jer automatizuju napade.",
+  "„Arteks deluje u ogromnom obimu i neverovatnom brzinom. I upravo odatle potiče šteta“, rekao je za Forbes Džejson Bilnoski, pomoćnik direktora Odeljenja FBI za sajber-bezbednost. Napadi koji su ranije trajali mesecima, dodao je, sada se izvode za nekoliko sati.",
+  "Grup-IB je zabeležio da je broj servera na kojima je Arteks pokrenut skočio sa najmanje 600 u oktobru na 9.858 do početka decembra. Alati su korišćeni i protiv jedne kriptomenjačnice i najmanje osam drugih finansijskih kompanija, a ranije ove godine i protiv južnokorejskih finansijskih institucija, gde su ukradeni lični podaci 67.000 ljudi."
+ ],
+ "tags": [
+  "sajber-bezbednost",
+  "veštačka inteligencija",
+  "hakerski napadi",
+  "Kina",
+  "banke",
+  "Arteks"
+ ],
+ "people": [
+  "Džejson Bilnoski"
+ ],
+ "places": [
+  "Kina",
+  "Singapur",
+  "Južna Amerika"
+ ],
+ "importance": 5,
+ "seo_title": "Sajber-napadi uz pomoć AI: kineski alat Arteks pogodio banke",
+ "meta_desc": "Prema Forbesu, kineski AI alati Arteks i Sajberstrajk AI doveli su do naglog rasta sajber-napada na banke i kompanije, a napadi na finansije su 20 puta češći.",
+ "searches": [
+  "sajber napadi veštačka inteligencija",
+  "kineski alati za hakovanje",
+  "arteks hakerski alat",
+  "hakovanje banke ai agent",
+  "čejnalisis hakerski napad",
+  "grup-ib izveštaj sajber napadi",
+  "sajber bezbednost banke 2026"
+ ],
+ "published": "2026-12-11T06:22:58.541417+00:00",
+ "updated": "2026-12-11T06:22:58.541417+00:00",
+ "sources": [
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/inovacije/tehnologije/kineski-ai-alati-za-hakovanje-stoje-iza-eksplozije-sajber-napada-sirom-sveta/",
+   "title": "Kineski AI alati za hakovanje stoje iza eksplozije sajber-napada širom sveta",
+   "spektar": "centar"
+  }
+ ],
+ "source_titles": [
+  "Kineski AI alati za hakovanje stoje iza eksplozije sajber-napada širom sveta"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 2.15,
+ "image": {
+  "src": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y3liZXIlMjBhdHRhY2slMjBoYWNrZXIlMjBjb2RlfGVufDF8MHx8fDE3OTY5NzAyOTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Markus Spiske",
+  "ilustracija": true,
+  "local": false,
+  "alt": "Matrix movie still",
+  "link": "https://unsplash.com/@markusspiske"
+ }
+}

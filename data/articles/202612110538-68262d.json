@@ -39,17 +39,24 @@
   "beogradski vodovod radovi 11. decembar"
  ],
  "published": "2026-12-11T04:38:42.508867+00:00",
- "updated": "2026-12-11T04:38:42.508867+00:00",
+ "updated": "2026-12-11T06:22:58.541417+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10187506/bez-vode-danas-u-beogradu",
    "title": "SAVSKI VENAC, PALILULA I ZVEZDARA DANAS BEZ VODE: Proverite da li je i vaša ulica na spisku i spremite zalihe",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4449148-danas-bez-vode-delovi-savskog-venca-palilule-i-zvezdare-proverite-da-li-je-vasa-ulica-na-spisku",
+   "title": "Danas bez vode delovi Savskog venca, Palilule i Zvezdare: Proverite da li je vaša ulica na spisku",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "SAVSKI VENAC, PALILULA I ZVEZDARA DANAS BEZ VODE: Proverite da li je i vaša ulica na spisku i spremite zalihe"
+  "SAVSKI VENAC, PALILULA I ZVEZDARA DANAS BEZ VODE: Proverite da li je i vaša ulica na spisku i spremite zalihe",
+  "Danas bez vode delovi Savskog venca, Palilule i Zvezdare: Proverite da li je vaša ulica na spisku"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je verovatno Isidora Sekulić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
