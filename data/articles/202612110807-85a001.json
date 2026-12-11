@@ -43,7 +43,7 @@
   "napad dronovima lenjingradska oblast"
  ],
  "published": "2026-12-11T07:07:42.402669+00:00",
- "updated": "2026-12-11T07:07:42.402669+00:00",
+ "updated": "2026-12-11T08:47:15.397199+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,11 +56,18 @@
    "url": "https://www.b92.net/info/svet/292541/finska-zatvorila-vazdusni-prostor/vest",
    "title": "Zatvorili su se; Rusija napada",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/ukrajina-rusija-kijev-balisticke-rakete/",
+   "title": "Rusija gađala više gradova u Ukrajini, ima stradalih: U Kijevu oštećena ključna infrastruktura za vodosnadbevanje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Rusija tokom noći izvela napad na transportnu i energetsku infrastrukturu Ukrajine",
-  "Zatvorili su se; Rusija napada"
+  "Zatvorili su se; Rusija napada",
+  "Rusija gađala više gradova u Ukrajini, ima stradalih: U Kijevu oštećena ključna infrastruktura za vodosnadbevanje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +79,7 @@
   "local": false,
   "alt": "bridge over water during night time",
   "link": "https://unsplash.com/@maksym_tymchyk"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
