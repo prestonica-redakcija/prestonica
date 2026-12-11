@@ -35,17 +35,31 @@
   "železnička stanica prokop bezbednost"
  ],
  "published": "2026-12-11T18:21:46.262520+00:00",
- "updated": "2026-12-11T18:21:46.262520+00:00",
+ "updated": "2026-12-11T18:36:54.053102+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/politika/305618/prsline-na-asfaltu-kod-prokopa-ne-ugrozavaju-bezbednost-sanacija-u-najkracem-roku/vest",
    "title": "Prsline na asfaltu kod Prokopa ne ugrožavaju bezbednost, sanacija u najkraćem roku",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/infrastrukture-zeleznice-srbije-prsline-na-asfaltu-kod-prokopa-ne-ugrozavaju-bezbednost-sanacija-u-najkracem-roku",
+   "title": "Infrastrukture železnice Srbije: Prsline na asfaltu kod Prokopa ne ugrožavaju bezbednost, sanacija u najkraćem roku",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4449849-puklo-na-prokopu-gejzir-sipa-10-metara-nadlezni-uveravaju-prsline-na-asfaltu-ne-ugrozavaju-bezbednost",
+   "title": "Puklo na Prokopu, \"gejzir\" sipa 10 metara, nadležni uveravaju: Prsline na asfaltu ne ugrožavaju bezbednost",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Prsline na asfaltu kod Prokopa ne ugrožavaju bezbednost, sanacija u najkraćem roku"
+  "Prsline na asfaltu kod Prokopa ne ugrožavaju bezbednost, sanacija u najkraćem roku",
+  "Infrastrukture železnice Srbije: Prsline na asfaltu kod Prokopa ne ugrožavaju bezbednost, sanacija u najkraćem roku",
+  "Puklo na Prokopu, \"gejzir\" sipa 10 metara, nadležni uveravaju: Prsline na asfaltu ne ugrožavaju bezbednost"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +71,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:%C5%BDelezni%C4%8Dka_stanica_Beograd_centar_02.jpg",
   "alt": "Prsline na asfaltu kod stanice Beograd Centar u Prokopu ne ugrožavaju bezbednost, saopštile Infrastrukture železnice"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

@@ -39,7 +39,7 @@
   "jagodina epidemiološke mere"
  ],
  "published": "2026-12-11T08:21:58.630710+00:00",
- "updated": "2026-12-11T18:21:46.262520+00:00",
+ "updated": "2026-12-11T18:36:54.053102+00:00",
  "sources": [
   {
    "name": "N1",
@@ -1558,6 +1558,954 @@
    "url": "https://sportske.net/vest/kladjenje/nize-lige-engleske-stokport-spreman-za-novu-promociju-bivsi-asovi-arsenala-naciljali-pobedu-590072",
    "title": "Niže lige Engleske - Stokport spreman za novu promociju, bivši asovi Arsenala naciljali pobedu!",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1679707/malene-nisu-vikend-11-kolo-nacionalnog-sampionata-kosarkasice",
+   "title": "„MALENE“ U NIŠU: Za vikend 11. kolo nacionalnog šampionata za košarkašice",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/ostali-sportovi/10188420/entoni-dzosua-postao-otac-cerku-jos-nije-upoznao",
+   "title": "DOBIO ĆERKU, A JOŠ JE NIJE UPOZNAO! Džošua šokirao odgovorom na pitanje da li mu nedostaje: \"ZAPRAVO I NE!\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/305419/emanuel-makron-uoci-posete-antilima-mnogo-toga-jos-treba-da-se-uradi/vest",
+   "title": "Emanuel Makron uoči posete Antilima: Mnogo toga još treba da se uradi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177736/studentska-lista-metropol-sastanak-pare",
+   "title": "Odakle pare?! Narod čeka odgovor, a Studentska lista zabila glavu u pesak: Nikako da dobijemo odgovor na udarna pitanja",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177743/aleksandar-jovanovic-rezim-aleksandar-vucic",
+   "title": "Ćuta otkrio šta je jedini cilj novog režima: Baš ih briga ako benzin bude 300 dinara, samo da... (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10188513/analiza-pobede-crvene-zvezde-protiv-iberije-u-ligi-konferencija",
+   "title": "OVAKVU ZVEZDU NISMO GLEDALI GODINAMA! Rijera menja fudbalski DNK Marakane, a Srbija bi mogla da dobije mnogo više od njega!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/showbiz/zvezde/1634385/zorica-markovic-bacila-ljubavnicu-svog-muza-u-zatvor",
+   "title": "ZATEKLA MUŽA SA LJUBAVNICOM, PA JE BACILA U REKU! PEVAČICA OTKRILA DETALJE SRAMNE AFERE: \"Mogla sam na robiju\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/kosarka/nba/nikola-jokic-denver-nuggets-los-sam-moram-da-budem-bolji/",
+   "title": "Jokić: Sve počinje od mene, moram da budem mnogo bolji",
+   "spektar": "centar"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/11/transportna-zajednica-i-ek-traze-rjesenje-za-ogranicen-boravak-vozaca-u-schengenu?traffic_source=rss",
+   "title": "Transportna zajednica i EK traže rješenje za ograničen boravak vozača u ‘šengenu’",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Kosarka/a2324428/dimitris-itudis-prozvao-vasu-micica-javno.html",
+   "title": "Itudis ponovo prozvao Micića: \"Nekada imate odlične igrače koji ne pomažu timu\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10188528/micic-van-tima-itudis-indirektno-prozvao-srbina",
+   "title": "ITUDIS POSLAO BRUTALNU PORUKU MICIĆU?! \"Možete imati individualno bolje igrače, ali...\" Srbin VAN TIMA, tenzije u Hapoelu dostigle vrhunac!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/tv-najava/tv-najava-tabu-pravo-na-kritiku",
+   "title": "TV najava: Tabu - Pravo na kritiku",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10188575/dragan-antic-o-sumnjivim-ugovorima-u-srpskom-fudbalu",
+   "title": "\"MILIJARDE OPRANE PREKO FUDBALA U SRBIJI\"! Pale brutalne optužbe: Kriminalna sektaška šema - igrači potpišu ugovor na 10.000 evra, a pola vraćaju gazdi",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/showbiz/zvezde/1634389/srpski-pevac-20-godina-krio-kako-je-nastao-njegov-najveci-hit",
+   "title": "NA ULICI KUPIO PESMU, PA ZARADIO MILIONE: Srpski pevač 20 godina krio od javnosti kako je nastao njegov najveći hit",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/10188585/majkl-porter-junior-prelazi-u-nju-orleans",
+   "title": "SPEKTAKULARAN TREJD U NBA! Jokićev bivši saigrač ima novi klub – OVO NIKO NIJE OČEKIVAO!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/256066/kerkentzes-trazi-nezavisnu-proveru-ekspo-objekata/vest",
+   "title": "Kerkentzes: Dovedite nekog nezavisnog da izvrši proveru bezbednosti objekata za Expo",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634390/zimska-carolija-u-meridianu-u-igri-je-200000-rsd-a-prava-akcija-te-ceka-ako-se-danas-registrujes",
+   "title": "Zimska čarolija u Meridianu: U igri je 200.000 RSD, a prava akcija te čeka ako se DANAS registruješ!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/305457/donald-tramp-potpisao-zakon-o-boksu-muhamed-ali-koji-uvodi-nova-pravila/vest",
+   "title": "Donald Tramp potpisao zakon o boksu \"Muhamed Ali\" koji uvodi nova pravila",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634391/jos-nemate-jelku-a-vikend-vam-je-vec-pun-neke-stizu-za-48-sati-a-evo-kako-da-skratite-i-kicenje",
+   "title": "JOŠ NEMATE JELKU, A VIKEND VAM JE VEĆ PUN? Neke stižu za 48 sati, a evo kako da skratite i kićenje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1679763/nezapamcen-skandal-potresa-evropu-vasa-micic-izbacen-tima-izraelci-oterali-beograd",
+   "title": "NEZAPAMĆEN SKANDAL POTRESA EVROPU! Vasa Micić izbačen iz tima, Izraelci ga oterali u Beograd!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/ostali-sportovi/10188645/ko-je-vladimir-mandic",
+   "title": "KO JE VLADIMIR MANDIĆ? Od rukometne legende do sumnjivih poslova, teških optužbi, poternice i hapšenja",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/showbiz/zvezde/1634398/nika-komadina-jpredstavila-spot-za-pesmu-maschio-alfa",
+   "title": "Nika ima tajni život: Atraktivna zubarka šokirala fanove! FOTO",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/odluka-na-skariolu-itudis-odlazi/",
+   "title": "Odluka na Skariolu, Itudis već spakovao kofere",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/305471/inefktolog-darko-nozic-pneumokokni-encefalitis-je-retka-bolest-treba-sacekati-tacan-uzrok-smrti/vest",
+   "title": "Inefktolog Darko Nožić: Pneumokokni encefalitis je retka bolest, treba sačekati tačan uzrok smrti",
+   "spektar": "centar"
+  },
+  {
+   "name": "Južne vesti",
+   "url": "https://www.juznevesti.com/drustvo/zitoradja-dobila-jedinstveno-upravno-mesto-gradjani-do-vise-usluga-na-jednom-salteru/",
+   "title": "Žitorađa dobila jedinstveno upravno mesto, građani do više usluga na jednom šalteru",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/sport/kosarka/1634408/dobric-i-davidovac-otkrili-tajnu-trijumfa-u-spaniji-evo-sta-se-dogodilo-pred-mec-zvezde-i-valensije",
+   "title": "Dobrić i Davidovac otkrili tajnu trijumfa u Španiji: Evo šta se dogodilo pred meč Zvezde i Valensije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/davidovac-i-dobric-posle-pobede-energija-i-fokus-590071",
+   "title": "Davidovac i Dobrić posle pobede: \"Energija i fokus\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/kosarka/euroleague/crvena-zvezda-valensija-evroliga-kris-dzons-nvora-moneke-navaro/",
+   "title": "Šut, “hustle”, mozak, energija: Zvezda je spojila – sve",
+   "spektar": "centar"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/hronika/starica-preminula-pre-10-dana-vatrogasci-i-policija-jutros-usli-u-kucu/",
+   "title": "Starica preminula pre 10 dana, vatrogasci i policija jutros ušli u kuću",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Kosarka/a2324517/vasilije-micic-otisao-iz-hapoela-i-vratio-se-u-beograd.html",
+   "title": "Vasa Micić završio sa Hapoelom i vratio se u Beograd: Usred noći napustio tim, nazad ide pod jednim uslovom",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/kosarka/305506/kosarkas-efesa-kolin-malkolm-zbog-povrede-tetive-pauzira-najmanje-cetiri-nedelje/vest",
+   "title": "Košarkaš Efesa Kolin Malkolm zbog povrede tetive pauzira najmanje četiri nedelje",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10188825/kolin-malkolm-pauzira-cetiri-nedelje",
+   "title": "VELIKI PROBLEM ZA EFES: Kolin Malkom van terena četiri nedelje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177810/jovo-bakic-plenumi",
+   "title": "''Izigrao je studente koji su ga doveli na vlast'' - Bakić najavio kraj plenuma čim se podele fotelje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/odzelej-i-nvora-uglas-ostali-smo-zajedno-navaro-nam-rekao-da-uzivamo/",
+   "title": "Odželej i Nvora uglas: Ostali smo zajedno! Navaro nam rekao da uživamo",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/kosarka/euroleague/crvena-zvezda-valensija-kris-dzons-cima-moneke-kristijan-koloko-akcija-evroliga/",
+   "title": "(VIDEO) Lepota košarke: Zvezdina akcija večeri",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/305517/anketa-zelenskom-veruje-60-odsto-ukrajinaca/vest",
+   "title": "Anketa: Zelenskom veruje 60 odsto Ukrajinaca",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/drustvo/305521/bil-gejts-upozorava-sajber-napadi-mogli-bi-da-se-dogadaju-svake-nedelje-zbog-vestacke-inteligencije/vest",
+   "title": "Bil Gejts upozorava: Sajber napadi mogli bi da se događaju svake nedelje zbog veštačke inteligencije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/305525/abs-apeluje-na-vozace-da-budu-oprezni-zbog-mraza-i-smanjene-vidljivosti-tokom-vikenda/vest",
+   "title": "ABS apeluje na vozače da budu oprezni zbog mraza i smanjene vidljivosti tokom vikenda",
+   "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/fudbal/nikola-stankovic-o-cukarickom-zvezdi-miloju-dekiju-pusti-utakmice-ko-ce-svaki-trening-da-se-trka-sa-radonjom-i-markecom-zapamtite-ime-endrju-maric/",
+   "title": "Nikola Stanković o Čukaričkom, Zvezdi, Miloju, Dekiju: Pusti utakmice – ko će svaki trening da se trka sa Radonjom i Markecom? Zapamtite ime – Endrju Marić",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/305531/miroslav-ljubicic-gradani-prijavljuju-pretnje-nedovoljno-policajaca-da-se-obezbede-svi-objekti/vest",
+   "title": "Miroslav Ljubičić: Građani prijavljuju pretnje, nedovoljno policajaca da se obezbede svi objekti",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/ostali-sportovi/1679837/oprasta-anja-crevar-nasa-najbolja-plivacica-sutra-zimskom-prvenstvu-srbiji-staviti-tacku-karijeru",
+   "title": "OPRAŠTA SE ANjA CREVAR: Naša najbolja plivačica sutra će na Zimskom prvenstvu u Srbiji staviti tačku na karijeru",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/sport/ostali-sportovi/256123/anja-crevar-zavrsila-karijeru/vest",
+   "title": "Kraj jedne uspešne karijere: Anja Crevar napušta plivanje",
+   "spektar": "centar"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177837/aleksandar-vucic-bogic-bulatovic",
+   "title": "''Na vama je da sačuvate Srbiju'' - Vučić otkrio šta mu je poručio Bogić Bulatović (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/fudbal/305535/telegraf-infantino-po-nalogu-trampove-administracije-otpustio-visokog-zvanicnika-svetskog-prvenstva/vest",
+   "title": "Telegraf: Infantino po nalogu Trampove administracije otpustio visokog zvaničnika Svetskog prvenstva",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/fifa-world-cup/odrzan-je-zreb-za-svetsko-prvenstvo-za-fudbalerke/",
+   "title": "Održan je žreb za Svetsko prvenstvo za fudbalerke",
+   "spektar": "centar"
+  },
+  {
+   "name": "Južne vesti",
+   "url": "https://www.juznevesti.com/kultura/izlozba-tri-lica-umetnosti-u-prokuplju-do-22-decembra/",
+   "title": "Izložba „Tri lica umetnosti“ u Prokuplju do 22. decembra",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634427/da-li-je-lepota-postala-opsesija-da-li-bore-treba-skrivati-u-nedelju-od-1955-u-emisiji-preko-pune-linije",
+   "title": "Da li je lepota postala opsesija, da li bore treba skrivati? U nedelju, od 19.55 u emisiji \"Preko pune linije\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/nba/292702/verovali-ili-ne-postoji-precizniji-trojkas-od-karija/vest",
+   "title": "NBA fenomen – precizniji trojkaš od Karija!",
+   "spektar": "centar"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/11/crna-gora-15-decembra-zatvara-najmanje-dva-pregovaracka-poglavlja-s-eu-om?traffic_source=rss",
+   "title": "Crna Gora 15. decembra zatvara najmanje dva pregovaračka poglavlja s EU-om",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/region/rtcg-crna-gora-ce-15-decembra-privremeno-zatvoriti-jos-dva-pregovaracka-poglavlja-sa-eu/",
+   "title": "RTCG: Crna Gora će 15. decembra privremeno zatvoriti još dva pregovaračka poglavlja sa EU",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/crna-gora-eu-zatvaranje-poglavlja-2/",
+   "title": "Crna Gora će na Međuvladinoj konferenciji sa EU privremeno zatvoriti najmanje dva poglavlja",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305554/na-produktnoj-berzi-u-novom-sadu-ove-nedelje-najvece-ucesce-imao-kukuruz-sa-57-odsto-udela/vest",
+   "title": "Na Produktnoj berzi u Novom Sadu ove nedelje najveće učešće imao kukuruz, sa 57 odsto udela",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634431/izvrsitelji-pred-reformom-moze-li-se-dug-naplatiti-a-da-gradjani-ne-ostanu-bez-svog-doma-u-emisiji-ni-5-ni-6",
+   "title": "IZVRŠITELJI PRED REFORMOM: MOŽE LI SE DUG NAPLATITI, A DA GRAĐANI NE OSTANU BEZ SVOG DOMA? - u emisiji “NI 5 NI 6”",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/showbiz/zvezde/1634430/branislav-trifunovic-se-vraca-na-rts",
+   "title": "Posle 14 godina ponovo na RTS-u! Glumac se vraća na male ekrane već od sutra!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/305556/bernam-britanija-istrazuje-hakerski-napad-koji-je-mogao-da-otkrije-pasose-zvanicnika/vest",
+   "title": "Bernam: Britanija istražuje hakerski napad koji je mogao da otkrije pasoše zvaničnika",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305558/apr-planirani-radovi-na-mrezi-danas-od-1530-casova-moguc-otezan-ili-prekinut-pristup/vest",
+   "title": "APR: Planirani radovi na mreži danas od 15.30 časova, moguć otežan ili prekinut pristup",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/sport/fudbal/1634436/partizan-sve-blizi-vracanju-bivseg-kapitena",
+   "title": "Partizan sve bliži vraćanju bivšeg kapitena!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/vesti/292714/bivsi-igrac-partizana-predao-papire-za-ruski-pasos/vest",
+   "title": "Bivši igrač Partizana predao papire za ruski pasoš",
+   "spektar": "centar"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/11/hrvatska-domovinski-pokret-razmatra-izlazak-iz-vladajuce-koalicije-zbog-spomen-parka-porodici-zec?traffic_source=rss",
+   "title": "Hrvatska: Domovinski pokret razmatra izlazak iz vladajuće koalicije zbog spomen-parka porodici Zec",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/305563/takaici-najavila-411-milijardi-dolara-za-odbranu-japana-u-narednih-pet-godina/vest",
+   "title": "Takaiči najavila 411 milijardi dolara za odbranu Japana u narednih pet godina",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/305569/uz-podrsku-eu-renovirana-os-mur-u-novom-pazaru-bolji-uslovi-za-650-daka/vest",
+   "title": "Uz podršku EU renovirana OŠ \"Mur\" u Novom Pazaru, bolji uslovi za 650 đaka",
+   "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/fudbal/bivsi-as-celsija-upozorio-estevaa-nemoj-da-izgubis-dve-godine-zivota-na-klupi/",
+   "title": "Bivši as Čelsija savetuje Estevaa: Nemoj da izgubiš dve godine života na klupi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/305570/unikredit-prvi-put-obezbedio-pristup-vecinskom-udelu-u-komercbanci/vest",
+   "title": "Unikredit prvi put obezbedio pristup većinskom udelu u Komercbanci",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/fudbal-ostalo/nove-optuzbe-na-racun-infantina-u-pricu-umesan-i-tramp/",
+   "title": "Nove optužbe na račun Infantina, u priču umešan i Tramp",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/studenti-el-pais-studentski-pokret-vlada-vucic/",
+   "title": "Šta španski El Pais piše o Studentskom pokretu koji je pobedio Vučića?",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/ostali-sportovi/ostali-sportovi-ostalo/video-filip-radovic-je-zlato-crne-gore/",
+   "title": "(VIDEO) Filip Radović je zlato Crne Gore!",
+   "spektar": "centar"
+  },
+  {
+   "name": "Standard",
+   "url": "https://standard.rs/2026/12/11/volja-za-zivotom-i-volja-za-kulturom/",
+   "title": "Volja za životom i volja za kulturom",
+   "spektar": "centar"
+  },
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/vesti/bil-gejts-sem-altman-i-princ-hari-medju-milionima-ciji-su-podaci-iz-pasosa-bili-izlozeni-zbog-bezbednosnih-propusta/",
+   "title": "Bil Gejts, Sem Altman i princ Hari među milionima čiji su podaci iz pasoša javno otkriveni zbog bezbednosnih propusta",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/srbija/10188957/snimak-bezanja-mladica-iz-zgrade-u-cacku-izazvao-reakcije",
+   "title": "(FOTO) NEVIĐENA SCENA USRED ČAČKA! Mladići izleteli iz zgrade kao opareni, a onda se na vratima pojavio ON u brushalteru i crvenom donjem vešu, ŠOK PRIZOR",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/zabava/showbiz/cerka-jane-todorovic-pokrece-sopstveni-biznis-deda-joj-je-milioner-a-evo-od-cega-ce-ona-zaradjivati/",
+   "title": "Ćerka Jane Todorović pokreće sopstveni biznis: Deda joj je milioner, a evo od čega će ona zarađivati",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/kalas-i-sikorski-rusija-u-pat-poziciji-zelimo-mir-ali-necemo-trgovati-bezbednoscu-evropljana/",
+   "title": "Kalas i Šikorski: Rusija u pat poziciji, želimo mir ali nećemo trgovati bezbednošću Evropljana",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/zabava/zanimljivosti/10188934/vikend-horoskop-od-11-do-13-decembra",
+   "title": "Vikend horoskop od 11. do 13. decembra: Bik neka pripazi na grlo, a Rak sreće osobu iz prošlosti",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/beograd/1634409/izmene-u-prevozu-tokom-vikenda-12-i-13-decembra",
+   "title": "Ove linije u Beogradu tokom vikenda menjaju trasu: Održava se ova manifestacija",
+   "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/kosovska-policija-pretresa-kucu-u-brdjanima-akcija-pri-kraju/",
+   "title": "Kosovska policija pretresa kuću u Brđanima, akcija pri kraju",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/305578/milicevic-pneumokok-moze-da-izazove-velike-probleme-osobama-sa-slabim-imunitetom/vest",
+   "title": "Milićević: Pneumokok može da izazove velike probleme osobama sa slabim imunitetom",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/305581/kalas-eu-nastavlja-podrsku-ukrajini-bezbednost-evrope-ne-sme-biti-predmet-trgovine/vest",
+   "title": "Kalas: EU nastavlja podršku Ukrajini, bezbednost Evrope ne sme biti predmet trgovine",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Ostali-sportovi/a2324694/tajson-fjuri-i-entoni-dzosua-velika-borba-u-kardifu.html",
+   "title": "Bokserski svet nestrpljivo čeka ovaj okršaj: Fjuri i Džošua konačno u ringu",
+   "spektar": "centar"
+  },
+  {
+   "name": "BIRN",
+   "url": "https://birn.rs/konacni-troskovi-predizborne-kampanje/",
+   "title": "Troškovi kampanje: Ko se oglašavao i ko vraća novac",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/zivot/misterija-kugle-kostarika-zanimljivosti/",
+   "title": "Misterija 300 kamenih kugli u Kostariki: Neke teže i po 16 tona, a niko ne zna čemu su služile",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/lige-petice/292755/mareska-pred-mec-sa-celsijem-voleo-bih-da-pricam-o-odlasku-ali-ne-mogu/vest",
+   "title": "Mareska o Čelsiju: \"Kao kad vam se najbolji prijatelj razvede\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10188756/tuzioci-koji-su-resili-slucaj-ribnikar-saslusani-u-jtok",
+   "title": "TUŽIOCI KOJI SU REŠILI ZLOČIN U \"RIBNIKARU\" SASLUŠANI U JTOK: Ispitivani po nalogu Zagorke Dolovac o zamerkama Komisije koju VJT osporava",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/zabava/pop-kultura/10186437/kako-metju-mekonahi-i-kamila-alves-vaspitaju-decu",
+   "title": "Čuveni glumac pun ko brod, a deci daje džeparac ko vršnjacima: Tri godine sinu branio Instagram, a jedna stvar nikako ne dolazi u obzir",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/stars/10189009/cakana-uhvatila-muza-u-krevetu-sa-drugom-zenom",
+   "title": "PEVAČICA UHVATILA MUŽA U KREVETU SA DRUGOM ŽENOM! Šuškalo se da se razvode, a oni UŽIVAJU U LJUBAVI! Traumatičnu scenu ne zaboravlja",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/hronika/pretresen-objekat-u-ulici-anke-spajic-u-severnoj-mitrovici-privedena-jedna-osoba-11",
+   "title": "Pretresen objekat u ulici Anke Spajić u Severnoj Mitrovici, privedena jedna osoba",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/multimedija/video/video-pretresen-objekat-u-ulici-anke-spajic-u-severnoj-mitrovici-privedena-jedna",
+   "title": "(Video) Pretresen objekat u ulici Anke Spajić u Severnoj Mitrovici, privedena jedna osoba",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/sbpok-vise-javno-tuzilastvo-stefanovic/",
+   "title": "Da li je SBPOK kasnio sa ulaskom u Više javno tužilaštvo i koji su naredni koraci u istrazi spornih predmeta?",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/drustvo/305590/brazil-deset-ribara-spaseno-nakon-nestanka-broda-za-njih-15-se-traga/vest",
+   "title": "Brazil: Deset ribara spaseno nakon nestanka broda, za njih 15 se traga",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/zabava/pop-kultura/10189024/pesma-za-evroviziju-u-februaru-na-rts",
+   "title": "\"Pesma za Evroviziju\" u februaru na RTS! Javni servis izdao saopštenje, usvojen nov sistem, evo ko može da se takmiči",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/politika/grupa-nvo-sa-severa-prekid-novogodisnjeg-turnira-u-severnoj-mitrovici-nesrazmerna-i",
+   "title": "Grupa NVO sa severa: Mreže pune snimaka sa sportskih događaja sa zastavama „velike Albanije“ i pozivima na nasilje, a niko ih ne prekida i ne sankcioniše",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/world/2026/12/11/smijenjeni-izraelski-premijer-netanyahu-pozvao-na-proteste-protiv-eisenkota?traffic_source=rss",
+   "title": "Smijenjeni izraelski premijer Netanyahu pozvao na proteste protiv Eisenkota",
+   "spektar": "centar"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/ekonomija/partnerstva-za-jos-brzi-razvoj-ugostiteljskog-potencijala-zlatiborskog-okruga/",
+   "title": "Partnerstva za još brži razvoj ugostiteljskog potencijala zlatiborskog okruga",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1679928/novi-udar-energetsko-trziste-nafte-dogodine-ipak-biti-manje-nego-sto-ocekivalo-evo-sta-menja-racunicu",
+   "title": "NOVI UDAR NA ENERGETSKO TRŽIŠTE: Nafte će dogodine ipak biti manje nego što se očekivalo, evo šta menja računicu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/tenis/poznato-ko-je-najbolji-teniser-godine-izabra/",
+   "title": "Zverev najbolji teniser ove godine, evo ko je odneo nagradu kod žena",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/nba/292768/san-antonio-u-velikom-problemu-pred-finale-nba-kupa-vembanjama-pod-znakom-pitanja/vest",
+   "title": "San Antonio u velikom problemu pred finale NBA kupa: Vembanjama pod znakom pitanja",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/kosarka/vembanjama-ne-igra-u-finalu-nba-kupa-problemi-za-san-antonio-ne-prestaju/",
+   "title": "Vembanjama ne igra u finalu NBA kupa? Problemi za San Antonio ne prestaju",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/ostali-sportovi/10189067/fia-nalozila-rusiji-da-zatvori-kancelarije-svoje-automobilske-federacije-u-ukrajini",
+   "title": "UDAR NA RUSIJU IZ FIA: Moskva dobila ULTIMATUM da zatvori kancelarije u Ukrajini - evo šta sledi ako ne posluša",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/ostali-sportovi/10189067/fia-nalozila-rusiji-da-zatvori-kancelarije-svoje-automobilske-federacije-u-ukrajini",
+   "title": "UDAR NA RUSIJU IZ FIA: Moskva dobila ULTIMATUM da zatvori kancelarije u Ukrajini - evo šta sledi ako ne posluša",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/fudbal-ostalo/nista-od-fifa-spektakla-u-dubaiju-vidimo-se-dogodine/",
+   "title": "Ništa od FIFA spektakla u Dubaiju… Vidimo se dogodine",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/292763/zelenski-putin-nece-pregovarati-ove-zime/vest",
+   "title": "Ništa od Putina, ponovo?",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/zabava/pop-kultura/10189068/ilon-mask-na-sudu-zbog-starateljstva-nad-sinom",
+   "title": "Odbila 40 miliona dolara da bi ćutala o njemu: Ilon Mask na sudu zbog starateljstva nad sinom, bivša iznela teške optužbe",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/funtech/10188950/kodak-ponovo-pokrece-proizvodnju-mikrofilma",
+   "title": "Kodak vraća mikrofilm posle godina odsustva: Analogna tehnologija čuva važne podatke čak 500 godina",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/sport-ostalo/oks-potpredsednici-dejan-tomasevic-pitanja-bez-odgovora/",
+   "title": "Hronično ćutanje OKS polako postaje problem: Tomašević ostao bez tri od četiri najbliža saradnika, ali nema potrebu da se oglasi",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/brze-pobede-postoje-drzava-da-prestane-da-se-finansira-na-racun-privrede-da-vrati-proverene-programe-i-da-garantuje-izvoz/",
+   "title": "Brze pobede postoje: Država da prestane da se finansira na račun privrede, da vrati proverene programe i da garantuje izvoz",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177888/aleksandar-jovanovic-cuta-marta-kos-plenumi",
+   "title": "\"Umesto pisanja na Instagramu, neka neko stane iza poruka Marti Kos!\" Ćuta razvalio plenumaše: Ko predstavlja te studente?! (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/kultura/dejvid-atenboro-pise-knjigu-za-decu/",
+   "title": "Dejvid Atenboro ni u 101. godini ne miruje: Piše knjigu za decu o poslednjoj velikoj divljini na Zemlji",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/katarina-scepanovic-biografija-odbor-za-obrazovanje/",
+   "title": "Ko je Katarina Šćepanović, predsednica Odbora za obrazovanje, koja je poslanici SNS Nini Kuburović održala „edukativan“ govor?",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/video/fudbal-video/kholood-hilal-izvestaj-golovi-video/",
+   "title": "(VIDEO) Šok za Sergeja u 90+2: Hilal prekinuo niz od sedam pobeda",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10189118/sergej-milinkovic-savic-transfer-al-hilal",
+   "title": "ŠOK U SAUDIJSKOJ ARABIJI: Sergej Milinković-Savić napušta Al Hilal? Inzagi umešao prste!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10189118/sergej-milinkovic-savic-transfer-al-hilal",
+   "title": "ŠOK U SAUDIJSKOJ ARABIJI: Sergej Milinković-Savić napušta Al Hilal? Inzagi umešao prste!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/iz-italije-i-hrvatske-na-kosovo-izrucene-dve-osobe-koje-potrazuje-osnovni-sud-u-mitrovici/",
+   "title": "Iz Italije i Hrvatske na Kosovo izručene dve osobe koje potražuje Osnovni sud u Mitrovici",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/292777/nestao-ribarski-brod-kod-brazila/vest",
+   "title": "Panika nakon brodoloma; Nestao brod; Aktivirani mornarica i vazduhoplovstvo",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Fudbal/a2324736/kevin-de-brujne-ide-u-psv.html",
+   "title": "Kevin De Brujne ide u PSV: Tu ga čekaju Filip Kostić i Ivan Perišić",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/kultura/i-farsicno-i-tragicno-premijera-predstave-djavo-bi-ga-znao-reditelja-radoslava-milenkovica-u-zvezdara-teatru/",
+   "title": "I farsično i tragično: Premijera predstave „Đavo bi ga znao“ reditelja Radoslava Milenkovića u Zvezdara teatru",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/zabava/pop-kultura/10189095/udovica-hulka-hogana-optuzena-po-vise-tacaka",
+   "title": "Udovica Hulka Hogana optužena po više tačaka: U problemu i njen sin kog terete za stravičan zločin",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/292783/osmoro-mrtvih-u-izraelskom-napadu-u-pojasu-gaze/vest",
+   "title": "Izraelska vojska nastavlja napade na Gazu; Osmoro mrtvih, među njima i dete",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/ostali-sportovi/10189043/keli-harington-osvojila-dva-olimpijska-zlata-i-vratila-se-da-radi-kao-cistacica-u-bolnici",
+   "title": "ŠAMPIONKA KOJU NOVAC NE ZANIMA: Uzela dva olimpijska zlata, odbila MILIONE i vratila se u bolnicu da radi kao ČISTAČICA",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/ostali-sportovi/10189043/keli-harington-osvojila-dva-olimpijska-zlata-i-vratila-se-da-radi-kao-cistacica-u-bolnici",
+   "title": "ŠAMPIONKA KOJU NOVAC NE ZANIMA: Uzela dva olimpijska zlata, odbila MILIONE i vratila se u bolnicu da radi kao ČISTAČICA",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1177841/nebojsa-krstic-jovo-bakic-plenumi",
+   "title": "Dupla prevara Jove Bakića: Prvo izigrao građane, sada okreće leđa i plenumu (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4449809-oglasio-se-putin-tramp-odlucio-da-oslobodi-reuskog-novinara-akincenka",
+   "title": "Oglasio se Putin: Tramp odlučio da oslobodi ruskog novinara Akinčenka",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10189135/putin-tramp-oslobodio-ruskog-dopisnika-prvog-kanala-koji-je-bio-pritvoren-u-sad",
+   "title": "OGLASIO SE PUTIN: Tramp oslobodio ruskog dopisnika Prvog kanala koji je bio pritvoren u SAD",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Kosarka/a2324753/zeljku-obradovicu-traze-milion-evra-za-centra.html",
+   "title": "Željko, hoćeš centra? Plati milion evra, pa pregovaraj",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Fudbal/a2324759/racunovodje-mancester-sitija-pod-istragom.html",
+   "title": "I računovođe Mančester sitija pod istragom: Kako je klub \"izmislio\" skoro milijardu evra?",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4449819-sprecen-teroristicki-napad-u-nemackoj-uhapsena-3-maloletnika-pripadaju-opasnoj-ekstremistickog-organizaciji",
+   "title": "Sprečen teroristički napad u Nemačkoj: Uhapšena 3 maloletnika, pripadaju opasnoj ekstremističkog organizaciji",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/emisije/medju-nama-cela-emisija-10122026/",
+   "title": "Među nama - Cela emisija - 10.12.2026.",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://ona.telegraf.rs/moda-i-lepota/4449742--zasli-smo-tamo-gde-publika-nema-pristup-bata-spasojevic-nam-otkrio-i-sta-nikako-ne-nosimo-u-2027",
+   "title": "- Zašli smo tamo gde publika nema pristup: Bata Spasojević nam otkrio i šta nikako ne nosimo u 2027.",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/kosarka/305625/kosarkasi-dubaija-ubedljivo-pobedili-besiktas-u-16-kolu-evrolige/vest",
+   "title": "Košarkaši Dubaija ubedljivo pobedili Bešiktaš u 16. kolu Evrolige",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Kosarka/a2324765/dubai-se-penje-na-vrh-evrolige.html",
+   "title": "Dubai juri na vrh Evrolige: Alimpijevićev Bešiktaš im nije bio ni blizu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/premier-league/koliko-bi-bodova-moglo-da-bude-oduzeto-sitiju-207-77-42/",
+   "title": "Koliko bi bodova moglo da bude oduzeto Sitiju? 207? 77? 42?",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305623/ecb-razmatra-prilagodljivu-kriptografsku-zastitu-digitalnog-evra-od-sajber-pretnji/vest",
+   "title": "ECB razmatra prilagodljivu kriptografsku zaštitu digitalnog evra od sajber pretnji",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/jetset/vesti-jetset/4449737-ava-okitila-proredjenu-jelku-a-razlog-rasplakao-sve-svakog-bozica-dok-sam-koracala-uz-pokojnog-oca",
+   "title": "Ava okitila proređenu jelku, a razlog rasplakao sve: \"Svakog Božića dok sam koračala uz pokojnog oca...\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/305631/zelenski-zahvalio-eu-na-novom-paketu-sankcija-protiv-rusije/vest",
+   "title": "Zelenski zahvalio EU na novom paketu sankcija protiv Rusije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/zabava/kultura/10189001/javni-poziv-za-evrovizijsko-takmicenje-mladih-muzicara-2027",
+   "title": "Srbija bira predstavnika za Evroviziju mladih muzičara: RTS raspisao konkurs za odlazak u Letoniju",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/zabava/showbiz/spektakl-u-mts-dvorani-chegi-bend-zapalio-publiku-vise-od-20-muzicara-bilo-na-sceni-i-cak-20-tona-tehnike/",
+   "title": "Spektakl u MTS Dvorani: Chegi bend zapalio publiku, više od 20 muzičara bilo na sceni i čak 20 tona tehnike",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/fudbal/kamenovanje-autobus-novinari-crvena-zvezda-iberija/",
+   "title": "Kako smo preživeli kamenovanje u Gruziji i ledenu noć: Dramatično svedočenje novinara Nova.rs o užasu posle Zvezdine utakmice",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/odrzana-komemoracija-novinaru-milanu-jovanovicu-paljenje-njegove-kuce-bio-je-pokusaj-ubistva/",
+   "title": "Održana komemoracija novinaru Milanu Jovanoviću: \"Paljenje njegove kuće bio je pokušaj ubistva\"",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/fudbal/4449844-fedja-dudic-pecnuo-navijace-radnickog-kukali-smo-a-onda-za-tri-utakmice",
+   "title": "Feđa Dudić se obratio navijačima Radničkog: \"Kukali smo, a onda za tri utakmice...\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/lige-petice/292748/milan-jedini-sprema-velika-ulaganja-u-januaru-roma-inter-i-juventus-imaju-finansijske-probleme/vest",
+   "title": "Presušilo u Seriji A – samo jedan klub planira da troši",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/zabava/sudbine/preminula-supruga-dzordza-r-r-martina-vencali-su-se-nakon-30-godina-ljubavi-a-bila-je-i-vazan-deo-njegovog-stvaralastva/",
+   "title": "Preminula supruga Džordža R. R. Martina: Venčali su se nakon 30 godina ljubavi, a bila je i važan deo njegovog stvaralaštva",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/gledajte-uzivo-dnevnik-tv-nova11122026/",
+   "title": "Gledajte uživo Dnevnik TV Nova",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://ona.telegraf.rs/putovanja-destinacije/4448244-u-srbiji-dosta-jeftinije-i-kao-iz-bajke-stariji-biraju-ove-dve-lokacije-za-docek-nove-godine",
+   "title": "U Srbiji, dosta jeftinije i kao iz bajke: Stariji biraju ove dve lokacije za doček Nove godine",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10189145/nenad-lalatovic-ofk-beograd-novi-pazar",
+   "title": "DETONACIJA! LALATOVIĆ PRELOMIO: Otkrio da li napušta Novi Pazar i ide u OFK Beograd!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Studenti u blokadi",
+   "url": "https://www.youtube.com/watch?v=7e-V-0y_lW8",
+   "title": "Radomir Saičić | Niko ne sme proći nekažnjeno | Studenti ponovo pobeđuju!",
+   "spektar": "stranka"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/fudbal/real-dobija-pojacanje-pocetkom-januara/",
+   "title": "Real dobija pojačanje početkom januara",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/automoto/formula-1/formula1-povratak-v8motori-2030godina-fia-pogonska-jedinica/",
+   "title": "„Uzbudljive trke i prepoznatljiv zvuk“: V8 motori se vraćaju u F1",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/evroliga/video-mbape-unistio-arsenal-u-specijalnim-kopackama-kakve-nisu-vidjene-u-sitoriji-fudbala/",
+   "title": "VIDEO Mbape uništio Arsenal u specijalnim kopačkama kakve nisu viđene u sitoriji fudbala",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1679934/partizan-barselona-evroliga-arena-premium-uzivo-prenos-live-stream-izvestaj-rezultat-tabela-sport-najnovije-vesti",
+   "title": "UŽIVO: PARTIZAN - BARSELONA: Crno-beli žele da skinu veliki skalp u Evroligi",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4449848-partizan-barselona-crno-beli-traze-vaznu-pobedu-u-borbi-za-plejof",
+   "title": "Partizan - Barselona: Crno-beli žele da skinu prokletstvo protiv katalonskog kluba",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4449839-ministarstvo-odbrane-u-toku-obuka-kandidata-iz-gradjanstva-za-podoficire-vojske-srbije",
+   "title": "Ministarstvo odbrane: U toku obuka kandidata iz građanstva za podoficire Vojske Srbije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/jetset/vesti-jetset/4449845-deca-su-grozni-krpelji-odlucio-sam-da-ih-necu-imati-sin-vedrane-rudan-u-beogradu-progovorio-o-svojoj-majci",
+   "title": "\"Deca su grozni krpelji, odlučio sam da ih neću imati\" Sin Vedrane Rudan u Beogradu: Progovorio o svojoj majci",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/tuzilac-radosavljevic-vladimir-mandic-izrucenje-bih-srbija/",
+   "title": "Tužilac Radosavljević za N1: Verujem da će Mandić biti izručen Srbiji, preti mu kazna duža od četiri godine zatvora",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/ostali-sportovi/10189147/GORI-KARDIF-80.000-ljudi-na-stadionu-KONACNO-DOSAO-JE-I-TAJ-DAN-Tajson-Fjuri-i-Entoni-Dzosua-u-borbi-za-WBA-tron",
+   "title": "GORI KARDIF: 80.000 ljudi na stadionu! KONAČNO - DOŠAO JE I TAJ DAN: Tajson Fjuri i Entoni Džošua u borbi za WBA tron",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Fudbal/a2324775/partizan-pregovara-sa-aleksandrom-jovanovicem.html",
+   "title": "Paertizan hoće Aleksandra Jovanovića: Kapiten je slobodan, kontakt je uspostavljen",
+   "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/alimpijevic-besitkas-dubai-izjava/",
+   "title": "Alimpijević posle poraza u Dubaiju: Teško je ovako raditi…",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/colo-pocetak-kraja-590053",
+   "title": "“Ćolo” - Početak kraja?",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kladjenje/beton-i-mesalica-juve-hvata-zalet-spremite-se-za-vatromet-u-mancesteru-590055",
+   "title": "Beton i Mešalica - Juve hvata zalet, spremite se za vatromet u Mančesteru!",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/ugo-loris-zavrsio-karijeru-590096",
+   "title": "Ugo Loris završio karijeru",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/ozbiljan-udarac-za-arbelou-590088",
+   "title": "Ozbiljan udarac za Fulam i Arbelou",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/kakav-peh-za-romu-mancini-propusta-lacio-sledi-duza-pauza-590077",
+   "title": "Kakav peh za Romu, Manćini propušta Lacio, sledi duža pauza?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -1813,7 +2761,165 @@
   "Transfer u Čelsi mu propao u \"minut do 12\", sada će pojačati Liverpul?!",
   "Partizan krenuo po potpis Aleksandra Jovanovića!",
   "\"Srpska\" razglednica iz LA - Kusturica u društvu kapitena",
-  "Niže lige Engleske - Stokport spreman za novu promociju, bivši asovi Arsenala naciljali pobedu!"
+  "Niže lige Engleske - Stokport spreman za novu promociju, bivši asovi Arsenala naciljali pobedu!",
+  "„MALENE“ U NIŠU: Za vikend 11. kolo nacionalnog šampionata za košarkašice",
+  "DOBIO ĆERKU, A JOŠ JE NIJE UPOZNAO! Džošua šokirao odgovorom na pitanje da li mu nedostaje: \"ZAPRAVO I NE!\"",
+  "Emanuel Makron uoči posete Antilima: Mnogo toga još treba da se uradi",
+  "Odakle pare?! Narod čeka odgovor, a Studentska lista zabila glavu u pesak: Nikako da dobijemo odgovor na udarna pitanja",
+  "Ćuta otkrio šta je jedini cilj novog režima: Baš ih briga ako benzin bude 300 dinara, samo da... (VIDEO)",
+  "OVAKVU ZVEZDU NISMO GLEDALI GODINAMA! Rijera menja fudbalski DNK Marakane, a Srbija bi mogla da dobije mnogo više od njega!",
+  "ZATEKLA MUŽA SA LJUBAVNICOM, PA JE BACILA U REKU! PEVAČICA OTKRILA DETALJE SRAMNE AFERE: \"Mogla sam na robiju\"",
+  "Jokić: Sve počinje od mene, moram da budem mnogo bolji",
+  "Transportna zajednica i EK traže rješenje za ograničen boravak vozača u ‘šengenu’",
+  "Itudis ponovo prozvao Micića: \"Nekada imate odlične igrače koji ne pomažu timu\"",
+  "ITUDIS POSLAO BRUTALNU PORUKU MICIĆU?! \"Možete imati individualno bolje igrače, ali...\" Srbin VAN TIMA, tenzije u Hapoelu dostigle vrhunac!",
+  "TV najava: Tabu - Pravo na kritiku",
+  "\"MILIJARDE OPRANE PREKO FUDBALA U SRBIJI\"! Pale brutalne optužbe: Kriminalna sektaška šema - igrači potpišu ugovor na 10.000 evra, a pola vraćaju gazdi",
+  "NA ULICI KUPIO PESMU, PA ZARADIO MILIONE: Srpski pevač 20 godina krio od javnosti kako je nastao njegov najveći hit",
+  "SPEKTAKULARAN TREJD U NBA! Jokićev bivši saigrač ima novi klub – OVO NIKO NIJE OČEKIVAO!",
+  "Kerkentzes: Dovedite nekog nezavisnog da izvrši proveru bezbednosti objekata za Expo",
+  "Zimska čarolija u Meridianu: U igri je 200.000 RSD, a prava akcija te čeka ako se DANAS registruješ!",
+  "Donald Tramp potpisao zakon o boksu \"Muhamed Ali\" koji uvodi nova pravila",
+  "JOŠ NEMATE JELKU, A VIKEND VAM JE VEĆ PUN? Neke stižu za 48 sati, a evo kako da skratite i kićenje",
+  "NEZAPAMĆEN SKANDAL POTRESA EVROPU! Vasa Micić izbačen iz tima, Izraelci ga oterali u Beograd!",
+  "KO JE VLADIMIR MANDIĆ? Od rukometne legende do sumnjivih poslova, teških optužbi, poternice i hapšenja",
+  "Nika ima tajni život: Atraktivna zubarka šokirala fanove! FOTO",
+  "Odluka na Skariolu, Itudis već spakovao kofere",
+  "Inefktolog Darko Nožić: Pneumokokni encefalitis je retka bolest, treba sačekati tačan uzrok smrti",
+  "Žitorađa dobila jedinstveno upravno mesto, građani do više usluga na jednom šalteru",
+  "Dobrić i Davidovac otkrili tajnu trijumfa u Španiji: Evo šta se dogodilo pred meč Zvezde i Valensije",
+  "Davidovac i Dobrić posle pobede: \"Energija i fokus\"",
+  "Šut, “hustle”, mozak, energija: Zvezda je spojila – sve",
+  "Starica preminula pre 10 dana, vatrogasci i policija jutros ušli u kuću",
+  "Vasa Micić završio sa Hapoelom i vratio se u Beograd: Usred noći napustio tim, nazad ide pod jednim uslovom",
+  "Košarkaš Efesa Kolin Malkolm zbog povrede tetive pauzira najmanje četiri nedelje",
+  "VELIKI PROBLEM ZA EFES: Kolin Malkom van terena četiri nedelje",
+  "''Izigrao je studente koji su ga doveli na vlast'' - Bakić najavio kraj plenuma čim se podele fotelje",
+  "Odželej i Nvora uglas: Ostali smo zajedno! Navaro nam rekao da uživamo",
+  "(VIDEO) Lepota košarke: Zvezdina akcija večeri",
+  "Anketa: Zelenskom veruje 60 odsto Ukrajinaca",
+  "Bil Gejts upozorava: Sajber napadi mogli bi da se događaju svake nedelje zbog veštačke inteligencije",
+  "ABS apeluje na vozače da budu oprezni zbog mraza i smanjene vidljivosti tokom vikenda",
+  "Nikola Stanković o Čukaričkom, Zvezdi, Miloju, Dekiju: Pusti utakmice – ko će svaki trening da se trka sa Radonjom i Markecom? Zapamtite ime – Endrju Marić",
+  "Miroslav Ljubičić: Građani prijavljuju pretnje, nedovoljno policajaca da se obezbede svi objekti",
+  "OPRAŠTA SE ANjA CREVAR: Naša najbolja plivačica sutra će na Zimskom prvenstvu u Srbiji staviti tačku na karijeru",
+  "Kraj jedne uspešne karijere: Anja Crevar napušta plivanje",
+  "''Na vama je da sačuvate Srbiju'' - Vučić otkrio šta mu je poručio Bogić Bulatović (VIDEO)",
+  "Telegraf: Infantino po nalogu Trampove administracije otpustio visokog zvaničnika Svetskog prvenstva",
+  "Održan je žreb za Svetsko prvenstvo za fudbalerke",
+  "Izložba „Tri lica umetnosti“ u Prokuplju do 22. decembra",
+  "Da li je lepota postala opsesija, da li bore treba skrivati? U nedelju, od 19.55 u emisiji \"Preko pune linije\"",
+  "NBA fenomen – precizniji trojkaš od Karija!",
+  "Crna Gora 15. decembra zatvara najmanje dva pregovaračka poglavlja s EU-om",
+  "RTCG: Crna Gora će 15. decembra privremeno zatvoriti još dva pregovaračka poglavlja sa EU",
+  "Crna Gora će na Međuvladinoj konferenciji sa EU privremeno zatvoriti najmanje dva poglavlja",
+  "Na Produktnoj berzi u Novom Sadu ove nedelje najveće učešće imao kukuruz, sa 57 odsto udela",
+  "IZVRŠITELJI PRED REFORMOM: MOŽE LI SE DUG NAPLATITI, A DA GRAĐANI NE OSTANU BEZ SVOG DOMA? - u emisiji “NI 5 NI 6”",
+  "Posle 14 godina ponovo na RTS-u! Glumac se vraća na male ekrane već od sutra!",
+  "Bernam: Britanija istražuje hakerski napad koji je mogao da otkrije pasoše zvaničnika",
+  "APR: Planirani radovi na mreži danas od 15.30 časova, moguć otežan ili prekinut pristup",
+  "Partizan sve bliži vraćanju bivšeg kapitena!",
+  "Bivši igrač Partizana predao papire za ruski pasoš",
+  "Hrvatska: Domovinski pokret razmatra izlazak iz vladajuće koalicije zbog spomen-parka porodici Zec",
+  "Takaiči najavila 411 milijardi dolara za odbranu Japana u narednih pet godina",
+  "Uz podršku EU renovirana OŠ \"Mur\" u Novom Pazaru, bolji uslovi za 650 đaka",
+  "Bivši as Čelsija savetuje Estevaa: Nemoj da izgubiš dve godine života na klupi",
+  "Unikredit prvi put obezbedio pristup većinskom udelu u Komercbanci",
+  "Nove optužbe na račun Infantina, u priču umešan i Tramp",
+  "Šta španski El Pais piše o Studentskom pokretu koji je pobedio Vučića?",
+  "(VIDEO) Filip Radović je zlato Crne Gore!",
+  "Volja za životom i volja za kulturom",
+  "Bil Gejts, Sem Altman i princ Hari među milionima čiji su podaci iz pasoša javno otkriveni zbog bezbednosnih propusta",
+  "(FOTO) NEVIĐENA SCENA USRED ČAČKA! Mladići izleteli iz zgrade kao opareni, a onda se na vratima pojavio ON u brushalteru i crvenom donjem vešu, ŠOK PRIZOR",
+  "Ćerka Jane Todorović pokreće sopstveni biznis: Deda joj je milioner, a evo od čega će ona zarađivati",
+  "Kalas i Šikorski: Rusija u pat poziciji, želimo mir ali nećemo trgovati bezbednošću Evropljana",
+  "Vikend horoskop od 11. do 13. decembra: Bik neka pripazi na grlo, a Rak sreće osobu iz prošlosti",
+  "Ove linije u Beogradu tokom vikenda menjaju trasu: Održava se ova manifestacija",
+  "Kosovska policija pretresa kuću u Brđanima, akcija pri kraju",
+  "Milićević: Pneumokok može da izazove velike probleme osobama sa slabim imunitetom",
+  "Kalas: EU nastavlja podršku Ukrajini, bezbednost Evrope ne sme biti predmet trgovine",
+  "Bokserski svet nestrpljivo čeka ovaj okršaj: Fjuri i Džošua konačno u ringu",
+  "Troškovi kampanje: Ko se oglašavao i ko vraća novac",
+  "Misterija 300 kamenih kugli u Kostariki: Neke teže i po 16 tona, a niko ne zna čemu su služile",
+  "Mareska o Čelsiju: \"Kao kad vam se najbolji prijatelj razvede\"",
+  "TUŽIOCI KOJI SU REŠILI ZLOČIN U \"RIBNIKARU\" SASLUŠANI U JTOK: Ispitivani po nalogu Zagorke Dolovac o zamerkama Komisije koju VJT osporava",
+  "Čuveni glumac pun ko brod, a deci daje džeparac ko vršnjacima: Tri godine sinu branio Instagram, a jedna stvar nikako ne dolazi u obzir",
+  "PEVAČICA UHVATILA MUŽA U KREVETU SA DRUGOM ŽENOM! Šuškalo se da se razvode, a oni UŽIVAJU U LJUBAVI! Traumatičnu scenu ne zaboravlja",
+  "Pretresen objekat u ulici Anke Spajić u Severnoj Mitrovici, privedena jedna osoba",
+  "(Video) Pretresen objekat u ulici Anke Spajić u Severnoj Mitrovici, privedena jedna osoba",
+  "Da li je SBPOK kasnio sa ulaskom u Više javno tužilaštvo i koji su naredni koraci u istrazi spornih predmeta?",
+  "Brazil: Deset ribara spaseno nakon nestanka broda, za njih 15 se traga",
+  "\"Pesma za Evroviziju\" u februaru na RTS! Javni servis izdao saopštenje, usvojen nov sistem, evo ko može da se takmiči",
+  "Grupa NVO sa severa: Mreže pune snimaka sa sportskih događaja sa zastavama „velike Albanije“ i pozivima na nasilje, a niko ih ne prekida i ne sankcioniše",
+  "Smijenjeni izraelski premijer Netanyahu pozvao na proteste protiv Eisenkota",
+  "Partnerstva za još brži razvoj ugostiteljskog potencijala zlatiborskog okruga",
+  "NOVI UDAR NA ENERGETSKO TRŽIŠTE: Nafte će dogodine ipak biti manje nego što se očekivalo, evo šta menja računicu",
+  "Zverev najbolji teniser ove godine, evo ko je odneo nagradu kod žena",
+  "San Antonio u velikom problemu pred finale NBA kupa: Vembanjama pod znakom pitanja",
+  "Vembanjama ne igra u finalu NBA kupa? Problemi za San Antonio ne prestaju",
+  "UDAR NA RUSIJU IZ FIA: Moskva dobila ULTIMATUM da zatvori kancelarije u Ukrajini - evo šta sledi ako ne posluša",
+  "UDAR NA RUSIJU IZ FIA: Moskva dobila ULTIMATUM da zatvori kancelarije u Ukrajini - evo šta sledi ako ne posluša",
+  "Ništa od FIFA spektakla u Dubaiju… Vidimo se dogodine",
+  "Ništa od Putina, ponovo?",
+  "Odbila 40 miliona dolara da bi ćutala o njemu: Ilon Mask na sudu zbog starateljstva nad sinom, bivša iznela teške optužbe",
+  "Kodak vraća mikrofilm posle godina odsustva: Analogna tehnologija čuva važne podatke čak 500 godina",
+  "Hronično ćutanje OKS polako postaje problem: Tomašević ostao bez tri od četiri najbliža saradnika, ali nema potrebu da se oglasi",
+  "Brze pobede postoje: Država da prestane da se finansira na račun privrede, da vrati proverene programe i da garantuje izvoz",
+  "\"Umesto pisanja na Instagramu, neka neko stane iza poruka Marti Kos!\" Ćuta razvalio plenumaše: Ko predstavlja te studente?! (VIDEO)",
+  "Dejvid Atenboro ni u 101. godini ne miruje: Piše knjigu za decu o poslednjoj velikoj divljini na Zemlji",
+  "Ko je Katarina Šćepanović, predsednica Odbora za obrazovanje, koja je poslanici SNS Nini Kuburović održala „edukativan“ govor?",
+  "(VIDEO) Šok za Sergeja u 90+2: Hilal prekinuo niz od sedam pobeda",
+  "ŠOK U SAUDIJSKOJ ARABIJI: Sergej Milinković-Savić napušta Al Hilal? Inzagi umešao prste!",
+  "ŠOK U SAUDIJSKOJ ARABIJI: Sergej Milinković-Savić napušta Al Hilal? Inzagi umešao prste!",
+  "Iz Italije i Hrvatske na Kosovo izručene dve osobe koje potražuje Osnovni sud u Mitrovici",
+  "Panika nakon brodoloma; Nestao brod; Aktivirani mornarica i vazduhoplovstvo",
+  "Kevin De Brujne ide u PSV: Tu ga čekaju Filip Kostić i Ivan Perišić",
+  "I farsično i tragično: Premijera predstave „Đavo bi ga znao“ reditelja Radoslava Milenkovića u Zvezdara teatru",
+  "Udovica Hulka Hogana optužena po više tačaka: U problemu i njen sin kog terete za stravičan zločin",
+  "Izraelska vojska nastavlja napade na Gazu; Osmoro mrtvih, među njima i dete",
+  "ŠAMPIONKA KOJU NOVAC NE ZANIMA: Uzela dva olimpijska zlata, odbila MILIONE i vratila se u bolnicu da radi kao ČISTAČICA",
+  "ŠAMPIONKA KOJU NOVAC NE ZANIMA: Uzela dva olimpijska zlata, odbila MILIONE i vratila se u bolnicu da radi kao ČISTAČICA",
+  "Dupla prevara Jove Bakića: Prvo izigrao građane, sada okreće leđa i plenumu (VIDEO)",
+  "Oglasio se Putin: Tramp odlučio da oslobodi ruskog novinara Akinčenka",
+  "OGLASIO SE PUTIN: Tramp oslobodio ruskog dopisnika Prvog kanala koji je bio pritvoren u SAD",
+  "Željko, hoćeš centra? Plati milion evra, pa pregovaraj",
+  "I računovođe Mančester sitija pod istragom: Kako je klub \"izmislio\" skoro milijardu evra?",
+  "Sprečen teroristički napad u Nemačkoj: Uhapšena 3 maloletnika, pripadaju opasnoj ekstremističkog organizaciji",
+  "Među nama - Cela emisija - 10.12.2026.",
+  "- Zašli smo tamo gde publika nema pristup: Bata Spasojević nam otkrio i šta nikako ne nosimo u 2027.",
+  "Košarkaši Dubaija ubedljivo pobedili Bešiktaš u 16. kolu Evrolige",
+  "Dubai juri na vrh Evrolige: Alimpijevićev Bešiktaš im nije bio ni blizu",
+  "Koliko bi bodova moglo da bude oduzeto Sitiju? 207? 77? 42?",
+  "ECB razmatra prilagodljivu kriptografsku zaštitu digitalnog evra od sajber pretnji",
+  "Ava okitila proređenu jelku, a razlog rasplakao sve: \"Svakog Božića dok sam koračala uz pokojnog oca...\"",
+  "Zelenski zahvalio EU na novom paketu sankcija protiv Rusije",
+  "Srbija bira predstavnika za Evroviziju mladih muzičara: RTS raspisao konkurs za odlazak u Letoniju",
+  "Spektakl u MTS Dvorani: Chegi bend zapalio publiku, više od 20 muzičara bilo na sceni i čak 20 tona tehnike",
+  "Kako smo preživeli kamenovanje u Gruziji i ledenu noć: Dramatično svedočenje novinara Nova.rs o užasu posle Zvezdine utakmice",
+  "Održana komemoracija novinaru Milanu Jovanoviću: \"Paljenje njegove kuće bio je pokušaj ubistva\"",
+  "Feđa Dudić se obratio navijačima Radničkog: \"Kukali smo, a onda za tri utakmice...\"",
+  "Presušilo u Seriji A – samo jedan klub planira da troši",
+  "Preminula supruga Džordža R. R. Martina: Venčali su se nakon 30 godina ljubavi, a bila je i važan deo njegovog stvaralaštva",
+  "Gledajte uživo Dnevnik TV Nova",
+  "U Srbiji, dosta jeftinije i kao iz bajke: Stariji biraju ove dve lokacije za doček Nove godine",
+  "DETONACIJA! LALATOVIĆ PRELOMIO: Otkrio da li napušta Novi Pazar i ide u OFK Beograd!",
+  "Radomir Saičić | Niko ne sme proći nekažnjeno | Studenti ponovo pobeđuju!",
+  "Real dobija pojačanje početkom januara",
+  "„Uzbudljive trke i prepoznatljiv zvuk“: V8 motori se vraćaju u F1",
+  "VIDEO Mbape uništio Arsenal u specijalnim kopačkama kakve nisu viđene u sitoriji fudbala",
+  "UŽIVO: PARTIZAN - BARSELONA: Crno-beli žele da skinu veliki skalp u Evroligi",
+  "Partizan - Barselona: Crno-beli žele da skinu prokletstvo protiv katalonskog kluba",
+  "Ministarstvo odbrane: U toku obuka kandidata iz građanstva za podoficire Vojske Srbije",
+  "\"Deca su grozni krpelji, odlučio sam da ih neću imati\" Sin Vedrane Rudan u Beogradu: Progovorio o svojoj majci",
+  "Tužilac Radosavljević za N1: Verujem da će Mandić biti izručen Srbiji, preti mu kazna duža od četiri godine zatvora",
+  "GORI KARDIF: 80.000 ljudi na stadionu! KONAČNO - DOŠAO JE I TAJ DAN: Tajson Fjuri i Entoni Džošua u borbi za WBA tron",
+  "Paertizan hoće Aleksandra Jovanovića: Kapiten je slobodan, kontakt je uspostavljen",
+  "Alimpijević posle poraza u Dubaiju: Teško je ovako raditi…",
+  "“Ćolo” - Početak kraja?",
+  "Beton i Mešalica - Juve hvata zalet, spremite se za vatromet u Mančesteru!",
+  "Ugo Loris završio karijeru",
+  "Ozbiljan udarac za Fulam i Arbelou",
+  "Kakav peh za Romu, Manćini propušta Lacio, sledi duža pauza?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -1826,7 +2932,7 @@
   "alt": "Empty hospital corridor with benches and doors",
   "link": "https://unsplash.com/@tashakostyuk"
  },
- "novo_od_pisanja": 182,
+ "novo_od_pisanja": 340,
  "boost": 1.6,
  "prepisano": "2026-12-11T15:30:43.961958+00:00",
  "verzija": 8
