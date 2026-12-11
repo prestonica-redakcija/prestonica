@@ -34,7 +34,7 @@
   "mesečna inflacija srbija"
  ],
  "published": "2026-12-11T11:22:42.782394+00:00",
- "updated": "2026-12-11T11:22:42.782394+00:00",
+ "updated": "2026-12-11T11:37:30.083495+00:00",
  "sources": [
   {
    "name": "N1",
@@ -47,11 +47,32 @@
    "url": "https://www.danas.rs/vesti/ekonomija/medjugodisnja-inflacija-u-srbiji-u-novembru-dostigla-46-odsto/",
    "title": "Međugodišnja inflacija u Srbiji u novembru dostigla 4,6 odsto",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305462/inflacija-u-novembru-veca-za-46-odsto-u-odnosu-na-isti-mesec-prosle-godine/vest",
+   "title": "Inflacija u novembru veća za 4,6 odsto u odnosu na isti mesec prošle godine",
+   "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/medjugodisnja-inflacija-u-srbiji-u-novembru-46-odsto-mesecna-04-odsto/",
+   "title": "Međugodišnja inflacija u Srbiji u novembru 4,6 odsto, mesečna 0,4 odsto",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/medjugodisnja-inflacija-u-srbiji-u-novembru-46-odsto-mesecna-04-odsto",
+   "title": "Međugodišnja inflacija u Srbiji u novembru 4,6 odsto, mesečna 0,4 odsto",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Međugodišnja inflacija u Srbiji u novembru 4,6 odsto, mesečna 0,4 odsto",
-  "Međugodišnja inflacija u Srbiji u novembru dostigla 4,6 odsto"
+  "Međugodišnja inflacija u Srbiji u novembru dostigla 4,6 odsto",
+  "Inflacija u novembru veća za 4,6 odsto u odnosu na isti mesec prošle godine",
+  "Međugodišnja inflacija u Srbiji u novembru 4,6 odsto, mesečna 0,4 odsto",
+  "Međugodišnja inflacija u Srbiji u novembru 4,6 odsto, mesečna 0,4 odsto"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +84,7 @@
   "local": false,
   "alt": "a grocery store aisle filled with lots of food",
   "link": "https://unsplash.com/@jack19992011"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

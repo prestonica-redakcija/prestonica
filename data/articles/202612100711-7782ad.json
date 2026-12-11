@@ -37,17 +37,73 @@
   "koliko košta benzin 2006"
  ],
  "published": "2026-12-10T06:11:08.538263+00:00",
- "updated": "2026-12-10T06:11:08.538263+00:00",
+ "updated": "2026-12-11T11:37:30.083495+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/ekonomija/cene-goriva-2006-decembar/",
    "title": "Benzin danas oko 2,5 puta skuplji: Koliko je koštalo gorivo pre 20 godina?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1634403/nove-cene-goriva-u-srbiji",
+   "title": "Dizel i benzin pojeftinili: Ovo su nove cene goriva u Srbiji",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/256038/nove-cene-goriva-u-srbiji/vest",
+   "title": "Objavljene nove cene goriva: Poznato koliko će koštati benzin i dizel",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1679780/nove-cene-goriva-srbiji-pojeftinili-dizel-benzin",
+   "title": "NOVE CENE GORIVA U SRBIJI: Pojeftinili i dizel i benzin",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/novcanik/4449378-stigle-su-nove-cene-goriva-pojeftinila-oba-derivata",
+   "title": "Stigle su nove cene goriva: Pojeftinila oba derivata",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/nove-cene-goriva-11122026/",
+   "title": "Nove cene goriva, jeftiniji i dizel i benzin",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/jeftiniji-i-dizel-i-benzin-objavljene-nove-cene-goriva-koje-ce-vaziti-do-18-decembra/",
+   "title": "Jeftiniji i dizel i benzin: Objavljene nove cene goriva koje će važiti do 18. decembra",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/stigle-nove-cene-goriva-jeftiniji-i-dizel-i-benzin/",
+   "title": "Stigle nove cene goriva: Jeftiniji i dizel i benzin",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/pojeftinili-dizel-i-benzin-3/",
+   "title": "Pojeftinili dizel i benzin",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Benzin danas oko 2,5 puta skuplji: Koliko je koštalo gorivo pre 20 godina?"
+  "Benzin danas oko 2,5 puta skuplji: Koliko je koštalo gorivo pre 20 godina?",
+  "Dizel i benzin pojeftinili: Ovo su nove cene goriva u Srbiji",
+  "Objavljene nove cene goriva: Poznato koliko će koštati benzin i dizel",
+  "NOVE CENE GORIVA U SRBIJI: Pojeftinili i dizel i benzin",
+  "Stigle su nove cene goriva: Pojeftinila oba derivata",
+  "Nove cene goriva, jeftiniji i dizel i benzin",
+  "Jeftiniji i dizel i benzin: Objavljene nove cene goriva koje će važiti do 18. decembra",
+  "Stigle nove cene goriva: Jeftiniji i dizel i benzin",
+  "Pojeftinili dizel i benzin"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +115,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Vlada_Srbije_ulaz_5.jpg",
   "alt": "Cene goriva u Srbiji: benzin 198 dinara, oko 2,5 puta skuplji nego pre 20 godina"
- }
+ },
+ "novo_od_pisanja": 8,
+ "boost": 1.6
 }
