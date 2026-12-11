@@ -38,7 +38,7 @@
   "fintel energija akcije"
  ],
  "published": "2026-12-11T15:05:19.362730+00:00",
- "updated": "2026-12-11T15:30:43.961958+00:00",
+ "updated": "2026-12-11T18:21:46.262520+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,12 +57,19 @@
    "url": "https://www.tanjug.rs/ekonomija/srbija/305549/nedeljni-promet-na-beogradskoj-berzi-blizu-32-miliona-dinara-indeksi-u-padu/vest",
    "title": "Nedeljni promet na Beogradskoj berzi blizu 32 miliona dinara, indeksi u padu",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1679879/beogradska-berza-ostvaren-promet-31-990-727-dinara",
+   "title": "BEOGRADSKA BERZA: Ostvaren promet od 31.990.727 dinara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Promet na Beogradskoj berzi blizu 3,5 miliona dinara, indeksi u minusu",
   "Beogradska berza: BELEX15 druge nedelje zaredom u minusu, akcije nosile promet",
-  "Nedeljni promet na Beogradskoj berzi blizu 32 miliona dinara, indeksi u padu"
+  "Nedeljni promet na Beogradskoj berzi blizu 32 miliona dinara, indeksi u padu",
+  "BEOGRADSKA BERZA: Ostvaren promet od 31.990.727 dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,6 +81,6 @@
   "local": true,
   "alt": "Beogradska berza: BELEX15 druge nedelje zaredom u minusu, u petak promet 3,48 miliona dinara"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
