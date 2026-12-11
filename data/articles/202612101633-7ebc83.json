@@ -40,7 +40,7 @@
   "kurs evra prema dolaru"
  ],
  "published": "2026-12-10T15:33:27.557921+00:00",
- "updated": "2026-12-11T09:02:51.166006+00:00",
+ "updated": "2026-12-11T09:32:49.752029+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,12 +59,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4449376-evropske-berze-u-padu-nafta-brent-oko-86$",
    "title": "Evropske berze u padu, nafta Brent oko 86$",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/305409/evropske-berze-u-padu-nafta-brent-oko-86-dolara-raste-traznja-za-americkim-obveznicama/vest",
+   "title": "Evropske berze u padu, nafta Brent oko 86 dolara, raste tražnja za američkim obveznicama",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Evropski indeksi u blagom padu, nafta Brent skoro 90 dolara, u fokusu inflacija u SAD",
   "Evropski indeksi u blagom padu, nafta Brent skoro 90 dolara, u fokusu inflacija u SAD",
-  "Evropske berze u padu, nafta Brent oko 86$"
+  "Evropske berze u padu, nafta Brent oko 86$",
+  "Evropske berze u padu, nafta Brent oko 86 dolara, raste tražnja za američkim obveznicama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +83,6 @@
   "local": true,
   "alt": "Evropske berze otvorile u blagom padu, nafta Brent skoro 90 dolara po barelu"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
