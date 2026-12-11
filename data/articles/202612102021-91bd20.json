@@ -40,17 +40,38 @@
   "da li su prohodni putevi"
  ],
  "published": "2026-12-10T19:21:51.971228+00:00",
- "updated": "2026-12-10T19:21:51.971228+00:00",
+ "updated": "2026-12-11T06:37:52.588586+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/putevi-srbije-kolovozi-vlazni-u-nizim-predelima-snega-ima-u-pojedinim-mestima/",
    "title": "Putevi Srbije: Kolovozi vlažni u nižim predelima, snega ima u pojedinim mestima",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/305381/vlazni-kolovozi-i-sneg-do-5-cm-na-pojedinim-deonicama-moguca-magla-poledica-odroni/vest",
+   "title": "Vlažni kolovozi i sneg do 5 cm na pojedinim deonicama, moguća magla, poledica, odroni",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4449279-sneg-magla-i-odroni-na-putevima-putevi-srbije-apeluju-na-pojacan-oprez",
+   "title": "Sneg, magla i odroni na putevima: Putevi Srbije apeluju na pojačan oprez",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/vlazni-kolovozi-i-sneg-do-5-cm-na-pojedinim-deonicama-moguca-magla-poledica-odroni",
+   "title": "Vlažni kolovozi i sneg do 5 cm na pojedinim deonicama, moguća magla, poledica, odroni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Putevi Srbije: Kolovozi vlažni u nižim predelima, snega ima u pojedinim mestima"
+  "Putevi Srbije: Kolovozi vlažni u nižim predelima, snega ima u pojedinim mestima",
+  "Vlažni kolovozi i sneg do 5 cm na pojedinim deonicama, moguća magla, poledica, odroni",
+  "Sneg, magla i odroni na putevima: Putevi Srbije apeluju na pojačan oprez",
+  "Vlažni kolovozi i sneg do 5 cm na pojedinim deonicama, moguća magla, poledica, odroni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +82,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Putevi Srbije: snega mestimično ima u Nišu, Užicu i Vranju, moguća poledica i magla"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

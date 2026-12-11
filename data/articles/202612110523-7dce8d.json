@@ -39,7 +39,7 @@
   "vremenska prognoza vikend srbija"
  ],
  "published": "2026-12-11T04:23:56.623843+00:00",
- "updated": "2026-12-11T04:23:56.623843+00:00",
+ "updated": "2026-12-11T06:37:52.588586+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -52,11 +52,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1634247/vremenska-prognoza-za-petak-11-decembar-2026",
    "title": "Jutro ledeno, oblačno i kišovito: Na planinama će padati sneg - RHMZ objavio detaljnu prognozu za danas",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/prognoza-vremena-za-petak-11-decembar-oblacno-kisa-na-planinama-sneg",
+   "title": "Prognoza vremena za petak, 11. decembar: Oblačno, kiša, na planinama sneg",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Danas oblačno sa kišom i snegom na planinama: Temperatura do 10 stepeni",
-  "Jutro ledeno, oblačno i kišovito: Na planinama će padati sneg - RHMZ objavio detaljnu prognozu za danas"
+  "Jutro ledeno, oblačno i kišovito: Na planinama će padati sneg - RHMZ objavio detaljnu prognozu za danas",
+  "Prognoza vremena za petak, 11. decembar: Oblačno, kiša, na planinama sneg"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "alt": "body of water under cloudy sky",
   "link": "https://unsplash.com/@roadtripwithraj"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
