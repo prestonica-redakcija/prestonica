@@ -50,17 +50,24 @@
   "bez struje zemun danas"
  ],
  "published": "2026-12-10T05:11:23.429636+00:00",
- "updated": "2026-12-10T05:11:23.429636+00:00",
+ "updated": "2026-12-11T07:37:20.068435+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10186402/bez-struje-danas-u-beogradu",
    "title": "NJEGOŠEVA, PROTE MATEJE, MIKE ALASA... Bez struje danas centralne ulice, ali i još 7 delova Beograda",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4449318-bez-struje-sutra-delovi-vracara-od-830-do-18-casova-deo-palilule-novog-beograda-zemuna-i-lazarevca",
+   "title": "Bez struje sutra delovi Vračara od 8.30 do 18 časova; deo Palilule, Novog Beograda, Zemuna i Lazarevca",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "NJEGOŠEVA, PROTE MATEJE, MIKE ALASA... Bez struje danas centralne ulice, ali i još 7 delova Beograda"
+  "NJEGOŠEVA, PROTE MATEJE, MIKE ALASA... Bez struje danas centralne ulice, ali i još 7 delova Beograda",
+  "Bez struje sutra delovi Vračara od 8.30 do 18 časova; deo Palilule, Novog Beograda, Zemuna i Lazarevca"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +79,7 @@
   "local": false,
   "alt": "black railroad on focus photography",
   "link": "https://unsplash.com/@sm83"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
