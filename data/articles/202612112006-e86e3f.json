@@ -42,17 +42,31 @@
   "predsednički izbori srbija 2026"
  ],
  "published": "2026-12-11T19:06:32.872172+00:00",
- "updated": "2026-12-11T19:06:32.872172+00:00",
+ "updated": "2026-12-11T19:21:27.089529+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4449862-saicic-u-ns-radicu-na-izgradnji-perspektivnije-srbije-u-skladu-sa-ustavom-i-zakonom",
    "title": "Saičić u NS: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10189175/govor-radomira-saicica-na-skupu-u-novom-sadu",
+   "title": "SAIČIĆ U NOVOM SADU ODRŽAO PREDIZBORNI GOVOR Skup počeo minutom ćutanja, pa poručio: \"Ne osveta, ali pravda - Srbiji su potrebne snažne institucije\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1679961/saicic-novom-sadu-radicu-izgradnji-perspektivnije-srbije-skladu-ustavom-zakonom",
+   "title": "SAIČIĆ U NOVOM SADU: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Saičić u NS: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom"
+  "Saičić u NS: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom",
+  "SAIČIĆ U NOVOM SADU ODRŽAO PREDIZBORNI GOVOR Skup počeo minutom ćutanja, pa poručio: \"Ne osveta, ali pravda - Srbiji su potrebne snažne institucije\"",
+  "SAIČIĆ U NOVOM SADU: Radiću na izgradnji perspektivnije Srbije, u skladu sa Ustavom i zakonom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +78,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Sad_mayor_office.jpg",
   "alt": "Saičić u Novom Sadu: ako postane predsednik, vratiće tu funkciju u okvire Ustava"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
