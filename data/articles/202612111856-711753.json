@@ -1,0 +1,85 @@
+{
+ "id": "202612111856-711753",
+ "slug": "portal-euprava-ponovo-radi-prijava-omogucena-placanje-taksi-tek-tokom",
+ "kind": "vest",
+ "section": "drustvo",
+ "headline": "Portal eUprava ponovo radi: prijava omogućena, plaćanje taksi tek tokom vikenda",
+ "lead": "Prijava na Portal eUprava ponovo je omogućena nakon jučerašnjeg privremenog ograničenja, saopštila je Kancelarija za informacione tehnologije i elektronsku upravu. Usluge bez plaćanja takse trebalo bi da budu dostupne tokom dana, a plaćanje taksi tokom vikenda.",
+ "body": [
+  "Kako navodi Kancelarija u saopštenju, koje prenose Kurir, Tanjug, Danas i Espreso, u narednim satima očekuje se postepeno vraćanje elektronskih usluga na portalu. Sve usluge koje ne zahtevaju plaćanje takse biće dostupne u toku dana, dok se ponovno uspostavljanje sistema za plaćanje taksi očekuje tokom vikenda.",
+  "Ograničenja su, prema saopštenju, uvedena kao preventivna mera zbog kritične bezbednosne ranjivosti CVE-2026-142748 (NemesIIS), koja pogađa ASP.NET u određenim verzijama Microsoft .NET Framework-a. Kancelarija opisuje da je reč o problemu globalnih razmera koji je izložio riziku sisteme državnih institucija, javnih uprava i kompanija u brojnim zemljama.",
+  "Microsoft je objavio bezbednosna ažuriranja, a Kancelarija, kako navodi, vraća usluge u rad kako se za svaki sistem potvrdi da su ispunjeni uslovi za bezbedan rad.",
+  "Iz Kancelarije poručuju da je bezbednosnim proverama utvrđeno da nije došlo do kompromitovanja podataka na Portalu eUprava. Ta tvrdnja potiče iz zvaničnog saopštenja; drugi izvori u priloženim materijalima nisu je nezavisno potvrdili.",
+  "Kancelarija ističe i da je bezbednosni incident u vezi sa sistemom esDnevnik zaseban slučaj. Prema saopštenju, ograničenje dostupnosti usluga na eUpravi nije povezano ni sa tim incidentom i poteškoćama u radu esDnevnika, niti sa omogućavanjem prijave na taj sistem putem aplikacije ConsentID.",
+  "Informaciju o ponovnom početku plaćanja taksi Kancelarija će objaviti na svom sajtu."
+ ],
+ "tags": [
+  "eUprava",
+  "Kancelarija za IT i elektronsku upravu",
+  "bezbednosna ranjivost",
+  "plaćanje taksi",
+  "esDnevnik"
+ ],
+ "people": [],
+ "places": [
+  "Beograd",
+  "Srbija"
+ ],
+ "importance": 6,
+ "seo_title": "eUprava ponovo radi: prijava na portal omogućena, taksе vikendom",
+ "meta_desc": "Kancelarija za IT i elektronsku upravu saopštila je da je prijava na Portal eUprava ponovo moguća, a plaćanje taksi očekuje se tokom vikenda.",
+ "searches": [
+  "euprava ne radi",
+  "euprava prijava",
+  "portal euprava danas",
+  "euprava plaćanje taksi",
+  "esdnevnik incident",
+  "kancelarija za it i elektronsku upravu",
+  "euprava ponovo radi"
+ ],
+ "published": "2026-12-11T17:56:35.479636+00:00",
+ "updated": "2026-12-11T17:56:35.479636+00:00",
+ "sources": [
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/305600/prijava-na-portal-euprava-ponovo-omogucena-usluge-se-postepeno-vracaju/vest",
+   "title": "Prijava na Portal eUprava ponovo omogućena, usluge se postepeno vraćaju",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/kancelarija-za-it-euprava-ponovo-radi/",
+   "title": "Kancelarija za IT: Prijava na portal eUprava ponovo omogućena, usluge postepeno kreću",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10189022/prijava-na-portal-euprava-ponovo-omogucena",
+   "title": "Prijava na Portal eUprava ponovo omogućena: U narednim satima očekuje se postepeno vraćanje elektronskih usluga",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634463/ponovo-omoguceno-koriscenje-portala-euprava",
+   "title": "Ponovo radi prijava na Portal eUprava: Elektronske usluge moguće u narednim satima",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Prijava na Portal eUprava ponovo omogućena, usluge se postepeno vraćaju",
+  "Kancelarija za IT: Prijava na portal eUprava ponovo omogućena, usluge postepeno kreću",
+  "Prijava na Portal eUprava ponovo omogućena: U narednim satima očekuje se postepeno vraćanje elektronskih usluga",
+  "Ponovo radi prijava na Portal eUprava: Elektronske usluge moguće u narednim satima"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 5.543,
+ "image": {
+  "src": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMG9ubGluZSUyMHBvcnRhbCUyMGN5YmVyc2VjdXJpdHl8ZW58MXwwfHx8MTc5NzAxMTg2Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / FlyD",
+  "ilustracija": true,
+  "local": false,
+  "alt": "red padlock on black computer keyboard",
+  "link": "https://unsplash.com/@flyd2069"
+ }
+}
