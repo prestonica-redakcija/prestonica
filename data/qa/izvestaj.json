@@ -1,20 +1,28 @@
 {
- "vreme": "2026-12-09T05:57:09Z",
+ "vreme": "2026-12-12T05:57:25Z",
  "stranica": 6,
- "kvar": 2,
- "upozorenje": 5,
- "novih": 7,
+ "kvar": 4,
+ "upozorenje": 6,
+ "novih": 8,
  "reseno": [
-  "271255b1c7",
-  "f24dc74eca",
-  "21beef36b6",
-  "bd75cfa135",
-  "0b76ac42c7",
-  "f59e6bc7b0",
-  "f3867b0d75",
-  "1413cd20ef"
+  "d8f9ad0339",
+  "2b0d0dae54",
+  "0f42879056",
+  "2c159c1821",
+  "b27bbda52c"
  ],
  "nalazi": [
+  {
+   "id": "3704de2080",
+   "tezina": "kvar",
+   "vrsta": "svezina",
+   "stranica": "index.html",
+   "uredjaj": "-",
+   "opis": "Najnovija vest je stara 102 min: osvežavanje portala možda stoji",
+   "detalji": [],
+   "novo": true,
+   "prvi_put": "2026-12-12T05:57:25Z"
+  },
   {
    "id": "8f6322e6ef",
    "tezina": "upozorenje",
@@ -24,52 +32,62 @@
    "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.on 71x30",
+    "button 98x30",
     "button 114x30",
-    "button 99x30",
     "button 72x30",
     "a 113x26",
     "a 67x20",
     "a 30x40"
    ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-09T05:57:09Z"
   },
   {
-   "id": "d8f9ad0339",
+   "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/francuska-trgovinski-deficit-u-oktobru-porastao-na-7-7-milijardi-evra.html",
+   "stranica": "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html",
    "uredjaj": "telefon/light",
-   "opis": "6 premalih dugmadi/linkova za prst",
+   "opis": "5 premalih dugmadi/linkova za prst",
    "detalji": [
     "a 113x26",
     "a 77x29",
-    "a 83x29",
+    "a 67x29",
     "button.pa-ask 221x29",
-    "a 119x17",
     "a 30x40"
    ],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-12T05:57:25Z"
   },
   {
-   "id": "2b0d0dae54",
+   "id": "36aa94d7ed",
+   "tezina": "kvar",
+   "vrsta": "js",
+   "stranica": "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html",
+   "uredjaj": "telefon/light",
+   "opis": "Greške u kodu stranice (1)",
+   "detalji": [
+    "Failed to execute 'appendChild' on 'Node': parameter 1 is not of type 'Node'."
+   ],
+   "novo": true,
+   "prvi_put": "2026-12-12T05:57:25Z"
+  },
+  {
+   "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html",
+   "stranica": "vesti/dvopartizam-u-srbiji-sns-i-studentska-lista-drze-243-od-250-mandata.html",
    "uredjaj": "telefon/light",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "5 premalih dugmadi/linkova za prst",
    "detalji": [
     "a 113x26",
     "a 77x29",
-    "a 53x29",
+    "a 64x29",
     "button.pa-ask 221x29",
-    "a 157x20",
-    "a 119x17",
     "a 30x40"
    ],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-12T05:57:25Z"
   },
   {
    "id": "f1d1a22de2",
@@ -80,95 +98,114 @@
    "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.on 71x30",
+    "button 98x30",
     "button 114x30",
-    "button 99x30",
     "button 72x30",
     "a 113x26",
     "a 67x20",
     "a 30x40"
    ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-09T05:57:09Z"
   },
   {
-   "id": "0f42879056",
+   "id": "794d889bf1",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html",
+   "stranica": "vesti/dvopartizam-u-srbiji-sns-i-studentska-lista-drze-243-od-250-mandata.html",
    "uredjaj": "telefon/dark",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "5 premalih dugmadi/linkova za prst",
    "detalji": [
     "a 113x26",
     "a 77x29",
-    "a 53x29",
+    "a 64x29",
     "button.pa-ask 221x29",
-    "a 157x20",
-    "a 119x17",
     "a 30x40"
    ],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-12T05:57:25Z"
   },
   {
-   "id": "2c159c1821",
+   "id": "8ac1341c33",
+   "tezina": "upozorenje",
+   "vrsta": "preklapanje",
+   "stranica": "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html",
+   "uredjaj": "tablet/light",
+   "opis": "Tekst preko teksta (3)",
+   "detalji": [
+    "h3 \"Barič: niz snažnih eksplozija \" preko span.sada-when \"pre 6 h\"",
+    "h3 \"Barič: niz snažnih eksplozija \" preko h3 \"Dvopartizam u Srbiji: SNS i St\"",
+    "p \"Serija snažnih eksplozija odje\" preko p \"Posle izbora 25. oktobra SNS i\""
+   ],
+   "novo": true,
+   "prvi_put": "2026-12-12T05:57:25Z"
+  },
+  {
+   "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/francuska-trgovinski-deficit-u-oktobru-porastao-na-7-7-milijardi-evra.html",
+   "stranica": "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-12T05:57:25Z"
   },
   {
-   "id": "b27bbda52c",
+   "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html",
+   "stranica": "vesti/dvopartizam-u-srbiji-sns-i-studentska-lista-drze-243-od-250-mandata.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-12T05:57:25Z"
   }
  ],
  "brzina": {
   "index.html": {
-   "telefon/light": 1.66,
-   "telefon/dark": 1.1,
-   "tablet/light": 0.84,
-   "tablet/dark": 1.29,
-   "racunar/light": 0.94
+   "telefon/light": 2.03,
+   "telefon/dark": 1.33,
+   "tablet/light": 2.05,
+   "tablet/dark": 1.51,
+   "racunar/light": 0.97
   },
   "najnovije.html": {
-   "telefon/light": 0.33,
-   "tablet/light": 0.6,
-   "racunar/light": 0.39
+   "telefon/light": 0.37,
+   "tablet/light": 0.52,
+   "racunar/light": 0.36
   },
   "beograd.html": {
-   "telefon/light": 0.35,
-   "tablet/light": 0.31,
-   "racunar/light": 1.53
+   "telefon/light": 0.29,
+   "tablet/light": 0.35,
+   "racunar/light": 0.48
   },
   "politika.html": {
-   "telefon/light": 0.37,
-   "tablet/light": 0.3,
+   "telefon/light": 0.53,
+   "tablet/light": 0.35,
    "racunar/light": 0.43
   },
-  "vesti/francuska-trgovinski-deficit-u-oktobru-porastao-na-7-7-milijardi-evra.html": {
-   "telefon/light": 0.83,
-   "tablet/light": 1.04,
-   "racunar/light": 0.93
+  "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html": {
+   "telefon/light": 0.6,
+   "tablet/light": 0.56,
+   "racunar/light": 0.47
   },
-  "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html": {
-   "telefon/light": 0.36,
-   "telefon/dark": 0.32,
-   "tablet/light": 0.29,
-   "tablet/dark": 0.42,
-   "racunar/light": 0.28
+  "vesti/dvopartizam-u-srbiji-sns-i-studentska-lista-drze-243-od-250-mandata.html": {
+   "telefon/light": 0.32,
+   "telefon/dark": 0.42,
+   "tablet/light": 0.69,
+   "tablet/dark": 0.33,
+   "racunar/light": 0.32
   }
  },
  "istorija": [
+  {
+   "vreme": "2026-12-12T05:57:25Z",
+   "kvar": 4,
+   "upozorenje": 6,
+   "novih": 8
+  },
   {
    "vreme": "2026-12-09T05:57:09Z",
    "kvar": 2,
