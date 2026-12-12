@@ -34,7 +34,7 @@
   "inflacija u regionu"
  ],
  "published": "2026-12-11T11:37:30.083495+00:00",
- "updated": "2026-12-12T01:14:25.336443+00:00",
+ "updated": "2026-12-12T20:49:04.758043+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -47,11 +47,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4449499-godisnja-inflacija-u-crnoj-gori-ubrzala-na-66-odsto-u-novembru-najvisa-vrednost-za-poslednje-tri-godine",
    "title": "Godišnja inflacija u Crnoj Gori ubrzala na 6,6 odsto u novembru: Najviša vrednost za poslednje tri godine",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/region/vesti/293021/cene-u-crnoj-gori-rastu-najbrze-u-poslednje-tri-godine/vest",
+   "title": "Cene u Crnoj Gori rastu najbrže u poslednje tri godine",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Godišnja inflacija u Crnoj Gori ubrzala na 6,6 odsto u novembru, najviša za tri godine",
-  "Godišnja inflacija u Crnoj Gori ubrzala na 6,6 odsto u novembru: Najviša vrednost za poslednje tri godine"
+  "Godišnja inflacija u Crnoj Gori ubrzala na 6,6 odsto u novembru: Najviša vrednost za poslednje tri godine",
+  "Cene u Crnoj Gori rastu najbrže u poslednje tri godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,6 +71,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Kralji%C4%8Dina_pla%C5%BEa_(Milo%C4%8Der,_Crna_Gora)_07.jpg",
   "alt": "Inflacija u Crnoj Gori u novembru 6,6 odsto, najviša od septembra 2023"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
