@@ -163,7 +163,7 @@ class ClaudeWriter:
         return self._call(prompt, self.cfg.portal.get("model_analize") or None)
 
     def media(self, a: dict) -> dict | None:
-        heads = "\n".join(f"- {s['name']} ({s['spektar']}): „{s.get('title', '')}“" for s in a["sources"][:20])
+        heads = "\n".join(f"- {s['name']} ({s.get('spektar', 'centar')}): „{s.get('title', '')}“" for s in a["sources"][:20])
         prompt = (
             f"Danas je {sr_date(datetime.now(), True)} Napiši tekst za rubriku MEDIJI POD LUPOM (rubrika: mediji). "
             "Tema: kako su različiti mediji naslovili i predstavili istu priču. Uporedi naslove ispod: šta ko ističe, šta prećutkuje, "

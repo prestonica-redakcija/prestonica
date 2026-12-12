@@ -437,7 +437,7 @@ def main() -> None:
             done = {a.get("media_of") for a in articles}
             cands = [a for a in articles if a["kind"] == "vest" and not a.get("hidden") and a["id"] not in done
                      and age_hours(a["published"]) < 24 and len({s["name"] for s in a["sources"]}) >= 4
-                     and {"vlast", "opozicija"} <= {s["spektar"] for s in a["sources"]}]
+                     and {"vlast", "opozicija"} <= {s.get("spektar", "centar") for s in a["sources"]}]
             cands.sort(key=lambda a: -len(a["sources"]))
             if cands:
                 out = writer.media(cands[0])
