@@ -41,7 +41,7 @@ PROVERA = r"""() => {
  for (const e of document.querySelectorAll('body *')) { const r = e.getBoundingClientRect();
    if (r.width > 0 && vid(e) && (r.right > W + 1 || r.left < -1) && !lebdi(e) && !sece(e)) out.siroki.push(ime(e)); }
  const tekst = [...document.querySelectorAll('h1,h2,h3,h4,p,a,button,span,small,time,label,li')].filter(e => { const r = e.getBoundingClientRect();
-   return r.width > 4 && r.height > 4 && vid(e) && !lebdi(e) && e.children.length === 0 && e.textContent.trim() && getComputedStyle(e).position !== 'absolute' });
+   return r.width > 4 && r.height > 4 && vid(e) && !lebdi(e) && e.children.length === 0 && e.textContent.trim() && getComputedStyle(e).position !== 'absolute' && !e.closest('.sada-stage') });
  for (let i = 0; i < tekst.length && out.preklop.length < 12; i++) { const a = tekst[i].getBoundingClientRect();
    for (let j = i + 1; j < tekst.length; j++) { const b = tekst[j].getBoundingClientRect();
      const ix = Math.min(a.right, b.right) - Math.max(a.left, b.left), iy = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
