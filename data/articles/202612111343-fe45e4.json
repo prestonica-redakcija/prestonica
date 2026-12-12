@@ -40,7 +40,7 @@
   "sekretarijat za javni prevoz saopštenje"
  ],
  "published": "2026-12-11T12:43:08.934490+00:00",
- "updated": "2026-12-11T13:12:53.084880+00:00",
+ "updated": "2026-12-12T09:55:04.168406+00:00",
  "sources": [
   {
    "name": "N1",
@@ -65,13 +65,20 @@
    "url": "https://beta.rs/content/257528-izmene-javnog-prevoza-u-beogradu-ovog-vikenda-zbog-krosa",
    "title": "Izmene javnog prevoza u Beogradu ovog vikenda zbog krosa",
    "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/ostali-sportovi/sutra-je-u-beogradu-evropsko-prvenstvo-u-krosu-590131",
+   "title": "Sutra je u Beogradu Evropsko prvenstvo u krosu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U Beogradu tokom vikenda izmene na pojedinim linijama javnog prevoza zbog Evropskog prvenstva u krosu",
   "U Beogradu tokom vikenda izmene na delu linija javnog prevoza",
   "U Beogradu tokom vikenda izmene na delu linija javnog prevoza",
-  "Izmene javnog prevoza u Beogradu ovog vikenda zbog krosa"
+  "Izmene javnog prevoza u Beogradu ovog vikenda zbog krosa",
+  "Sutra je u Beogradu Evropsko prvenstvo u krosu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,6 +90,6 @@
   "local": true,
   "alt": "Beograd: izmene javnog prevoza tokom vikenda zbog Evropskog prvenstva u krosu"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
