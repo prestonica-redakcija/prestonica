@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/svet/4446484-papa-zestoko-protiv-rata-nikakav-razlog-ne-opravdava-napade-na-civile-u-ukrajini": "2026-12-07T00:38:46.963007+00:00",
   "https://biznis.telegraf.rs/info-biz/4446594-na-ovogodisnjem-najvecem-svetskom-sajmu-tehnologije-gitex-dubai-18-srpskih-kompanija": "2026-12-07T01:08:29.859462+00:00",
   "https://www.youtube.com/watch?v=C6TcU4ZuyhE": "2026-12-07T01:23:15.780746+00:00",
   "https://www.telegraf.rs/sport/tenis/4446456-zlato-i-dva-srebra-za-reprezentativce-srbije-u-badmintonu-na-turniru-u-alziru": "2026-12-07T01:23:15.780746+00:00",
@@ -11720,18 +11719,13 @@
   "https://biznis.telegraf.rs/agro-biz/4449500-poljoprivredni-proizvodi-u-otkupu-jeftiniji-nego-lane-ali-u-oktobru-zabelezen-blagi-skok-cena": "2026-12-12T00:14:34.875061+00:00",
   "https://www.espreso.co.rs/lifestyle/zivot/1634365/rusi-otkrili-jednostavan-trik-za-vozace": "2026-12-12T00:14:34.875061+00:00",
   "https://www.kurir.rs/sport/fudbal/10189015/fudbaler-rome-mancini-mogao-bi-da-odsustvuje-nekoliko-meseci-zbog-povrede": "2026-12-12T00:14:34.875061+00:00",
-  "https://www.kurir.rs/crna-hronika/10188418/krivicna-prijava-protiv-direktora-podgoricke-firme-zbog-utaje-poreza": "2026-12-12T00:29:22.399293+00:00"
+  "https://www.kurir.rs/crna-hronika/10188418/krivicna-prijava-protiv-direktora-podgoricke-firme-zbog-utaje-poreza": "2026-12-12T00:29:22.399293+00:00",
+  "https://www.telegraf.rs/vesti/svet/4449817-kusner-razgovori-o-bezbednosnim-aranzmanima-za-ukrajinu-u-zavrsnoj-fazi-rata": "2026-12-12T00:44:22.432239+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-11T07:14+00:00",
-   "novih": 8,
-   "ukupno": 10245,
-   "sekundi": 385.0
-  },
   {
    "vreme": "2026-12-11T07:28+00:00",
    "novih": 8,
@@ -12085,6 +12079,12 @@
    "novih": 0,
    "ukupno": 10552,
    "sekundi": 160.0
+  },
+  {
+   "vreme": "2026-12-12T00:48+00:00",
+   "novih": 0,
+   "ukupno": 10552,
+   "sekundi": 280.4
   }
  ],
  "licnosti_foto": {
@@ -15582,15 +15582,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2131412900090634561",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "parandilovicnls": {
     "since_id": "2131497325327691776",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -15598,15 +15598,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2126051971056427211",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "dragandjilas": {
     "since_id": "2130662611792331224",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "marinikatepic": {
     "since_id": "2131406817788149822",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "radomirlazovic": {
     "since_id": null,
@@ -15646,11 +15646,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "studentblokade": {
     "since_id": "2131486406711107789",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -15706,11 +15706,11 @@
    },
    "borkostef": {
     "since_id": "2130987811700387946",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "dobrinacelnik": {
     "since_id": "2131338268838875402",
@@ -15722,7 +15722,7 @@
    },
    "boristadic58": {
     "since_id": "2126405214248870256",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "srdjanmil037": {
     "since_id": "2131416442608222626",
@@ -15774,7 +15774,7 @@
    },
    "borakonj": {
     "since_id": "2131462615582847487",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "narodnipokrets": {
     "since_id": "2131381196307234861",
@@ -15782,51 +15782,51 @@
    },
    "direktnors": {
     "since_id": "2131491112665698653",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "crtars": {
     "since_id": "2131417953685921987",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "veceivan": {
     "since_id": "2131479076791582988",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "repjoewilson": {
     "since_id": "2131120650005733832",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "jugoslavcosic": {
     "since_id": "2131456148112830757",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "tvnova_s": {
     "since_id": "2131480156514435275",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "srdjan_nogo": {
     "since_id": "2131445399697125554",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "agrifblokira": {
     "since_id": "2130670592609202638",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "etfblokada": {
     "since_id": "2131464026521505970",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "nastraninaroda": {
     "since_id": "2131503898007376201",
@@ -15834,15 +15834,15 @@
    },
    "bcenzure": {
     "since_id": "2131494449721053557",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "bezstraha26279": {
     "since_id": "2131476202951192861",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "lazidetektor": {
     "since_id": "2131445348648275985",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "nedeljniknin": {
     "since_id": "2131524436595466421",
@@ -15854,15 +15854,15 @@
    },
    "stateinl": {
     "since_id": "2130314803008745601",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "tvbalkaninfo": {
     "since_id": "2131130974511435898",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "1152justice": {
     "since_id": "2130670531410043134",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "zatrijebacki": {
     "since_id": "2131431012014211503",
@@ -15882,7 +15882,7 @@
    },
    "tihinavezi": {
     "since_id": "2131138665539875165",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "relativizacija": {
     "since_id": "2131464030753595441",
@@ -15894,7 +15894,7 @@
    },
    "masinars": {
     "since_id": "2131468574820589661",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "claudedevs": {
     "since_id": "2131425761982861679",
@@ -15905,19 +15905,36 @@
     "t": 1797033618.4800265
    },
    "duboka_drzava_": {
-    "since_id": "2131531351727734906",
-    "t": 1797031829.1854155
+    "since_id": "2131536316823118007",
+    "t": 1797036283.61754
    },
    "pavewayiv": {
     "since_id": null,
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    },
    "denbvk": {
     "since_id": "2131406325032567048",
-    "t": 1797031829.1854155
+    "t": 1797036283.61754
    }
   },
   "posts": [
+   {
+    "id": "2131536316823118007",
+    "x": "duboka_drzava_",
+    "ime": "Čovek iz senke",
+    "grupa": "",
+    "uloga": "",
+    "text": "Опет ангажовање клинца за изазивање пожара на Миљаковцу. https://t.co/yQwaLPINpT",
+    "published": "2026-12-11T23:47:14.000+00:00",
+    "lajk": 7,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2131536293934850048/img/FUZpfWrEducMjz-0.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "hronika",
+    "tema": "Tvrdnja da je dete angažovano za izazivanje požara na Miljakovcu",
+    "vest": "202612111725-ee94f0"
+   },
    {
     "id": "2131534298545086966",
     "x": "srbininfo",
@@ -27431,19 +27448,6 @@
     "prikazi": true,
     "rubrika": "drustvo",
     "tema": "Zakon o zaštiti od duvanskog dima se ne primenjuje"
-   },
-   {
-    "id": "2130576935604429218",
-    "x": "NedeljnikNIN",
-    "ime": "NIN",
-    "grupa": "",
-    "uloga": "",
-    "text": "Današnji kurs dinara prema evru i dolaru\nhttps://t.co/b0mKGVlSfQ",
-    "published": "2026-12-09T08:15:00.000+00:00",
-    "lajk": 0,
-    "prikazi": true,
-    "rubrika": "ekonomija",
-    "tema": "Dnevni kurs dinara prema evru i dolaru"
    }
   ],
   "pratim": [
@@ -28225,64 +28229,6 @@
      "naslov": "Абу-Даби (Abu Dhabi) - panoramio (1).jpg"
     }
    ]
-  },
-  "t:fk partizan": {
-   "t": 1796430930.0850904,
-   "items": [
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/FK_Partizan_-_1966_European_Cup_Final_mural.jpg/1920px-FK_Partizan_-_1966_European_Cup_Final_mural.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4032,
-     "h": 3024,
-     "god": 2022,
-     "credit": "Wikimedia Commons / FromMorningToMidnight / CC0",
-     "link": "https://commons.wikimedia.org/wiki/File:FK_Partizan_-_1966_European_Cup_Final_mural.jpg",
-     "naslov": "FK Partizan - 1966 European Cup Final mural.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/FK_Partizan_vs._OGC_Nice_%282022%29.jpg/1920px-FK_Partizan_vs._OGC_Nice_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4032,
-     "h": 3024,
-     "god": 2022,
-     "credit": "Wikimedia Commons / FromMorningToMidnight / CC0",
-     "link": "https://commons.wikimedia.org/wiki/File:FK_Partizan_vs._OGC_Nice_(2022).jpg",
-     "naslov": "FK Partizan vs. OGC Nice (2022).jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/FK_Partizan_kit.jpg/1920px-FK_Partizan_kit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 2903,
-     "h": 3427,
-     "god": 2019,
-     "credit": "Wikimedia Commons / Nicat49 / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:FK_Partizan_kit.jpg",
-     "naslov": "FK Partizan kit.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/FK_Partizan_02.jpg/1920px-FK_Partizan_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 2048,
-     "h": 1536,
-     "god": 2008,
-     "credit": "Wikimedia Commons / Bjoertvedt / CC BY-SA 3.0",
-     "link": "https://commons.wikimedia.org/wiki/File:FK_Partizan_02.jpg",
-     "naslov": "FK Partizan 02.jpg"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/FK_Partizan_%281966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1075,
-     "h": 777,
-     "god": 1966,
-     "credit": "Wikimedia Commons / Ron Kroon / Anefo / CC BY-SA 3.0 nl",
-     "link": "https://commons.wikimedia.org/wiki/File:FK_Partizan_(1966).jpg",
-     "naslov": "FK Partizan (1966).jpg"
-    }
-   ]
-  },
-  "t:mancester junajted": {
-   "t": 1796430946.9506564,
-   "items": []
-  },
-  "t:premijer liga": {
-   "t": 1796430947.5162282,
-   "items": []
   },
   "t:svetsko prvenstvo katar": {
    "t": 1796431819.8236065,
@@ -55672,7 +55618,7 @@
   "yt": "N2Xlq5JHZLA",
   "live": "none",
   "naslov": "Sastanak predsednika Narodne skupštine sa ambasadorom Češke Republike 11.12.2026.",
-  "provereno": "2026-12-12T00:30:07.745549+00:00",
+  "provereno": "2026-12-12T00:45:32.965218+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-11T13:20:23+00:00",
