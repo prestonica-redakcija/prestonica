@@ -49,7 +49,7 @@
   "prva iskra namenska"
  ],
  "published": "2026-12-12T04:11:16.691725+00:00",
- "updated": "2026-12-12T18:25:00+00:00",
+ "updated": "2026-12-12T22:03:27.263838+00:00",
  "sources": [
   {
    "name": "MUP, Sektor za vanredne situacije (preko 021.rs)",
@@ -128,9 +128,17 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4449985-eksplozije-u-fabrici-prva-iskra-baric-mnogo-povredjenih-strahuje-se-da-ima-mrtvih",
    "title": "Uživo: eksplozije u fabrici Prva iskra, Barič",
    "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257595-macut-trodnevna-zalost-od-sutra-u-srbiji-zbog-eksplozije-u-baricu",
+   "title": "Trodnevna žalost zbog eksplozije u Bariču",
+   "spektar": "centar"
   }
  ],
- "source_titles": [],
+ "source_titles": [
+  "Trodnevna žalost zbog eksplozije u Bariču"
+ ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "image": {
@@ -139,5 +147,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Eksplozije u Prvoj iskri u Bariču: 11 poginulih, 1.642 osobe zatražile pomoć, evakuacija celog naselja"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
