@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/biznis/novac/255288/kurs-evra-za-ponedeljak-7-decembar/vest": "2026-12-07T04:06:44.333956+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4446614-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-07T04:06:44.333956+00:00",
   "https://www.telegraf.rs/vesti/srbija/4446633-zima-ne-popusta-srbija-ce-se-smrzavati-najvisa-dnevna-temperatura-samo-3-stepena": "2026-12-07T04:21:42.509439+00:00",
   "https://www.kurir.rs/vesti/beograd/10183270/prijava-za-besplatne-novogodisnje-paketice-na-vracaru": "2026-12-07T04:21:42.509439+00:00",
   "https://www.kurir.rs/vesti/beograd/10183080/bez-vode-danas-u-beogradu": "2026-12-07T04:36:34.479805+00:00",
@@ -11737,7 +11735,11 @@
   "https://www.telegraf.rs/pop-i-kultura/knjige-stripovi/4449654-film-koji-osvaja-bioskope-knjiga-koja-obara-rekorde-zasto-je-svet-ponovo-opcinjen-igrama-gladi": "2026-12-12T03:42:53.336506+00:00",
   "https://www.telegraf.rs/sport/fudbal/4449905-povredio-se-aleks-baena": "2026-12-12T03:42:53.336506+00:00",
   "https://www.telegraf.rs/vesti/hronika/4449975-snazna-eksplozija-u-baricu-zatresli-se-beograd-i-pancevo-vatra-guta-nebo-snimci-su-dramaticni": "2026-12-12T03:42:53.336506+00:00",
-  "https://n1info.rs/vesti/video-snimci-iz-barica-nakon-sto-su-se-cule-eksplozije/": "2026-12-12T03:57:52.202527+00:00"
+  "https://n1info.rs/vesti/video-snimci-iz-barica-nakon-sto-su-se-cule-eksplozije/": "2026-12-12T03:57:52.202527+00:00",
+  "https://www.euronews.rs/biznis/novac/256056/kurs-evra-i-dolara-za-subotu-i-nedelju/vest": "2026-12-12T04:12:34.151247+00:00",
+  "https://www.telegraf.rs/vesti/beograd/4449766-nisu-vam-potrebni-plast-ni-natprirodne-moci-da-biste-bili-neciji-heroj-dovoljno-je-da-dobrovoljno-date-krv": "2026-12-12T04:12:34.151247+00:00",
+  "https://www.kurir.rs/planeta/10188690/si-djinping-prihvatio-trampov-poziv-ide-na-samit-g20-u-majami": "2026-12-12T04:12:34.151247+00:00",
+  "https://www.telegraf.rs/vesti/hronika/4449977-prve-slike-iz-barica-niz-eksplozija-potresao-beograd-i-dalju-okolinu-strahuje-se-da-ima-stradalih": "2026-12-12T04:12:34.151247+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -11745,12 +11747,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-11T11:05+00:00",
-   "novih": 10,
-   "ukupno": 10342,
-   "sekundi": 461.5
-  },
   {
    "vreme": "2026-12-11T11:30+00:00",
    "novih": 12,
@@ -12104,6 +12100,12 @@
    "novih": 0,
    "ukupno": 10552,
    "sekundi": 244.2
+  },
+  {
+   "vreme": "2026-12-12T04:15+00:00",
+   "novih": 0,
+   "ukupno": 10553,
+   "sekundi": 183.2
   }
  ],
  "licnosti_foto": {
@@ -43708,6 +43710,10 @@
   "t:unipol dvorana": {
    "t": 1797025600.3308492,
    "items": []
+  },
+  "t:prva iskra": {
+   "t": 1797048754.1494534,
+   "items": []
   }
  },
  "x_objave": {
@@ -54950,6 +54956,15 @@
    "t": 1797029199.0748262,
    "ok": true,
    "foto": null
+  },
+  "Miroslav Čučković": {
+   "ime": "Miroslav Čučković",
+   "uloga": "gradski menadžer Beograda",
+   "oblast": "politika",
+   "wd": "Q108485089",
+   "t": 1797048807.8147595,
+   "ok": true,
+   "foto": null
   }
  },
  "ankete": [
@@ -55545,7 +55560,7 @@
   "yt": "N2Xlq5JHZLA",
   "live": "none",
   "naslov": "Sastanak predsednika Narodne skupštine sa ambasadorom Češke Republike 11.12.2026.",
-  "provereno": "2026-12-12T03:58:50.753060+00:00",
+  "provereno": "2026-12-12T04:13:29.207347+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-11T13:20:23+00:00",
