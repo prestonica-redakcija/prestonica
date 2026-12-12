@@ -1,0 +1,71 @@
+{
+ "rubrika": "HRONIKA",
+ "hronika": true,
+ "traka": "Uživo · Barič",
+ "izvori": "N1, Telegraf, Informer, @Cuckovicm",
+ "cta": "komentar",
+ "thumb": "/home/claude/bar/src/cuck.jpg",
+ "clanak": {
+  "naslov": "Barič: niz snažnih eksplozija iz pravca fabrike Prva iskra, zvaničnih podataka o povređenima još nema",
+  "url": "https://prestonica.rs/vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html"
+ },
+ "beats": [
+  {
+   "media": "/home/claude/bar/src/petro.mp4",
+   "clip_audio": true,
+   "hold": 1.6,
+   "fx": 0.62,
+   "kredit": "Snimak: @petrovicsrb na X",
+   "izvori": "Izvor: @petrovicsrb na X; N1, Telegraf",
+   "nadnaslov": "Barič kod Obrenovca, 3.40",
+   "naslov": "Niz snažnih eksplozija probudio Beograd",
+   "audio": "/home/claude/bar/a/n1.mp3",
+   "text": "Niz snažnih eksplozija odjeknuo je jutros oko 3.40, iz pravca Bariča kod Obrenovca."
+  },
+  {
+   "media": "/home/claude/bar/src/bk3.mp4",
+   "clip_audio": true,
+   "hold": 2.2,
+   "kredit": "Snimak: @BKVLBLKN na X",
+   "izvori": "Izvor: @BKVLBLKN na X; N1, Informer",
+   "nadnaslov": "Nezvanično, više medija",
+   "naslov": "Detonacije iz kompleksa Prva iskra",
+   "audio": "/home/claude/bar/a/n2.mp3",
+   "text": "Prema nezvaničnim informacijama više medija, detonacije su iz kompleksa namenske industrije Prva iskra."
+  },
+  {
+   "media": "/home/claude/bar/src/mim.mp4",
+   "clip_audio": true,
+   "hold": 1.0,
+   "kredit": "Snimak: @mim_kida_rezim na X",
+   "izvori": "Izvor: Republički seizmološki zavod, Telegraf",
+   "nadnaslov": "Čulo se do Pančeva",
+   "naslov": "Dva potresa: jačine 2,8 i 2,5",
+   "audio": "/home/claude/bar/a/n3.mp3",
+   "text": "Detonacije su se čule u Beogradu i Pančevu. Seizmološki zavod zabeležio je dva potresa, jačine 2,8 i 2,5."
+  },
+  {
+   "media": "/home/claude/bar/src/cuck.jpg",
+   "hold": 0.6,
+   "kredit": "Foto: Miroslav Čučković, @Cuckovicm na X",
+   "izvori": "Izvor: @Cuckovicm na X; N1",
+   "nadnaslov": "Gradski menadžer na X u 3.46",
+   "naslov": "„Pomerite se od prozora u prostorije koje nemaju prozore“",
+   "audio": "/home/claude/bar/a/n4.mp3",
+   "text": "Gradski menadžer Miroslav Čučković pozvao je građane da se sklone od prozora. Ka Bariču su krenule ekipe policije i Hitne pomoći."
+  },
+  {
+   "media": "/home/claude/bar/src/bk3.mp4",
+   "clip_audio": true,
+   "hold": 0.8,
+   "kredit": "Snimak: @BKVLBLKN na X",
+   "izvori": "Izvori: N1, Telegraf, Informer, 192",
+   "nadnaslov": "Šta se zna do 5.30",
+   "naslov": "Zvaničnih podataka o povređenima još nema",
+   "audio": "/home/claude/bar/a/n5.mp3",
+   "text": "Meštani prijavljuju izbijene prozore i vrata. Zvaničnih podataka o uzroku i povređenima za sada nema. Prestonica prati i javlja čim stignu.",
+   "ss": 8.96
+  }
+ ],
+ "out": "/home/claude/bar/out/baric_rils.mp4"
+}
