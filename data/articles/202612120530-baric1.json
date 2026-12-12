@@ -49,7 +49,7 @@
   "prva iskra namenska"
  ],
  "published": "2026-12-12T04:11:16.691725+00:00",
- "updated": "2026-12-12T22:03:27.263838+00:00",
+ "updated": "2026-12-12T23:47:22.887651+00:00",
  "sources": [
   {
    "name": "MUP, Sektor za vanredne situacije (preko 021.rs)",
@@ -134,10 +134,17 @@
    "url": "https://beta.rs/content/257595-macut-trodnevna-zalost-od-sutra-u-srbiji-zbog-eksplozije-u-baricu",
    "title": "Trodnevna žalost zbog eksplozije u Bariču",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10190370/vlada-srbije-u-tehnickom-mandatu-proglasila-trodnevnu-zalost-zbog-tragedije-u-baricu",
+   "title": "Počela trodnevna žalost u Srbiji zbog eksplozije u Bariču",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Trodnevna žalost zbog eksplozije u Bariču"
+  "Trodnevna žalost zbog eksplozije u Bariču",
+  "Počela trodnevna žalost u Srbiji zbog eksplozije u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -148,6 +155,6 @@
   "local": true,
   "alt": "Eksplozije u Prvoj iskri u Bariču: 11 poginulih, 1.642 osobe zatražile pomoć, evakuacija celog naselja"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
