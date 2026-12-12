@@ -11820,7 +11820,12 @@
   "https://www.kosovo-online.com/vesti/drustvo/eparhija-rasko-prizrenska-pozvala-na-prikupljanje-pomoci-za-postradale-u-baricu-12-12": "2026-12-12T22:33:01.083262+00:00",
   "https://www.tanjug.rs/srbija/drustvo/305958/eparhija-rasko-prizrenska-pozvala-na-prikupljanje-pomoci-za-postradale-u-baricu/vest": "2026-12-12T22:33:01.083262+00:00",
   "https://www.b92.net/sport/fudbal/lige-petice/293069/betis-i-rasing-santander-odigrali-nereseno-11/vest": "2026-12-12T22:33:01.083262+00:00",
-  "https://www.kurir.rs/sport/fudbal/10190353/remi-betisa-i-rasinga-u-primeri": "2026-12-12T22:33:01.083262+00:00"
+  "https://www.kurir.rs/sport/fudbal/10190353/remi-betisa-i-rasinga-u-primeri": "2026-12-12T22:33:01.083262+00:00",
+  "https://www.tanjug.rs/sport/tenis/305960/dokovic-velika-tragedija-na-nama-da-se-ujedinimo-i-pruzimo-pomoc/vest": "2026-12-12T22:47:59.617007+00:00",
+  "https://nova.rs/vesti/drustvo/prikupljeno-300-kilograma-hrane-za-zivotinje-u-baricu/": "2026-12-12T22:47:59.617007+00:00",
+  "https://nova.rs/sport/kosarka/u-zagrebu-minut-cutanja-zbog-tragedije-u-baricu/": "2026-12-12T22:47:59.617007+00:00",
+  "https://www.b92.net/info/svet/293074/zestoki-sukobi-na-ulicama-izraela-policija-krenula-na-demonstrante/vest": "2026-12-12T22:47:59.617007+00:00",
+  "https://kossev.info/eparhija-rasko-prizrenska-pokrece-akciju-prikupljanja-pomoci-za-postradale-u-baricu-dobro-znamo-koliko-u-stradanju-znaci-bratska-ruka/": "2026-12-12T22:47:59.617007+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -11828,12 +11833,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-12T05:15+00:00",
-   "novih": 0,
-   "ukupno": 10553,
-   "sekundi": 190.3
-  },
   {
    "vreme": "2026-12-12T05:30+00:00",
    "novih": 0,
@@ -12187,6 +12186,12 @@
    "novih": 6,
    "ukupno": 10636,
    "sekundi": 272.8
+  },
+  {
+   "vreme": "2026-12-12T22:51+00:00",
+   "novih": 0,
+   "ukupno": 10636,
+   "sekundi": 215.1
   }
  ],
  "licnosti_foto": {
@@ -15694,7 +15699,7 @@
    "slug": "eps-trazi-26-27-milijardi-od-drzave-i-prvi-put-pominje-nlqycgar9he"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -28685,18 +28690,6 @@
   }
  },
  "foto_cache": {
-  "t:predsednicki izbori u francuskoj": {
-   "t": 1796510370.315189,
-   "items": []
-  },
-  "t:veliki mancester": {
-   "t": 1796510485.8824596,
-   "items": []
-  },
-  "t:klinika za traumatologiju": {
-   "t": 1796510496.6203644,
-   "items": []
-  },
   "t:lci intervju": {
    "t": 1796512214.894253,
    "items": []
@@ -42799,15 +42792,10 @@
    "202612121935-d076bd",
    "202612121950-3f2db3",
    "202612122203-949c68",
-   "202612121905-f9d7cb"
+   "202612121905-f9d7cb",
+   "202612121850-ee28c5"
   ],
   "istorija": [
-   {
-    "t": 1796510537.0690455,
-    "id": "202612052239-9c57b4",
-    "x": "2129345641021391078",
-    "link": false
-   },
    {
     "t": 1796512312.9159226,
     "id": "202612052209-f5b472",
@@ -43849,6 +43837,14 @@
     "link": true,
     "stil": "B",
     "odgovor": "2131877127071187271"
+   },
+   {
+    "t": 1797115710.8546233,
+    "id": "202612121850-ee28c5",
+    "x": "2131883914600018314",
+    "link": true,
+    "stil": "B",
+    "odgovor": "2131883924406362531"
    }
   ],
   "ankete": {
@@ -53959,7 +53955,7 @@
   "yt": "0bPGJSYHaHQ",
   "live": "none",
   "naslov": "Konferencija za novinare predsednika Narodne skupštine Aleksandra Čupića 12.12.2026.",
-  "provereno": "2026-12-12T22:35:17.629712+00:00",
+  "provereno": "2026-12-12T22:48:55.620270+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-12T17:30:10+00:00",
