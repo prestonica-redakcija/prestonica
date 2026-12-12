@@ -11733,12 +11733,6 @@
  "fokus": [],
  "runs": [
   {
-   "vreme": "2026-12-11T09:38+00:00",
-   "novih": 6,
-   "ukupno": 10305,
-   "sekundi": 352.6
-  },
-  {
    "vreme": "2026-12-11T09:54+00:00",
    "novih": 8,
    "ukupno": 10313,
@@ -12091,6 +12085,12 @@
    "novih": 0,
    "ukupno": 10552,
    "sekundi": 253.4
+  },
+  {
+   "vreme": "2026-12-12T03:02+00:00",
+   "novih": 0,
+   "ukupno": 10552,
+   "sekundi": 239.5
   }
  ],
  "licnosti_foto": {
@@ -12456,50 +12456,6 @@
    "skip": false,
    "viewers": null,
    "slug": "vucicevic-izveden-iz-centralnog-zatvora-na-saslusanje-y5mrgvdg3vs"
-  },
-  {
-   "id": "fghWbyf5-WE",
-   "title": "Četiri priče, jedan minut: Prestonica uživo, četvrtak 10. decembar.",
-   "naslov": "Četiri priče, jedan minut: Prestonica uživo, četvrtak 10. decembar.",
-   "kanal": "Prestonica",
-   "published": "2026-12-10T14:55:33+00:00",
-   "thumb": "https://i.ytimg.com/vi/fghWbyf5-WE/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Četiri priče, jedan minut: Prestonica uživo, četvrtak 10. decembar.",
-   "tekst": [
-    "Četiri priče, jedan minut: Prestonica uživo, četvrtak 10. decembar.",
-    "01 Penzije veće 7,5 odsto od decembarske penzije, prosečna 61.101 dinar, bez podnošenja zahteva.",
-    "02 Studentska lista još nema mandatara: Srdanović kaže da ime stiže vrlo brzo, Stanić da je to dug demokratski proces.",
-    "03 Kvar na toplovodu: deo Čukarice i Rakovice od jutros bez grejanja i tople vode."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "cetiri-price-jedan-minut-prestonica-uzivo-cetvrtak-10-fghwbyf5-we"
-  },
-  {
-   "id": "SutoB99r-6o",
-   "title": "Real Madrid savladao Arsenal 4:2 u Londonu, Mbape postigao dva gola",
-   "naslov": "Real Madrid savladao Arsenal 4:2 u Londonu, Mbape postigao dva gola",
-   "kanal": "Prestonica",
-   "published": "2026-12-10T14:55:12+00:00",
-   "thumb": "https://i.ytimg.com/vi/SutoB99r-6o/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Real Madrid savladao Arsenal 4:2 u Londonu, Mbape postigao dva gola",
-   "tekst": [
-    "Real Madrid savladao Arsenal 4:2 u Londonu, Mbape postigao dva gola",
-    "Real Madrid pobedio je Arsenal 4:2 u Londonu u šestom kolu Lige šampiona i ima šest pobeda u šest utakmica. Svih šest golova palo je u prvom poluvremenu. Mbape je dao gol u 2. i 19. minutu, Diomande u 4, a Belingem je postavio konačan rezultat u nadoknadi prvog dela. Za Arsenal su pogodili Edegor (13) i Đekereš (38).",
-    "Video: Real Madrid C.F. (zvanični YouTube kanal kluba)",
-    "Pretplati se na Prestonicu: izjave političara svakog dana, bez komentara voditelja."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "real-madrid-savladao-arsenal-4-2-u-londonu-mbape-postigao-sutob99r-6o"
   },
   {
    "id": "hVSbULYWAxg",
@@ -14806,6 +14762,50 @@
     "Kosovo"
    ],
    "slug": "skupstina-fedja-dimovic-preslisao-dacica-o-kosovu-13u0pjl0ato"
+  },
+  {
+   "id": "fghWbyf5-WE",
+   "title": "Četiri priče, jedan minut: Prestonica uživo, četvrtak 10. decembar.",
+   "naslov": "Četiri priče, jedan minut: Prestonica uživo, četvrtak 10. decembar.",
+   "kanal": "Prestonica",
+   "published": "2026-12-10T14:55:33+00:00",
+   "thumb": "https://i.ytimg.com/vi/fghWbyf5-WE/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Četiri priče, jedan minut: Prestonica uživo, četvrtak 10. decembar.",
+   "tekst": [
+    "Četiri priče, jedan minut: Prestonica uživo, četvrtak 10. decembar.",
+    "01 Penzije veće 7,5 odsto od decembarske penzije, prosečna 61.101 dinar, bez podnošenja zahteva.",
+    "02 Studentska lista još nema mandatara: Srdanović kaže da ime stiže vrlo brzo, Stanić da je to dug demokratski proces.",
+    "03 Kvar na toplovodu: deo Čukarice i Rakovice od jutros bez grejanja i tople vode."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "cetiri-price-jedan-minut-prestonica-uzivo-cetvrtak-10-fghwbyf5-we"
+  },
+  {
+   "id": "SutoB99r-6o",
+   "title": "Real Madrid savladao Arsenal 4:2 u Londonu, Mbape postigao dva gola",
+   "naslov": "Real Madrid savladao Arsenal 4:2 u Londonu, Mbape postigao dva gola",
+   "kanal": "Prestonica",
+   "published": "2026-12-10T14:55:12+00:00",
+   "thumb": "https://i.ytimg.com/vi/SutoB99r-6o/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Real Madrid savladao Arsenal 4:2 u Londonu, Mbape postigao dva gola",
+   "tekst": [
+    "Real Madrid savladao Arsenal 4:2 u Londonu, Mbape postigao dva gola",
+    "Real Madrid pobedio je Arsenal 4:2 u Londonu u šestom kolu Lige šampiona i ima šest pobeda u šest utakmica. Svih šest golova palo je u prvom poluvremenu. Mbape je dao gol u 2. i 19. minutu, Diomande u 4, a Belingem je postavio konačan rezultat u nadoknadi prvog dela. Za Arsenal su pogodili Edegor (13) i Đekereš (38).",
+    "Video: Real Madrid C.F. (zvanični YouTube kanal kluba)",
+    "Pretplati se na Prestonicu: izjave političara svakog dana, bez komentara voditelja."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "real-madrid-savladao-arsenal-4-2-u-londonu-mbape-postigao-sutob99r-6o"
   },
   {
    "id": "hWMErNebl4w",
@@ -55539,7 +55539,7 @@
   "yt": "N2Xlq5JHZLA",
   "live": "none",
   "naslov": "Sastanak predsednika Narodne skupštine sa ambasadorom Češke Republike 11.12.2026.",
-  "provereno": "2026-12-12T02:44:24.183716+00:00",
+  "provereno": "2026-12-12T02:59:14.955329+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-11T13:20:23+00:00",
