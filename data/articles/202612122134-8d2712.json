@@ -43,7 +43,7 @@
   "barič poginulo povređeno"
  ],
  "published": "2026-12-12T20:34:08.217909+00:00",
- "updated": "2026-12-12T20:34:08.217909+00:00",
+ "updated": "2026-12-12T21:03:46.352156+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,11 +56,32 @@
    "url": "https://nova.rs/vesti/drustvo/pregledano-i-evakuisano-95-odsto-naselja-baric/",
    "title": "Štab opštine Obrenovac: Pregledano i evakuisano 95 odsto naselja Barič",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/staba-za-vanredne-situacije-opstine-obrenovac-u-privremenom-smestaju-oko-300-osoba",
+   "title": "Štab za vanredne situacije opštine Obrenovac: U privremenom smeštaju oko 300 osoba (FOTO)",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1634667/stab-za-vanredne-situacije-obrenovac-evakuisano-95-odsto-barica-u-privremenom-smestaju-nalazi-se",
+   "title": "Štab za vanredne situacije Obrenovac: Evakuisano 95 odsto Bariča, u privremenom smeštaju nalazi se...",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/305949/u-privremenom-smestaju-u-obrenovcu-trenutno-oko-300-lica/vest",
+   "title": "U privremenom smeštaju u Obrenovcu trenutno oko 300 lica",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Štab opštine Obrenovac: Pregledano i evakuisano 95 odsto naselja Barič - gde je ko zbrinut",
-  "Štab opštine Obrenovac: Pregledano i evakuisano 95 odsto naselja Barič"
+  "Štab opštine Obrenovac: Pregledano i evakuisano 95 odsto naselja Barič",
+  "Štab za vanredne situacije opštine Obrenovac: U privremenom smeštaju oko 300 osoba (FOTO)",
+  "Štab za vanredne situacije Obrenovac: Evakuisano 95 odsto Bariča, u privremenom smeštaju nalazi se...",
+  "U privremenom smeštaju u Obrenovcu trenutno oko 300 lica"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +93,7 @@
   "local": false,
   "alt": "a very large building that has been destroyed",
   "link": "https://unsplash.com/@jadekoroliuk"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

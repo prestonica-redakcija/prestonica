@@ -42,17 +42,31 @@
   "nenad kozomora doček"
  ],
  "published": "2026-12-12T20:49:04.758043+00:00",
- "updated": "2026-12-12T20:49:04.758043+00:00",
+ "updated": "2026-12-12T21:03:46.352156+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/drustvo/gradonacelnik-subotice-bez-doceka-na-subotickom-trgu-sredstva-preusmerena-stanovnistvu-barica/",
    "title": "Gradonačelnik Subotice: Bez dočeka na subotičkom trgu, sredstva preusmerena stanovništvu Bariča",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/sredstva-za-docek-nove-godine-preusmerena-stanovnistvu-barica/",
+   "title": "Subotica bez dočeka Nove godine: Sredstva preusmerena stanovništvu Bariča",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/gradonacelnik-subotice-bez-novogodisnjeg-doceka-na-subotickom-trgu-sredstva-preusmerena-stanovnistvu-barica/",
+   "title": "Gradonačelnik Subotice: Bez novogodišnjeg dočeka na subotičkom trgu, sredstva preusmerena stanovništvu Bariča",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Gradonačelnik Subotice: Bez dočeka na subotičkom trgu, sredstva preusmerena stanovništvu Bariča"
+  "Gradonačelnik Subotice: Bez dočeka na subotičkom trgu, sredstva preusmerena stanovništvu Bariča",
+  "Subotica bez dočeka Nove godine: Sredstva preusmerena stanovništvu Bariča",
+  "Gradonačelnik Subotice: Bez novogodišnjeg dočeka na subotičkom trgu, sredstva preusmerena stanovništvu Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +77,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Subotica otkazala novogodišnji doček na trgu zbog tragedije u Bariču"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
