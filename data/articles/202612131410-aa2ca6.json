@@ -42,7 +42,7 @@
   "barič povređeni"
  ],
  "published": "2026-12-13T13:10:32.394700+00:00",
- "updated": "2026-12-13T13:10:32.394700+00:00",
+ "updated": "2026-12-13T13:25:22.173430+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4450848-papa-ocitao-molitvu-zrtvama-eksplozije-u-baricu-neka-gospod-utesi-pogodjene-porodice-i-celu-naciju",
    "title": "Papa očitao molitvu žrtvama eksplozije u Bariču: \"Neka Gospod uteši pogođene porodice i celu naciju\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/papa-lav-baric-eksplozija/",
+   "title": "Papa Lav: Molim se za žrtve u Bariču, neka Gospod uteši pogođene porodice i čitav narod",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Papa očitao molitvu žrtvama eksplozije u Bariču",
   "PAPA LAV SE MOLIO ZA ŽRTVE EKSPLOZIJE U BARIČU: \"Neka Gospod uteši pogođene porodice i celu naciju\"",
-  "Papa očitao molitvu žrtvama eksplozije u Bariču: \"Neka Gospod uteši pogođene porodice i celu naciju\""
+  "Papa očitao molitvu žrtvama eksplozije u Bariču: \"Neka Gospod uteši pogođene porodice i celu naciju\"",
+  "Papa Lav: Molim se za žrtve u Bariču, neka Gospod uteši pogođene porodice i čitav narod"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,5 +85,7 @@
   "local": false,
   "alt": "Pope Francis",
   "link": "https://unsplash.com/@ashwinv11"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
