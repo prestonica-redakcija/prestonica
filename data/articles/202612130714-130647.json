@@ -39,7 +39,7 @@
   "prognoza vremena nedelja"
  ],
  "published": "2026-12-13T06:14:16.084530+00:00",
- "updated": "2026-12-13T06:14:16.084530+00:00",
+ "updated": "2026-12-13T06:43:53.610275+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4450572-u-srbiji-danas-toplije-sa-suncanim-periodima-posle-podne-naoblacenje-do-12-stepeni",
    "title": "U Srbiji danas toplije sa sunčanim periodima, posle podne naoblačenje, do 12 stepeni",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/u-srbiji-danas-toplije-sa-suncanim-periodima-posle-podne-naoblacenje",
+   "title": "U Srbiji danas toplije sa sunčanim periodima, posle podne naoblačenje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Srbiji danas toplije sa sunčanim periodima, posle podne naoblačenje",
-  "U Srbiji danas toplije sa sunčanim periodima, posle podne naoblačenje, do 12 stepeni"
+  "U Srbiji danas toplije sa sunčanim periodima, posle podne naoblačenje, do 12 stepeni",
+  "U Srbiji danas toplije sa sunčanim periodima, posle podne naoblačenje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Vreme u Srbiji danas: posle mraza toplije, do 12 stepeni, uveče kiša i sneg u brdima"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
