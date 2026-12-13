@@ -42,7 +42,7 @@
   "obrenovac flaširana voda skc"
  ],
  "published": "2026-12-13T10:56:38.125521+00:00",
- "updated": "2026-12-13T10:56:38.125521+00:00",
+ "updated": "2026-12-13T11:41:16.315481+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,19 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4450763-najnoviji-izvestaj-staba-normalizacija-snabdevanja-strujom-drazevca-mislodjina-jasenka-i-male-mostanice",
    "title": "Najnoviji izveštaj Štaba: Normalizacija snabdevanja strujom Draževca, Mislođina, Jasenka i Male Moštanice",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/stab-za-vanredne-situacije-gradske-opstine-obrenovac-zbrinuto-370-evakuisanih-najavljeno-postepeno-ukljucenje-struje-u-cetiri-mesne-zajednice",
+   "title": "Štab za vanredne situacije Gradske opštine Obrenovac: Zbrinuto 370 evakuisanih, najavljeno postepeno uključenje struje u četiri mesne zajednice",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Normalizacija snabdevanja strujom Draževca, Mislođina, Jasenka i Male Moštanice",
   "OGLASIO SE OBRENOVAČKI ŠTAB ZA VANREDNE SITUACIJE: Normalizacija snabdevanja strujom Draževca, Mislođina, Jasenka i Male Moštanice",
-  "Najnoviji izveštaj Štaba: Normalizacija snabdevanja strujom Draževca, Mislođina, Jasenka i Male Moštanice"
+  "Najnoviji izveštaj Štaba: Normalizacija snabdevanja strujom Draževca, Mislođina, Jasenka i Male Moštanice",
+  "Štab za vanredne situacije Gradske opštine Obrenovac: Zbrinuto 370 evakuisanih, najavljeno postepeno uključenje struje u četiri mesne zajednice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,5 +84,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Obrenovac: struja se postepeno vraća u četiri mesne zajednice, zbrinuto 370 lica"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
