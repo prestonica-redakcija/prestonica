@@ -41,7 +41,7 @@
   "beogradski sajam barič"
  ],
  "published": "2026-12-13T07:28:40.903588+00:00",
- "updated": "2026-12-13T07:43:22.024872+00:00",
+ "updated": "2026-12-13T08:42:51.737075+00:00",
  "sources": [
   {
    "name": "N1",
@@ -54,11 +54,18 @@
    "url": "https://www.tanjug.rs/srbija/hronika/305981/noc-u-baricu-protekla-mirno-jos-se-lokalizuje-pozar/vest",
    "title": "Noć u Bariču protekla mirno, još se lokalizuje požar",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/kako-je-protekla-noc-u-baricu/",
+   "title": "U Bariču vatrogasci i dalje rade na lokalizaciji požara",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "N1 u Bariču: Policija apeluje na građane da ne pokušavaju da alternativnim putevima uđu u mesto",
-  "Noć u Bariču protekla mirno, još se lokalizuje požar"
+  "Noć u Bariču protekla mirno, još se lokalizuje požar",
+  "U Bariču vatrogasci i dalje rade na lokalizaciji požara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +78,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Sektor_za_vanredne_situacije_MUP_Srbije_Mercedes_Sprinter_413CDI_2.jpg",
   "alt": "Barič dan nakon eksplozije: požar u Prvoj iskri lokalizovan, ali još tinja"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
