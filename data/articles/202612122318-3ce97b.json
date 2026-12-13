@@ -46,7 +46,7 @@
   "financial times tramp zelenski"
  ],
  "published": "2026-12-12T22:18:18.125550+00:00",
- "updated": "2026-12-12T22:18:18.125550+00:00",
+ "updated": "2026-12-13T08:27:57.232687+00:00",
  "sources": [
   {
    "name": "B92",
@@ -59,11 +59,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4450535-tramp-povisio-ton-na-zelenskog-i-trazio-hitan-dogovor-sa-putinom",
    "title": "Tramp povisio ton na Zelenskog, rekao mu da treba da ode u Moskvu",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/tramp-telefonski-razgovor-sa-zelenskim-protekao-u-veoma-dobrom-tonu/",
+   "title": "Tramp: Telefonski razgovor sa Zelenskim protekao u veoma dobrom tonu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Tramp pritisnuo Zelenskog: \"Idi u Moskvu i pregovaraj sa Putinom\"",
-  "Tramp povisio ton na Zelenskog, rekao mu da treba da ode u Moskvu"
+  "Tramp povisio ton na Zelenskog, rekao mu da treba da ode u Moskvu",
+  "Tramp: Telefonski razgovor sa Zelenskim protekao u veoma dobrom tonu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +81,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Tramp i Zelenski: napet razgovor od 50 minuta, američki predsednik traži dogovor sa Putinom"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
