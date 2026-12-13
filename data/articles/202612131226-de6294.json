@@ -42,7 +42,7 @@
   "žalost 13. decembar"
  ],
  "published": "2026-12-13T11:26:37.248947+00:00",
- "updated": "2026-12-13T11:26:37.248947+00:00",
+ "updated": "2026-12-13T11:56:06.892761+00:00",
  "sources": [
   {
    "name": "B92",
@@ -61,12 +61,26 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4450780-drama-na-savi-posle-eksplozije-u-baricu-povredjeni-kapetan-pozvao-pomoc-recna-policija-spasila-sestoro-ljudi",
    "title": "Drama na Savi posle eksplozije u Bariču: Povređeni kapetan pozvao pomoć, rečna policija spasila šestoro ljudi",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10190614/sestoro-ljudi-spaseno-sa-broda-na-savi-tokom-eksplozije-u-baricu",
+   "title": "ŠESTORO LJUDI SPASENO SA BRODA NA SAVI! ZATEKLI SE NA RECI KAD JE EKSPLODIRALA \"PRVA ISKRA\": Rečna policija brzo reagovala, ima i povređenih (foto)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634730/sestoro-spaseno-sa-broda-na-savi-nakon-eksplozije-u-baricu",
+   "title": "Šestoro spaseno sa broda na Savi: Rečna policija hitno intervenisala nakon eksplozije u Bariču, kapetan povređen",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Drama na Savi posle eksplozije u Bariču: Rečna policija spasila šestoro ljudi",
   "Rečna policija nakon eksplozije dobila poziv za pomoć sa broda na Savi: Usledila akcija spasavanja petoro članova posade i povređenog zapovednika FOTO",
-  "Drama na Savi posle eksplozije u Bariču: Povređeni kapetan pozvao pomoć, rečna policija spasila šestoro ljudi"
+  "Drama na Savi posle eksplozije u Bariču: Povređeni kapetan pozvao pomoć, rečna policija spasila šestoro ljudi",
+  "ŠESTORO LJUDI SPASENO SA BRODA NA SAVI! ZATEKLI SE NA RECI KAD JE EKSPLODIRALA \"PRVA ISKRA\": Rečna policija brzo reagovala, ima i povređenih (foto)",
+  "Šestoro spaseno sa broda na Savi: Rečna policija hitno intervenisala nakon eksplozije u Bariču, kapetan povređen"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,5 +92,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Re%C4%8Dna_policija_Beograd.jpg",
   "alt": "Rečna policija spasila šestoro ljudi sa broda na Savi posle eksplozije u Bariču"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
