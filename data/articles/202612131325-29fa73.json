@@ -38,7 +38,7 @@
   "barič nezavisna istraga"
  ],
  "published": "2026-12-13T12:25:48.795219+00:00",
- "updated": "2026-12-13T12:25:48.795219+00:00",
+ "updated": "2026-12-13T12:55:40.240507+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,12 +57,40 @@
    "url": "https://nova.rs/vesti/politika/skupstinski-odbor-za-zastitu-zivotne-sredine-trazi-stalni-monitoring-kvaliteta-vazduha-vode-i-zemljista-zbog-barica/",
    "title": "Skupštinski Odbor za zaštitu životne sredine traži stalni monitoring kvaliteta vazduha, vode i zemljišta zbog Bariča",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/odbor-za-zastitu-zivotne-sredine-redovno-kontrolisati-kvalitet-vazduha-vode-i-zemljista",
+   "title": "Odbor za zaštitu životne sredine: Redovno kontrolisati kvalitet vazduha, vode i zemljišta",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4450834-sta-udisu-gradjani-nakon-katastrofe-u-prvoj-iskri-odbor-trazi-redovnu-kontrolu-vazduha-vode-i-zemlje",
+   "title": "Šta udišu građani nakon katastrofe u „Prvoj iskri“? Odbor traži redovnu kontrolu vazduha, vode i zemlje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257617-odbor-skupstine-srbije-trazi-stalni-monitoring-kvaliteta-vazduha-vode-i-zemljista-zbog-barica",
+   "title": "Odbor Skupštine Srbije traži stalni monitoring kvaliteta vazduha, vode i zemljišta zbog Bariča",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/odbor-skupstine-srbije-trazi-stalni-monitoring-kvaliteta-vazduha-vode-i-zemljista-zbog-barica",
+   "title": "Odbor Skupštine Srbije traži stalni monitoring kvaliteta vazduha, vode i zemljišta zbog Bariča",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Odbor za zaštitu životne sredine:Redovno kontrolisati kvalitet vazduha, vode i zemlje",
   "Odbor za zaštitu životne sredine pozvao nadležne da redovno kontrolišu kvalitet vazduha, vode i zemlje",
-  "Skupštinski Odbor za zaštitu životne sredine traži stalni monitoring kvaliteta vazduha, vode i zemljišta zbog Bariča"
+  "Skupštinski Odbor za zaštitu životne sredine traži stalni monitoring kvaliteta vazduha, vode i zemljišta zbog Bariča",
+  "Odbor za zaštitu životne sredine: Redovno kontrolisati kvalitet vazduha, vode i zemljišta",
+  "Šta udišu građani nakon katastrofe u „Prvoj iskri“? Odbor traži redovnu kontrolu vazduha, vode i zemlje",
+  "Odbor Skupštine Srbije traži stalni monitoring kvaliteta vazduha, vode i zemljišta zbog Bariča",
+  "Odbor Skupštine Srbije traži stalni monitoring kvaliteta vazduha, vode i zemljišta zbog Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +101,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Skupštinski odbor traži stalni monitoring vazduha, vode i zemljišta posle eksplozija u Baričima"
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

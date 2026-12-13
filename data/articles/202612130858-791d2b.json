@@ -43,7 +43,7 @@
   "barič obrenovac povređeni"
  ],
  "published": "2026-12-13T07:58:29.912929+00:00",
- "updated": "2026-12-13T09:27:24.254049+00:00",
+ "updated": "2026-12-13T12:55:40.240507+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,11 +56,25 @@
    "url": "https://beta.rs/content/257609-institut-za-transfuziju-krvi-apeluje-krv-neophodna-i-narednih-dana",
    "title": "Institut za transfuziju krvi apeluje: Krv neophodna i narednih dana",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/306073/veliki-broj-gradana-i-dalje-ispred-instituta-za-transfuziju-krvi/vest",
+   "title": "Veliki broj građana i dalje ispred Instituta za transfuziju krvi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/zdravlje/nepregledne-kolone-gradjana-koji-cekaju-da-daju-krv-za-povredjene-u-baricu-iz-instituta-za-transfuziju-porucuju-krv-ce-biti-potrebna-i-sutra-i-narednih-dana-i-nedelja-mozda-i-duze/",
+   "title": "Nepregledne kolone građana koji čekaju da daju krv za povređene u Bariču, iz Instituta za transfuziju poručuju: \"Krv će biti potrebna i sutra i narednih dana i nedelja, možda i duže\"",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Institut za transfuziju: Krv će biti potrebna i narednih dana i nedelja, možda i duže",
-  "Institut za transfuziju krvi apeluje: Krv neophodna i narednih dana"
+  "Institut za transfuziju krvi apeluje: Krv neophodna i narednih dana",
+  "Veliki broj građana i dalje ispred Instituta za transfuziju krvi",
+  "Nepregledne kolone građana koji čekaju da daju krv za povređene u Bariču, iz Instituta za transfuziju poručuju: \"Krv će biti potrebna i sutra i narednih dana i nedelja, možda i duže\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +87,6 @@
   "alt": "A healthcare worker in white gloves drawing blood from a person's arm",
   "link": "https://unsplash.com/@hieptltb97"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

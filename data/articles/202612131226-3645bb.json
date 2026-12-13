@@ -43,7 +43,7 @@
   "barič poginuli i povređeni"
  ],
  "published": "2026-12-13T11:26:37.248947+00:00",
- "updated": "2026-12-13T11:41:16.315481+00:00",
+ "updated": "2026-12-13T12:55:40.240507+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -62,12 +62,26 @@
    "url": "https://www.telegraf.rs/vesti/svet/4450795-britanski-kralj-carls-iii-uputio-telegram-saucesca-srbiji-povodom-eksplozije-u-baricu-nase-misli-su-sa-vama",
    "title": "Britanski kralj Čarls III uputio telegram saučešća Srbiji povodom eksplozije u Bariču: Naše misli su sa vama",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/drustvo/306076/britanski-kralj-carls-uputio-saucesce-srbiji-povodom-nesrece-u-baricu/vest",
+   "title": "Britanski kralj Čarls uputio saučešće Srbiji povodom nesreće u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/britanski-kralj-carls-treci-najdublje-saosecanje-sa-narodom-srbije/",
+   "title": "Britanski kralj Čarls Treći: Najdublje saosećanje sa narodom Srbije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Kralj Čarls uputio poruku Srbiji nakon tragedije u Bariču",
   "Kralj Čarls Treći uputio saučešće građanima Srbije: U trenutku tuge i bola računajte na britanski dvor",
-  "Britanski kralj Čarls III uputio telegram saučešća Srbiji povodom eksplozije u Bariču: Naše misli su sa vama"
+  "Britanski kralj Čarls III uputio telegram saučešća Srbiji povodom eksplozije u Bariču: Naše misli su sa vama",
+  "Britanski kralj Čarls uputio saučešće Srbiji povodom nesreće u Bariču",
+  "Britanski kralj Čarls Treći: Najdublje saosećanje sa narodom Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +94,6 @@
   "alt": "a candle and a book on a blanket",
   "link": "https://unsplash.com/@norvilas"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

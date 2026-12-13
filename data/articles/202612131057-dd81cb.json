@@ -40,7 +40,7 @@
   "sarmat interkontinentalna raketa"
  ],
  "published": "2026-12-13T09:57:09.298534+00:00",
- "updated": "2026-12-13T09:57:09.298534+00:00",
+ "updated": "2026-12-13T12:55:40.240507+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,25 @@
    "url": "https://www.telegraf.rs/vesti/svet/4450729-putin-sarmat-stavljen-u-stanje-borbene-gotovosti",
    "title": "Putin: \"Sarmat\" stavljen u stanje borbene gotovosti",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/world/2026/12/13/putin-rusija-uvela-nuklearnu-raketu-sarmat-u-operativnu-upotrebu?traffic_source=rss",
+   "title": "Putin: Rusija uvela nuklearnu raketu Sarmat u operativnu upotrebu",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/vladimir-putin-raketni-sistem-sarmat/",
+   "title": "Putin: Raketni sistem \"Sarmat\" stavljen u stanje borbene pripravnosti",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Putin: Najnoviji raketni sistem \"Sarmat\" stavljen u stanje borbene gotovosti",
-  "Putin: \"Sarmat\" stavljen u stanje borbene gotovosti"
+  "Putin: \"Sarmat\" stavljen u stanje borbene gotovosti",
+  "Putin: Rusija uvela nuklearnu raketu Sarmat u operativnu upotrebu",
+  "Putin: Raketni sistem \"Sarmat\" stavljen u stanje borbene pripravnosti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +82,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Putin: raketni sistem Sarmat stavljen u borbenu gotovost pre nekoliko meseci"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
