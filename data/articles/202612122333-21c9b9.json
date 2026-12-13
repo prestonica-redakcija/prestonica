@@ -41,7 +41,7 @@
   "prva iskra fabrika eksploziv"
  ],
  "published": "2026-12-12T22:33:01.083262+00:00",
- "updated": "2026-12-13T10:12:00.345930+00:00",
+ "updated": "2026-12-13T11:26:37.248947+00:00",
  "sources": [
   {
    "name": "N1",
@@ -54,11 +54,18 @@
    "url": "https://www.ozonpress.net/drustvo/baric-ne-sme-ostati-sam/",
    "title": "Barič ne sme ostati sam",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4450770-osvanule-tvrdnje-o-istorijatu-fabrike-u-baricu-kako-je-naselje-niklo-tik-uz-postrojenje-za-eksploziv",
+   "title": "Ovo je istorijat fabrike u Bariču: Kako je naselje niklo tik uz postrojenje za eksploziv",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Profesor Fakulteta bezbednosti o eksploziji u Bariču: Takva fabrika ne sme da bude u naseljenom mestu, zašto građani nisu zaštićeni?",
-  "Barič ne sme ostati sam"
+  "Barič ne sme ostati sam",
+  "Ovo je istorijat fabrike u Bariču: Kako je naselje niklo tik uz postrojenje za eksploziv"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,6 +78,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Sektor_za_vanredne_situacije_MUP_Srbije_Zastava_Daily.jpg",
   "alt": "Profesor Cvetković o eksploziji u Bariču: fabrika ne sme da bude u naseljenom mestu"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
