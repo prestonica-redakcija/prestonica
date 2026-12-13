@@ -37,7 +37,7 @@
   "žorža klemansoa hangar volonteri"
  ],
  "published": "2026-12-13T08:57:45.244642+00:00",
- "updated": "2026-12-13T08:57:45.244642+00:00",
+ "updated": "2026-12-13T09:12:34.841698+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -50,11 +50,25 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4450659-studentska-lista-uputila-vazan-poziv-apel-za-sve-koji-zele-da-pomognu-ugrozenima-u-baricu",
    "title": "Studentska lista uputila važan poziv: Apel za sve koji žele da pomognu ugroženima u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1634695/studentski-pokret-uputio-apel-za-sve-koji-zele-da-pomognu-ugrozenima-nakon-eksplozije-u-baricu",
+   "title": "Studentski pokret uputio apel za sve koji žele da pomognu ugroženima nakon eksplozije u Bariču",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10190459/studenti-pozvali-gradjane-da-volontiraju-i-pomognu-baricu",
+   "title": "STUDENTI POZVALI GRAĐANE DA SE UKLJUČE U POMOĆ BARIČU Potrebni volonteri za sortiranje i pakovanje donacija u hangaru na Dorćolu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Studenti u blokadi uputili hitan apel: Potrebna nam je pomoć u organizaciji donacija za meštane Bariča",
-  "Studentska lista uputila važan poziv: Apel za sve koji žele da pomognu ugroženima u Bariču"
+  "Studentska lista uputila važan poziv: Apel za sve koji žele da pomognu ugroženima u Bariču",
+  "Studentski pokret uputio apel za sve koji žele da pomognu ugroženima nakon eksplozije u Bariču",
+  "STUDENTI POZVALI GRAĐANE DA SE UKLJUČE U POMOĆ BARIČU Potrebni volonteri za sortiranje i pakovanje donacija u hangaru na Dorćolu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +82,7 @@
   "osoba": "Studenti u blokadi",
   "izvor_x": true,
   "alt": "Studenti pozvali volontere da pomognu u sortiranju donacija za meštane Bariča"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

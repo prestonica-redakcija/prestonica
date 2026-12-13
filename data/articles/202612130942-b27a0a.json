@@ -38,16 +38,37 @@
   "rat u ukrajini 13. decembar"
  ],
  "published": "2026-12-13T08:42:51.737075+00:00",
- "updated": "2026-12-13T08:42:51.737075+00:00",
+ "updated": "2026-12-13T09:12:34.841698+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/ruske-snage-pogodile-tri-teretna-broda-u-blizini-odese/",
    "title": "Ruske snage pogodile tri teretna broda u blizini Odese",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/rusija-gadjala-brodove-kod-odese-na-meti-i-ukrajinska-energetska-postrojenja/",
+   "title": "Rusija gađala brodove kod Odese, na meti i ukrajinska energetska postrojenja",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10190457/pogodjena-tri-broda-kod-odese-novi-napadi-na-ukrajinu",
+   "title": "POGOĐENA TRI BRODA KOD ODESE! Rusija žestoko udarila na Ukrajinu, ima mrtvih i ranjenih, lansirani ROJEVI dronova! (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/ruske-snage-pogodile-tri-teretna-broda-u-blizini-odese/",
+   "title": "Ruske snage pogodile tri teretna broda u blizini Odese",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Ruske snage pogodile tri teretna broda u blizini Odese",
+  "Rusija gađala brodove kod Odese, na meti i ukrajinska energetska postrojenja",
+  "POGOĐENA TRI BRODA KOD ODESE! Rusija žestoko udarila na Ukrajinu, ima mrtvih i ranjenih, lansirani ROJEVI dronova! (VIDEO)",
   "Ruske snage pogodile tri teretna broda u blizini Odese"
  ],
  "author": "Redakcija Prestonice",
@@ -59,5 +80,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Rusija tvrdi da je dronovima pogodila tri teretna broda kod Odese"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
