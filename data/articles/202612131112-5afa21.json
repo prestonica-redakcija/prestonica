@@ -39,17 +39,24 @@
   "kosovo vojska naoružanje"
  ],
  "published": "2026-12-13T10:12:00.345930+00:00",
- "updated": "2026-12-13T10:12:00.345930+00:00",
+ "updated": "2026-12-13T18:37:35.132118+00:00",
  "sources": [
   {
    "name": "KoSSev",
    "url": "https://kossev.info/macedonci-kosovo-prvi-put-dobija-raketni-pvo-sistem/",
    "title": "Maćedonci: Kosovo prvi put dobija raketni PVO sistem",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/kosovo-kupuje-prvi-raketni-pvo-sistem/",
+   "title": "Kosovo kupuje prvi raketni PVO sistem",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Maćedonci: Kosovo prvi put dobija raketni PVO sistem"
+  "Maćedonci: Kosovo prvi put dobija raketni PVO sistem",
+  "Kosovo kupuje prvi raketni PVO sistem"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "local": false,
   "alt": "a large military truck with a missile on top of it",
   "link": "https://unsplash.com/@sergeykoznov"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
