@@ -37,17 +37,24 @@
   "crveni kombi protest beograd"
  ],
  "published": "2026-12-13T14:25:03.133272+00:00",
- "updated": "2026-12-13T14:25:03.133272+00:00",
+ "updated": "2026-12-13T15:39:18.180199+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/novi-optimizam-preminuo-slobodan-braca-stanojevic/",
    "title": "Novi optimizam: Preminuo Slobodan Braca Stanojević - poznat po kamionu sa ozvučenjem tokom protesta",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/novi-optimizam-preminuo-slobodan-braca-stanojevic/",
+   "title": "Novi optimizam: Preminuo Slobodan Braca Stanojević",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Novi optimizam: Preminuo Slobodan Braca Stanojević - poznat po kamionu sa ozvučenjem tokom protesta"
+  "Novi optimizam: Preminuo Slobodan Braca Stanojević - poznat po kamionu sa ozvučenjem tokom protesta",
+  "Novi optimizam: Preminuo Slobodan Braca Stanojević"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Preminuo Slobodan Braca Stanojević, poznat po ozvučenju na protestima u Beogradu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

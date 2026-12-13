@@ -38,17 +38,31 @@
   "stanje na granicama danas"
  ],
  "published": "2026-12-13T15:24:25.228252+00:00",
- "updated": "2026-12-13T15:24:25.228252+00:00",
+ "updated": "2026-12-13T15:39:18.180199+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/pojacan-intenzitet-saobracaja-na-granicnom-prelazu-jasa-tomic/",
    "title": "Pojačan intenzitet saobraćaja na graničnom prelazu Jaša Tomić",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/306115/pojacan-intenzitet-saobracaja-na-gp-jasa-tomic-foaeni-koristiti-druge-prelaze-sa-rum/vest",
+   "title": "Pojačan intenzitet saobraćaja na GP Jaša Tomić-Foaeni, koristiti druge prelaze sa RUM",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/policija-koristiti-druge-prelaze-za-ulazak-u-srbiju-iz-rumunuje-guzva-na-jasi-tomicu/",
+   "title": "Policija: Koristiti druge prelaze za ulazak u Srbiju iz Rumunuje, gužva na Jaši Tomiću",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Pojačan intenzitet saobraćaja na graničnom prelazu Jaša Tomić"
+  "Pojačan intenzitet saobraćaja na graničnom prelazu Jaša Tomić",
+  "Pojačan intenzitet saobraćaja na GP Jaša Tomić-Foaeni, koristiti druge prelaze sa RUM",
+  "Policija: Koristiti druge prelaze za ulazak u Srbiju iz Rumunuje, gužva na Jaši Tomiću"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +74,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:VW_Crafter_-_MUP_Srbije.jpg",
   "alt": "Granični prelaz Jaša Tomić pretrpan, MUP savetuje druge prelaze sa Rumunijom"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
