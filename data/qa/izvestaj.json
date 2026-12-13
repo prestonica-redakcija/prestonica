@@ -1,41 +1,29 @@
 {
- "vreme": "2026-12-12T05:57:25Z",
+ "vreme": "2026-12-13T05:57:03Z",
  "stranica": 6,
- "kvar": 4,
- "upozorenje": 6,
- "novih": 8,
+ "kvar": 2,
+ "upozorenje": 5,
+ "novih": 0,
  "reseno": [
-  "d8f9ad0339",
-  "2b0d0dae54",
-  "0f42879056",
-  "2c159c1821",
-  "b27bbda52c"
+  "3704de2080",
+  "36aa94d7ed",
+  "8ac1341c33"
  ],
  "nalazi": [
-  {
-   "id": "3704de2080",
-   "tezina": "kvar",
-   "vrsta": "svezina",
-   "stranica": "index.html",
-   "uredjaj": "-",
-   "opis": "Najnovija vest je stara 102 min: osvežavanje portala možda stoji",
-   "detalji": [],
-   "novo": true,
-   "prvi_put": "2026-12-12T05:57:25Z"
-  },
   {
    "id": "8f6322e6ef",
    "tezina": "upozorenje",
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/light",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "8 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.on 71x30",
-    "button 98x30",
-    "button 114x30",
+    "button 99x30",
     "button 72x30",
+    "button 97x30",
     "a 113x26",
+    "a 88x12",
     "a 67x20",
     "a 30x40"
    ],
@@ -46,47 +34,36 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html",
+   "stranica": "vesti/sns-danas-u-sava-centru-u-beogradu-bira-novo-rukovodstvo-na-vanrednoj.html",
    "uredjaj": "telefon/light",
-   "opis": "5 premalih dugmadi/linkova za prst",
+   "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "a 113x26",
     "a 77x29",
-    "a 67x29",
+    "a 64x29",
     "button.pa-ask 221x29",
+    "a 96x20",
     "a 30x40"
    ],
-   "novo": true,
-   "prvi_put": "2026-12-12T05:57:25Z"
-  },
-  {
-   "id": "36aa94d7ed",
-   "tezina": "kvar",
-   "vrsta": "js",
-   "stranica": "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html",
-   "uredjaj": "telefon/light",
-   "opis": "Greške u kodu stranice (1)",
-   "detalji": [
-    "Failed to execute 'appendChild' on 'Node': parameter 1 is not of type 'Node'."
-   ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-12T05:57:25Z"
   },
   {
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/dvopartizam-u-srbiji-sns-i-studentska-lista-drze-243-od-250-mandata.html",
+   "stranica": "vesti/letonska-kompanija-razvija-nosivi-ai-sistem-za-akusticku-detekciju.html",
    "uredjaj": "telefon/light",
-   "opis": "5 premalih dugmadi/linkova za prst",
+   "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "a 113x26",
     "a 77x29",
-    "a 64x29",
+    "a 47x29",
     "button.pa-ask 221x29",
+    "a 125x20",
     "a 30x40"
    ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-12T05:57:25Z"
   },
   {
@@ -95,13 +72,14 @@
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/dark",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "8 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.on 71x30",
-    "button 98x30",
-    "button 114x30",
+    "button 99x30",
     "button 72x30",
+    "button 97x30",
     "a 113x26",
+    "a 88x12",
     "a 67x20",
     "a 30x40"
    ],
@@ -112,94 +90,86 @@
    "id": "794d889bf1",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/dvopartizam-u-srbiji-sns-i-studentska-lista-drze-243-od-250-mandata.html",
+   "stranica": "vesti/letonska-kompanija-razvija-nosivi-ai-sistem-za-akusticku-detekciju.html",
    "uredjaj": "telefon/dark",
-   "opis": "5 premalih dugmadi/linkova za prst",
+   "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "a 113x26",
     "a 77x29",
-    "a 64x29",
+    "a 47x29",
     "button.pa-ask 221x29",
+    "a 125x20",
     "a 30x40"
    ],
-   "novo": true,
-   "prvi_put": "2026-12-12T05:57:25Z"
-  },
-  {
-   "id": "8ac1341c33",
-   "tezina": "upozorenje",
-   "vrsta": "preklapanje",
-   "stranica": "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html",
-   "uredjaj": "tablet/light",
-   "opis": "Tekst preko teksta (3)",
-   "detalji": [
-    "h3 \"Barič: niz snažnih eksplozija \" preko span.sada-when \"pre 6 h\"",
-    "h3 \"Barič: niz snažnih eksplozija \" preko h3 \"Dvopartizam u Srbiji: SNS i St\"",
-    "p \"Serija snažnih eksplozija odje\" preko p \"Posle izbora 25. oktobra SNS i\""
-   ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-12T05:57:25Z"
   },
   {
    "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html",
+   "stranica": "vesti/sns-danas-u-sava-centru-u-beogradu-bira-novo-rukovodstvo-na-vanrednoj.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-12T05:57:25Z"
   },
   {
    "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/dvopartizam-u-srbiji-sns-i-studentska-lista-drze-243-od-250-mandata.html",
+   "stranica": "vesti/letonska-kompanija-razvija-nosivi-ai-sistem-za-akusticku-detekciju.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-12T05:57:25Z"
   }
  ],
  "brzina": {
   "index.html": {
-   "telefon/light": 2.03,
-   "telefon/dark": 1.33,
-   "tablet/light": 2.05,
-   "tablet/dark": 1.51,
-   "racunar/light": 0.97
+   "telefon/light": 1.5,
+   "telefon/dark": 1.12,
+   "tablet/light": 1.26,
+   "tablet/dark": 1.85,
+   "racunar/light": 0.84
   },
   "najnovije.html": {
-   "telefon/light": 0.37,
-   "tablet/light": 0.52,
-   "racunar/light": 0.36
+   "telefon/light": 0.28,
+   "tablet/light": 0.38,
+   "racunar/light": 0.31
   },
   "beograd.html": {
-   "telefon/light": 0.29,
-   "tablet/light": 0.35,
-   "racunar/light": 0.48
+   "telefon/light": 0.26,
+   "tablet/light": 0.24,
+   "racunar/light": 0.33
   },
   "politika.html": {
-   "telefon/light": 0.53,
-   "tablet/light": 0.35,
-   "racunar/light": 0.43
+   "telefon/light": 0.59,
+   "tablet/light": 0.22,
+   "racunar/light": 0.21
   },
-  "vesti/baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo.html": {
-   "telefon/light": 0.6,
-   "tablet/light": 0.56,
-   "racunar/light": 0.47
+  "vesti/sns-danas-u-sava-centru-u-beogradu-bira-novo-rukovodstvo-na-vanrednoj.html": {
+   "telefon/light": 0.44,
+   "tablet/light": 0.58,
+   "racunar/light": 0.42
   },
-  "vesti/dvopartizam-u-srbiji-sns-i-studentska-lista-drze-243-od-250-mandata.html": {
-   "telefon/light": 0.32,
-   "telefon/dark": 0.42,
-   "tablet/light": 0.69,
+  "vesti/letonska-kompanija-razvija-nosivi-ai-sistem-za-akusticku-detekciju.html": {
+   "telefon/light": 0.28,
+   "telefon/dark": 0.34,
+   "tablet/light": 0.51,
    "tablet/dark": 0.33,
-   "racunar/light": 0.32
+   "racunar/light": 0.31
   }
  },
  "istorija": [
+  {
+   "vreme": "2026-12-13T05:57:03Z",
+   "kvar": 2,
+   "upozorenje": 5,
+   "novih": 0
+  },
   {
    "vreme": "2026-12-12T05:57:25Z",
    "kvar": 4,
