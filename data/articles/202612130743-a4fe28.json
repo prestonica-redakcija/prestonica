@@ -45,7 +45,7 @@
   "barič evakuacija"
  ],
  "published": "2026-12-13T06:43:53.610275+00:00",
- "updated": "2026-12-13T12:55:40.240507+00:00",
+ "updated": "2026-12-13T15:53:55.682758+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -70,13 +70,20 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4450838-podgorica-izdvaja-150000-evra-pomoci-za-ugrozene-iz-barica",
    "title": "Podgorica izdvaja 150.000 evra pomoći za ugrožene iz Bariča",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/podgorica-izdvaja-150000-evra-za-pomoc-nastradalima-u-tragediji-u-baricu/",
+   "title": "Podgorica izdvaja 150.000 evra za pomoć nastradalima u tragediji u Bariču",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Akcije pomoći ugroženima u Bariču širom Srbije",
   "ZNAČAJNA POMOĆ IZ CRNE GORE: Budva daje 500.000 evra stradalima u Bariču, akcija i u Cetinju",
   "Crna Gora šalje značajnu pomoć za ugrožene! Budva daje 500.000 evra, evo ko se još odazvao",
-  "Podgorica izdvaja 150.000 evra pomoći za ugrožene iz Bariča"
+  "Podgorica izdvaja 150.000 evra pomoći za ugrožene iz Bariča",
+  "Podgorica izdvaja 150.000 evra za pomoć nastradalima u tragediji u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +102,6 @@
    "opis": "Na slici je Đuro Macut, a ta osoba nije u naslovu ni leadu"
   }
  ],
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
