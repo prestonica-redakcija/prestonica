@@ -106,8 +106,8 @@ x:
 x_objave:
   nalog: Prestonicars
   ukljuceno: true
-  dnevno_najvise: 14          # tekstova dnevno: manje, a jače (Grok Bot, 9.12.2026; ranije 30)
-  video_dnevno: 3              # snimaka dnevno, posebna kvota (ranije su snimci trošili mesta tekstovima)
+  dnevno_najvise: 10          # tekstova dnevno (vlasnik 13.12.2026: -30% X objava zbog troška; ranije 14, pre toga 30)
+  video_dnevno: 2              # snimaka dnevno, posebna kvota (13.12.2026: ranije 3; snimci su ranije trošili mesta tekstovima)
   razmak_minuta: 25            # najmanji razmak od poslednje objave
   po_osvezavanju: 1            # jedna objava po osvežavanju
   hitno_od_vaznosti: 9          # udarne vesti (važnost 9 i 10) idu odmah, bez razmaka i bez tihih sati
