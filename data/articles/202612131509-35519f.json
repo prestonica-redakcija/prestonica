@@ -41,7 +41,7 @@
   "makroekonomske analize i trendovi akcize"
  ],
  "published": "2026-12-13T14:09:54.914954+00:00",
- "updated": "2026-12-13T14:09:54.914954+00:00",
+ "updated": "2026-12-13T14:54:39.424350+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -54,11 +54,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4450872-eps-placa-drzavi-3213-miljardi-dinara-akciza-za-elektricnu-energiju-isporucenu-kupcima",
    "title": "EPS plaća državi 32,13 miljardi dinara akciza za električnu energiju isporučenu kupcima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/256363/akcize-na-struju-u-srbiji-vise-nego-u-vecini-eu/vest",
+   "title": "EPS plaća državi 32,13 milijardi dinara akciza za električnu energiju isporučenu kupcima",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "EPS plaća državi 32,13 milijardi dinara akciza za električnu energiju isporučenu kupcima",
-  "EPS plaća državi 32,13 miljardi dinara akciza za električnu energiju isporučenu kupcima"
+  "EPS plaća državi 32,13 miljardi dinara akciza za električnu energiju isporučenu kupcima",
+  "EPS plaća državi 32,13 milijardi dinara akciza za električnu energiju isporučenu kupcima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,5 +77,7 @@
   "local": false,
   "alt": "A town with red-roofed houses nestled in a valley below green hills",
   "link": "https://unsplash.com/@rzhavii"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
