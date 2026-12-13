@@ -41,7 +41,7 @@
   "rikardo pepi hat-trik"
  ],
  "published": "2026-12-13T14:09:54.914954+00:00",
- "updated": "2026-12-13T14:09:54.914954+00:00",
+ "updated": "2026-12-13T16:08:49.742938+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,12 +60,19 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4450890-sjajna-asistencija-filipa-kostica-psv-upisao-ubedljivu-pobedu",
    "title": "Sjajna asistencija Filipa Kostića, PSV upisao ubedljivu pobedu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257628-fudbaleri-arsenala-ubedljivo-pobedili-bornmut",
+   "title": "Fudbaleri Arsenala ubedljivo pobedili Bornmut",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Kostić asistent u pobedi fudbalera PSV-a protiv Telstara u holandskom prvenstvu",
   "(VIDEO) Genijalna asistencija Kostića u pobedi PSV",
-  "Sjajna asistencija Filipa Kostića, PSV upisao ubedljivu pobedu"
+  "Sjajna asistencija Filipa Kostića, PSV upisao ubedljivu pobedu",
+  "Fudbaleri Arsenala ubedljivo pobedili Bornmut"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,5 +83,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Filip Kostić asistent u pobedi PSV-a nad Telstarom 4:1"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

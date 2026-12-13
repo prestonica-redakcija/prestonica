@@ -42,17 +42,45 @@
   "barič eksplozija povređeni deca"
  ],
  "published": "2026-12-13T15:53:55.682758+00:00",
- "updated": "2026-12-13T15:53:55.682758+00:00",
+ "updated": "2026-12-13T16:08:49.742938+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/fotoreporter-koji-je-prvi-gavrilo-andric-za-ovakve-stvari-covek-ne-moze-biti-pripremljen-razmere-tragedije-u-baricu-tek-ce-biti-otkrivene/",
    "title": "Fotoreporter koji je među prvima stigao na mesto eksplozije: Za ovakve stvari čovek ne može biti pripremljen",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/13-stradalih-vise-od-1600-povredjenih-najpre-se-zacula-jedna-eksplozija-a-potom-je-usledilo-jos-nekoliko-detonacija-kuce-i-objekti-u-baricu-su-potpuno-unisteni-a-mestani-su-evakuisani/",
+   "title": "Timovi za spasavanje pretražuju ruševine fabrike i okolni teren nakon eksplozije u \"Prvoj iskri\" u Bariču: Pogledajte snimak sa lica mesta VIDEO",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4450942-prvi-snimak-iz-epicentra-eksplozije-u-prvoj-iskri-u-baricu-ovako-hrabri-spasioci-pretrazuju-rusevine",
+   "title": "Prvi snimak iz epicentra eksplozije u \"Prvoj iskri\" u Bariču: Ovako hrabri spasioci pretražuju ruševine",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/293213/ovako-izgleda-pretraga-terena-u-baricu-svuda-su-rusevine-video/vest",
+   "title": "Ovako izgleda pretraga terena u Bariču – svuda su ruševine VIDEO",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10190887/spasilacke-ekipe-pretraga-fabrike-baric",
+   "title": "OVAKO TRENUTNO IZGLEDA EPICENTAR EKSPLOZIJE U BARIČU! MUP objavio snimak - spasilačke ekipe detaljno pretražuju prostor fabrike i okolni teren (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Fotoreporter koji je među prvima stigao na mesto eksplozije: Za ovakve stvari čovek ne može biti pripremljen"
+  "Fotoreporter koji je među prvima stigao na mesto eksplozije: Za ovakve stvari čovek ne može biti pripremljen",
+  "Timovi za spasavanje pretražuju ruševine fabrike i okolni teren nakon eksplozije u \"Prvoj iskri\" u Bariču: Pogledajte snimak sa lica mesta VIDEO",
+  "Prvi snimak iz epicentra eksplozije u \"Prvoj iskri\" u Bariču: Ovako hrabri spasioci pretražuju ruševine",
+  "Ovako izgleda pretraga terena u Bariču – svuda su ruševine VIDEO",
+  "OVAKO TRENUTNO IZGLEDA EPICENTAR EKSPLOZIJE U BARIČU! MUP objavio snimak - spasilačke ekipe detaljno pretražuju prostor fabrike i okolni teren (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +92,7 @@
   "local": false,
   "alt": "2 men in black helmet standing near fire",
   "link": "https://unsplash.com/@doso7"
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
