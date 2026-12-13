@@ -40,7 +40,7 @@
   "huti jemen vesti"
  ],
  "published": "2026-12-12T22:03:27.263838+00:00",
- "updated": "2026-12-13T00:31:54.825490+00:00",
+ "updated": "2026-12-13T12:10:59.956812+00:00",
  "sources": [
   {
    "name": "B92",
@@ -59,12 +59,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4450547-huti-napadi-na-saudijsku-arabiju-meta-luka-u-dzedi-i-naftovod",
    "title": "Huti preuzeli odgovornost za napade na Saudijsku Arabiju: Među njima su i luka u Džedi i naftovod",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/novi-napadi-na-jemen-huti-tvrde-da-je-u-saudijskom-udaru-poginulo-sestoro-dece/",
+   "title": "Novi napadi na Jemen: Huti tvrde da je u saudijskom udaru poginulo šestoro dece",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Huti tvrde: Izvedeni napadi na luku Džeda i saudijski naftovod",
   "NOVI UDAR HUTA: Pobunjenici izveli napade na luku Džeda i saudijski naftovod",
-  "Huti preuzeli odgovornost za napade na Saudijsku Arabiju: Među njima su i luka u Džedi i naftovod"
+  "Huti preuzeli odgovornost za napade na Saudijsku Arabiju: Među njima su i luka u Džedi i naftovod",
+  "Novi napadi na Jemen: Huti tvrde da je u saudijskom udaru poginulo šestoro dece"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,6 +84,6 @@
   "alt": "three large ships in the ocean with a sky background",
   "link": "https://unsplash.com/@sohan_r"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
