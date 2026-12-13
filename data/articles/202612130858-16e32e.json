@@ -45,7 +45,7 @@
   "bariče povređeni broj poginulih"
  ],
  "published": "2026-12-13T07:58:29.912929+00:00",
- "updated": "2026-12-13T09:42:13.061887+00:00",
+ "updated": "2026-12-13T09:57:09.298534+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -70,13 +70,20 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4450688-zvezda-uputila-vazan-apel-posle-tragedije-u-baricu-daj-krv-sada-je-najpotrebnije",
    "title": "Zvezda uputila važan apel posle tragedije u Bariču: „Daj krv, sada je najpotrebnije!“",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/stotine-novosadjana-od-jutros-cekaju-u-redu-da-daju-krv-za-povredjene-u-baricu-video/",
+   "title": "Stotine Novosađana od jutros čekaju u redu da daju krv za povređene u Bariču VIDEO",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Građani i jutros dolaze da daju krv za povređene u nesreći u Bariču",
   "Građani i od jutros dolaze da daju krv za povređene u Bariču, redovi i u Beogradu i u Novom Sadu",
   "Srbija pokazala solidarnost u tragediji! Građani i jutros dolaze da daju krv za povređene u nesreći u Bariču",
-  "Zvezda uputila važan apel posle tragedije u Bariču: „Daj krv, sada je najpotrebnije!“"
+  "Zvezda uputila važan apel posle tragedije u Bariču: „Daj krv, sada je najpotrebnije!“",
+  "Stotine Novosađana od jutros čekaju u redu da daju krv za povređene u Bariču VIDEO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +103,6 @@
    "opis": "Slika je predmet (toyota land cruiser crveni krst srbije 01), a ne osoba ili tema teksta"
   }
  ],
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
