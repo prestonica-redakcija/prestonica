@@ -37,7 +37,7 @@
   "vma požar udisanje dima"
  ],
  "published": "2026-12-13T06:43:53.610275+00:00",
- "updated": "2026-12-13T06:43:53.610275+00:00",
+ "updated": "2026-12-13T07:43:22.024872+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -50,11 +50,25 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4450607-pozar-na-novom-beogradu-povredjene-dve-starije-zene-hitno-reagovala-hitna-pomoc",
    "title": "Požar na Novom Beogradu: Povređene dve starije žene, hitno reagovala Hitna pomoć",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10190407/u-pozaru-u-novom-beogradu-povredjene-dve-starije-zene",
+   "title": "NOĆ U BEOGRADU: U požaru u Novom Beogradu povređene dve starije žene",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1634681/u-pozaru-u-novom-beogradu-povredjene-dve-zene",
+   "title": "U požaru u Novom Beogradu povređene dve žene: Burna noć u Beogradu, bilo i saobraćajnih nesreća",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Hitna pomoć: U požaru na Novom Beogradu noćas povređene dve starije žene",
-  "Požar na Novom Beogradu: Povređene dve starije žene, hitno reagovala Hitna pomoć"
+  "Požar na Novom Beogradu: Povređene dve starije žene, hitno reagovala Hitna pomoć",
+  "NOĆ U BEOGRADU: U požaru u Novom Beogradu povređene dve starije žene",
+  "U požaru u Novom Beogradu povređene dve žene: Burna noć u Beogradu, bilo i saobraćajnih nesreća"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +80,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:KBC_Zemun_(3).JPG",
   "alt": "Požar na Novom Beogradu: povređene dve starije žene, jedna reanimirana"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

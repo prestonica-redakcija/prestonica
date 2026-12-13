@@ -37,7 +37,7 @@
   "obrenovac voda danas"
  ],
  "published": "2026-12-12T23:17:44.945422+00:00",
- "updated": "2026-12-12T23:17:44.945422+00:00",
+ "updated": "2026-12-13T07:43:22.024872+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -50,11 +50,25 @@
    "url": "https://nova.rs/vesti/drustvo/oglasio-se-institut-batut-o-vodi-za-pice-u-beogradu-i-obrenovcu/",
    "title": "Oglasio se Institut \"Batut\" o vodi za piće u Beogradu i Obrenovcu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10190406/voda-za-pice-u-beogradu-je-zdrava-i-bezbedna",
+   "title": "OGLASIO SE \"BATUT\" O VODI ZA PIĆE: Evo šta su poručili iz Instituta za javno zdravlje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634682/batut-izdao-obavestenje-o-vodi-za-pice",
+   "title": "\"Batut\" izdao obaveštenje o vodi za piće: Evo šta su poručili iz Instituta za javno zdravlje nakon eksplozije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Oglasio se večeras Batut: Voda u Beogradu bezbedna za korišćenje, u Obrenovcu zabranjena za piće",
-  "Oglasio se Institut \"Batut\" o vodi za piće u Beogradu i Obrenovcu"
+  "Oglasio se Institut \"Batut\" o vodi za piće u Beogradu i Obrenovcu",
+  "OGLASIO SE \"BATUT\" O VODI ZA PIĆE: Evo šta su poručili iz Instituta za javno zdravlje",
+  "\"Batut\" izdao obaveštenje o vodi za piće: Evo šta su poručili iz Instituta za javno zdravlje nakon eksplozije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +80,7 @@
   "local": false,
   "alt": "person holding clear drinking glass",
   "link": "https://unsplash.com/@enginakyurt"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
