@@ -37,7 +37,7 @@
   "humanitarna pomoć barič"
  ],
  "published": "2026-12-13T12:55:40.240507+00:00",
- "updated": "2026-12-13T13:10:32.394700+00:00",
+ "updated": "2026-12-13T15:24:25.228252+00:00",
  "sources": [
   {
    "name": "B92",
@@ -62,13 +62,27 @@
    "url": "https://www.telegraf.rs/sport/kosarka/4450828-kss-objavio-novo-saopstenje-nakon-tragedije-u-baricu-odlozeno-jos-utakmica",
    "title": "KSS objavio novo saopštenje nakon tragedije u Bariču, odloženo još utakmica",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/fudbal/306089/kss-zbog-trodnevne-zalosti-odlazu-se-sve-utakmice-planirane-za-14-i-15-decembar/vest",
+   "title": "KSS: Zbog trodnevne žalosti odlažu se sve utakmice planirane za 14. i 15. decembar",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Kosarka/a2325648/odlozeni-kosarkaski-mecevi-za-14-i-15-decembar.html",
+   "title": "KSS doneo novu odluku zbog tragedije u Bariču: Odložene utakmice planirane za 14. i 15. decembar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "KSS doneo novu odluku posle tragedije u Bariču – nema košarke ni u ponedeljak i utorak",
   "NEMA KOŠARKE U SRBIJI U PONEDELJAK I UTORAK: Oglasio se Košarkaški savez",
   "NEMA KOŠARKE U SRBIJI U PONEDELJAK I UTORAK: Oglasio se Košarkaški savez",
-  "KSS objavio novo saopštenje nakon tragedije u Bariču, odloženo još utakmica"
+  "KSS objavio novo saopštenje nakon tragedije u Bariču, odloženo još utakmica",
+  "KSS: Zbog trodnevne žalosti odlažu se sve utakmice planirane za 14. i 15. decembar",
+  "KSS doneo novu odluku zbog tragedije u Bariču: Odložene utakmice planirane za 14. i 15. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +95,6 @@
   "alt": "basketball court",
   "link": "https://unsplash.com/@patrickschoepflin"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
