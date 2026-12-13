@@ -44,7 +44,7 @@
   "barič eksplozija danas"
  ],
  "published": "2026-12-13T09:57:09.298534+00:00",
- "updated": "2026-12-13T09:57:09.298534+00:00",
+ "updated": "2026-12-13T10:12:00.345930+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -63,12 +63,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4450716-kao-nuklearna-eksplozija-sta-svetski-i-regionalni-mediji-pisu-o-tragediji-u-baricu",
    "title": "\"Kao nuklearna eksplozija\": Šta svetski i regionalni mediji pišu o tragediji u Bariču?",
    "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1178297/svetski-mediji-baric-eksplozija",
+   "title": "Vest objavljena na udarnim mestima: Šta svetski mediji pišu o apokalipsi u Bariču?",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/293117/svetski-i-regionalni-mediji-o-tragediji-u-baricu/vest",
+   "title": "Svetski i regionalni mediji o Bariču: \"Ratna zona\"; \"Bilo je gore nego bombardovanje\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Svetski i regionalni mediji o tragediji u Bariču",
   "SVETSKI MEDIJI NA NASLOVNIM STRANAMA O TRAGEDIJI U BARIČU: \"Izgledalo je kao nuklearna eksplozija, slike podsećaju na ratnu zonu\"",
-  "\"Kao nuklearna eksplozija\": Šta svetski i regionalni mediji pišu o tragediji u Bariču?"
+  "\"Kao nuklearna eksplozija\": Šta svetski i regionalni mediji pišu o tragediji u Bariču?",
+  "Vest objavljena na udarnim mestima: Šta svetski mediji pišu o apokalipsi u Bariču?",
+  "Svetski i regionalni mediji o Bariču: \"Ratna zona\"; \"Bilo je gore nego bombardovanje\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +94,7 @@
   "local": false,
   "alt": "A large cloud of smoke is billowing out of the sky",
   "link": "https://unsplash.com/@mankip67"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
