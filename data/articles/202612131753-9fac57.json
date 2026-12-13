@@ -42,17 +42,24 @@
   "panatinaikos tabela grčko prvenstvo"
  ],
  "published": "2026-12-13T16:53:34.590236+00:00",
- "updated": "2026-12-13T16:53:34.590236+00:00",
+ "updated": "2026-12-13T17:08:34.409544+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/sport/kosarka/teska-pobeda-i-stotka-za-obradovica-i-pao-pred-zvezdu-mocna-partija-francuskog-tandema/",
    "title": "Teška pobeda i stotka za Obradovića i PAO pred Zvezdu, moćna partija francuskog tandema",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4450941-zeljko-obradovic-jedva-pred-zvezdu-teska-utakmica-panatinaikosa-ovaj-kosarkas-preti-crveno-belima",
+   "title": "Željko Obradović jedva pred Zvezdu, teška utakmica Panatinaikosa, ovaj košarkaš preti crveno-belima",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Teška pobeda i stotka za Obradovića i PAO pred Zvezdu, moćna partija francuskog tandema"
+  "Teška pobeda i stotka za Obradovića i PAO pred Zvezdu, moćna partija francuskog tandema",
+  "Željko Obradović jedva pred Zvezdu, teška utakmica Panatinaikosa, ovaj košarkaš preti crveno-belima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
    "ozbiljnost": "srednja",
    "opis": "Silvan Francisko se razlikuje od češće verzije Silvan Fransisko (4 tekstova)"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
