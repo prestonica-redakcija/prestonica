@@ -44,7 +44,7 @@
   "kneset poverenje vladi"
  ],
  "published": "2026-12-12T22:33:01.083262+00:00",
- "updated": "2026-12-12T22:33:01.083262+00:00",
+ "updated": "2026-12-13T05:44:16.946220+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -57,11 +57,18 @@
    "url": "https://www.b92.net/info/svet/293072/netanjahu-pozvao-gradjane-da-se-pobune-protiv-nove-vlade-i-zatrazio-udar-na-iran/vest",
    "title": "Bibi poziva na pobunu; Traži nove udare na Iran",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4450563-netanjahu-pozvao-gradjane-izraela-na-pobunu-protiv-nove-vlade",
+   "title": "Netanjahu pozvao građane da se pobune protiv nove vlade i zatražio udar na Iran",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Netanjahu pozvao građane da se pobune protiv nove vlade i zatražio udar na Iran",
-  "Bibi poziva na pobunu; Traži nove udare na Iran"
+  "Bibi poziva na pobunu; Traži nove udare na Iran",
+  "Netanjahu pozvao građane da se pobune protiv nove vlade i zatražio udar na Iran"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +80,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Real-Estate-Protest-Tel-Aviv-2011-1.jpg",
   "alt": "Netanjahu pozvao Izraelce da se pobune protiv nove vlade i traži obnovu napada na Iran"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
