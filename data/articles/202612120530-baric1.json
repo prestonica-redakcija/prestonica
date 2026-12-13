@@ -49,7 +49,7 @@
   "prva iskra namenska"
  ],
  "published": "2026-12-12T04:11:16.691725+00:00",
- "updated": "2026-12-13T00:17:15.219250+00:00",
+ "updated": "2026-12-13T05:59:19.686261+00:00",
  "sources": [
   {
    "name": "MUP, Sektor za vanredne situacije (preko 021.rs)",
@@ -146,12 +146,19 @@
    "url": "https://insajder.net/prenosimo/u-srbiji-pocela-trodnevna-zalost-zbog-tragedije-u-baricu-mediji-obavezni-da-prilagode-sadrzaje",
    "title": "U Srbiji počela trodnevna žalost zbog tragedije u Bariču, mediji obavezni da prilagode sadržaje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4450601-tragedija-u-baricu-trodnevna-zalost-u-srbiji-spasioci-i-vatrogasci-na-terenu-potvrdjeno-11-zrtava-eksplozije",
+   "title": "Tragedija u Bariču: Trodnevna žalost u Srbiji, spasioci i vatrogasci na terenu, potvrđeno 11 žrtava eksplozije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Trodnevna žalost zbog eksplozije u Bariču",
   "Počela trodnevna žalost u Srbiji zbog eksplozije u Bariču",
-  "U Srbiji počela trodnevna žalost zbog tragedije u Bariču, mediji obavezni da prilagode sadržaje"
+  "U Srbiji počela trodnevna žalost zbog tragedije u Bariču, mediji obavezni da prilagode sadržaje",
+  "Tragedija u Bariču: Trodnevna žalost u Srbiji, spasioci i vatrogasci na terenu, potvrđeno 11 žrtava eksplozije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -162,6 +169,6 @@
   "local": true,
   "alt": "Eksplozije u Prvoj iskri u Bariču: 11 poginulih, 1.642 osobe zatražile pomoć, evakuacija celog naselja"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
