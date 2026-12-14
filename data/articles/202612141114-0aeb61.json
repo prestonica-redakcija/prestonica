@@ -37,7 +37,7 @@
   "poskupljenje grejanja beograd"
  ],
  "published": "2026-12-14T10:14:10.367382+00:00",
- "updated": "2026-12-14T10:14:10.367382+00:00",
+ "updated": "2026-12-14T11:13:48.244643+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -50,11 +50,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4451344-toplane-srbije-upozoravaju-nabavna-cena-gasa-skocila-40-hiitno-je-ograniciti-do-kraja-grejne-sezone",
    "title": "Toplane Srbije upozoravaju: Nabavna cena gasa skočila 40%, hiitno je ograničiti do kraja grejne sezone",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/293383/toplane-srbije-traze-ogranicenje-cene-gasa-do-kraja-grejne-sezone/vest",
+   "title": "Toplane Srbije traže ograničenje cene gasa",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Toplane Srbije traže ograničenje cene gasa do kraja grejne sezone",
-  "Toplane Srbije upozoravaju: Nabavna cena gasa skočila 40%, hiitno je ograničiti do kraja grejne sezone"
+  "Toplane Srbije upozoravaju: Nabavna cena gasa skočila 40%, hiitno je ograničiti do kraja grejne sezone",
+  "Toplane Srbije traže ograničenje cene gasa"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "local": false,
   "alt": "Industrial plant with smoke billowing from chimneys",
   "link": "https://unsplash.com/@hamburgmeinefreundin"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
