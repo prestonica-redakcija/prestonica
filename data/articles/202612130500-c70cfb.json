@@ -36,7 +36,7 @@
   "dinar dolar kurs decembar 2026"
  ],
  "published": "2026-12-13T04:00:32.274209+00:00",
- "updated": "2026-12-14T08:00:30.680717+00:00",
+ "updated": "2026-12-14T09:29:36.152220+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -61,13 +61,20 @@
    "url": "https://biznis.telegraf.rs/info-biz/4451237-nbs-objavila-brojke-ovo-je-srednji-kurs-dinara-danas-14-decembar",
    "title": "NBS objavila brojke: Ovo je srednji kurs dinara danas, 14. decembar",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/devizni-kurs-najslabija-vrednost-dinara-ove-godine-evro-danas-11774-dinara",
+   "title": "Devizni kurs: Najslabija vrednost dinara ove godine – evro danas 117,74 dinara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Dinar nastavlja da slabi u odnosu na američki dolar: Kurs evra stabilan, NBS objavila novu kursnu listu",
   "Kurs evra danas bez većih promena: Dinar stabilan, ali nastavlja da slabi u odnosu na dolar",
   "Srednji kurs dinara za evro danas 117,7475 dinara, za dolar 109,2176",
-  "NBS objavila brojke: Ovo je srednji kurs dinara danas, 14. decembar"
+  "NBS objavila brojke: Ovo je srednji kurs dinara danas, 14. decembar",
+  "Devizni kurs: Najslabija vrednost dinara ove godine – evro danas 117,74 dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,6 +86,6 @@
   "local": true,
   "alt": "Kurs evra u ponedeljak 117,7475 dinara, dolara 109,1569 prema listi NBS"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
