@@ -38,7 +38,7 @@
   "akcize na cigarete"
  ],
  "published": "2026-12-13T21:25:24.103576+00:00",
- "updated": "2026-12-14T07:45:24.433180+00:00",
+ "updated": "2026-12-14T10:44:00.435938+00:00",
  "sources": [
   {
    "name": "B92",
@@ -51,11 +51,25 @@
    "url": "https://biznis.rs/vesti/srbija/nove-cene-cigareta-od-15-decembra/",
    "title": "Nove cene cigareta od 15. decembra",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/306304/cene-cigareta-vise-za-10-dinara-od-15-decembra/vest",
+   "title": "Cene cigareta više za 10 dinara od 15. decembra",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4451380-od-sutra-poskupljuju-cigarete",
+   "title": "Od sutra poskupljuju cigarete",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Ovo su nove cene cigareta širom Srbije: Evo od kada važi poskupljenje",
-  "Nove cene cigareta od 15. decembra"
+  "Nove cene cigareta od 15. decembra",
+  "Cene cigareta više za 10 dinara od 15. decembra",
+  "Od sutra poskupljuju cigarete"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,6 +83,6 @@
   "alt": "a group of cigarettes sitting on top of a wooden table",
   "link": "https://unsplash.com/@haim_charbit18"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
