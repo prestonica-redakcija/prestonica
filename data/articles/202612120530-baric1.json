@@ -3,9 +3,13 @@
  "slug": "baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo",
  "kind": "vest",
  "section": "hronika",
- "headline": "Barič: Vojska nije registrovala zagađenje, 14 poginulih, za pomoć prikupljeno 499 miliona dinara",
+ "headline": "Barič: formaldehid u Mislođinu iznad granice, Srbija traži pomoć EU, 14 poginulih",
  "lead": "Ažurirano u 10.20: Broj poginulih u eksplozijama u fabrici Prva iskra je 14, potvrdio je ministar unutrašnjih poslova Ivica Dačić. Gradski zavod za javno zdravlje izmerio je povišen formaldehid u Mislođinu i savetuje meštanima da drže prozore zatvorene, a vodu iz pogona Zabrežje ne treba piti ni koristiti za hranu. Srbija je u žalosti do 15. decembra.",
  "body": [
+  "Dopuna u 16.20, ponedeljak 14. decembar:",
+  "Premijer u tehničkom mandatu Đuro Macut izjavio je, prenosi N1, da će Srbija aktivirati Mehanizam civilne zaštite Evropske unije i druge kanale međunarodne pomoći. Odluku je, kako je naveo, posle vanredne sednice doneo Republički štab za vanredne situacije; prioriteti su otklanjanje štete po životnu sredinu i nabavka mernih uređaja za područja koja su i dalje nebezbedna.",
+  "Predsednik Gradske opštine Obrenovac Miloš Peković rekao je posle sednice Štaba za vanredne situacije, prenose N1, Danas i Espreso, da je na mernoj stanici u Mislođinu koncentracija formaldehida oko 20 odsto iznad referentne vrednosti. Građani u zoni oko te stanice treba da nose maske, a stanovnici okoline da ne izlaze napolje; broj mernih stanica biće povećan.",
+  "Ministarstvo zdravlja saopštilo je, prenosi N1, da svi pogođeni nesrećom mogu da se leče u bilo kom domu zdravlja u Srbiji i da lekove podignu u apotekama širom zemlje, i ako su decembarsku terapiju već podigli (jedan izvor). Ministarstvo prosvete otvorilo je besplatnu SOS liniju 0800-200-201 za psihosocijalnu podršku deci, roditeljima i zaposlenima u obrazovanju, radnim danima od 9 do 14 časova.",
   "Dopuna u 13.20, ponedeljak 14. decembar:",
   "Ministarstvo odbrane saopštilo je, prenose Nova, Danas i Tanjug, da su timovi atomsko-biološko-hemijske službe Vojske Srbije izvidili neposredno okruženje fabrike i da zagađenje prostora nije registrovano, pa nema potrebe za radiološkom, hemijskom i biološkom dekontaminacijom. Vojska je u halama Beogradskog sajma postavila 400 kreveta za privremeni smeštaj meštana Bariča. Ministar odbrane Bratislav Gašić rekao je za TV Pink da ABHO jedinice nisu otkrile „ni zračenje, ni bilo kakve štetne materije“ i da istraga Tužilaštva za organizovani kriminal ne isključuje nijednu mogućnost.",
   "Institut Batut savetuje da se ne ulazi u oštećene objekte ni u zonu eksplozije dok nadležni ne potvrde da nema opasnosti, da se pri raščišćavanju nose maske N95 ili FFP2, naočari, rukavice i čvrsta obuća, a da se sumnjivi predmeti i hemikalije prijave policiji na 192 ili vatrogascima na 193 (N1, Danas). MUP apeluje da se iznad Bariča ne podižu dronovi jer ometaju spasilačke ekipe (N1, Telegraf).",
@@ -64,8 +68,38 @@
   "prva iskra namenska"
  ],
  "published": "2026-12-12T04:11:16.691725+00:00",
- "updated": "2026-12-14T12:20:00+00:00",
+ "updated": "2026-12-14T15:20:00+00:00",
  "sources": [
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/macut-serbia-to-activate-eu-civil-protection-mechanism/",
+   "title": "Macut: Serbia to activate EU civil protection mechanism",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/milos-pekovic-povecana-koncentracija-formaldehida-mislodjin-gradjani-maske/",
+   "title": "Peković: povećana koncentracija formaldehida u Mislođinu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/predsednik-opstine-obrenovac-u-mislodjinu-formaldehid-u-vazduhu-iznad-referentne-vrednosti/",
+   "title": "Predsednik opštine Obrenovac: u Mislođinu formaldehid iznad referentne vrednosti",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ministarstvo-zdravlja-svim-gradjanima-koji-su-pogodjeni-nesrecom-u-baricu-bice-omogucen-kontinuitet-lecenja-i-nesmetana-realizacija-recepata-za-terapiju/",
+   "title": "Ministarstvo zdravlja: kontinuitet lečenja za pogođene nesrećom u Bariču",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/306415/ministarstvo-prosvete-aktiviralo-sos-liniju-za-podrsku-ugrozenim-stanovnicima-barica/vest",
+   "title": "Ministarstvo prosvete aktiviralo SOS liniju",
+   "spektar": "vlast"
+  },
   {
    "name": "Gradski zavod za javno zdravlje (preko Insajdera)",
    "url": "https://insajder.net/prenosimo/gradski-zavod-za-javno-zdravlje-prati-kvalitet-vode-u-obrenovcu-saopsteni-prvi-preliminarni-rezultati-ispitivanja-vazduha",
