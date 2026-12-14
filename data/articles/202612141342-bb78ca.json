@@ -41,7 +41,7 @@
   "privredna banka beograd krediti bogićević"
  ],
  "published": "2026-12-14T12:42:59.158017+00:00",
- "updated": "2026-12-14T12:42:59.158017+00:00",
+ "updated": "2026-12-14T12:57:55.872386+00:00",
  "sources": [
   {
    "name": "B92",
@@ -66,13 +66,20 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4451520-preminuo-osnivac-farmakoma-miroslav-bogicevic",
    "title": "Preminuo osnivač Farmakoma Miroslav Bogićević",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/preminuo-miroslav-bogicevic/",
+   "title": "Preminuo Miroslav Bogićević",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Preminuo srpski biznismen: Od moćnog vlasnika Farmakoma do velikog poslovnog kraha",
   "Preminuo biznismen Miroslav Bogićević",
   "Preminuo Miroslav Bogićević, vlasnik \"Farmakoma\"",
-  "Preminuo osnivač Farmakoma Miroslav Bogićević"
+  "Preminuo osnivač Farmakoma Miroslav Bogićević",
+  "Preminuo Miroslav Bogićević"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,5 +90,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Preminuo Miroslav Bogićević, osnivač šabačkog koncerna Farmakom MB"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

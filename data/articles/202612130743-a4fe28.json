@@ -45,7 +45,7 @@
   "barič evakuacija"
  ],
  "published": "2026-12-13T06:43:53.610275+00:00",
- "updated": "2026-12-14T12:28:02.045651+00:00",
+ "updated": "2026-12-14T12:57:55.872386+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -136,6 +136,24 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4451508-vlada-crne-gore-daje-dva-miliona-evra-za-pomoc-ugrozenima-u-baricu-oglasio-se-milojko-spajic",
    "title": "Vlada Crne Gore daje dva miliona evra za pomoć ugroženima u Bariču, oglasio se Milojko Spajić",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1634925/crna-gora-pomaze-srbiji-sa-2-miliona-evra",
+   "title": "Milojko Spajić najavio veliku pomoć Srbiji: U pitnaju su milioni evra",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4451535-evroliga-se-oglasila-zbog-zbog-velike-tragedije-u-baricu",
+   "title": "Evroliga se oglasila zbog zbog velike tragedije u Bariču",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/ostali-sportovi/vaterpolo-klub-radnicki-iz-kragujevca-donirao-10-miliona-dinara-za-pomoc-stanovnicima-barica-590287",
+   "title": "Vaterpolo klub Radnički iz Kragujevca donirao 10 miliona dinara za pomoć stanovnicima Bariča",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -153,7 +171,10 @@
   "VK Radnički i KnowIT donirali 10 miliona dinara za pomoć Bariču!",
   "Radnički za pomoć stanovnicima Bariča 10 miliona dinara",
   "VK Radnički donirao 10 miliona dinara za pomoć ugroženima u Bariču",
-  "Vlada Crne Gore daje dva miliona evra za pomoć ugroženima u Bariču, oglasio se Milojko Spajić"
+  "Vlada Crne Gore daje dva miliona evra za pomoć ugroženima u Bariču, oglasio se Milojko Spajić",
+  "Milojko Spajić najavio veliku pomoć Srbiji: U pitnaju su milioni evra",
+  "Evroliga se oglasila zbog zbog velike tragedije u Bariču",
+  "Vaterpolo klub Radnički iz Kragujevca donirao 10 miliona dinara za pomoć stanovnicima Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -172,6 +193,6 @@
    "opis": "Na slici je Đuro Macut, a ta osoba nije u naslovu ni leadu"
   }
  ],
- "novo_od_pisanja": 12,
+ "novo_od_pisanja": 15,
  "boost": 1.6
 }
