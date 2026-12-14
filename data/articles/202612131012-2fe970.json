@@ -44,7 +44,7 @@
   "zadržavanje na granici šid"
  ],
  "published": "2026-12-13T09:12:34.841698+00:00",
- "updated": "2026-12-13T09:12:34.841698+00:00",
+ "updated": "2026-12-14T04:32:10.600263+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,11 +57,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4450654-zatvorena-petlja-vrnjacka-banja-radovi-na-moravskom-koridoru-i-kod-obrenovca-stanje-na-putevima-u-srbiji",
    "title": "Zatvorena petlja Vrnjačka Banja, radovi na Moravskom koridoru i kod Obrenovca: Stanje na putevima u Srbiji",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/srbija/10190482/radovi-na-petlji-kosevi-vrba",
+   "title": "ZATVORENA PETLJA VRNJAČKA BANJA: Od danas do srede radovi na petlji Koševi-Vrba",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Od sutra do srede radovi na petlji Koševi-Vrba, zatvorena petlja Vrnjačka Banja",
-  "Zatvorena petlja Vrnjačka Banja, radovi na Moravskom koridoru i kod Obrenovca: Stanje na putevima u Srbiji"
+  "Zatvorena petlja Vrnjačka Banja, radovi na Moravskom koridoru i kod Obrenovca: Stanje na putevima u Srbiji",
+  "ZATVORENA PETLJA VRNJAČKA BANJA: Od danas do srede radovi na petlji Koševi-Vrba"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +79,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Zatvorena petlja Vrnjačka Banja do 15. decembra, radovi na Moravskom koridoru i putu ka Obrenovcu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

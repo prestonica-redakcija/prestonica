@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4447986-ujutru-mraz-i-poledica-uvece-novo-naoblacenje-sa-snegom-i-kisom-najvisa-dnevna-do-7-c": "2026-12-09T04:20:12.618510+00:00",
-  "https://www.espreso.co.rs/vesti/drustvo/1633887/vremenska-prognoza-za-9-decembar-2026": "2026-12-09T04:20:12.618510+00:00",
   "https://www.espreso.co.rs/vesti/beograd/1633840/iskljucenje-struje-za-9-decembar-2026": "2026-12-09T04:35:19.174220+00:00",
   "https://www.kurir.rs/vesti/srbija/10185365/vandalizam-na-odmoristu-kod-sombora": "2026-12-09T04:35:19.174220+00:00",
   "https://www.kurir.rs/vesti/beograd/10185288/kupus-najprodavaniji-na-veletrznici-beograd-prosle-nedelje": "2026-12-09T04:49:58.693299+00:00",
@@ -11650,18 +11648,15 @@
   "https://www.telegraf.rs/vesti/srbija/4451117-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-14T04:17:09.003252+00:00",
   "https://www.espreso.co.rs/lifestyle/zivot/1634765/dnevni-horoskop-za-ponedeljak-14-decembar": "2026-12-14T04:17:09.003252+00:00",
   "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-danas-oblacno-mestimicno-sa-kisom-i-snegom/": "2026-12-14T04:17:09.003252+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4451120-danas-oblacno-mestimicno-sa-kisom-na-planinama-sneg-temperatura-do-11-stepeni": "2026-12-14T04:17:09.003252+00:00"
+  "https://www.telegraf.rs/vesti/srbija/4451120-danas-oblacno-mestimicno-sa-kisom-na-planinama-sneg-temperatura-do-11-stepeni": "2026-12-14T04:17:09.003252+00:00",
+  "https://www.kurir.rs/planeta/10190700/tragedija-na-muzickom-festivalu-u-sidneju": "2026-12-14T04:32:10.600263+00:00",
+  "https://www.kurir.rs/vesti/srbija/10190482/radovi-na-petlji-kosevi-vrba": "2026-12-14T04:32:10.600263+00:00",
+  "https://www.espreso.co.rs/vesti/drustvo/1634722/sveti-prorok-naum-obicaji-za-danas": "2026-12-14T04:32:10.600263+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-13T13:03+00:00",
-   "novih": 9,
-   "ukupno": 10828,
-   "sekundi": 468.0
-  },
   {
    "vreme": "2026-12-13T13:18+00:00",
    "novih": 11,
@@ -12015,6 +12010,12 @@
    "novih": 1,
    "ukupno": 11020,
    "sekundi": 255.4
+  },
+  {
+   "vreme": "2026-12-14T04:36+00:00",
+   "novih": 0,
+   "ukupno": 11020,
+   "sekundi": 236.9
   }
  ],
  "licnosti_foto": {
@@ -15548,7 +15549,7 @@
    "slug": "odbor-za-finansije-razmatrace-telekom-prinos-na-obveznice-fshxyanqwrq"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -28711,10 +28712,6 @@
   }
  },
  "foto_cache": {
-  "t:gradska opstina vracar": {
-   "t": 1796617356.088141,
-   "items": []
-  },
   "t:srbija open": {
    "t": 1796620076.0048566,
    "items": []
@@ -54867,7 +54864,7 @@
   "yt": "L7gqjGDP_TQ",
   "live": "none",
   "naslov": "KZN predsednika Narodne skupštine koji zamenjuje predsednika Republike Aleksandara Čupića",
-  "provereno": "2026-12-14T04:18:27.789461+00:00",
+  "provereno": "2026-12-14T04:33:00.241800+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-13T16:47:34+00:00",
