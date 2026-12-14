@@ -40,7 +40,7 @@
   "ministarka energetike tehnički mandat"
  ],
  "published": "2026-12-14T13:27:43.119714+00:00",
- "updated": "2026-12-14T13:42:21.778567+00:00",
+ "updated": "2026-12-14T13:57:19.322339+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,25 @@
    "url": "https://beta.rs/content/257675-stanje-u-elektroprivredi-srbije-pred-poslanicima-sednica-skupstinskog-odbora",
    "title": "Stanje u elektroprivredi Srbije pred poslanicima: Sednica skupštinskog odbora",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/pocela-sednica-skupstinskih-odbora-o-stanju-u-elektroprivredi-prisustvuje-dedovic-handanovic",
+   "title": "Počela sednica skupštinskih odbora o stanju u elektroprivredi, prisustvuje Đedović Handanović",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/skupstinski-odbori-raspravljaju-o-stanju-u-elektroprivredi/",
+   "title": "Skupštinski odbori raspravljaju o stanju u elektroprivredi",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Počela sednica skupštinskih odbora o stanju u elektroprivredi, prisustvuje Đedovićeva",
-  "Stanje u elektroprivredi Srbije pred poslanicima: Sednica skupštinskog odbora"
+  "Stanje u elektroprivredi Srbije pred poslanicima: Sednica skupštinskog odbora",
+  "Počela sednica skupštinskih odbora o stanju u elektroprivredi, prisustvuje Đedović Handanović",
+  "Skupštinski odbori raspravljaju o stanju u elektroprivredi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +92,6 @@
    "opis": "Na slici je Dejan Šoškić, a ta osoba nije u naslovu ni leadu"
   }
  ],
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
