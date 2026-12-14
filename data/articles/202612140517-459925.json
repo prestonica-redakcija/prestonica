@@ -39,7 +39,7 @@
   "kiša beograd danas"
  ],
  "published": "2026-12-14T04:17:09.003252+00:00",
- "updated": "2026-12-14T06:01:18.108847+00:00",
+ "updated": "2026-12-14T23:53:07.705137+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -58,12 +58,26 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/306217/u-srbiji-danas-umereno-oblacno-mestimicno-sa-kisom-temperature-do-11-stepeni/vest",
    "title": "U Srbiji danas umereno oblačno, mestimično sa kišom, temperature do 11 stepeni",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/vremeska-prognoza-za-utorak-15-decembar/",
+   "title": "U Srbiji danas oblačno, suvo i hladnije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-suvo-i-hladnije/",
+   "title": "Vreme danas oblačno, suvo i hladnije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Srbiji danas oblačno, mestimično sa kišom i snegom",
   "Danas oblačno, mestimično sa kišom, na planinama sneg, temperatura do 11 stepeni",
-  "U Srbiji danas umereno oblačno, mestimično sa kišom, temperature do 11 stepeni"
+  "U Srbiji danas umereno oblačno, mestimično sa kišom, temperature do 11 stepeni",
+  "U Srbiji danas oblačno, suvo i hladnije",
+  "Vreme danas oblačno, suvo i hladnije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +90,6 @@
   "alt": "people walking on sidewalk with bicycle parked on sidewalk during daytime",
   "link": "https://unsplash.com/@amsterdamian"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
