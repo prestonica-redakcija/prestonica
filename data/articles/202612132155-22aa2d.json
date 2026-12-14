@@ -39,7 +39,7 @@
   "curenje metana rudnik"
  ],
  "published": "2026-12-13T20:55:47.371153+00:00",
- "updated": "2026-12-13T20:55:47.371153+00:00",
+ "updated": "2026-12-14T00:34:08.744172+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,11 +52,18 @@
    "url": "https://www.euronews.rs/svet/fokus/256395/eksplozija-u-rudniku-u-indiji-1-poginuo-60-zarobljeno/vest",
    "title": "Eksplozija u rudniku uglja u Indiji: Jedan rudar poginuo, strahuje se da je 60 zarobljeno",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4451121-eksplozija-u-rudniku-u-indiji-strahuje-se-da-je-60-rudara-zarobljeno",
+   "title": "Tragedija u Indiji: Jedan rudar poginuo, desetine zarobljene posle eksplozije u rudniku uglja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Indija: Jedan rudar poginuo, desetine zarobljene posle eksplozije u rudniku uglja",
-  "Eksplozija u rudniku uglja u Indiji: Jedan rudar poginuo, strahuje se da je 60 zarobljeno"
+  "Eksplozija u rudniku uglja u Indiji: Jedan rudar poginuo, strahuje se da je 60 zarobljeno",
+  "Tragedija u Indiji: Jedan rudar poginuo, desetine zarobljene posle eksplozije u rudniku uglja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Eksplozija u rudniku uglja u Indiji: jedan rudar poginuo, strahuje se da je 60 zarobljeno"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
