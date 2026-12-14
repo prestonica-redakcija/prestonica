@@ -42,7 +42,7 @@
   "fajnal for 2028"
  ],
  "published": "2026-12-14T19:25:14.288025+00:00",
- "updated": "2026-12-14T19:25:14.288025+00:00",
+ "updated": "2026-12-14T19:55:06.832043+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -55,11 +55,32 @@
    "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4451815-evroliga-usvojila-plan-za-sledecu-sezonu-zvezda-i-partizan-u-24-kluba-sistem-takmicenja-kao-u-nba",
    "title": "Evroliga usvojila plan za sledeću sezonu: Zvezda i Partizan u 24 kluba, sistem takmičenja kao u NBA!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/evroliga-24-kluba-prosirenje/",
+   "title": "Evroliga potvrdila proširenje na 24 kluba, dve konferencije i novi plej-in, povratak u Izrael očekuje se u januaru",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/evroliga/revolucija-u-evroligi-donete-istorijske-odluke/",
+   "title": "Revolucija u Evroligi, donete istorijske odluke - spreman novi sistem takmičenja, ovo su promene",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/zvanicno-usvojen-novi-format-evrolige-590321",
+   "title": "ZVANIČNO - Usvojen novi format Evrolige!",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Evroliga donela jako bitne odluke! Proširuje se sistem takmičenja, evo gde će Izraelci igrati u novoj sezoni!",
-  "Evroliga usvojila plan za sledeću sezonu: Zvezda i Partizan u 24 kluba, sistem takmičenja kao u NBA!"
+  "Evroliga usvojila plan za sledeću sezonu: Zvezda i Partizan u 24 kluba, sistem takmičenja kao u NBA!",
+  "Evroliga potvrdila proširenje na 24 kluba, dve konferencije i novi plej-in, povratak u Izrael očekuje se u januaru",
+  "Revolucija u Evroligi, donete istorijske odluke - spreman novi sistem takmičenja, ovo su promene",
+  "ZVANIČNO - Usvojen novi format Evrolige!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +92,7 @@
   "local": false,
   "alt": "people inside the basketball court",
   "link": "https://unsplash.com/@jcgellidon"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
