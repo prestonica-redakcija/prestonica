@@ -1,0 +1,191 @@
+{
+ "vreme": "2026-12-14T05:59:04Z",
+ "stranica": 6,
+ "kvar": 2,
+ "upozorenje": 5,
+ "novih": 0,
+ "reseno": [],
+ "nalazi": [
+  {
+   "id": "8f6322e6ef",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "index.html",
+   "uredjaj": "telefon/light",
+   "opis": "8 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.on 71x30",
+    "button 98x30",
+    "button 114x30",
+    "button 99x30",
+    "a 113x26",
+    "a 126x12",
+    "a 67x20",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-09T05:57:09Z"
+  },
+  {
+   "id": "26432b5bd5",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "vesti/eu-danas-verovatno-usvaja-22-paket-sankcija-rusiji-danska-trazi-stop.html",
+   "uredjaj": "telefon/light",
+   "opis": "5 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "a 113x26",
+    "a 77x29",
+    "a 47x29",
+    "button.pa-ask 221x29",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-12T05:57:25Z"
+  },
+  {
+   "id": "26432b5bd5",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "vesti/beograd-bez-vode-u-delovima-savskog-venca-i-zvezdare-radovi-do-18-sati.html",
+   "uredjaj": "telefon/light",
+   "opis": "5 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "a 113x26",
+    "a 77x29",
+    "a 68x29",
+    "button.pa-ask 221x29",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-12T05:57:25Z"
+  },
+  {
+   "id": "f1d1a22de2",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "index.html",
+   "uredjaj": "telefon/dark",
+   "opis": "8 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.on 71x30",
+    "button 98x30",
+    "button 114x30",
+    "button 99x30",
+    "a 113x26",
+    "a 126x12",
+    "a 67x20",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-09T05:57:09Z"
+  },
+  {
+   "id": "794d889bf1",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "vesti/beograd-bez-vode-u-delovima-savskog-venca-i-zvezdare-radovi-do-18-sati.html",
+   "uredjaj": "telefon/dark",
+   "opis": "5 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "a 113x26",
+    "a 77x29",
+    "a 68x29",
+    "button.pa-ask 221x29",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-12T05:57:25Z"
+  },
+  {
+   "id": "2c55020668",
+   "tezina": "kvar",
+   "vrsta": "komentari",
+   "stranica": "vesti/eu-danas-verovatno-usvaja-22-paket-sankcija-rusiji-danska-trazi-stop.html",
+   "uredjaj": "racunar/light",
+   "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
+   "detalji": [],
+   "novo": false,
+   "prvi_put": "2026-12-12T05:57:25Z"
+  },
+  {
+   "id": "2c55020668",
+   "tezina": "kvar",
+   "vrsta": "komentari",
+   "stranica": "vesti/beograd-bez-vode-u-delovima-savskog-venca-i-zvezdare-radovi-do-18-sati.html",
+   "uredjaj": "racunar/light",
+   "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
+   "detalji": [],
+   "novo": false,
+   "prvi_put": "2026-12-12T05:57:25Z"
+  }
+ ],
+ "brzina": {
+  "index.html": {
+   "telefon/light": 1.18,
+   "telefon/dark": 0.83,
+   "tablet/light": 0.72,
+   "tablet/dark": 0.71,
+   "racunar/light": 0.73
+  },
+  "najnovije.html": {
+   "telefon/light": 0.35,
+   "tablet/light": 0.35,
+   "racunar/light": 0.23
+  },
+  "beograd.html": {
+   "telefon/light": 0.32,
+   "tablet/light": 0.26,
+   "racunar/light": 0.27
+  },
+  "politika.html": {
+   "telefon/light": 0.24,
+   "tablet/light": 0.27,
+   "racunar/light": 0.38
+  },
+  "vesti/eu-danas-verovatno-usvaja-22-paket-sankcija-rusiji-danska-trazi-stop.html": {
+   "telefon/light": 0.54,
+   "tablet/light": 0.6,
+   "racunar/light": 0.55
+  },
+  "vesti/beograd-bez-vode-u-delovima-savskog-venca-i-zvezdare-radovi-do-18-sati.html": {
+   "telefon/light": 0.53,
+   "telefon/dark": 0.31,
+   "tablet/light": 0.45,
+   "tablet/dark": 0.24,
+   "racunar/light": 0.2
+  }
+ },
+ "istorija": [
+  {
+   "vreme": "2026-12-14T05:59:04Z",
+   "kvar": 2,
+   "upozorenje": 5,
+   "novih": 0
+  },
+  {
+   "vreme": "2026-12-13T05:57:03Z",
+   "kvar": 2,
+   "upozorenje": 5,
+   "novih": 0
+  },
+  {
+   "vreme": "2026-12-12T05:57:25Z",
+   "kvar": 4,
+   "upozorenje": 6,
+   "novih": 8
+  },
+  {
+   "vreme": "2026-12-09T05:57:09Z",
+   "kvar": 2,
+   "upozorenje": 5,
+   "novih": 7
+  },
+  {
+   "vreme": "2026-12-08T20:17:27Z",
+   "kvar": 2,
+   "upozorenje": 6,
+   "novih": 8
+  }
+ ]
+}
