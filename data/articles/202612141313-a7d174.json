@@ -36,7 +36,7 @@
   "eksplozija u fabrici barič danas"
  ],
  "published": "2026-12-14T12:13:10.993136+00:00",
- "updated": "2026-12-14T12:13:10.993136+00:00",
+ "updated": "2026-12-14T12:28:02.045651+00:00",
  "sources": [
   {
    "name": "N1",
@@ -49,11 +49,32 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4451499-ugrozeni-su-zivoti-spasilaca-mup-poslao-apel-zbog-koriscenja-dronova-iznad-barica",
    "title": "Ugroženi su životi spasilaca: MUP poslao apel zbog korišćenja dronova iznad Bariča",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/293442/mup-ne-dizite-dronove-iznad-barica/vest",
+   "title": "Hitan apel MUP-a: \"Ne dižite dronove\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/mup-apelovao-da-se-ne-podizu-dronovi-iznad-barica/",
+   "title": "MUP apelovao da se ne podižu dronovi iznad Bariča",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/mup-apelovao-na-medije-i-operatere-dronova-da-ih-ne-podizu-iznad-barica-zbog-bezbednosti-spasilaca/",
+   "title": "MUP apelovao na medije i operatere dronova da ih ne podižu iznad Bariča zbog bezbednosti spasilaca",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "MUP apeluje na medije i operatere dronova da ih ne podižu na području Bariča",
-  "Ugroženi su životi spasilaca: MUP poslao apel zbog korišćenja dronova iznad Bariča"
+  "Ugroženi su životi spasilaca: MUP poslao apel zbog korišćenja dronova iznad Bariča",
+  "Hitan apel MUP-a: \"Ne dižite dronove\"",
+  "MUP apelovao da se ne podižu dronovi iznad Bariča",
+  "MUP apelovao na medije i operatere dronova da ih ne podižu iznad Bariča zbog bezbednosti spasilaca"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +86,7 @@
   "local": false,
   "alt": "fireman looking at fire",
   "link": "https://unsplash.com/@jayrheike"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

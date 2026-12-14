@@ -41,7 +41,7 @@
   "narodna skupština ostavka poslanika danas"
  ],
  "published": "2026-12-14T11:13:48.244643+00:00",
- "updated": "2026-12-14T12:13:10.993136+00:00",
+ "updated": "2026-12-14T12:28:02.045651+00:00",
  "sources": [
   {
    "name": "N1",
@@ -90,6 +90,24 @@
    "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4451493-usvojena-ostavka-radomira-saicica-na-mesto-narodnog-poslanika",
    "title": "Usvojena ostavka Radomira Saičića na mesto narodnog poslanika",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/306352/usvojena-ostavka-radomira-saicica-na-mesto-narodnog-poslanika/vest",
+   "title": "Usvojena ostavka Radomira Saičića na mesto narodnog poslanika",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/256481/odbor-usvojio-ostavku-poslanika-radomira-saicica/vest",
+   "title": "Usvojena ostavka Radomira Saičića na mesto narodnog poslanika",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4451500-novac-od-novcanih-kazni-narodnih-poslanika-preusmeren-za-pomoc-ugrozenima-u-baricu",
+   "title": "Novac od novčanih kazni narodnih poslanika preusmeren za pomoć ugroženima u Bariču",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -100,7 +118,10 @@
   "Usvojena ostavka poslanika Saičića, novac za Štab za vanredne situacije",
   "Novac od kazni poslanicima ide za pomoć Bariču: Odbor usvojio odluku",
   "Konstantovana ostavka Radomira Saičića u Skupštini Srbije",
-  "Usvojena ostavka Radomira Saičića na mesto narodnog poslanika"
+  "Usvojena ostavka Radomira Saičića na mesto narodnog poslanika",
+  "Usvojena ostavka Radomira Saičića na mesto narodnog poslanika",
+  "Usvojena ostavka Radomira Saičića na mesto narodnog poslanika",
+  "Novac od novčanih kazni narodnih poslanika preusmeren za pomoć ugroženima u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -121,8 +142,8 @@
    "opis": "Na slici je Radomir Saičić, a ta osoba nije u naslovu ni leadu"
   }
  ],
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 3,
+ "boost": 1.6,
  "prepisano": "2026-12-14T12:13:10.993136+00:00",
  "verzija": 2
 }
