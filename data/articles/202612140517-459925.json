@@ -39,7 +39,7 @@
   "kiša beograd danas"
  ],
  "published": "2026-12-14T04:17:09.003252+00:00",
- "updated": "2026-12-14T04:17:09.003252+00:00",
+ "updated": "2026-12-14T06:01:18.108847+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4451120-danas-oblacno-mestimicno-sa-kisom-na-planinama-sneg-temperatura-do-11-stepeni",
    "title": "Danas oblačno, mestimično sa kišom, na planinama sneg, temperatura do 11 stepeni",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/306217/u-srbiji-danas-umereno-oblacno-mestimicno-sa-kisom-temperature-do-11-stepeni/vest",
+   "title": "U Srbiji danas umereno oblačno, mestimično sa kišom, temperature do 11 stepeni",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U Srbiji danas oblačno, mestimično sa kišom i snegom",
-  "Danas oblačno, mestimično sa kišom, na planinama sneg, temperatura do 11 stepeni"
+  "Danas oblačno, mestimično sa kišom, na planinama sneg, temperatura do 11 stepeni",
+  "U Srbiji danas umereno oblačno, mestimično sa kišom, temperature do 11 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "alt": "people walking on sidewalk with bicycle parked on sidewalk during daytime",
   "link": "https://unsplash.com/@amsterdamian"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
