@@ -38,17 +38,24 @@
   "akcize na cigarete"
  ],
  "published": "2026-12-13T21:25:24.103576+00:00",
- "updated": "2026-12-13T21:25:24.103576+00:00",
+ "updated": "2026-12-14T07:45:24.433180+00:00",
  "sources": [
   {
    "name": "B92",
    "url": "https://www.b92.net/biz/srbija/vesti/293160/novo-poskupljenje-cigareta-u-srbiji/vest",
    "title": "Ovo su nove cene cigareta širom Srbije: Evo od kada važi poskupljenje",
    "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/nove-cene-cigareta-od-15-decembra/",
+   "title": "Nove cene cigareta od 15. decembra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Ovo su nove cene cigareta širom Srbije: Evo od kada važi poskupljenje"
+  "Ovo su nove cene cigareta širom Srbije: Evo od kada važi poskupljenje",
+  "Nove cene cigareta od 15. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "local": false,
   "alt": "a group of cigarettes sitting on top of a wooden table",
   "link": "https://unsplash.com/@haim_charbit18"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
