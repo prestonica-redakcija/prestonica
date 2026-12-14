@@ -43,7 +43,7 @@
   "samit g20 majami"
  ],
  "published": "2026-12-14T09:44:31.705934+00:00",
- "updated": "2026-12-14T09:44:31.705934+00:00",
+ "updated": "2026-12-14T11:28:35.856695+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,11 +56,25 @@
    "url": "https://nova.rs/vesti/svet/london-optuzuje-moskvu-za-sajber-napad-na-britanski-energetski-sektor-najavljene-nove-sankcije/",
    "title": "London optužuje Moskvu za sajber napad na britanski energetski sektor, najavljene nove sankcije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/306325/peskov-neosnovane-optuzbe-endija-bernama-da-rusija-vrsi-sajber-napade/vest",
+   "title": "Peskov: Neosnovane optužbe Endija Bernama da Rusija vrši sajber napade",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/barnam-optuzuje-moskvu-za-sajber-napad-na-energetski-sektor-rusija-negira/",
+   "title": "Barnam optužuje Moskvu za sajber-napad na energetski sektor, Rusija negira",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Bernam: London gotovo siguran da iza sajber napada na energetski sektor u junu stoji Rusija",
-  "London optužuje Moskvu za sajber napad na britanski energetski sektor, najavljene nove sankcije"
+  "London optužuje Moskvu za sajber napad na britanski energetski sektor, najavljene nove sankcije",
+  "Peskov: Neosnovane optužbe Endija Bernama da Rusija vrši sajber napade",
+  "Barnam optužuje Moskvu za sajber-napad na energetski sektor, Rusija negira"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +85,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Bernam: London gotovo siguran da je FSB u junu napala britanski energetski sektor"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
