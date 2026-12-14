@@ -38,7 +38,7 @@
   "naplatne stanice gužve danas"
  ],
  "published": "2026-12-13T06:28:59.897768+00:00",
- "updated": "2026-12-14T17:55:54.818421+00:00",
+ "updated": "2026-12-14T18:10:42.785048+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -63,13 +63,20 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4451766-na-granicnim-prelazima-nema-zadrzavanja-za-putnicka-vozila-teretna-cekaju-do-3-sata",
    "title": "Na graničnim prelazima nema zadržavanja za putnička vozila, teretna čekaju do 3 sata",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/306499/na-granicnim-prelazima-nema-zadrzavanja-za-putnicka-vozila-teretna-cekaju-do-tri-sata/vest",
+   "title": "Na graničnim prelazima nema zadržavanja za putnička vozila, teretna čekaju do tri sata",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Zadržavanja samo za teretnjake na izlazu na Batrovcima i Šidu, putevi prohodni",
   "AMSS: Teretnjaci čekaju po dva sata na izlazu iz zemlje na graničnim prelazima Batrovci i Šid",
   "Zadržavanja za teretnjake na izlazu na graničnim prelazima, najduže četiri sata na Šidu",
-  "Na graničnim prelazima nema zadržavanja za putnička vozila, teretna čekaju do 3 sata"
+  "Na graničnim prelazima nema zadržavanja za putnička vozila, teretna čekaju do 3 sata",
+  "Na graničnim prelazima nema zadržavanja za putnička vozila, teretna čekaju do tri sata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +88,6 @@
   "local": true,
   "alt": "Granični prelazi Batrovci i Šid: teretnjaci čekaju do dva sata, putnička vozila bez zadržavanja"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
