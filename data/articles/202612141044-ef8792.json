@@ -3,22 +3,22 @@
  "slug": "prekid-u-radu-instagrama-fejsbuka-i-whatsapp-a-problemi-prijavljeni",
  "kind": "vest",
  "section": "svet",
- "headline": "Prekid u radu Instagrama, Fejsbuka i WhatsApp-a: problemi prijavljeni širom sveta",
- "lead": "Desetine hiljada korisnika širom sveta prijavilo je u ponedeljak, 14. decembra, probleme sa pristupom Fejsbuku, Instagramu i WhatsApp-u, prema podacima sajta Downdetector. Kompanija Meta saopštila je da radi na rešavanju problema.",
+ "headline": "Meta: prekid rada Instagrama, Fejsbuka i WhatsApp-a izazvao interni kvar, ne sajber-napad",
+ "lead": "Kompanija Meta saopštila je da je višesatni prekid rada Instagrama, Fejsbuka, Mesindžera i WhatsApp-a u ponedeljak, 14. decembra, izazvao tehnički problem u internom sistemu, a ne sajber-napad. Kvar je otklonjen, a servisi ponovo rade.",
  "body": [
-  "Prema podacima sajta za praćenje prekida rada Downdetector, više od 40.000 korisnika prijavilo je tokom ranih jutarnjih sati probleme sa Instagramom. Korisnici su imali poteškoća sa korišćenjem aplikacije, pristupom vremenskim linijama i objavljivanjem sadržaja, javljaju Tanjug i Telegraf.",
-  "Skoro 12.000 korisnika prijavilo je smetnje u radu WhatsApp-a. Stranica sa statusom kompanije Meta, kako prenosi britanski Gardijan, pokazivala je „velike poremećaje“ u nekoliko funkcija njene poslovne platforme, među kojima su marketinške poruke. Kasnije su svi problemi na toj stranici označeni kao rešeni, navodi Telegraf.",
-  "Telegraf, pozivajući se na Ubrzanje.rs i Tanjug, navodi da prekid nije bio ograničen na jedno tržište. Korisnici u Australiji počeli su da prijavljuju probleme među prvima, više od 40.000 korisnika prijavilo je probleme u SAD, a hiljade u Velikoj Britaniji. Bi-Bi-Si je izvestio i o problemima u Indiji. Korisnici Mesindžera i WhatsApp-a žalili su se na probleme sa porukama i glasovnim pozivima.",
-  "Meta je saopštila da je svesna da „neki ljudi imaju problema sa pristupom Meta platformama“. Portparol kompanije rekao je da se trude da što pre vrate stvari u normalu i izvinio se zbog neprijatnosti. Obim i okolnosti prekida, prema Telegrafu, još nisu bili jasni.",
-  "Telegraf navodi i da nema naznaka da je incident povezan sa nedavnim talasom sajber napada. Pominje se niz nedavnih digitalnih incidenata: prekid globalne Majkrosoftove usluge zbog kojeg je indijska kompanija IndiGo otkazala više od 230 letova, kao i napadi na britanske trgovinske lance i curenje podataka kod više kompanija. Za sada nije saopšteno da je to povezano sa prekidom u radu Metinih mreža."
+  "Endi Stoun, potpredsednik Mete za komunikacije, izjavio je, kako navodi Kurir, da je uzrok bio tehnički problem u internom sistemu i izričito naglasio da incident nije posledica sajber-napada. Potvrdio je da je kvar otklonjen i izvinio se korisnicima. Ranije je, prema Telegrafu, bilo nejasno šta je uzrok prekida i da li je povezan sa nedavnim talasom sajber napada.",
+  "Prema Kuriru, prekid je trajao duže od dva sata i pogodio je korisnike u Indiji i drugim delovima sveta. Prema podacima sajta Downdetector, Instagram je imao najviše prijava, oko 33.000, dok su ranije objave Tanjuga i Telegrafa navodile više od 40.000 prijava tokom ranih jutarnjih sati. Brojke se razlikuju zavisno od trenutka merenja. Facebook je imao oko 5.000 prijava, a Messenger oko 600.",
+  "Kod Instagrama je, prema Kuriru, oko 53 odsto prijavljenih imalo problem sa aplikacijom, 23 odsto sa pristupom sadržaju, a 15 odsto sa objavljivanjem. Kod WhatsApp-a je 69 odsto korisnika prijavilo probleme sa slanjem poruka, 27 odsto sa pristupom aplikaciji, a dva odsto sa glasovnim pozivima. Korisnici su navodili i probleme sa slanjem fotografija, video-snimaka i dokumenata.",
+  "Prekid je pogodio i poslovnu komunikaciju. Meta je potvrdila da je ispravka za ozbiljne probleme sa slanjem poruka preko WhatsApp Cloud API sistema uspešno primenjena. Kako je ranije prenosio Gardijan, Metina stranica sa statusom beležila je velike poremećaje u funkcijama poslovne platforme, među kojima su marketinške poruke. Telegraf, pozivajući se na Ubrzanje.rs i Tanjug, navodi da su problemi prijavljeni u Australiji, SAD, Velikoj Britaniji i Indiji.",
+  "Kurir navodi da Meta nije objavila koja je komponenta internog sistema izazvala kvar niti dodatno tehničko objašnjenje, pa su precizni detalji ostali nepoznati."
  ],
  "tags": [
   "Meta",
   "Instagram",
   "WhatsApp",
   "Fejsbuk",
-  "Downdetector",
-  "prekid rada"
+  "prekid rada",
+  "Downdetector"
  ],
  "people": [],
  "places": [
@@ -42,7 +42,7 @@
   "whatsapp ne šalje poruke"
  ],
  "published": "2026-12-14T09:44:31.705934+00:00",
- "updated": "2026-12-14T11:28:35.856695+00:00",
+ "updated": "2026-12-14T14:27:08.028297+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -73,6 +73,12 @@
    "url": "https://www.tanjug.rs/ekonomija/kompanije/306320/meta-ponovo-uspostavila-rad-instagrama-fejsbuka-i-vocapa-posle-globalnog-prekida/vest",
    "title": "Meta ponovo uspostavila rad Instagrama, Fejsbuka i Vocapa posle globalnog prekida",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/vesti/10191774/uzrok-visesatnog-prekida-rada-whatsappa-i-instagrama",
+   "title": "WhatsApp, Instagram i Facebook ponovo rade: Meta objasnila šta je izazvalo prekid",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -80,7 +86,8 @@
   "Društvene mreže pale: Desetine hiljada korisnika prijavljuje probleme",
   "Problemi u pristupu Facebooku i Instagramu širom svijeta",
   "Problemi na platformama Instagram, Facebook i WhatsApp širom sveta, oglasila se Meta",
-  "Meta ponovo uspostavila rad Instagrama, Fejsbuka i Vocapa posle globalnog prekida"
+  "Meta ponovo uspostavila rad Instagrama, Fejsbuka i Vocapa posle globalnog prekida",
+  "WhatsApp, Instagram i Facebook ponovo rade: Meta objasnila šta je izazvalo prekid"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,6 +100,8 @@
   "alt": "black iphone 4 on brown wooden table",
   "link": "https://unsplash.com/@dole777"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 0,
+ "boost": 1.32,
+ "prepisano": "2026-12-14T14:27:08.028297+00:00",
+ "verzija": 2
 }
