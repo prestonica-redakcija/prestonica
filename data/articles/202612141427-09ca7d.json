@@ -44,17 +44,24 @@
   "cena nafte danas"
  ],
  "published": "2026-12-14T13:27:43.119714+00:00",
- "updated": "2026-12-14T13:27:43.119714+00:00",
+ "updated": "2026-12-14T14:12:15.674258+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/biznis/britis-petroleum-okoncava-poslovanje-u-severnom-moru-prodali-poslovanje-britanskoj-kompaniji/",
    "title": "Britiš petroleum okončava poslovanje u Severnom moru: Prodali poslovanje britanskoj kompaniji",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/bp-okoncava-poslovanje-u-severnom-moru/",
+   "title": "BP okončava poslovanje u Severnom moru",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Britiš petroleum okončava poslovanje u Severnom moru: Prodali poslovanje britanskoj kompaniji"
+  "Britiš petroleum okončava poslovanje u Severnom moru: Prodali poslovanje britanskoj kompaniji",
+  "BP okončava poslovanje u Severnom moru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +72,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "BP prodaje poslovanje u Severnom moru kompaniji Serika za do 3,6 milijardi dolara"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
