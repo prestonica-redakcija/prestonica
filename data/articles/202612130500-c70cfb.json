@@ -36,17 +36,24 @@
   "dinar dolar kurs decembar 2026"
  ],
  "published": "2026-12-13T04:00:32.274209+00:00",
- "updated": "2026-12-13T04:00:32.274209+00:00",
+ "updated": "2026-12-14T04:02:18.737439+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/biznis/novac/256217/kurs-evra-za-nedelju-i-ponedeljak-zvanicna-kursna-lista-nbs/vest",
    "title": "Dinar nastavlja da slabi u odnosu na američki dolar: Kurs evra stabilan, NBS objavila novu kursnu listu",
    "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/novac/256321/kurs-evra-danas-vrednost-dinara-prema-evru-i-dolaru/vest",
+   "title": "Kurs evra danas bez većih promena: Dinar stabilan, ali nastavlja da slabi u odnosu na dolar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Dinar nastavlja da slabi u odnosu na američki dolar: Kurs evra stabilan, NBS objavila novu kursnu listu"
+  "Dinar nastavlja da slabi u odnosu na američki dolar: Kurs evra stabilan, NBS objavila novu kursnu listu",
+  "Kurs evra danas bez većih promena: Dinar stabilan, ali nastavlja da slabi u odnosu na dolar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -57,5 +64,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Kurs evra u ponedeljak 117,7475 dinara, dolara 109,1569 prema listi NBS"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
