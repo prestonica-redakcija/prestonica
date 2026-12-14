@@ -40,7 +40,7 @@
   "hala beogradski sajam smeštaj"
  ],
  "published": "2026-12-14T17:55:54.818421+00:00",
- "updated": "2026-12-14T18:10:42.785048+00:00",
+ "updated": "2026-12-14T18:25:29.556674+00:00",
  "sources": [
   {
    "name": "N1",
@@ -59,12 +59,26 @@
    "url": "https://www.danas.rs/vesti/drustvo/na-beogradskom-sajmu-boravi-231-osoba-iz-barica/",
    "title": "Glavaš: U halama Beogradskog sajma trenutno boravi 231 osoba iz Bariča",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/glavas-trenutno-u-halama-beogradskog-sajma-boravi-231-osoba-iz-barica/",
+   "title": "Glavaš: Trenutno u halama Beogradskog sajma boravi 231 osoba iz Bariča",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/cupic-u-obilasku-beogradskog-sajma-gde-su-smestene-porodice-iz-barica-glavas-trenutno-ovde-boravi-231-osoba/",
+   "title": "Čupić u obilasku Beogradskog sajma gde su smeštene porodice iz Bariča, Glavaš: Trenutno ovde boravi 231 osoba",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Glavaš: U halama Beogradskog sajma boravi 231 osoba iz Bariča",
   "Darko Glavaš: Na Beogradskom sajmu trenutno boravi 231 osoba iz Bariča",
-  "Glavaš: U halama Beogradskog sajma trenutno boravi 231 osoba iz Bariča"
+  "Glavaš: U halama Beogradskog sajma trenutno boravi 231 osoba iz Bariča",
+  "Glavaš: Trenutno u halama Beogradskog sajma boravi 231 osoba iz Bariča",
+  "Čupić u obilasku Beogradskog sajma gde su smeštene porodice iz Bariča, Glavaš: Trenutno ovde boravi 231 osoba"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +90,6 @@
   "local": true,
   "alt": "Na Beogradskom sajmu smešteno 231 osoba pogođena eksplozijom u Bariču"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
