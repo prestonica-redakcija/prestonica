@@ -42,7 +42,7 @@
   "barič nesreća danas"
  ],
  "published": "2026-12-13T11:26:37.248947+00:00",
- "updated": "2026-12-14T12:13:10.993136+00:00",
+ "updated": "2026-12-14T18:40:25.234858+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -61,12 +61,19 @@
    "url": "https://ona.telegraf.rs/ona-price/4451489-oglasila-se-devojka-iz-barica-nakon-tragedije-ljudi-se-plase-da-napuste-svoje-domove",
    "title": "Oglasila se devojka iz Bariča nakon tragedije: \"Ljudi se plaše da napuste svoje domove\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/jetset/vesti-jetset/4451788-bora-santana-smestio-u-svoju-kucu-porodicu-iz-barica-sa-bebom-od-dva-meseca-imaju-sve-sto-im-je-potrebno",
+   "title": "Bora Santana smestio u svoju kuću porodicu iz Bariča sa bebom od dva meseca: \"Imaju sve što im je potrebno\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "BORA SANTANA NUDI DVE KUĆE ZA LJUDE IZ BARIČA: Otvara vrata svojih nekretnina: Javite mi se u privatnoj poruci",
   "Nakon tragedije u Bariču pružio ruku pomoći: Bora Santana otvorio vrata svojih domova za nekoliko porodica",
-  "Oglasila se devojka iz Bariča nakon tragedije: \"Ljudi se plaše da napuste svoje domove\""
+  "Oglasila se devojka iz Bariča nakon tragedije: \"Ljudi se plaše da napuste svoje domove\"",
+  "Bora Santana smestio u svoju kuću porodicu iz Bariča sa bebom od dva meseca: \"Imaju sve što im je potrebno\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "local": true,
   "alt": "Bora Santana i Marija Šerifović nude smeštaj porodicama iz Bariča posle eksplozije"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
