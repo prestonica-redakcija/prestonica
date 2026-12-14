@@ -38,7 +38,7 @@
   "cena zlata danas"
  ],
  "published": "2026-12-14T09:29:36.152220+00:00",
- "updated": "2026-12-14T09:29:36.152220+00:00",
+ "updated": "2026-12-14T09:44:31.705934+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,11 +51,18 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1680539/nafta-85-dolara-evropski-indeksi-porastu-ceka-odluka-ecb-kamatama",
    "title": "NAFTA 85 DOLARA: Evropski indeksi u porastu - čeka se odluka ECB o kamatama",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4451271-cena-nafte-nastavlja-da-raste",
+   "title": "Cena nafte nastavlja da raste",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Evropski indeksi u blagom porastu, nafta Brent 85 dolara, u fokusu odluka Evropske centralne banke o kamatama",
-  "NAFTA 85 DOLARA: Evropski indeksi u porastu - čeka se odluka ECB o kamatama"
+  "NAFTA 85 DOLARA: Evropski indeksi u porastu - čeka se odluka ECB o kamatama",
+  "Cena nafte nastavlja da raste"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Evropske berze blago rastu, nafta Brent preko 85 dolara, čeka se odluka ECB"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

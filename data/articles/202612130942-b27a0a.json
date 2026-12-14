@@ -38,7 +38,7 @@
   "rat u ukrajini 13. decembar"
  ],
  "published": "2026-12-13T08:42:51.737075+00:00",
- "updated": "2026-12-13T20:26:00.059263+00:00",
+ "updated": "2026-12-14T09:44:31.705934+00:00",
  "sources": [
   {
    "name": "N1",
@@ -81,6 +81,18 @@
    "url": "https://insajder.net/prenosimo/finska-se-protivi-ukrajinskim-napadima-na-ruske-brodove-u-baltickom-moru",
    "title": "Finska se protivi ukrajinskim napadima na ruske brodove u Baltičkom moru",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257659-ruske-vlasti-tvrde-da-su-na-crnom-moru-pogodile-cetiri-teretna-broda",
+   "title": "Ruske vlasti tvrde da su na Crnom moru pogodile četiri teretna broda",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/pogodjena-cetiri-teretna-broda-u-crnom-moru-tvrde-ruske-vlasti/",
+   "title": "Pogođena četiri teretna broda u Crnom moru, tvrde ruske vlasti",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -90,7 +102,9 @@
   "Ruske snage pogodile tri teretna broda u blizini Odese",
   "Rusija napala tri teretna broda u Crnom moru kod luke Odesa",
   "Finska se protivi ukrajinskim napadima na ruske brodove u Baltičkom moru",
-  "Finska se protivi ukrajinskim napadima na ruske brodove u Baltičkom moru"
+  "Finska se protivi ukrajinskim napadima na ruske brodove u Baltičkom moru",
+  "Ruske vlasti tvrde da su na Crnom moru pogodile četiri teretna broda",
+  "Pogođena četiri teretna broda u Crnom moru, tvrde ruske vlasti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,8 +116,8 @@
   "local": true,
   "alt": "Rusija tvrdi da je dronovima pogodila tri teretna broda kod Odese"
  },
- "novo_od_pisanja": 2,
- "boost": 1.48,
+ "novo_od_pisanja": 4,
+ "boost": 1.6,
  "prepisano": "2026-12-13T09:57:09.298534+00:00",
  "verzija": 2
 }

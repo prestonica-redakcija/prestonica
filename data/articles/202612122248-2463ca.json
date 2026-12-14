@@ -41,7 +41,7 @@
   "prva iskra barič tragedija"
  ],
  "published": "2026-12-12T21:48:25.344564+00:00",
- "updated": "2026-12-13T20:26:00.059263+00:00",
+ "updated": "2026-12-14T09:44:31.705934+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -120,6 +120,12 @@
    "url": "https://balkans.aljazeera.net/news/balkan/2026/12/13/bivsi-nacelnik-uprave-za-odbranu-gradjani-srbije-nisu-spremni-za-vanredne-situacije?traffic_source=rss",
    "title": "Bivši načelnik Uprave za odbranu: Građani Srbije nisu spremni za vanredne situacije",
    "spektar": "centar"
+  },
+  {
+   "name": "Južne vesti",
+   "url": "https://www.juznevesti.com/drustvo/studenti-obustavlja-se-prikupljanje-donacija-u-nisu/",
+   "title": "Studenti: Obustavlja se prikupljanje donacija u Nišu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -135,7 +141,8 @@
   "Nekadašnji bek Crvene zvezde se oglasio zbog tragedije u Bariču i ponudio pomoć, reagovao i slavni reprezentativac Srbije u košarci",
   "Nekadašnji bek Crvene zvezde se oglasio zbog tragedije u Bariču i ponudio pomoć, reagovao i slavni reprezentativac Srbije u košarci",
   "Nekadašnji fudbaler Crvene zvezde Milan Gajić pokazao veliku humanost i ponudio pomoć ugroženima nakon tragedije u Bariču",
-  "Bivši načelnik Uprave za odbranu: Građani Srbije nisu spremni za vanredne situacije"
+  "Bivši načelnik Uprave za odbranu: Građani Srbije nisu spremni za vanredne situacije",
+  "Studenti: Obustavlja se prikupljanje donacija u Nišu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -150,5 +157,7 @@
   "alt": "Novak Đoković nudi pomoć porodicama stradalim u eksplozijama u Bariču"
  },
  "prepisano": "2026-12-13T20:26:00.059263+00:00",
- "verzija": 9
+ "verzija": 9,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
