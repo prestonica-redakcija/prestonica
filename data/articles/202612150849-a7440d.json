@@ -35,7 +35,7 @@
   "njujork avion nesreća danas"
  ],
  "published": "2026-12-15T07:49:00.203902+00:00",
- "updated": "2026-12-15T08:18:46.579922+00:00",
+ "updated": "2026-12-15T09:03:27.109813+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,13 +60,20 @@
    "url": "https://nova.rs/vesti/svet/video-sudar-dva-aviona-na-aerodromu-u-njujorku-ima-povredjenih/",
    "title": "VIDEO Sudar dva aviona na aerodromu u Njujorku, ima povređenih",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4452017-dva-putnicka-aviona-sudarila-se-na-pisti-aerodroma-u-njujorku-naredjena-hitna-evakuacija",
+   "title": "Dva putnička aviona sudarila se na pisti aerodroma u Njujorku: Naređena hitna evakuacija",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Tri osobe lakše povređene u sudaru dva aviona na aerodromu u Njujorku",
   "Sudar dva aviona na aerodromu u Njujorku VIDEO",
   "Dva aviona sudarila se na aerodromu: Troje povređenih u incidentu u Njujorku (VIDEO)",
-  "VIDEO Sudar dva aviona na aerodromu u Njujorku, ima povređenih"
+  "VIDEO Sudar dva aviona na aerodromu u Njujorku, ima povređenih",
+  "Dva putnička aviona sudarila se na pisti aerodroma u Njujorku: Naređena hitna evakuacija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "local": true,
   "alt": "Sudar dva aviona na aerodromu Kenedi u Njujorku, tri osobe lakše povređene"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

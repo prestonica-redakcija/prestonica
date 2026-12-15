@@ -39,7 +39,7 @@
   "kristin lagard novčanice"
  ],
  "published": "2026-12-14T20:24:48.859418+00:00",
- "updated": "2026-12-15T08:48:43.672321+00:00",
+ "updated": "2026-12-15T09:03:27.109813+00:00",
  "sources": [
   {
    "name": "B92",
@@ -82,6 +82,18 @@
    "url": "https://biznis.rs/vesti/eu/ecb-danas-predstavlja-izgled-novih-evro-novcanica/",
    "title": "ECB danas predstavlja izgled novih evro novčanica",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/novcanik/4452025-konacno-je-pala-odluka-kako-ce-izgledati-nove-novcanice-evra-gotovo-10-miliona-ljudi-ucestvovalo-u-glasanju",
+   "title": "Konačno je pala odluka kako će izgledati nove novčanice evra: Gotovo 10 miliona ljudi učestvovalo u glasanju",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/prica-se/pogledajte-kako-ce-izgledati-novi-evri-foto/",
+   "title": "Pogledajte kako će izgledati novi evri FOTO",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -91,7 +103,9 @@
   "ECB predstavila kako će ubuduće izgledati novčanice – ptice na novim evrima",
   "Evropska centralna banka predstavlja konačni dizajn novih evro novčanica",
   "Kako će izgledati nove novčanice eura",
-  "ECB danas predstavlja izgled novih evro novčanica"
+  "ECB danas predstavlja izgled novih evro novčanica",
+  "Konačno je pala odluka kako će izgledati nove novčanice evra: Gotovo 10 miliona ljudi učestvovalo u glasanju",
+  "Pogledajte kako će izgledati novi evri FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -103,8 +117,8 @@
   "local": true,
   "alt": "ECB izabrala dizajn novih evro novčanica: ptice, reke i institucije EU"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 2,
+ "boost": 1.56,
  "prepisano": "2026-12-15T08:48:43.672321+00:00",
  "verzija": 2
 }
