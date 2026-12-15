@@ -44,7 +44,7 @@
   "cena nafte danas"
  ],
  "published": "2026-12-14T13:27:43.119714+00:00",
- "updated": "2026-12-14T14:12:15.674258+00:00",
+ "updated": "2026-12-15T11:02:37.456158+00:00",
  "sources": [
   {
    "name": "N1",
@@ -57,11 +57,18 @@
    "url": "https://biznis.rs/vesti/bp-okoncava-poslovanje-u-severnom-moru/",
    "title": "BP okončava poslovanje u Severnom moru",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/nba/293664/lejkersi-ostaju-bez-milijarde-dolara-gasi-se-spectrum-sportsnet/vest",
+   "title": "Lejkersi ostaju bez više od milijardu dolara?!",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Britiš petroleum okončava poslovanje u Severnom moru: Prodali poslovanje britanskoj kompaniji",
-  "BP okončava poslovanje u Severnom moru"
+  "BP okončava poslovanje u Severnom moru",
+  "Lejkersi ostaju bez više od milijardu dolara?!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +80,6 @@
   "local": true,
   "alt": "BP prodaje poslovanje u Severnom moru kompaniji Serika za do 3,6 milijardi dolara"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
