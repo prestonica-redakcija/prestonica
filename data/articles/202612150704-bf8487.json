@@ -48,7 +48,7 @@
   "stanje na putevima 15. decembar"
  ],
  "published": "2026-12-15T06:04:54.566132+00:00",
- "updated": "2026-12-15T06:34:47.171671+00:00",
+ "updated": "2026-12-15T07:19:19.052861+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,11 +61,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4451949-na-putevima-sneg-do-pet-centimetara-oprez-zbog-poledice-i-odrona",
    "title": "Na putevima sneg do pet centimetara: Oprez zbog poledice i odrona",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/putevi-srbije-na-putevima-sneg-do-pet-centimetara-oprez-zbog-poledice-i-odrona",
+   "title": "Putevi Srbije: Na putevima sneg do pet centimetara, oprez zbog poledice i odrona",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Na putevima sneg do pet centimetara, oprez zbog poledice i odrona",
-  "Na putevima sneg do pet centimetara: Oprez zbog poledice i odrona"
+  "Na putevima sneg do pet centimetara: Oprez zbog poledice i odrona",
+  "Putevi Srbije: Na putevima sneg do pet centimetara, oprez zbog poledice i odrona"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,6 +84,6 @@
   "local": true,
   "alt": "Putevi Srbije: sneg do pet centimetara, oprez zbog poledice, odrona i magle"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
