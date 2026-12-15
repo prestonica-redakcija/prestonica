@@ -222,3 +222,64 @@
 .ptv .capt{display:block;max-height:132px}
 .ptv .cap{display:block;text-align:center}
 .ptv .capt{display:inline;max-height:none;padding:6px 20px;border-radius:10px;line-height:1.62;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-wrap:balance}
+
+/* Dnevnik Prestonice: studio bez lica. Levo veliki ekran (snimak ili fotografija priče),
+   desno red emisije, dole natpis priče. Ništa se ne preklapa: ekran 196-848, natpis 872-982, traka od 1002. */
+.ptv .dn-beam{position:absolute;inset:0;pointer-events:none;background:
+  linear-gradient(115deg,transparent 0 30%,rgba(120,160,255,.06) 38%,transparent 46%),
+  linear-gradient(65deg,transparent 0 58%,rgba(224,40,62,.05) 64%,transparent 70%),
+  linear-gradient(0deg,rgba(255,255,255,.035),transparent 14%);animation:ptv-beam 18s ease-in-out infinite alternate}
+@keyframes ptv-beam{from{transform:translate3d(-2%,0,0)}to{transform:translate3d(2%,0,0)}}
+.ptv .dn-wall{position:absolute;left:var(--m);top:196px;width:1160px;height:652px;border-radius:22px;padding:6px;
+  background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,.04) 40%,rgba(255,255,255,.1));
+  box-shadow:0 50px 120px -40px rgba(0,0,0,.8),0 0 90px -10px rgba(70,110,255,.22);animation:ptv-wall .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ptv-wall{from{opacity:0;transform:scale(.975)}to{opacity:1;transform:none}}
+.ptv .dn-wall .scr{position:relative;width:100%;height:100%;border-radius:17px;overflow:hidden;background:#000}
+.ptv .dn-wall .bgimg{inset:0}
+.ptv .dn-wall video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ptv .dn-wall .scr::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.06),transparent 30%),linear-gradient(0deg,rgba(5,9,19,.55),transparent 28%);pointer-events:none}
+.ptv .dn-wall .tag{position:absolute;left:22px;bottom:20px;z-index:2;max-width:calc(100% - 44px);padding:7px 14px;border-radius:8px;background:rgba(5,9,19,.72);font:600 18px/1.2 "Inter Tight";color:#dbe2f3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ptv .dn-rail{position:absolute;left:1288px;right:var(--m);top:196px;height:652px;display:grid;grid-template-rows:auto auto minmax(0,1fr);padding:30px 30px 24px;border-radius:22px;
+  background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03));box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 30px 60px -30px rgba(0,0,0,.6)}
+.ptv .dn-cap{display:flex;align-items:baseline;gap:16px}
+.ptv .dn-cap b{font:800 52px/1 "Playfair Display",Georgia,serif}
+.ptv .dn-cap span{font:700 15px/1 "Inter Tight";letter-spacing:.42em;color:var(--red2)}
+.ptv .dn-d{display:flex;align-items:center;justify-content:space-between;margin:14px 0 18px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.12);font:500 21px "Inter Tight";color:var(--mut)}
+.ptv .dn-d span::first-letter{text-transform:uppercase}
+.ptv .eq{display:flex;align-items:flex-end;gap:4px;height:26px}
+.ptv .eq i{width:5px;height:100%;border-radius:2px;background:var(--red2);transform:scaleY(.18);transform-origin:bottom;transition:transform .4s}
+.ptv .eq.on i{animation:ptv-eq .9s ease-in-out infinite alternate}
+.ptv .eq.on i:nth-child(2){animation-delay:-.3s}.ptv .eq.on i:nth-child(3){animation-delay:-.6s}.ptv .eq.on i:nth-child(4){animation-delay:-.15s}.ptv .eq.on i:nth-child(5){animation-delay:-.45s}
+@keyframes ptv-eq{0%{transform:scaleY(.2)}50%{transform:scaleY(1)}100%{transform:scaleY(.45)}}
+.ptv .dn-ro{list-style:none;margin:0;padding:0;display:grid;gap:6px;min-height:0}
+.ptv .dn-ro li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;min-height:0;padding:0 14px;border-radius:12px;font:600 21px/1.22 "Inter Tight";color:#dbe2f3;transition:background .5s,opacity .5s}
+.ptv .dn-ro li em{font:700 18px "Inter Tight";font-style:normal;font-variant-numeric:tabular-nums;color:var(--mut)}
+.ptv .dn-ro li.d{opacity:.4}
+.ptv .dn-ro li.c{background:var(--red);color:#fff;animation:ptv-up .6s cubic-bezier(.2,.8,.2,1) both}
+.ptv .dn-ro li.c em{color:#fff}
+.ptv .dn-l3{position:absolute;left:var(--m);right:var(--m);top:872px;height:110px;display:grid;grid-template-columns:auto minmax(0,1fr) 330px;align-items:stretch;border-radius:16px;overflow:hidden;background:#fff;color:var(--navy);box-shadow:0 30px 60px -30px rgba(0,0,0,.7);animation:ptv-in .8s .15s cubic-bezier(.2,.8,.2,1) both}
+.ptv .dn-rub{display:flex;align-items:center;padding:0 30px;background:var(--red);color:#fff;font:800 22px/1 "Inter Tight";letter-spacing:.08em;text-transform:uppercase}
+.ptv .dn-hl{align-self:center;padding:0 34px;font:800 40px/1.14 "Inter Tight";letter-spacing:-.012em}
+.ptv .dn-src{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:0 28px;background:var(--navy);color:#fff}
+.ptv .dn-src small{font:600 15px "Inter Tight";letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.ptv .dn-src b{font:700 22px/1.2 "Inter Tight"}
+.ptv .dn-uvod,.ptv .dn-kraj{position:absolute;left:var(--m);right:var(--m);top:200px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.ptv .dn-mk{width:132px;height:132px}
+.ptv .dn-big{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:26px}
+.ptv .dn-big b{font:800 150px/1 "Playfair Display",Georgia,serif;letter-spacing:-.01em}
+.ptv .dn-big span{display:flex;align-items:center;gap:18px;font:700 26px/1 "Inter Tight";letter-spacing:.6em;padding-left:.6em}
+.ptv .dn-big .uline{--w:120px}
+.ptv .dn-dt{margin-top:26px;font:500 32px "Inter Tight";color:var(--mut)}
+.ptv .dn-dt::first-letter{text-transform:uppercase}
+.ptv .dn-teas{position:absolute;left:var(--m);right:var(--m);top:700px;height:276px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.ptv .dn-tc{display:grid;grid-template-rows:minmax(0,1fr) auto;border-radius:18px;overflow:hidden;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.ptv .dn-tc .ph{background:#13204a center/cover}
+.ptv .dn-tc p{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;margin:0;padding:16px 22px;font:600 24px/1.25 "Inter Tight"}
+.ptv .dn-tc em{font:800 22px "Inter Tight";font-style:normal;color:var(--red2)}
+.ptv .dn-kraj{top:250px}
+.ptv .dn-kraj .dn-big b{font-size:96px}
+.ptv .dn-kraj p{margin:36px 0 0;font:500 34px/1.35 "Inter Tight";color:#cdd5ea}
+.ptv .dn-kraj p b{color:#fff}
+.ptv .dn-nx{display:flex;align-items:center;gap:16px;margin-top:40px;padding:20px 30px;border-radius:16px;background:var(--red);font:700 30px "Inter Tight"}
+.ptv .dn-nx .ico{font-size:38px}
+@media (prefers-reduced-motion:reduce){.ptv .dn-beam,.ptv .eq.on i{animation:none}}

@@ -43,6 +43,8 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+import dnevnik as DN
+
 log = logging.getLogger("tv")
 TZ = ZoneInfo("Europe/Belgrade")
 OSNOVA = Path(__file__).resolve().parent
@@ -73,6 +75,9 @@ VESTI_URL = os.environ.get("VESTI_URL", "https://prestonica.rs/uzivo.json")
 MODEL = os.environ.get("MODEL", "claude-sonnet-5-5")
 MODEL_BRZI = os.environ.get("MODEL_BRZI", "claude-haiku-5-5")
 PAUZA_VESTI_MIN, PAUZA_REZIME_MIN, POSLE_MIN = 20, 8, 45
+# Dnevnik Prestonice: premijera u DNEVNIK_VREME, pravi se 25 minuta ranije; reprize svakog neparnog sata u :30
+DNEVNIK = os.environ.get("DNEVNIK", "1") != "0"
+DNEVNIK_VREME = os.environ.get("DNEVNIK_VREME") or "19:30"
 TISINA_ZA_PAUZU = 2          # toliko uzastopnih delova prepisa (po 2 min) bez reči = pauza u sali
 SEG = 4                      # sekundi po HLS delu
 
@@ -132,7 +137,7 @@ class Server(SimpleHTTPRequestHandler):
 
     def translate_path(self, path):
         p = path.split("?", 1)[0]
-        for pref in ("/snimak/", "/isecci/", "/glas/"):
+        for pref in ("/snimak/", "/isecci/", "/glas/", "/dnevnik/"):
             if p.startswith(pref):
                 return str(PODACI / p.lstrip("/"))
         return super().translate_path(path)
@@ -678,6 +683,68 @@ def nastavak_vreme(hhmm: str | None) -> datetime | None:
 
 
 # ---------------------------------------------------------------- vesti
+class Dnevnik:
+    """Pravi dnevnik jednom dnevno (u pozadini) i kaže kad je na programu."""
+
+    def __init__(self):
+        self.dn, self.traje, self.radi, self.pokusaj = None, 0.0, False, 0.0
+        for f in sorted((PODACI / "dnevnik").glob("*/dnevnik.json"), reverse=True)[:1]:
+            try:
+                self.dn = json.loads(f.read_text())
+                self.traje = DN.trajanje(self.dn, PODACI)
+            except Exception:
+                pass
+
+    def napravljen(self) -> datetime | None:
+        try:
+            return datetime.fromisoformat(self.dn["napravljen"])
+        except Exception:
+            return None
+
+    def korak(self):
+        if not DNEVNIK or self.radi or time.time() - self.pokusaj < 1200:
+            return
+        n, s = self.napravljen(), sad().astimezone(TZ)
+        h, m = map(int, DNEVNIK_VREME.split(":"))
+        priprema = s.replace(hour=h, minute=m, second=0, microsecond=0) - timedelta(minutes=25)
+        if n and n > s - timedelta(hours=26) and not (s >= priprema and n < priprema):
+            return
+        self.radi, self.pokusaj = True, time.time()
+        threading.Thread(target=self._napravi, daemon=True).start()
+
+    def _napravi(self):
+        try:
+            dn = DN.napravi(claude, glas, KANALI, VESTI_URL, MODEL, PODACI / "dnevnik" / sad().astimezone(TZ).strftime("%Y-%m-%d"),
+                            DNEVNIK_VREME)
+            if dn:
+                self.traje = DN.trajanje(dn, PODACI)
+                self.dn = dn
+                log.info("Dnevnik napravljen: %d priča, %.0f s", len(dn["price"]), self.traje)
+        except Exception as e:
+            log.warning("Dnevnik: %s", e)
+        finally:
+            self.radi = False
+
+    def na_programu(self) -> datetime | None:
+        """Početak tekućeg emitovanja, ako je dnevnik sada na programu."""
+        n = self.napravljen()
+        if not n or not self.traje:
+            return None
+        s = sad().astimezone(TZ)
+        if s - n > timedelta(hours=26):
+            return None
+        h, m = map(int, DNEVNIK_VREME.split(":"))
+        termini = {s.replace(hour=h, minute=m, second=0, microsecond=0)}
+        for k in (0, 1):
+            t = (s - timedelta(hours=k)).replace(minute=30, second=0, microsecond=0)
+            if t.hour % 2:
+                termini.add(t)
+        for t in sorted(termini):
+            if t >= n and t <= s < t + timedelta(seconds=self.traje):
+                return t
+        return None
+
+
 def osvezi_vesti():
     try:
         d = requests.get(VESTI_URL, headers=UA, timeout=20).json()
@@ -708,6 +775,7 @@ def glavna():
     gov_t = 0.0
     rez = ST.d.get("rezime")
     status = "traje"
+    dnv = Dnevnik()
 
     while True:
         try:
@@ -715,6 +783,7 @@ def glavna():
                 osvezi_vesti()
                 vesti_t = time.time()
 
+            dnv.korak()
             uz, naj = pogledaj_kanale()
             if uz:
                 if not prenos or prenos["id"] != uz["id"]:
@@ -786,6 +855,8 @@ def glavna():
                 dog = {"naslov": n, "kratko": k, "najava": f"Uskoro uživo: {k}",
                        "g": glas(f"Uskoro uživo: {k}. {n}. Prenos počinje u {hm(naj['pocetak'])}. Ostanite uz Prestonicu."),
                        "pocetak": iso(naj["pocetak"]), "dnevni_red": dnevni_red(naj.get("opis", ""))}
+            elif dnv.na_programu():
+                stanje = "dnevnik"
             else:
                 stanje = "petlja"
                 if kraj_t and sad() - kraj_t > timedelta(hours=6):
@@ -795,6 +866,7 @@ def glavna():
                        video=f"/snimak/{sn.id}/izvor.m3u8" if uz and sn.radi() else None,
                        titlovi=f"/snimak/{sn.id}/titlovi.json" if uz and sn.radi() and TITLOVI else None,
                        kasnjenje=KASNJENJE if TITLOVI else 0,
+                       dnevnik=dnv.dn, dnevnik_od=iso(dnv.na_programu()) if stanje == "dnevnik" else None,
                        **({} if stanje == "uzivo" else {"govornik": None}))
         except Exception as e:
             log.exception("Greška u krugu: %s", e)
@@ -817,6 +889,9 @@ def pocisti():
             for f in (PODACI / "glas").glob("*.mp3"):
                 if f.stat().st_mtime < time.time() - 7 * 86400:
                     f.unlink(missing_ok=True)
+            for d in (PODACI / "dnevnik").glob("*"):
+                if d.is_dir() and d.stat().st_mtime < time.time() - 7 * 86400:
+                    shutil.rmtree(d, ignore_errors=True)
             for f in (PODACI / "isecci").glob("*.mp4"):
                 if f.stat().st_mtime < granica:
                     f.unlink(missing_ok=True)
@@ -828,7 +903,7 @@ def pocisti():
 def main():
     global ST
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
-    for p in ("snimak", "isecci", "glas"):
+    for p in ("snimak", "isecci", "glas", "dnevnik"):
         (PODACI / p).mkdir(parents=True, exist_ok=True)
     ST = Stanje()
     srv = ThreadingHTTPServer(("127.0.0.1", PORT), Server)
