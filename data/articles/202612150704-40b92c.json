@@ -43,7 +43,7 @@
   "barič vanredno stanje saobraćaj"
  ],
  "published": "2026-12-15T06:04:54.566132+00:00",
- "updated": "2026-12-15T06:20:02.006238+00:00",
+ "updated": "2026-12-15T23:12:33.473955+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -62,12 +62,19 @@
    "url": "https://www.b92.net/info/drustvo/293636/stanje-na-granicnim-prelazima/vest",
    "title": "AMSS: Na graničnim prelazima teretnjaci čekaju do dva sata",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/srbija/10193111/zadrzavanje-teretnih-vozila-na-granici-srbije",
+   "title": "STANJE NA GRANICAMA TOKOM VEČERI: Višesatna zadržavanja za kamione na izlazu iz Srbije! Na ovim prelazima se čeka najduže",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "AMSS: Na graničnim prelazima za kamione zadržavanja do dva sata",
   "PRESEK STANJA NA GRANICAMA TOKOM VEČERI: Nnema zadržavanja za putnička vozila, teretna čekaju do 3 sata",
-  "AMSS: Na graničnim prelazima teretnjaci čekaju do dva sata"
+  "AMSS: Na graničnim prelazima teretnjaci čekaju do dva sata",
+  "STANJE NA GRANICAMA TOKOM VEČERI: Višesatna zadržavanja za kamione na izlazu iz Srbije! Na ovim prelazima se čeka najduže"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "alt": "A 3D render of a Mexico border sign and flag behind a chain-link fence with barbed wire",
   "link": "https://unsplash.com/@resourcedatabase"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
