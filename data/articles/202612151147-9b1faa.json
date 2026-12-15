@@ -37,7 +37,7 @@
   "msk kikinda pritvor"
  ],
  "published": "2026-12-15T10:47:37.294473+00:00",
- "updated": "2026-12-15T11:17:19.141631+00:00",
+ "updated": "2026-12-15T12:01:58.766427+00:00",
  "sources": [
   {
    "name": "N1",
@@ -50,11 +50,18 @@
    "url": "https://www.danas.rs/vesti/drustvo/tuzilastvo-u-novom-sadu-optuznica-sns-miting/",
    "title": "Tužilaštvo u Novom Sadu podiglo optužnicu protiv rukovodstva preduzeća u Kikindi: Osumnjičeni da su plaćali radnike da idu na SNS mitinge",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4452208-optuznica-protiv-celnika-msk-kikinda-placali-radnicima-odlazak-na-mitinge-steta-preko-15-miliona",
+   "title": "Optužnica protiv čelnika MSK Kikinda: Plaćali radnicima odlazak na mitinge, šteta preko 15 miliona",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Podignuta optužnica protiv rukovodilaca MSK iz Kikinde zbog organizovanja odlazaka zaposlenih na mitinge",
-  "Tužilaštvo u Novom Sadu podiglo optužnicu protiv rukovodstva preduzeća u Kikindi: Osumnjičeni da su plaćali radnike da idu na SNS mitinge"
+  "Tužilaštvo u Novom Sadu podiglo optužnicu protiv rukovodstva preduzeća u Kikindi: Osumnjičeni da su plaćali radnike da idu na SNS mitinge",
+  "Optužnica protiv čelnika MSK Kikinda: Plaćali radnicima odlazak na mitinge, šteta preko 15 miliona"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,6 +73,6 @@
   "local": true,
   "alt": "Optužnica protiv rukovodilaca MSK Kikinda zbog odlazaka zaposlenih na mitinge"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

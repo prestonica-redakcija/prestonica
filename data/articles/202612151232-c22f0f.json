@@ -45,7 +45,7 @@
   "elementarna nepogoda obrenovac čukarica"
  ],
  "published": "2026-12-15T11:32:26.545994+00:00",
- "updated": "2026-12-15T11:32:26.545994+00:00",
+ "updated": "2026-12-15T12:01:58.766427+00:00",
  "sources": [
   {
    "name": "B92",
@@ -58,11 +58,46 @@
    "url": "https://www.telegraf.rs/4452188-vanredna-sednica-vlade-srbije-danas-u-14-casova",
    "title": "Vanredna sednica Vlade Srbije danas u 14 časova",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1680998/vlada-srbije-najavila-danas-novu-vanrednu-sednicu",
+   "title": "Vlada Srbije najavila za danas novu vanrednu sednicu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/vanredna-sednica-vlade-srbije-danas-u-14-casova/",
+   "title": "Vanredna sednica Vlade Srbije danas u 14 časova",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1635115/vlada-srbije-najavila-novu-vanrednu-sednicu",
+   "title": "Vlada Srbije najavila novu vanrednu sednicu za danas!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/306704/vanredna-sednica-vlade-srbije-u-tehnickom-mandatu-danas-u-14-casova/vest",
+   "title": "Vanredna sednica Vlade Srbije u tehničkom mandatu danas u 14 časova",
+   "spektar": "centar"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1178932/vlada-srbije-vanredna-sednica",
+   "title": "Vanredna sednica Vlade Srbije u tehničkom mandatu danas u 14 časova",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Vlada Srbije najavila novu vanrednu sednicu",
-  "Vanredna sednica Vlade Srbije danas u 14 časova"
+  "Vanredna sednica Vlade Srbije danas u 14 časova",
+  "Vlada Srbije najavila za danas novu vanrednu sednicu",
+  "Vanredna sednica Vlade Srbije danas u 14 časova",
+  "Vlada Srbije najavila novu vanrednu sednicu za danas!",
+  "Vanredna sednica Vlade Srbije u tehničkom mandatu danas u 14 časova",
+  "Vanredna sednica Vlade Srbije u tehničkom mandatu danas u 14 časova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +109,7 @@
   "local": false,
   "alt": "Novi Sad, Serbia",
   "link": "https://unsplash.com/@lazargugleta"
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
