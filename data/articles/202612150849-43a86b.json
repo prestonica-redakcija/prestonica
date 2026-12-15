@@ -42,7 +42,7 @@
   "crvena zvezda trabzon liga konferencije"
  ],
  "published": "2026-12-15T07:49:00.203902+00:00",
- "updated": "2026-12-15T07:49:00.203902+00:00",
+ "updated": "2026-12-15T08:48:43.672321+00:00",
  "sources": [
   {
    "name": "Mondo",
@@ -55,11 +55,25 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4451987-zvezda-se-oglasila-prvog-dana-crveno-bela-krv-prikupljena-451-jedinica-akcija-danas-od-10-do-18-casova",
    "title": "Zvezda se oglasila: Prvog dana \"Crveno-bela krv\" prikupljeno 716 jedinica, akcija danas od 10 do 18 časova",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/293670/zvezdasi-prikupljaju-krv-akcija-traje-i-danas/vest",
+   "title": "Zvezdaši prikupljaju krv – akcija traje i danas",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1680904/zvezdasi-pokazali-veliko-srce-humanitarna-akcija-davanja-krvi-nastavlja-danas",
+   "title": "Zvezdaši pokazali veliko srce: Humanitarna akcija davanja krvi nastavlja se i danas",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Crvena zvezda pomaže Srbima sa Kosova i Metohije: Evo kako da se uključite u akciju",
-  "Zvezda se oglasila: Prvog dana \"Crveno-bela krv\" prikupljeno 716 jedinica, akcija danas od 10 do 18 časova"
+  "Zvezda se oglasila: Prvog dana \"Crveno-bela krv\" prikupljeno 716 jedinica, akcija danas od 10 do 18 časova",
+  "Zvezdaši prikupljaju krv – akcija traje i danas",
+  "Zvezdaši pokazali veliko srce: Humanitarna akcija davanja krvi nastavlja se i danas"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +85,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Muzej_FK_Crvena_zvezda.jpg",
   "alt": "Crvena zvezda: davanje krvi traje, na utakmici čestitke za Srbe na Kosovu"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

@@ -38,7 +38,7 @@
  "meta_desc": "Gradonačelnik Beograda Aleksandar Šapić najavio je dnevne izveštaje sa Sajma, popis stanja za dve nedelje i novi smeštaj za porodice iz Bariča na Avali.",
  "searches": [],
  "published": "2026-12-15T08:18:46.579922+00:00",
- "updated": "2026-12-15T08:18:46.579922+00:00",
+ "updated": "2026-12-15T08:48:43.672321+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -51,11 +51,25 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4452009-prvi-popis-stanja-na-terenu-gotov-za-dve-nedelje-sapic-se-obratio-sa-beogradskog-sajma",
    "title": "Prvi popis stanja na terenu gotov za dve nedelje: Šapić se obraća sa Beogradskog sajma",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/sapic-formirana-komisija-za-popis-stete-u-baricu-za-dve-nedelje-bi-trebalo-da-imamo-prvi-prikaz-stanja/",
+   "title": "Šapić: Formirana komisija za popis štete u Bariču, za dve nedelje bi trebalo da imamo prvi prikaz stanja",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/sapic-formirana-komisija-za-popis-stete-u-baricu-za-dve-nedelje-bi-trebalo-da-imamo-prvi-prikaz-stanja/",
+   "title": "Šapić: Formirana komisija za popis štete u Bariču, za dve nedelje bi trebalo da imamo prvi prikaz stanja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "ŠAPIĆ OBIŠAO PORODICE IZ BARIČA NA SAJMU: Gradonačelnik se obraća javnosti",
-  "Prvi popis stanja na terenu gotov za dve nedelje: Šapić se obraća sa Beogradskog sajma"
+  "Prvi popis stanja na terenu gotov za dve nedelje: Šapić se obraća sa Beogradskog sajma",
+  "Šapić: Formirana komisija za popis štete u Bariču, za dve nedelje bi trebalo da imamo prvi prikaz stanja",
+  "Šapić: Formirana komisija za popis štete u Bariču, za dve nedelje bi trebalo da imamo prvi prikaz stanja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +81,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Beogradski_sajam_03.jpg",
   "alt": "Šapić o porodicama iz Bariča na Sajmu: grad nema stanove, popis stanja za dve nedelje"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

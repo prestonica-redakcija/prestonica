@@ -43,7 +43,7 @@
   "košava danas"
  ],
  "published": "2026-12-15T06:20:02.006238+00:00",
- "updated": "2026-12-15T06:34:47.171671+00:00",
+ "updated": "2026-12-15T08:48:43.672321+00:00",
  "sources": [
   {
    "name": "N1",
@@ -62,12 +62,19 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10191892/vremenska-prognoza-za-srbiju-do-nove-godine",
    "title": "Šok obrt u vremenskoj prognozi za Srbiju! Stiže veliki preokret vremena, evo šta nas čeka do Nove godine",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4452007-prolece-usred-decembra-za-svetog-nikolu-i-do-15-stepeni",
+   "title": "Proleće usred decembra: Za Svetog Nikolu i do 15 stepeni",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Danas suvo i svežije, temperatura do osam stepeni",
   "Vremenski šok u decembru: Temperature skaču na 16 stepeni usred zime, a evo kada stiže novo zahlađenje!",
-  "Šok obrt u vremenskoj prognozi za Srbiju! Stiže veliki preokret vremena, evo šta nas čeka do Nove godine"
+  "Šok obrt u vremenskoj prognozi za Srbiju! Stiže veliki preokret vremena, evo šta nas čeka do Nove godine",
+  "Proleće usred decembra: Za Svetog Nikolu i do 15 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "alt": "green trees covered with fog",
   "link": "https://unsplash.com/@filipz"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
