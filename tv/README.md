@@ -72,3 +72,9 @@ Pravi je `dnevnik.py` 25 minuta pre `DNEVNIK_VREME` (19:30), a prvi put odmah po
 - **Titlovi voditelja**: glas se pravi preko `with-timestamps`, a `natpisi()` od vremena svakog slova pravi titlove
   (cela misao, do dva reda, nikad jedna reč sama). Pored `/glas/<id>.mp3` stoji `/glas/<id>.json`.
 - **Glas**: od 15.12. "Prestonica anker B" (SNefkZFJLHW1rJcS3FU1); kad se glas promeni, novo izdanje se pravi odmah.
+
+## Reprize sednica
+
+Kad ništa nije uživo i nije vreme Dnevnika, program pušta snimke sednica (odbori, plenum, Skupština grada)
+sa zvaničnih kanala iz poslednjih 48 sati, jedan po jedan, sa oznakom SNIMAK, titlovima i imenima govornika.
+Spisak i šta je već pušteno: `/data/reprize.json`. Isključuje se sa `REPRIZE=0`.

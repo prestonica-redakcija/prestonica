@@ -297,3 +297,9 @@
 .ptv .vcap span{display:inline;padding:5px 18px;border-radius:10px;background:rgba(4,7,16,.8);font:600 34px/1.6 "Inter Tight";color:#fff;
   -webkit-box-decoration-break:clone;box-decoration-break:clone;text-wrap:balance}
 .ptv .vcap span{display:inline-block;max-width:960px;padding:8px 24px 10px;border-radius:12px;line-height:1.32;text-wrap:balance}
+/* repriza: snimak sednice (ne uživo) */
+.ptv .since.rec i{background:var(--amber);border-radius:2px}
+.ptv .ident.rec .band{background:linear-gradient(90deg,#b27a0f,var(--amber))}
+.ptv .ident.rec .band b{color:#0b1430}
+.ptv .ident.rec .band b i{background:#0b1430;animation:none;border-radius:4px}
+.ptv .ident.rec .band span{color:#0b1430}
