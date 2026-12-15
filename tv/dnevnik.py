@@ -168,7 +168,7 @@ PRAVILA = """Pravila (strogo):
 - U polju "govor" sve brojeve, iznose, procente, datume i sate piši SLOVIMA, u ispravnom padežu i rodu
   ("dvadeset dva odsto", "petnaestog decembra", "u devetnaest časova", "četiri milijarde dolara").
 - U polju "govor" skraćenice piši kako se izgovaraju: {izgovor}. Ostale skraćenice koje se sriču piši slovo po slovo sa crticama.
-- Ne koristi navodnike, zagrade, crte ni emodžije u polju "govor".
+- Ne koristi navodnike, zagrade, crte ni emodžije u polju "govor". U poljima za ekran koristi samo srpske navodnike „ovako“, nikad znak ".
 - Bez pozdrava po dobu dana ("dobro veče", "dobro jutro"): emisija se reprizira u različito vreme.
 """
 
@@ -220,6 +220,18 @@ SCENARIO:
 BROJ_SLOVIMA = {"19:30": "devetnaest i trideset", "20:00": "dvadeset časova", "19:00": "devetnaest časova", "21:00": "dvadeset jedan čas"}
 
 
+def _pitaj(claude, prompt: str, model: str, maks: int) -> dict | None:
+    """Claude ponekad vrati neispravan JSON (npr. navodnik u tekstu): pokušaj još jednom."""
+    for pokusaj in range(2):
+        try:
+            d = claude(prompt, model, maks)
+            if d and d.get("price"):
+                return d
+        except Exception as e:
+            log.info("Dnevnik, pokušaj %d: %s", pokusaj + 1, e)
+    return None
+
+
 def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz: Path, vreme: str) -> dict | None:
     """Pravi dnevnik. claude(prompt, model, maks) -> dict; glas(tekst) -> url ili None."""
     sad = datetime.now(TZ)
@@ -235,16 +247,15 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
     st = "\n".join(f"{s['id']} | {s['kanal']} | {s['naslov']}" for s in S) or "(nema)"
     izg = ", ".join(f"{k} -> {v}" for k, v in IZGOVOR.items() if k.isupper())
     pr = PRAVILA.format(izgovor=izg)
-    sc = claude(ZADATAK.format(datum=datum_tekst(sad), datum_govor=datum_tekst(sad), pravila=pr, vesti=vt, snimci=st,
+    sc = _pitaj(claude, ZADATAK.format(datum=datum_tekst(sad), datum_govor=datum_tekst(sad), pravila=pr, vesti=vt, snimci=st,
                                vreme_govor=BROJ_SLOVIMA.get(vreme, vreme)), model, 8000)
     if not sc or not sc.get("price"):
         return None
-    try:
-        p2 = claude(PROVERA.format(pravila=pr, vesti=vt, snimci=st, scenario=json.dumps(sc, ensure_ascii=False)), model, 8000)
-        if p2 and p2.get("price"):
-            sc = p2
-    except Exception as e:
-        log.info("Dnevnik provera: %s", e)
+    p2 = _pitaj(claude, PROVERA.format(pravila=pr, vesti=vt, snimci=st, scenario=json.dumps(sc, ensure_ascii=False)), model, 8000)
+    if p2:
+        sc = p2
+    else:
+        log.warning("Dnevnik: provera nije uspela ni iz drugog pokušaja")
 
     izlaz.mkdir(parents=True, exist_ok=True)
     ids = {s["id"]: s for s in S}
