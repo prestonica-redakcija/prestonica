@@ -39,7 +39,7 @@
   "kiša beograd danas"
  ],
  "published": "2026-12-14T04:17:09.003252+00:00",
- "updated": "2026-12-15T04:20:56.007837+00:00",
+ "updated": "2026-12-15T06:04:54.566132+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -76,6 +76,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4451890-u-srbiji-danas-umereno-do-potpuno-oblacno-i-hladno-najvisa-temperatura-do-8-c",
    "title": "U Srbiji danas umereno do potpuno oblačno i hladno: Najviša temperatura do 8 °C",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/306569/danas-hladno-oblacno-i-suvo-do-osam-stepeni/vest",
+   "title": "Danas hladno, oblačno i suvo, do osam stepeni",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634907/danas-u-srbiji-suvo-i-hladnije-vreme-zbog-jedne-vremenske-pojave-cemo-se-smrzavati-a-evo-kada-ce-da-otopli",
+   "title": "DANAS U SRBIJI SUVO I HLADNIJE VREME: Zbog jedne vremenske pojave ćemo se smrzavati, a evo kada će da otopli",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -84,7 +96,9 @@
   "U Srbiji danas umereno oblačno, mestimično sa kišom, temperature do 11 stepeni",
   "U Srbiji danas oblačno, suvo i hladnije",
   "Vreme danas oblačno, suvo i hladnije",
-  "U Srbiji danas umereno do potpuno oblačno i hladno: Najviša temperatura do 8 °C"
+  "U Srbiji danas umereno do potpuno oblačno i hladno: Najviša temperatura do 8 °C",
+  "Danas hladno, oblačno i suvo, do osam stepeni",
+  "DANAS U SRBIJI SUVO I HLADNIJE VREME: Zbog jedne vremenske pojave ćemo se smrzavati, a evo kada će da otopli"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,6 +111,6 @@
   "alt": "people walking on sidewalk with bicycle parked on sidewalk during daytime",
   "link": "https://unsplash.com/@amsterdamian"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
