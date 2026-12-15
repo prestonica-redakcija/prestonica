@@ -46,7 +46,7 @@
   "somalija vazdušni prostor"
  ],
  "published": "2026-12-14T22:23:54.714249+00:00",
- "updated": "2026-12-15T08:48:43.672321+00:00",
+ "updated": "2026-12-15T10:32:38.431129+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -65,12 +65,19 @@
    "url": "https://www.b92.net/biz/svet/vesti/293656/somalijska-nacionalna-avio-kompanija-ponovo-poletela-posle-35-godina-pauze/vest",
    "title": "Avio-kompanija oživela nakon 35 godina",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://aero.telegraf.rs/avio-kompanije/4452115-austrian-airlines-postaje-prva-evropska-avio-kompanija-sa-direktnim-letovima-do-australije",
+   "title": "Austrian Airlines postaje prva evropska avio-kompanija sa direktnim letovima do Australije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Somalijska nacionalna avio-kompanija ponovo poletela posle 35 godina pauze",
   "PONOVO POLETELI POSLE 35 GODINA! Građanski rat prizemljio nacionalnu avio-kompaniju, sada se vraća na nebo i planira letove do Evrope",
-  "Avio-kompanija oživela nakon 35 godina"
+  "Avio-kompanija oživela nakon 35 godina",
+  "Austrian Airlines postaje prva evropska avio-kompanija sa direktnim letovima do Australije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,6 +89,6 @@
   "local": true,
   "alt": "Somali Erlajnz ponovo leti posle 35 godina, prvi let od Mogadiša do Najrobija"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
