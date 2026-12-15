@@ -35,17 +35,24 @@
   "kineski radnik poginuo zrenjanin"
  ],
  "published": "2026-12-15T21:43:13.313181+00:00",
- "updated": "2026-12-15T21:43:13.313181+00:00",
+ "updated": "2026-12-15T21:58:04.170039+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/english/news/chinese-worker-killed-in-industrial-accident-at-linglong-tire-plant-in-northern-serbia/",
    "title": "Chinese worker killed in industrial accident at Linglong tire plant in northern Serbia",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/306869/pu-zrenjanin-telo-poginulog-radnika-u-fabrici-linglong-bice-poslato-na-obdukciju/vest",
+   "title": "PU Zrenjanin: Telo poginulog radnika u fabrici Linglong biće poslato na obdukciju",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Chinese worker killed in industrial accident at Linglong tire plant in northern Serbia"
+  "Chinese worker killed in industrial accident at Linglong tire plant in northern Serbia",
+  "PU Zrenjanin: Telo poginulog radnika u fabrici Linglong biće poslato na obdukciju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,5 +63,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Kineski radnik poginuo u fabrici Linglong u Zrenjaninu, rad u pogonu obustavljen"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
