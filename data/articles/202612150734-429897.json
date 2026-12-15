@@ -44,7 +44,7 @@
   "mehanizam civilne zaštite eu srbija"
  ],
  "published": "2026-12-15T06:34:47.171671+00:00",
- "updated": "2026-12-15T06:34:47.171671+00:00",
+ "updated": "2026-12-15T06:49:36.657109+00:00",
  "sources": [
   {
    "name": "N1",
@@ -57,11 +57,46 @@
    "url": "https://www.b92.net/info/hronika/293637/eksplozija-u-baricu/vest",
    "title": "Ulaz u Barič je blokiran; Nastavlja se pretraga terena; Treći Dan žalosti",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/306590/noc-u-baricu-protekla-mirno-prilaz-naselju-i-dalje-blokiran/vest",
+   "title": "Noć u Bariču protekla mirno, prilaz naselju i dalje blokiran",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4451955-treci-dan-zalosti-zbog-tragedije-u-baricu-noc-protekla-mirno",
+   "title": "Treći dan žalosti zbog tragedije u Bariču: Noć protekla mirno",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/pretraga-terena-u-baricu-se-nastavlja-skole-u-obrenovcu-ni-danas-ne-rade/",
+   "title": "Pretraga terena u Bariču se nastavlja, škole u Obrenovcu ni danas ne rade",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/pretraga-terena-u-baricu-se-nastavlja-skole-u-obrenovcu-ni-danas-ne-rade/",
+   "title": "Pretraga terena u Bariču se nastavlja, škole u Obrenovcu ni danas ne rade",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/policija-na-ulazu-u-baric-pretraga-terena-se-nastavlja-skole-u-obrenovcu-ni-danas-ne-rade/",
+   "title": "Policija na ulazu u Barič, pretraga terena se nastavlja, škole u Obrenovcu ni danas ne rade",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Pretraga terena u Bariču se nastavlja, škole u Obrenovcu ni danas ne rade",
-  "Ulaz u Barič je blokiran; Nastavlja se pretraga terena; Treći Dan žalosti"
+  "Ulaz u Barič je blokiran; Nastavlja se pretraga terena; Treći Dan žalosti",
+  "Noć u Bariču protekla mirno, prilaz naselju i dalje blokiran",
+  "Treći dan žalosti zbog tragedije u Bariču: Noć protekla mirno",
+  "Pretraga terena u Bariču se nastavlja, škole u Obrenovcu ni danas ne rade",
+  "Pretraga terena u Bariču se nastavlja, škole u Obrenovcu ni danas ne rade",
+  "Policija na ulazu u Barič, pretraga terena se nastavlja, škole u Obrenovcu ni danas ne rade"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +108,7 @@
   "local": false,
   "alt": "Building on fire with emergency responders present",
   "link": "https://unsplash.com/@hossua34"
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
