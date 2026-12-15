@@ -833,6 +833,9 @@ class Reprize:
             self.d = json.loads(self.f.read_text())
         except Exception:
             self.d = {"gotovo": [], "red": [], "osvezeno": 0, "pokusaji": {}}
+        # posle restarta (npr. novi kolačići) svaki snimak dobija nove pokušaje
+        self.d["pokusaji"] = {}
+        self.pauza_od = 0.0
         self.tekuci = None
 
     def _sacuvaj(self):
@@ -881,7 +884,15 @@ class Reprize:
     def sledeca(self) -> dict | None:
         for r in self.d.get("red", []):
             if r["id"] not in self.d["gotovo"] and self.d["pokusaji"].get(r["id"], 0) < 10:
+                self.pauza_od = 0.0
                 return r
+        # svi snimci su pali (npr. YouTube privremeno odbija): posle 30 min pokušaj ponovo
+        if self.d.get("pokusaji"):
+            if not self.pauza_od:
+                self.pauza_od = time.time()
+                log.warning("Reprize: nijedan snimak ne može da se otvori, ponovo za 30 min")
+            elif time.time() - self.pauza_od > 1800:
+                self.d["pokusaji"], self.pauza_od = {}, 0.0
         return None
 
     def korak(self, sn: "Snimac") -> dict | None:
