@@ -399,8 +399,15 @@ def claude(prompt: str, model: str, maks: int = 2000) -> dict | None:
         return None
     r = requests.post("https://api.anthropic.com/v1/messages", timeout=180, headers={
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-        json={"model": model, "max_tokens": maks, "messages": [{"role": "user", "content": prompt}]})
+        json={"model": model, "max_tokens": maks, "messages": [{"role": "user", "content": prompt}],
+              # odgovor kao poziv alata: API vraća već raščlanjen objekat, pa navodnik u tekstu ne može da pokvari JSON
+              "tools": [{"name": "odgovor", "description": "Ceo odgovor, tačno u traženom JSON obliku.",
+                         "input_schema": {"type": "object", "additionalProperties": True}}],
+              "tool_choice": {"type": "tool", "name": "odgovor"}})
     r.raise_for_status()
+    for b in r.json().get("content", []):
+        if b.get("type") == "tool_use" and isinstance(b.get("input"), dict) and b["input"]:
+            return b["input"]
     t = "".join(b.get("text", "") for b in r.json().get("content", []))
     m = re.search(r"\{.*\}", t, re.S)
     if not m:
@@ -824,7 +831,7 @@ class Reprize:
         self.f.write_text(json.dumps(self.d, ensure_ascii=False))
 
     def osvezi(self):
-        if time.time() - self.d.get("osvezeno", 0) < 1800:
+        if time.time() - self.d.get("osvezeno", 0) < (1800 if self.d.get("red") else 300):
             return
         self.d["osvezeno"] = time.time()
         ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
