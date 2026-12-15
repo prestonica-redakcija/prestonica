@@ -1,0 +1,281 @@
+"""Dnevnik Prestonice: dnevna informativna emisija koju čita naš glas.
+
+Kako nastaje (svakog dana u DNEVNIK_VREME, a pravi se 25 minuta ranije):
+  1. Uzme vesti sa prestonica.rs iz poslednja 24 sata, sa celim tekstom, fotografijom i potpisom fotografije.
+  2. Uzme snimke koje su zvanični kanali (Skupština, Grad, stranke, predsednik...) objavili poslednjih 36 sati.
+  3. Claude bira 6-8 najvažnijih tema i piše tekst za čitanje, isključivo iz tih vesti.
+     Svaka priča ima dva oblika: "tekst" (za ekran) i "govor" (za čitanje: brojevi i skraćenice slovima).
+  4. Drugi prolaz proverava svaku rečenicu prema izvoru i izbacuje sve što u izvoru ne piše.
+  5. Rečnik izgovora (IZGOVOR) se primenjuje na "govor", da voditelj uvek kaže "Eps", "Es-en-es" i slično.
+  6. Glas (ElevenLabs) za svaki deo; za priče sa zvaničnim snimkom iseče se 30 sekundi slike (bez zvuka).
+Rezultat: /data/dnevnik/<datum>/dnevnik.json, koji program pušta kao stanje "dnevnik".
+"""
+from __future__ import annotations
+
+import html
+import json
+import logging
+import re
+import subprocess
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+
+log = logging.getLogger("tv.dnevnik")
+TZ = ZoneInfo("Europe/Belgrade")
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) PrestonicaTV/1.0"}
+
+# Kako se skraćenice IZGOVARAJU. Na ekranu ostaje original, ovo važi samo za ono što glas čita.
+# Pravilo: skraćenica koja se u srpskom čita kao reč piše se kao reč (EPS -> Eps),
+# a ona koja se sriče piše se slovo po slovo (SNS -> Es-en-es).
+IZGOVOR = {
+    "EPS": "Eps", "NIS": "Nis", "MUP": "Mup", "BIA": "Bia", "RIK": "Rik", "REM": "Rem", "NATO": "Nato",
+    "OEBS": "Oebs", "ODIHR": "Odihr", "UNICEF": "Unicef", "UNESCO": "Unesko", "FIFA": "Fifa", "UEFA": "Uefa",
+    "SNS": "Es-en-es", "SPS": "Es-pe-es", "NPS": "En-pe-es", "SSP": "Es-es-pe", "DSS": "De-es-es",
+    "SRS": "Es-er-es", "ZLF": "Ze-el-ef", "PSG": "Pe-es-ge", "SPC": "Es-pe-ce", "NBS": "En-be-es",
+    "RTS": "Er-te-es", "RTV": "Er-te-ve", "MMF": "Em-em-ef", "EU": "E-U", "SAD": "Es-a-de",
+    "GSP": "Ge-es-pe", "JKP": "Je-ka-pe", "KCS": "Ka-ce-es", "UKC": "U-ka-ce", "VMA": "Ve-em-a",
+    "VBS": "Ve-be-es", "VSS": "Ve-es-es", "OJ": "O-je", "BG": "Beograd", "PDV": "Pe-de-ve",
+    "SBB": "Es-be-be", "SKS": "Es-ka-es", "FK": "Ef-ka", "KK": "Ka-ka", "ABA": "Aba", "NBA": "En-be-a",
+    "DIS": "Dis", "ETF": "E-te-ef", "SANU": "Sanu", "MSP": "Em-es-pe", "UN": "Ujedinjene nacije",
+    "dr": "doktor", "prof.": "profesor", "mr": "magistar", "km/h": "kilometara na sat", "%": " odsto",
+}
+_IZG = sorted(IZGOVOR, key=len, reverse=True)
+_IZG_RE = re.compile("|".join(
+    (r"(?<![\w-])" + re.escape(k) + r"(?!\w)") if k[0].isalpha() and k[-1].isalpha() else re.escape(k)
+    for k in _IZG))
+
+
+def za_govor(t: str) -> str:
+    t = _IZG_RE.sub(lambda m: IZGOVOR[m.group(0)], t or "")
+    t = re.sub(r"[«»„“”\"]", "", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+DANI = ["ponedeljak", "utorak", "sreda", "četvrtak", "petak", "subota", "nedelja"]
+MESECI = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar", "decembar"]
+
+
+def datum_tekst(d: datetime) -> str:
+    return f"{DANI[d.weekday()]}, {d.day}. {MESECI[d.month - 1]}"
+
+
+# ---------------------------------------------------------------- izvori
+def vesti_dana(url: str, sati: int = 24) -> list[dict]:
+    d = requests.get(url, headers=UA, timeout=20).json()
+    granica = datetime.now(timezone.utc) - timedelta(hours=sati)
+    out = []
+    for x in d.get("items", []):
+        if x.get("k", "vest") != "vest" or not x.get("t"):
+            continue
+        try:
+            if datetime.fromisoformat(x["d"]) < granica:
+                continue
+        except Exception:
+            pass
+        out.append(x)
+    return out
+
+
+def clanak(u: str) -> dict:
+    """Ceo tekst vesti (uvod + telo), fotografija i njen potpis sa stranice članka."""
+    try:
+        t = requests.get("https://prestonica.rs/" + u.lstrip("/"), headers=UA, timeout=20).text
+    except Exception:
+        return {}
+    cist = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
+    lead = re.search(r'<p class="art-lead">(.*?)</p>', t, re.S)
+    telo = re.search(r'<div class="art-body">(.*?)<div class="share-box"', t, re.S)
+    pas = [cist(lead.group(1))] if lead else []
+    pas += [cist(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", telo.group(1) if telo else "", re.S)]
+    fig = re.search(r'<figure class="art-fig">\s*<img src="([^"]+)".*?<figcaption>(.*?)</figcaption>', t, re.S)
+    og = re.search(r'<meta property="og:image" content="([^"]+)"', t)
+    return {"tekst": " ".join(p for p in pas if p)[:1800],
+            "slika": html.unescape(fig.group(1)) if fig else (og.group(1) if og else ""),
+            "foto": potpis(cist(fig.group(2))) if fig else ""}
+
+
+def potpis(f: str) -> str:
+    """Potpis fotografije za ekran: "Foto: Wikimedia Commons / ..." ili "Ilustracija · Unsplash / ..."."""
+    f = re.sub(r"\s+", " ", f or "").strip()
+    m = re.match(r"(?i)ilustracija\W*(?:foto:)?\s*(.*)", f)
+    if m:
+        return "Ilustracija" + (" · " + m.group(1) if m.group(1) else "")
+    return "Foto: " + re.sub(r"(?i)^foto:\s*", "", f) if f else ""
+
+
+def snimci_kanala(kanali: list[tuple], sati: int = 36) -> list[dict]:
+    """Najnoviji snimci sa zvaničnih kanala (naslov, id, kanal), iz RSS-a."""
+    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+    granica = datetime.now(timezone.utc) - timedelta(hours=sati)
+    out = []
+    for cid, potpis, kratko in kanali:
+        try:
+            r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=UA, timeout=15)
+            for e in ET.fromstring(r.content).findall("a:entry", ns)[:12]:
+                kad = datetime.fromisoformat(e.findtext("a:published", namespaces=ns))
+                if kad >= granica:
+                    out.append({"id": e.findtext("yt:videoId", namespaces=ns), "naslov": e.findtext("a:title", namespaces=ns),
+                                "kanal": kratko, "potpis": potpis})
+        except Exception as ex:
+            log.info("RSS %s: %s", cid, ex)
+    return out
+
+
+def isecak(vid: str, cilj: Path) -> bool:
+    """30 sekundi slike sa zvaničnog snimka (bez zvuka: preko njega govori voditelj)."""
+    if cilj.exists():
+        return True
+    try:
+        j = json.loads(subprocess.run(["yt-dlp", "-J", "--no-warnings", f"https://www.youtube.com/watch?v={vid}"],
+                                      capture_output=True, text=True, timeout=90).stdout or "{}")
+        trajanje = float(j.get("duration") or 0)
+        if trajanje < 20 or j.get("live_status") in ("is_live", "is_upcoming"):
+            return False
+        od = max(0.0, min(trajanje * 0.2, trajanje - 35, 600))
+        sirov = cilj.with_suffix(".sirov.mp4")
+        subprocess.run(["yt-dlp", "--no-warnings", "-q", "-f", "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]",
+                        "--download-sections", f"*{od:.0f}-{od + 30:.0f}", "--force-keyframes-at-cuts",
+                        "-o", str(sirov), f"https://www.youtube.com/watch?v={vid}"], timeout=300, check=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sirov), "-an", "-t", "30",
+                        "-vf", "scale=1280:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24",
+                        "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(cilj)], timeout=300, check=True)
+        sirov.unlink(missing_ok=True)
+        return cilj.exists()
+    except Exception as e:
+        log.info("Isečak %s: %s", vid, e)
+        return False
+
+
+def trajanje_mp3(f: Path) -> float:
+    try:
+        return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)],
+                                    capture_output=True, text=True, timeout=30).stdout.strip())
+    except Exception:
+        return 0.0
+
+
+# ---------------------------------------------------------------- scenario
+PRAVILA = """Pravila (strogo):
+- Piši isključivo ono što piše u priloženim vestima. Ništa ne dodaj iz svog znanja: ni imena, ni funkcije, ni brojeve, ni datume.
+- Ekavica, književni srpski, latinica, kao iskusan spiker javnog servisa: kratke jasne rečenice, prirodan red reči, bez floskula.
+- Bez mišljenja i ocena. Tuđe tvrdnje uvek pripiši: "rekao je", "navodi", "prema podacima".
+- Uvek navedi izvor u priči ("kako prenosi Tanjug").
+- Imena stranih ljudi piši fonetski, kao u izvoru (Tramp, Makron).
+- U polju "govor" sve brojeve, iznose, procente, datume i sate piši SLOVIMA, u ispravnom padežu i rodu
+  ("dvadeset dva odsto", "petnaestog decembra", "u devetnaest časova", "četiri milijarde dolara").
+- U polju "govor" skraćenice piši kako se izgovaraju: {izgovor}. Ostale skraćenice koje se sriču piši slovo po slovo sa crticama.
+- Ne koristi navodnike, zagrade, crte ni emodžije u polju "govor".
+- Bez pozdrava po dobu dana ("dobro veče", "dobro jutro"): emisija se reprizira u različito vreme.
+"""
+
+ZADATAK = """Ti si glavni urednik i spiker Dnevnika Prestonice, informativne emisije na kanalu Prestonica TV.
+Danas je {datum}. Napravi današnji dnevnik od 6 do 8 priča, ukupno oko 900 do 1100 reči za čitanje (oko 8 minuta).
+
+Kako biraš:
+- Najvažnije teme dana za građane Srbije i Beograda: politika, Skupština, Vlada, policija i pravosuđe, ekonomija, Beograd.
+  Velike svetske teme samo ako su zaista dana. Najviše jedna sportska vest, na kraju.
+- Ako više vesti govori o istoj temi, spoji ih u jednu priču.
+- Redosled: najvažnije prvo.
+- Ako se neki od priloženih zvaničnih snimaka sigurno odnosi na priču (ista sednica, isti događaj, ista osoba i tema),
+  stavi njegov id u "video". Ako nisi siguran, stavi null. Nikad ne povezuj snimak sa pričom samo po imenu osobe.
+
+{pravila}
+
+Vrati SAMO JSON:
+{{"najava": {{"tekst": "...", "govor": "..."}},
+  "price": [{{"vest": [indeksi vesti koje koristiš], "rub": "politika|ekonomija|drustvo|svet|hronika|kultura|sport|beograd",
+             "naslov": "kratak naslov za ekran, do 70 znakova", "tekst": "2-4 rečenice za ekran", "govor": "isto, za čitanje, 60-160 reči",
+             "izvor": "mediji iz vesti, npr. Tanjug, N1", "video": "id ili null"}}],
+  "odjava": {{"tekst": "...", "govor": "..."}}}}
+Najava: "Ovo je Dnevnik Prestonice za {datum_govor}." i jednom rečenicom najavi dve-tri glavne teme.
+Odjava: kratko, da se ceo tekst svih vesti nalazi na prestonica.rs i da je sledeći Dnevnik sutra u {vreme_govor}.
+
+VESTI:
+{vesti}
+
+ZVANIČNI SNIMCI (poslednjih 36 sati):
+{snimci}"""
+
+PROVERA = """Proveri scenario dnevnika rečenicu po rečenicu prema izvornim vestima.
+- Svaku tvrdnju (ime, funkcija, broj, datum, mesto, ko je šta rekao) koje NEMA u izvoru izbaci ili ispravi prema izvoru.
+- Proveri da "govor" i "tekst" kažu isto, da je ekavica, da su u "govor" svi brojevi slovima, padeži ispravni.
+- Proveri da "video" stvarno odgovara priči; ako nije sigurno, stavi null.
+- Ne skraćuj bez potrebe i ne menjaj stil.
+{pravila}
+Vrati SAMO ispravljen JSON istog oblika.
+
+IZVORNE VESTI:
+{vesti}
+
+ZVANIČNI SNIMCI:
+{snimci}
+
+SCENARIO:
+{scenario}"""
+
+BROJ_SLOVIMA = {"19:30": "devetnaest i trideset", "20:00": "dvadeset časova", "19:00": "devetnaest časova", "21:00": "dvadeset jedan čas"}
+
+
+def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz: Path, vreme: str) -> dict | None:
+    """Pravi dnevnik. claude(prompt, model, maks) -> dict; glas(tekst) -> url ili None."""
+    sad = datetime.now(TZ)
+    V = vesti_dana(vesti_url)[:30]
+    if len(V) < 4:
+        log.info("Dnevnik: premalo vesti (%d)", len(V))
+        return None
+    for v in V:
+        v.update({k: c for k, c in clanak(v["u"]).items() if c})
+    S = snimci_kanala(kanali)
+    vt = "\n\n".join(f"[{i}] ({v.get('s', '')}; izvori: {', '.join(v.get('src') or [])})\nNASLOV: {v['t']}\n{v.get('tekst') or v.get('l', '')}"
+                     for i, v in enumerate(V))
+    st = "\n".join(f"{s['id']} | {s['kanal']} | {s['naslov']}" for s in S) or "(nema)"
+    izg = ", ".join(f"{k} -> {v}" for k, v in IZGOVOR.items() if k.isupper())
+    pr = PRAVILA.format(izgovor=izg)
+    sc = claude(ZADATAK.format(datum=datum_tekst(sad), datum_govor=datum_tekst(sad), pravila=pr, vesti=vt, snimci=st,
+                               vreme_govor=BROJ_SLOVIMA.get(vreme, vreme)), model, 8000)
+    if not sc or not sc.get("price"):
+        return None
+    try:
+        p2 = claude(PROVERA.format(pravila=pr, vesti=vt, snimci=st, scenario=json.dumps(sc, ensure_ascii=False)), model, 8000)
+        if p2 and p2.get("price"):
+            sc = p2
+    except Exception as e:
+        log.info("Dnevnik provera: %s", e)
+
+    izlaz.mkdir(parents=True, exist_ok=True)
+    ids = {s["id"]: s for s in S}
+    price = []
+    for i, p in enumerate(sc["price"][:8]):
+        izv = [V[j] for j in (p.get("vest") or []) if isinstance(j, int) and 0 <= j < len(V)]
+        glavna = izv[0] if izv else {}
+        stavka = {"naslov": p.get("naslov", ""), "tekst": p.get("tekst", ""), "rub": p.get("rub") or glavna.get("s", ""),
+                  "izvor": p.get("izvor", ""), "u": glavna.get("u", ""),
+                  "slika": glavna.get("slika") or glavna.get("i", ""), "foto": glavna.get("foto", "")}
+        vid = p.get("video")
+        if vid in ids and isecak(vid, izlaz / f"{i}.mp4"):
+            stavka["video"] = f"/dnevnik/{izlaz.name}/{i}.mp4"
+            stavka["video_izvor"] = ids[vid]["potpis"]
+        stavka["g"] = glas(za_govor(p.get("govor") or p.get("tekst", "")))
+        price.append(stavka)
+    dn = {"datum": sad.date().isoformat(), "napravljen": sad.isoformat(), "naslov": "Dnevnik Prestonice",
+          "datum_tekst": datum_tekst(sad), "vreme": vreme,
+          "najava": {"tekst": (sc.get("najava") or {}).get("tekst", ""),
+                     "g": glas(za_govor((sc.get("najava") or {}).get("govor", "")))},
+          "price": price,
+          "odjava": {"tekst": (sc.get("odjava") or {}).get("tekst", ""),
+                     "g": glas(za_govor((sc.get("odjava") or {}).get("govor", "")))}}
+    (izlaz / "dnevnik.json").write_text(json.dumps(dn, ensure_ascii=False, indent=1))
+    return dn
+
+
+def trajanje(dn: dict, podaci: Path) -> float:
+    """Koliko emisija traje u sekundama (glas + pauze između delova), da režija zna kad je kraj."""
+    t = 0.0
+    for d in [dn.get("najava") or {}] + (dn.get("price") or []) + [dn.get("odjava") or {}]:
+        g = d.get("g")
+        t += max(8.0, trajanje_mp3(podaci / g.lstrip("/")) if g else 8.0) + 2.5
+    return t + 6

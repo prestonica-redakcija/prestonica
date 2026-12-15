@@ -51,3 +51,18 @@ Lokalna proba bez strima: `PROBA=1 PODACI=/tmp/tv python3 rezija.py`, pa stanje 
 - **Titlovi uživo**: svakih ~12 s snimka ide na ElevenLabs Scribe sa prepoznavanjem jezika; strani govor Claude (brzi model) prevodi na srpski. Program pušta salu `KASNJENJE` (30) sekundi iza uživo, pa titl stiže na vreme. Isti prepis koristi i rezime (nema dvostrukog troška). Isključivanje: `TITLOVI=0`.
 - **Naš glas**: ElevenLabs glas „Prestonica anker 1” (`GLAS_VOICE`), model `GLAS_MODEL` (eleven_v4). Čita najavu, ulaz u prenos, vesti u pauzi, rezime i odjavu; isti tekst se pravi jednom (`/data/glas`). Dok govori, sala i muzika se stišaju.
 - **Zvuk kanala**: `program/zvuk/` (napravljeno sa `alati/zvuk.py`, čista sinteza, bez tuđih prava).
+
+## Dnevnik Prestonice
+
+Dnevna informativna emisija bez lica: naš glas čita, a iza njega je veliki ekran sa snimkom ili fotografijom priče.
+Pravi je `dnevnik.py` 25 minuta pre `DNEVNIK_VREME` (19:30), a prvi put odmah posle postavljanja na server.
+
+- **Samo prave vesti**: tekst piše Claude isključivo iz vesti sa prestonica.rs iz poslednja 24 sata (ceo tekst članka),
+  pa drugi prolaz proverava svaku rečenicu prema izvoru i izbacuje sve čega u izvoru nema. Izvor se čita i piše na ekranu.
+- **Slika**: ako je neki zvanični kanal (Skupština, Grad, stranke, predsednik) objavio snimak baš o toj priči,
+  iseče se 30 sekundi slike (bez zvuka, preko nje govori voditelj). Inače fotografija iz članka sa potpisom.
+- **Izgovor**: polje `govor` ima brojeve slovima, a rečnik `IZGOVOR` u `dnevnik.py` određuje kako se čitaju skraćenice
+  (EPS -> Eps, SNS -> Es-en-es, MUP -> Mup). Novu skraćenicu dodaješ u taj rečnik.
+- **Program**: premijera u 19:30, reprize svakog neparnog sata u :30. Prenos uživo, najava, pauza i odjava imaju prednost.
+- Cena: oko 4.000 ElevenLabs kredita po izdanju (oko 10 minuta glasa) i nekoliko centi za Claude.
+- Logovi sa servera: Actions > Prestonica TV logovi > Run workflow.
