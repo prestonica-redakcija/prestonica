@@ -26,6 +26,7 @@ Bez YouTube ključa koristi yt-dlp; bez ElevenLabs/Claude ključa kanal radi, sa
 """
 from __future__ import annotations
 
+import base64
 import hashlib
 import json
 import logging
@@ -68,8 +69,8 @@ for _k in (os.environ.get("KANALI") or KANALI_PODRAZUMEVANO).split(","):
         KANALI.append((_d[0], _d[1] if len(_d) > 1 else "prenos uživo", _d[2] if len(_d) > 2 else "Uživo"))
 TITLOVI = os.environ.get("TITLOVI", "1") != "0"
 KASNJENJE = int(os.environ.get("KASNJENJE", "30"))     # sekundi koliko program kasni za salom (titlovi)
-# "Prestonica anker 1": glas napravljen za Prestonicu (beogradski spiker, ekavica, dubok bariton)
-GLAS_VOICE = os.environ.get("GLAS_VOICE") or "Y7RCPt1vjS46FIfcW4BF"
+# 15.12.: "Prestonica anker B": stariji i ozbiljniji, izabrao Daniel (stari: anker 1 Y7RCPt1vjS46FIfcW4BF)
+GLAS_VOICE = os.environ.get("GLAS_VOICE") or "SNefkZFJLHW1rJcS3FU1"
 GLAS_MODEL = os.environ.get("GLAS_MODEL") or "eleven_v4"
 VESTI_URL = os.environ.get("VESTI_URL", "https://prestonica.rs/uzivo.json")
 MODEL = os.environ.get("MODEL", "claude-sonnet-5-5")
@@ -529,13 +530,22 @@ def glas(tekst: str) -> str | None:
     h = hashlib.sha1(f"{GLAS_VOICE}|{GLAS_MODEL}|{tekst}".encode()).hexdigest()[:16]
     f = PODACI / "glas" / (h + ".mp3")
     if not f.exists():
+        # sa vremenom svakog slova, da program može da prikaže titlove onoga što voditelj čita
         for model in dict.fromkeys([GLAS_MODEL, "eleven_v3", "eleven_multilingual_v2"]):
             try:
-                r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{GLAS_VOICE}", timeout=120,
+                r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{GLAS_VOICE}/with-timestamps", timeout=180,
                                   params={"output_format": "mp3_44100_128"}, headers={"xi-api-key": key},
                                   json={"text": tekst[:2500], "model_id": model})
                 r.raise_for_status()
-                f.write_bytes(r.content)
+                j = r.json()
+                f.write_bytes(base64.b64decode(j["audio_base64"]))
+                al = j.get("alignment") or {}
+                try:
+                    cues = DN.natpisi(al.get("characters") or [], al.get("character_start_times_seconds") or [],
+                                      al.get("character_end_times_seconds") or [])
+                    f.with_suffix(".json").write_text(json.dumps({"cues": cues}, ensure_ascii=False))
+                except Exception as e:
+                    log.info("Titlovi glasa: %s", e)
                 break
             except Exception as e:
                 log.info("Glas (%s): %s", model, e)
@@ -707,7 +717,8 @@ class Dnevnik:
         n, s = self.napravljen(), sad().astimezone(TZ)
         h, m = map(int, DNEVNIK_VREME.split(":"))
         priprema = s.replace(hour=h, minute=m, second=0, microsecond=0) - timedelta(minutes=25)
-        if n and n > s - timedelta(hours=26) and not (s >= priprema and n < priprema):
+        novi_glas = (self.dn or {}).get("glas") != GLAS_VOICE      # promenjen voditelj: novo izdanje odmah
+        if n and n > s - timedelta(hours=26) and not (s >= priprema and n < priprema) and not novi_glas:
             return
         self.radi, self.pokusaj = True, time.time()
         threading.Thread(target=self._napravi, daemon=True).start()
@@ -717,6 +728,8 @@ class Dnevnik:
             dn = DN.napravi(claude, glas, KANALI, VESTI_URL, MODEL, PODACI / "dnevnik" / sad().astimezone(TZ).strftime("%Y-%m-%d"),
                             DNEVNIK_VREME)
             if dn:
+                dn["glas"] = GLAS_VOICE
+                (PODACI / "dnevnik" / dn["datum"] / "dnevnik.json").write_text(json.dumps(dn, ensure_ascii=False, indent=1))
                 self.traje = DN.trajanje(dn, PODACI)
                 self.dn = dn
                 log.info("Dnevnik napravljen: %d priča, %.0f s", len(dn["price"]), self.traje)
@@ -886,7 +899,7 @@ def pocisti():
             for d in (PODACI / "snimak").glob("*"):
                 if d.is_dir() and d.stat().st_mtime < granica:
                     shutil.rmtree(d, ignore_errors=True)
-            for f in (PODACI / "glas").glob("*.mp3"):
+            for f in list((PODACI / "glas").glob("*.mp3")) + list((PODACI / "glas").glob("*.json")):
                 if f.stat().st_mtime < time.time() - 7 * 86400:
                     f.unlink(missing_ok=True)
             for d in (PODACI / "dnevnik").glob("*"):
