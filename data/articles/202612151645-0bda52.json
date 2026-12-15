@@ -37,7 +37,7 @@
   "pošta srbije broj 011/3210-123"
  ],
  "published": "2026-12-15T15:45:39.138506+00:00",
- "updated": "2026-12-15T16:30:23.143775+00:00",
+ "updated": "2026-12-15T17:15:01.745612+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -62,13 +62,27 @@
    "url": "https://n1info.rs/biznis/posta-srbije-obavestila-kako-ce-dostavljati-penzije-i-socijalna-davanja-korisnicima-iz-barica/",
    "title": "Pošta Srbije obavestila kako će dostavljati penzije i socijalna davanja korisnicima iz Bariča",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/293859/isplata-penzija-i-davanja-za-korisnike-iz-barica-na-salterima-obrenovacke-poste/vest",
+   "title": "Poznato gde će biti isplata penzija i socijalnih davanja za građane iz Bariča",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/posta-srbije-obavestila-kako-ce-isplacivati-penzije-i-socijalna-davanja-korisnicima-iz-barica/",
+   "title": "Pošta Srbije obavestila kako će isplaćivati penzije i socijalna davanja korisnicima iz Bariča",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Pošta Srbije obavestila kako će dostavljati penzije i socijalna davanja korisnicima iz Bariča",
   "Penzije i socijalna davanja za građane Bariča sele se na novu adresu: Evo gde će ubuduće primati novac",
   "Isplata penzija i davanja za korisnike iz Bariča na šalterima obrenovačke pošte",
-  "Pošta Srbije obavestila kako će dostavljati penzije i socijalna davanja korisnicima iz Bariča"
+  "Pošta Srbije obavestila kako će dostavljati penzije i socijalna davanja korisnicima iz Bariča",
+  "Poznato gde će biti isplata penzija i socijalnih davanja za građane iz Bariča",
+  "Pošta Srbije obavestila kako će isplaćivati penzije i socijalna davanja korisnicima iz Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +94,6 @@
   "local": true,
   "alt": "Penzije i socijalna davanja za korisnike iz Bariča isplaćuju se u pošti u Obrenovcu"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

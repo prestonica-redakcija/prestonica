@@ -42,7 +42,7 @@
   "vanredni monitoring vazduha barič"
  ],
  "published": "2026-12-14T09:29:36.152220+00:00",
- "updated": "2026-12-14T09:44:31.705934+00:00",
+ "updated": "2026-12-15T17:15:01.745612+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,11 +55,25 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10191340/fizicar-andreja-stojic-o-posledicama-eksplozije-u-baricu",
    "title": "\"NOSITI MASKE U BLIZINI MESTA EKSPLOZIJE\" Fizičar Stojić o zagađenju: Opasnost još nije prošla",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/da-li-je-pozeljno-nositi-zastitnu-masku-u-baricu/",
+   "title": "Da li je poželjno nositi zaštitnu masku u Bariču?",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/293863/ko-i-gde-treba-da-nosi-maske-posle-eksplozije-u-baricu/vest",
+   "title": "Ko i gde treba da nosi maske posle eksplozije u Bariču?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Stojić: Nositi maske u blizini eksplozije, posledice će biti dugoročne",
-  "\"NOSITI MASKE U BLIZINI MESTA EKSPLOZIJE\" Fizičar Stojić o zagađenju: Opasnost još nije prošla"
+  "\"NOSITI MASKE U BLIZINI MESTA EKSPLOZIJE\" Fizičar Stojić o zagađenju: Opasnost još nije prošla",
+  "Da li je poželjno nositi zaštitnu masku u Bariču?",
+  "Ko i gde treba da nosi maske posle eksplozije u Bariču?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,6 +86,6 @@
   "alt": "white smoke coming out from brown wood",
   "link": "https://unsplash.com/@viktortalashuk"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
