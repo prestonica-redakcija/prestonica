@@ -233,7 +233,7 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
       const N = (S.vesti || []).slice(0, 8);
       const nx = () => {
         el.scene.innerHTML = DRAW.vesti(iV); sat();
-        const a = N.length ? N[iV % N.length] : null, dalje = () => { iV++; if (cur === 'vesti') { sting('prelaz', 0.4); nx(); } };
+        const a = N.length ? N[iV % N.length] : null, dalje = () => { iV++; if (cur === 'vesti') { sting('prelaz', 0.2); nx(); } };
         if (a && a.g && Z.on) {
           // vest traje koliko je voditelj čita (najmanje 9 s)
           const t0 = Date.now(); let gotovo = false;
@@ -269,10 +269,10 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
     if (k === 'uzivo') {
       // ulaz u prenos: napetost raste 3,2 s, udarac, crvena traka UŽIVO, pa sala
       bed.cilj = 0; bed.brzina = 0.8;
-      sting('ulaz', 0.95); ident(true);
+      sting('ulaz', 0.7); ident(true);
       later(() => paint(k), 3300);
     } else {
-      sting(preth === 'uzivo' || k === 'posle' ? 'kraj' : 'ident', 0.8); ident(false);
+      sting(preth === 'uzivo' || k === 'posle' ? 'kraj' : 'ident', 0.4); ident(false);
       later(() => paint(k), 650);
     }
   }
@@ -294,8 +294,8 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
     get stanje() { return cur; },
     zvuk(on) { Z.on = !!on; if (on) { zvukZa(cur); } },
     jacina(v) { Z.master = v; },
-    ident() { sting('ident', 0.8); ident(false); },
-    ulaz() { sting('ulaz', 0.95); ident(true); },
+    ident() { sting('ident', 0.4); ident(false); },
+    ulaz() { sting('ulaz', 0.7); ident(true); },
     unisti() { timers.forEach(clearTimeout); Z.list.forEach(k => { try { k.a.pause(); } catch (e) {} }); if (hls) hls.destroy(); root.innerHTML = ''; }
   };
 }
