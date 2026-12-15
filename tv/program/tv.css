@@ -1,0 +1,208 @@
+/* Prestonica TV: grafika kanala, crtana na 1920x1080.
+   Isti fajl koristi i program na serveru (program/index.html) i pregled u Artifacts.
+   Motiv iz znaka: teget krug, beli prsten, serifno P, crvena tačka, bela linija sa crvenim krajem. */
+.ptv{--navy:#0b1430;--navy2:#13204a;--ink:#fff;--red:#e0283e;--red2:#ff5468;--amber:#f2b233;--mut:#aab6d3;--m:96px;
+  position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;color:var(--ink);background:#050913;
+  font-family:"Inter Tight","Inter",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+.ptv *{box-sizing:border-box}
+.ptv .L{position:absolute;inset:0}
+.ptv .clamp1,.ptv .clamp2,.ptv .clamp3,.ptv .clamp4{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.ptv .clamp1{-webkit-line-clamp:1}.ptv .clamp2{-webkit-line-clamp:2}.ptv .clamp3{-webkit-line-clamp:3}.ptv .clamp4{-webkit-line-clamp:4}
+
+/* pozadine */
+.ptv .bgimg{position:absolute;inset:-4%;background-size:cover;background-position:center;animation:ptv-kb 28s ease-in-out infinite alternate}
+@keyframes ptv-kb{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.08) translate3d(-1.5%,-1%,0)}}
+.ptv .stage{position:absolute;inset:0;background:radial-gradient(1100px 760px at 82% 22%,#1c2f68 0,#0b1430 52%,#050913 100%)}
+.ptv .stage::after{content:"";position:absolute;right:-260px;top:-260px;width:1100px;height:1100px;border-radius:50%;border:2px solid rgba(255,255,255,.06);box-shadow:0 0 0 90px rgba(255,255,255,.015),0 0 0 180px rgba(255,255,255,.01)}
+.ptv .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,9,19,.62) 0,rgba(5,9,19,0) 20%,rgba(5,9,19,0) 58%,rgba(5,9,19,.88) 100%)}
+.ptv video.src{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000;opacity:0;transition:opacity .8s}
+.ptv video.src.on{opacity:1}
+
+/* znak i lockup */
+.ptv .mark{display:block;flex:none}
+.ptv .bug{position:absolute;left:var(--m);top:56px;display:flex;align-items:center;gap:22px;z-index:6;filter:drop-shadow(0 6px 24px rgba(0,0,0,.35))}
+.ptv .bug .mark{width:92px;height:92px}
+.ptv .wm{display:flex;flex-direction:column;gap:10px}
+.ptv .wm b{font:800 40px/1 "Playfair Display",Georgia,serif;letter-spacing:.01em}
+.ptv .wm b i{font-style:normal;color:var(--red)}
+.ptv .wm span{display:flex;align-items:center;gap:12px;font:700 19px/1 "Inter Tight";letter-spacing:.5em}
+.ptv .uline{display:block;height:4px;width:var(--w,160px);background:linear-gradient(90deg,#fff 0 72%,var(--red) 72% 100%);border-radius:1px}
+.ptv .stat{position:absolute;right:var(--m);top:70px;display:flex;align-items:center;height:64px;z-index:6;border-radius:14px;background:rgba(6,10,24,.66);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden}
+.ptv .pill{display:flex;align-items:center;gap:12px;height:100%;padding:0 22px;font:800 24px/1 "Inter Tight";letter-spacing:.06em;background:var(--red);transition:background .5s}
+.ptv .pill i{position:relative;width:12px;height:12px;border-radius:50%;background:#fff}
+.ptv .pill i::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid #fff;animation:ptv-ping 1.6s ease-out infinite}
+@keyframes ptv-ping{from{transform:scale(.5);opacity:.9}to{transform:scale(1.6);opacity:0}}
+.ptv .pill.am{background:var(--amber);color:#1b1300}.ptv .pill.am i{background:#1b1300}.ptv .pill.am i::after{border-color:#1b1300}
+.ptv .pill.nv{background:#22397d}.ptv .pill.nv i::after{display:none}
+.ptv .clk{padding:0 22px;font:600 30px/1 "Inter Tight";font-variant-numeric:tabular-nums;letter-spacing:.01em}
+
+/* traka vesti */
+.ptv .tick{position:absolute;left:0;right:0;bottom:0;height:78px;display:flex;z-index:7;background:#0b1430}
+.ptv .tick::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#fff 0 78%,var(--red) 78% 100%)}
+.ptv .tick .lab{flex:none;display:flex;align-items:center;gap:14px;padding:4px 30px 0 var(--m);font:800 25px "Inter Tight";letter-spacing:.08em;background:var(--red)}
+.ptv .tick .lab .mark{width:40px;height:40px}
+.ptv .tick .run{position:relative;flex:1;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent 0,#000 40px,#000 calc(100% - 40px),transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 40px,#000 calc(100% - 40px),transparent 100%)}
+.ptv .tick .row{position:absolute;top:4px;bottom:0;display:flex;align-items:center;white-space:nowrap;font:500 28px "Inter Tight";animation:ptv-cr var(--crawl,110s) linear infinite;will-change:transform}
+.ptv .tick .row span{display:flex;align-items:center;gap:14px;padding:0 30px}
+.ptv .tick .row b{color:var(--red2);font-weight:700}
+.ptv .tick .row span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--red);margin-left:30px}
+@keyframes ptv-cr{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.ptv .tick .url{flex:none;display:flex;align-items:center;padding:4px var(--m) 0 30px;font:700 24px "Inter Tight";background:#13204a}
+
+/* uživo */
+.ptv .since{position:absolute;left:var(--m);top:176px;display:flex;align-items:center;gap:12px;height:44px;padding:0 16px;border-radius:10px;font:600 22px "Inter Tight";font-variant-numeric:tabular-nums;background:rgba(6,10,24,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:5}
+.ptv .since i{width:9px;height:9px;border-radius:50%;background:var(--red)}
+.ptv .l3{position:absolute;left:var(--m);bottom:132px;z-index:5;display:flex;flex-direction:column;align-items:flex-start;max-width:1240px}
+.ptv .l3 .nm{display:flex;align-items:center;gap:22px;max-width:100%;padding:20px 40px 20px 22px;background:#fff;color:var(--navy);border-radius:14px 14px 14px 0;animation:ptv-in .8s cubic-bezier(.2,.8,.2,1) both}
+.ptv .l3 .nm .mark{width:64px;height:64px}
+.ptv .l3 .nm b{font:800 60px/1.05 "Inter Tight";letter-spacing:-.015em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ptv .l3 .nm.long b{font-size:44px}
+.ptv .l3 .ro{max-width:100%;padding:14px 32px;font:600 28px/1.2 "Inter Tight";background:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:ptv-in .8s .12s cubic-bezier(.2,.8,.2,1) both}
+.ptv .l3 .tp{position:relative;max-width:100%;padding:12px 32px 14px;font:700 25px/1.2 "Inter Tight";background:var(--red);border-radius:0 0 14px 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:ptv-in .8s .22s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ptv-in{from{opacity:0;transform:translate3d(-48px,0,0);clip-path:inset(0 100% 0 0)}to{opacity:1;transform:none;clip-path:inset(0 0 0 0)}}
+.ptv .srcn{position:absolute;right:var(--m);bottom:104px;font:500 19px "Inter Tight";color:rgba(255,255,255,.82);z-index:5}
+
+/* zajedničko za ekrane */
+.ptv .kick{display:flex;align-items:center;gap:14px;font:700 26px/1.2 "Inter Tight";color:var(--red2)}
+.ptv .kick::before{content:"";width:36px;height:4px;background:linear-gradient(90deg,#fff 0 66%,var(--red) 66%)}
+.ptv .big{font:800 80px/1.04 "Inter Tight";letter-spacing:-.022em;margin:20px 0 0;text-wrap:balance}
+.ptv .glass{background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.035));border-radius:22px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 30px 60px -30px rgba(0,0,0,.6)}
+.ptv .brk{position:absolute;left:var(--m);top:178px;display:flex;align-items:center;gap:12px;font:700 24px "Inter Tight";color:var(--amber);font-variant-numeric:tabular-nums}
+.ptv .brk::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--amber)}
+.ptv .enter>*{animation:ptv-up .9s cubic-bezier(.2,.8,.2,1) both}
+.ptv .enter>*:nth-child(2){animation-delay:.08s}.ptv .enter>*:nth-child(3){animation-delay:.16s}.ptv .enter>*:nth-child(4){animation-delay:.24s}.ptv .enter>*:nth-child(5){animation-delay:.32s}
+@keyframes ptv-up{from{opacity:0;transform:translate3d(0,26px,0)}to{opacity:1;transform:none}}
+
+/* najava */
+.ptv .na{position:absolute;left:var(--m);top:250px;width:1040px}
+.ptv .cd{font:700 190px/1 "Inter Tight";font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.ptv .cdrow{display:flex;flex-wrap:wrap;align-items:flex-end;column-gap:36px;margin-top:36px}
+.ptv .cdrow p{margin:0 0 28px;font:600 32px/1.3 "Inter Tight";color:#cdd5ea}
+.ptv .agenda{position:absolute;right:var(--m);top:250px;width:640px;padding:40px}
+.ptv .agenda h4{margin:0 0 24px;font:700 30px "Inter Tight"}
+.ptv .agenda ol{list-style:none;margin:0;padding:0;counter-reset:a}
+.ptv .agenda li{counter-increment:a;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;margin:0 0 22px;font:500 27px/1.3 "Inter Tight"}
+.ptv .agenda li::before{content:counter(a);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.1);font:700 22px "Inter Tight"}
+.ptv .agenda .foot{margin-top:8px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font:500 23px/1.35 "Inter Tight";color:var(--mut)}
+
+/* pauza: vesti */
+.ptv .nw .bgimg{inset:-4% -4% -4% 36%}
+.ptv .nw .fade{position:absolute;inset:0;background:linear-gradient(90deg,#0b1430 0,#0b1430 38%,rgba(11,20,48,.78) 52%,rgba(11,20,48,0) 72%),linear-gradient(0deg,rgba(5,9,19,.75),transparent 42%)}
+.ptv .nw .txt{position:absolute;left:var(--m);top:262px;width:930px}
+.ptv .chips{display:flex;gap:14px;align-items:center}
+.ptv .rub{display:inline-flex;align-items:center;height:44px;padding:0 16px;font:800 22px/1 "Inter Tight";background:var(--red);border-radius:8px}
+.ptv .rub.w{background:#fff;color:var(--navy)}
+.ptv .hl{font:800 62px/1.07 "Inter Tight";letter-spacing:-.016em;margin:26px 0 0;text-wrap:balance}
+.ptv .ld{font:500 29px/1.4 "Inter Tight";color:#cdd5ea;margin:26px 0 0}
+.ptv .prog{position:absolute;left:var(--m);top:226px;display:flex;gap:8px;width:930px}
+.ptv .prog span{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.2);overflow:hidden}
+.ptv .prog span.d{background:#fff}
+.ptv .prog span.c::after{content:"";display:block;height:100%;background:#fff;animation:ptv-pg var(--dur) linear forwards}
+@keyframes ptv-pg{from{width:0}to{width:100%}}
+.ptv .next{position:absolute;right:var(--m);bottom:132px;width:600px;padding:26px 30px;background:rgba(5,9,19,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:18px;box-shadow:inset 4px 0 0 var(--amber)}
+.ptv .next b{display:block;font:700 21px "Inter Tight";color:var(--amber);margin-bottom:10px}
+.ptv .next div{font:600 26px/1.3 "Inter Tight"}
+
+/* pauza: rezime */
+.ptv .rzt{position:absolute;left:var(--m);top:228px}
+.ptv .rzt .big{font-size:64px;margin:0}
+.ptv .tl{position:absolute;left:var(--m);top:340px;width:960px}
+.ptv .tl::before{content:"";position:absolute;left:157px;top:14px;bottom:30px;width:2px;background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.05))}
+.ptv .tl .ev{position:relative;display:grid;grid-template-columns:130px 56px 1fr;align-items:start;margin-bottom:30px}
+.ptv .tl .t{font:700 30px "Inter Tight";font-variant-numeric:tabular-nums;color:var(--red2)}
+.ptv .tl .dot{width:18px;height:18px;margin:9px 0 0 19px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(11,20,48,1),0 0 0 8px rgba(255,255,255,.2)}
+.ptv .tl .x{font:600 32px/1.25 "Inter Tight"}
+.ptv .tl .x small{display:block;font:500 23px/1.3 "Inter Tight";color:var(--mut);margin-top:4px}
+.ptv .clipbox{position:absolute;right:var(--m);top:300px;width:720px;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 80px -30px rgba(0,0,0,.7)}
+.ptv .clipbox video,.ptv .clipbox .ph{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000 center/cover}
+.ptv .clipbox p{display:flex;align-items:center;gap:14px;margin:0;padding:18px 24px;font:700 26px/1.25 "Inter Tight";background:var(--navy)}
+.ptv .clipbox p b{flex:none;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px;border-radius:6px;background:var(--red);font-size:20px}
+.ptv .clipbox p span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* posle */
+.ptv .ttl{position:absolute;left:var(--m);top:214px}
+.ptv .ttl .big{font-size:68px;margin-top:14px}
+.ptv .cards{position:absolute;left:var(--m);right:var(--m);top:400px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.ptv .cd3{padding:34px 36px;min-height:260px}
+.ptv .cd3 h4{display:flex;align-items:center;gap:14px;margin:0 0 20px;font:800 32px "Inter Tight"}
+.ptv .cd3 h4 svg{width:40px;height:40px;flex:none}
+.ptv .cd3 ul{list-style:none;margin:0;padding:0}
+.ptv .cd3 li{position:relative;padding-left:24px;font:500 26px/1.32 "Inter Tight";margin-bottom:14px;color:#dbe2f3}
+.ptv .cd3 li::before{content:"";position:absolute;left:0;top:14px;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.ptv .clips{position:absolute;left:var(--m);right:var(--m);bottom:126px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.ptv .clip{border-radius:16px;overflow:hidden;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.ptv .clip div{position:relative;height:150px;background:#000 center/cover}
+.ptv .clip span{position:absolute;left:14px;bottom:12px;display:flex;align-items:center;gap:8px;font:800 21px "Inter Tight";padding:6px 12px;background:var(--red);border-radius:6px}
+.ptv .clip p{margin:0;padding:14px 18px;font:600 24px/1.25 "Inter Tight"}
+.ptv .clip.more{display:flex;align-items:center;padding:20px 24px;background:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.18)}
+.ptv .clip.more p{padding:0}.ptv .clip.more b{color:var(--red2)}
+
+/* petlja 24/7 */
+.ptv .wall{position:absolute;left:var(--m);right:var(--m);top:196px;bottom:126px;display:grid;grid-template-columns:minmax(0,1.38fr) minmax(0,1fr);gap:28px}
+.ptv .hero{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+.ptv .hero .bgimg{inset:0}
+.ptv .hero .g{position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,9,19,.94) 0,rgba(5,9,19,.25) 62%)}
+.ptv .hero .c{position:absolute;left:44px;right:44px;bottom:40px}
+.ptv .hero .hl{font-size:54px;margin-top:20px}
+.ptv .side{display:grid;gap:14px;min-height:0}
+.ptv .it{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;min-height:0;background:rgba(255,255,255,.06);border-radius:16px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.ptv .it .th{height:100%;background:#13204a center/cover}
+.ptv .it p{margin:0;padding:12px 22px 12px 0;font:600 25px/1.24 "Inter Tight"}
+.ptv .it p b{display:block;font:700 17px "Inter Tight";color:var(--red2);margin-bottom:6px;letter-spacing:.06em;text-transform:uppercase}
+.ptv .sch{display:flex;align-items:center;gap:20px;padding:18px 26px;background:var(--red);border-radius:16px;font:700 27px/1.2 "Inter Tight"}
+.ptv .sch svg{width:40px;height:40px;flex:none}
+.ptv .sch small{display:block;font:600 20px "Inter Tight";opacity:.9;margin-bottom:4px}
+
+/* ident: prelaz između ekrana */
+.ptv .ident{position:absolute;inset:0;z-index:20;display:grid;place-items:center;pointer-events:none;visibility:hidden}
+.ptv .ident .pane{position:absolute;inset:0;background:radial-gradient(900px 600px at 50% 50%,#1a2b60,#0b1430 60%,#050913);clip-path:circle(0 at 50% 50%)}
+.ptv .ident .lk{position:relative;display:flex;align-items:center;gap:34px;opacity:0}
+.ptv .ident .mark{width:200px;height:200px}
+.ptv .ident .wm b{font-size:84px}
+.ptv .ident .wm span{font-size:30px}
+.ptv .ident .ring{stroke-dasharray:283;stroke-dashoffset:283}
+.ptv .ident .dot{transform-box:fill-box;transform-origin:center;transform:scale(0)}
+.ptv .ident .ul1,.ptv .ident .ul2{transform-box:fill-box;transform-origin:left center;transform:scaleX(0)}
+.ptv .ident.go{visibility:visible}
+.ptv .ident.go .pane{animation:ptv-iris 1.7s cubic-bezier(.7,0,.2,1) forwards}
+.ptv .ident.go .lk{animation:ptv-lk 1.7s ease forwards}
+.ptv .ident.go .ring{animation:ptv-ring .7s .15s cubic-bezier(.6,0,.2,1) forwards}
+.ptv .ident.go .dot{animation:ptv-dot .5s .55s cubic-bezier(.3,1.6,.5,1) forwards}
+.ptv .ident.go .ul1{animation:ptv-ul .35s .45s cubic-bezier(.6,0,.2,1) forwards}
+.ptv .ident.go .ul2{animation:ptv-ul .25s .72s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes ptv-iris{0%{clip-path:circle(0 at 50% 50%)}32%,70%{clip-path:circle(75% at 50% 50%)}100%{clip-path:circle(75% at 50% 50%);opacity:0}}
+@keyframes ptv-lk{0%,12%{opacity:0;transform:scale(.92)}30%,72%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.04)}}
+@keyframes ptv-ring{to{stroke-dashoffset:0}}
+@keyframes ptv-dot{to{transform:scale(1)}}
+@keyframes ptv-ul{to{transform:scaleX(1)}}
+
+/* ulaz u prenos: dramatičan ident sa crvenom trakom (udarac u 3,2 s, isto kao zvuk/ulaz.mp3) */
+.ptv .ident .slam{position:absolute;inset:0;display:grid;place-items:center;opacity:0}
+.ptv .ident .flash{position:absolute;inset:0;background:#fff;opacity:0}
+.ptv .ident .band{position:relative;display:flex;align-items:center;gap:40px;max-width:1600px;padding:36px 64px;background:var(--red);border-radius:6px;box-shadow:0 40px 120px -20px rgba(224,40,62,.6);transform:scaleX(0)}
+.ptv .ident .band b{flex:none;display:flex;align-items:center;gap:26px;font:900 128px/1 "Inter Tight";letter-spacing:.03em}
+.ptv .ident .band b i{width:30px;height:30px;border-radius:50%;background:#fff;animation:ptv-blink 1s steps(2,start) infinite}
+.ptv .ident .band span{min-width:0;font:700 46px/1.15 "Inter Tight";border-left:3px solid rgba(255,255,255,.55);padding-left:40px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ptv .ident .band span:empty{display:none}
+@keyframes ptv-blink{to{visibility:hidden}}
+.ptv .ident.go.live .pane{animation:ptv-iris-l 4.4s cubic-bezier(.7,0,.2,1) forwards}
+.ptv .ident.go.live .lk{animation:ptv-lk-l 4.4s ease forwards}
+.ptv .ident.go.live .slam{animation:ptv-slam 4.4s linear forwards}
+.ptv .ident.go.live .band{animation:ptv-band 4.4s cubic-bezier(.2,.9,.2,1) forwards}
+.ptv .ident.go.live .flash{animation:ptv-flash 4.4s linear forwards}
+@keyframes ptv-iris-l{0%{clip-path:circle(0 at 50% 50%)}14%,84%{clip-path:circle(75% at 50% 50%);opacity:1}100%{clip-path:circle(75% at 50% 50%);opacity:0}}
+@keyframes ptv-lk-l{0%,4%{opacity:0;transform:scale(.92)}14%,60%{opacity:1;transform:scale(1)}71%,100%{opacity:0;transform:scale(.86);filter:blur(8px)}}
+@keyframes ptv-slam{0%,72.5%{opacity:0}72.8%,92%{opacity:1}100%{opacity:0}}
+@keyframes ptv-band{0%,72.5%{transform:scaleX(0)}77%{transform:scaleX(1.03)}80%,100%{transform:scaleX(1)}}
+@keyframes ptv-flash{0%,72.6%{opacity:0}73.2%{opacity:.9}82%,100%{opacity:0}}
+.ptv .ico{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ptv .agenda h4,.ptv .next b{display:flex;align-items:center;gap:12px}
+.ptv .agenda h4 .ico{color:var(--red2);font-size:34px}
+.ptv .cd3 h4 .ico{font-size:40px;color:var(--red2)}
+.ptv .sch .ico{font-size:40px}
+.ptv .bug .wm span .uline{--w:96px}
+@media (prefers-reduced-motion:reduce){.ptv .bgimg,.ptv .tick .row,.ptv .pill i::after{animation:none}.ptv .ident.go{visibility:hidden}.ptv .ident.go.live{visibility:hidden}.ptv .enter>*,.ptv .l3>*{animation:none}}
+.ptv .tl .x small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ptv .clipbox p b em{font-style:normal}
+.ptv .clip span .ico,.ptv .clipbox p b .ico{font-size:22px}
+.ptv .next b .ico{font-size:24px}
