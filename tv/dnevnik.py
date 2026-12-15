@@ -40,7 +40,9 @@ if PROXY and not re.match(r"^(https?|socks5h?)://([^@/\s]+@)?[A-Za-z0-9.-]*[.][A
 
 
 def ytdlp(*a: str) -> list[str]:
-    return ["yt-dlp", *(["--cookies", str(KOLACICI)] if KOLACICI.exists() else []),
+    # Sa kućnom adresom kolačići samo štete: Google ih je već vezao za adresu data centra i traži „nisi bot“.
+    kol = KOLACICI.exists() and not PROXY
+    return ["yt-dlp", *(["--cookies", str(KOLACICI)] if kol else []),
             *(["--proxy", PROXY] if PROXY else []), *a]
 
 
