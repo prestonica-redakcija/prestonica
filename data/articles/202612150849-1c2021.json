@@ -42,7 +42,7 @@
   "razmena ratnih zarobljenika 15. decembar"
  ],
  "published": "2026-12-15T07:49:00.203902+00:00",
- "updated": "2026-12-15T07:49:00.203902+00:00",
+ "updated": "2026-12-15T08:03:55.971398+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,11 +55,18 @@
    "url": "https://www.b92.net/info/svet/293652/danas-i-sutra-velika-razmena-ruskih-i-ukrajinskih-zarobljenika-u-belorusiji/vest",
    "title": "Danas i sutra velika razmena zarobljenika Rusije i Ukrajine",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4451975-u-belorusiji-najveca-razmena-zarobljenika-od-pocetka-rata-u-ukrajini-tracak-nade-za-praznike",
+   "title": "U Belorusiji najveća razmena zarobljenika od početka rata u Ukrajini: Tračak nade za praznike",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Belorusija: Danas i sutra velika razmena ruskih i ukrajinskih zarobljenika",
-  "Danas i sutra velika razmena zarobljenika Rusije i Ukrajine"
+  "Danas i sutra velika razmena zarobljenika Rusije i Ukrajine",
+  "U Belorusiji najveća razmena zarobljenika od početka rata u Ukrajini: Tračak nade za praznike"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,5 +86,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Aleksandar Lukašenko, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
