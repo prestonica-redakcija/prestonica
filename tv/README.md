@@ -44,3 +44,10 @@ Lokalna proba bez strima: `PROBA=1 PODACI=/tmp/tv python3 rezija.py`, pa stanje 
 - YouTube arhivira samo prvih 12 sati neprekidnog strima; kanal i dalje radi, samo snimak preko 12 h nema arhivu.
 - Prenos tuđeg snimka nosi rizik od automatske prijave autorskog prava; zato se uzima samo zvanični izvor i uvek je potpisan na ekranu.
 - Snimci i isečci stariji od 3 dana se brišu sami.
+
+## Izvori, titlovi i naš glas (15.12.2026.)
+
+- **Izvori** (po prednosti, `KANALI_PODRAZUMEVANO` u `rezija.py`): Narodna skupština, Grad Beograd (sednice Skupštine grada), Narodni pokret Srbije, Miloš Parandilović, Aleksandar Vučić, Evropski parlament. Samo kanali koji sami proizvode snimak; tuđe televizije (RTS, N1, Nova, Pink...) nikad, zbog autorskih prava i rizika da YouTube ugasi kanal. Drugačiji spisak: promenljiva `KANALI` (`id:potpis:kratko`, zarezom).
+- **Titlovi uživo**: svakih ~12 s snimka ide na ElevenLabs Scribe sa prepoznavanjem jezika; strani govor Claude (brzi model) prevodi na srpski. Program pušta salu `KASNJENJE` (30) sekundi iza uživo, pa titl stiže na vreme. Isti prepis koristi i rezime (nema dvostrukog troška). Isključivanje: `TITLOVI=0`.
+- **Naš glas**: ElevenLabs glas „Prestonica anker 1” (`GLAS_VOICE`), model `GLAS_MODEL` (eleven_v4). Čita najavu, ulaz u prenos, vesti u pauzi, rezime i odjavu; isti tekst se pravi jednom (`/data/glas`). Dok govori, sala i muzika se stišaju.
+- **Zvuk kanala**: `program/zvuk/` (napravljeno sa `alati/zvuk.py`, čista sinteza, bez tuđih prava).

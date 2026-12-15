@@ -32,7 +32,7 @@ jobs:
             echo "YOUTUBE_API_KEY=$YOUTUBE_API_KEY"
             echo "ANTHROPIC_API_KEY=$ANTHROPIC_API_KEY"
             echo "ELEVENLABS_KEY=$ELEVENLABS_KEY"
-            echo "KANALI=UCghngrfQwzJ4aaPZ-UgNIZQ:zvanični prenos Narodne skupštine"
+            echo "GLAS_VOICE=${{ vars.GLAS_VOICE }}"
             echo "BITRATE=6000k"
           } > tv.env
           ssh -i ~/.ssh/tv root@"$TV_SERVER" 'curl -fsSL https://raw.githubusercontent.com/prestonica-redakcija/prestonica/main/tv/postavi.sh | bash'

@@ -206,3 +206,19 @@
 .ptv .clipbox p b em{font-style:normal}
 .ptv .clip span .ico,.ptv .clipbox p b .ico{font-size:22px}
 .ptv .next b .ico{font-size:24px}
+
+/* titlovi uživo: dole na sredini, iznad trake vesti; natpis sa imenom se pomera iznad njih */
+.ptv .cap{position:absolute;left:50%;bottom:104px;z-index:6;width:1500px;margin-left:-750px;display:flex;justify-content:center;pointer-events:none;opacity:0;transform:translateY(10px);transition:opacity .25s,transform .25s}
+.ptv .cap.on{opacity:1;transform:none}
+.ptv .capt{max-width:100%;padding:12px 26px 14px;border-radius:12px;background:rgba(4,7,16,.82);font:600 40px/1.3 "Inter Tight";text-align:center;text-wrap:balance;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;box-shadow:0 10px 40px -10px rgba(0,0,0,.6)}
+.ptv .capt em{display:inline-block;margin-right:14px;padding:4px 10px;border-radius:6px;background:var(--amber);color:#1b1300;font:800 20px/1.2 "Inter Tight";font-style:normal;vertical-align:6px;letter-spacing:.04em}
+.ptv .l3{transition:bottom .4s cubic-bezier(.2,.8,.2,1)}
+.ptv.capon .l3{bottom:248px}
+.ptv .l3{animation:ptv-l3out .6s 16s cubic-bezier(.6,0,.4,1) forwards}
+@keyframes ptv-l3out{to{opacity:0;transform:translate3d(-40px,0,0)}}
+.ptv .since b{font-weight:800}
+.ptv .capt{width:fit-content}
+.ptv .srcn{top:150px;bottom:auto;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.ptv .capt{display:block;max-height:132px}
+.ptv .cap{display:block;text-align:center}
+.ptv .capt{display:inline;max-height:none;padding:6px 20px;border-radius:10px;line-height:1.62;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-wrap:balance}
