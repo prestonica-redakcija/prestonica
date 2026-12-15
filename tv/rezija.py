@@ -399,11 +399,11 @@ def claude(prompt: str, model: str, maks: int = 2000) -> dict | None:
         return None
     r = requests.post("https://api.anthropic.com/v1/messages", timeout=180, headers={
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-        json={"model": model, "max_tokens": maks, "messages": [{"role": "user", "content": prompt}],
+        json={"model": model, "max_tokens": maks, "messages": [{"role": "user", "content": prompt + "\n\nCeo odgovor predaj isključivo pozivom alata odgovor."}],
               # odgovor kao poziv alata: API vraća već raščlanjen objekat, pa navodnik u tekstu ne može da pokvari JSON
               "tools": [{"name": "odgovor", "description": "Ceo odgovor, tačno u traženom JSON obliku.",
                          "input_schema": {"type": "object", "additionalProperties": True}}],
-              "tool_choice": {"type": "tool", "name": "odgovor"}})
+              "tool_choice": {"type": "auto"}})       # prinudni izbor alata ovi modeli odbijaju (400)
     r.raise_for_status()
     for b in r.json().get("content", []):
         if b.get("type") == "tool_use" and isinstance(b.get("input"), dict) and b["input"]:
