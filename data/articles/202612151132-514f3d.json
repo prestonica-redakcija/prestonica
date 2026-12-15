@@ -38,7 +38,7 @@
   "barič eksplozija danas"
  ],
  "published": "2026-12-15T10:32:38.431129+00:00",
- "updated": "2026-12-15T10:32:38.431129+00:00",
+ "updated": "2026-12-15T10:47:37.294473+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,11 +51,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4452136-gradski-zavod-za-javno-zdravlje-u-evakuisanoj-zoni-smanjene-koncentracije-cestica-formaldehida-u-vazduhu",
    "title": "Gradski zavod za javno zdravlje: U evakuisanoj zoni smanjene koncentracije čestica formaldehida u vazduhu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10192540/u-evakuisanoj-zoni-smanjene-koncentracije-cestica-formaldehida-u-vazduhu",
+   "title": "GRADSKI ZAVOD: U evakuisanoj zoni smanjene koncentracije čestica formaldehida u vazduhu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Gradski zavod za javno zdravlje: U evakuisanoj zoni smanjene koncentracije čestica formaldehida u vazduhu",
-  "Gradski zavod za javno zdravlje: U evakuisanoj zoni smanjene koncentracije čestica formaldehida u vazduhu"
+  "Gradski zavod za javno zdravlje: U evakuisanoj zoni smanjene koncentracije čestica formaldehida u vazduhu",
+  "GRADSKI ZAVOD: U evakuisanoj zoni smanjene koncentracije čestica formaldehida u vazduhu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Barič: u evakuisanoj zoni manje formaldehida u vazduhu, duži boravak i dalje se ne preporučuje"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
