@@ -28,8 +28,24 @@ jobs:
         run: |
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "uptime; nproc; top -bn1 -o %CPU | head -20; cd /opt/prestonica/tv && docker compose exec -T tv sh -c 'pactl list sinks short; ffmpeg -nostdin -loglevel error -f pulse -i tv.monitor -t 30 -ac 2 -ar 48000 -y /tmp/izlaz.wav; ffmpeg -nostdin -hide_banner -i /tmp/izlaz.wav -af silencedetect=n=-45dB:d=0.15,astats=metadata=0:reset=0 -f null - 2>&1 | grep -E \"silence_|Peak level|RMS level|Number of samples|Zero crossings rate|Flat_factor|Peak count\" | head -40'"
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv cat /tmp/izlaz.wav" > izlaz.wav
+          # poređenje: zvuk koji snimač upisuje (posle filtera) i isti trenutak u originalu sa YouTube-a
+          cat > uporedi.sh <<'SKRIPTA'
+          D=$(ls -td /data/snimak/*/ | head -1); V=$(basename "$D")
+          S=$(ls -t "$D"d*.ts | head -4 | tail -3 | sort | tr '\n' '|' | sed 's/|$//')
+          ffmpeg -nostdin -loglevel error -i "concat:$S" -vn -ac 2 -ar 48000 -y /tmp/snimac.wav
+          echo "video $V segmenti $S"
+          yt-dlp --cookies /data/yt-cookies.txt -q --no-warnings -F "https://www.youtube.com/watch?v=$V" | grep -E "audio only" | head -8
+          URL=$(yt-dlp --cookies /data/yt-cookies.txt -q --no-warnings -g -f "ba[acodec^=mp4a]/ba" "https://www.youtube.com/watch?v=$V" | head -1)
+          POC=$(cat "$D"pocetak.txt 2>/dev/null); echo "pocetak $POC"
+          ffmpeg -nostdin -loglevel error -ss 600 -t 30 -i "$URL" -vn -ac 2 -ar 48000 -y /tmp/original.wav
+          ls -la /tmp/snimac.wav /tmp/original.wav
+          SKRIPTA
+          scp -i ~/.ssh/tv uporedi.sh root@"$TV_SERVER":/opt/prestonica/tv/podaci/uporedi.sh
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv sh /data/uporedi.sh" || true
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv cat /tmp/snimac.wav" > snimac.wav || true
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv cat /tmp/original.wav" > original.wav || true
           ls -la izlaz.wav
       - name: Sačuvaj snimak zvuka
         if: ${{ inputs.zvuk == 'da' }}
         uses: actions/upload-artifact@v4
-        with: { name: izlaz-zvuk, path: izlaz.wav, retention-days: 2 }
+        with: { name: izlaz-zvuk, path: "*.wav", retention-days: 2 }
