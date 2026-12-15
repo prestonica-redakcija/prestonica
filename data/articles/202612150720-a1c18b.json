@@ -42,17 +42,24 @@
   "sabor zimska pauza"
  ],
  "published": "2026-12-15T06:20:02.006238+00:00",
- "updated": "2026-12-15T06:20:02.006238+00:00",
+ "updated": "2026-12-15T14:45:41.217534+00:00",
  "sources": [
   {
    "name": "Al Jazeera Balkans",
    "url": "https://balkans.aljazeera.net/news/balkan/2026/12/15/hrvatski-sabor-glasa-o-uvodjenju-dozivotnog-zatvora?traffic_source=rss",
    "title": "Hrvatski sabor glasa o uvođenju doživotnog zatvora",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/hrvatski-sabor-izglasao-uvodjenje-dozivotnog-zatvora/",
+   "title": "Hrvatski sabor izglasao uvođenje doživotnog zatvora",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Hrvatski sabor glasa o uvođenju doživotnog zatvora"
+  "Hrvatski sabor glasa o uvođenju doživotnog zatvora",
+  "Hrvatski sabor izglasao uvođenje doživotnog zatvora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Dragutin_Weing%C3%A4rtner,_Hrvatski_sabor_1848._god.jpg",
   "alt": "Hrvatski sabor danas glasa o uvođenju doživotnog zatvora i većoj naknadi za novorođenčad"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

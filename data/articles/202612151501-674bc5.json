@@ -43,7 +43,7 @@
   "danska holandija veštačka inteligencija firme"
  ],
  "published": "2026-12-15T14:01:01.566548+00:00",
- "updated": "2026-12-15T14:01:01.566548+00:00",
+ "updated": "2026-12-15T14:45:41.217534+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
@@ -56,11 +56,18 @@
    "url": "https://biznis.telegraf.rs/tech-biz/4452296-ai-vise-nije-rezervisan-samo-za-tehnoloske-gigante-koristi-ga-svaka-treca-kompanija-u-eu",
    "title": "AI više nije rezervisan samo za tehnološke gigante: Koristi ga svaka treća kompanija u EU",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/svaka-treca-kompanija-u-eu-koristi-vestacku-inteligenciju-rast-ubrzan-u-2026",
+   "title": "Svaka treća kompanija u EU koristi veštačku inteligenciju, rast ubrzan u 2026.",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Svako treće preduzeće u EU koristilo AI u 2026.",
-  "AI više nije rezervisan samo za tehnološke gigante: Koristi ga svaka treća kompanija u EU"
+  "AI više nije rezervisan samo za tehnološke gigante: Koristi ga svaka treća kompanija u EU",
+  "Svaka treća kompanija u EU koristi veštačku inteligenciju, rast ubrzan u 2026."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Eurostat: veštačku inteligenciju u 2026. koristilo 32,5 odsto preduzeća u EU"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

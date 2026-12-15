@@ -38,7 +38,7 @@
   "smak koncert satnica"
  ],
  "published": "2026-12-15T11:17:19.141631+00:00",
- "updated": "2026-12-15T13:31:14.467879+00:00",
+ "updated": "2026-12-15T14:45:41.217534+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -57,12 +57,19 @@
    "url": "https://www.telegraf.rs/pop-i-kultura/film-tv/4452270-pksbioskopi-izdvajaju-deo-prihoda-od-prodaje-ulaznica-za-pomoc-porodicama-iz-barica",
    "title": "PKS:Bioskopi izdvajaju deo prihoda od prodaje ulaznica za pomoć porodicama iz Bariča",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/306747/pks-filmski-distributeri-deo-prihoda-od-ulaznica-daju-za-pomoc-gradanima-barica/vest",
+   "title": "PKS: Filmski distributeri deo prihoda od ulaznica daju za pomoć građanima Bariča",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Grupa Smak deo prihoda od beogradskog koncerta izdvaja za Barič",
   "Grupa Smak deo prihoda od beogradskog koncerta izdvaja za Barič",
-  "PKS:Bioskopi izdvajaju deo prihoda od prodaje ulaznica za pomoć porodicama iz Bariča"
+  "PKS:Bioskopi izdvajaju deo prihoda od prodaje ulaznica za pomoć porodicama iz Bariča",
+  "PKS: Filmski distributeri deo prihoda od ulaznica daju za pomoć građanima Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,6 +82,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Beogradska_arena_-_panoramio_(1).jpg",
   "alt": "Smak na koncertu u Beogradskoj areni deo prihoda izdvaja za porodice stradalih u Bariču"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
