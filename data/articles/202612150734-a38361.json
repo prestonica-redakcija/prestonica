@@ -44,7 +44,7 @@
   "estonija granica rusija zatvorena"
  ],
  "published": "2026-12-15T06:34:47.171671+00:00",
- "updated": "2026-12-15T14:45:41.217534+00:00",
+ "updated": "2026-12-15T15:00:56.251242+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -63,12 +63,19 @@
    "url": "https://standard.rs/2026/12/15/evropa-ima-kineski-problem/",
    "title": "Evropa ima kineski problem",
    "spektar": "centar"
+  },
+  {
+   "name": "Standard",
+   "url": "https://standard.rs/2026/12/15/kalinjingrad-kao-ruska-crvena-linija/",
+   "title": "Kalinjingrad kao ruska crvena linija",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Kalinjingrad sve više izolovan od Evropske unije",
   "Problemi za sportiste i zvaničnike iz Rusije, Evropska unija uvodi nova ograničenja",
-  "Evropa ima kineski problem"
+  "Evropa ima kineski problem",
+  "Kalinjingrad kao ruska crvena linija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "local": true,
   "alt": "EU zabranjuje ruskim sportistima nastup pod državnom zastavom na takmičenjima u Uniji"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

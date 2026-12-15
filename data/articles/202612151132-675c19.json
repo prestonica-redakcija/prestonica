@@ -42,7 +42,7 @@
   "standard kupovne moći hrana"
  ],
  "published": "2026-12-15T10:32:38.431129+00:00",
- "updated": "2026-12-15T10:32:38.431129+00:00",
+ "updated": "2026-12-15T15:00:56.251242+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,11 +55,18 @@
    "url": "https://insajder.net/prenosimo/evrostat-gradani-srbije-u-2025-mesecno-trosili-159-evra-po-osobi-na-hranu-i-pice-prosek-u-evropi-238-evra",
    "title": "Evrostat: Građani Srbije u 2025. mesečno trošili 159 evra po osobi na hranu i piće, prosek u Evropi 238 evra",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/293704/evrostat-evropljani-na-hranu-trose-238-evra-mesecno-srbi-159/vest",
+   "title": "Evropljani na hranu troše 238 evra mesečno, Srbi 159",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Evrostat: Evropljani na hranu troše u proseku 238 evra mesečno, Srbi 159",
-  "Evrostat: Građani Srbije u 2025. mesečno trošili 159 evra po osobi na hranu i piće, prosek u Evropi 238 evra"
+  "Evrostat: Građani Srbije u 2025. mesečno trošili 159 evra po osobi na hranu i piće, prosek u Evropi 238 evra",
+  "Evropljani na hranu troše 238 evra mesečno, Srbi 159"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,5 +77,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Evrostat: građani Srbije na hranu troše 159 evra mesečno, evropski prosek 238 evra"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
