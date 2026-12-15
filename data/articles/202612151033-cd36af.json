@@ -43,16 +43,30 @@
   "skupština grada beograda sednica"
  ],
  "published": "2026-12-15T09:33:08.981321+00:00",
- "updated": "2026-12-15T09:33:08.981321+00:00",
+ "updated": "2026-12-15T09:48:02.443471+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/ana-godjevac-beograd-finansijski-mrtav-grad/",
    "title": "Gođevac: Beograd definitivno pred bankrotom - finansijski mrtav grad",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/ssp-beograd-je-definitivno-pred-bankrotom-a-sapic-ostaje-tragican-stecajni-upravnik/",
+   "title": "SSP: Beograd je definitivno pred bankrotom, a Šapić ostaje tragičan stečajni upravnik",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/godjevac-beograd-definitivno-pred-bankrotom-finansijski-mrtav-grad/",
+   "title": "Gođevac: Beograd definitivno pred bankrotom - finansijski mrtav grad",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Gođevac: Beograd definitivno pred bankrotom - finansijski mrtav grad",
+  "SSP: Beograd je definitivno pred bankrotom, a Šapić ostaje tragičan stečajni upravnik",
   "Gođevac: Beograd definitivno pred bankrotom - finansijski mrtav grad"
  ],
  "author": "Redakcija Prestonice",
@@ -73,5 +87,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Siniša Mali, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
