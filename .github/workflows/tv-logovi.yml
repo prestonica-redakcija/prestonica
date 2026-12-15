@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       redova: { description: "Koliko poslednjih redova", default: "200" }
+      zvuk: { description: "Snimi 30 s izlaznog zvuka i opterećenje servera (da/ne)", default: "ne" }
 jobs:
   logovi:
     runs-on: ubuntu-latest
@@ -19,3 +20,16 @@ jobs:
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose ps && docker compose logs --tail ${REDOVA//[^0-9]/} 2>&1 | grep -v -i 'dbus\|gpu\|fontconfig' ; ls -la /opt/prestonica/tv; docker compose exec -T tv sh -c 'ls -R /data/dnevnik | head -40; df -h /data | tail -1'" \
             | sed -E 's/(key=|xi-api-key[": ]+|live2\/)[A-Za-z0-9_-]+/\1***/g'
+      - name: Zvuk i opterećenje
+        if: ${{ inputs.zvuk == 'da' }}
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "uptime; nproc; top -bn1 -o %CPU | head -20; cd /opt/prestonica/tv && docker compose exec -T tv sh -c 'pactl list sinks short; ffmpeg -nostdin -loglevel error -f pulse -i tv.monitor -t 30 -ac 2 -ar 48000 -y /tmp/izlaz.wav; ffmpeg -nostdin -hide_banner -i /tmp/izlaz.wav -af silencedetect=n=-45dB:d=0.15,astats=metadata=0:reset=0 -f null - 2>&1 | grep -E \"silence_|Peak level|RMS level|Number of samples|Zero crossings rate|Flat_factor|Peak count\" | head -40'"
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv cat /tmp/izlaz.wav" > izlaz.wav
+          ls -la izlaz.wav
+      - name: Sačuvaj snimak zvuka
+        if: ${{ inputs.zvuk == 'da' }}
+        uses: actions/upload-artifact@v4
+        with: { name: izlaz-zvuk, path: izlaz.wav, retention-days: 2 }
