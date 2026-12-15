@@ -41,17 +41,24 @@
   "prva iskra eksplozija poginuli"
  ],
  "published": "2026-12-14T11:13:48.244643+00:00",
- "updated": "2026-12-14T11:13:48.244643+00:00",
+ "updated": "2026-12-15T10:02:52.962335+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/zivot-bez-struje-vode-i-grejanja-mestani-male-mostanice-trpe-posledice-eksplozije-u-baricu/",
    "title": "Život bez struje, vode i grejanja: Meštani Male Moštanice trpe posledice eksplozije u Bariču",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/mestani-male-mostanice-odseceni-od-sveta-nakon-eksplozije-u-baricu/",
+   "title": "Meštani Male Moštanice odsečeni od sveta nakon eksplozije u Bariču: Nemaju vodu, prevoz ni pomoć, oštećene kuće i strahuju kako će prezimiti",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Život bez struje, vode i grejanja: Meštani Male Moštanice trpe posledice eksplozije u Bariču"
+  "Život bez struje, vode i grejanja: Meštani Male Moštanice trpe posledice eksplozije u Bariču",
+  "Meštani Male Moštanice odsečeni od sveta nakon eksplozije u Bariču: Nemaju vodu, prevoz ni pomoć, oštećene kuće i strahuju kako će prezimiti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "local": false,
   "alt": "two broken 6-pane windows on white painted wall",
   "link": "https://unsplash.com/@mattartz"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

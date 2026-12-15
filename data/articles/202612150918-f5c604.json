@@ -37,7 +37,7 @@
   "naknada za održavanje računa 2027"
  ],
  "published": "2026-12-15T08:18:46.579922+00:00",
- "updated": "2026-12-15T09:18:15.910726+00:00",
+ "updated": "2026-12-15T10:02:52.962335+00:00",
  "sources": [
   {
    "name": "B92",
@@ -68,6 +68,12 @@
    "url": "https://biznis.telegraf.rs/info-biz/4452050-banka-postanska-stedionica-aktivirala-posebne-olaksice-za-gradjane-i-privredu-barica",
    "title": "Banka Poštanska štedionica aktivirala posebne olakšice za građane i privredu Bariča",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1680934/sest-meseci-bez-otplate-kredita-kamate-postanska-stedionica-uvela-posebne-mere-baric",
+   "title": "ŠEST MESECI BEZ OTPLATE KREDITA I KAMATE: Poštanska štedionica uvela posebne mere za Barič",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -75,7 +81,8 @@
   "Poštanska štedionica ovako pomaže stanovnicima Bariča: Usvojili su ovaj paket mera, evo spiska olakšica",
   "Banka Poštanska štedionica aktivirala posebne olakšice za građane i lokalnu privredu Bariča",
   "Poštanska štedionica aktivirala posebne olakšice za građane i privrednike Bariča",
-  "Banka Poštanska štedionica aktivirala posebne olakšice za građane i privredu Bariča"
+  "Banka Poštanska štedionica aktivirala posebne olakšice za građane i privredu Bariča",
+  "ŠEST MESECI BEZ OTPLATE KREDITA I KAMATE: Poštanska štedionica uvela posebne mere za Barič"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +95,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Po%C5%A1tanska_%C5%A1tedionica_-_panoramio.jpg",
   "alt": "Poštanska štedionica aktivirala olakšice za stanovnike i privredu Bariča posle tragedije"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
