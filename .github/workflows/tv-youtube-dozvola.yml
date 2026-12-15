@@ -1,0 +1,45 @@
+# Prestonica TV: jednokratna dozvola da server menja naslov i opis prenosa na kanalu @prestonica.
+# Pokreće se ručno. U logu se pojavi kod; na google.com/device ga upiše vlasnik kanala i odobri.
+# Trajni token ide pravo na server (/opt/prestonica/tv/podaci/yt-oauth.json) i nigde se ne ispisuje.
+# Tajne: YT_CLIENT_ID, YT_CLIENT_SECRET (Google OAuth klijent tipa "TVs and Limited Input devices"), TV_SERVER, TV_SSH_KEY.
+name: Prestonica TV YouTube dozvola
+on: workflow_dispatch
+jobs:
+  dozvola:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Dozvola preko google.com/device
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -z "$YT_CLIENT_ID" ] || [ -z "$YT_CLIENT_SECRET" ]; then echo "::error::Nema YT_CLIENT_ID ili YT_CLIENT_SECRET"; exit 1; fi
+          D=$(curl -fsS https://oauth2.googleapis.com/device/code -d client_id="$YT_CLIENT_ID" -d scope=https://www.googleapis.com/auth/youtube)
+          KOD=$(echo "$D" | jq -r .user_code); URL=$(echo "$D" | jq -r .verification_url)
+          DEV=$(echo "$D" | jq -r .device_code); KORAK=$(echo "$D" | jq -r '.interval // 5')
+          echo "::notice::Otvori $URL i upiši kod: $KOD"
+          echo "KOD ZA DOZVOLU: $KOD  (stranica: $URL)"
+          for i in $(seq 1 200); do
+            sleep "$KORAK"
+            T=$(curl -sS https://oauth2.googleapis.com/token -d client_id="$YT_CLIENT_ID" -d client_secret="$YT_CLIENT_SECRET" \
+                  -d device_code="$DEV" -d grant_type=urn:ietf:params:oauth:grant-type:device_code)
+            G=$(echo "$T" | jq -r '.error // empty')
+            if [ -z "$G" ]; then
+              echo "$T" | jq '{refresh_token}' > yt-oauth.json
+              if [ "$(jq -r .refresh_token yt-oauth.json)" = "null" ]; then echo "::error::Google nije dao trajni token"; exit 1; fi
+              mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
+              ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
+              ssh -i ~/.ssh/tv root@"$TV_SERVER" 'mkdir -p /opt/prestonica/tv/podaci'
+              scp -i ~/.ssh/tv yt-oauth.json root@"$TV_SERVER":/opt/prestonica/tv/podaci/yt-oauth.json
+              ssh -i ~/.ssh/tv root@"$TV_SERVER" 'chmod 600 /opt/prestonica/tv/podaci/yt-oauth.json'
+              rm -f yt-oauth.json
+              echo "Dozvola sačuvana na serveru."
+              exit 0
+            fi
+            case "$G" in authorization_pending) ;; slow_down) KORAK=$((KORAK+5)) ;; *) echo "::error::Google: $G"; exit 1 ;; esac
+          done
+          echo "::error::Isteklo vreme za upis koda"; exit 1

@@ -45,6 +45,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 import dnevnik as DN
+from naslov import Naslov
 
 log = logging.getLogger("tv")
 TZ = ZoneInfo("Europe/Belgrade")
@@ -834,7 +835,8 @@ class Reprize:
         if time.time() - self.d.get("osvezeno", 0) < (1800 if self.d.get("red") else 300):
             return
         self.d["osvezeno"] = time.time()
-        ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+        ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+              "media": "http://search.yahoo.com/mrss/"}
         granica = sad() - timedelta(hours=self.SATI)
         red = {r["id"]: r for r in self.d.get("red", [])}
         for cid, potpis, kratko in KANALI[:2]:            # Narodna skupština, Grad Beograd
@@ -842,6 +844,7 @@ class Reprize:
                 r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=UA, timeout=15)
                 for e in ET.fromstring(r.content).findall("a:entry", ns):
                     vid, nas = e.findtext("yt:videoId", namespaces=ns), e.findtext("a:title", namespaces=ns) or ""
+                    op = latinica(e.findtext("media:group/media:description", namespaces=ns) or "")
                     kad = datetime.fromisoformat(e.findtext("a:published", namespaces=ns))
                     if kad < granica or vid in red or vid in self.d["gotovo"]:
                         continue
@@ -860,7 +863,8 @@ class Reprize:
                     n, k = lepo(nas, kratko)
                     dan = datetime.fromtimestamp(j.get("release_timestamp") or j.get("timestamp") or kad.timestamp(), TZ)
                     red[vid] = {"id": vid, "naslov": n, "kratko": k, "izvor": potpis, "trajanje": float(j["duration"]),
-                                "kad": dan.isoformat(), "datum": DN.datum_tekst(dan)}
+                                "kad": dan.isoformat(), "datum": DN.datum_tekst(dan), "opis": op[:2500],
+                                "datum_broj": f"{dan.day}. {dan.month}. {dan.year}."}
             except Exception as e:
                 log.info("Reprize %s: %s", cid, e)
         # prvo sednice (odbori, plenum), pa ostalo (sastanci, konferencije); u okviru grupe od najstarije
@@ -937,6 +941,7 @@ def glavna():
     dnv = Dnevnik()
     rpz = Reprize()
     rp = None                     # repriza koja je sada na programu
+    nsl = Naslov(claude)          # naslov i opis prenosa na YouTube-u prate temu
 
     while True:
         try:
@@ -999,6 +1004,7 @@ def glavna():
             # šta je na programu
             naslov, kratko = lepo(prenos["naslov"], prenos.get("kratko", "")) if prenos else ("", "")
             dog = {"naslov": naslov, "kratko": kratko, "izvor": prenos.get("izvor") if prenos else "",
+                   "opis": latinica(prenos.get("opis", ""))[:2500] if prenos else "",
                    "g": glas(f"Uživo. {kratko}. {naslov}.") if uz else None,
                    "pocetak_prenosa": iso(prenos.get("pocetak")) if prenos else None,
                    "tema": ((rez or {}).get("dogadjaji") or [{}])[-1].get("naslov", "") if prenos else ""}
@@ -1013,7 +1019,7 @@ def glavna():
             elif naj:
                 stanje = "najava"
                 n, k = lepo(naj["naslov"], naj.get("kratko", ""))
-                dog = {"naslov": n, "kratko": k, "najava": f"Uskoro uživo: {k}",
+                dog = {"naslov": n, "kratko": k, "najava": f"Uskoro uživo: {k}", "opis": latinica(naj.get("opis", ""))[:2500],
                        "g": glas(f"Uskoro uživo: {k}. {n}. Prenos počinje u {hm(naj['pocetak'])}. Ostanite uz Prestonicu."),
                        "pocetak": iso(naj["pocetak"]), "dnevni_red": dnevni_red(naj.get("opis", ""))}
             elif dnv.na_programu():
@@ -1026,7 +1032,7 @@ def glavna():
                 tit.za(rp["id"])
                 pr.za(rp["id"])
                 dog = {"naslov": rp["naslov"], "kratko": rp["kratko"], "izvor": rp["izvor"], "snimak": True,
-                       "datum": rp["datum"], "g": glas(f"Sledi snimak. {rp['kratko']}, {rp['datum']}. {rp['naslov']}.")}
+                       "datum": rp["datum"], "datum_broj": rp.get("datum_broj") or (lambda t: f"{t.day}. {t.month}. {t.year}.")(datetime.fromisoformat(rp["kad"])), "opis": rp.get("opis", ""), "g": glas(f"Sledi snimak. {rp['kratko']}, {rp['datum']}. {rp['naslov']}.")}
             else:
                 stanje = "petlja"
                 if kraj_t and sad() - kraj_t > timedelta(hours=6):
@@ -1042,6 +1048,7 @@ def glavna():
                        kasnjenje=KASNJENJE if TITLOVI else 0,
                        dnevnik=dnv.dn, dnevnik_od=iso(dnv.na_programu()) if stanje == "dnevnik" else None,
                        **({} if stanje == "uzivo" else {"govornik": None}))
+            nsl.korak(stanje, dog if (prenos or naj or rp) else None, sledeci, rpz.d.get("red", []), sad())
         except Exception as e:
             log.exception("Greška u krugu: %s", e)
         time.sleep(20)
