@@ -194,7 +194,7 @@ def yt_api(ids: list[str]) -> list[dict]:
 def ytdlp_uzivo(cid: str) -> dict | None:
     """Rezerva bez API ključa: yt-dlp čita stranicu /live kanala."""
     try:
-        out = subprocess.run(["yt-dlp", "-J", "--no-warnings", f"https://www.youtube.com/channel/{cid}/live"],
+        out = subprocess.run(DN.ytdlp("-J", "--no-warnings", f"https://www.youtube.com/channel/{cid}/live"),
                              capture_output=True, text=True, timeout=60).stdout
         j = json.loads(out or "{}") or {}
         if j.get("live_status") in ("is_live", "is_upcoming"):
@@ -291,8 +291,8 @@ class Snimac:
     def url(self, vid: str, izvor_url: str | None = None) -> str | None:
         if izvor_url and re.search(r"\.m3u8(\?|$)|^rtmps?://|^srt://", izvor_url):
             return izvor_url
-        r = subprocess.run(["yt-dlp", "-g", "--no-warnings", "-f", "b[protocol^=m3u8][height<=1080]/b",
-                            izvor_url or f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True, timeout=90)
+        r = subprocess.run(DN.ytdlp("-g", "--no-warnings", "-f", "b[protocol^=m3u8][height<=1080]/b",
+                            izvor_url or f"https://www.youtube.com/watch?v={vid}"), capture_output=True, text=True, timeout=90)
         u = (r.stdout or "").strip().splitlines()
         return u[0] if u else None
 
@@ -304,9 +304,9 @@ class Snimac:
         self.vod = izvor_url == "vod"
         if self.vod:
             # snimak: posebno slika (H.264 do 1080p) i zvuk (AAC), oba od iste sekunde, brzinom stvarnog vremena
-            r = subprocess.run(["yt-dlp", "-g", "--no-warnings", "-f",
+            r = subprocess.run(DN.ytdlp("-g", "--no-warnings", "-f",
                                 "bv*[height<=1080][vcodec^=avc1]+ba[acodec^=mp4a]/b[vcodec^=avc1]/b",
-                                f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True, timeout=90)
+                                f"https://www.youtube.com/watch?v={vid}"), capture_output=True, text=True, timeout=90)
             uu = (r.stdout or "").strip().splitlines()[:2]
             ulaz = sum((["-re", "-ss", f"{od:.1f}", "-i", x] for x in uu), [])
             mapa = ["-map", "0:v:0", "-map", "1:a:0"] if len(uu) == 2 else []
@@ -847,8 +847,8 @@ class Reprize:
                         continue
                     if not re.search(r"седниц|sednic|одбор|odbor|скупштин|skup[sš]tin|заседањ|zasedanj", nas, re.I):
                         continue
-                    o = subprocess.run(["yt-dlp", "--no-warnings", "--skip-download", "--print",
-                                        "%(duration)s|%(live_status)s|%(timestamp)s", f"https://www.youtube.com/watch?v={vid}"],
+                    o = subprocess.run(DN.ytdlp("--no-warnings", "--skip-download", "--print",
+                                        "%(duration)s|%(live_status)s|%(timestamp)s", f"https://www.youtube.com/watch?v={vid}"),
                                        capture_output=True, text=True, timeout=90)
                     dur, ls, ts = ((o.stdout or "").strip().splitlines() or ["||"])[-1].split("|")[:3]
                     if o.returncode or not re.fullmatch(r"[\d.]+", dur or ""):

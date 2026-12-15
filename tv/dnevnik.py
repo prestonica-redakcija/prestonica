@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import html
 import json
+import os
 import logging
 import re
 import subprocess
@@ -23,6 +24,14 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import requests
+
+# Prijava na YouTube (kolačići posebnog naloga), jer YouTube blokira servere iz data centara kao „robote”
+KOLACICI = Path(os.environ.get("YT_COOKIES", "/data/yt-cookies.txt"))
+
+
+def ytdlp(*a: str) -> list[str]:
+    return ["yt-dlp", *(["--cookies", str(KOLACICI)] if KOLACICI.exists() else []), *a]
+
 
 log = logging.getLogger("tv.dnevnik")
 TZ = ZoneInfo("Europe/Belgrade")
@@ -130,16 +139,16 @@ def isecak(vid: str, cilj: Path, gde: float = 0.2, duzina: int = 16) -> bool:
     if cilj.exists():
         return True
     try:
-        j = json.loads(subprocess.run(["yt-dlp", "-J", "--no-warnings", f"https://www.youtube.com/watch?v={vid}"],
+        j = json.loads(subprocess.run(ytdlp("-J", "--no-warnings", f"https://www.youtube.com/watch?v={vid}"),
                                       capture_output=True, text=True, timeout=90).stdout or "{}")
         trajanje = float(j.get("duration") or 0)
         if trajanje < 20 or j.get("live_status") in ("is_live", "is_upcoming"):
             return False
         od = max(0.0, min(trajanje * gde, trajanje - duzina - 5, 3600))
         sirov = cilj.with_suffix(".sirov.mp4")
-        subprocess.run(["yt-dlp", "--no-warnings", "-q", "-f", "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]",
+        subprocess.run(ytdlp("--no-warnings", "-q", "-f", "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]",
                         "--download-sections", f"*{od:.0f}-{od + duzina:.0f}", "--force-keyframes-at-cuts",
-                        "-o", str(sirov), f"https://www.youtube.com/watch?v={vid}"], timeout=300, check=True)
+                        "-o", str(sirov), f"https://www.youtube.com/watch?v={vid}"), timeout=300, check=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sirov), "-an", "-t", str(duzina),
                         "-vf", "scale=1280:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24",
                         "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(cilj)], timeout=300, check=True)

@@ -2,6 +2,7 @@
 # Pokreće se ručno (Actions > Prestonica TV > Run workflow) i sam posle svake izmene u tv/ na main.
 # Tajne: TV_SERVER (IP adresa servera), TV_SSH_KEY (privatni SSH ključ za root), YOUTUBE_STREAM_KEY;
 # ELEVENLABS_API_KEY, ANTHROPIC_API_KEY i YOUTUBE_API_KEY već postoje.
+# YT_COOKIES (neobavezno): cookies.txt posebnog YouTube naloga, za skidanje snimaka sa servera.
 name: Prestonica TV
 on:
   workflow_dispatch:
@@ -22,6 +23,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
           if [ -z "$TV_SERVER" ] || [ -z "$TV_SSH_KEY" ]; then echo "Server još nije podešen (TV_SERVER, TV_SSH_KEY): preskačem."; exit 0; fi
           if [ -z "$YOUTUBE_STREAM_KEY" ]; then echo "::error::Nema YOUTUBE_STREAM_KEY"; exit 1; fi
@@ -38,4 +40,13 @@ jobs:
           ssh -i ~/.ssh/tv root@"$TV_SERVER" 'curl -fsSL https://raw.githubusercontent.com/prestonica-redakcija/prestonica/main/tv/postavi.sh | bash'
           scp -i ~/.ssh/tv tv.env root@"$TV_SERVER":/opt/prestonica/tv/.env
           rm -f tv.env
+          # prijava posebnog YouTube naloga (kolačići), da server može da skida snimke sednica
+          if [ -n "$YT_COOKIES" ]; then
+            printf '%s\n' "$YT_COOKIES" > yt-cookies.txt
+            ssh -i ~/.ssh/tv root@"$TV_SERVER" 'mkdir -p /opt/prestonica/tv/podaci'
+            scp -i ~/.ssh/tv yt-cookies.txt root@"$TV_SERVER":/opt/prestonica/tv/podaci/yt-cookies.txt
+            ssh -i ~/.ssh/tv root@"$TV_SERVER" 'chmod 600 /opt/prestonica/tv/podaci/yt-cookies.txt'
+            rm -f yt-cookies.txt
+            echo "YouTube kolačići postavljeni"
+          fi
           ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cd /opt/prestonica/tv && chmod 600 .env && docker compose up -d --build && sleep 20 && docker compose ps && docker compose logs --tail 30'
