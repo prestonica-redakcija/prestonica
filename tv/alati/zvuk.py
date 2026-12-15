@@ -155,19 +155,30 @@ def fade(x, a=0.005, r=0.05):
     return x * e[:, None]
 
 
+def meko(freq, d=2.0, amp=1.0, napad=0.02):
+    """Mekan, topao ton (kao vibrafon pod prstom): bez oštrih parcijala, polagan napad."""
+    t = t_(d)
+    s = (np.sin(2 * np.pi * freq * t) + 0.18 * np.sin(2 * np.pi * freq * 2 * t) * np.exp(-t * 3)) * np.exp(-t * 1.6)
+    s *= np.minimum(1, t / napad)
+    return s * amp * 0.5
+
+
+def pad(freqs, d, napad=0.5, pust=1.0):
+    t = t_(d)
+    s = sum(np.sin(2 * np.pi * f * (1 + dt) * t) for f in freqs for dt in (-.0015, .0015)) / (2 * len(freqs))
+    e = np.minimum(1, t / napad) * np.minimum(1, np.maximum(0, d - t) / pust)
+    return s * e
+
+
 def ident():
-    d = 2.0
+    """Potpis znaka: tih topao akord koji se otvori i dva meka tona (D dur). Bez udarca."""
+    d = 2.2
     b = np.zeros((int(d * SR), 2))
-    # dah pre znaka: šum se penje i otvara dok se crta prsten (0,15 do 0,85 s)
-    sw = sweep_noise(0.62, 300, 5200, q=1.6, shape=1.4) * np.linspace(0, 1, int(0.62 * SR)) ** 2
-    place(b, sw, 0.0, 0.32, pan=-0.3)
-    # tačka (0,55 s): mekani udarac + zvono, motiv E5 -> A5 kad se upali crveni kraj linije (0,72 s)
-    place(b, boom(1.3, 90, 46), 0.55, 0.75)
-    place(b, bell(659.25, 1.4), 0.55, 0.55, pan=-0.15)
-    place(b, bell(880.0, 1.4), 0.72, 0.7, pan=0.15)
-    place(b, bell(1318.5, 1.2), 0.72, 0.18, pan=0.25)
-    w = reverb(b, rt=1.6, mix=0.28)[: len(b)]
-    return fade(master(w, 0.8), r=0.25)
+    place(b, pad([146.83, 220.0, 293.66, 369.99], 2.1, 0.45, 1.2), 0.0, 0.32)
+    place(b, meko(587.33, 1.8, napad=0.03), 0.55, 0.55, pan=-0.2)
+    place(b, meko(880.0, 1.6, napad=0.03), 0.74, 0.5, pan=0.2)
+    w = reverb(b, rt=2.0, mix=0.35, bright=4000)[: len(b)]
+    return fade(master(w, 0.55), a=0.05, r=0.5)
 
 
 def ulaz():
@@ -201,30 +212,26 @@ def ulaz():
         place(b, fft_filter(rng.standard_normal(int(.04 * SR)), lo=3000) * np.exp(-np.arange(int(.04 * SR)) / SR * 80), x, 0.1 * g, pan=0.4)
     # usisavanje pred udarac (obrnuti činel)
     rv = fft_filter(rng.standard_normal(int(0.7 * SR)), lo=2500, hi=14000) * np.linspace(0, 1, int(0.7 * SR)) ** 3
-    place(b, rv, hit - 0.7, 0.32)
+    place(b, rv, hit - 0.7, 0.12)
     # 3) udarac u 3,2 s: sub bum + metal + mol akord D (D2, A2, D3, F3) + zvono motiv
-    place(b, boom(3.0, 58, 28), hit, 1.0)
-    place(b, metal(2.6, 160), hit, 0.7)
-    place(b, brass([73.42, 110.0, 146.83, 174.61], 2.8, 1700), hit, 0.75)
-    place(b, bell(587.33, 2.6), hit + 0.02, 0.35, pan=-0.2)
-    place(b, bell(880.0, 2.4), hit + 0.22, 0.38, pan=0.2)
+    place(b, boom(3.0, 50, 30), hit, 0.55)
+    place(b, pad([73.42, 110.0, 146.83, 220.0], 3.2, 0.06, 2.0), hit, 0.7)
+    place(b, meko(587.33, 2.6, napad=0.02), hit + 0.02, 0.4, pan=-0.2)
+    place(b, meko(880.0, 2.4, napad=0.02), hit + 0.22, 0.4, pan=0.2)
     w = reverb(b, rt=2.8, mix=0.3)[: len(b)]
     return fade(master(w, 0.9), r=0.8)
 
 
 def prelaz():
-    d = 0.9
+    """Prelaz između vesti: jedan mek ton i dašak vazduha, jedva primetan."""
+    d = 1.4
     n = int(d * SR)
-    s = sweep_noise(d, 500, 7000, q=1.4, shape=0.7)
-    e = np.sin(np.pi * np.minimum(1, np.arange(n) / n)) ** 2
-    s *= e
-    pan = np.linspace(-0.8, 0.8, n)
-    st = np.stack([s * np.sqrt((1 - pan) / 2), s * np.sqrt((1 + pan) / 2)], 1)
     b = np.zeros((n, 2))
-    b += st * 0.6
-    place(b, bell(1318.5, 0.5, 0.35), 0.42, 0.5, pan=0.3)
-    w = reverb(b, rt=1.0, mix=0.22)[:n]
-    return fade(master(w, 0.6), r=0.2)
+    vaz = fft_filter(rng.standard_normal(int(0.8 * SR)), lo=300, hi=2500) * np.sin(np.pi * np.linspace(0, 1, int(0.8 * SR))) ** 2
+    place(b, vaz, 0.0, 0.06)
+    place(b, meko(1174.66, 1.2, napad=0.04), 0.25, 0.35)
+    w = reverb(b, rt=1.4, mix=0.35, bright=3500)[:n]
+    return fade(master(w, 0.4), a=0.05, r=0.4)
 
 
 def napeto():
@@ -272,8 +279,7 @@ def kraj():
     pad *= np.minimum(1, tt / 0.6) * np.exp(-np.maximum(0, tt - 1.2) * 1.2)
     place(b, pad, 0, 0.5)
     for x, f in [(0.1, 880.0), (0.38, 659.25), (0.66, 587.33)]:
-        place(b, bell(f, 2.6), x, 0.5, pan=(x - 0.38) * 1.2)
-    place(b, boom(1.4, 70, 40), 0.66, 0.5)
+        place(b, meko(f, 2.4, napad=0.03), x, 0.55, pan=(x - 0.38) * 1.2)
     w = reverb(b, rt=2.4, mix=0.33)[: len(b)]
     return fade(master(w, 0.75), r=1.0)
 
