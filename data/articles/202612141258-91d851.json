@@ -3,21 +3,22 @@
  "slug": "hakeri-uz-pomoc-vestacke-inteligencije-napali-nasa-i-ministarstvo",
  "kind": "vest",
  "section": "svet",
- "headline": "Hakeri uz pomoć veštačke inteligencije napali NASA i Ministarstvo energetike SAD",
- "lead": "Američka svemirska agencija NASA, Ministarstvo energetike i Zavod za patente i žigove SAD bili su na udaru sajber-napada u kojima su hakeri koristili alate veštačke inteligencije. Prema podacima koje je analizirao Rojters, meta je bilo i gotovo 80 drugih američkih institucija, kako prenosi Tanjug.",
+ "headline": "Hakeri uz pomoć veštačke inteligencije napali NASA i još gotovo 80 institucija u SAD",
+ "lead": "Hakeri koji su koristili alate veštačke inteligencije napali su NASA, Ministarstvo energetike i Zavod za patente i žigove SAD, a istraživači sada govore o više od 300 potencijalnih žrtava povezanih sa dvojicom napadača. Prema analizi Rojtersa, pogođeno je gotovo 80 američkih saveznih, državnih i lokalnih institucija.",
  "body": [
-  "Pored pomenute tri institucije, napadnuto je gotovo 80 drugih saveznih, državnih i lokalnih ustanova u Sjedinjenim Državama, navodi Tanjug pozivajući se na analizu podataka koju je izvršio Rojters.",
-  "Hakeri su, prema tim podacima, iskoristili nedavno otkrivenu bezbednosnu ranjivost u Majkrosoftovom softveru IIS. Reč je o programu koji se koristi za pokretanje veb-sajtova i drugih internet usluga.",
-  "Prema podacima kompanija za sajber-bezbednost Hadson rok i Sok rejdar, iza napada stoje dvojica hakera. Njihove aktivnosti su otkrivene slučajno, jer su svoje podatke izložili na internetu.",
-  "U delu vesti koji je dostupan javnosti Tanjug ne navodi kakva je šteta nastala niti da li su podaci institucija kompromitovani. Kompletan sadržaj vesti dostupan je samo korisnicima Tanjugovih servisa."
+  "Napadači su iskoristili nedavno otkrivenu ranjivost u Majkrosoftovom softveru IIS (Internet Information Services), programu koji služi za pokretanje veb-sajtova i drugih internet usluga. Kako prenosi Kurir pozivajući se na Rojters, veštačka inteligencija im je pomogla da brže pronađu ranjivosti i kompromituju sisteme.",
+  "Prema podacima kompanija za sajber-bezbednost Hadson rok i Sok rejdar, iza napada stoje dvojica hakera, a njihove aktivnosti otkrivene su slučajno, jer su svoje podatke izložili na internetu. Direktor Sok rejdara Huzeje Onal upozorio je da AI omogućava napadačima da pojedine operacije izvode i do 100 puta brže nego ranije.",
+  "Među institucijama u podacima nalaze se, pored NASA, Ministarstva energetike i Zavoda za patente, i Nacionalna služba za parkove te laboratorija Oak Ridge. Kako navodi Kurir, u slučaju NASA napadači su došli do pristupnih podataka i fajlova iz elektronske pošte.",
+  "Zavod za patente i žigove potvrdio je namerni upad u svoje sisteme, ali je saopštio da je uticaj bio ograničen i da nema dokaza o kompromitovanju osetljivih podataka. Ministarstvo energetike saopštilo je da njegovi timovi za sajber-bezbednost procenjuju prijavljene aktivnosti i sprovode odgovarajuće mere zaštite.",
+  "Istraživači ne mogu da utvrde koliko je još napadača koristilo istu ranjivost a da nije ostavilo tragove. Iz Hadson roka upozoravaju da bi broj žrtava mogao biti znatno veći od do sada identifikovanih slučajeva."
  ],
  "tags": [
-  "sajber-napad",
-  "veštačka inteligencija",
+  "sajber napad",
   "NASA",
+  "veštačka inteligencija",
   "Majkrosoft IIS",
   "Ministarstvo energetike SAD",
-  "sajber-bezbednost"
+  "sajber bezbednost"
  ],
  "people": [],
  "places": [
@@ -36,7 +37,7 @@
   "sajber napad na američke institucije"
  ],
  "published": "2026-12-14T11:58:25.991579+00:00",
- "updated": "2026-12-15T03:21:34.554175+00:00",
+ "updated": "2026-12-15T09:33:08.981321+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,13 +62,20 @@
    "url": "https://www.kurir.rs/planeta/10191648/sajber-napadi-na-vladine-institucije-sad",
    "title": "VIŠE OD 80 VLADINIH INSTITUCIJA NA UDARU HAKERA: Korišćena i veštačka inteligencija",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/vesti/10192421/napadi-na-nasa-i-drzavne-institucije-uloga-ai",
+   "title": "Napadnute američke institucije, ugrožena i NASA: Hakeri sada rade 100 puta brže",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Hakeri uz pomoć AI napali NASA, američko Ministarstvo energetike i druge institucije",
   "Novi talas AI hakerskih napada pogodio američke agencije NASA i Ministarstvo energetike",
   "Hakeri uz pomoć AI napali NASA, američko Ministarstvo energetike i druge institucije",
-  "VIŠE OD 80 VLADINIH INSTITUCIJA NA UDARU HAKERA: Korišćena i veštačka inteligencija"
+  "VIŠE OD 80 VLADINIH INSTITUCIJA NA UDARU HAKERA: Korišćena i veštačka inteligencija",
+  "Napadnute američke institucije, ugrožena i NASA: Hakeri sada rade 100 puta brže"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +88,8 @@
   "alt": "Matrix movie still",
   "link": "https://unsplash.com/@markusspiske"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 0,
+ "boost": 1.32,
+ "prepisano": "2026-12-15T09:33:08.981321+00:00",
+ "verzija": 2
 }
