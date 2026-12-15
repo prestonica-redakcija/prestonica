@@ -403,7 +403,35 @@ def claude(prompt: str, model: str, maks: int = 2000) -> dict | None:
     r.raise_for_status()
     t = "".join(b.get("text", "") for b in r.json().get("content", []))
     m = re.search(r"\{.*\}", t, re.S)
-    return json.loads(m.group(0)) if m else None
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(0), strict=False)
+    except json.JSONDecodeError:
+        return json.loads(popravi_json(m.group(0)), strict=False)
+
+
+def popravi_json(t: str) -> str:
+    """Navodnik unutar teksta (npr. "Jadar" umesto „Jadar”) kvari JSON: takav navodnik se escape-uje.
+    Navodnik zatvara string samo ako posle njega (bez razmaka) dolazi , : } ] ili kraj."""
+    out, u_stringu, i = [], False, 0
+    while i < len(t):
+        c = t[i]
+        if c == "\\" and u_stringu:
+            out.append(t[i:i + 2]); i += 2; continue
+        if c == '"':
+            if not u_stringu:
+                u_stringu = True
+            else:
+                j = i + 1
+                while j < len(t) and t[j] in " \t\r\n":
+                    j += 1
+                if j >= len(t) or t[j] in ",:}]":
+                    u_stringu = False
+                else:
+                    out.append('\\"'); i += 1; continue
+        out.append(c); i += 1
+    return "".join(out)
 
 
 SRPSKI = {"srp", "hrv", "bos", "cnr", "sr", "hr", "bs", "sh", "hbs"}
@@ -812,10 +840,16 @@ class Reprize:
                         continue
                     if not re.search(r"седниц|sednic|одбор|odbor|скупштин|skup[sš]tin|заседањ|zasedanj", nas, re.I):
                         continue
-                    j = json.loads(subprocess.run(["yt-dlp", "-J", "--no-warnings", f"https://www.youtube.com/watch?v={vid}"],
-                                                  capture_output=True, text=True, timeout=90).stdout or "{}")
-                    if j.get("live_status") in ("is_live", "is_upcoming") or float(j.get("duration") or 0) < 300:
+                    o = subprocess.run(["yt-dlp", "--no-warnings", "--skip-download", "--print",
+                                        "%(duration)s|%(live_status)s|%(timestamp)s", f"https://www.youtube.com/watch?v={vid}"],
+                                       capture_output=True, text=True, timeout=90)
+                    dur, ls, ts = ((o.stdout or "").strip().splitlines() or ["||"])[-1].split("|")[:3]
+                    if o.returncode or not re.fullmatch(r"[\d.]+", dur or ""):
+                        log.info("Reprize: %s nema trajanje (%s)", vid, (o.stderr or "").strip()[-160:])
                         continue
+                    if ls in ("is_live", "is_upcoming") or float(dur) < 300:
+                        continue
+                    j = {"duration": float(dur), "timestamp": int(ts) if ts.isdigit() else None}
                     n, k = lepo(nas, kratko)
                     dan = datetime.fromtimestamp(j.get("release_timestamp") or j.get("timestamp") or kad.timestamp(), TZ)
                     red[vid] = {"id": vid, "naslov": n, "kratko": k, "izvor": potpis, "trajanje": float(j["duration"]),

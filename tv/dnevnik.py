@@ -275,7 +275,7 @@ BROJ_SLOVIMA = {"19:30": "devetnaest i trideset", "20:00": "dvadeset časova", "
 
 def _pitaj(claude, prompt: str, model: str, maks: int) -> dict | None:
     """Claude ponekad vrati neispravan JSON (npr. navodnik u tekstu): pokušaj još jednom."""
-    for pokusaj in range(2):
+    for pokusaj in range(3):
         try:
             d = claude(prompt, model, maks)
             if d and d.get("price"):
