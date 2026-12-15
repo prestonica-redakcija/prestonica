@@ -316,12 +316,12 @@ class Snimac:
                                 f"https://www.youtube.com/watch?v={vid}"), capture_output=True, text=True, timeout=90)
             uu = (r.stdout or "").strip().splitlines()[:2]
             greska = (r.stderr or "").strip().splitlines()[-2:]
-            ulaz = sum((["-re", "-ss", f"{od:.1f}", "-i", x] for x in uu), [])
+            ulaz = sum((["-re", "-ss", f"{od:.1f}", *DN.ff_proxy(x), "-i", x] for x in uu), [])
             mapa = ["-map", "0:v:0", "-map", "1:a:0"] if len(uu) == 2 else []
             u = uu[0] if uu else None
         else:
             u = self.url(vid, izvor_url)
-            ulaz, mapa = ["-i", u], []
+            ulaz, mapa = [*DN.ff_proxy(u), "-i", u], []
             greska = []
         if not u:
             log.warning("Ne mogu da dobijem adresu prenosa %s: %s", vid, " | ".join(greska)[-400:])
