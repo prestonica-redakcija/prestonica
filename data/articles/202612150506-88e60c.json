@@ -36,7 +36,7 @@
   "nbs kursna lista"
  ],
  "published": "2026-12-15T04:06:03.314491+00:00",
- "updated": "2026-12-15T07:34:12.714708+00:00",
+ "updated": "2026-12-15T07:49:00.203902+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -49,11 +49,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4451978-nbs-objavila-zvanicni-srednji-kurs-dinara-za-danas-15-decembar",
    "title": "NBS objavila zvanični srednji kurs dinara za danas: 15. decembar",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/306604/srednji-kurs-dinara-za-evro-danas-1177693-dinara-za-dolar-1096753/vest",
+   "title": "Srednji kurs dinara za evro danas 117,7693 dinara, za dolar 109,6753",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Kurs dinara prema evru i dolaru: Evo šta pokazuju najnoviji podaci NBS",
-  "NBS objavila zvanični srednji kurs dinara za danas: 15. decembar"
+  "NBS objavila zvanični srednji kurs dinara za danas: 15. decembar",
+  "Srednji kurs dinara za evro danas 117,7693 dinara, za dolar 109,6753"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,6 +73,6 @@
   "alt": "A scattered pile of various euro banknotes including twenty, one hundred, and two hundred denominations",
   "link": "https://unsplash.com/@ibrahimboran"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

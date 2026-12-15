@@ -36,7 +36,7 @@
   "vreme januar srbija"
  ],
  "published": "2026-12-14T23:23:33.701052+00:00",
- "updated": "2026-12-15T05:50:01.705402+00:00",
+ "updated": "2026-12-15T07:49:00.203902+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,12 +55,26 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4451933-izasla-velika-prognoza-za-januar-toplije-padavine-iznad-proseka-ali-ledenih-osam-dana",
    "title": "Izašla velika prognoza za januar: Toplije, padavine iznad proseka, ali ledenih osam dana",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/293641/prognoza-vremena-za-januar/vest",
+   "title": "RHMZ objavio prognozu za januar i nikome se neće svideti",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635036/25-mraznih-dana-sa-temperaturom-u-minusu-rhmz-objavio-prognozu-za-januar-i-nikome-se-nece-svideti",
+   "title": "\"25 MRAZNIH DANA SA TEMPERATUROM U MINUSU\": RHMZ objavio prognozu za januar i nikome se neće svideti!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Januar topliji, padavine iznad proseka, ali mraznih dana do 25, ledenih osam",
   "Januar topliji, padavine iznad proseka, ali mraznih dana do 25, ledenih osam",
-  "Izašla velika prognoza za januar: Toplije, padavine iznad proseka, ali ledenih osam dana"
+  "Izašla velika prognoza za januar: Toplije, padavine iznad proseka, ali ledenih osam dana",
+  "RHMZ objavio prognozu za januar i nikome se neće svideti",
+  "\"25 MRAZNIH DANA SA TEMPERATUROM U MINUSU\": RHMZ objavio prognozu za januar i nikome se neće svideti!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +87,6 @@
   "alt": "withered tree covered in snow",
   "link": "https://unsplash.com/@valentinsalja"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

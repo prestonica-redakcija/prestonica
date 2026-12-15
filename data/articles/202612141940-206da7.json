@@ -46,7 +46,7 @@
   "rusija prekid vatre božić"
  ],
  "published": "2026-12-14T18:40:25.234858+00:00",
- "updated": "2026-12-15T07:19:19.052861+00:00",
+ "updated": "2026-12-15T07:49:00.203902+00:00",
  "sources": [
   {
    "name": "B92",
@@ -77,6 +77,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4451938-merc-uzvratio-sefu-kremlja-putin-izmislja-nove-izgovore-kako-bi-produzio-rat-u-ukrajini",
    "title": "Merc uzvratio šefu Kremlja: \"Putin izmišlja nove izgovore kako bi produžio rat u Ukrajini\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/evropski-lideri-zestoko-kritikovali-putina-na-samitu-g20-vi-ste-zapoceli-rat-mozete-i-da-ga-zavrsite/",
+   "title": "Evropski lideri žestoko kritikovali Putina na samitu G20: \"Vi ste započeli rat, možete i da ga završite\"",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -84,7 +90,8 @@
   "Fridrih Merc: Najava Rusije da će tokom Božića poštovati prekid vatre u Ukrajini nije dovoljna",
   "„On ne sluša, samo govori i stalno pronalazi nove razloge za nastavak rata“: Putin oštro kritikovan na samitu lidera G20 u Majamiju",
   "Ruska vojska najavila praznična primirja u Ukrajini",
-  "Merc uzvratio šefu Kremlja: \"Putin izmišlja nove izgovore kako bi produžio rat u Ukrajini\""
+  "Merc uzvratio šefu Kremlja: \"Putin izmišlja nove izgovore kako bi produžio rat u Ukrajini\"",
+  "Evropski lideri žestoko kritikovali Putina na samitu G20: \"Vi ste započeli rat, možete i da ga završite\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -98,8 +105,8 @@
   "osoba": "Vladimir Putin",
   "alt": "Merc na samitu G20: ruski božićni prekid vatre nije dovoljan, Putin izbegava pregovore"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-15T07:19:19.052861+00:00",
  "verzija": 2
 }
