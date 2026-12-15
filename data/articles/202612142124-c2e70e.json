@@ -40,7 +40,7 @@
   "bulevar mihajla pupina radovi"
  ],
  "published": "2026-12-14T20:24:48.859418+00:00",
- "updated": "2026-12-15T05:50:01.705402+00:00",
+ "updated": "2026-12-15T06:34:47.171671+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -53,11 +53,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4451929-vazno-obavestenje-za-beogradjane-vise-linija-gradskog-prevoza-danas-menja-trasu-kompletan-spisak",
    "title": "Važno obaveštenje za Beograđane: Više linija gradskog prevoza danas menja trasu (KOMPLETAN SPISAK)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/vise-linija-gradskog-prevoza-u-beogradu-danas-menja-trasu-zbog-radova-u-bulevaru-mihajla-pupina",
+   "title": "Više linija gradskog prevoza u Beogradu danas menja trasu zbog radova u Bulevaru Mihajla Pupina",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "VAŽNO OBAVEŠTENJE ZA BEOGRAĐANE: Od sutra se zatvara deo Bulevara Mihajla Pupina, ovih 13 linija GSP-a menja trasu",
-  "Važno obaveštenje za Beograđane: Više linija gradskog prevoza danas menja trasu (KOMPLETAN SPISAK)"
+  "Važno obaveštenje za Beograđane: Više linija gradskog prevoza danas menja trasu (KOMPLETAN SPISAK)",
+  "Više linija gradskog prevoza u Beogradu danas menja trasu zbog radova u Bulevaru Mihajla Pupina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +77,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_(Blok_45,_44,_70,_71).jpg",
   "alt": "Novi Beograd: zatvara se deo Bulevara Mihajla Pupina, 13 linija menja trasu od utorka"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
