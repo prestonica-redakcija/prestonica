@@ -307,6 +307,9 @@ class Snimac:
         """od > 0 (ili snimak umesto prenosa): čita se brzinom stvarnog vremena (-re), od te sekunde snimka."""
         if self.id == vid and self.p and self.p.poll() is None:
             return
+        # posle „nisi bot“ odgovora YouTube-a čeka se sve duže (2, 4, 8 ... do 30 min), da se adresa ne „spali“ upornim pitanjima
+        if time.time() < getattr(self, "blok_do", 0.0):
+            return
         self.zaustavi()
         self.vod = izvor_url == "vod"
         if self.vod:
@@ -325,7 +328,13 @@ class Snimac:
             greska = []
         if not u:
             log.warning("Ne mogu da dobijem adresu prenosa %s: %s", vid, " | ".join(greska)[-400:])
+            if "not a bot" in " ".join(greska):
+                self.blok_n = getattr(self, "blok_n", 0) + 1
+                pauza = min(1800, 60 * 2 ** self.blok_n)
+                self.blok_do = time.time() + pauza
+                log.warning("YouTube traži proveru „nisi bot“: sledeći pokušaj za %d min", pauza // 60)
             return
+        self.blok_n = 0
         self.id, self.dir = vid, PODACI / "snimak" / vid
         self.dir.mkdir(parents=True, exist_ok=True)
         if not (self.dir / "izvor.m3u8").exists():
