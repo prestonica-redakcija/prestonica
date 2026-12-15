@@ -40,17 +40,24 @@
   "sekretarijat za javni prevoz izmene linija"
  ],
  "published": "2026-12-14T15:26:55.762065+00:00",
- "updated": "2026-12-14T15:26:55.762065+00:00",
+ "updated": "2026-12-15T13:46:08.302148+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10191816/izmene-na-liniji-3a-od-17-decembra-zbog-radova-u-topciderskoj-ulici",
    "title": "Autobus 3A menja trasu od srede: Evo kuda će voziti do 1. juna zbog radova u Topčideru",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/beograd/1635142/15-linija-koje-u-beogradu-od-sutra-menjaju-trasu",
+   "title": "U Beogradu od sutra 15 linija menja trasu: Evo gde počinju radovi i do kada traju",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Autobus 3A menja trasu od srede: Evo kuda će voziti do 1. juna zbog radova u Topčideru"
+  "Autobus 3A menja trasu od srede: Evo kuda će voziti do 1. juna zbog radova u Topčideru",
+  "U Beogradu od sutra 15 linija menja trasu: Evo gde počinju radovi i do kada traju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Linija 3A u Beogradu menja trasu od 17. decembra zbog radova u Topčiderskoj"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

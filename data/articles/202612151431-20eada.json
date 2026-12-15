@@ -39,7 +39,7 @@
   "zvezda transferi decembar 2026"
  ],
  "published": "2026-12-15T13:31:14.467879+00:00",
- "updated": "2026-12-15T13:31:14.467879+00:00",
+ "updated": "2026-12-15T13:46:08.302148+00:00",
  "sources": [
   {
    "name": "Sportske.net",
@@ -64,13 +64,27 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4452249-zvezda-zavrsava-drugo-pojacanje-velika-zelja-alberta-rijere-stize-na-marakanu",
    "title": "Zvezda završava drugo pojačanje: Velika želja Alberta Rijere stiže na Marakanu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1681029/detonacija-marakani-trener-crvene-zvezde-dovodi-svog-bivseg-djaka-1-2-miliona-evra",
+   "title": "DETONACIJA NA MARAKANI: Trener Crvene zvezde dovodi svog bivšeg đaka od 1,2 miliona evra!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/srbija-super-liga/ikvuemesi-zvezda-nigerijac-spic-rijera/",
+   "title": "Rijeri stiže špic, Zvezda plaća 1.000.000 evra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Zvezda ispunila Rijerinu želju, Ikvuemesi stiže na \"Marakanu\"",
   "ZVEZDA ZAVRŠAVA VELIKO POJAČANJE! Na Marakanu stiže napadač koji je bio želja Alberta Rijere: Ko mu izgovori ime iz prve - skidamo kapu!",
   "Zvezda završava milionsko pojačanje: Rijeri ispunjena želja, stiže napadač",
-  "Zvezda završava drugo pojačanje: Velika želja Alberta Rijere stiže na Marakanu"
+  "Zvezda završava drugo pojačanje: Velika želja Alberta Rijere stiže na Marakanu",
+  "DETONACIJA NA MARAKANI: Trener Crvene zvezde dovodi svog bivšeg đaka od 1,2 miliona evra!",
+  "Rijeri stiže špic, Zvezda plaća 1.000.000 evra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,5 +96,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:FK_Crvena_zvezda-%C5%A1ampioni.jpg",
   "alt": "Crvena zvezda blizu dovođenja nigerijskog napadača Čukvubuikema Ikvuemesija iz Levena"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
