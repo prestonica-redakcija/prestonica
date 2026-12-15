@@ -37,17 +37,31 @@
   "eporezi obrazac olz"
  ],
  "published": "2026-12-15T12:16:45.790303+00:00",
- "updated": "2026-12-15T12:16:45.790303+00:00",
+ "updated": "2026-12-15T12:31:40.578562+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://biznis.telegraf.rs/preduzetnistvo/4452213-vazno-za-preduzetnike-i-poljoprivrednike-danas-istice-rok-za-prijavu-isplate-licne-zarade",
    "title": "Važno za preduzetnike i poljoprivrednike: Danas ističe rok za prijavu isplate lične zarade",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/306708/danas-istice-rok-za-obavestenje-o-licnoj-zaradi-za-preduzetnike-i-poljoprivrednike/vest",
+   "title": "Danas ističe rok za obaveštenje o ličnoj zaradi za preduzetnike i poljoprivrednike",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1635121/za-preduzetnike-i-preduzetnike-poljoprivrednike-danas-istice-rok-za-isplatu-licne-zarade",
+   "title": "Važno obaveštenje za dve grupe građana Srbije: Danas ističe važan rok, evo i za šta",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Važno za preduzetnike i poljoprivrednike: Danas ističe rok za prijavu isplate lične zarade"
+  "Važno za preduzetnike i poljoprivrednike: Danas ističe rok za prijavu isplate lične zarade",
+  "Danas ističe rok za obaveštenje o ličnoj zaradi za preduzetnike i poljoprivrednike",
+  "Važno obaveštenje za dve grupe građana Srbije: Danas ističe važan rok, evo i za šta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,5 +73,7 @@
   "local": false,
   "alt": "person using MacBook",
   "link": "https://unsplash.com/@christinhumephoto"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

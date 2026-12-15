@@ -35,7 +35,7 @@
   "neovlašćena proizvodnja i stavljanje u promet opojnih droga"
  ],
  "published": "2026-12-15T12:16:45.790303+00:00",
- "updated": "2026-12-15T12:16:45.790303+00:00",
+ "updated": "2026-12-15T12:31:40.578562+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -48,11 +48,18 @@
    "url": "https://nova.rs/vesti/hronika/uhapsen-zajecarac-policija-mu-u-kuci-pronasla-marihuanu-i-vagicu/",
    "title": "Uhapšen Zaječarac: Policija mu u kući pronašla marihuanu i vagicu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/muskarac-pronadjen-mrtav-u-srbici/",
+   "title": "Muškarac pronađen mrtav u Srbici",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Policija u Zaječaru uhapsila muškarca kod kog je pronašla narkotike",
-  "Uhapšen Zaječarac: Policija mu u kući pronašla marihuanu i vagicu"
+  "Uhapšen Zaječarac: Policija mu u kući pronašla marihuanu i vagicu",
+  "Muškarac pronađen mrtav u Srbici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Zaječar: uhapšen muškarac (24) kod kog je pronađeno oko 260 grama marihuane"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

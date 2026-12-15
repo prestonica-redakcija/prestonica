@@ -37,7 +37,7 @@
   "msk kikinda pritvor"
  ],
  "published": "2026-12-15T10:47:37.294473+00:00",
- "updated": "2026-12-15T12:01:58.766427+00:00",
+ "updated": "2026-12-15T12:31:40.578562+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,12 +56,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4452208-optuznica-protiv-celnika-msk-kikinda-placali-radnicima-odlazak-na-mitinge-steta-preko-15-miliona",
    "title": "Optužnica protiv čelnika MSK Kikinda: Plaćali radnicima odlazak na mitinge, šteta preko 15 miliona",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/293757/podignuta-optuznica-protiv-celnika-msk-kikinda/vest",
+   "title": "VJT u Novom Sadu; Podignuta optužnica protiv rukovodilaca MSK u Kikindi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/vjt-u-novom-sadu-podiglo-optuznicu-protiv-ruovodilaca-msk-kikinda-zbog-organizovanja-odlaska-zaposlenih-na-miting-sns/",
+   "title": "VJT u Novom Sadu podiglo optužnicu protiv rukovodioca MSK Kikinda zbog organizovanja odlaska zaposlenih na miting SNS",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Podignuta optužnica protiv rukovodilaca MSK iz Kikinde zbog organizovanja odlazaka zaposlenih na mitinge",
   "Tužilaštvo u Novom Sadu podiglo optužnicu protiv rukovodstva preduzeća u Kikindi: Osumnjičeni da su plaćali radnike da idu na SNS mitinge",
-  "Optužnica protiv čelnika MSK Kikinda: Plaćali radnicima odlazak na mitinge, šteta preko 15 miliona"
+  "Optužnica protiv čelnika MSK Kikinda: Plaćali radnicima odlazak na mitinge, šteta preko 15 miliona",
+  "VJT u Novom Sadu; Podignuta optužnica protiv rukovodilaca MSK u Kikindi",
+  "VJT u Novom Sadu podiglo optužnicu protiv rukovodioca MSK Kikinda zbog organizovanja odlaska zaposlenih na miting SNS"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +87,6 @@
   "local": true,
   "alt": "Optužnica protiv rukovodilaca MSK Kikinda zbog odlazaka zaposlenih na mitinge"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
