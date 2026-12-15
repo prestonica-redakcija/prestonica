@@ -34,6 +34,9 @@ PROXY = os.environ.get("YT_PROXY", "").strip().splitlines()[0].strip() if os.env
 if PROXY and "://" not in PROXY and PROXY.count(":") == 3:      # oblik iz IPRoyal "Copy list": HOST:PORT:USER:PASS
     _h, _p, _u, _l = PROXY.split(":")
     PROXY = f"http://{_u}:{_l}@{_h}:{_p}"
+if PROXY and not re.match(r"^(https?|socks5h?)://([^@/\s]+@)?[A-Za-z0-9.-]*[.][A-Za-z0-9.-]+:\d{2,5}/?$", PROXY):
+    logging.getLogger(__name__).warning("YT_PROXY nije ispravna adresa proxy-ja (sadržaj se ne ispisuje); radim bez proxy-ja")
+    PROXY = ""
 
 
 def ytdlp(*a: str) -> list[str]:
