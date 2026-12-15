@@ -39,17 +39,24 @@
   "isključenje vode beograd"
  ],
  "published": "2026-12-14T04:46:51.931559+00:00",
- "updated": "2026-12-14T04:46:51.931559+00:00",
+ "updated": "2026-12-15T05:05:28.127819+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10190523/bez-vode-danas-u-beogradu",
    "title": "BEZ VODE DELOVI SAVSKOG VENCA I VOŽDOVCA: Spremite zalihe, radovi traju skoro čitav dan",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10191640/bez-struje-danas-u-beogradu",
+   "title": "ZVEZDARA, VOŽDOVAC, ZEMUN... Ovih 9 delova Beograda danas je bez struje",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "BEZ VODE DELOVI SAVSKOG VENCA I VOŽDOVCA: Spremite zalihe, radovi traju skoro čitav dan"
+  "BEZ VODE DELOVI SAVSKOG VENCA I VOŽDOVCA: Spremite zalihe, radovi traju skoro čitav dan",
+  "ZVEZDARA, VOŽDOVAC, ZEMUN... Ovih 9 delova Beograda danas je bez struje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je verovatno Isidora Sekulić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
