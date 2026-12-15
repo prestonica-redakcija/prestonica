@@ -40,7 +40,7 @@
   "barič eksplozija ko je kriv"
  ],
  "published": "2026-12-15T12:31:40.578562+00:00",
- "updated": "2026-12-15T12:31:40.578562+00:00",
+ "updated": "2026-12-15T12:46:30.591741+00:00",
  "sources": [
   {
    "name": "Radar",
@@ -53,11 +53,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4452225-zelenski-za-radar-ukrajina-je-uz-one-koji-su-izgubili-najblize-u-baricu-i-ceo-srpski-narod",
    "title": "Zelenski za Radar: \"Ukrajina je uz one koji su izgubili najbliže u Bariču i ceo srpski narod\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/293752/volodimir-zelenski-se-oglasio-povodom-eksplozije-u-baricu/vest",
+   "title": "Zelenski ponudio pomoć Srbiji: \"Rusi su veoma opasni\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "(Video) Ukrajina je uz one koji su izgubili najbliže u Bariču i ceo srpski narod",
-  "Zelenski za Radar: \"Ukrajina je uz one koji su izgubili najbliže u Bariču i ceo srpski narod\""
+  "Zelenski za Radar: \"Ukrajina je uz one koji su izgubili najbliže u Bariču i ceo srpski narod\"",
+  "Zelenski ponudio pomoć Srbiji: \"Rusi su veoma opasni\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Zelenski izrazio saučešće Srbiji zbog tragedije u Bariču i ponudio pomoć u istrazi"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
