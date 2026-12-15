@@ -1,7 +1,7 @@
 # Prestonica TV: postavlja i ažurira 24/7 kanal na serveru (tv/).
 # Pokreće se ručno (Actions > Prestonica TV > Run workflow) i sam posle svake izmene u tv/ na main.
-# Tajne: TV_SERVER (IP adresa servera), TV_SSH_KEY (privatni SSH ključ za root), YOUTUBE_STREAM_KEY,
-# ELEVENLABS_KEY; ANTHROPIC_API_KEY i YOUTUBE_API_KEY već postoje.
+# Tajne: TV_SERVER (IP adresa servera), TV_SSH_KEY (privatni SSH ključ za root), YOUTUBE_STREAM_KEY;
+# ELEVENLABS_API_KEY, ANTHROPIC_API_KEY i YOUTUBE_API_KEY već postoje.
 name: Prestonica TV
 on:
   workflow_dispatch:
@@ -21,7 +21,7 @@ jobs:
           YOUTUBE_STREAM_KEY: ${{ secrets.YOUTUBE_STREAM_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
           if [ -z "$TV_SERVER" ] || [ -z "$TV_SSH_KEY" ]; then echo "Server još nije podešen (TV_SERVER, TV_SSH_KEY): preskačem."; exit 0; fi
           if [ -z "$YOUTUBE_STREAM_KEY" ]; then echo "::error::Nema YOUTUBE_STREAM_KEY"; exit 1; fi
