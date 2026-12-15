@@ -45,7 +45,7 @@
   "evroliga tabela"
  ],
  "published": "2026-12-15T22:13:13.583357+00:00",
- "updated": "2026-12-15T22:13:13.583357+00:00",
+ "updated": "2026-12-15T22:27:54.872283+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -58,11 +58,18 @@
    "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4452545-hapoel-bez-micica-doziveo-novi-poraz-valensija-lako-protiv-dubaija",
    "title": "Hapoel bez Micića doživeo novi poraz, Valensija lako protiv Dubaija",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/euroleague/293921/el-rezultati-fener-pobedio-hapoel/vest",
+   "title": "Fener sa 10-0 produbio agoniju Hapoela",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Fener oduševio dijasporu, novi poraz Hapoela",
-  "Hapoel bez Micića doživeo novi poraz, Valensija lako protiv Dubaija"
+  "Hapoel bez Micića doživeo novi poraz, Valensija lako protiv Dubaija",
+  "Fener sa 10-0 produbio agoniju Hapoela"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +81,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Hapoel_Tel_Aviv_sticker,_September_2024_01.jpg",
   "alt": "Fenerbahče savladao Hapoel u Minhenu 75:65, Micić nije igrao"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
