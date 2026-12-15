@@ -36,7 +36,7 @@
   "stanogradnja srbija"
  ],
  "published": "2026-12-15T12:01:58.766427+00:00",
- "updated": "2026-12-15T12:01:58.766427+00:00",
+ "updated": "2026-12-15T12:16:45.790303+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,12 +55,33 @@
    "url": "https://biznis.rs/novac/u-oktobru-izdato-3-346-gradjevinskih-dozvola/",
    "title": "U oktobru izdato 3.346 građevinskih dozvola",
    "spektar": "centar"
+  },
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/vesti/u-oktobru-izdato-3-346-gradjevinskih-dozvola-47-odsto-manje-nego-u-isto-vreme-lane/",
+   "title": "U oktobru izdato 3.346 građevinskih dozvola, 4,7 odsto manje nego u isto vreme lane",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/256633/u-oktobru-izdato-3346-gradevinskih-dozvola/vest",
+   "title": "U Srbiji u oktobru izdato 4,7 odsto manje građevinskih dozvola nego prošle godine",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/manje-gradjevinskih-dozvola-u-oktobru-nego-prosle-godine/",
+   "title": "U oktobru izdato 4,7 odsto manje građevinskih dozvola nego u istom periodu prošle godine",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U oktobru ove godine izdato 4,7 odsto manje građevinskih dozvola",
   "U oktobru izdato 3.346 građevinskih dozvola, malo manje nego pre godinu dana",
-  "U oktobru izdato 3.346 građevinskih dozvola"
+  "U oktobru izdato 3.346 građevinskih dozvola",
+  "U oktobru izdato 3.346 građevinskih dozvola, 4,7 odsto manje nego u isto vreme lane",
+  "U Srbiji u oktobru izdato 4,7 odsto manje građevinskih dozvola nego prošle godine",
+  "U oktobru izdato 4,7 odsto manje građevinskih dozvola nego u istom periodu prošle godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +92,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "U oktobru u Srbiji izdato 3.346 građevinskih dozvola, 4,7 odsto manje nego lani"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
