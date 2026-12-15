@@ -79,6 +79,8 @@ PAUZA_VESTI_MIN, PAUZA_REZIME_MIN, POSLE_MIN = 20, 8, 45
 # Dnevnik Prestonice: premijera u DNEVNIK_VREME, pravi se 25 minuta ranije; reprize svakog neparnog sata u :30
 DNEVNIK = os.environ.get("DNEVNIK", "1") != "0"
 DNEVNIK_VREME = os.environ.get("DNEVNIK_VREME") or "19:30"
+# Reprize jučerašnjih sednica kad ništa nije uživo
+REPRIZE = os.environ.get("REPRIZE", "1") != "0"
 TISINA_ZA_PAUZU = 2          # toliko uzastopnih delova prepisa (po 2 min) bez reči = pauza u sali
 SEG = 4                      # sekundi po HLS delu
 
@@ -284,6 +286,7 @@ class Snimac:
         self.p: subprocess.Popen | None = None
         self.dir: Path | None = None
         self.pocetak: datetime | None = None
+        self.vod = False
 
     def url(self, vid: str, izvor_url: str | None = None) -> str | None:
         if izvor_url and re.search(r"\.m3u8(\?|$)|^rtmps?://|^srt://", izvor_url):
@@ -293,11 +296,24 @@ class Snimac:
         u = (r.stdout or "").strip().splitlines()
         return u[0] if u else None
 
-    def pokreni(self, vid: str, izvor_url: str | None = None):
+    def pokreni(self, vid: str, izvor_url: str | None = None, od: float = 0.0):
+        """od > 0 (ili snimak umesto prenosa): čita se brzinom stvarnog vremena (-re), od te sekunde snimka."""
         if self.id == vid and self.p and self.p.poll() is None:
             return
         self.zaustavi()
-        u = self.url(vid, izvor_url)
+        self.vod = izvor_url == "vod"
+        if self.vod:
+            # snimak: posebno slika (H.264 do 1080p) i zvuk (AAC), oba od iste sekunde, brzinom stvarnog vremena
+            r = subprocess.run(["yt-dlp", "-g", "--no-warnings", "-f",
+                                "bv*[height<=1080][vcodec^=avc1]+ba[acodec^=mp4a]/b[vcodec^=avc1]/b",
+                                f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True, timeout=90)
+            uu = (r.stdout or "").strip().splitlines()[:2]
+            ulaz = sum((["-re", "-ss", f"{od:.1f}", "-i", x] for x in uu), [])
+            mapa = ["-map", "0:v:0", "-map", "1:a:0"] if len(uu) == 2 else []
+            u = uu[0] if uu else None
+        else:
+            u = self.url(vid, izvor_url)
+            ulaz, mapa = ["-i", u], []
         if not u:
             log.warning("Ne mogu da dobijem adresu prenosa %s", vid)
             return
@@ -310,11 +326,11 @@ class Snimac:
             self.pocetak = datetime.fromisoformat((self.dir / "pocetak.txt").read_text().strip())
         # Nastavlja isti spisak delova posle prekida (append_list), da isečci i prepis imaju jedan vremenski tok
         self.p = subprocess.Popen(
-            ["ffmpeg", "-nostdin", "-loglevel", "error", "-reconnect", "1", "-reconnect_streamed", "1",
-             "-i", u, "-c", "copy", "-f", "hls", "-hls_time", str(SEG), "-hls_list_size", "0",
+            ["ffmpeg", "-nostdin", "-loglevel", "error", "-reconnect", "1", "-reconnect_streamed", "1"]
+            + ulaz + mapa + ["-c", "copy", "-f", "hls", "-hls_time", str(SEG), "-hls_list_size", "0",
              "-hls_flags", "append_list+program_date_time+omit_endlist",
              "-hls_segment_filename", str(self.dir / "d%06d.ts"), str(self.dir / "izvor.m3u8")])
-        log.info("Snimam prenos %s", vid)
+        log.info("Snimam %s %s%s", "snimak" if self.vod else "prenos", vid, f" od {od:.0f} s" if self.vod else "")
 
     def radi(self) -> bool:
         return bool(self.p and self.p.poll() is None)
@@ -327,6 +343,10 @@ class Snimac:
             except Exception:
                 self.p.kill()
         self.p = None
+
+    def snimljeno(self) -> float:
+        d = self.delovi()
+        return d[-1][0] + SEG if d else 0.0
 
     def delovi(self) -> list[tuple[float, Path]]:
         """(sekunda od početka snimka, fajl) za svaki deo."""
@@ -758,6 +778,91 @@ class Dnevnik:
         return None
 
 
+class Reprize:
+    """Kad ništa nije uživo: snimci jučerašnjih sednica (odbori, plenum, Skupština grada) sa zvaničnih kanala,
+    jedan po jedan, od najstarijeg. Isti program kao prenos (titlovi, ime govornika), ali sa oznakom SNIMAK.
+    Urađeni se pamte u /data/reprize.json; dnevnik u :30 ih prekida, posle se nastavlja od iste sekunde."""
+    SATI = 48
+
+    def __init__(self):
+        self.f = PODACI / "reprize.json"
+        try:
+            self.d = json.loads(self.f.read_text())
+        except Exception:
+            self.d = {"gotovo": [], "red": [], "osvezeno": 0, "pokusaji": {}}
+        self.tekuci = None
+
+    def _sacuvaj(self):
+        self.f.write_text(json.dumps(self.d, ensure_ascii=False))
+
+    def osvezi(self):
+        if time.time() - self.d.get("osvezeno", 0) < 1800:
+            return
+        self.d["osvezeno"] = time.time()
+        ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+        granica = sad() - timedelta(hours=self.SATI)
+        red = {r["id"]: r for r in self.d.get("red", [])}
+        for cid, potpis, kratko in KANALI[:2]:            # Narodna skupština, Grad Beograd
+            try:
+                r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=UA, timeout=15)
+                for e in ET.fromstring(r.content).findall("a:entry", ns):
+                    vid, nas = e.findtext("yt:videoId", namespaces=ns), e.findtext("a:title", namespaces=ns) or ""
+                    kad = datetime.fromisoformat(e.findtext("a:published", namespaces=ns))
+                    if kad < granica or vid in red or vid in self.d["gotovo"]:
+                        continue
+                    if not re.search(r"седниц|sednic|одбор|odbor|скупштин|skup[sš]tin|заседањ|zasedanj", nas, re.I):
+                        continue
+                    j = json.loads(subprocess.run(["yt-dlp", "-J", "--no-warnings", f"https://www.youtube.com/watch?v={vid}"],
+                                                  capture_output=True, text=True, timeout=90).stdout or "{}")
+                    if j.get("live_status") in ("is_live", "is_upcoming") or float(j.get("duration") or 0) < 300:
+                        continue
+                    n, k = lepo(nas, kratko)
+                    dan = datetime.fromtimestamp(j.get("release_timestamp") or j.get("timestamp") or kad.timestamp(), TZ)
+                    red[vid] = {"id": vid, "naslov": n, "kratko": k, "izvor": potpis, "trajanje": float(j["duration"]),
+                                "kad": dan.isoformat(), "datum": DN.datum_tekst(dan)}
+            except Exception as e:
+                log.info("Reprize %s: %s", cid, e)
+        # prvo sednice (odbori, plenum), pa ostalo (sastanci, konferencije); u okviru grupe od najstarije
+        self.d["red"] = sorted(red.values(), key=lambda x: (not re.search(r"седниц|sednic|заседањ|zasedanj", x["naslov"], re.I), x["kad"]))
+        self._sacuvaj()
+
+    def sledeca(self) -> dict | None:
+        for r in self.d.get("red", []):
+            if r["id"] not in self.d["gotovo"] and self.d["pokusaji"].get(r["id"], 0) < 10:
+                return r
+        return None
+
+    def korak(self, sn: "Snimac") -> dict | None:
+        """Pokreće/nastavlja tekuću reprizu; vraća je dok traje."""
+        if not REPRIZE:
+            return None
+        try:
+            self.osvezi()
+        except Exception as e:
+            log.info("Reprize: %s", e)
+        r = self.sledeca()
+        if not r:
+            return None
+        if sn.id == r["id"] and sn.radi():
+            return r
+        # ffmpeg je stao: kraj snimka, prekid (dnevnik) ili greška
+        dir_ = PODACI / "snimak" / r["id"]
+        if sn.id != r["id"]:
+            sn.id, sn.dir = r["id"], dir_
+        bilo = sn.snimljeno() if dir_.exists() else 0.0
+        if bilo >= r["trajanje"] - 20:
+            self.d["gotovo"].append(r["id"])
+            self._sacuvaj()
+            log.info("Repriza gotova: %s", r["naslov"])
+            return self.korak(sn) if self.sledeca() else None
+        self.d["pokusaji"][r["id"]] = self.d["pokusaji"].get(r["id"], 0) + (1 if self.tekuci == r["id"] else 0)
+        self.tekuci = r["id"]
+        self._sacuvaj()
+        sn.id = None
+        sn.pokreni(r["id"], "vod", od=bilo)
+        return r if sn.radi() else None
+
+
 def osvezi_vesti():
     try:
         d = requests.get(VESTI_URL, headers=UA, timeout=20).json()
@@ -789,6 +894,8 @@ def glavna():
     rez = ST.d.get("rezime")
     status = "traje"
     dnv = Dnevnik()
+    rpz = Reprize()
+    rp = None                     # repriza koja je sada na programu
 
     while True:
         try:
@@ -811,7 +918,7 @@ def glavna():
 
             # prepis: koliko god je spremno, ali ne duže od jednog kruga
             for _ in range(3):
-                if not (prenos and pr.korak()):
+                if not ((prenos or rp) and pr.korak()):
                     break
                 if sn.pocetak and time.time() - gov_t > 100:
                     try:
@@ -870,14 +977,27 @@ def glavna():
                        "pocetak": iso(naj["pocetak"]), "dnevni_red": dnevni_red(naj.get("opis", ""))}
             elif dnv.na_programu():
                 stanje = "dnevnik"
+                if rp and sn.id == rp["id"]:
+                    sn.zaustavi()               # dnevnik prekida reprizu; posle se nastavlja od iste sekunde
+                rp = None
+            elif not prenos and not naj and (rp := rpz.korak(sn)):
+                stanje = "uzivo"
+                tit.za(rp["id"])
+                pr.za(rp["id"])
+                dog = {"naslov": rp["naslov"], "kratko": rp["kratko"], "izvor": rp["izvor"], "snimak": True,
+                       "datum": rp["datum"], "g": glas(f"Sledi snimak. {rp['kratko']}, {rp['datum']}. {rp['naslov']}.")}
             else:
                 stanje = "petlja"
                 if kraj_t and sad() - kraj_t > timedelta(hours=6):
                     prenos, kraj_t, rez = None, None, None
+            if rp and (stanje != "uzivo" or uz):
+                if not uz and sn.id == rp["id"]:
+                    sn.zaustavi()               # druga emisija preuzima program; repriza se nastavlja kasnije
+                rp = None
             sledeci = {"naslov": lepo(naj["naslov"])[0], "kada": iso(naj["pocetak"])} if naj else None
-            ST.postavi(stanje=stanje, dogadjaj=dog if (prenos or naj) else None, sledeci=sledeci,
-                       video=f"/snimak/{sn.id}/izvor.m3u8" if uz and sn.radi() else None,
-                       titlovi=f"/snimak/{sn.id}/titlovi.json" if uz and sn.radi() and TITLOVI else None,
+            ST.postavi(stanje=stanje, dogadjaj=dog if (prenos or naj or rp) else None, sledeci=sledeci,
+                       video=f"/snimak/{sn.id}/izvor.m3u8" if (uz or rp) and sn.radi() else None,
+                       titlovi=f"/snimak/{sn.id}/titlovi.json" if (uz or rp) and sn.radi() and TITLOVI else None,
                        kasnjenje=KASNJENJE if TITLOVI else 0,
                        dnevnik=dnv.dn, dnevnik_od=iso(dnv.na_programu()) if stanje == "dnevnik" else None,
                        **({} if stanje == "uzivo" else {"govornik": None}))

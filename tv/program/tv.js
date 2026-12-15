@@ -180,7 +180,8 @@ ${(d.dnevni_red || []).length ? `<div class="agenda glass enter"><h4>${ico('list
  <div class="foot">Ceo prenos, tekst i rezime posle sednice na prestonica.rs</div></div>` : ''}`; },
     uzivo() { const d = S.dogadjaj || {}, g = S.govornik; const ime = g && g.ime ? g.ime : (d.naslov || 'Uživo');
       return `${S.video ? '' : `<div class="bgimg" style="${bg(d.slika || 'slike/skupstina.jpg')}"></div>`}<div class="shade"></div>
-${d.pocetak_prenosa ? `<div class="since"><i></i><span>${esc(d.kratko || 'Uživo')}${g && g.ime ? ` · <b>${esc(g.ime)}</b>` : ''} · u toku <span data-od="${esc(d.pocetak_prenosa)}">0:00:00</span></span></div>` : ''}
+${d.snimak ? `<div class="since rec"><i></i><span>Snimak sednice${g && g.ime ? ` · <b>${esc(g.ime)}</b>` : ''} · ${esc(d.datum || '')}</span></div>` : ''}
+${!d.snimak && d.pocetak_prenosa ? `<div class="since"><i></i><span>${esc(d.kratko || 'Uživo')}${g && g.ime ? ` · <b>${esc(g.ime)}</b>` : ''} · u toku <span data-od="${esc(d.pocetak_prenosa)}">0:00:00</span></span></div>` : ''}
 <div class="l3"><div class="nm ${ime.length > 26 || !(g && g.ime) ? 'long' : ''}">${logo()}<b>${esc(ime)}</b></div>${g && g.ime && g.uloga ? `<div class="ro">${esc(g.uloga)}</div>` : ''}${d.tema ? `<div class="tp">${esc(d.tema)}</div>` : ''}</div>
 <div class="srcn">Snimak: ${esc(d.izvor || 'zvanični prenos Narodne skupštine')}</div>`; },
     vesti(i) { const N = (S.vesti || []).slice(0, 8); if (!N.length) return DRAW.petlja(0); const k = i % N.length, a = N[k]; return `
@@ -329,7 +330,8 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
       };
       korak();
     } else { el.scene.innerHTML = DRAW[k](); sat(); klipovi(); }
-    el.pill.className = 'pill ' + PILL[k][0]; el.pill.querySelector('span').textContent = PILL[k][1];
+    const pl = k === 'uzivo' && (S.dogadjaj || {}).snimak ? ['am', 'SNIMAK'] : PILL[k];
+    el.pill.className = 'pill ' + pl[0]; el.pill.querySelector('span').textContent = pl[1];
     if (k === 'uzivo') { vidK.cilj = 0; el.vid.volume = 0; video(S.video); titlovi(S.titlovi); later(() => { vidK.cilj = 1; }, prvi ? 0 : 400);
       const d = S.dogadjaj || {}; if (d.g) later(() => glas(d.g), 900); }
     else { video(null); titlovi(null); }
@@ -342,7 +344,8 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
 
   function ident(live) {
     const i = el.ident; i.classList.remove('go', 'live'); void i.offsetWidth;
-    if (live) { const d = S.dogadjaj || {}; el.slamT.textContent = d.kratko || d.naslov || 'Narodna skupština'; i.classList.add('live'); }
+    if (live) { const d = S.dogadjaj || {}; el.slamT.textContent = d.snimak ? `${d.kratko || d.naslov || 'Sednica'} · ${d.datum || ''}` : (d.kratko || d.naslov || 'Narodna skupština');
+      i.querySelector('.band b').innerHTML = d.snimak ? '<i></i>SNIMAK' : '<i></i>UŽIVO'; i.classList.toggle('rec', !!d.snimak); i.classList.add('live'); }
     i.classList.add('go');
     later(() => i.classList.remove('go', 'live'), live ? 4500 : 1800);
   }
