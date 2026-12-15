@@ -41,6 +41,24 @@
  "updated": "2026-12-14T20:39:40.144884+00:00",
  "sources": [
   {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10190459/studenti-pozvali-gradjane-da-volontiraju-i-pomognu-baricu",
+   "title": "STUDENTI POZVALI GRAĐANE DA SE UKLJUČE U POMOĆ BARIČU Potrebni volonteri za sortiranje i pakovanje donacija u hangaru na Dorćolu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/glamocic-punkt-za-hitnu-pomoc-zivotinjama-u-baricu-ribu-kupovati-samo-na-kontrolisanim-mestima/",
+   "title": "Glamočić: Punkt za hitnu pomoć životinjama u Bariču, ribu kupovati samo na kontrolisanim mestima",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/u-baricu-pronadjen-veliki-broj-pasa-u-savi-uginuo-veci-broj-riba-ministar-poljoprivrede-u-tehnickom-mandatu-dragan-glamocic/",
+   "title": "U Bariču pronađen veliki broj pasa, u Savi uginuo veći broj riba: Ministar poljoprivrede u tehničkom mandatu Dragan Glamočić",
+   "spektar": "opozicija"
+  },
+  {
    "name": "Nova",
    "url": "https://nova.rs/vesti/drustvo/studenti-u-blokadi-uputili-hitan-apel-potrebna-nam-je-pomoc-u-organizaciji-donacija-za-mestane-barica/",
    "title": "Studenti u blokadi uputili hitan apel: Potrebna nam je pomoć u organizaciji donacija za meštane Bariča",
@@ -53,34 +71,16 @@
    "spektar": "vlast"
   },
   {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/drustvo/306336/fakulteti-u-ljubljani-organizuju-prikupljanje-pomoci-za-zrtve-eksplozije-u-baricu/vest",
+   "title": "Fakulteti u Ljubljani organizuju prikupljanje pomoći za žrtve eksplozije u Bariču",
+   "spektar": "centar"
+  },
+  {
    "name": "Espreso",
    "url": "https://www.espreso.co.rs/vesti/hronika/1634695/studentski-pokret-uputio-apel-za-sve-koji-zele-da-pomognu-ugrozenima-nakon-eksplozije-u-baricu",
    "title": "Studentski pokret uputio apel za sve koji žele da pomognu ugroženima nakon eksplozije u Bariču",
    "spektar": "vlast"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/vesti/beograd/10190459/studenti-pozvali-gradjane-da-volontiraju-i-pomognu-baricu",
-   "title": "STUDENTI POZVALI GRAĐANE DA SE UKLJUČE U POMOĆ BARIČU Potrebni volonteri za sortiranje i pakovanje donacija u hangaru na Dorćolu",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Telegraf",
-   "url": "https://www.telegraf.rs/vesti/hronika/4450784-blok-b-je-bio-kritican-sprecili-smo-vece-eksplozije-situacija-u-baricu-pod-kontrolom-apel-gradjanima",
-   "title": "\"Blok B je bio kritičan, sprečili smo veće eksplozije\": Situacija u Bariču pod kontrolom, apel građanima",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Danas",
-   "url": "https://www.danas.rs/vesti/drustvo/studenti-objavili-kako-gradjani-mogu-pomoci-ugrozenim-zivotinjama-u-baricu/",
-   "title": "Studenti objavili kako građani mogu pomoći ugroženim životinjama u Bariču",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "N1",
-   "url": "https://n1info.rs/vesti/glamocic-punkt-za-hitnu-pomoc-zivotinjama-u-baricu-ribu-kupovati-samo-na-kontrolisanim-mestima/",
-   "title": "Glamočić: Punkt za hitnu pomoć životinjama u Bariču, ribu kupovati samo na kontrolisanim mestima",
-   "spektar": "opozicija"
   },
   {
    "name": "Južne vesti",
@@ -89,21 +89,51 @@
    "spektar": "opozicija"
   },
   {
-   "name": "Danas",
-   "url": "https://www.danas.rs/vesti/drustvo/u-baricu-pronadjen-veliki-broj-pasa-u-savi-uginuo-veci-broj-riba-ministar-poljoprivrede-u-tehnickom-mandatu-dragan-glamocic/",
-   "title": "U Bariču pronađen veliki broj pasa, u Savi uginuo veći broj riba: Ministar poljoprivrede u tehničkom mandatu Dragan Glamočić",
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4450784-blok-b-je-bio-kritican-sprecili-smo-vece-eksplozije-situacija-u-baricu-pod-kontrolom-apel-gradjanima",
+   "title": "\"Blok B je bio kritičan, sprečili smo veće eksplozije\": Situacija u Bariču pod kontrolom, apel građanima",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/punkt-za-pomoc-zivotinjama-na-ulazu-u-baric-cilj-da-se-sve-vrate-vlasnicima/",
+   "title": "Punkt za pomoć životinjama na ulazu u Barič: \"Cilj da se sve vrate vlasnicima\"",
    "spektar": "opozicija"
   },
   {
-   "name": "Meridian sport",
-   "url": "https://meridiansport.rs/kosarka/adam-hanga-unikaha-malaga-2026/",
-   "title": "Adam Hanga bi mogao da se vrati na veliku scenu",
-   "spektar": "centar"
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/stars/10191673/rada-manojlovic-donirala-300-000-dinara-za-baric",
+   "title": "RADA MANOJLOVIĆ UPLATILA 300.000 DINARA ZA POMOĆ UGROŽENIMA U BARIČU: Pevačica pozvala sve koji mogu da se uključe",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10192078/upozorenje-gradjanima-deli-se-lazni-racun-za-pomoc-devojcici-povredjenoj-u-baricu",
+   "title": "UPOZORENJE GRAĐANIMA! Ne nasedajte na lažni račun za pomoć devojčici povređenoj u Bariču! (FOTO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634998/upozorenje-gradjanima-deli-se-lazni-racun-za-pomoc-devojcici-povredjenoj-u-baricu",
+   "title": "Ne nasedajte na lažni račun za pomoć devojčici povređenoj u Bariču! Širi se hitno upozorenje građanima Srbije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/tenis/10192104/jelena-i-novak-djokovic-zajedno-za-baric",
+   "title": "JELENA ĐOKOVIĆ ALARMIRALA CEO SVET ZA POMOĆ BARIČU: \"Preposna sam na naš narod! Moj tim je spreman\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/tenis/10192104/jelena-i-novak-djokovic-zajedno-za-baric",
+   "title": "JELENA ĐOKOVIĆ ALARMIRALA CEO SVET ZA POMOĆ BARIČU: \"Preposna sam na naš narod! Moj tim je spreman\"",
+   "spektar": "vlast"
   },
   {
    "name": "Danas",
-   "url": "https://www.danas.rs/vesti/drustvo/studentski-pokret-apeluje-ne-donosite-donacije-u-obrenovac/",
-   "title": "Studentski pokret apeluje: Ne donosite donacije u Obrenovac",
+   "url": "https://www.danas.rs/vesti/drustvo/studenti-objavili-kako-gradjani-mogu-pomoci-ugrozenim-zivotinjama-u-baricu/",
+   "title": "Studenti objavili kako građani mogu pomoći ugroženim životinjama u Bariču",
    "spektar": "opozicija"
   },
   {
@@ -119,12 +149,6 @@
    "spektar": "centar"
   },
   {
-   "name": "Sportske.net",
-   "url": "https://sportske.net/vest/kosarka/rajakovic-pozvao-sve-da-pomognu-stanovnicima-barica-590273",
-   "title": "Rajaković pozvao sve da pomognu stanovnicima Bariča",
-   "spektar": "centar"
-  },
-  {
    "name": "Danas",
    "url": "https://www.danas.rs/sport/darko-rajakovic-baric-pomoc/",
    "title": "Darko Rajaković pozvao na pomoć ugroženima u Bariču",
@@ -137,16 +161,88 @@
    "spektar": "centar"
   },
   {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/stanovnicima-barica-uz-pratnju-policije-dozvoljen-ulazak-u-naselje-da-uzmu-dokumenta-i-dragocenosti/",
+   "title": "Stanovnicima Bariča uz pratnju policije dozvoljen ulazak u naselje da uzmu dokumenta i dragocenosti",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1178657/igor-milosavljevic-pomoc-baric-studenti-u-blokadi",
+   "title": "Skandal! Pokušao da pomogne ugroženoj poridici iz Bariča, ali se onda javili \"Studenti u blokadi\" - Evo šta su mu poručili (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
    "name": "Espreso",
-   "url": "https://www.espreso.co.rs/vesti/drustvo/1634868/opstina-obrenovac-uputila-hitan-apel-gradjanima",
-   "title": "Opština Obrenovac uputila hitan apel građanima!",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1634847/milenkovic-iz-svs-o-trenutnoj-situaciji-u-baricu",
+   "title": "\"Svi imaju potrebu da odu, da bar uzmu osnovne stvari, dokumenta\" Milenković iz SVS o trenutnoj situaciji u Bariču",
    "spektar": "vlast"
   },
   {
    "name": "N1",
-   "url": "https://n1info.rs/vesti/punkt-za-pomoc-zivotinjama-na-ulazu-u-baric-cilj-da-se-sve-vrate-vlasnicima/",
-   "title": "Punkt za pomoć životinjama na ulazu u Barič: \"Cilj da se sve vrate vlasnicima\"",
+   "url": "https://n1info.rs/vesti/stanovnici-barica-stvari-anketa/",
+   "title": "Stanovnici Bariča za N1: Pokupili smo danas osnovne stvari - srećni smo samo što smo živi",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://ona.telegraf.rs/porodica-deca/4451807-devojcice-iz-nisa-prodavale-caj-i-kafu-za-ugrozene-u-baricu-za-dva-dana-prikupile-skoro-37000-dinara",
+   "title": "Devojčice iz Niša prodavale čaj i kafu za ugrožene u Bariču: Za dva dana prikupile skoro 37.000 dinara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/fudbal/4451822-humanitarna-organizacija-otkrila-dusko-tosic-dao-znacajnu-donaciju-za-ugrozene-u-baricu",
+   "title": "Humanitarna organizacija otkrila: Duško Tošić dao značajnu donaciju za ugrožene u Bariču!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/pokrajinska-vlada-daje-70-miliona-dinara-i-20-000-paketa-pomoci-za-ugrozeno-stanovnistvo-barica/",
+   "title": "Pokrajinska vlada daje 70 miliona dinara i 20.000 paketa pomoći za ugroženo stanovništvo Bariča",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/tenis/jelena-i-novak-djokovic-se-opet-oglasili-zbog-katastrofe-u-baricu-ceo-svet-pozvan-da-pomogne/",
+   "title": "Jelena i Novak Đoković se opet oglasili zbog katastrofe u Bariču - ceo svet pozvan da pomogne",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/tenis/jelena-novak-djokovic-tragedija-baric-poruka-pomoc/",
+   "title": "Jelena i Novak Đoković se opet oglasili zbog katastrofe u Bariču - ceo svet pozvan da pomogne",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://ona.telegraf.rs/lifestyle/saveti-i-trikovi/4451763-sta-svako-domacinstvo-treba-da-ima-u-torbi-za-hitne-situacije-spisak-stvari-koje-mogu-da-vam-spasu-zivot",
+   "title": "Šta svako domaćinstvo treba da ima u torbi za hitne situacije: Spisak stvari koje mogu da vam spasu život",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257706-pokrajinska-vlada-daje-70-miliona-dinara-i-20-000-paketa-pomoci-za-ugrozeno-stanovnistvo-barica",
+   "title": "Pokrajinska vlada daje 70 miliona dinara i 20.000 paketa pomoći za ugroženo stanovništvo Bariča",
+   "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/adam-hanga-unikaha-malaga-2026/",
+   "title": "Adam Hanga bi mogao da se vrati na veliku scenu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/studentski-pokret-apeluje-ne-donosite-donacije-u-obrenovac/",
+   "title": "Studentski pokret apeluje: Ne donosite donacije u Obrenovac",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/rajakovic-pozvao-sve-da-pomognu-stanovnicima-barica-590273",
+   "title": "Rajaković pozvao sve da pomognu stanovnicima Bariča",
+   "spektar": "centar"
   },
   {
    "name": "Tanjug",
@@ -167,70 +263,10 @@
    "spektar": "vlast"
   },
   {
-   "name": "Tanjug",
-   "url": "https://www.tanjug.rs/svet/drustvo/306336/fakulteti-u-ljubljani-organizuju-prikupljanje-pomoci-za-zrtve-eksplozije-u-baricu/vest",
-   "title": "Fakulteti u Ljubljani organizuju prikupljanje pomoći za žrtve eksplozije u Bariču",
-   "spektar": "centar"
-  },
-  {
-   "name": "Beta",
-   "url": "https://beta.rs/content/257668-baric-stanovnicima-dozvoljen-ulazak-u-naselje-uz-policijsku-pratnju",
-   "title": "Barič: Stanovnicima dozvoljen ulazak u naselje uz policijsku pratnju",
-   "spektar": "centar"
-  },
-  {
-   "name": "Danas",
-   "url": "https://www.danas.rs/vesti/drustvo/stanovnicima-barica-uz-pratnju-policije-dozvoljen-ulazak-u-naselje-da-uzmu-dokumenta-i-dragocenosti/",
-   "title": "Stanovnicima Bariča uz pratnju policije dozvoljen ulazak u naselje da uzmu dokumenta i dragocenosti",
-   "spektar": "opozicija"
-  },
-  {
    "name": "Insajder",
    "url": "https://insajder.net/prenosimo/zabranjen-ulazak-u-baric-osim-za-stanovnike-koji-dolaze-po-licne-stvari-saopstila-gradska-opstina-obrenovac",
    "title": "Zabranjen ulazak u Barič osim za stanovnike koji dolaze po lične stvari, saopštila Gradska opština Obrenovac",
    "spektar": "opozicija"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/stars/10191673/rada-manojlovic-donirala-300-000-dinara-za-baric",
-   "title": "RADA MANOJLOVIĆ UPLATILA 300.000 DINARA ZA POMOĆ UGROŽENIMA U BARIČU: Pevačica pozvala sve koji mogu da se uključe",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Informer",
-   "url": "https://informer.rs/politika/vesti/1178657/igor-milosavljevic-pomoc-baric-studenti-u-blokadi",
-   "title": "Skandal! Pokušao da pomogne ugroženoj poridici iz Bariča, ali se onda javili \"Studenti u blokadi\" - Evo šta su mu poručili (VIDEO)",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Telegraf",
-   "url": "https://www.telegraf.rs/jetset/vesti-jetset/4451580-rada-manojlovic-donirala-300000-dinara-ljudima-iz-barica-ko-koliko-moze-uopste-nije-vazan-iznos",
-   "title": "Rada Manojlović donirala 300.000 dinara ljudima iz Bariča: \"Ko koliko može, uopšte nije važan iznos\"",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Espreso",
-   "url": "https://www.espreso.co.rs/vesti/drustvo/1634847/milenkovic-iz-svs-o-trenutnoj-situaciji-u-baricu",
-   "title": "\"Svi imaju potrebu da odu, da bar uzmu osnovne stvari, dokumenta\" Milenković iz SVS o trenutnoj situaciji u Bariču",
-   "spektar": "vlast"
-  },
-  {
-   "name": "N1",
-   "url": "https://n1info.rs/vesti/stanovnici-barica-stvari-anketa/",
-   "title": "Stanovnici Bariča za N1: Pokupili smo danas osnovne stvari - srećni smo samo što smo živi",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Meridian sport",
-   "url": "https://meridiansport.rs/kosarka/subotica-zeli-organizaciju-kupa/",
-   "title": "Subotica želi organizaciju Kupa!",
-   "spektar": "centar"
-  },
-  {
-   "name": "Espreso",
-   "url": "https://www.espreso.co.rs/showbiz/zvezde/1634950/rada-manojlovic-uplatila-finansijsku-pomoc",
-   "title": "RADA MANOJLOVIĆ UPLATILA ZNAČAJNU FINANSIJSKU POMOĆ! Odmah apelovala i na druge \"Ko koliko može...\"",
-   "spektar": "vlast"
   },
   {
    "name": "Danas",
@@ -243,102 +279,6 @@
    "url": "https://n1info.rs/biznis/mol-srbija-donira-35-milona-dinara-za-pomoc-stanovnicima-barica/",
    "title": "Mol Srbija donira 35 milona dinara za pomoć stanovnicima Bariča",
    "spektar": "opozicija"
-  },
-  {
-   "name": "Telegraf",
-   "url": "https://ona.telegraf.rs/porodica-deca/4451807-devojcice-iz-nisa-prodavale-caj-i-kafu-za-ugrozene-u-baricu-za-dva-dana-prikupile-skoro-37000-dinara",
-   "title": "Devojčice iz Niša prodavale čaj i kafu za ugrožene u Bariču: Za dva dana prikupile skoro 37.000 dinara",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/vesti/drustvo/10192078/upozorenje-gradjanima-deli-se-lazni-racun-za-pomoc-devojcici-povredjenoj-u-baricu",
-   "title": "UPOZORENJE GRAĐANIMA! Ne nasedajte na lažni račun za pomoć devojčici povređenoj u Bariču! (FOTO)",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Espreso",
-   "url": "https://www.espreso.co.rs/vesti/drustvo/1634998/upozorenje-gradjanima-deli-se-lazni-racun-za-pomoc-devojcici-povredjenoj-u-baricu",
-   "title": "Ne nasedajte na lažni račun za pomoć devojčici povređenoj u Bariču! Širi se hitno upozorenje građanima Srbije",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Nova",
-   "url": "https://nova.rs/vesti/drustvo/mol-srbija-donira-35-milona-dinara-za-pomoc-stanovnicima-barica/",
-   "title": "Mol Srbija donira 35 milona dinara za pomoć stanovnicima Bariča",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Telegraf",
-   "url": "https://www.telegraf.rs/sport/fudbal/4451822-humanitarna-organizacija-otkrila-dusko-tosic-dao-znacajnu-donaciju-za-ugrozene-u-baricu",
-   "title": "Humanitarna organizacija otkrila: Duško Tošić dao značajnu donaciju za ugrožene u Bariču!",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Danas",
-   "url": "https://www.danas.rs/vesti/drustvo/pokrajinska-vlada-daje-70-miliona-dinara-i-20-000-paketa-pomoci-za-ugrozeno-stanovnistvo-barica/",
-   "title": "Pokrajinska vlada daje 70 miliona dinara i 20.000 paketa pomoći za ugroženo stanovništvo Bariča",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Tanjug",
-   "url": "https://www.tanjug.rs/srbija/drustvo/306529/turska-obezbedila-humanitarnu-pomoc-stanovnicima-barica/vest",
-   "title": "Turska obezbedila humanitarnu pomoć stanovnicima Bariča",
-   "spektar": "centar"
-  },
-  {
-   "name": "Nova",
-   "url": "https://nova.rs/sport/tenis/jelena-i-novak-djokovic-se-opet-oglasili-zbog-katastrofe-u-baricu-ceo-svet-pozvan-da-pomogne/",
-   "title": "Jelena i Novak Đoković se opet oglasili zbog katastrofe u Bariču - ceo svet pozvan da pomogne",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/sport/tenis/10192104/jelena-i-novak-djokovic-zajedno-za-baric",
-   "title": "JELENA ĐOKOVIĆ ALARMIRALA CEO SVET ZA POMOĆ BARIČU: \"Preposna sam na naš narod! Moj tim je spreman\"",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/sport/tenis/10192104/jelena-i-novak-djokovic-zajedno-za-baric",
-   "title": "JELENA ĐOKOVIĆ ALARMIRALA CEO SVET ZA POMOĆ BARIČU: \"Preposna sam na naš narod! Moj tim je spreman\"",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Nova",
-   "url": "https://nova.rs/sport/tenis/jelena-novak-djokovic-tragedija-baric-poruka-pomoc/",
-   "title": "Jelena i Novak Đoković se opet oglasili zbog katastrofe u Bariču - ceo svet pozvan da pomogne",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/sport/fudbal/10192144/dusko-tosic-dao-znacajnu-donaciju-za-baric",
-   "title": "DUŠKO TOŠIĆ DAO ZNAČAJNU DONACIJU ZA BARIČ: Humanitarna fondacija otkrila podatak",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/sport/fudbal/10192144/dusko-tosic-dao-znacajnu-donaciju-za-baric",
-   "title": "DUŠKO TOŠIĆ DAO ZNAČAJNU DONACIJU ZA BARIČ: Humanitarna fondacija otkrila podatak",
-   "spektar": "vlast"
-  },
-  {
-   "name": "B92",
-   "url": "https://www.b92.net/info/politika/293608/evropska-unija-spremna-da-pomogne-gradjanima-srbije-pogodjenim-tragedijom/vest",
-   "title": "Evropska unija spremna da pomogne: \"Građani Srbije nisu sami\"",
-   "spektar": "centar"
-  },
-  {
-   "name": "Telegraf",
-   "url": "https://ona.telegraf.rs/lifestyle/saveti-i-trikovi/4451763-sta-svako-domacinstvo-treba-da-ima-u-torbi-za-hitne-situacije-spisak-stvari-koje-mogu-da-vam-spasu-zivot",
-   "title": "Šta svako domaćinstvo treba da ima u torbi za hitne situacije: Spisak stvari koje mogu da vam spasu život",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Beta",
-   "url": "https://beta.rs/content/257706-pokrajinska-vlada-daje-70-miliona-dinara-i-20-000-paketa-pomoci-za-ugrozeno-stanovnistvo-barica",
-   "title": "Pokrajinska vlada daje 70 miliona dinara i 20.000 paketa pomoći za ugroženo stanovništvo Bariča",
-   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -403,8 +343,6 @@
   "local": true,
   "alt": "Uginula riba u Savi posle eksplozije u Bariču, ministarstvo apeluje na oprez pri kupovini"
  },
- "novo_od_pisanja": 42,
- "boost": 1.6,
  "prepisano": "2026-12-13T14:25:03.133272+00:00",
  "verzija": 2
 }
