@@ -46,7 +46,7 @@
   "bojan suđić filharmonija"
  ],
  "published": "2026-12-14T13:57:19.322339+00:00",
- "updated": "2026-12-15T13:46:08.302148+00:00",
+ "updated": "2026-12-15T14:01:01.566548+00:00",
  "sources": [
   {
    "name": "N1",
@@ -71,12 +71,26 @@
    "url": "https://www.tanjug.rs/srbija/politika/306736/objavljen-pravilnik-o-imenovanju-clanova-upravnih-odbora-rts-i-rtv/vest",
    "title": "Objavljen Pravilnik o imenovanju članova upravnih odbora RTS i RTV",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/rem-uskoro-raspisuje-konkurse-za-izbor-clanova-upravnih-odbora-rts-a-i-rtv-a/",
+   "title": "REM uskoro raspisuje konkurse za izbor članova upravnih odbora RTS-a i RTV-a",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/objavljen-pravilnik-o-imenovanju-clanova-upravnih-odbora-rts-i-rtv",
+   "title": "Objavljen Pravilnik o imenovanju članova upravnih odbora RTS i RTV",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Problemi u RTS, RTV, Novoj i Radaru pred skupštinskim Odborom za kulturu i informisanje",
   "Odbor za kulturu i informisanje najavio sastanke sa upravom RTV i sindikatima u RTS, Novoj i Radaru",
   "Skupštinski Odbor za kulturu i informisanje pozvaće Sindikat Nove i Radara na sastanak: \"Apsurdno je da se ti mediji nađu u ovoj situaciji\"",
+  "Objavljen Pravilnik o imenovanju članova upravnih odbora RTS i RTV",
+  "REM uskoro raspisuje konkurse za izbor članova upravnih odbora RTS-a i RTV-a",
   "Objavljen Pravilnik o imenovanju članova upravnih odbora RTS i RTV"
  ],
  "author": "Redakcija Prestonice",
@@ -89,6 +103,6 @@
   "local": true,
   "alt": "Skupštinski Odbor za kulturu i informisanje zakazuje sastanke zbog problema u RTS, RTV, Novoj i Radaru"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

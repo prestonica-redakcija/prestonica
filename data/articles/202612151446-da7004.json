@@ -43,7 +43,7 @@
   "barič obrenovac danas"
  ],
  "published": "2026-12-15T13:46:08.302148+00:00",
- "updated": "2026-12-15T13:46:08.302148+00:00",
+ "updated": "2026-12-15T14:01:01.566548+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,11 +56,39 @@
    "url": "https://www.espreso.co.rs/svet/planeta/1635097/broj-zrtava-zemljotresa-u-kini",
    "title": "Najmanje 62 mrtvih u zemljotresu u Kini: Stotine povređenih u razornom potresu, hiljade ostale bez krova na glavom!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10192800/zakljucci-sednice-vlade-o-eksploziji-u-baricu-placeno-odsustvo-od-30-dana",
+   "title": "\"PLAĆENO ODSUSTVO OD 30 DANA, PLATA 100%\" Zaključci sednice Vlade Srbije o eksploziji u Bariču - Svi će dobiti KROV NAD GLAVOM",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/macut-nakon-vanredne-sednice-vlade-svi-iz-barica-ce-dobiti-krov-nad-glavom/",
+   "title": "Macut nakon vanredne sednice Vlade: Svi iz Bariča će dobiti krov nad glavom",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1635143/oglasio-se-macut-nakon-vanredne-sednice-vlade",
+   "title": "\"Zaposlenima pogođenim nesrećom sleduje 30 dana plaćenog odsustva\": Oglasio se Macut nakon vanredne sednice Vlade",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/306735/vlada-preporucila-poslodavcima-da-zaposlenima-u-baricu-omoguce-placeno-odsustvo/vest",
+   "title": "Vlada preporučila poslodavcima da zaposlenima u Bariču omoguće plaćeno odsustvo",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Macut: Svi iz Bariča će dobiti krov nad glavom",
-  "Najmanje 62 mrtvih u zemljotresu u Kini: Stotine povređenih u razornom potresu, hiljade ostale bez krova na glavom!"
+  "Najmanje 62 mrtvih u zemljotresu u Kini: Stotine povređenih u razornom potresu, hiljade ostale bez krova na glavom!",
+  "\"PLAĆENO ODSUSTVO OD 30 DANA, PLATA 100%\" Zaključci sednice Vlade Srbije o eksploziji u Bariču - Svi će dobiti KROV NAD GLAVOM",
+  "Macut nakon vanredne sednice Vlade: Svi iz Bariča će dobiti krov nad glavom",
+  "\"Zaposlenima pogođenim nesrećom sleduje 30 dana plaćenog odsustva\": Oglasio se Macut nakon vanredne sednice Vlade",
+  "Vlada preporučila poslodavcima da zaposlenima u Bariču omoguće plaćeno odsustvo"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,5 +107,7 @@
    "ozbiljnost": "srednja",
    "opis": "Vladimir Garić se razlikuje od češće verzije Vladimir Gajić (12 tekstova)"
   }
- ]
+ ],
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
