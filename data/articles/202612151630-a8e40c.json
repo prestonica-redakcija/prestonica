@@ -40,7 +40,7 @@
   "kk crvena zvezda vesti"
  ],
  "published": "2026-12-15T15:30:51.760449+00:00",
- "updated": "2026-12-15T15:30:51.760449+00:00",
+ "updated": "2026-12-15T15:45:39.138506+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -53,11 +53,39 @@
    "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4452371-nemanja-nedovic-tuzio-crvenu-zvezdu",
    "title": "Nemanja Nedović tužio Crvenu zvezdu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/10192953/nemanja-nedovic-tuzio-crvenu-zvezdu",
+   "title": "ZEMLJOTRES NA MALOM KALEMEGDANU: Nemanja Nedović tužio Crvenu zvezdu!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/euroleague/293832/nemanja-nedovic-tuzio-kk-crvena-zvezda/vest",
+   "title": "Nedović tužio Zvezdu?!",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1681103/bivsi-kosarkas-zvezde-tuzio-crveno-bele-najnovije-vesti-evroliga-monako-miljenik-delija-persavio-tabak-nemanja-nedovic",
+   "title": "Presavio tabak: Nemanja Nedović tužio Zvezdu!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/nedovic-bio-primoran-da-tuzi-zvezdu-590377",
+   "title": "Nedović bio primoran da tuži Zvezdu?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Šok na Malom Kalemegdanu, Nemanja Nedović tužio Crvenu zvezdu",
-  "Nemanja Nedović tužio Crvenu zvezdu"
+  "Nemanja Nedović tužio Crvenu zvezdu",
+  "ZEMLJOTRES NA MALOM KALEMEGDANU: Nemanja Nedović tužio Crvenu zvezdu!",
+  "Nedović tužio Zvezdu?!",
+  "Presavio tabak: Nemanja Nedović tužio Zvezdu!",
+  "Nedović bio primoran da tuži Zvezdu?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +97,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Muzej_FK_Crvena_zvezda.jpg",
   "alt": "Nemanja Nedović pokrenuo postupak protiv Crvene zvezde zbog neisplaćenih zarada"
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

@@ -39,7 +39,7 @@
   "plaćeno odsustvo barič vlada"
  ],
  "published": "2026-12-15T14:45:41.217534+00:00",
- "updated": "2026-12-15T15:00:56.251242+00:00",
+ "updated": "2026-12-15T15:45:39.138506+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4452319-vanredne-mere-nacionalne-sluzbe-za-zaposljavanje-za-gradjane-i-poslodavce-nakon-tragedije-u-baricu",
    "title": "Vanredne mere Nacionalne službe za zapošljavanje za građane i poslodavce nakon tragedije u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/sluzba-za-zaposljavanje-daje-olaksice-gradjanima-barica",
+   "title": "Služba za zapošljavanje daje olakšice građanima Bariča",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Nacionalna služba za zapošljavanje obezbedila olakšice za građane Bariča i Obrenovca",
   "Nacionalna služba za zapošljavanje: Produžen rok za podnošenje zahteva za novčanu naknadu građanima Bariča i Obrenovca",
-  "Vanredne mere Nacionalne službe za zapošljavanje za građane i poslodavce nakon tragedije u Bariču"
+  "Vanredne mere Nacionalne službe za zapošljavanje za građane i poslodavce nakon tragedije u Bariču",
+  "Služba za zapošljavanje daje olakšice građanima Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,6 +82,6 @@
   "local": true,
   "alt": "NSZ produžila rok za zahtev za novčanu naknadu građanima Bariča i Obrenovca"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
