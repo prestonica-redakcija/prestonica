@@ -281,7 +281,8 @@ def lepo(naslov: str, kratko: str = "") -> tuple[str, str]:
 # ---------------------------------------------------------------- snimanje izvora
 # Izjednačavanje glasnoće: u sali su mikrofoni različito jaki (predsedavajući tih, govornik glasan).
 # dynaudnorm diže tihe delove i spušta glasne u hodu, limiter sprečava krčanje; slika ostaje netaknuta.
-ZVUK = os.environ.get("ZVUK_FILTER", "dynaudnorm=f=200:g=11:p=0.9:m=15:r=0.3,alimiter=limit=0.95")
+# blago: samo podiže tihe mikrofone do 4x (12 dB), bez pumpanja šuma sale; highpass skida brum stola
+ZVUK = os.environ.get("ZVUK_FILTER", "highpass=f=80,dynaudnorm=f=300:g=21:p=0.7:m=4,alimiter=limit=0.89")
 
 
 class Snimac:
