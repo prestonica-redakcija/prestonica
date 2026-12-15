@@ -279,6 +279,11 @@ def lepo(naslov: str, kratko: str = "") -> tuple[str, str]:
 
 
 # ---------------------------------------------------------------- snimanje izvora
+# Izjednačavanje glasnoće: u sali su mikrofoni različito jaki (predsedavajući tih, govornik glasan).
+# dynaudnorm diže tihe delove i spušta glasne u hodu, limiter sprečava krčanje; slika ostaje netaknuta.
+ZVUK = os.environ.get("ZVUK_FILTER", "dynaudnorm=f=200:g=11:p=0.9:m=15:r=0.3,alimiter=limit=0.95")
+
+
 class Snimac:
     """Jedan ffmpeg po prenosu: izvor -> lokalni HLS koji se čuva ceo (za isečke i prepis)."""
 
@@ -328,7 +333,7 @@ class Snimac:
         # Nastavlja isti spisak delova posle prekida (append_list), da isečci i prepis imaju jedan vremenski tok
         self.p = subprocess.Popen(
             ["ffmpeg", "-nostdin", "-loglevel", "error", "-reconnect", "1", "-reconnect_streamed", "1"]
-            + ulaz + mapa + ["-c", "copy", "-f", "hls", "-hls_time", str(SEG), "-hls_list_size", "0",
+            + ulaz + mapa + ["-c:v", "copy", "-af", ZVUK, "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-f", "hls", "-hls_time", str(SEG), "-hls_list_size", "0",
              "-hls_flags", "append_list+program_date_time+omit_endlist",
              "-hls_segment_filename", str(self.dir / "d%06d.ts"), str(self.dir / "izvor.m3u8")])
         log.info("Snimam %s %s%s", "snimak" if self.vod else "prenos", vid, f" od {od:.0f} s" if self.vod else "")
