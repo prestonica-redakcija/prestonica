@@ -125,8 +125,8 @@ def snimci_kanala(kanali: list[tuple], sati: int = 36) -> list[dict]:
     return out
 
 
-def isecak(vid: str, cilj: Path) -> bool:
-    """30 sekundi slike sa zvaničnog snimka (bez zvuka: preko njega govori voditelj)."""
+def isecak(vid: str, cilj: Path, gde: float = 0.2, duzina: int = 16) -> bool:
+    """Isečak slike sa zvaničnog snimka (bez zvuka: preko njega govori voditelj). gde = deo snimka (0-1)."""
     if cilj.exists():
         return True
     try:
@@ -135,12 +135,12 @@ def isecak(vid: str, cilj: Path) -> bool:
         trajanje = float(j.get("duration") or 0)
         if trajanje < 20 or j.get("live_status") in ("is_live", "is_upcoming"):
             return False
-        od = max(0.0, min(trajanje * 0.2, trajanje - 35, 600))
+        od = max(0.0, min(trajanje * gde, trajanje - duzina - 5, 3600))
         sirov = cilj.with_suffix(".sirov.mp4")
         subprocess.run(["yt-dlp", "--no-warnings", "-q", "-f", "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]",
-                        "--download-sections", f"*{od:.0f}-{od + 30:.0f}", "--force-keyframes-at-cuts",
+                        "--download-sections", f"*{od:.0f}-{od + duzina:.0f}", "--force-keyframes-at-cuts",
                         "-o", str(sirov), f"https://www.youtube.com/watch?v={vid}"], timeout=300, check=True)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sirov), "-an", "-t", "30",
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sirov), "-an", "-t", str(duzina),
                         "-vf", "scale=1280:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24",
                         "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(cilj)], timeout=300, check=True)
         sirov.unlink(missing_ok=True)
@@ -148,6 +148,55 @@ def isecak(vid: str, cilj: Path) -> bool:
     except Exception as e:
         log.info("Isečak %s: %s", vid, e)
         return False
+
+
+WM_UA = {"User-Agent": "PrestonicaTV/1.0 (https://prestonica.rs; redakcija)"}
+
+
+def commons(upit: str, vrsta: str = "bitmap", n: int = 2) -> list[dict]:
+    """Slike (bitmap) ili snimci (video) sa Wikimedia Commons, sa autorom i licencom za potpis."""
+    try:
+        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=WM_UA, timeout=20, params={
+            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 8,
+            "gsrsearch": f"{upit} filetype:{vrsta}", "prop": "imageinfo", "iiprop": "url|extmetadata|mime|size",
+            "iiurlwidth": 1600})
+        out = []
+        for pg in sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 99)):
+            ii = (pg.get("imageinfo") or [{}])[0]
+            em = ii.get("extmetadata") or {}
+            cist = lambda k: re.sub(r"<[^>]+>", "", html.unescape((em.get(k) or {}).get("value", ""))).strip()
+            if vrsta == "bitmap" and (ii.get("width", 0) < 1000 or "svg" in ii.get("mime", "")):
+                continue
+            if vrsta == "video" and float(ii.get("duration") or 0) and float(ii.get("duration")) < 8:
+                continue
+            autor = re.sub(r"\s+", " ", cist("Artist"))[:60] or "Wikimedia Commons"
+            out.append({"url": ii.get("thumburl") if vrsta == "bitmap" else ii.get("url"), "naslov": pg.get("title", ""),
+                        "potpis": f"Wikimedia Commons / {autor} / {cist('LicenseShortName') or 'slobodna licenca'}"})
+            if len(out) >= n:
+                break
+        return out
+    except Exception as e:
+        log.info("Commons %s: %s", upit, e)
+        return []
+
+
+def commons_snimak(url: str, cilj: Path, duzina: int = 14) -> bool:
+    if cilj.exists():
+        return True
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "2", "-t", str(duzina), "-i", url, "-an",
+                        "-vf", "scale=1280:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p",
+                        "-movflags", "+faststart", str(cilj)], timeout=240, check=True)
+        return cilj.exists() and cilj.stat().st_size > 50000
+    except Exception as e:
+        log.info("Commons snimak: %s", e)
+        cilj.unlink(missing_ok=True)
+        return False
+
+
+# Zvanični kanali koji ne prenose uživo, ali objavljuju snimke korisne za priče (samo slika, bez zvuka)
+SNIMCI_DODATNO = [("UCI107ssP0hWe97m4b376KfQ", "zvanični kanal Vojske Srbije", "Vojska Srbije"),
+                  ("UC8NwF3XrCUk9-FwICpY-vNA", "zvanični kanal Delegacije EU u Srbiji", "EU u Srbiji")]
 
 
 def trajanje_mp3(f: Path) -> float:
@@ -180,8 +229,12 @@ Kako biraš:
   Velike svetske teme samo ako su zaista dana. Najviše jedna sportska vest, na kraju.
 - Ako više vesti govori o istoj temi, spoji ih u jednu priču.
 - Redosled: najvažnije prvo.
-- Ako se neki od priloženih zvaničnih snimaka sigurno odnosi na priču (ista sednica, isti događaj, ista osoba i tema),
-  stavi njegov id u "video". Ako nisi siguran, stavi null. Nikad ne povezuj snimak sa pričom samo po imenu osobe.
+- Slika iza voditelja mora da bude što stvarnija. Ako se neki od priloženih zvaničnih snimaka sigurno odnosi na priču
+  (ista sednica, isti događaj, ista osoba i tema), stavi njegov id u "video" (najviše dva). Ako nisi siguran, ne stavljaj.
+  Nikad ne povezuj snimak sa pričom samo po imenu osobe.
+- U "arhiva" napiši 1-2 kratka upita za Wikimedia Commons (na engleskom), za stvarne snimke i fotografije onoga o čemu priča
+  govori: konkretno mesto, zgrada, institucija ili javna ličnost (npr. "National Assembly of Serbia", "Belgrade Slavija square",
+  "Ana Brnabić"). Nikad apstraktno ("economy", "tragedy").
 
 {pravila}
 
@@ -189,7 +242,7 @@ Vrati SAMO JSON:
 {{"najava": {{"tekst": "...", "govor": "..."}},
   "price": [{{"vest": [indeksi vesti koje koristiš], "rub": "politika|ekonomija|drustvo|svet|hronika|kultura|sport|beograd",
              "naslov": "kratak naslov za ekran, do 70 znakova", "tekst": "2-4 rečenice za ekran", "govor": "isto, za čitanje, 60-160 reči",
-             "izvor": "mediji iz vesti, npr. Tanjug, N1", "video": "id ili null"}}],
+             "izvor": "mediji iz vesti, npr. Tanjug, N1", "video": ["id"], "arhiva": ["upit"]}}],
   "odjava": {{"tekst": "...", "govor": "..."}}}}
 Najava: "Ovo je Dnevnik Prestonice za {datum_govor}." i jednom rečenicom najavi dve-tri glavne teme.
 Odjava: kratko, da se ceo tekst svih vesti nalazi na prestonica.rs i da je sledeći Dnevnik sutra u {vreme_govor}.
@@ -197,13 +250,13 @@ Odjava: kratko, da se ceo tekst svih vesti nalazi na prestonica.rs i da je slede
 VESTI:
 {vesti}
 
-ZVANIČNI SNIMCI (poslednjih 36 sati):
+ZVANIČNI SNIMCI (poslednja 72 sata):
 {snimci}"""
 
 PROVERA = """Proveri scenario dnevnika rečenicu po rečenicu prema izvornim vestima.
 - Svaku tvrdnju (ime, funkcija, broj, datum, mesto, ko je šta rekao) koje NEMA u izvoru izbaci ili ispravi prema izvoru.
 - Proveri da "govor" i "tekst" kažu isto, da je ekavica, da su u "govor" svi brojevi slovima, padeži ispravni.
-- Proveri da "video" stvarno odgovara priči; ako nije sigurno, stavi null.
+- Proveri da svaki "video" stvarno odgovara priči; ako nije sigurno, izbaci ga.
 - Ne skraćuj bez potrebe i ne menjaj stil.
 {pravila}
 Vrati SAMO ispravljen JSON istog oblika.
@@ -241,7 +294,7 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
         return None
     for v in V:
         v.update({k: c for k, c in clanak(v["u"]).items() if c})
-    S = snimci_kanala(kanali)
+    S = snimci_kanala(list(kanali) + SNIMCI_DODATNO, sati=72)
     vt = "\n\n".join(f"[{i}] ({v.get('s', '')}; izvori: {', '.join(v.get('src') or [])})\nNASLOV: {v['t']}\n{v.get('tekst') or v.get('l', '')}"
                      for i, v in enumerate(V))
     st = "\n".join(f"{s['id']} | {s['kanal']} | {s['naslov']}" for s in S) or "(nema)"
@@ -266,10 +319,7 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
         stavka = {"naslov": p.get("naslov", ""), "tekst": p.get("tekst", ""), "rub": p.get("rub") or glavna.get("s", ""),
                   "izvor": p.get("izvor", ""), "u": glavna.get("u", ""),
                   "slika": glavna.get("slika") or glavna.get("i", ""), "foto": glavna.get("foto", "")}
-        vid = p.get("video")
-        if vid in ids and isecak(vid, izlaz / f"{i}.mp4"):
-            stavka["video"] = f"/dnevnik/{izlaz.name}/{i}.mp4"
-            stavka["video_izvor"] = ids[vid]["potpis"]
+        stavka["vizuali"] = vizuali(p, glavna, ids, izlaz, i)
         stavka["g"] = glas(za_govor(p.get("govor") or p.get("tekst", "")))
         price.append(stavka)
     dn = {"datum": sad.date().isoformat(), "napravljen": sad.isoformat(), "naslov": "Dnevnik Prestonice",
@@ -281,6 +331,97 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
                      "g": glas(za_govor((sc.get("odjava") or {}).get("govor", "")))}}
     (izlaz / "dnevnik.json").write_text(json.dumps(dn, ensure_ascii=False, indent=1))
     return dn
+
+
+def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int) -> list[dict]:
+    """Šta ide na veliki ekran dok voditelj čita: prvo današnji zvanični snimci, pa fotografija iz vesti,
+    pa arhivski snimci i fotografije sa Wikimedia Commons. Najviše 5."""
+    out = []
+    vids = p.get("video") or []
+    vids = [vids] if isinstance(vids, str) else vids
+    for vid in [v for v in vids if v in ids][:2]:
+        delovi = [0.15, 0.55] if len(vids) == 1 else [0.25]
+        for j, gde in enumerate(delovi):
+            f = izlaz / f"{i}-{vid}-{j}.mp4"
+            if isecak(vid, f, gde):
+                out.append({"t": "video", "src": f"/dnevnik/{izlaz.name}/{f.name}", "potpis": "Snimak: " + ids[vid]["potpis"]})
+    foto = glavna.get("slika") or glavna.get("i", "")
+    ilustr = "unsplash" in foto or (glavna.get("foto", "").startswith("Ilustracija"))
+    if foto and not ilustr:
+        out.append({"t": "slika", "src": foto, "potpis": glavna.get("foto") or "Foto: Prestonica"})
+    for k, upit in enumerate((p.get("arhiva") or [])[:2]):
+        if len(out) >= 5:
+            break
+        for v in commons(upit, "video", 1):
+            f = izlaz / f"{i}-c{k}.mp4"
+            if commons_snimak(v["url"], f):
+                out.append({"t": "video", "src": f"/dnevnik/{izlaz.name}/{f.name}", "potpis": "Arhiva: " + v["potpis"]})
+        for v in commons(upit, "bitmap", 2):
+            out.append({"t": "slika", "src": v["url"], "potpis": "Arhiva: " + v["potpis"]})
+    if foto and ilustr and len(out) < 2:
+        out.append({"t": "slika", "src": foto, "potpis": glavna.get("foto") or "Ilustracija"})
+    return out[:5]
+
+
+# ---------------------------------------------------------------- titlovi glasa
+VEZNICI = {"i", "a", "ali", "da", "koji", "koja", "koje", "što", "kako", "jer", "dok", "kada", "kad", "ali", "ili", "nego", "ako", "pa", "te", "zbog", "posle", "pre"}
+_EKRAN = {v: k for k, v in IZGOVOR.items() if k.isupper()}
+_EKRAN_RE = re.compile("|".join(r"(?<![\w-])" + re.escape(k) + r"(?!\w)" for k in sorted(_EKRAN, key=len, reverse=True)))
+
+
+def za_ekran(t: str) -> str:
+    """Obrnuto od za_govor: u titlu piše SNS, a ne Es-en-es."""
+    return _EKRAN_RE.sub(lambda m: _EKRAN[m.group(0)], t)
+
+
+def natpisi(znakovi: list[str], pocetak: list[float], kraj: list[float], maks: int = 86) -> list[dict]:
+    """Od vremena svakog slova (ElevenLabs with-timestamps) pravi titlove: do dva reda, cela misao,
+    sečeno na kraju rečenice, pa na zarezu, pa ispred veznika; nikad jedna-dve reči same."""
+    reci, rec, od = [], "", None
+    for z, a, b in zip(znakovi, pocetak, kraj):
+        if z.isspace():
+            if rec:
+                reci.append([rec, od, b_pre])
+            rec, od = "", None
+        else:
+            if od is None:
+                od = a
+            rec += z
+            b_pre = b
+    if rec:
+        reci.append([rec, od, b_pre])
+    cues, cur = [], []
+    def zatvori():
+        if cur:
+            cues.append({"od": round(cur[0][1], 2), "do": round(cur[-1][2], 2), "t": za_ekran(" ".join(w[0] for w in cur))})
+    for k, w in enumerate(reci):
+        cur.append(w)
+        duz = len(" ".join(x[0] for x in cur))
+        ostalo = len(" ".join(x[0] for x in reci[k + 1:k + 4]))
+        kraj_rec = w[0][-1] in ".!?"
+        zarez = w[0][-1] in ",;:"
+        sledeca = reci[k + 1][0].lower() if k + 1 < len(reci) else ""
+        if kraj_rec and (duz > 24 or not ostalo):
+            zatvori(); cur = []
+        elif zarez and duz > 44:
+            zatvori(); cur = []
+        elif duz > maks - 14 and sledeca in VEZNICI:
+            zatvori(); cur = []
+        elif duz > maks:
+            zatvori(); cur = []
+    zatvori()
+    # spoji prekratke (jedna-dve reči) sa susednim, ako stanu
+    sp = []
+    for c in cues:
+        if sp and (len(c["t"].split()) <= 2 or len(sp[-1]["t"].split()) <= 2) and len(sp[-1]["t"]) + len(c["t"]) < maks + 10:
+            sp[-1] = {"od": sp[-1]["od"], "do": c["do"], "t": sp[-1]["t"] + " " + c["t"]}
+        else:
+            sp.append(c)
+    for a, b in zip(sp, sp[1:]):
+        a["do"] = min(b["od"], a["do"] + 0.35)
+    if sp:
+        sp[-1]["do"] += 0.4
+    return sp
 
 
 def trajanje(dn: dict, podaci: Path) -> float:

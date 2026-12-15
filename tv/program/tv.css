@@ -283,3 +283,17 @@
 .ptv .dn-nx{display:flex;align-items:center;gap:16px;margin-top:40px;padding:20px 30px;border-radius:16px;background:var(--red);font:700 30px "Inter Tight"}
 .ptv .dn-nx .ico{font-size:38px}
 @media (prefers-reduced-motion:reduce){.ptv .dn-beam,.ptv .eq.on i{animation:none}}
+
+/* Dnevnik: vizuali se smenjuju u ekranu (pretapanje), potpis gore levo, titl voditelja dole */
+.ptv .dn-wall .lay{position:absolute;inset:0}
+.ptv .dn-wall .lay .it{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}
+.ptv .dn-wall .lay .it.bgimg{inset:0;background-size:cover;background-position:center}
+.ptv .dn-wall .lay .it.on{opacity:1}
+.ptv .dn-wall .tag{top:20px;bottom:auto;left:22px;opacity:0;transition:opacity .6s}
+.ptv .dn-wall .tag.on{opacity:1}
+.ptv .dn-wall .scr::after{background:linear-gradient(180deg,rgba(5,9,19,.35),transparent 22%),linear-gradient(0deg,rgba(5,9,19,.6),transparent 34%)}
+.ptv .vcap{position:absolute;left:40px;right:40px;bottom:30px;z-index:3;text-align:center;pointer-events:none;opacity:0;transform:translateY(8px);transition:opacity .22s,transform .22s}
+.ptv .vcap.on{opacity:1;transform:none}
+.ptv .vcap span{display:inline;padding:5px 18px;border-radius:10px;background:rgba(4,7,16,.8);font:600 34px/1.6 "Inter Tight";color:#fff;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;text-wrap:balance}
+.ptv .vcap span{display:inline-block;max-width:960px;padding:8px 24px 10px;border-radius:12px;line-height:1.32;text-wrap:balance}

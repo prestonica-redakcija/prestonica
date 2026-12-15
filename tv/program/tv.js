@@ -88,7 +88,7 @@ function mount(root, opt) {
   function glas(url, kad) {
     if (!url || !Z.on) { if (kad) kad(); return; }
     const a = glasK.a; a.onended = a.onerror = null;
-    a.src = url.startsWith('/') || /^(https?:|data:|blob:)/.test(url) ? url : base + url;
+    a.src = url.startsWith('/') || /^(https?:|data:|blob:)/.test(url) ? url : base + url; vTitlovi(url);
     glasK.cilj = 1; a.volume = Z.master; duck = 0.25; primeni();
     a.onended = a.onerror = () => { duck = 1; primeni(); if (kad) kad(); };
     play(a);
@@ -218,10 +218,9 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
 <div class="dn-kraj enter">${logo('dn-mk')}<div class="dn-big"><b>Hvala što ste uz Prestonicu</b></div>
  <p>Ceo tekst svih vesti iz ovog Dnevnika na <b>prestonica.rs</b></p><div class="dn-nx">${ico('kalendar')}Sledeći Dnevnik Prestonice u ${esc(D.vreme || '19:30')}</div></div>`;
       const p = P[k];
-      const tag = p.video ? 'Snimak: ' + (p.video_izvor || 'zvanični snimak') : (p.foto || 'Ilustracija');
       return `
 <div class="stage"></div><div class="dn-beam"></div>
-<div class="dn-wall"><div class="scr">${p.video ? '<video class="dnv" muted playsinline loop></video>' : `<div class="bgimg" style="${bg(p.slika)}"></div>`}<div class="tag">${esc(tag)}</div></div></div>
+<div class="dn-wall"><div class="scr"><div class="lay"></div><div class="tag"></div><div class="vcap"><span></span></div></div></div>
 <div class="dn-rail">${kap}<div class="dn-d"><span>${esc(D.datum_tekst || '')}</span><div class="eq"><i></i><i></i><i></i><i></i><i></i></div></div>
  <ol class="dn-ro" style="grid-template-rows:repeat(${P.length},minmax(0,1fr))">${P.map((x, j) => `<li class="${j < k ? 'd' : j === k ? 'c' : ''}"><em>${two(j + 1)}</em><span class="clamp2">${esc(x.naslov)}</span></li>`).join('')}</ol></div>
 <div class="dn-l3"><div class="dn-rub">${esc(RUB[p.rub] || 'Vesti')}</div><div class="dn-hl clamp2">${esc(p.naslov)}</div><div class="dn-src"><small>Izvor</small><b class="clamp2">${esc(p.izvor || 'Prestonica')}</b></div></div>`; },
@@ -235,6 +234,55 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
  ${sledi()}</div></div>`; }
   };
   const PILL = {najava:['nv','USKORO'], uzivo:['','UŽIVO'], vesti:['am','PAUZA'], rezime:['am','PAUZA'], posle:['nv','POSLE PRENOSA'], petlja:['nv','24/7'], dnevnik:['nv','DNEVNIK']};
+
+  /* ---------- Dnevnik: veliki ekran iza voditelja ----------
+     Smenjuju se vizuali priče (zvanični snimci, fotografija iz vesti, arhiva): snimak dok traje (najviše 14 s), slika 7 s. */
+  const putanja = u => u.startsWith('/') || /^(https?:|data:|blob:)/.test(u) ? u : base + u;
+  function vizuali(p) {
+    if (p.vizuali && p.vizuali.length) return p.vizuali;
+    const L = [];
+    if (p.video) L.push({t: 'video', src: p.video, potpis: 'Snimak: ' + (p.video_izvor || 'zvanični snimak')});
+    if (p.slika) L.push({t: 'slika', src: p.slika, potpis: p.foto || 'Ilustracija'});
+    return L;
+  }
+  let zidT = null;
+  function zid(L) {
+    clearTimeout(zidT);
+    const lay = root.querySelector('.dn-wall .lay'), tag = root.querySelector('.dn-wall .tag');
+    if (!lay || !L.length) return;
+    let j = 0;
+    const sledeci = () => {
+      if (!lay.isConnected) return;
+      const x = L[j % L.length]; j++;
+      const n = document.createElement(x.t === 'video' ? 'video' : 'div');
+      n.className = 'it' + (x.t === 'video' ? '' : ' bgimg');
+      if (x.t === 'video') { n.muted = true; n.playsInline = true; n.src = putanja(x.src); n.onended = () => { clearTimeout(zidT); if (L.length > 1) sledeci(); else play(n); }; play(n); }
+      else n.style.backgroundImage = `url('${img(x.src).replace(/'/g, '%27')}')`;
+      lay.appendChild(n); requestAnimationFrame(() => requestAnimationFrame(() => n.classList.add('on')));
+      const stari = [...lay.children].slice(0, -1); later(() => stari.forEach(o => o.remove()), 1200);
+      tag.textContent = x.potpis || ''; tag.classList.toggle('on', !!x.potpis);
+      if (L.length > 1) zidT = later(sledeci, x.t === 'video' ? 14000 : 7000);
+    };
+    sledeci();
+  }
+
+  /* ---------- titlovi onoga što voditelj čita ----------
+     Uz svaki glas server pravi /glas/<id>.json sa vremenom svake rečenice; prikaz ide uz currentTime glasa. */
+  let vCues = [], vUrl = '';
+  async function vTitlovi(url) {
+    vCues = []; vUrl = url || '';
+    if (!url || opt.titloviGlasa === false) return;
+    try { const r = await fetch(putanja(url).replace(/\.mp3(\?.*)?$/, '.json')); if (r.ok && vUrl === url) vCues = (await r.json()).cues || []; } catch (e) {}
+  }
+  setInterval(() => {
+    const box = root.querySelector('.vcap'); if (!box) return;
+    const a = glasK.a, t = a.currentTime; let c = null;
+    if (!a.paused && vCues.length) for (let i = vCues.length - 1; i >= 0; i--) { if (vCues[i].od <= t + 0.05) { c = vCues[i]; break; } }
+    const on = !!(c && t < c.do);
+    const sp = box.firstElementChild;
+    if (on && sp.dataset.t !== c.t) { sp.dataset.t = c.t; sp.textContent = c.t; }
+    box.classList.toggle('on', on);
+  }, 100);
 
   function klipovi() {
     const v = root.querySelector('video.clip'); if (!v) return;
@@ -270,8 +318,8 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
       const eq = on => { const e = root.querySelector('.eq'); if (e) e.classList.toggle('on', on); };
       const korak = () => {
         el.scene.innerHTML = DRAW.dnevnik(i); sat();
-        const v = root.querySelector('video.dnv'), p = P[i];
-        if (v && p && p.video) { v.src = p.video.startsWith('/') || /^(https?:|data:|blob:)/.test(p.video) ? p.video : base + p.video; play(v); }
+        const p = P[i];
+        if (p) zid(vizuali(p));
         const d = i < 0 ? D.najava : i >= P.length ? D.odjava : p, poslednji = i >= P.length, t0 = Date.now();
         let gotovo = false;
         const dalje = () => { if (gotovo) return; gotovo = true; eq(false); if (poslednji || cur !== 'dnevnik') return; i++; sting('prelaz', 0.16); nT = later(korak, 300); };

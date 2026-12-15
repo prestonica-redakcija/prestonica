@@ -66,3 +66,9 @@ Pravi je `dnevnik.py` 25 minuta pre `DNEVNIK_VREME` (19:30), a prvi put odmah po
 - **Program**: premijera u 19:30, reprize svakog neparnog sata u :30. Prenos uživo, najava, pauza i odjava imaju prednost.
 - Cena: oko 4.000 ElevenLabs kredita po izdanju (oko 10 minuta glasa) i nekoliko centi za Claude.
 - Logovi sa servera: Actions > Prestonica TV logovi > Run workflow.
+- **Veliki ekran** smenjuje do 5 vizuala po priči: današnji zvanični snimci (Skupština, Grad, stranke, predsednik,
+  EP, Vojska Srbije, EU u Srbiji; po dva isečka), fotografija iz vesti, pa arhivski snimci i fotografije sa
+  Wikimedia Commons (slobodne licence, sa potpisom autora). Stock ilustracija samo ako nema ničeg drugog.
+- **Titlovi voditelja**: glas se pravi preko `with-timestamps`, a `natpisi()` od vremena svakog slova pravi titlove
+  (cela misao, do dva reda, nikad jedna reč sama). Pored `/glas/<id>.mp3` stoji `/glas/<id>.json`.
+- **Glas**: od 15.12. "Prestonica anker B" (SNefkZFJLHW1rJcS3FU1); kad se glas promeni, novo izdanje se pravi odmah.
