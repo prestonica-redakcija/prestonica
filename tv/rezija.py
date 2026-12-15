@@ -314,14 +314,16 @@ class Snimac:
                                 "bv*[height<=1080][vcodec^=avc1]+ba[acodec^=mp4a]/b[vcodec^=avc1]/b",
                                 f"https://www.youtube.com/watch?v={vid}"), capture_output=True, text=True, timeout=90)
             uu = (r.stdout or "").strip().splitlines()[:2]
+            greska = (r.stderr or "").strip().splitlines()[-2:]
             ulaz = sum((["-re", "-ss", f"{od:.1f}", "-i", x] for x in uu), [])
             mapa = ["-map", "0:v:0", "-map", "1:a:0"] if len(uu) == 2 else []
             u = uu[0] if uu else None
         else:
             u = self.url(vid, izvor_url)
             ulaz, mapa = ["-i", u], []
+            greska = []
         if not u:
-            log.warning("Ne mogu da dobijem adresu prenosa %s", vid)
+            log.warning("Ne mogu da dobijem adresu prenosa %s: %s", vid, " | ".join(greska)[-400:])
             return
         self.id, self.dir = vid, PODACI / "snimak" / vid
         self.dir.mkdir(parents=True, exist_ok=True)
