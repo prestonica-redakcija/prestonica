@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="sr" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<title>Prestonica TV - program</title>
+<!-- Izlaz kanala: Chromium na serveru prikazuje ovu stranicu u 1920x1080, ffmpeg je šalje na YouTube.
+     Stanje (šta je na programu, vesti, rezime) čita iz /stanje.json koji piše tv/rezija.py.
+     Grafika je u tv.css, crtanje, prelazi i zvuk u tv.js (isti fajlovi kao pregled u Artifacts). -->
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="tv.css">
+<style>html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#050913;cursor:none}</style>
+</head>
+<body>
+<div id="tv"></div>
+<script src="hls.min.js"></script>
+<script src="tv.js"></script>
+<script>
+const tv = PTV.mount(document.getElementById('tv'), {base: '', zvuk: true});
+async function poll() {
+  try {
+    const r = await fetch('/stanje.json?' + Date.now(), {cache: 'no-store'});
+    tv.set(await r.json());
+  } catch (e) {}
+  setTimeout(poll, 2000);
+}
+document.fonts.ready.then(poll);
+</script>
+</body>
+</html>
