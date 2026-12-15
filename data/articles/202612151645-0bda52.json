@@ -37,7 +37,7 @@
   "pošta srbije broj 011/3210-123"
  ],
  "published": "2026-12-15T15:45:39.138506+00:00",
- "updated": "2026-12-15T15:45:39.138506+00:00",
+ "updated": "2026-12-15T16:00:42.844048+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -50,11 +50,18 @@
    "url": "https://biznis.telegraf.rs/novcanik/4452379-1-penzije-i-socijalna-davanja-za-gradjane-barica-sele-se-na-novu-adresu-posta-nece-raditi-do-daljeg",
    "title": "Penzije i socijalna davanja za građane Bariča sele se na novu adresu: Evo gde će ubuduće primati novac",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/306785/isplata-penzija-i-davanja-za-korisnike-iz-barica-na-salterima-obrenovacke-poste/vest",
+   "title": "Isplata penzija i davanja za korisnike iz Bariča na šalterima obrenovačke pošte",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Pošta Srbije obavestila kako će dostavljati penzije i socijalna davanja korisnicima iz Bariča",
-  "Penzije i socijalna davanja za građane Bariča sele se na novu adresu: Evo gde će ubuduće primati novac"
+  "Penzije i socijalna davanja za građane Bariča sele se na novu adresu: Evo gde će ubuduće primati novac",
+  "Isplata penzija i davanja za korisnike iz Bariča na šalterima obrenovačke pošte"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +72,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Penzije i socijalna davanja za korisnike iz Bariča isplaćuju se u pošti u Obrenovcu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
