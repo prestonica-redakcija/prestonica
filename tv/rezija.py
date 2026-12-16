@@ -47,6 +47,7 @@ import requests
 import dnevnik as DN
 from naslov import Naslov
 from dogadjaji import Dogadjaji
+from cuvar_zvuka import CuvarZvuka
 
 log = logging.getLogger("tv")
 TZ = ZoneInfo("Europe/Belgrade")
@@ -1069,6 +1070,7 @@ def glavna():
     rp = None                     # repriza koja je sada na programu
     nsl = Naslov(claude)          # naslov i opis prenosa na YouTube-u prate temu
     dg = Dogadjaji(nsl, claude)   # poseban zakazani prenos za svaki događaj, pored 24/7 kanala
+    cz = CuvarZvuka()             # meri izlazni zvuk; ako pregledač pusti salu oktavu niže, restartuje ga
     nsl.iskljuci = dg.ids
 
     while True:
@@ -1178,6 +1180,7 @@ def glavna():
                        **({} if stanje == "uzivo" else {"govornik": None}))
             nsl.korak(stanje, dog if (prenos or naj or rp) else None, sledeci, rpz.d.get("red", []), sad())
             dg.korak(SVE_NAJAVE, uz, dnevni_red)
+            cz.korak(sn.dir if (uz or rp) and sn.radi() and sn.dir else None)
         except Exception as e:
             log.exception("Greška u krugu: %s", e)
         time.sleep(20)
