@@ -551,10 +551,15 @@ def oceni_snimke(prica: str, kandidati: list[dict]) -> list[dict]:
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key or not kandidati:
         return []
+    kandidati = [dict(x, kadrovi=yt_kadrovi(x["id"])) for x in kandidati]
+    kandidati = [x for x in kandidati if x["kadrovi"]]   # samo snimci čiji se kadar sigurno može otvoriti
+    if not kandidati:
+        return []
     sadrzaj = [{"type": "text", "text": f"Priča iz vesti:\n{prica[:1200]}\n\nSledi po jedan kadar iz svakog snimka sa YouTube-a."}]
     for k, x in enumerate(kandidati):
+        sredina = next((u for u in x["kadrovi"] if "maxres2" in u), x["kadrovi"][-1])
         sadrzaj += [{"type": "text", "text": f"Snimak {k}: „{x['naslov']}” (kanal {x['kanal']}, {x['datum']})"},
-                    {"type": "image", "source": {"type": "url", "url": f"https://i.ytimg.com/vi/{x['id']}/maxres2.jpg"}}]
+                    {"type": "image", "source": {"type": "url", "url": sredina}}]
     sadrzaj.append({"type": "text", "text": (
         "Oceni svaki snimak od 0 do 10: koliko kadar stvarno prikazuje ljude, mesto ili događaj iz priče, da bi stajao iza "
         "voditelja dok je čita. Daj 0 ako se vidi logo ili natpis televizije (RTS, N1, Nova, Pink, Informer, Prva, K1, "
@@ -565,7 +570,9 @@ def oceni_snimke(prica: str, kandidati: list[dict]) -> list[dict]:
             "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
             json={"model": os.environ.get("MODEL_SLIKE", "claude-haiku-5-5"), "max_tokens": 1024,
                   "thinking": {"type": "disabled"}, "messages": [{"role": "user", "content": sadrzaj}]})
-        r.raise_for_status()
+        if r.status_code != 200:
+            log.info("Ocena snimaka: %s %s", r.status_code, r.text[:300])
+            return []
         t = "".join(b.get("text", "") for b in r.json().get("content", []))
         oc = json.loads(re.search(r"\{.*\}", t, re.S).group(0)).get("ocene", [])
         dobri = sorted([(int(o["ocena"]), int(o["snimak"])) for o in oc
@@ -677,7 +684,7 @@ def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int, vidjeno: set 
     if len(out) < 8:
         # ostali kanali (ne TV kuće): samo kadrovi koje YouTube sam pravi, i samo snimci koje je Claude pregledao i odobrio
         for v in oceni_snimke(p.get("govor") or p.get("tekst", ""), yt_svi(p.get("trazi", "")))[:2]:
-            for u in [u for u in yt_kadrovi(v["id"]) if "maxresdefault" not in u][:2]:
+            for u in [u for u in v["kadrovi"] if "maxresdefault" not in u][:2]:
                 dodaj({"t": "slika", "src": u, "potpis": f"Snimak: YouTube / {v['kanal']}"})
     for k, upit in enumerate((p.get("arhiva") or [])[:2]):
         if len(out) >= 8:
