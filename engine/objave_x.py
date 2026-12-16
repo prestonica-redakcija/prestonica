@@ -72,10 +72,49 @@ def _jedan_izvor(a: dict) -> str | None:
     return next(iter(imena)) if len(imena) == 1 else None
 
 
-def text_b(a: dict) -> str:
+def oznake_red(tekst: str, oc: dict | None) -> str:
+    """Heštagovi (i @pominjanja, ako su uključena) za ličnosti i ustanove iz vesti (config/oznake.yaml).
+    Daniel 16.12.2026: svaka objava označava koga pominje. Podrazumevano 2 heštaga i bez @pominjanja:
+    automatska @pominjanja tuđih naloga X tretira kao spam (pravila automatizacije), pa ih uključuje
+    samo x_objave.oznake.pominjanja > 0."""
+    oz = (oc or {}).get("oznake") or {}
+    if not oz.get("ukljuceno", True):
+        return ""
+    try:
+        from . import oznake
+        return oznake.za_x(tekst, hes=int(oz.get("hestagovi", 2)), pominjanja=int(oz.get("pominjanja", 0)))
+    except Exception as e:
+        log.warning("X objave: oznake: %s", e)
+        return ""
+
+
+def _sa_oznakama(telo: str, izvor: str, oc: dict | None, limit: int = 280) -> str:
+    red = oznake_red(izvor, oc)
+    if not red:
+        return telo
+    if _xlen(telo) + 2 + _xlen(red) <= limit:
+        return telo + "\n\n" + red
+    # manje oznaka umesto skraćivanja vesti
+    delovi = red.split()
+    while delovi and _xlen(telo) + 2 + _xlen(" ".join(delovi)) > limit:
+        delovi.pop()
+    return telo + "\n\n" + " ".join(delovi) if delovi else telo
+
+
+def text_b(a: dict, oc: dict | None = None) -> str:
     """Stil B (Grok Bot, 9.12.2026): objava sama nosi vest, bez linka i bez prefiksa.
     Prva rečenica je vest (kuka), zatim ključne činjenice iz uvoda, ukupno do 280 znakova.
-    Kad tekst ima jedan izvor, objava to kaže ("prema <izvor>")."""
+    Kad tekst ima jedan izvor, objava to kaže ("prema <izvor>").
+    Na kraju red sa oznakama ličnosti i ustanova iz vesti (oznake_red); uvod se za njega skraćuje do 60 znakova."""
+    telo = _text_b(a, rezerva=_xlen(oznake_red(_izvor_oznaka(a), oc)) + 2 if oc is not None else 0)
+    return _sa_oznakama(telo, _izvor_oznaka(a), oc) if oc is not None else telo
+
+
+def _izvor_oznaka(a: dict) -> str:
+    return " ".join(str(a.get(k) or "") for k in ("headline", "lead", "rubrika"))
+
+
+def _text_b(a: dict, rezerva: int = 0) -> str:
     head = " ".join(str(a["headline"]).split())
     if not head.endswith((".", "?", "!", "…")):
         head += "."
@@ -85,6 +124,8 @@ def text_b(a: dict) -> str:
     if izvor and izvor.lower() not in (head + " " + lead).lower():
         tail = f" (prema {izvor})"
     room = 278 - len(head) - 2 - len(tail)
+    if rezerva and room - rezerva > 60:
+        room -= rezerva
     if room > 60 and lead:
         body = _cut(lead, room)
         return head + "\n\n" + body + tail
@@ -200,7 +241,7 @@ def post_poll(cfg, state: dict, p: dict) -> str | None:
     opts = [o if len(o) <= 25 else o[:24].rstrip() + "…" for o in p["opcije"][:4]]
     domain = cfg.portal.get("domen") or "prestonica.rs"
     eyebrow = "Pitanje dana" if p.get("izvor") == "dnevna" else "Anketa"
-    text = f"{eyebrow}: {p['pitanje']}"
+    text = _sa_oznakama(f"{eyebrow}: {p['pitanje']}", p["pitanje"], oc)
     url = f"https://{domain}/ankete.html"
     try:
         from datetime import datetime as _dt
@@ -280,7 +321,7 @@ def post_video(cfg, state: dict, videos: list[dict]) -> int:
                          if str(t).strip().rstrip(".") != naslov.rstrip(".")), "")
         if prostor > 60 and opis and opis.rstrip(".") != naslov.rstrip("."):
             delovi.append(_cut(opis, prostor))
-        telo = {"text": "\n\n".join(delovi)}
+        telo = {"text": _sa_oznakama("\n\n".join(delovi), " ".join([naslov, opis]), oc)}
         if v.get("thumb"):
             try:
                 rt = requests.get(v["thumb"], timeout=20)
@@ -384,7 +425,7 @@ def _post_one(a: dict, cfg, oc: dict, st: dict, hist: list, day: list, auth, dom
     page = f"https://{domain}/vesti/{a['slug']}.html"
     url = page if (link and stil == "A") else None
 
-    body = {"text": text_b(a) if stil == "B" else text_for(a, url)}
+    body = {"text": text_b(a, oc) if stil == "B" else _sa_oznakama(text_for(a, url), _izvor_oznaka(a), oc)}
     if stil == "B" or not link or oc.get("kartica_i_uz_link", False):
         from . import kartica_x
         try:

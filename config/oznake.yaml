@@ -1,0 +1,87 @@
+# =====================================================================
+#  OZNAKE: koga objava automatski označava (Daniel, 16.12.2026: "uvijek tamo taguje ili at mention").
+#  Kad se ličnost ili ustanova pomene u vesti, objava dobija:
+#    X:          heštag (hes), a @pominjanje samo ako je u portal.yaml x_objave.oznake.pominjanja: true
+#    Instagram:  @pominjanje u opisu (instagram)
+#    YouTube:    @kanal u opisu Shorta (youtube)
+#  PRAVILO: upisuje se SAMO zvaničan, proveren nalog. Nalog koji nije proveren ostaje prazan (null),
+#  i tada objava nosi samo heštag. Nikad ne pogađaj ime naloga.
+#  kljucne = koreni reči bez kvačica, malim slovima; svaka reč korena hvata do 3 slova nastavka (padeži:
+#  Vučić, Vučića, Vučiću), ali ne duža imena (Vučićević nije Vučić). Koren od 3 slova ili kraći (sns, eu)
+#  mora biti cela reč.
+#  Provereno: x iz config/x_nalozi.yaml (12.11.2026); instagram i youtube kako piše u "izvor".
+#  Ista lista za Instagram i YouTube rutine: /mnt/project-files/redakcija-alati/oznake.json
+#  (posle izmene ovde pokreni: python3 tools/oznake_izvoz.py).
+# =====================================================================
+oznake:
+  # --- vlast ---
+  - {ime: Aleksandar Vučić, kljucne: [vucic, predsednik srbij], hes: Vučić, x: avucic, instagram: buducnostsrbijeav,
+     izvor: "IG: zvaničan profil predsednika po FPN/N1 analizama"}
+  - {ime: Ana Brnabić, kljucne: [brnabic], hes: Brnabić, x: anabrnabic, instagram: anabrnabic,
+     izvor: "IG: plava kvačica, 71 hilj. pratilaca, provereno 16.12.2026"}
+  - {ime: Miloš Vučević, kljucne: [vucevic], hes: Vučević, x: milos_vucevic}
+  - {ime: Marko Đurić, kljucne: [marko djuric], hes: Đurić, x: markodjuric}
+  - {ime: Nemanja Starović, kljucne: [starovic], hes: Starović, x: nstarovic}
+  - {ime: Milenko Jovanov, kljucne: [milenko jovanov], hes: Jovanov, x: MilenkoJovanov}
+  - {ime: Vladimir Orlić, kljucne: [orlic], hes: Orlić, x: Vladimir_Orlic}
+  - {ime: Aleksandar Šapić, kljucne: [sapic], hes: Šapić, x: AcaSapic}
+  - {ime: Siniša Mali, kljucne: [sinis mali, ministar finansij], hes: SinišaMali}
+  - {ime: Ivica Dačić, kljucne: [dacic], hes: Dačić}
+  - {ime: Dragan J. Vučićević, kljucne: [vucicevic], hes: Vučićević}
+  - {ime: Srpska napredna stranka, kljucne: [sns, srpsk naprednj, naprednjac, naprednjak], hes: SNS, x: sns_srbija}
+  - {ime: Vlada Srbije, kljucne: [vlad srbij, premijer], hes: VladaSrbije, x: Vlada_Srbije}
+  # --- opozicija ---
+  - {ime: Miroslav Aleksić, kljucne: [aleksic], hes: Aleksić, x: MiikiAleksic}
+  - {ime: Narodni pokret Srbije, kljucne: [narodn pokret srbij, nps], hes: NPS, x: NarodniPokretS}
+  - {ime: Miloš Parandilović, kljucne: [parandilovic], hes: Parandilović, x: ParandilovicNLS}
+  - {ime: Novo lice Srbije, kljucne: [nov lic srbij, nls], hes: NLS}
+  - {ime: Dragan Đilas, kljucne: [djilas], hes: Đilas, x: DraganDjilas}
+  - {ime: Marinika Tepić, kljucne: [tepic], hes: Tepić, x: MarinikaTepic}
+  - {ime: Borko Stefanović, kljucne: [bork stefanovic], hes: BorkoStefanović, x: BorkoStef}
+  - {ime: Stranka slobode i pravde, kljucne: [ssp, strank slobod i pravd], hes: SSP}
+  - {ime: Dušan Nikezić, kljucne: [nikezic], hes: Nikezić, x: dusannikezic}
+  - {ime: Radomir Lazović, kljucne: [lazovic], hes: Lazović, x: RadomirLazovic}
+  - {ime: Biljana Đorđević, kljucne: [biljan djordjevic], hes: BiljanaĐorđević, x: Bibislav}
+  - {ime: Dobrica Veselinović, kljucne: [dobric veselinovic], hes: Veselinović, x: dobrinacelnik}
+  - {ime: Zeleno-levi front, kljucne: [zeleno lev front, zlf], hes: ZLF}
+  - {ime: Savo Manojlović, kljucne: [manojlovic], hes: Manojlović, x: SavoManojlovic}
+  - {ime: Zdravko Ponoš, kljucne: [ponos], hes: Ponoš, x: ZdravkoPonos}
+  - {ime: Pavle Grbović, kljucne: [grbovic], hes: Grbović, x: PavleGrbovic}
+  - {ime: Vuk Jeremić, kljucne: [vuk jeremic], hes: Jeremić, x: jeremic_vuk}
+  - {ime: Boris Tadić, kljucne: [boris tadic], hes: Tadić, x: BorisTadic58}
+  - {ime: Srđan Milivojević, kljucne: [srdjan milivojevic], hes: Milivojević, x: srdjanmil037}
+  - {ime: Zoran Lutovac, kljucne: [lutovac], hes: Lutovac, x: ZoranLutovac}
+  - {ime: Nebojša Zelenović, kljucne: [zelenovic], hes: Zelenović, x: n_zelenovic}
+  - {ime: Boško Obradović, kljucne: [bosk obradovic], hes: Obradović, x: BoskoObradovic}
+  - {ime: Miloš Jovanović, kljucne: [milos jovanovic], hes: MilošJovanović}
+  - {ime: Saša Radulović, kljucne: [sas radulovic], hes: Radulović, x: SasaRadulovich}
+  - {ime: Čedomir Jovanović, kljucne: [cedomir jovanovic, ced jovanovic], hes: ČedomirJovanović, x: Ceda_Jovanovic}
+  - {ime: Ilija Srdanović, kljucne: [srdanovic], hes: Srdanović}
+  - {ime: Dejan Šoškić, kljucne: [soskic], hes: Šoškić}
+  # --- studenti, univerzitet, prosveta ---
+  - {ime: Studenti u blokadi, kljucne: [student, studentsk, blokader],
+     hes: StudentiUBlokadi, x: studentblokade, instagram: studenti_u_blokadi,
+     izvor: "IG: centralni profil studenata u blokadi po RSE i Vremenu"}
+  - {ime: Univerzitet u Beogradu, kljucne: [univerzitet u beograd, rektor, rektorat], hes: UniverzitetUBeogradu}
+  - {ime: Fakultet dramskih umetnosti, kljucne: [fdu, fakultet dramsk umetnost], hes: FDU, x: sviublokade_fdu}
+  - {ime: Univerzitet u Novom Sadu, kljucne: [univerzitet u nov sad], hes: UNS}
+  - {ime: Prosvetari, kljucne: [prosvetar, nastavnik, nastavnic, ucitelj], hes: Prosveta}
+  # --- institucije ---
+  - {ime: Narodna skupština, kljucne: [narodn skupstin, skupstin srbij, narodn poslanik, narodn poslanic, parlament srbij],
+     hes: Skupština, youtube: ParlamentSrbija, izvor: "YT: zvaničan kanal Narodne skupštine Srbije (UCghngrfQwzJ4aaPZ-UgNIZQ), ne @NarodnaskupstinaRS"}
+  - {ime: MUP, kljucne: [mup, policij, ministarstv unutrasnj poslov], hes: MUP}
+  - {ime: Tužilaštvo, kljucne: [tuzilast, tuzilac, tuzioc], hes: Tužilaštvo}
+  - {ime: Grad Beograd, kljucne: [grad beograd, gradsk vlast, gradonacelnik beograd, skupstin grad beograd], hes: Beograd}
+  - {ime: Novi Sad, kljucne: [nov sad, novosadsk], hes: NoviSad}
+  - {ime: Kragujevac, kljucne: [kragujev], hes: Kragujevac}
+  - {ime: Evropska unija, kljucne: [evropsk unij, eu, brisel, fon der lajen], hes: EU}
+  - {ime: Kosovo, kljucne: [kosov, pristin, mitrovic, kurti], hes: Kosovo}
+  - {ime: EPS, kljucne: [eps, elektroprivred], hes: EPS}
+  - {ime: NIS, kljucne: [naftn industrij srbij, ofac, gaspromnjeft, gazprom njeft], hes: NIS}
+  # --- sport (zvanične naloge klubova upiši tek kad se provere) ---
+  - {ime: Crvena zvezda, kljucne: [crven zvezd], hes: CrvenaZvezda}
+  - {ime: Partizan, kljucne: [partizan], hes: Partizan}
+  - {ime: Evroliga, kljucne: [evrolig, euroleague], hes: EuroLeague}
+  - {ime: ABA liga, kljucne: [aba lig], hes: ABAliga}
+  - {ime: Fudbalski savez Srbije, kljucne: [fudbalsk savez srbij, fss, orlov], hes: Orlovi}
+  - {ime: Novak Đoković, kljucne: [djokovic], hes: Đoković}
