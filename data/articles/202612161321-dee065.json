@@ -37,7 +37,7 @@
   "barič intenzivna nega"
  ],
  "published": "2026-12-16T12:21:32.781283+00:00",
- "updated": "2026-12-16T13:21:11.432312+00:00",
+ "updated": "2026-12-16T13:51:31.245904+00:00",
  "sources": [
   {
    "name": "N1",
@@ -62,13 +62,20 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10193859/ministarstvo-zdravlja-o-lecenju-povredjenih-u-baricu",
    "title": "Najnoviji podaci o povređenima u Bariču: 212 ljudi i dalje u bolnicama - Oglasilo se Ministarstvo zdravlja",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635321/najnovije-informacije-o-povredjenima-u-eksploziji-u-baricu",
+   "title": "Oglasilo se Ministarstvo zdravlja: Ovo su najnovije informacije o povređenima u eksploziji u Bariču",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Ministarstvo: Trenutno u bolnicama 212 pacijenata povređenih u Bariču, 23 na intenzivnoj nezi",
   "U zdravstvenim ustanovama trenutno 212 pacijenata iz Bariča, njih 23 u jedinicama intenzivne nege: Ministarstvo zdravlja o povređenima",
   "Ministarstvo zdravlja: Na bolničkom lečenju 212 povređenih u Bariču, 23 na intenzivnoj nezi",
-  "Najnoviji podaci o povređenima u Bariču: 212 ljudi i dalje u bolnicama - Oglasilo se Ministarstvo zdravlja"
+  "Najnoviji podaci o povređenima u Bariču: 212 ljudi i dalje u bolnicama - Oglasilo se Ministarstvo zdravlja",
+  "Oglasilo se Ministarstvo zdravlja: Ovo su najnovije informacije o povređenima u eksploziji u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "local": true,
   "alt": "Barič: u bolnicama 212 povređenih, 23 pacijenta na intenzivnoj nezi"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

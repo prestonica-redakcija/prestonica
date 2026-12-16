@@ -44,7 +44,7 @@
   "ai čipovi kina zabrana"
  ],
  "published": "2026-12-15T16:00:42.844048+00:00",
- "updated": "2026-12-16T11:36:52.477746+00:00",
+ "updated": "2026-12-16T13:51:31.245904+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -63,12 +63,26 @@
    "url": "https://www.kurir.rs/techvision/vesti/10193354/nvidia-obustavlja-isporuke-ai-cipova-kini",
    "title": "Nvidia obustavila isporuke AI čipova Kini: Otkazane i narudžbine vredne više od 35 milijardi dolara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/hronika/307003/u-kaliforniji-pronadeni-ukradeni-envidija-cipovi-vredni-vise-od-200-miliona-dolara/vest",
+   "title": "U Kaliforniji pronađeni ukradeni Envidija čipovi vredni više od 200 miliona dolara",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://ubrzanje.telegraf.rs/nauka-i-privreda/4452880-u-kaliforniji-pronadjeni-ukradeni-envidija-cipovi-vredni-vise-od-200-miliona-dolara",
+   "title": "Pronađeni ukradeni Nvidia čipovi vredni više od 200 miliona dolara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Envidija obustavlja isporuke više AI čipova Kini",
   "Nvidia obustavila isporuke pojedinih AI čipova u Kinu: Pala odluka stroža od američkih propisa",
-  "Nvidia obustavila isporuke AI čipova Kini: Otkazane i narudžbine vredne više od 35 milijardi dolara"
+  "Nvidia obustavila isporuke AI čipova Kini: Otkazane i narudžbine vredne više od 35 milijardi dolara",
+  "U Kaliforniji pronađeni ukradeni Envidija čipovi vredni više od 200 miliona dolara",
+  "Pronađeni ukradeni Nvidia čipovi vredni više od 200 miliona dolara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +95,6 @@
   "alt": "the nvidia logo is displayed on a table",
   "link": "https://unsplash.com/@mariiaberezovsky"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

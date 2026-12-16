@@ -38,7 +38,7 @@
   "novi bečej danas"
  ],
  "published": "2026-12-16T13:21:11.432312+00:00",
- "updated": "2026-12-16T13:21:11.432312+00:00",
+ "updated": "2026-12-16T13:51:31.245904+00:00",
  "sources": [
   {
    "name": "N1",
@@ -63,13 +63,27 @@
    "url": "https://nova.rs/vesti/hronika/posle-predsednika-opstine-novi-becej-uhapsen-i-njegov-pomocnik/",
    "title": "Posle predsednika opštine Novi Bečej uhapšen i njegov pomoćnik",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/uhapsen-pomocnik-predsednika-opstine-novi-becej-za-kojim-se-tragalo-osumnjicen-da-je-pomagao-u-izlacenju-novca-iz-opstinske-kase/",
+   "title": "Uhapšen pomoćnik predsednika opštine Novi Bečej za kojim se tragalo: Osumnjičen da je pomagao u izvlačenju novca iz opštinske kase",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635320/uhapsen-i-zamenik-predsednika-opstine-novi-becen",
+   "title": "Uhapšen i zamenik predsednika opštine Novi Bečej: Osumnjičen za zloupotrebu položaja!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Uhapšen pomoćnik predsednika Opštine Novi Bečej, sumnja se na fiktivnu javnu nabavku",
   "Uhapšen pomoćnik predsednika opštine Novi Bečej",
   "Tužilaštvo: Uhapšen pomoćnik predsednika opštine Novi Bečej",
-  "Posle predsednika opštine Novi Bečej uhapšen i njegov pomoćnik"
+  "Posle predsednika opštine Novi Bečej uhapšen i njegov pomoćnik",
+  "Uhapšen pomoćnik predsednika opštine Novi Bečej za kojim se tragalo: Osumnjičen da je pomagao u izvlačenju novca iz opštinske kase",
+  "Uhapšen i zamenik predsednika opštine Novi Bečej: Osumnjičen za zloupotrebu položaja!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +94,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Novi Bečej: uhapšen pomoćnik predsednika opštine zbog fiktivne nabavke za atarske puteve"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
