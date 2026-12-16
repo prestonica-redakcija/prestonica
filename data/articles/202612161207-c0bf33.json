@@ -43,7 +43,7 @@
   "eksplozija fabrika obrenovac"
  ],
  "published": "2026-12-16T11:07:13.073805+00:00",
- "updated": "2026-12-16T11:07:13.073805+00:00",
+ "updated": "2026-12-16T11:21:59.418749+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -80,6 +80,24 @@
    "url": "https://www.telegraf.rs/vesti/svet/4452784-si-djinping-izrazio-saucesce-povodom-eksplozije-u-fabrici-u-baricu-duboko-ozaloscen",
    "title": "Si Đinping izrazio saučešće povodom eksplozije u fabrici u Bariču: \"Duboko ožalošćen...\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/ds-eksplozija-u-fabrici-prva-iskra-posledica-politike-povladjivanja-tajkunima-i-trgovcima-oruzjem/",
+   "title": "DS: Eksplozija u fabrici Prva iskra posledica politike povlađivanja tajkunima i trgovcima oružjem",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/294045/si-djinping-izrazio-saucesce-povodom-eksplozije-u-fabrici-u-baricu/vest",
+   "title": "Si Đinping uputio poruku saučešća zbog tragedije u Bariču: \"Iskreno saosećanje sa porodicama poginulih\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/si-djinping-izrazio-saucesce-povodom-eksplozije-u-vojnoj-fabrici-u-obrenovcu/",
+   "title": "Si Đinping izrazio saučešće povodom eksplozije u vojnoj fabrici u Obrenovcu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -88,7 +106,10 @@
   "Si Đinping pisao Čupiću i uputio saučešće Srbiji zbog tragedije u Bariču",
   "SI ĐINPING UPUTIO SAUČEŠĆE SRBIJI POVODOM EKSPLOZIJE U BARIČU: Kineski predsednik potresen zbog tragedije, poželeo brz oporavak povređenima",
   "Si Đinping poslao poruku Srbiji nakon tragedije u Bariču! Kineski predsednik izrazio saučešće zbog stradalih",
-  "Si Đinping izrazio saučešće povodom eksplozije u fabrici u Bariču: \"Duboko ožalošćen...\""
+  "Si Đinping izrazio saučešće povodom eksplozije u fabrici u Bariču: \"Duboko ožalošćen...\"",
+  "DS: Eksplozija u fabrici Prva iskra posledica politike povlađivanja tajkunima i trgovcima oružjem",
+  "Si Đinping uputio poruku saučešća zbog tragedije u Bariču: \"Iskreno saosećanje sa porodicama poginulih\"",
+  "Si Đinping izrazio saučešće povodom eksplozije u vojnoj fabrici u Obrenovcu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,5 +120,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Si Đinping uputio saučešće Čupiću zbog eksplozije u fabrici Prva iskra u Bariču"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
