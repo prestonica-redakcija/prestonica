@@ -4,7 +4,7 @@ function once(g,html){ if(!g.dataset.ok){ g.innerHTML=html; g.dataset.ok=1; } }
 // ulaz: blagi rast iz centra (0,94 -> 1), nikad ne izlazi iz okvira grafike
 function inn(el,a,t,dy){ const e=eo((a-t)/0.45); el.style.opacity=e; el.style.transformOrigin='50% 50%'; el.style.transform='scale('+(0.94+0.06*e)+')'; return e; }
 const BOLT='<svg width="18" height="18" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#fff"/></svg>';
-const WARN='<svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 3 2 21h20z" fill="none" stroke="#0b1428" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 10v5" stroke="#0b1428" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18" r="1.3" fill="#0b1428"/></svg>';
+const WARN='<svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 3 2 21h20z" fill="none" stroke="#0d1730" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 10v5" stroke="#0d1730" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18" r="1.3" fill="#0d1730"/></svg>';
 
 // 1. Imena u medijima + pečat + rok  p:{naslov, imena:[..2], t_imena:[..], pecat, t_pecat, rok:{mesec, dan, label, value, sub, t}}
 GR.imena=function(g,a,L,p){

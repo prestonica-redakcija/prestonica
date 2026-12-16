@@ -16,11 +16,11 @@ const P_PATH = 'M32 29.6H48.4C55.6 29.6 60.2 33.3 60.2 39.1C60.2 45 55.5 48.7 48
                'M42.7 31.6V46.7H47.7C52.4 46.7 54.8 43.9 54.8 39.1C54.8 34.4 52.4 31.6 47.7 31.6Z';
 function logo(cls) {
   return `<svg class="mark ${cls || ''}" viewBox="0 0 100 100" aria-hidden="true">
-<circle cx="50" cy="50" r="50" fill="#0b1430"/>
+<circle cx="50" cy="50" r="50" fill="#0d1730"/>
 <circle class="ring" cx="50" cy="50" r="45.3" fill="none" stroke="#fff" stroke-width="1.3" pathLength="283" transform="rotate(-90 50 50)"/>
 <path fill="#fff" fill-rule="evenodd" d="${P_PATH}"/>
-<circle class="dot" cx="64.2" cy="58.6" r="3.6" fill="#e0283e"/>
-<rect class="ul1" x="33" y="69.8" width="24.2" height="2.3" fill="#fff"/><rect class="ul2" x="57.2" y="69.8" width="9.8" height="2.3" fill="#e0283e"/></svg>`;
+<circle class="dot" cx="64.2" cy="58.6" r="3.6" fill="#d62638"/>
+<rect class="ul1" x="33" y="69.8" width="24.2" height="2.3" fill="#fff"/><rect class="ul2" x="57.2" y="69.8" width="9.8" height="2.3" fill="#d62638"/></svg>`;
 }
 const wordmark = () => `<div class="wm"><b>PRESTONICA<i>.</i></b><span>TV<i class="uline"></i></span></div>`;
 
@@ -44,7 +44,7 @@ function mount(root, opt) {
   opt = opt || {};
   const base = opt.base || '';
   const img = u => !u ? '' : (/^(https?:|data:|slike\/|blob:)/.test(u) ? (u.startsWith('slike/') ? base + u : u) : 'https://prestonica.rs/' + u.replace(/^\//, ''));
-  const bg = u => u ? `background-image:url('${esc(img(u))}')` : 'background-image:linear-gradient(135deg,#16224a,#0b1430)';
+  const bg = u => u ? `background-image:url('${esc(img(u))}')` : 'background-image:linear-gradient(135deg,#16224a,#0d1730)';
   const MUZ = (opt.muzika || ['muzika/A-puls.mp3', 'muzika/B-nocni-grad.mp3', 'muzika/C-istraga.mp3']).map(x => base + x);
 
   root.classList.add('ptv');
