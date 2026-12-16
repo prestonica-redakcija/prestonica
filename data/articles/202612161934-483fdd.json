@@ -45,7 +45,7 @@
   "kenten nđantu"
  ],
  "published": "2026-12-16T18:34:18.863347+00:00",
- "updated": "2026-12-16T18:34:18.863347+00:00",
+ "updated": "2026-12-16T18:49:10.098410+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -58,11 +58,18 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4453045-psz-poneo-titulu-sampiona-sveta-francuski-tim-teze-nego-ocekivano-savladao-africkog-protivnika",
    "title": "PSŽ poneo titulu šampiona sveta: Francuski tim teže nego očekivano savladao afričkog protivnika",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/psz-mamelodi-interkontinentalni-kup/",
+   "title": "Bez iznenađenja u finalu: PSŽ odbranio svetsku krunu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "PSŽ je ponovo šampion sveta",
-  "PSŽ poneo titulu šampiona sveta: Francuski tim teže nego očekivano savladao afričkog protivnika"
+  "PSŽ poneo titulu šampiona sveta: Francuski tim teže nego očekivano savladao afričkog protivnika",
+  "Bez iznenađenja u finalu: PSŽ odbranio svetsku krunu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,5 +89,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Luis Enrike, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
