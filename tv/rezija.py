@@ -269,9 +269,30 @@ def latinica(t: str) -> str:
     return (t or "").translate(CIR)
 
 
+PREVEDENO: dict[str, str] = {}
+
+
+def na_srpski(naslov: str) -> str:
+    """Naslov stranog prenosa (npr. Evropski parlament) prevodi na srpski; srpske naslove ne dira. Pamti prevode."""
+    if not naslov or re.search(r"[\u0400-\u04FF]", naslov) or re.search(r"[čćžšđ]", naslov, re.I) and izgleda_srpski(naslov):
+        return naslov
+    if naslov not in PREVEDENO:
+        try:
+            j = claude("Prevedi naslov prenosa na srpski jezik, latinicom, ekavski, kratko i prirodno, kao naslov na "
+                       "televiziji. Ako je već na srpskom, vrati ga nepromenjenog. Imena ljudi ostavi kako jesu, "
+                       "institucije prevedi (European Parliament = Evropski parlament, plenary session = plenarna sednica).\n"
+                       f'NASLOV: {naslov}\nVrati JSON {{"naslov": "..."}}', MODEL_BRZI, 300) or {}
+            PREVEDENO[naslov] = str(j.get("naslov") or "").strip() or naslov
+        except Exception as e:
+            log.info("Prevod naslova: %s", e)
+            return naslov
+    return PREVEDENO[naslov]
+
+
 def lepo(naslov: str, kratko: str = "") -> tuple[str, str]:
-    """Iz naslova zvaničnog snimka pravi (naslov, kratko). Zvanični naslovi su često ćirilicom i sa datumom."""
-    n = latinica(naslov)
+    """Iz naslova zvaničnog snimka pravi (naslov, kratko). Zvanični naslovi su često ćirilicom i sa datumom;
+    strani naslovi se prevode na srpski."""
+    n = latinica(na_srpski(naslov))
     n = re.sub(r"\s*[-|,]?\s*\d{1,2}\.\s?\d{1,2}\.\s?\d{4}\.?", "", n).strip(" -|")
     if kratko == "Grad Beograd" and re.search(r"skup[sš]tin", n, re.I):
         kratko = "Skupština grada Beograda"
@@ -494,6 +515,23 @@ def popravi_json(t: str) -> str:
     return "".join(out)
 
 
+SRPSKI_RECI = set("je i da u na se za od su ne što sa kao ali smo ćemo bi biti koji koja koje ovo ova taj sve još već kada "
+                  "hvala reč ima gospodin gospođo poslanik predsednik odbor".split())
+STRANE_RECI = set("the and of is are we that this for you have will with our thank they not be it was "
+                  "der die das und ist wir nicht für mit ein eine auch "
+                  "le la les et est nous pour des une que dans pas "
+                  "il che di per sono non della "
+                  "el los que para por una con".split())
+
+
+def izgleda_srpski(tekst: str) -> bool:
+    """Grubo: ima li više srpskih nego stranih reči (za blokove gde prepoznavanje jezika pogreši ili
+    govore dvojica na različitim jezicima). Bez ijednog znaka smatra se srpskim."""
+    w = re.findall(r"[a-zčćžšđàâäéèêëîïôöùûüßñ]+", latinica(tekst).lower())
+    srp = sum(x in SRPSKI_RECI or bool(re.search(r"[čćžšđ]", x)) for x in w)
+    return srp >= sum(x in STRANE_RECI for x in w)
+
+
 SRPSKI = {"srp", "hrv", "bos", "cnr", "sr", "hr", "bs", "sh", "hbs"}
 
 
@@ -587,10 +625,13 @@ class Titlovi:
             w["start"] = w.get("start", 0) + od
             w["end"] = w.get("end", 0) + od
         novi = u_titlove(reci)
-        if novi and jezik and jezik not in SRPSKI:
+        # svaki strani govornik dobija srpski titl: i kad je ceo blok na stranom jeziku, i kad u bloku
+        # govore dvojica (npr. predsedavajući na srpskom, gost na engleskom) pa je jezik bloka prepoznat kao srpski
+        if novi and ((jezik and jezik not in SRPSKI) or not all(izgleda_srpski(c["t"]) for c in novi)):
             try:
-                j = claude("Prevedi ove redove titla na srpski jezik, latinicom, prirodno i tačno, kao titl na "
-                           "televiziji. Imena ljudi i institucija ostavi kako jesu. Isti broj redova, istim redom.\n"
+                j = claude("Prevedi ove redove titla na srpski jezik, latinicom, ekavski, prirodno i tačno, kao titl na "
+                           "televiziji. Redove koji su već na srpskom ostavi kako jesu (samo latinicom). "
+                           "Imena ljudi i institucija ostavi kako jesu. Isti broj redova, istim redom.\n"
                            'Vrati JSON: {"t": ["...", "..."]}\n\n' + json.dumps([c["t"] for c in novi], ensure_ascii=False),
                            MODEL_BRZI, 1500)
                 if j and len(j.get("t", [])) == len(novi):

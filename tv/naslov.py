@@ -92,11 +92,13 @@ class Naslov:
         if k in self.teme:
             return self.teme[k]
         t = {"tema": naslov, "oznake": []}
-        if self.claude and (opis.strip() or len(naslov) > 50):
+        if self.claude and (opis.strip() or len(naslov) > 50 or not re.search(r"[čćžšđ\u0400-\u04FF]", naslov, re.I)):
             j = self.claude(
-                "Zvanični naslov i opis sednice (Narodna skupština Srbije ili Skupština grada Beograda):\n"
+                "Zvanični naslov i opis prenosa (Narodna skupština Srbije, Skupština grada Beograda, Evropski parlament "
+                "ili druga zvanična institucija; može biti na stranom jeziku):\n"
                 f"NASLOV: {naslov}\nOPIS: {opis[:2500]}\n\n"
-                "Napiši temu za naslov YouTube prenosa, latinicom, ekavski, samo činjenice iz teksta, bez izmišljanja: "
+                "Napiši temu za naslov YouTube prenosa NA SRPSKOM jeziku (prevedi ako je na stranom), latinicom, ekavski, "
+                "samo činjenice iz teksta, bez izmišljanja: "
                 "ko (koji odbor) i o čemu (najvažnija tačka dnevnog reda, konkretno: zakon, ime, broj). "
                 'Vrati JSON {"tema": "do 70 znakova, npr. Odbor za pravosuđe o 49 pomilovanja", '
                 '"oznake": ["do 6 kratkih oznaka za pretragu, malim slovima"]}.',
