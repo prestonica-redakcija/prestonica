@@ -32,3 +32,9 @@ Daniel, 9.12.2026: stari rils je izgledao "previše AI, kao loša igrica". Novi 
 - Osoba iz vesti: pravi snimak ili prava fotografija baš te osobe (zvanični nalog, sajt institucije, Commons sa slobodnom licencom), pa prava slika institucije (tužilaštvo, sud, MUP, Skupština) iz foto-banke /mnt/project-files/foto-banka/katalog.json.
 - Sport: pravi snimak sa te utakmice i igrača sa zvaničnih naloga lige i klubova (EuroLeague, KK Crvena zvezda, KK Partizan, Olympiacos BC, ABA liga, FSS, UEFA, FIBA), preuzet preko Composio sandboxa i yt-dlp, kredit "Video: <nalog>". Grafike terena i prazni tereni su zabranjeni. TV prenos sa logom TV kuće i dalje ne.
 - Ceo spisak: /mnt/project-files/redakcija-alati/PRAVILA-VIZUAL.md.
+
+## Kadar po licu (Daniel, 16.12.2026: "svuda uvijek cijelu sliku, ne samo delić ... ali optimalizovano, ne da je iseckano")
+- Svaka fotografija sa licem se pre rendera kadrira preko ../kadar.py (OpenCV YuNet, model u ../modeli/yunet.onnx): lice celo, oko 30 % visine ekrana, preko celog ekrana; tesan portret se blago umanji i ivice popuni zamućena ista fotografija. Snimci se seku oko lica umesto oko sredine.
+- U kadar uvek ide ORIGINALNA fotografija u najvećoj veličini, nikad unapred isečena ili složena na zamućenu pozadinu.
+- Ručno: "fokus": [x, y] (0..1 u originalnoj fotografiji) kad je vest o jednoj od više osoba, "fokus_y" za visinu lica, "fx" (0..1) za snimak, "bez_kadra": true za stari način.
+- Isti modul koriste v4 (Instagram redakcija, stori), tools/redakcija/v4video.py i karusel; pravilo je u /mnt/project-files/redakcija-alati/PRAVILA-VIZUAL.md tačka 4.

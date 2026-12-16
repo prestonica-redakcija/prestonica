@@ -7,6 +7,17 @@ import sys, os, json, subprocess, shutil, wave, glob
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
+def _ucitaj_kadar():
+    # 16.12.2026 pametan kadar (kadar.py): lice se traži i kadrira, slika uvek pokriva ceo medijski sloj,
+    # praznine (tesan portret, mala slika) popunjava ista fotografija zamućena. Daniel: "svuda cijelu sliku, ne iseckano".
+    import importlib
+    ovde = os.path.dirname(os.path.abspath(__file__))
+    for d in (ovde, "/mnt/project-files/redakcija-alati", os.path.join(ovde, "..", "reels"), "/home/claude/tools"):
+        if os.path.exists(os.path.join(d, "kadar.py")):
+            sys.path.insert(0, os.path.abspath(d)); return importlib.import_module("kadar")
+    sys.stderr.write("UPOZORENJE: kadar.py nije nađen, slike idu starim isecanjem po sredini\n"); return None
+KADAR = _ucitaj_kadar()
+
 W, H, FPS = 1080, 1920, 30
 NAVY = (13, 23, 48); INK = (6, 11, 26); WHITE = (255, 255, 255)
 STEEL = (150, 168, 206); MUTED = (104, 120, 158); LINE = (34, 50, 92)
@@ -59,6 +70,11 @@ def grade(arr):
     a = np.clip((a - 0.5) * 1.08 + 0.5, 0, 1)
     return (a * 255).astype(np.uint8)
 def cover(img, w, h, fx=0.5):
+    # 16.12.2026: pametan kadar po licu (kadar.py); ručni fx (različit od 0.5) i dalje važi
+    if KADAR and fx == 0.5: return KADAR.uokviri(img, w, h, fokus_y=0.47)
+    return _cover_staro(img, w, h, fx)
+
+def _cover_staro(img, w, h, fx=0.5):
     iw, ih = img.size; s = max(w / iw, h / ih)
     img = img.resize((int(iw * s + .5), int(ih * s + .5)), Image.LANCZOS)
     x = int((img.width - w) * fx); y = (img.height - h) // 3
@@ -71,6 +87,7 @@ class Media:
             dd = os.path.join(tmp, "v_%s_%s" % (os.path.basename(path), ss)); os.makedirs(dd, exist_ok=True)
             cw, ch = W * 112 // 100, IMG_H * 112 // 100
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(ss), "-i", path, "-t", str(need_s + 1), "-vf",
+                            (f"fps={FPS}," + KADAR.ffmpeg_isecak(cw, ch, KADAR.video_fokus_x(path, ss, min(need_s, 6.0)))) if (KADAR and fx == 0.5) else
                             f"fps={FPS},scale={cw}:{ch}:force_original_aspect_ratio=increase,crop={cw}:{ch}:(iw-{cw})*{fx}:(ih-{ch})/3",
                             "-q:v", "3", os.path.join(dd, "%05d.jpg")], check=True)
             self.frames = sorted(glob.glob(dd + "/*.jpg"))
