@@ -362,6 +362,11 @@ Kako biraš:
   "Ibar bridge Mitrovica", "Palace of Serbia"). Ne ponavljaj ono što je već u "arhiva".
 - U "trazi" napiši kratak upit na srpskom (3-6 reči) za pretragu zvaničnih YouTube snimaka o istoj temi, i ranijih
   (npr. "Odbor za Kosovo ambasador Rusije").
+- "citat": ako vest navodi doslovnu izjavu imenovane osobe, prepiši je TAČNO kako piše u vesti (najviše 180 znakova,
+  skrati na celu rečenicu), sa imenom i funkcijom iz vesti; inače null. Nikad ne prepričavaj u citat.
+- "broj": ako je u vesti jedan ključan broj (iznos, procenat, broj ljudi), napiši ga za ekran ("22%", "4,2 milijarde €")
+  i kratko šta znači (do 60 znakova); inače null.
+- "mapa": naziv mesta gde se događaj desio, ako je to važno za priču (npr. "Kosovska Mitrovica", "Brisel"); inače "".
 
 {pravila}
 
@@ -370,7 +375,8 @@ Vrati SAMO JSON:
   "price": [{{"vest": [indeksi vesti koje koristiš], "rub": "politika|ekonomija|drustvo|svet|hronika|kultura|sport|beograd",
              "naslov": "kratak naslov za ekran, do 70 znakova", "tekst": "2-4 rečenice za ekran", "govor": "isto, za čitanje, 60-160 reči",
              "izvor": "mediji iz vesti, npr. Tanjug, N1", "video": ["id"], "arhiva": ["upit"],
-             "osobe": [{{"ime": "...", "uloga": "...", "wiki": "", "rec": "..."}}], "mesta": ["upit"], "trazi": "upit"}}],
+             "osobe": [{{"ime": "...", "uloga": "...", "wiki": "", "rec": "..."}}], "mesta": ["upit"], "trazi": "upit",
+             "citat": {{"ko": "...", "uloga": "...", "tekst": "..."}}, "broj": {{"vrednost": "...", "opis": "..."}}, "mapa": ""}}],
   "odjava": {{"tekst": "...", "govor": "..."}}}}
 Najava: "Ovo je Dnevnik Prestonice za {datum_govor}." i jednom rečenicom najavi dve-tri glavne teme.
 Odjava: kratko, da se ceo tekst svih vesti nalazi na prestonica.rs i da je sledeći Dnevnik sutra u {vreme_govor}.
@@ -509,6 +515,93 @@ def yt_kadrovi(vid: str) -> list[str]:
     return out
 
 
+# TV kuće i njihovi kanali: njihov snimak nikad (Content ID gasi kanal). Ime kanala se proverava i ovim rečima.
+TV_KUCE = re.compile(r"\b(rts|n1|nova|pink|informer|prva|b92|happy|k1|euronews|bbc|telegraf|kurir|blic|glas srbije|insajder|"
+                     r"al jazeera|cnn|studio b|televizij\w*|tv|radio|rtv|tanjug|beta|newsmax|hayat|face|nedeljnik|espreso|alo|nova s|"
+                     r"mondo|danas|vreme|politika|novosti|sputnik|reuters|ap|afp|dw)\b", re.I)
+
+
+def yt_svi(upit: str, n: int = 8) -> list[dict]:
+    """Snimci o temi sa ostalih kanala na YouTube-u (ne zvaničnih i ne TV kuća), najnoviji među relevantnim."""
+    key = os.environ.get("YOUTUBE_API_KEY")
+    if not key or not upit:
+        return []
+    try:
+        r = requests.get("https://www.googleapis.com/youtube/v3/search", timeout=15, params={
+            "part": "snippet", "q": upit, "type": "video", "maxResults": 25, "regionCode": "RS", "relevanceLanguage": "sr",
+            "safeSearch": "strict", "videoEmbeddable": "true", "key": key,
+            "publishedAfter": (datetime.now(timezone.utc) - timedelta(days=730)).strftime("%Y-%m-%dT%H:%M:%SZ")})
+        out = []
+        for it in r.json().get("items", []):
+            sn = it.get("snippet", {})
+            vid, kanal = (it.get("id") or {}).get("videoId"), sn.get("channelTitle", "")
+            if not vid or sn.get("channelId") in ZVANICNI or TV_KUCE.search(kanal) or sn.get("liveBroadcastContent") != "none":
+                continue
+            out.append({"id": vid, "naslov": html.unescape(sn.get("title", "")), "kanal": kanal, "datum": (sn.get("publishedAt") or "")[:10]})
+        out.sort(key=lambda x: x["datum"], reverse=True)       # najnoviji prvi
+        return out[:n]
+    except Exception as e:
+        log.info("YouTube pretraga (svi) %s: %s", upit, e)
+        return []
+
+
+def oceni_snimke(prica: str, kandidati: list[dict]) -> list[dict]:
+    """Claude gleda po jedan kadar iz sredine svakog snimka i ocenjuje: da li prikazuje baš ono o čemu priča govori,
+    bez logoa TV kuće, bez natpisa preko slike, bez crteža i veštačke slike. Vraća dobre (ocena 7+), najbolji prvi."""
+    key = os.environ.get("ANTHROPIC_API_KEY")
+    if not key or not kandidati:
+        return []
+    kandidati = [dict(x, kadrovi=yt_kadrovi(x["id"])) for x in kandidati]
+    kandidati = [x for x in kandidati if x["kadrovi"]]   # samo snimci čiji se kadar sigurno može otvoriti
+    if not kandidati:
+        return []
+    sadrzaj = [{"type": "text", "text": f"Priča iz vesti:\n{prica[:1200]}\n\nSledi po jedan kadar iz svakog snimka sa YouTube-a."}]
+    for k, x in enumerate(kandidati):
+        sredina = next((u for u in x["kadrovi"] if "maxres2" in u), x["kadrovi"][-1])
+        sadrzaj += [{"type": "text", "text": f"Snimak {k}: „{x['naslov']}” (kanal {x['kanal']}, {x['datum']})"},
+                    {"type": "image", "source": {"type": "url", "url": sredina}}]
+    sadrzaj.append({"type": "text", "text": (
+        "Oceni svaki snimak od 0 do 10: koliko kadar stvarno prikazuje ljude, mesto ili događaj iz priče, da bi stajao iza "
+        "voditelja dok je čita. 9-10: ista osoba ili isti događaj iz priče (može i ranija prilika, npr. ista osoba na drugom "
+        "sastanku). 7-8: tačno mesto ili institucija iz priče. Ispod 7: sve ostalo, i kad samo naslov odgovara a kadar ne. Daj 0 ako se vidi logo ili natpis televizije (RTS, N1, Nova, Pink, Informer, Prva, K1, "
+        "Euronews...), traka sa vestima, veliki tekst preko slike, crtež, karikatura, veštačka (AI) slika, mim, ili ako je "
+        "kadar crn ili zamućen. Vrati SAMO JSON: {\"ocene\": [{\"snimak\": broj, \"ocena\": broj}]}")})
+    try:
+        r = requests.post("https://api.anthropic.com/v1/messages", timeout=120, headers={
+            "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+            json={"model": os.environ.get("MODEL_SLIKE", "claude-sonnet-5-5"), "max_tokens": 4096,
+                  "messages": [{"role": "user", "content": sadrzaj}]})
+        if r.status_code != 200:
+            log.info("Ocena snimaka: %s %s", r.status_code, r.text[:300])
+            return []
+        t = "".join(b.get("text", "") for b in r.json().get("content", []))
+        oc = json.loads(re.search(r"\{.*\}", t, re.S).group(0)).get("ocene", [])
+        dobri = sorted([(int(o["ocena"]), int(o["snimak"])) for o in oc
+                        if isinstance(o, dict) and str(o.get("snimak", "")).isdigit() and int(o["snimak"]) < len(kandidati)
+                        and float(o.get("ocena", 0)) >= 7], reverse=True)
+        return [kandidati[k] for _, k in dobri]
+    except Exception as e:
+        log.info("Ocena snimaka: %s", e)
+        return []
+
+
+def mapa(mesto: str) -> dict | None:
+    """Koordinate mesta (OpenStreetMap Nominatim, najviše jedan upit u sekundi) za kadar sa mapom."""
+    if not mesto:
+        return None
+    try:
+        time.sleep(1.1)
+        r = requests.get("https://nominatim.openstreetmap.org/search", headers=WM_UA, timeout=15,
+                         params={"q": mesto, "format": "json", "limit": 1, "accept-language": "sr-Latn"})
+        j = r.json()
+        if not j:
+            return None
+        return {"lat": round(float(j[0]["lat"]), 4), "lon": round(float(j[0]["lon"]), 4), "naziv": mesto[:40]}
+    except Exception as e:
+        log.info("Mapa %s: %s", mesto, e)
+        return None
+
+
 def portret(wiki: str) -> dict | None:
     """Fotografija osobe sa njenog članka na Vikipediji, samo ako je slobodna (na Wikimedia Commons), sa autorom."""
     if not wiki:
@@ -545,7 +638,7 @@ def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int, vidjeno: set 
     out = []
 
     def dodaj(x: dict) -> bool:
-        k = x["src"].split("?")[0]
+        k = (x.get("src") or json.dumps(x, ensure_ascii=False, sort_keys=True)).split("?")[0]
         if k in vidjeno or len(out) >= 10:
             return False
         vidjeno.add(k)
@@ -571,12 +664,29 @@ def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int, vidjeno: set 
         if f:
             dodaj({"t": "slika", "src": f["url"], "potpis": f["potpis"], "fit": "contain" if f["uspravna"] else "",
                    "ime": o["ime"], "uloga": o.get("uloga", ""), "rec": (o.get("rec") or o["ime"].split()[-1])[:5].lower()})
+    br = p.get("broj")
+    if isinstance(br, dict) and br.get("vrednost"):
+        out.insert(min(1, len(out)), {"t": "broj", "vrednost": str(br["vrednost"])[:16], "opis": str(br.get("opis", ""))[:70],
+                                      "potpis": "Izvor: " + (p.get("izvor") or "vest")})
+    ct = p.get("citat")
+    if isinstance(ct, dict) and ct.get("tekst") and ct.get("ko"):
+        lik = next((x["src"] for x in out if x.get("ime") and x["ime"].split()[-1][:4].lower() in ct["ko"].lower()), "")
+        dodaj({"t": "citat", "ko": ct["ko"], "uloga": ct.get("uloga", ""), "tekst": str(ct["tekst"]).strip(" „“”\"")[:200],
+               "lik": lik, "potpis": "Izjava prema: " + (p.get("izvor") or "vesti")})
+    mp = mapa(p.get("mapa", ""))
+    if mp:
+        dodaj({"t": "mapa", **mp, "potpis": "Mapa: Prestonica, Natural Earth"})
     for upit in (p.get("mesta") or [])[:2]:
         for v in commons(upit, "bitmap", 2):
             dodaj({"t": "slika", "src": v["url"], "potpis": v["potpis"], "fit": "contain" if v.get("uspravna") else ""})
     for v in yt_zvanicni(p.get("trazi", ""), 2):
         for u in yt_kadrovi(v["id"])[:3]:
             dodaj({"t": "slika", "src": u, "potpis": f"Snimak: {v['potpis']}" + (f", {v['datum'][8:10]}.{v['datum'][5:7]}.{v['datum'][:4]}." if v["datum"] else "")})
+    if len(out) < 8:
+        # ostali kanali (ne TV kuće): samo kadrovi koje YouTube sam pravi, i samo snimci koje je Claude pregledao i odobrio
+        for v in oceni_snimke(p.get("govor") or p.get("tekst", ""), yt_svi(p.get("trazi", "")))[:2]:
+            for u in [u for u in v["kadrovi"] if "maxresdefault" not in u][:2]:
+                dodaj({"t": "slika", "src": u, "potpis": f"Snimak: YouTube / {v['kanal']}"})
     for k, upit in enumerate((p.get("arhiva") or [])[:2]):
         if len(out) >= 8:
             break

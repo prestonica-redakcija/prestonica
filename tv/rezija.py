@@ -1162,6 +1162,29 @@ class Reprize:
         return r if sn.radi() else None
 
 
+VREME_IKONE = {0: "vedro", 1: "vedro", 2: "oblacno", 3: "oblacno", 45: "magla", 48: "magla"}
+
+
+def osvezi_ugao():
+    """Ugao programa kao na pravim vestima: temperatura u Beogradu (Open-Meteo) i srednji kurs evra (NBS)."""
+    u = {}
+    try:
+        c = requests.get("https://api.open-meteo.com/v1/forecast", timeout=15, params={
+            "latitude": 44.82, "longitude": 20.46, "current": "temperature_2m,weather_code"}).json()["current"]
+        kod = int(c.get("weather_code", 0))
+        u["temp"] = round(float(c["temperature_2m"]))
+        u["nebo"] = VREME_IKONE.get(kod) or ("sneg" if 70 <= kod <= 77 or kod in (85, 86) else "kisa" if kod >= 51 else "oblacno")
+    except Exception as e:
+        log.info("Vreme: %s", e)
+    try:
+        k = requests.get("https://kurs.resenje.org/api/v1/currencies/eur/rates/today", timeout=15).json()
+        u["eur"] = f"{float(k['exchange_middle']):.2f}".replace(".", ",")
+    except Exception as e:
+        log.info("Kurs: %s", e)
+    if u:
+        ST.postavi(ugao=u)
+
+
 def osvezi_vesti():
     try:
         d = requests.get(VESTI_URL, headers=UA, timeout=20).json()
@@ -1188,7 +1211,7 @@ def glavna():
     kraj_t = None                 # kad je prenos nestao
     pauza_od = None
     rezime_t = 0.0
-    vesti_t = 0.0
+    vesti_t = ugao_t = 0.0
     gov_t = 0.0
     rez = ST.d.get("rezime")
     status = "traje"
@@ -1205,6 +1228,9 @@ def glavna():
             if time.time() - vesti_t > 300:
                 osvezi_vesti()
                 vesti_t = time.time()
+            if time.time() - ugao_t > 1800:
+                osvezi_ugao()
+                ugao_t = time.time()
 
             dnv.korak()
             uz, naj = pogledaj_kanale()
