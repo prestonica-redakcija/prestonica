@@ -36,7 +36,7 @@
   "njujork avion nesreća danas"
  ],
  "published": "2026-12-15T07:49:00.203902+00:00",
- "updated": "2026-12-16T05:39:37.479589+00:00",
+ "updated": "2026-12-16T06:39:05.786286+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -97,6 +97,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4452577-hitna-pomoc-dve-osobe-nocas-lakse-povredjene-u-dva-udesa-u-beogradu",
    "title": "Hitna pomoć: Dve osobe noćas lakše povređene u dva udesa u Beogradu",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/293937/dve-osobe-nocas-lakse-povredjene-u-dva-udesa-u-beogradu/vest",
+   "title": "Dve osobe noćas lakše povređene u dva udesa u Beogradu",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/u-dva-udesa-tokom-noci-u-beogradu-dve-osobe-povredjene-danas/",
+   "title": "U dva udesa tokom noći u Beogradu dve osobe povređene",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -109,7 +121,9 @@
   "Tri osobe lakše povređene u sudaru aviona na aerodromu \"Džon F. Kenedi\"",
   "U Njujorku se dva aviona na pisti sudarila repovima, nema poginulih",
   "Sudar dva aviona na aerodromu u Njujorku, tri osobe povređene",
-  "Hitna pomoć: Dve osobe noćas lakše povređene u dva udesa u Beogradu"
+  "Hitna pomoć: Dve osobe noćas lakše povređene u dva udesa u Beogradu",
+  "Dve osobe noćas lakše povređene u dva udesa u Beogradu",
+  "U dva udesa tokom noći u Beogradu dve osobe povređene"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -121,7 +135,7 @@
   "local": true,
   "alt": "Sudar dva aviona na aerodromu Kenedi u Njujorku, tri osobe lakše povređene"
  },
- "novo_od_pisanja": 4,
+ "novo_od_pisanja": 6,
  "boost": 1.6,
  "prepisano": "2026-12-15T09:18:15.910726+00:00",
  "verzija": 2

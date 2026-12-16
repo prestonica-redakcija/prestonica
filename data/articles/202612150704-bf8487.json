@@ -48,7 +48,7 @@
   "stanje na putevima 15. decembar"
  ],
  "published": "2026-12-15T06:04:54.566132+00:00",
- "updated": "2026-12-16T06:24:20.473461+00:00",
+ "updated": "2026-12-16T06:39:05.786286+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -73,13 +73,20 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/306885/putevi-srbije-putevi-prohodni-sneg-do-5-centimetara-na-pojedinim-deonicama/vest",
    "title": "Putevi Srbije: Putevi prohodni, sneg do 5 centimetara na pojedinim deonicama",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4452589-putevi-srbije-upozoravaju-sneg-odroni-i-moguca-poledica-traze-dodatni-oprez",
+   "title": "Putevi Srbije upozoravaju: Sneg, odroni i moguća poledica traže dodatni oprez",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Na putevima sneg do pet centimetara, oprez zbog poledice i odrona",
   "Na putevima sneg do pet centimetara: Oprez zbog poledice i odrona",
   "Putevi Srbije: Na putevima sneg do pet centimetara, oprez zbog poledice i odrona",
-  "Putevi Srbije: Putevi prohodni, sneg do 5 centimetara na pojedinim deonicama"
+  "Putevi Srbije: Putevi prohodni, sneg do 5 centimetara na pojedinim deonicama",
+  "Putevi Srbije upozoravaju: Sneg, odroni i moguća poledica traže dodatni oprez"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "local": true,
   "alt": "Putevi Srbije: sneg do pet centimetara, oprez zbog poledice, odrona i magle"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

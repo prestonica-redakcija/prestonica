@@ -43,7 +43,7 @@
   "kvalitet vazduha obrenovac danas"
  ],
  "published": "2026-12-15T21:43:13.313181+00:00",
- "updated": "2026-12-16T06:09:22.643644+00:00",
+ "updated": "2026-12-16T06:39:05.786286+00:00",
  "sources": [
   {
    "name": "Espreso",
@@ -62,12 +62,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4452583-najnovije-informacije-nakon-eksplozije-u-baricu-vazduh-pod-kontrolom-voda-i-dalje-sporna",
    "title": "Najnovije informacije nakon eksplozije u Bariču: Vazduh pod kontrolom, voda i dalje sporna",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/16/obrenovac-voda-i-dalje-samo-za-higijenu-i-tehnicke-potrebe?traffic_source=rss",
+   "title": "Obrenovac: Voda i dalje samo za higijenu i tehničke potrebe",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Oglasila se opština Obrenovac: Ovo su najnoviji podaci o zagađenosti vazduha i vode",
   "Novi podaci GZJZ o vazduhu i vodi u Bariču i Obrenovcu: Maske i dalje obavezne na terenu",
-  "Najnovije informacije nakon eksplozije u Bariču: Vazduh pod kontrolom, voda i dalje sporna"
+  "Najnovije informacije nakon eksplozije u Bariču: Vazduh pod kontrolom, voda i dalje sporna",
+  "Obrenovac: Voda i dalje samo za higijenu i tehničke potrebe"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "alt": "A series of large orange and yellow fireballs erupting against a clear blue sky",
   "link": "https://unsplash.com/@jernejcic"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
