@@ -41,17 +41,24 @@
   "formiranje vlade srbija 2026"
  ],
  "published": "2026-12-16T12:21:32.781283+00:00",
- "updated": "2026-12-16T12:21:32.781283+00:00",
+ "updated": "2026-12-16T15:20:55.030767+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/politika/nestorovic-ekoloski-ustanak-vise-od-50-dana-od-izbora-srbija-i-dalje-nema-novu-vladu/",
    "title": "Nestorović (Ekološki ustanak): Više od 50 dana od izbora, Srbija i dalje nema novu vladu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/najave-emisija/n1-studio-live-sta-dalje-za-univerzitet/",
+   "title": "N1 Studio live: Šta dalje za univerzitet?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Nestorović (Ekološki ustanak): Više od 50 dana od izbora, Srbija i dalje nema novu vladu"
+  "Nestorović (Ekološki ustanak): Više od 50 dana od izbora, Srbija i dalje nema novu vladu",
+  "N1 Studio live: Šta dalje za univerzitet?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
    "ozbiljnost": "srednja",
    "opis": "Broj 50 iz naslova nema u tekstu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
