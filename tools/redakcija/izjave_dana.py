@@ -19,6 +19,7 @@ spec = {
   "kraj": {"poziv": "Ceo pregled dana", "url": "prestonica.rs"},
   "izlaz": "/putanja/folder",
   "formati": ["9x16", "16x9"],             # opciono
+  "bez_uvoda": false,                      # true za jednu živu izjavu (bez kartice uvoda)
   "isecci": [
     {"video": "a.mp4", "od": 12.0, "do": 34.5,             # sekunde u fajlu
      "ime": "Aleksandar Čupić", "funkcija": "predsednik Narodne skupštine",
@@ -94,7 +95,7 @@ def sloj_ui(R, sp, isecak, i, n):
     B.logotip(d, MX, y0, R["logo"])
     B.tracked(d, (MX + int(R["logo"] * 0.42), y0 + int(R["logo"] * 1.22)), sp["datum"], B.SEMI(24 if vert else 20), B.STEEL, 1.6)
     # rubrika + brojač desno gore
-    rub = f'{sp.get("rubrika", "IZJAVE DANA")}  {i}/{n}'
+    rub = sp.get("rubrika", "IZJAVE DANA") + (f"  {i}/{n}" if n > 1 else "")
     f = B.SEMI(26 if vert else 22)
     lw = B.tracked_w(d, rub, f, 2.4)
     x1 = W - MX
@@ -350,9 +351,10 @@ def main(spec_path):
     for fmt in sp.get("formati", ["9x16", "16x9"]):
         R = raspored(fmt)
         delovi = []
-        p = os.path.join(tmp, f"uvod_{fmt}.png"); kartica_uvod(R, sp, n).save(p)
-        o = os.path.join(tmp, f"0_uvod_{fmt}.mp4")
-        render_kartica(R, p, isecci[0]["video"], isecci[0]["od"], 2.4, tmp, o); delovi.append(o)
+        if not sp.get("bez_uvoda"):  # živa izjava: odmah govornik (prvi kadar je hook)
+            p = os.path.join(tmp, f"uvod_{fmt}.png"); kartica_uvod(R, sp, n).save(p)
+            o = os.path.join(tmp, f"0_uvod_{fmt}.mp4")
+            render_kartica(R, p, isecci[0]["video"], isecci[0]["od"], 2.4, tmp, o); delovi.append(o)
         for i, x in enumerate(isecci, 1):
             o = os.path.join(tmp, f"{i}_{fmt}.mp4")
             render_isecak(R, sp, x, i, n, tmp, o); delovi.append(o)
