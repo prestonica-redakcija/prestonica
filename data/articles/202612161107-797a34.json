@@ -40,7 +40,7 @@
   "barič eksplozija pomoć građanima"
  ],
  "published": "2026-12-16T10:07:29.398094+00:00",
- "updated": "2026-12-16T10:07:29.398094+00:00",
+ "updated": "2026-12-16T10:22:22.833794+00:00",
  "sources": [
   {
    "name": "N1",
@@ -65,13 +65,20 @@
    "url": "https://biznis.telegraf.rs/info-biz/4452717-na-namenski-racun-za-pomoc-gradjanima-barica-stiglo-vise-od-350-miliona-dinara",
    "title": "Na namenski račun za pomoć građanima Bariča stiglo više od 350 miliona dinara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vlada-namenski-racun-pomoc-baric/",
+   "title": "Vlada Srbije saopštilakoliko je do sada uplaćeno na namenski račun za pomoć Bariču",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Na namenski račun Uprave za trezor za dva dana uplaćeno više od 350 miliona dinara",
   "Vlada: Na namenski račun za pomoć Bariču za dva dana uplaćeno 352 miliona dinara",
   "UPLAĆENO VIŠE OD 350 MILIONA DINARA ZA SAMO 2 DANA: Ministar Mali saopštio važne vesti za građane Bariča",
-  "Na namenski račun za pomoć građanima Bariča stiglo više od 350 miliona dinara"
+  "Na namenski račun za pomoć građanima Bariča stiglo više od 350 miliona dinara",
+  "Vlada Srbije saopštilakoliko je do sada uplaćeno na namenski račun za pomoć Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,5 +98,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Siniša Mali, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

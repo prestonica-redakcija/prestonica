@@ -36,7 +36,7 @@
   "beograd vanredne situacije obrenovac"
  ],
  "published": "2026-12-16T10:07:29.398094+00:00",
- "updated": "2026-12-16T10:07:29.398094+00:00",
+ "updated": "2026-12-16T10:22:22.833794+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -49,11 +49,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4452702-go-obrenovac-opstinski-stab-za-vanredne-situacije-dezura-24-sata-dnevno",
    "title": "GO Obrenovac: Opštinski štab za vanredne situacije dežura 24 sata dnevno",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10193588/opstina-obrenovac-stab-za-vanredne-situacije-dezura-24-sata-dnevno",
+   "title": "\"NE ŠIRITE NEPROVERENE INFORMACIJE\" Opština Obrenovac: Štab za vanredne situacije dežura 24 sata dnevno, pratite zvanična obaveštenja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "GO Obrenovac: Opštinski štab za vanredne situacije dežura 24 sata dnevno",
-  "GO Obrenovac: Opštinski štab za vanredne situacije dežura 24 sata dnevno"
+  "GO Obrenovac: Opštinski štab za vanredne situacije dežura 24 sata dnevno",
+  "\"NE ŠIRITE NEPROVERENE INFORMACIJE\" Opština Obrenovac: Štab za vanredne situacije dežura 24 sata dnevno, pratite zvanična obaveštenja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +72,7 @@
   "local": false,
   "alt": "Man in uniform operating video and audio equipment",
   "link": "https://unsplash.com/@trileafu"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
