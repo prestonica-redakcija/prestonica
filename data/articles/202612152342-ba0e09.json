@@ -36,17 +36,24 @@
   "kosovo struja decembar 2026"
  ],
  "published": "2026-12-15T22:42:52.374854+00:00",
- "updated": "2026-12-15T22:42:52.374854+00:00",
+ "updated": "2026-12-16T07:38:42.157724+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
    "url": "https://www.kosovo-online.com/vesti/drustvo/vlada-kosova-uvela-22-nove-mere-za-energetsku-krizu-15-12-2026",
    "title": "Vlada Kosova uvela mere za energetsku krizu: Specijalni službenik za gašenje svetala i zatvaranje prozora",
    "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/danas-vanredna-sednica-skupstine-kosova-o-energetskoj-krizi/",
+   "title": "Danas vanredna sednica Skupštine Kosova o energetskoj krizi",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Vlada Kosova uvela mere za energetsku krizu: Specijalni službenik za gašenje svetala i zatvaranje prozora"
+  "Vlada Kosova uvela mere za energetsku krizu: Specijalni službenik za gašenje svetala i zatvaranje prozora",
+  "Danas vanredna sednica Skupštine Kosova o energetskoj krizi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "local": false,
   "alt": "gray incandescent lamp photography",
   "link": "https://unsplash.com/@antilumen"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
