@@ -35,7 +35,7 @@
   "novi bečej vesti danas"
  ],
  "published": "2026-12-16T08:53:04.926964+00:00",
- "updated": "2026-12-16T08:53:04.926964+00:00",
+ "updated": "2026-12-16T09:07:59.808569+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -48,11 +48,32 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4452663-uhapsen-osumnjiceni-za-tesko-ubistvo-u-novom-beceju-31-telo-muskarca-pronadjeno-u-dvoristu-kuce",
    "title": "Uhapšen osumnjičeni za teško ubistvo u Novom Bečeju (31): Telo muškarca pronađeno u dvorištu kuće",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635241/u-novom-beceju-pronadjeno-telo-muskarca",
+   "title": "Strava i užas u Novom Bečeju: Pronađeno telo muškarca (72)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/telo-muskarca-pronadjeno-u-dvoristu-kuce-u-novom-beceju-sumnja-se-da-ga-je-ubio-mladic/",
+   "title": "Telo muškarca pronađeno u dvorištu kuće u Novom Bečeju: Sumnja se da ga je ubio mladić",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/293998/uhapsen-osumnjicen-za-ubistvo-u-novom-beceju/vest",
+   "title": "Teško ubistvo u Novom Bečeju; Policija uhapsila osumnjičenog",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "TEŠKO UBISTVO U NOVOM BEČEJU! Telo muškarca (72) pronađeno u dvorištu kuće: Policija uhapsila osumnjičenog",
-  "Uhapšen osumnjičeni za teško ubistvo u Novom Bečeju (31): Telo muškarca pronađeno u dvorištu kuće"
+  "Uhapšen osumnjičeni za teško ubistvo u Novom Bečeju (31): Telo muškarca pronađeno u dvorištu kuće",
+  "Strava i užas u Novom Bečeju: Pronađeno telo muškarca (72)",
+  "Telo muškarca pronađeno u dvorištu kuće u Novom Bečeju: Sumnja se da ga je ubio mladić",
+  "Teško ubistvo u Novom Bečeju; Policija uhapsila osumnjičenog"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +84,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Novi Bečej: uhapšen osumnjičeni za ubistvo muškarca (72) pronađenog u dvorištu kuće"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

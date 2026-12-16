@@ -42,7 +42,7 @@
   "tramp rusko gorivo sankcije"
  ],
  "published": "2026-12-16T06:53:56.249227+00:00",
- "updated": "2026-12-16T07:38:42.157724+00:00",
+ "updated": "2026-12-16T09:07:59.808569+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -67,13 +67,20 @@
    "url": "https://biznis.telegraf.rs/info-biz/4452611-sad-odbile-posiljke-ruskog-dizela-lavrov-konacno-otkrio-sta-se-dalje-desilo-sa-gorivom",
    "title": "SAD odbile pošiljke ruskog dizela, Lavrov konačno otkrio šta se dalje desilo sa gorivom",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/293948/pronadjeni-novi-kupci-za-ruski-dizel-koji-su-odbile-americke-drzave/vest",
+   "title": "Amerikanci odustali, Rusija pronašla nove kupce",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "RUSIJA PREUSMERILA ISPORUKE GORIVA: Amerikanci vratili brodove sa dizelom, ali Moskva odmah našla drugo tržište",
   "Lavrov: Pronađeni novi kupci za ruski dizel koji su odbile američke države",
   "Lavrov: Pronađeni novi kupci za ruski dizel koji su odbile američke države",
-  "SAD odbile pošiljke ruskog dizela, Lavrov konačno otkrio šta se dalje desilo sa gorivom"
+  "SAD odbile pošiljke ruskog dizela, Lavrov konačno otkrio šta se dalje desilo sa gorivom",
+  "Amerikanci odustali, Rusija pronašla nove kupce"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,6 +92,6 @@
   "local": true,
   "alt": "Lavrov: Rusija pronašla druge kupce za dizel koji su odbile američke države"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
