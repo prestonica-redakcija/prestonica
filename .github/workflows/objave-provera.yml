@@ -1,0 +1,33 @@
+# Provera YouTube objava (tv/objave) na TV serveru, na svaka 3 sata.
+# Ako je prijava naloga izgubljena ili Google traži proveru, ova provera PADNE: GitHub tada šalje e-poruku,
+# a robot sam ne pokušava ništa dok ne dobije novu prijavu (tajna YT_OBJAVE_COOKIES + Actions > Prestonica TV).
+name: YouTube objave provera
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+jobs:
+  provera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Stanje objava
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          if [ -z "$TV_SERVER" ] || [ -z "$TV_SSH_KEY" ]; then echo "Server nije podešen"; exit 0; fi
+          mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
+          ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cat /opt/prestonica/tv/podaci/objave/stanje.json 2>/dev/null || echo "{}"' > stanje.json
+          python3 - <<'PY'
+          import json, sys
+          s = json.load(open("stanje.json"))
+          t = s.get("termini", {})
+          for k in list(t)[-10:]:
+              print(k, "->", t[k])
+          if s.get("prijava") is False:
+              print("::error::YouTube objave STOJE: prijava naloga je istekla ili Google traži proveru. Treba nova prijava (YT_OBJAVE_COOKIES).")
+              sys.exit(1)
+          print("Prijava:", {True: "u redu", None: "još nije potvrđena"}.get(s.get("prijava")))
+          PY
