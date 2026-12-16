@@ -35,7 +35,7 @@
   "novi bečej vesti danas"
  ],
  "published": "2026-12-16T08:53:04.926964+00:00",
- "updated": "2026-12-16T09:22:53.665802+00:00",
+ "updated": "2026-12-16T09:37:49.009342+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -72,6 +72,18 @@
    "url": "https://www.tanjug.rs/srbija/hronika/306921/uhapsen-muskarac-iz-novog-beceja-zbog-ubistva-starijeg-muskarca/vest",
    "title": "Uhapšen muškarac iz Novog Bečeja zbog ubistva starijeg muškarca",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/uhapsen-osumnjiceni-za-ubistvo-u-novom-beceju/",
+   "title": "Uhapšen osumnjičeni za ubistvo u Novom Bečeju",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/uhapsen-jedan-od-osumnjicenih-za-napad-na-trojicu-muskaraca-u-prizrenu/",
+   "title": "Uhapšen jedan od osumnjičenih za napad na trojicu muškaraca u Prizrenu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -80,7 +92,9 @@
   "Strava i užas u Novom Bečeju: Pronađeno telo muškarca (72)",
   "Telo muškarca pronađeno u dvorištu kuće u Novom Bečeju: Sumnja se da ga je ubio mladić",
   "Teško ubistvo u Novom Bečeju; Policija uhapsila osumnjičenog",
-  "Uhapšen muškarac iz Novog Bečeja zbog ubistva starijeg muškarca"
+  "Uhapšen muškarac iz Novog Bečeja zbog ubistva starijeg muškarca",
+  "Uhapšen osumnjičeni za ubistvo u Novom Bečeju",
+  "Uhapšen jedan od osumnjičenih za napad na trojicu muškaraca u Prizrenu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,6 +106,6 @@
   "local": true,
   "alt": "Novi Bečej: uhapšen osumnjičeni za ubistvo muškarca (72) pronađenog u dvorištu kuće"
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
