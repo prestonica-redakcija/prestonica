@@ -280,6 +280,7 @@ def commons(upit: str, vrsta: str = "bitmap", n: int = 2) -> list[dict]:
                 continue
             autor = re.sub(r"\s+", " ", cist("Artist"))[:60] or "Wikimedia Commons"
             out.append({"url": ii.get("thumburl") if vrsta == "bitmap" else ii.get("url"), "naslov": pg.get("title", ""),
+                        "uspravna": ii.get("height", 0) > ii.get("width", 1) * 0.9,
                         "potpis": f"Wikimedia Commons / {autor} / {cist('LicenseShortName') or 'slobodna licenca'}"})
             if len(out) >= n:
                 break
@@ -344,6 +345,13 @@ Kako biraš:
 - U "arhiva" napiši 1-2 kratka upita za Wikimedia Commons (na engleskom), za stvarne snimke i fotografije onoga o čemu priča
   govori: konkretno mesto, zgrada, institucija ili javna ličnost (npr. "National Assembly of Serbia", "Belgrade Slavija square",
   "Ana Brnabić"). Nikad apstraktno ("economy", "tragedy").
+- U "osobe" navedi do tri osobe koje se POMINJU u priči (ime i funkcija tačno kako piše u vesti). U "wiki" upiši tačan naslov
+  njenog članka na engleskoj Vikipediji samo ako si potpuno siguran da je to ista osoba; inače "". Za "rec" upiši osnovu
+  prezimena kako se izgovara u polju "govor" (npr. "Bocan" za Bocan-Harčenka).
+- U "mesta" do dva konkretna mesta iz priče, kao upit za Wikimedia Commons na engleskom (npr. "Gracanica monastery",
+  "Ibar bridge Mitrovica", "Palace of Serbia"). Ne ponavljaj ono što je već u "arhiva".
+- U "trazi" napiši kratak upit na srpskom (3-6 reči) za pretragu zvaničnih YouTube snimaka o istoj temi, i ranijih
+  (npr. "Odbor za Kosovo ambasador Rusije").
 
 {pravila}
 
@@ -351,7 +359,8 @@ Vrati SAMO JSON:
 {{"najava": {{"tekst": "...", "govor": "..."}},
   "price": [{{"vest": [indeksi vesti koje koristiš], "rub": "politika|ekonomija|drustvo|svet|hronika|kultura|sport|beograd",
              "naslov": "kratak naslov za ekran, do 70 znakova", "tekst": "2-4 rečenice za ekran", "govor": "isto, za čitanje, 60-160 reči",
-             "izvor": "mediji iz vesti, npr. Tanjug, N1", "video": ["id"], "arhiva": ["upit"]}}],
+             "izvor": "mediji iz vesti, npr. Tanjug, N1", "video": ["id"], "arhiva": ["upit"],
+             "osobe": [{{"ime": "...", "uloga": "...", "wiki": "", "rec": "..."}}], "mesta": ["upit"], "trazi": "upit"}}],
   "odjava": {{"tekst": "...", "govor": "..."}}}}
 Najava: "Ovo je Dnevnik Prestonice za {datum_govor}." i jednom rečenicom najavi dve-tri glavne teme.
 Odjava: kratko, da se ceo tekst svih vesti nalazi na prestonica.rs i da je sledeći Dnevnik sutra u {vreme_govor}.
@@ -421,14 +430,16 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
 
     izlaz.mkdir(parents=True, exist_ok=True)
     ids = {s["id"]: s for s in S}
-    price = []
+    for cid, _, potpis in list(kanali) + SNIMCI_DODATNO:
+        ZVANICNI.setdefault(cid, potpis)
+    price, vidjeno = [], set()        # isti snimak ili slika ne ide u dve priče
     for i, p in enumerate(sc["price"][:8]):
         izv = [V[j] for j in (p.get("vest") or []) if isinstance(j, int) and 0 <= j < len(V)]
         glavna = izv[0] if izv else {}
         stavka = {"naslov": p.get("naslov", ""), "tekst": p.get("tekst", ""), "rub": p.get("rub") or glavna.get("s", ""),
                   "izvor": p.get("izvor", ""), "u": glavna.get("u", ""),
                   "slika": glavna.get("slika") or glavna.get("i", ""), "foto": glavna.get("foto", "")}
-        stavka["vizuali"] = vizuali(p, glavna, ids, izlaz, i)
+        stavka["vizuali"] = vizuali(p, glavna, ids, izlaz, i, vidjeno)
         stavka["g"] = glas(za_govor(p.get("govor") or p.get("tekst", "")))
         price.append(stavka)
     dn = {"datum": sad.date().isoformat(), "napravljen": sad.isoformat(), "naslov": "Dnevnik Prestonice",
@@ -442,10 +453,95 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
     return dn
 
 
-def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int) -> list[dict]:
-    """Šta ide na veliki ekran dok voditelj čita: prvo današnji zvanični snimci, pa fotografija iz vesti,
-    pa arhivski snimci i fotografije sa Wikimedia Commons. Najviše 5."""
+# Zvanični kanali čiji se snimci i kadrovi smeju koristiti iza voditelja (id -> potpis). Popunjava napravi();
+# dodatni preko env SLIKE_KANALI="UC..:Potpis,UC..:Potpis". Nikad TV kuće (Content ID).
+ZVANICNI: dict[str, str] = {"UCT3PvQ98S7yEEhFko77HEKg": "MUP Republike Srbije"}
+for _k in (os.environ.get("SLIKE_KANALI") or "").split(","):
+    if ":" in _k:
+        ZVANICNI[_k.split(":")[0].strip()] = _k.split(":", 1)[1].strip()
+
+
+def yt_zvanicni(upit: str, n: int = 3) -> list[dict]:
+    """Snimci sa zvaničnih kanala o istoj temi (i stariji, npr. ranije posete), preko YouTube pretrage (100 jedinica)."""
+    key = os.environ.get("YOUTUBE_API_KEY")
+    if not key or not upit:
+        return []
+    try:
+        r = requests.get("https://www.googleapis.com/youtube/v3/search", timeout=15, params={
+            "part": "snippet", "q": upit, "type": "video", "maxResults": 50, "regionCode": "RS",
+            "relevanceLanguage": "sr", "safeSearch": "strict", "key": key})
+        out = []
+        for it in r.json().get("items", []):
+            sn = it.get("snippet", {})
+            cid, vid = sn.get("channelId"), (it.get("id") or {}).get("videoId")
+            if vid and cid in ZVANICNI and sn.get("liveBroadcastContent") == "none":
+                out.append({"id": vid, "naslov": html.unescape(sn.get("title", "")), "potpis": ZVANICNI[cid],
+                            "datum": (sn.get("publishedAt") or "")[:10]})
+            if len(out) >= n:
+                break
+        return out
+    except Exception as e:
+        log.info("YouTube pretraga %s: %s", upit, e)
+        return []
+
+
+def yt_kadrovi(vid: str) -> list[str]:
+    """Kadrovi snimka u punoj veličini koje YouTube sam pravi (početak, sredina, kraj); bez preuzimanja snimka."""
     out = []
+    for ime in ("maxresdefault", "maxres1", "maxres2", "maxres3"):
+        u = f"https://i.ytimg.com/vi/{vid}/{ime}.jpg"
+        try:
+            r = requests.head(u, timeout=8)
+            if r.status_code == 200 and int(r.headers.get("content-length") or 0) > 15000:
+                out.append(u)
+        except Exception:
+            pass
+    return out
+
+
+def portret(wiki: str) -> dict | None:
+    """Fotografija osobe sa njenog članka na Vikipediji, samo ako je slobodna (na Wikimedia Commons), sa autorom."""
+    if not wiki:
+        return None
+    try:
+        r = requests.get("https://en.wikipedia.org/w/api.php", headers=WM_UA, timeout=15, params={
+            "action": "query", "format": "json", "titles": wiki, "redirects": 1, "prop": "pageimages", "piprop": "name"})
+        pg = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
+        fajl = pg.get("pageimage")
+        if not fajl:
+            return None
+        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=WM_UA, timeout=15, params={
+            "action": "query", "format": "json", "titles": "File:" + fajl, "prop": "imageinfo",
+            "iiprop": "url|extmetadata|size", "iiurlwidth": 1280})
+        pg = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
+        ii = (pg.get("imageinfo") or [{}])[0]
+        if not ii.get("thumburl") or ii.get("width", 0) < 300:
+            return None                    # nije na Commons (npr. neslobodna slika sa en.wiki) ili premala
+        em = ii.get("extmetadata") or {}
+        cist = lambda k: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html.unescape((em.get(k) or {}).get("value", "")))).strip()
+        return {"url": ii["thumburl"], "uspravna": ii.get("height", 0) > ii.get("width", 1) * 0.9,
+                "potpis": f"Foto: {cist('Artist')[:50] or 'Wikimedia Commons'} / {cist('LicenseShortName') or 'slobodna licenca'}"}
+    except Exception as e:
+        log.info("Portret %s: %s", wiki, e)
+        return None
+
+
+def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int, vidjeno: set | None = None) -> list[dict]:
+    """Šta ide na veliki ekran dok voditelj čita, redom: današnji zvanični snimci, fotografija iz vesti, osobe koje se
+    pominju (sa imenom i funkcijom), mesta, kadrovi zvaničnih snimaka o istoj temi (i ranijih), arhiva sa Commons.
+    Najviše 10; ista slika ili snimak se ne ponavlja ni u priči ni u celom dnevniku. Stavka osobe ima "rec": kad voditelj
+    izgovori to prezime, program prebacuje na njenu fotografiju."""
+    vidjeno = set() if vidjeno is None else vidjeno
+    out = []
+
+    def dodaj(x: dict) -> bool:
+        k = x["src"].split("?")[0]
+        if k in vidjeno or len(out) >= 10:
+            return False
+        vidjeno.add(k)
+        out.append(x)
+        return True
+
     vids = p.get("video") or []
     vids = [vids] if isinstance(vids, str) else vids
     for vid in [v for v in vids if v in ids][:2]:
@@ -453,23 +549,36 @@ def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int) -> list[dict]
         for j, gde in enumerate(delovi):
             f = izlaz / f"{i}-{vid}-{j}.mp4"
             if isecak(vid, f, gde):
-                out.append({"t": "video", "src": f"/dnevnik/{izlaz.name}/{f.name}", "potpis": "Snimak: " + ids[vid]["potpis"]})
+                dodaj({"t": "video", "src": f"/dnevnik/{izlaz.name}/{f.name}", "potpis": "Snimak: " + ids[vid]["potpis"]})
     foto = glavna.get("slika") or glavna.get("i", "")
     ilustr = "unsplash" in foto or (glavna.get("foto", "").startswith("Ilustracija"))
     if foto and not ilustr:
-        out.append({"t": "slika", "src": foto, "potpis": glavna.get("foto") or "Foto: Prestonica"})
+        dodaj({"t": "slika", "src": foto, "potpis": glavna.get("foto") or "Foto: Prestonica"})
+    for o in (p.get("osobe") or [])[:3]:
+        if not isinstance(o, dict) or not o.get("ime"):
+            continue
+        f = portret(o.get("wiki", ""))
+        if f:
+            dodaj({"t": "slika", "src": f["url"], "potpis": f["potpis"], "fit": "contain" if f["uspravna"] else "",
+                   "ime": o["ime"], "uloga": o.get("uloga", ""), "rec": (o.get("rec") or o["ime"].split()[-1])[:5].lower()})
+    for upit in (p.get("mesta") or [])[:2]:
+        for v in commons(upit, "bitmap", 2):
+            dodaj({"t": "slika", "src": v["url"], "potpis": v["potpis"], "fit": "contain" if v.get("uspravna") else ""})
+    for v in yt_zvanicni(p.get("trazi", ""), 2):
+        for u in yt_kadrovi(v["id"])[:3]:
+            dodaj({"t": "slika", "src": u, "potpis": f"Snimak: {v['potpis']}" + (f", {v['datum'][8:10]}.{v['datum'][5:7]}.{v['datum'][:4]}." if v["datum"] else "")})
     for k, upit in enumerate((p.get("arhiva") or [])[:2]):
-        if len(out) >= 5:
+        if len(out) >= 8:
             break
         for v in commons(upit, "video", 1):
             f = izlaz / f"{i}-c{k}.mp4"
             if commons_snimak(v["url"], f):
-                out.append({"t": "video", "src": f"/dnevnik/{izlaz.name}/{f.name}", "potpis": "Arhiva: " + v["potpis"]})
+                dodaj({"t": "video", "src": f"/dnevnik/{izlaz.name}/{f.name}", "potpis": "Arhiva: " + v["potpis"]})
         for v in commons(upit, "bitmap", 2):
-            out.append({"t": "slika", "src": v["url"], "potpis": "Arhiva: " + v["potpis"]})
-    if foto and ilustr and len(out) < 2:
-        out.append({"t": "slika", "src": foto, "potpis": glavna.get("foto") or "Ilustracija"})
-    return out[:5]
+            dodaj({"t": "slika", "src": v["url"], "potpis": "Arhiva: " + v["potpis"], "fit": "contain" if v.get("uspravna") else ""})
+    if foto and ilustr and len(out) < 3:
+        dodaj({"t": "slika", "src": foto, "potpis": glavna.get("foto") or "Ilustracija"})
+    return out
 
 
 # ---------------------------------------------------------------- titlovi glasa

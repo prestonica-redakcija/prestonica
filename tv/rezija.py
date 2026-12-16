@@ -1165,7 +1165,7 @@ class Reprize:
 def osvezi_vesti():
     try:
         d = requests.get(VESTI_URL, headers=UA, timeout=20).json()
-        v = [{"t": x["t"], "l": x.get("l", ""), "s": x.get("s", ""), "i": x.get("i", "")}
+        v = [{"t": x["t"], "l": x.get("l", ""), "s": x.get("s", ""), "i": x.get("i", ""), "u": x.get("u", "")}
              for x in d.get("items", []) if x.get("k", "vest") == "vest" and x.get("t")][:14]
         for a in v[:8]:                   # vesti koje se čitaju u pauzi
             g = glas(f"{a['t']}. {prva_recenica(a['l'])}")
