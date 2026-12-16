@@ -36,7 +36,7 @@
   "izbori za predsednika srbije 2026"
  ],
  "published": "2026-12-16T19:04:17.579529+00:00",
- "updated": "2026-12-16T19:04:17.579529+00:00",
+ "updated": "2026-12-16T19:19:02.041309+00:00",
  "sources": [
   {
    "name": "N1",
@@ -49,11 +49,25 @@
    "url": "https://www.danas.rs/vesti/politika/rik-doneo-resenja-o-imenovanju-clanova-i-zamenika-clanova-birackih-odbora/",
    "title": "RIK doneo rešenja o imenovanju članova i zamenika članova biračkih odbora",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/307123/rik-imenovao-clanove-i-zamenike-clanova-odbora-na-birackim-mestima-u-inostranstvu/vest",
+   "title": "RIK imenovao članove i zamenike članova odbora na biračkim mestima u inostranstvu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257835-rik-problemi-sa-popunjavanjem-birackih-odbora-za-izbore",
+   "title": "RIK: Problemi sa popunjavanjem biračkih odbora za izbore",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "RIK doneo rešenja o imenovanju članova i zamenika članova biračkih odbora",
-  "RIK doneo rešenja o imenovanju članova i zamenika članova biračkih odbora"
+  "RIK doneo rešenja o imenovanju članova i zamenika članova biračkih odbora",
+  "RIK imenovao članove i zamenike članova odbora na biračkim mestima u inostranstvu",
+  "RIK: Problemi sa popunjavanjem biračkih odbora za izbore"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +79,7 @@
   "local": false,
   "alt": "a person is casting a vote into a box",
   "link": "https://unsplash.com/@element5digital"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
