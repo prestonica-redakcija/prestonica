@@ -135,13 +135,18 @@ function mount(root, opt) {
     if (!src) { if (hls) { hls.destroy(); hls = null; } v.removeAttribute('src'); v.load(); v.classList.remove('on'); vidSrc = ''; return; }
     if (src === vidSrc) { v.classList.add('on'); return; }
     vidSrc = src; if (hls) { hls.destroy(); hls = null; }
+    // Novi <video> za svaki izvor: Chromium na serveru je posle nekog vremena puštao zvuk oktavu niže
+    // („anonimni glas“, izmereno 16.12.; restart Chromium-a ga popravi). Svež element = svež dekoder.
+    { const nv = document.createElement('video'); nv.className = 'src'; nv.playsInline = true; nv.volume = v.volume;
+      v.pause(); v.removeAttribute('src'); v.load(); v.replaceWith(nv); el.vid = vidK.a = nv; }
+    const v2 = el.vid;
     if (window.Hls && Hls.isSupported() && /\.m3u8/.test(src)) {
       const kas = S.kasnjenje || 0;
       hls = new Hls(kas ? {liveSyncDuration: kas, liveMaxLatencyDuration: kas + 12, maxBufferLength: kas + 10} : {liveSyncDurationCount: 3, maxBufferLength: 20});
-      hls.loadSource(src); hls.attachMedia(v);
+      hls.loadSource(src); hls.attachMedia(v2);
       hls.on(Hls.Events.ERROR, (e, d) => { if (d.fatal) later(() => { vidSrc = ''; video(S.video); }, 5000); });
-    } else v.src = src;
-    v.muted = false; play(v); v.classList.add('on');
+    } else v2.src = src;
+    v2.muted = false; play(v2); v2.classList.add('on');
   }
 
   /* ---------- titlovi uživo ----------

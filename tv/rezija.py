@@ -369,6 +369,8 @@ class Snimac:
             (self.dir / "pocetak.txt").write_text(iso(self.pocetak))
         else:
             self.pocetak = datetime.fromisoformat((self.dir / "pocetak.txt").read_text().strip())
+        # Zvuk MONO: hls.js u Chromium-u stereo AAC bez oznake kodeka najavljuje kao HE-AAC (SBR, dvostruka
+        # frekvencija); verovatan uzrok zvuka oktavu niže (16.12.). Mono hls.js najavljuje kao običan AAC-LC.
         # Nastavlja isti spisak delova posle prekida (append_list), da isečci i prepis imaju jedan vremenski tok
         lf = self.dir / "ffmpeg.log"
         if lf.exists() and lf.stat().st_size > 5_000_000:
@@ -377,7 +379,7 @@ class Snimac:
         self.log.write(f"--- {iso(sad())} {vid} od {od:.0f} s\n"); self.log.flush()
         self.p = subprocess.Popen(
             ["ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "warning"]
-            + ulaz + mapa + ["-c:v", "copy", "-af", ZVUK, "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-f", "hls", "-hls_time", str(SEG), "-hls_list_size", "0",
+            + ulaz + mapa + ["-c:v", "copy", "-af", ZVUK, "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "1", "-f", "hls", "-hls_time", str(SEG), "-hls_list_size", "0",
              "-hls_flags", "append_list+program_date_time+omit_endlist",
              "-hls_segment_filename", str(self.dir / "d%06d.ts"), str(self.dir / "izvor.m3u8")],
             stderr=self.log)
