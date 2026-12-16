@@ -307,3 +307,10 @@
 /* reč po reč: reč koja se upravo izgovara je žuta (kao titlovi na Instagramu) */
 .ptv .capt .k,.ptv .vcap .k{transition:color .08s linear}
 .ptv .capt .k.on,.ptv .vcap .k.on{color:#ffd60a}
+
+/* titl kao jedan miran blok: sve reči u istoj tamnoj pločici, bez razmaka između redova; žuta ide reč po reč */
+.ptv .capt{display:inline-block;max-width:1500px;padding:12px 30px 14px;border-radius:14px;background:rgba(4,7,16,.62);line-height:1.3;
+  -webkit-box-decoration-break:slice;box-decoration-break:slice;box-shadow:0 12px 40px -12px rgba(0,0,0,.65)}
+.ptv .vcap span{display:inline-block;max-width:980px;padding:10px 26px 12px;border-radius:14px;background:rgba(4,7,16,.62);line-height:1.3;
+  -webkit-box-decoration-break:slice;box-decoration-break:slice;box-shadow:0 12px 40px -12px rgba(0,0,0,.65)}
+.ptv .capt .k,.ptv .vcap .k{background:none;padding:0;margin:0}
