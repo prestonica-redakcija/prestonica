@@ -37,17 +37,24 @@
   "prijava za sajam vina pariz 2027"
  ],
  "published": "2026-12-15T14:15:58.862816+00:00",
- "updated": "2026-12-15T14:15:58.862816+00:00",
+ "updated": "2026-12-16T01:11:30.302738+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/306734/vinari-do-21-decembra-mogu-da-se-prijave-za-ucesce-na-sajmu-vina-u-parizu/vest",
    "title": "Vinari do 21. decembra mogu da se prijave za učešće na sajmu vina u Parizu",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4452293-vinari-pred-istekom-roka-za-prijavu-za-ucesce-na-sajmu-vina-u-parizu",
+   "title": "Vinari pred istekom roka za prijavu za učešće na sajmu vina u Parizu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Vinari do 21. decembra mogu da se prijave za učešće na sajmu vina u Parizu"
+  "Vinari do 21. decembra mogu da se prijave za učešće na sajmu vina u Parizu",
+  "Vinari pred istekom roka za prijavu za učešće na sajmu vina u Parizu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Vinari iz Srbije do 21. decembra mogu da se prijave za nacionalni štand na sajmu Wine Paris"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
