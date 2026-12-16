@@ -39,7 +39,7 @@
   "kuba politički zatvorenici"
  ],
  "published": "2026-12-16T07:38:42.157724+00:00",
- "updated": "2026-12-16T07:38:42.157724+00:00",
+ "updated": "2026-12-16T23:02:08.234088+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4452605-kuba-najavila-da-ce-pred-bozic-pomilovati-709-zatvorenika-obavestan-i-papa-lav-xiv",
    "title": "Kuba najavila da će pred Božić pomilovati 709 zatvorenika: Obaveštan i papa Lav XIV",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/hronika/307177/kuba-pomilovala-709-zatvorenika-uoci-bozica-medu-njima-i-politicke-zatvorenike/vest",
+   "title": "Kuba pomilovala 709 zatvorenika uoči Božića, među njima i političke zatvorenike",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Kuba najavila da će pred Božić pomilovati 709 zatvorenika",
-  "Kuba najavila da će pred Božić pomilovati 709 zatvorenika: Obaveštan i papa Lav XIV"
+  "Kuba najavila da će pred Božić pomilovati 709 zatvorenika: Obaveštan i papa Lav XIV",
+  "Kuba pomilovala 709 zatvorenika uoči Božića, među njima i političke zatvorenike"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +81,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Lav XIV, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
