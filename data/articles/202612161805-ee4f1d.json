@@ -41,7 +41,7 @@
   "granica mađarska novogodišnji praznici"
  ],
  "published": "2026-12-16T17:05:11.293693+00:00",
- "updated": "2026-12-16T18:34:18.863347+00:00",
+ "updated": "2026-12-16T23:16:59.230003+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -72,6 +72,12 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1635361/produzeno-radno-vreme-dva-granicna-prelaza",
    "title": "Produženo radno vreme dva granična prelaza: Oglasila se Uprava granične policije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4453166-tokom-praznika-novo-radno-vreme-na-granicnim-prelazima-backi-vinogradi-i-bajmok",
+   "title": "Tokom praznika novo radno vreme na graničnim prelazima Bački Vinogradi i Bajmok",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -79,7 +85,8 @@
   "Produženo radno vreme dva granična prelaza s Mađarskom tokom predstoječih praznika",
   "Produženo radno vreme dva granična prelaza s Mađarskom tokom predstojećih praznika",
   "Produženo radno vreme dva granična prelaza s Mađarskom tokom predstoječih praznika",
-  "Produženo radno vreme dva granična prelaza: Oglasila se Uprava granične policije"
+  "Produženo radno vreme dva granična prelaza: Oglasila se Uprava granične policije",
+  "Tokom praznika novo radno vreme na graničnim prelazima Bački Vinogradi i Bajmok"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "local": true,
   "alt": "Granični prelazi Bački Vinogradi i Bajmok s Mađarskom duže rade tokom praznika"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
