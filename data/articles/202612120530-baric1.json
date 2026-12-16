@@ -3,9 +3,13 @@
  "slug": "baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo",
  "kind": "vest",
  "section": "hronika",
- "headline": "Barič, peti dan: požar u bloku A ugašen, timovi EU procenjuju povratak, 212 povređenih u bolnicama",
+ "headline": "Barič, peti dan: tri punkta za građane od sutra, počinje popis štete, Gašić saslušan",
  "lead": "Petog dana posle eksplozija u „Prvoj iskri” MUP javlja da je požar u bloku A ugašen, a vatrogasci ostaju na terenu; timovi iz Italije, Slovenije i Rumunije procenjuju kada je bezbedno da se meštani vrate, u bolnicama se leči 212 povređenih (23 na intenzivnoj nezi), a Ursula fon der Lajen i Marta Kos dolaze u četvrtak, 17. decembra.",
  "body": [
+  "Dopuna u 22.20, sreda 16. decembar:",
+  "Štab za vanredne situacije odlučio je da u Bariču od sutra rade tri punkta za građane, od 9 do 17 sati. Komisija za procenu štete posle eksplozija održala je prvi sastanak (prenose Tanjug i Telegraf).",
+  "Javno tužilaštvo za organizovani kriminal potvrdilo je za N1 da je ministar odbrane u tehničkom mandatu Bratislav Gašić saslušan u Službi za borbu protiv terorizma u istrazi eksplozija, i da mu je telefon oduzet radi veštačenja.",
+  "Deo naselja na brdu iznad centra Bariča bez struje je od utorka, navodi N1; meštani kažu da im u info-centrima savetuju da se privremeno isele.",
   "Dopuna u 19.20, sreda 16. decembar:",
   "MUP Srbije saopštio je da je Sektor za vanredne situacije ugasio požar u bloku A fabrike „Prva iskra”, koji je goreo od 12. decembra. Vatrogasci-spasioci ostaju na lokaciji da spreče ponovno izbijanje vatre (prenosi N1).",
   "U Srbiju su stigli prvi timovi stručnjaka iz Italije, Slovenije i Rumunije u okviru Mehanizma civilne zaštite EU. Njihov zadatak je da procene da li je bezbedno da se evakuisani stanovnici vrate u Barič (prenose Tanjug i Insajder).",
@@ -125,7 +129,7 @@
   "prva iskra namenska"
  ],
  "published": "2026-12-12T04:11:16.691725+00:00",
- "updated": "2026-12-16T18:20:00+00:00",
+ "updated": "2026-12-16T21:20:00+00:00",
  "sources": [
   {
    "name": "N1",
@@ -864,6 +868,54 @@
    "url": "https://www.kurir.rs/sport/kosarka/10194014/mega-prihod-od-prodaje-karata-za-mec-protiv-partizana-bice-doniran-za-pomoc-stanovnicima-barica",
    "title": "MEGA I PARTIZAN IGRAJU ZA BARIČ: Sav prihod od ulaznica ide za pomoć ugroženim stanovnicima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307149/stab-za-vanredne-situacije-tri-punkta-za-gradane-bice-otvorena-u-baricu-od-9-do-17-sati/vest",
+   "title": "Štab za vanredne situacije: Tri punkta za građane biće otvorena u Bariču od 9 do 17 sati",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4453148-u-baricu-se-otvaraju-tri-punkta-za-gradjane-od-9-do-17-sati-komisija-uskoro-pocinje-popis-stete",
+   "title": "U Bariču se otvaraju tri punkta za građane od 9 do 17 sati, komisija uskoro počinje popis štete",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/caretaker-defense-minister-questioned-over-baric-factory-blast-on-prosecutors-orders/",
+   "title": "Caretaker defense minister questioned over Baric factory blast on prosecutors’ orders",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/16/saslusan-ministar-odbrane-srbije-bratislav-gasic-zbog-eksplozije-u-baricu-oduzet-mu-telefon?traffic_source=rss",
+   "title": "Saslušan ministar odbrane Srbije Bratislav Gašić zbog eksplozije u Bariču, oduzet mu telefon",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/tok-gasic-saslusan-u-slucaju-eksplozije-u-baricu-oduzet-mu-telefon-radi-vestacenja-i-pretresa",
+   "title": "TOK: Gašić saslušan u slučaju eksplozije u Bariču, oduzet mu telefon radi veštačenja i pretresa",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10194304/gasic-saslusan-sam-u-upravi-kriminalisticke-policije-u-svojstvu-gradjanina",
+   "title": "Bratislav Gašić se oglasio o saslušanju zbog \"Prve iskre\" u Bariču",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257839-gasic-saslusan-u-slucaju-eksplozije-u-baricu-oduzet-mu-telefon-zbog-vestacenja",
+   "title": "Gašić saslušan u slučaju eksplozije u Bariču, oduzet mu telefon zbog veštačenja",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/mestani-dela-barica-peti-dan-cekaju-savetuju-im-da-se-evakuisu/",
+   "title": "Meštani dela Bariča peti dan čekaju pomoć: Bez struje, savetuju im da se evakuišu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
