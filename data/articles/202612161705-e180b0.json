@@ -40,7 +40,7 @@
   "barič beograd danas"
  ],
  "published": "2026-12-16T16:05:34.720490+00:00",
- "updated": "2026-12-16T16:20:26.034852+00:00",
+ "updated": "2026-12-16T16:35:13.401411+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,12 +59,26 @@
    "url": "https://n1info.rs/vesti/ministarstvo-poljoprivrede-situacija-u-baricu-stabilna-i-pod-kontrolom-dopremljena-hrane-za-zivotinje-u-maloj-mostanici/",
    "title": "Ministarstvo poljoprivrede: Situacija u Bariču stabilna i pod kontrolom, dopremljena hrane za životinje u Maloj Moštanici",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/ministarstvo-poljoprivrede-epizootioloska-situacija-na-ugrozenom-podrucju-barica-stabilna-obezbedeni-hrana-i-voda-za-zivotinje",
+   "title": "Ministarstvo poljoprivrede: Epizootiološka situacija na ugroženom području Bariča stabilna, obezbeđeni hrana i voda za životinje",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257819-ministarstvo-na-podrucju-barica-stabilno-stanje-zivotinja",
+   "title": "Ministarstvo: Na području Bariča stabilno stanje životinja",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Ministarstvo poljoprivrede, šumarstva i vodoprivrede: Epizootiološka situacija na ugroženom području Bariča stabilna",
   "Ministarstvo poljoprivrede, šumarstva i vodoprivrede ocenilo stanje životinja u Bariču nakon akcidenta",
-  "Ministarstvo poljoprivrede: Situacija u Bariču stabilna i pod kontrolom, dopremljena hrane za životinje u Maloj Moštanici"
+  "Ministarstvo poljoprivrede: Situacija u Bariču stabilna i pod kontrolom, dopremljena hrane za životinje u Maloj Moštanici",
+  "Ministarstvo poljoprivrede: Epizootiološka situacija na ugroženom području Bariča stabilna, obezbeđeni hrana i voda za životinje",
+  "Ministarstvo: Na području Bariča stabilno stanje životinja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,6 +91,6 @@
   "alt": "cows at farm",
   "link": "https://unsplash.com/@anniespratt"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

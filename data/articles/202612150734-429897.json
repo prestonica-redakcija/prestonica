@@ -44,7 +44,7 @@
   "mehanizam civilne zaštite eu srbija"
  ],
  "published": "2026-12-15T06:34:47.171671+00:00",
- "updated": "2026-12-16T16:05:34.720490+00:00",
+ "updated": "2026-12-16T16:35:13.401411+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -417,6 +417,42 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4452891-kako-izgleda-baric-5-dana-nakon-tragedije-ostala-zgarista-i-obrisi-naselja-mestani-jedva-gledaju-oko-sebe",
    "title": "Kako izgleda Barič 5 dana nakon tragedije! Ostala zgarišta i obrisi naselja, meštani jedva gledaju oko sebe",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/294115/snimci-razrusenog-barica-iz-vazduha/vest",
+   "title": "Sablasni snimci iz vazduha pokazuju razmere tragedije u Bariču VIDEO",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635348/baric-5-dana-nakon-eksplozija-foto",
+   "title": "Kako izgleda Barič 5 dana nakon eksplozija: Sablasni snimci iz vazduha pokazuju sve razmere tragedije! (FOTO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/16/ugasen-pozar-u-fabrici-u-baricu-stanovnicima-odobren-ulazak-u-veci-dio-evakuisane-zone?traffic_source=rss",
+   "title": "Ugašen požar u fabrici u Bariču, stanovnicima odobren ulazak u veći dio evakuisane zone",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/vucic-fabrika-prva-iskra-u-baricu-bila-bazna-za-namensku-industriju",
+   "title": "Vučić: Fabrika \"Prva iskra\" u Bariču bila bazna za namensku industriju",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/teme/iskustva-sa-terena-u-baricu-sta-su-zatekli-pripadnici-gorske-sluzbe-spasavanja-kada-su-dosli-u-pomoc-video",
+   "title": "Iskustva sa terena u Bariču: Šta su zatekli pripadnici Gorske službe spasavanja kada su došli u pomoć (VIDEO)",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/okolna-naselja-baric-eksplozija-smestaj-pomoc-naknada/",
+   "title": "Da li meštani naselja oko Bariča imaju pravo na smeštaj, humanitarnu pomoć i naknadu štete?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -486,7 +522,13 @@
   "MUP: Ugašen požar u fabrici Prva iskra u Bariču",
   "Priča o Bariču: Od vinograda i radničkog naselja do kuća tik uz fabriku eksploziva",
   "N1 u Bariču: Omogućen ulazak u deo mesta",
-  "Kako izgleda Barič 5 dana nakon tragedije! Ostala zgarišta i obrisi naselja, meštani jedva gledaju oko sebe"
+  "Kako izgleda Barič 5 dana nakon tragedije! Ostala zgarišta i obrisi naselja, meštani jedva gledaju oko sebe",
+  "Sablasni snimci iz vazduha pokazuju razmere tragedije u Bariču VIDEO",
+  "Kako izgleda Barič 5 dana nakon eksplozija: Sablasni snimci iz vazduha pokazuju sve razmere tragedije! (FOTO)",
+  "Ugašen požar u fabrici u Bariču, stanovnicima odobren ulazak u veći dio evakuisane zone",
+  "Vučić: Fabrika \"Prva iskra\" u Bariču bila bazna za namensku industriju",
+  "Iskustva sa terena u Bariču: Šta su zatekli pripadnici Gorske službe spasavanja kada su došli u pomoć (VIDEO)",
+  "Da li meštani naselja oko Bariča imaju pravo na smeštaj, humanitarnu pomoć i naknadu štete?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -501,6 +543,6 @@
  },
  "prepisano": "2026-12-16T06:24:20.473461+00:00",
  "verzija": 3,
- "novo_od_pisanja": 22,
+ "novo_od_pisanja": 28,
  "boost": 1.6
 }
