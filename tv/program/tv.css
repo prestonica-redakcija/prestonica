@@ -303,3 +303,7 @@
 .ptv .ident.rec .band b{color:#0b1430}
 .ptv .ident.rec .band b i{background:#0b1430;animation:none;border-radius:4px}
 .ptv .ident.rec .band span{color:#0b1430}
+
+/* reč po reč: reč koja se upravo izgovara je žuta (kao titlovi na Instagramu) */
+.ptv .capt .k,.ptv .vcap .k{transition:color .08s linear}
+.ptv .capt .k.on,.ptv .vcap .k.on{color:#ffd60a}

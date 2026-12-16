@@ -564,8 +564,14 @@ def u_titlove(reci: list[dict]) -> list[dict]:
         cur.append(w)
     if cur:
         out.append(cur)
-    return [{"od": round(c[0]["start"], 2), "do": round(max(c[-1]["end"], c[0]["start"] + 1.2), 2),
-             "t": latinica(" ".join(x["text"].strip() for x in c)).strip()} for c in out]
+    cues = []
+    for c in out:
+        r = [(x["text"].strip(), x["start"], x["end"]) for x in c]
+        t = latinica(" ".join(x[0] for x in r)).strip()
+        # "w": vreme svake reči (za žutu reč koja se upravo izgovara); "_r" ostaje dok se titl ne prevede
+        cues.append({"od": round(c[0]["start"], 2), "do": round(max(c[-1]["end"], c[0]["start"] + 1.2), 2),
+                     "t": t, "w": DN.vreme_reci(t, r), "_r": r})
+    return cues
 
 
 class Titlovi:
@@ -639,12 +645,15 @@ class Titlovi:
                 if j and len(j.get("t", [])) == len(novi):
                     for c, t in zip(novi, j["t"]):
                         c["t"], c["jezik"] = str(t), jezik
+                        c["w"] = DN.vreme_reci(c["t"], c["_r"])   # prevod: reči raspoređene preko stvarnog govora
             except Exception as e:
                 log.info("Prevod titla: %s", e)
         blok = {"od": od, "do": do, "jezik": jezik, "reci": [{"t": w["text"], "s": round(w["start"], 2), "e": round(w["end"], 2)} for w in reci]}
         self.blokovi.append(blok)
         with open(self.fr, "a") as fh:
             fh.write(json.dumps(blok, ensure_ascii=False) + "\n")
+        for c in novi:
+            c.pop("_r", None)
         self.cues = (self.cues + novi)[-300:]
         tmp = self.ft.with_suffix(".tmp")
         tmp.write_text(json.dumps({"cues": self.cues}, ensure_ascii=False))
