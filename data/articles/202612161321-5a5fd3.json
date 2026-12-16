@@ -39,17 +39,24 @@
   "kosovo specijalni sud vesti"
  ],
  "published": "2026-12-16T12:21:32.781283+00:00",
- "updated": "2026-12-16T12:21:32.781283+00:00",
+ "updated": "2026-12-16T13:06:33.190218+00:00",
  "sources": [
   {
    "name": "KoSSev",
    "url": "https://kossev.info/koha-deset-predloga-za-citanje-presude-specijalnog-suda/",
    "title": "Koha: Deset predloga za čitanje presude Specijalnog suda",
    "spektar": "centar"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/suroji-deset-predloga-za-citanje-presude-specijalnog-suda/",
+   "title": "Suroji: Deset predloga za čitanje presude Specijalnog suda",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Koha: Deset predloga za čitanje presude Specijalnog suda"
+  "Koha: Deset predloga za čitanje presude Specijalnog suda",
+  "Suroji: Deset predloga za čitanje presude Specijalnog suda"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +68,7 @@
   "local": false,
   "alt": "brown wooden tool on white surface",
   "link": "https://unsplash.com/@tingeyinjurylawfirm"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
