@@ -316,7 +316,11 @@ def lepo(naslov: str, kratko: str = "") -> tuple[str, str]:
 # ulaz sa mreže: ponovno spajanje i posle mrežne greške (YouTube često prekida dugačke veze), za SVAKI -i posebno
 VEZA = ["-reconnect", "1", "-reconnect_streamed", "1", "-reconnect_on_network_error", "1",
         "-reconnect_on_http_error", "5xx", "-reconnect_delay_max", "20", "-rw_timeout", "30000000"]
-ZVUK = os.environ.get("ZVUK_FILTER", "highpass=f=80,dynaudnorm=f=300:g=21:p=0.7:m=4,alimiter=limit=0.89")
+# Zvuk sale (merenje 16.12.): stari lanac je podizao pauze ~12 dB (šuškanje papira, udarci u mikrofon postaju glasni),
+# a izlaz posle pregledača je imao vrhove iznad 0 dB (pucketanje). Sada: adeclick skida udarce/pucketanja,
+# afftdn spušta šum prostorije (~12 dB tiše pauze), dynaudnorm sporije i blaže, limiter sa rezervom 3 dB.
+ZVUK = os.environ.get("ZVUK_FILTER", "highpass=f=90,adeclick,afftdn=nr=12:nf=-50:tn=1,"
+                      "dynaudnorm=f=500:g=31:p=0.6:m=4,alimiter=limit=0.7:level=disabled")
 
 
 class Snimac:
