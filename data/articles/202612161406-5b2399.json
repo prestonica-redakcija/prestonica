@@ -44,7 +44,7 @@
   "savet rem sednica danas"
  ],
  "published": "2026-12-16T13:06:33.190218+00:00",
- "updated": "2026-12-16T13:06:33.190218+00:00",
+ "updated": "2026-12-16T13:21:11.432312+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -81,6 +81,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4452853-savet-rem-a-tv-pink-zabranjeno-emitovanje-nacionalnog-dnevnika-na-3-dana-zbog-prenosa-predizbornog-mitinga",
    "title": "Savet REM-a: TV Pink zabranjeno emitovanje Nacionalnog dnevnika na 3 dana zbog prenosa predizbornog mitinga",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635316/televiziji-pink-zabranjen-nacionalni-dnevnik-na-tri-dana-rem-doneo-odluku-a-ovo-je-razlog",
+   "title": "Televiziji Pink zabranjen \"Nacionalni dnevnik\" na tri dana: REM doneo odluku, a ovo je razlog!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/savet-rem-a-tri-dana-zabrane-emitovanja-nacionalnog-dnevnika-na-tv-pink",
+   "title": "Savet REM-a: Tri dana zabrane emitovanja Nacionalnog dnevnika na TV Pink",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -89,7 +101,9 @@
   "Savet REM-a Pinku zabranio emitovanje Nacionalnog dnevnika na tri dana",
   "Savet REM-a zabranio TV Pink da emituje Nacionalni dnevnik tri dana",
   "SAVET REM-A: Tri dana zabrane emitovanja Nacionalnog dnevnika na TV Pink",
-  "Savet REM-a: TV Pink zabranjeno emitovanje Nacionalnog dnevnika na 3 dana zbog prenosa predizbornog mitinga"
+  "Savet REM-a: TV Pink zabranjeno emitovanje Nacionalnog dnevnika na 3 dana zbog prenosa predizbornog mitinga",
+  "Televiziji Pink zabranjen \"Nacionalni dnevnik\" na tri dana: REM doneo odluku, a ovo je razlog!",
+  "Savet REM-a: Tri dana zabrane emitovanja Nacionalnog dnevnika na TV Pink"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,5 +115,7 @@
   "local": false,
   "alt": "This is a modern, professional news studio set",
   "link": "https://unsplash.com/@musgraphic"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

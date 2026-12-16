@@ -37,7 +37,7 @@
   "barič intenzivna nega"
  ],
  "published": "2026-12-16T12:21:32.781283+00:00",
- "updated": "2026-12-16T12:36:39.706392+00:00",
+ "updated": "2026-12-16T13:21:11.432312+00:00",
  "sources": [
   {
    "name": "N1",
@@ -50,11 +50,25 @@
    "url": "https://nova.rs/vesti/hronika/u-zdravstvenim-ustanovama-trenutno-212-pacijenata-iz-barica-njih-23-u-jedinicama-intenzivne-nege-ministarstvo-zdravlja-o-povredjenima/",
    "title": "U zdravstvenim ustanovama trenutno 212 pacijenata iz Bariča, njih 23 u jedinicama intenzivne nege: Ministarstvo zdravlja o povređenima",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/306999/ministarstvo-zdravlja-na-bolnickom-lecenju-212-povredenih-u-baricu-23-na-intenzivnoj-nezi/vest",
+   "title": "Ministarstvo zdravlja: Na bolničkom lečenju 212 povređenih u Bariču, 23 na intenzivnoj nezi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10193859/ministarstvo-zdravlja-o-lecenju-povredjenih-u-baricu",
+   "title": "Najnoviji podaci o povređenima u Bariču: 212 ljudi i dalje u bolnicama - Oglasilo se Ministarstvo zdravlja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Ministarstvo: Trenutno u bolnicama 212 pacijenata povređenih u Bariču, 23 na intenzivnoj nezi",
-  "U zdravstvenim ustanovama trenutno 212 pacijenata iz Bariča, njih 23 u jedinicama intenzivne nege: Ministarstvo zdravlja o povređenima"
+  "U zdravstvenim ustanovama trenutno 212 pacijenata iz Bariča, njih 23 u jedinicama intenzivne nege: Ministarstvo zdravlja o povređenima",
+  "Ministarstvo zdravlja: Na bolničkom lečenju 212 povređenih u Bariču, 23 na intenzivnoj nezi",
+  "Najnoviji podaci o povređenima u Bariču: 212 ljudi i dalje u bolnicama - Oglasilo se Ministarstvo zdravlja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,6 +80,6 @@
   "local": true,
   "alt": "Barič: u bolnicama 212 povređenih, 23 pacijenta na intenzivnoj nezi"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
