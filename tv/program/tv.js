@@ -31,7 +31,12 @@ const IKONE = {
   strelica:'<circle cx="12" cy="12" r="9"/><path d="M8 12h8m-3-3 3 3-3 3"/>',
   sat:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
   kalendar:'<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4m8-4v4"/>',
-  play:'<circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/>'
+  play:'<circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/>',
+  vedro:'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>',
+  oblacno:'<path d="M7 18h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 10.5 3.8 3.8 0 0 0 7 18z"/>',
+  kisa:'<path d="M7 15h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 7.5 3.8 3.8 0 0 0 7 15z"/><path d="M8 18l-1 3M12 18l-1 3M16 18l-1 3"/>',
+  sneg:'<path d="M7 15h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 7.5 3.8 3.8 0 0 0 7 15z"/><path d="M8 19h.01M12 21h.01M16 19h.01"/>',
+  magla:'<path d="M4 9h16M3 13h18M5 17h14"/>'
 };
 const ico = k => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${IKONE[k]}</svg>`;
 
@@ -48,7 +53,7 @@ function mount(root, opt) {
 <div class="L scene"></div>
 <div class="cap"><div class="capt"></div></div>
 <div class="bug">${logo()}${wordmark()}</div>
-<div class="stat"><div class="pill nv"><i></i><span>24/7</span></div><div class="clk">--:--:--</div></div>
+<div class="stat"><div class="pill nv"><i></i><span>24/7</span></div><div class="wx"></div><div class="clk">--:--:--</div></div>
 <div class="tick"><div class="lab">${logo()}VESTI</div><div class="run"><div class="row"></div></div><div class="url">prestonica.rs</div></div>
 <div class="ident"><div class="pane"></div><div class="lk">${logo('big')}${wordmark()}</div>
  <div class="slam"><div class="flash"></div><div class="band"><b><i></i>UŽIVO</b><span></span></div></div></div>`;
@@ -115,6 +120,8 @@ function mount(root, opt) {
   function sat() {
     const d = new Date();
     el.clk.textContent = d.toLocaleTimeString('sr-RS', {timeZone:TZ, hour12:false});
+    const u = S.ugao || {}, wx = root.querySelector('.wx'), h = (u.temp != null ? `<span>${ico(u.nebo || 'oblacno')}Beograd <b>${u.temp}°</b></span>` : '') + (u.eur ? `<span>€ <b>${esc(u.eur)}</b></span>` : '');
+    if (wx && wx.dataset.h !== h) { wx.dataset.h = h; wx.innerHTML = h; wx.classList.toggle('on', !!h); }
     root.querySelectorAll('[data-do]').forEach(x => { const s = Math.max(0, Math.floor((new Date(x.dataset.do) - d) / 1000));
       x.textContent = s >= 3600 ? Math.floor(s / 3600) + ':' + two(Math.floor(s / 60) % 60) + ':' + two(s % 60) : two(Math.floor(s / 60)) + ':' + two(s % 60); });
     root.querySelectorAll('[data-od]').forEach(x => { const s = Math.max(0, Math.floor((d - new Date(x.dataset.od)) / 1000));

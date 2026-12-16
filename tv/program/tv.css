@@ -368,6 +368,13 @@
 .ptv .dn-wall .mp canvas{position:absolute;left:50%;top:50%;width:1400px;height:800px;margin:-400px 0 0 -700px}
 .ptv .dn-wall .mp .pin{position:absolute;left:50%;top:50%}
 .ptv .dn-wall .mp .pin i{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px rgba(255,255,255,.9)}
-.ptv .dn-wall .mp .pin i::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:4px solid var(--red);animation:ptv-ping 1.8s ease-out infinite}
-@keyframes ptv-ping{from{transform:scale(1);opacity:1}to{transform:scale(3.4);opacity:0}}
+.ptv .dn-wall .mp .pin i::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:4px solid var(--red);animation:ptv-pin 1.8s ease-out infinite}
+@keyframes ptv-pin{from{transform:scale(1);opacity:1}to{transform:scale(3.4);opacity:0}}
 .ptv .dn-wall .mp .pin b{position:absolute;left:34px;top:-26px;white-space:nowrap;padding:8px 18px;border-radius:10px;background:#fff;color:var(--navy);font:800 30px "Inter Tight";box-shadow:0 14px 30px -10px rgba(0,0,0,.7)}
+
+/* ugao: vreme u Beogradu i kurs evra, kao na pravim vestima */
+.ptv .wx{display:none;align-items:center;height:100%;font:600 24px/1 "Inter Tight";color:#dbe2f3}
+.ptv .wx.on{display:flex}
+.ptv .wx span{display:flex;align-items:center;gap:10px;padding:0 20px;height:100%;border-left:1px solid rgba(255,255,255,.12)}
+.ptv .wx b{font-weight:800;color:#fff;font-variant-numeric:tabular-nums}
+.ptv .wx .ico{font-size:28px}
