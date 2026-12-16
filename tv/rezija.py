@@ -1057,7 +1057,7 @@ class Dnevnik:
 
 class Reprize:
     """Kad ništa nije uživo: snimci jučerašnjih sednica (odbori, plenum, Skupština grada) sa zvaničnih kanala,
-    jedan po jedan, od najstarijeg. Isti program kao prenos (titlovi, ime govornika), ali sa oznakom SNIMAK.
+    jedan po jedan, od najnovijeg. Isti program kao prenos (titlovi, ime govornika), ali sa oznakom SNIMAK.
     Urađeni se pamte u /data/reprize.json; dnevnik u :30 ih prekida, posle se nastavlja od iste sekunde."""
     SATI = 48
 
@@ -1069,14 +1069,23 @@ class Reprize:
             self.d = {"gotovo": [], "red": [], "osvezeno": 0, "pokusaji": {}}
         # posle restarta (npr. novi kolačići) svaki snimak dobija nove pokušaje
         self.d["pokusaji"] = {}
+        try:
+            self.d["red"] = self._poredaj(self.d.get("red", []))
+        except Exception:
+            pass
         self.pauza_od = 0.0
         self.tekuci = None
+
+    @staticmethod
+    def _poredaj(red) -> list:
+        return sorted(red, key=lambda x: (not re.search(r"седниц|sednic|заседањ|zasedanj", x["naslov"], re.I),
+                                          -datetime.fromisoformat(x["kad"]).timestamp()))
 
     def _sacuvaj(self):
         self.f.write_text(json.dumps(self.d, ensure_ascii=False))
 
     def osvezi(self):
-        if time.time() - self.d.get("osvezeno", 0) < (1800 if self.d.get("red") else 300):
+        if time.time() - self.d.get("osvezeno", 0) < (900 if self.d.get("red") else 300):
             return
         self.d["osvezeno"] = time.time()
         ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -1113,8 +1122,9 @@ class Reprize:
                                 "datum_broj": f"{dan.day}. {dan.month}. {dan.year}."}
             except Exception as e:
                 log.info("Reprize %s: %s", cid, e)
-        # prvo sednice (odbori, plenum), pa ostalo (sastanci, konferencije); u okviru grupe od najstarije
-        self.d["red"] = sorted(red.values(), key=lambda x: (not re.search(r"седниц|sednic|заседањ|zasedanj", x["naslov"], re.I), x["kad"]))
+        # prvo sednice (odbori, plenum), pa ostalo (sastanci, konferencije); u okviru grupe OD NAJNOVIJE:
+        # današnja sednica ide pre jučerašnje i prekida je (jučerašnja se kasnije nastavlja od iste sekunde)
+        self.d["red"] = self._poredaj(red.values())
         self._sacuvaj()
 
     def sledeca(self) -> dict | None:
