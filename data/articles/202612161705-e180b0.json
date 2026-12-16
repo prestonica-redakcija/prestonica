@@ -40,7 +40,7 @@
   "barič beograd danas"
  ],
  "published": "2026-12-16T16:05:34.720490+00:00",
- "updated": "2026-12-16T16:05:34.720490+00:00",
+ "updated": "2026-12-16T16:20:26.034852+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,18 @@
    "url": "https://biznis.telegraf.rs/agro-biz/4452982-ministarstvo-poljoprivrede-sumarstva-i-vodoprivrede-ocenilo-stanje-zivotinja-u-baricu-nakon-akcidenta",
    "title": "Ministarstvo poljoprivrede, šumarstva i vodoprivrede ocenilo stanje životinja u Bariču nakon akcidenta",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ministarstvo-poljoprivrede-situacija-u-baricu-stabilna-i-pod-kontrolom-dopremljena-hrane-za-zivotinje-u-maloj-mostanici/",
+   "title": "Ministarstvo poljoprivrede: Situacija u Bariču stabilna i pod kontrolom, dopremljena hrane za životinje u Maloj Moštanici",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ministarstvo poljoprivrede, šumarstva i vodoprivrede: Epizootiološka situacija na ugroženom području Bariča stabilna",
-  "Ministarstvo poljoprivrede, šumarstva i vodoprivrede ocenilo stanje životinja u Bariču nakon akcidenta"
+  "Ministarstvo poljoprivrede, šumarstva i vodoprivrede ocenilo stanje životinja u Bariču nakon akcidenta",
+  "Ministarstvo poljoprivrede: Situacija u Bariču stabilna i pod kontrolom, dopremljena hrane za životinje u Maloj Moštanici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "local": false,
   "alt": "cows at farm",
   "link": "https://unsplash.com/@anniespratt"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
