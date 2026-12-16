@@ -1,15 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/biznis/biznis-vesti/255903/samsung-i-gugl-poceli-prodaju-ai-naocara/vest": "2026-12-11T05:53:23.975736+00:00",
-  "https://sportklub.rs/vaterpolo/slobodan-soro-vaterpolo-srbija-reprezentacija-srbije-vaterpolo-uros-stevanovic-jaksic/": "2026-12-11T05:53:23.975736+00:00",
-  "https://www.danas.rs/vesti/ekonomija/50-odsto-nize-cene-kakaoa-cokolada/": "2026-12-11T05:53:23.975736+00:00",
-  "https://meridiansport.rs/kosarka/nba/jokic-i-nagetsi-u-kontra-ritmu/": "2026-12-11T05:53:23.975736+00:00",
-  "https://www.kurir.rs/stars/10187982/bivsa-zena-alberta-nadja-postala-kuvarica": "2026-12-11T05:53:23.975736+00:00",
-  "https://beta.rs/content/257502-toronto-pobedio-milvoki-majami-upisao-drugi-najubedljiviji-trijumf-u-istoriji": "2026-12-11T05:53:23.975736+00:00",
-  "https://mondo.rs/Sport/Ostali-sportovi/a2324296/javohir-sindarov-iz-uzbekistana-novi-sampion-sveta-u-sahu.html": "2026-12-11T05:53:23.975736+00:00",
-  "https://www.telegraf.rs/sport/ostali-sportovi/4449271-sindarov-novi-svetski-sampion-u-sahu": "2026-12-11T05:53:23.975736+00:00",
-  "https://www.novosti.rs/sport/kosarka/1679657/katastrofa-san-francisku-nikola-jokic-totalno-razbijen-denver-rasulu": "2026-12-11T05:53:23.975736+00:00",
-  "https://sportklub.rs/tenis/atp/da-sineru-kazes-da-ide-na-ibicu-pitao-bi-da-li-si-lud/": "2026-12-11T05:53:23.975736+00:00",
   "https://www.danas.rs/kolumna/snezana-congradin/zasto-svi-stvarno-cute-o-kandidatu-za-mandatara-jugoslavu-gasicu/": "2026-12-11T06:08:07.406252+00:00",
   "https://www.novosti.rs/sport/kosarka/1679651/partizan-barselona-16-kolo-evroliga-arena-prenos": "2026-12-11T06:08:07.406252+00:00",
   "https://www.danas.rs/sport/sindarov-19-svetski-prvaka-u-sahu/": "2026-12-11T06:08:07.406252+00:00",
@@ -11834,18 +11824,15 @@
   "https://www.novosti.rs/sport/ostali-sportovi/1681058/veciti-finale-odbojkasi-partizana-revans-utakmici-polufinala-kupa-srbije-docekuju-crvenu-zvezdu": "2026-12-16T05:39:37.479589+00:00",
   "https://www.telegraf.rs/sport/fudbal/4452363-gde-gledati-utakmicu-crvena-zvezda-panatinaikos-u-17-kolu-evrolige": "2026-12-16T05:39:37.479589+00:00",
   "https://www.kurir.rs/stars/10193061/ljubavna-prica-goce-trzan-i-rase": "2026-12-16T05:39:37.479589+00:00",
-  "https://sportklub.rs/skener/panini-evroliga-2026-2027-album-slicice-cena-kesice-kupovina/": "2026-12-16T05:39:37.479589+00:00"
+  "https://sportklub.rs/skener/panini-evroliga-2026-2027-album-slicice-cena-kesice-kupovina/": "2026-12-16T05:39:37.479589+00:00",
+  "https://www.novosti.rs/sport/kosarka/1681198/nakon-poraza-efesa-stigle-nove-lose-vesti-partizan": "2026-12-16T05:54:38.965387+00:00",
+  "https://www.euronews.rs/biznis/biznis-vesti/256678/gemini-ai-agent-donosi-autonomnu-kupovinu-i-telefonske-poziv/vest": "2026-12-16T05:54:38.965387+00:00",
+  "https://sportklub.rs/tenis/atp/zna-se-ko-je-najbolji-u-istoriji-bez-karlosa-i-janika-u-prvih-15/": "2026-12-16T05:54:38.965387+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-15T14:08+00:00",
-   "novih": 7,
-   "ukupno": 11591,
-   "sekundi": 425.2
-  },
   {
    "vreme": "2026-12-15T14:22+00:00",
    "novih": 6,
@@ -12199,6 +12186,12 @@
    "novih": 2,
    "ukupno": 11789,
    "sekundi": 334.9
+  },
+  {
+   "vreme": "2026-12-16T05:58+00:00",
+   "novih": 2,
+   "ukupno": 11791,
+   "sekundi": 233.8
   }
  ],
  "licnosti_foto": {
@@ -41809,6 +41802,10 @@
   "t:kup srbije u odbojci": {
    "t": 1797399630.2555606,
    "items": []
+  },
+  "t:gemini agent": {
+   "t": 1797400507.5029242,
+   "items": []
   }
  },
  "x_objave": {
@@ -42614,7 +42611,8 @@
    "202612152014-e76888",
    "202612152213-2c9f29",
    "202612151944-beebb3",
-   "202612160042-8e2ac8"
+   "202612160042-8e2ac8",
+   "202612160410-73c601"
   ],
   "istorija": [
    {
@@ -43472,6 +43470,14 @@
     "link": true,
     "stil": "B",
     "odgovor": "2133067292674031879"
+   },
+   {
+    "t": 1797400549.638336,
+    "id": "202612160410-73c601",
+    "x": "2133078615059497409",
+    "link": true,
+    "stil": "B",
+    "odgovor": "2133078624849088553"
    }
   ],
   "ankete": {
@@ -54558,7 +54564,7 @@
   "yt": "O2LRWxhxIBw",
   "live": "none",
   "naslov": "Konferencija za novinare predsednika i članova Odbora za dijasporu i Srbe u regionu 15.12.2026.",
-  "provereno": "2026-12-16T05:41:27.127279+00:00",
+  "provereno": "2026-12-16T05:56:14.265925+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-15T15:01:59+00:00",
