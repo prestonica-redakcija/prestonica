@@ -19,9 +19,11 @@ Ručno (u kontejneru):  python3 -m objave.objave proba     -> napravi karticu i 
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 import os
+import random
 import re
 import sys
 import time
@@ -48,6 +50,14 @@ SATI = [s.strip() for s in os.environ.get("OBJAVE_SATI", "08:00,11:00,14:00,17:3
 MODEL = os.environ.get("OBJAVE_MODEL", "claude-sonnet-5-5")
 KASNI_MIN = int(os.environ.get("OBJAVE_KASNI_MIN", "45"))   # termin propušten više od ovoga se preskače
 UKLJUCENO = os.environ.get("OBJAVE", "1") not in ("0", "ne", "")
+# Zaštita naloga i kanala (Daniel 17.12.: „sa robotom, ali pametno, zaštiti nas što više”)
+MAKS_DNEVNO = int(os.environ.get("OBJAVE_MAKS", "5"))          # nikad više objava u danu, šta god piše u OBJAVE_SATI
+RAZMAK_MIN = int(os.environ.get("OBJAVE_RAZMAK_MIN", "90"))    # najmanji razmak između dve objave
+POMAK_MIN = int(os.environ.get("OBJAVE_POMAK_MIN", "12"))      # nasumični pomak termina 0-12 min, svaki dan drugačiji
+POKUSAJA = 2                                                    # po terminu; posle toga termin se preskače
+# Znaci da Google traži dodatnu proveru: tada robot staje i ništa ne pokušava dok ne dobije novu prijavu
+PROVERA = re.compile(r"verify it.?s you|confirm it.?s you|unusual (traffic|activity)|captcha|not a robot|"
+                     r"couldn.?t sign you in", re.I)
 UA = {"User-Agent": "PrestonicaTV/1.0 (https://prestonica.rs; redakcija)"}
 SAJT = "https://prestonica.rs/"
 
@@ -340,7 +350,12 @@ def sastavi_tekst(vrsta: str, opis: dict, clanci: list[dict]) -> str:
 # ---------------------------------------------------------------- objavljivanje (Chromium)
 
 def _proxy() -> dict | None:
-    p = DN.PROXY
+    # poseban proxy samo za objave (OBJAVE_PROXY), da nalog kanala ne deli adresu sa yt-dlp-om; inače YT_PROXY
+    p = os.environ.get("OBJAVE_PROXY", "").strip()
+    if p and "://" not in p and p.count(":") == 3:
+        _h, _p, _u, _l = p.split(":")
+        p = f"http://{_u}:{_l}@{_h}:{_p}"
+    p = p or DN.PROXY
     m = re.match(r"^(\w+)://(?:([^:@/]+):([^@/]+)@)?([^:/]+):(\d+)", p or "")
     if not m:
         return None
@@ -377,6 +392,10 @@ def _uvezi_kolacice(ctx) -> int:
         kol.append(c)
     ctx.add_cookies(kol)
     KOLACICI.unlink()
+    s = stanje()
+    s["prijava"] = None                 # nova prijava: robot sme ponovo da pokuša
+    s.pop("provera", None)
+    sacuvaj(s)
     log.info("Objave: uvezeno %d kolačića naloga u profil", len(kol))
     return len(kol)
 
@@ -416,8 +435,35 @@ class Pregledac:
                 b.first.click()
                 p.wait_for_timeout(3000)
                 break
+        self.proveri_zastitu()
         polje = p.locator("#contenteditable-root, ytd-backstage-post-dialog-renderer [contenteditable=true]")
         return polje.count() > 0
+
+    def proveri_zastitu(self):
+        """Ako Google/YouTube traži proveru (prijava, captcha, „neobična aktivnost”), staje odmah: bez ponavljanja."""
+        p = self.page
+        try:
+            tekst = p.inner_text("body", timeout=5000)[:20000]
+        except Exception:
+            tekst = ""
+        if "accounts.google.com" in p.url or PROVERA.search(tekst):
+            self.snimak("provera")
+            raise RuntimeError("PRIJAVA: Google traži proveru naloga (" + (PROVERA.search(tekst).group(0) if PROVERA.search(tekst) else p.url[:60]) + ")")
+
+    def kucaj(self, tekst: str):
+        """Kuca kao čovek: znak po znak, sa malim nasumičnim pauzama, Enter između redova."""
+        p = self.page
+        for i, red in enumerate(tekst.split("\n")):
+            if i:
+                p.keyboard.press("Enter")
+                p.wait_for_timeout(random.randint(150, 500))
+            for rec in re.findall(r"\S+\s*|\s+", red):
+                if rec.startswith("http"):
+                    p.keyboard.insert_text(rec)         # linkove odjednom, kao nalepljene
+                else:
+                    p.keyboard.type(rec, delay=random.randint(18, 45))
+                if random.random() < 0.08:
+                    p.wait_for_timeout(random.randint(300, 1200))
 
     def prijavljen(self) -> bool:
         ok = self.otvori_objave()
@@ -438,12 +484,8 @@ class Pregledac:
         fc.value.set_files(slika)
         p.wait_for_timeout(6000)
         polje.click()
-        for i, red in enumerate(tekst.split("\n")):
-            if i:
-                p.keyboard.press("Enter")
-            if red:
-                p.keyboard.insert_text(red)
-        p.wait_for_timeout(1500)
+        self.kucaj(tekst)
+        p.wait_for_timeout(random.randint(2000, 5000))
         upisano = polje.inner_text()
         if tekst.split("\n")[0][:40] not in upisano:
             self.snimak("tekst")
@@ -451,6 +493,7 @@ class Pregledac:
         dugme = p.locator("ytd-backstage-post-dialog-renderer #submit-button button, #submit-button button").first
         if not dugme.count():
             dugme = p.get_by_role("button", name=re.compile(r"^Post$")).first
+        self.proveri_zastitu()
         dugme.click()
         for _ in range(30):
             p.wait_for_timeout(2000)
@@ -502,12 +545,24 @@ def petlja():
             sada = datetime.now(BG)
             s = stanje()
             dan = f"{sada:%Y-%m-%d}"
+            if s.get("prijava") is False and not KOLACICI.exists():
+                time.sleep(600)                  # čeka novu prijavu; ne pokušava ništa (zaštita naloga)
+                continue
+            danas = [k for k, v in s.get("termini", {}).items() if k.startswith(dan) and v == "objavljeno"]
+            poslednja = s.get("poslednja_objava")
             for hhmm in SATI:
                 h, m = map(int, hhmm.split(":"))
-                t = sada.replace(hour=h, minute=m, second=0, microsecond=0)
+                pomak = int(hashlib.sha256(f"{dan}{hhmm}".encode()).hexdigest(), 16) % (POMAK_MIN + 1)
+                t = sada.replace(hour=h, minute=m, second=0, microsecond=0) + timedelta(minutes=pomak)
                 kljuc = f"{dan} {hhmm}"
                 if sada < t or kljuc in s.get("termini", {}):
                     continue
+                if len(danas) >= MAKS_DNEVNO:
+                    s.setdefault("termini", {})[kljuc] = "preskočeno: dnevni maksimum"
+                    sacuvaj(s)
+                    continue
+                if poslednja and sada - datetime.fromisoformat(poslednja) < timedelta(minutes=RAZMAK_MIN):
+                    continue                     # sačekaj razmak, termin ostaje otvoren do KASNI_MIN
                 if (sada - t) > timedelta(minutes=KASNI_MIN):
                     s.setdefault("termini", {})[kljuc] = "propušteno"
                     sacuvaj(s)
@@ -527,13 +582,15 @@ def petlja():
                         s2["prijava"] = False
                         sacuvaj(s2)
                 s = stanje()
-                if ishod == "objavljeno" or s["pokusaji"].get(kljuc, 0) >= 3:
+                if ishod == "objavljeno":
+                    s["poslednja_objava"] = datetime.now(BG).isoformat()
+                if ishod == "objavljeno" or s["pokusaji"].get(kljuc, 0) >= POKUSAJA or "PRIJAVA" in ishod:
                     s.setdefault("termini", {})[kljuc] = ishod
                     s["termini"] = dict(list(s["termini"].items())[-100:])
                     sacuvaj(s)
                 log.info("Objave %s (%s): %s", kljuc, vrsta, ishod)
                 if ishod != "objavljeno":
-                    pauza = 600                  # sledeći pokušaj istog termina za 10 minuta
+                    pauza = 900                  # sledeći pokušaj istog termina za 15 minuta
                 break                            # jedan termin po krugu
         except Exception as ex:
             log.warning("Objave petlja: %s", ex)
