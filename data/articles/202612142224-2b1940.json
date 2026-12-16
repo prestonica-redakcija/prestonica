@@ -40,7 +40,7 @@
   "adnoc premija januar"
  ],
  "published": "2026-12-14T21:24:32.409201+00:00",
- "updated": "2026-12-15T21:43:13.313181+00:00",
+ "updated": "2026-12-16T08:53:04.926964+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -71,6 +71,18 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/256711/nafta-najjeftinija-od-avgusta-brent-pao-na-84-dolara/vest",
    "title": "Nafta najjeftinija od avgusta: Brent pao na 84 dolara, evo šta obara cene",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4452656-cene-nafte-na-berzama-i-dalje-u-porastu",
+   "title": "Cene nafte na berzama i dalje u porastu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1681249/poskupela-nafta-barel-brenta-skocio-83-dolara-fokusu-jedna-stvar",
+   "title": "POSKUPELA NAFTA: Barel Brenta skočio na 83 dolara - u fokusu jedna stvar",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -78,7 +90,9 @@
   "CENE NAFTE PONOVO U PORASTU: Brent skočio na 85 dolara po barelu, novi napadi na tankere u Ormuskom moreuzu uzdrmali tržište",
   "Cene nafte blago porasle nakon drastičnog pada prošle nedelje, Brent oko 85 dolara",
   "Cene nafte blago porasle nakon drastičnog pada prošle nedelje, Brent oko 85 dolara",
-  "Nafta najjeftinija od avgusta: Brent pao na 84 dolara, evo šta obara cene"
+  "Nafta najjeftinija od avgusta: Brent pao na 84 dolara, evo šta obara cene",
+  "Cene nafte na berzama i dalje u porastu",
+  "POSKUPELA NAFTA: Barel Brenta skočio na 83 dolara - u fokusu jedna stvar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +105,6 @@
   "alt": "red and white ship on sea under cloudy sky during daytime",
   "link": "https://unsplash.com/@blackspeaker93"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }

@@ -40,7 +40,7 @@
   "džered batler napušta zvezdu"
  ],
  "published": "2026-12-16T05:39:37.479589+00:00",
- "updated": "2026-12-16T05:39:37.479589+00:00",
+ "updated": "2026-12-16T08:53:04.926964+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -53,11 +53,18 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4452363-gde-gledati-utakmicu-crvena-zvezda-panatinaikos-u-17-kolu-evrolige",
    "title": "Gde gledati utakmicu Crvena zvezda - Panatinaikos u 17. kolu Evrolige",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/kosarka/306915/kosarkasi-crvene-zvezde-veceras-gostuju-panatinaikosu-u-17-kolu-evrolige/vest",
+   "title": "Košarkaši Crvene zvezde večeras gostuju Panatinaikosu u 17. kolu Evrolige",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "VEČITI ZA FINALE: Odbojkaši Partizana u revanš utakmici polufinala Kupa Srbije dočekuju Crvenu zvezdu",
-  "Gde gledati utakmicu Crvena zvezda - Panatinaikos u 17. kolu Evrolige"
+  "Gde gledati utakmicu Crvena zvezda - Panatinaikos u 17. kolu Evrolige",
+  "Košarkaši Crvene zvezde večeras gostuju Panatinaikosu u 17. kolu Evrolige"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Muzej_FK_Crvena_zvezda.jpg",
   "alt": "Partizan i Crvena zvezda igraju revanš polufinala Kupa Srbije u odbojci"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
