@@ -149,6 +149,23 @@ function mount(root, opt) {
     v2.muted = false; play(v2); v2.classList.add('on');
   }
 
+  /* ---------- reč po reč (karaoke) ----------
+     Titl sa "w" (vreme svake reči) se crta kao <span> po reči; reč koja se upravo izgovara je žuta
+     i ostaje žuta dok ne krene sledeća. Bez "w" titl je običan tekst. */
+  function reciHTML(c) {
+    const tok = String(c.t || '').split(/\s+/).filter(Boolean);
+    if (!Array.isArray(c.w) || c.w.length !== tok.length) return esc(c.t);
+    return tok.map(w => `<span class="k">${esc(w)}</span>`).join(' ');
+  }
+  function zutaRec(box, c, t) {
+    if (!Array.isArray(c.w) || !c.w.length) return;
+    let i = -1;
+    for (let k = 0; k < c.w.length; k++) { if (c.w[k][0] <= t + 0.05) i = k; else break; }
+    if (box._zuta === i && box._cue === c) return;
+    box._zuta = i; box._cue = c;
+    box.querySelectorAll('.k').forEach((s, k) => s.classList.toggle('on', k === i));
+  }
+
   /* ---------- titlovi uživo ----------
      Rezija piše titlove sa vremenom od početka snimka; plejer kasni za salom, pa titl stigne na vreme. */
   let cues = [], capURL = '', capT = null;
@@ -164,12 +181,13 @@ function mount(root, opt) {
     const t = opt.demoTitlovi ? ((Date.now() - demoT0) / 1000) % (cues[cues.length - 1].do + 2) : el.vid.currentTime; let c = null;
     for (let i = cues.length - 1; i >= 0; i--) { if (cues[i].od <= t + 0.15) { c = cues[i]; break; } }
     if (c && t < c.do + 0.6) {
-      const h = (c.jezik ? `<em>${esc(c.jezik.slice(0, 2).toUpperCase())} → SR</em>` : '') + esc(c.t);
+      const h = (c.jezik ? `<em>${esc(c.jezik.slice(0, 2).toUpperCase())} → SR</em>` : '') + reciHTML(c);
       if (el.capt.dataset.h !== h) { el.capt.dataset.h = h; el.capt.innerHTML = h; }
+      zutaRec(el.capt, c, t);
       el.cap.classList.add('on');
     } else el.cap.classList.remove('on');
     root.classList.toggle('capon', el.cap.classList.contains('on'));
-  }, 150);
+  }, 60);
   let demoT0 = Date.now();
   if (opt.demoTitlovi) cues = opt.demoTitlovi;
 
@@ -286,9 +304,10 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
     if (!a.paused && vCues.length) for (let i = vCues.length - 1; i >= 0; i--) { if (vCues[i].od <= t + 0.05) { c = vCues[i]; break; } }
     const on = !!(c && t < c.do);
     const sp = box.firstElementChild;
-    if (on && sp.dataset.t !== c.t) { sp.dataset.t = c.t; sp.textContent = c.t; }
+    if (on && sp.dataset.t !== c.t) { sp.dataset.t = c.t; sp.innerHTML = reciHTML(c); }
+    if (on) zutaRec(sp, c, t);
     box.classList.toggle('on', on);
-  }, 100);
+  }, 60);
 
   function klipovi() {
     const v = root.querySelector('video.clip'); if (!v) return;

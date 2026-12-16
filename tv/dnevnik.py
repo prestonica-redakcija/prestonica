@@ -483,6 +483,48 @@ def za_ekran(t: str) -> str:
     return _EKRAN_RE.sub(lambda m: _EKRAN[m.group(0)], t)
 
 
+def vreme_reci(tekst: str, reci: list) -> list[list[float]]:
+    """Vreme [početak, kraj] za svaku reč teksta titla (tekst.split()), da program može da oboji reč koja se
+    upravo izgovara. reci = [(reč, početak, kraj), ...] kako su stvarno izgovorene. Kad se broj reči slaže,
+    vreme je tačno; kad je titl preveden ili prepravljen, reči se raspoređuju po dužini preko stvarnog
+    govora (pauze ostaju pauze)."""
+    tok = tekst.split()
+    reci = [(str(w[0]), float(w[1]), float(w[2])) for w in reci if str(w[0]).strip()]
+    if not tok or not reci:
+        return []
+    if len(tok) == len(reci):
+        return [[round(s, 2), round(max(e, s), 2)] for _, s, e in reci]
+    # raspon slova -> vreme iz stvarnog govora; ono što padne u pauzu kreće sa sledećom izgovorenom reči
+    delovi, poz = [], 0
+    for w, s, e in reci:
+        delovi.append((poz, poz + len(w), s, max(e, s)))
+        poz += len(w) + 1
+    def t_od(f: float) -> float:
+        x = f * delovi[-1][1]
+        for x0, x1, t0, t1 in delovi:
+            if x < x0:
+                return t0
+            if x <= x1:
+                return t0 if x1 == x0 else t0 + (t1 - t0) * (x - x0) / (x1 - x0)
+        return delovi[-1][3]
+    # svaka reč kreće tačno kad počinje neka stvarno izgovorena reč (najbliža po proceni, redom),
+    # da žuta reč skače u ritmu glasa, a ne usred reči ili tokom pauze
+    ukupno, out, poz, j = len(" ".join(tok)), [], 0, -1
+    for w in tok:
+        t = t_od(poz / ukupno)
+        if len(tok) <= len(reci):
+            j = min(range(j + 1, len(reci) - (len(tok) - len(out) - 1)), key=lambda k: abs(reci[k][1] - t))
+            t = reci[j][1]
+        elif out:   # prevod duži od govora: po proceni, samo redom
+            t = max(t, out[-1][0])
+        out.append([round(t, 2), 0.0])
+        poz += len(w) + 1
+    for a, b in zip(out, out[1:]):
+        a[1] = b[0]
+    out[-1][1] = round(max(reci[-1][2], out[-1][0]), 2)
+    return out
+
+
 def natpisi(znakovi: list[str], pocetak: list[float], kraj: list[float], maks: int = 86) -> list[dict]:
     """Od vremena svakog slova (ElevenLabs with-timestamps) pravi titlove: do dva reda, cela misao,
     sečeno na kraju rečenice, pa na zarezu, pa ispred veznika; nikad jedna-dve reči same."""
@@ -502,7 +544,7 @@ def natpisi(znakovi: list[str], pocetak: list[float], kraj: list[float], maks: i
     cues, cur = [], []
     def zatvori():
         if cur:
-            cues.append({"od": round(cur[0][1], 2), "do": round(cur[-1][2], 2), "t": za_ekran(" ".join(w[0] for w in cur))})
+            cues.append({"od": round(cur[0][1], 2), "do": round(cur[-1][2], 2), "t": za_ekran(" ".join(w[0] for w in cur)), "_r": list(cur)})
     for k, w in enumerate(reci):
         cur.append(w)
         duz = len(" ".join(x[0] for x in cur))
@@ -523,13 +565,15 @@ def natpisi(znakovi: list[str], pocetak: list[float], kraj: list[float], maks: i
     sp = []
     for c in cues:
         if sp and (len(c["t"].split()) <= 2 or len(sp[-1]["t"].split()) <= 2) and len(sp[-1]["t"]) + len(c["t"]) < maks + 10:
-            sp[-1] = {"od": sp[-1]["od"], "do": c["do"], "t": sp[-1]["t"] + " " + c["t"]}
+            sp[-1] = {"od": sp[-1]["od"], "do": c["do"], "t": sp[-1]["t"] + " " + c["t"], "_r": sp[-1]["_r"] + c["_r"]}
         else:
             sp.append(c)
     for a, b in zip(sp, sp[1:]):
         a["do"] = min(b["od"], a["do"] + 0.35)
     if sp:
         sp[-1]["do"] += 0.4
+    for c in sp:
+        c["w"] = vreme_reci(c["t"], c.pop("_r"))   # reč po reč, za žutu reč koja se upravo čita
     return sp
 
 
