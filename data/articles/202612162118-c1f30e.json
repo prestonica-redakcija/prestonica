@@ -38,7 +38,7 @@
   "barič fabrika nesreća poginuli"
  ],
  "published": "2026-12-16T20:18:35.056287+00:00",
- "updated": "2026-12-16T20:33:30.814593+00:00",
+ "updated": "2026-12-16T21:03:09.094548+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -51,11 +51,46 @@
    "url": "https://www.novosti.rs/vesti/politika/1681496/saslusan-gasic-dao-izjavu-svojstvu-gradjanina-povodom-izjave-baricu",
    "title": "SASLUŠAN GAŠIĆ: Dao izjavu u svojstvu građanina povodom izjave o Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4453132-gasic-saslusan-sam-u-upravi-kriminalisticke-policije-u-svojstvu-gradjanina",
+   "title": "Gašić: Saslušan sam u Upravi kriminalističke policije u svojstvu građanina",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1681496/saslusan-gasic-povom-izjave-baricu-dao-sam-izjavu-svojstvu-gradjanina-gradjani-porodice-stradalih-moraju-znati-sta-dogodilo",
+   "title": "SASLUŠAN GAŠIĆ POVOM IZJAVE O BARIČU: \"Dao sam izjavu u svojstvu građanina, građani i porodice stradalih moraju znati šta se dogodilo\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/307147/gasic-dao-sam-izjavu-sam-u-svojstvu-gradanina-u-vezi-sa-eksplozijom-u-baricu/vest",
+   "title": "Gašić: Dao sam izjavu sam u svojstvu građanina u vezi sa eksplozijom u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635380/oglasio-se-gasic-potvrdjujem-da-sam-danas-u-upravi-kriminalisticke-policije-dao-izjavu",
+   "title": "Oglasio se Gašić: \"Potvrđujem da sam danas u Upravi kriminalističke policije dao izjavu\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/gasic-saslusan-sam-u-svojstvu-gradjanina/",
+   "title": "Gašić: Saslušan sam u svojstvu građanina",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Bratislav Gašić dao izjavu u MUP-u u svojstvu građanina",
-  "SASLUŠAN GAŠIĆ: Dao izjavu u svojstvu građanina povodom izjave o Bariču"
+  "SASLUŠAN GAŠIĆ: Dao izjavu u svojstvu građanina povodom izjave o Bariču",
+  "Gašić: Saslušan sam u Upravi kriminalističke policije u svojstvu građanina",
+  "SASLUŠAN GAŠIĆ POVOM IZJAVE O BARIČU: \"Dao sam izjavu u svojstvu građanina, građani i porodice stradalih moraju znati šta se dogodilo\"",
+  "Gašić: Dao sam izjavu sam u svojstvu građanina u vezi sa eksplozijom u Bariču",
+  "Oglasio se Gašić: \"Potvrđujem da sam danas u Upravi kriminalističke policije dao izjavu\"",
+  "Gašić: Saslušan sam u svojstvu građanina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,6 +102,6 @@
   "local": true,
   "alt": "Bratislav Gašić dao izjavu u MUP-u zbog reči o mogućoj diverziji u Bariču"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }

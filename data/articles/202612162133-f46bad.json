@@ -40,17 +40,31 @@
   "da li će beograđani imati grejanje"
  ],
  "published": "2026-12-16T20:33:30.814593+00:00",
- "updated": "2026-12-16T20:33:30.814593+00:00",
+ "updated": "2026-12-16T21:03:09.094548+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://biznis.telegraf.rs/info-biz/4453126-cupic-ako-srbijagas-ne-odustane-od-naplate-duga-beogradskim-elektranama-sazvacu-savet-za-bezbednost",
    "title": "Čupić: Ako Srbijagas ne odustane od naplate duga Beogradskim elektranama sazvaću Savet za bezbednost",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1681497/cupic-ako-srbijagas-odustane-naplate-duga-beogradskim-elektranama-sazvacu-savet-nacionalnu-bezbednost",
+   "title": "ČUPIĆ: Ako Srbijagas ne odustane od naplate duga Beogradskim elektranama sazvaću Savet za nacionalnu bezbednost",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/prekid-grejanja-je-pitanje-nacionalne-bezbednosti/",
+   "title": "Aleksandar Čupić: \"Potencijalni prekid grejanja usred zime zbog duga Beogradskih elektrana je pitanje nacionalne bezbednosti\"",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Čupić: Ako Srbijagas ne odustane od naplate duga Beogradskim elektranama sazvaću Savet za bezbednost"
+  "Čupić: Ako Srbijagas ne odustane od naplate duga Beogradskim elektranama sazvaću Savet za bezbednost",
+  "ČUPIĆ: Ako Srbijagas ne odustane od naplate duga Beogradskim elektranama sazvaću Savet za nacionalnu bezbednost",
+  "Aleksandar Čupić: \"Potencijalni prekid grejanja usred zime zbog duga Beogradskih elektrana je pitanje nacionalne bezbednosti\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +76,7 @@
   "local": false,
   "alt": "a view of a city skyline with a river in the foreground",
   "link": "https://unsplash.com/@joshmccausland"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
