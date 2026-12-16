@@ -21,7 +21,7 @@ KADAR = _ucitaj_kadar()
 W, H, FPS = 1080, 1920, 30
 NAVY = (13, 23, 48); INK = (6, 11, 26); WHITE = (255, 255, 255)
 STEEL = (150, 168, 206); MUTED = (104, 120, 158); LINE = (34, 50, 92)
-SAFE_TOP, SAFE_BOT, SAFE_RIGHT, MX = 262, 1480, 930, 70
+SAFE_TOP, SAFE_BOT, SAFE_RIGHT, MX = 262, 1480, 870, 150  # brend.py "reel" (Daniel 9.12.: iPhone odseca ~98 px, ikone desno od x 870)
 IMG_H = 1240
 FI = "/usr/share/fonts/opentype/inter/"; FD = "/usr/share/fonts/truetype/dejavu/"
 def _f(paths, s):
@@ -32,7 +32,15 @@ DISP = lambda s: _f([FI + "InterDisplay-Bold.otf", FD + "DejaVuSans-Bold.ttf"], 
 SEMI = lambda s: _f([FI + "Inter-SemiBold.otf", FD + "DejaVuSans-Bold.ttf"], s)
 MED = lambda s: _f([FI + "Inter-Medium.otf", FD + "DejaVuSans.ttf"], s)
 REG = lambda s: _f([FI + "Inter-Regular.otf", FD + "DejaVuSans.ttf"], s)
-WORDM = lambda s: _f([FD + "DejaVuSerif-Bold.ttf"], s)
+def WORDM(s):  # 17.12. jedinstveni brend: Playfair Display ExtraBold kao TV i rils v2 (brend.py)
+    import os as _o
+    for _d in ("/mnt/project-files/redakcija-alati/fonts", _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "fonts")):
+        _p = _o.path.join(_d, "PlayfairDisplay-latin.woff2")
+        if _o.path.exists(_p):
+            try:
+                _f2 = ImageFont.truetype(_p, s); _f2.set_variation_by_name(b"ExtraBold"); return _f2
+            except Exception: pass
+    return ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", s)
 
 SPEC = json.load(open(sys.argv[1]))
 ACC = (56, 78, 134) if SPEC.get("hronika") else (214, 38, 56)

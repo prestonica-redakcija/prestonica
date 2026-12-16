@@ -1,7 +1,7 @@
 /* Prestonica TV: grafika kanala, crtana na 1920x1080.
    Isti fajl koristi i program na serveru (program/index.html) i pregled u Artifacts.
    Motiv iz znaka: teget krug, beli prsten, serifno P, crvena tačka, bela linija sa crvenim krajem. */
-.ptv{--navy:#0b1430;--navy2:#13204a;--ink:#fff;--red:#e0283e;--red2:#ff5468;--amber:#f2b233;--mut:#aab6d3;--m:96px;
+.ptv{--navy:#0d1730;--navy2:#13204a;--ink:#fff;--red:#d62638;--red2:#ff5468;--amber:#f2b233;--mut:#aab6d3;--m:96px;
   position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;color:var(--ink);background:#050913;
   font-family:"Inter Tight","Inter",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
 .ptv *{box-sizing:border-box}
@@ -12,7 +12,7 @@
 /* pozadine */
 .ptv .bgimg{position:absolute;inset:-4%;background-size:cover;background-position:center;animation:ptv-kb 28s ease-in-out infinite alternate}
 @keyframes ptv-kb{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.08) translate3d(-1.5%,-1%,0)}}
-.ptv .stage{position:absolute;inset:0;background:radial-gradient(1100px 760px at 82% 22%,#1c2f68 0,#0b1430 52%,#050913 100%)}
+.ptv .stage{position:absolute;inset:0;background:radial-gradient(1100px 760px at 82% 22%,#1c2f68 0,#0d1730 52%,#050913 100%)}
 .ptv .stage::after{content:"";position:absolute;right:-260px;top:-260px;width:1100px;height:1100px;border-radius:50%;border:2px solid rgba(255,255,255,.06);box-shadow:0 0 0 90px rgba(255,255,255,.015),0 0 0 180px rgba(255,255,255,.01)}
 .ptv .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,9,19,.62) 0,rgba(5,9,19,0) 20%,rgba(5,9,19,0) 58%,rgba(5,9,19,.88) 100%)}
 .ptv video.src{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000;opacity:0;transition:opacity .8s}
@@ -37,7 +37,7 @@
 .ptv .clk{padding:0 22px;font:600 30px/1 "Inter Tight";font-variant-numeric:tabular-nums;letter-spacing:.01em}
 
 /* traka vesti */
-.ptv .tick{position:absolute;left:0;right:0;bottom:0;height:78px;display:flex;z-index:7;background:#0b1430}
+.ptv .tick{position:absolute;left:0;right:0;bottom:0;height:78px;display:flex;z-index:7;background:#0d1730}
 .ptv .tick::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#fff 0 78%,var(--red) 78% 100%)}
 .ptv .tick .lab{flex:none;display:flex;align-items:center;gap:14px;padding:4px 30px 0 var(--m);font:800 25px "Inter Tight";letter-spacing:.08em;background:var(--red)}
 .ptv .tick .lab .mark{width:40px;height:40px}
@@ -87,7 +87,7 @@
 
 /* pauza: vesti */
 .ptv .nw .bgimg{inset:-4% -4% -4% 36%}
-.ptv .nw .fade{position:absolute;inset:0;background:linear-gradient(90deg,#0b1430 0,#0b1430 38%,rgba(11,20,48,.78) 52%,rgba(11,20,48,0) 72%),linear-gradient(0deg,rgba(5,9,19,.75),transparent 42%)}
+.ptv .nw .fade{position:absolute;inset:0;background:linear-gradient(90deg,#0d1730 0,#0d1730 38%,rgba(13,23,48,.78) 52%,rgba(13,23,48,0) 72%),linear-gradient(0deg,rgba(5,9,19,.75),transparent 42%)}
 .ptv .nw .txt{position:absolute;left:var(--m);top:262px;width:930px}
 .ptv .chips{display:flex;gap:14px;align-items:center}
 .ptv .rub{display:inline-flex;align-items:center;height:44px;padding:0 16px;font:800 22px/1 "Inter Tight";background:var(--red);border-radius:8px}
@@ -110,7 +110,7 @@
 .ptv .tl::before{content:"";position:absolute;left:157px;top:14px;bottom:30px;width:2px;background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.05))}
 .ptv .tl .ev{position:relative;display:grid;grid-template-columns:130px 56px 1fr;align-items:start;margin-bottom:30px}
 .ptv .tl .t{font:700 30px "Inter Tight";font-variant-numeric:tabular-nums;color:var(--red2)}
-.ptv .tl .dot{width:18px;height:18px;margin:9px 0 0 19px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(11,20,48,1),0 0 0 8px rgba(255,255,255,.2)}
+.ptv .tl .dot{width:18px;height:18px;margin:9px 0 0 19px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(13,23,48,1),0 0 0 8px rgba(255,255,255,.2)}
 .ptv .tl .x{font:600 32px/1.25 "Inter Tight"}
 .ptv .tl .x small{display:block;font:500 23px/1.3 "Inter Tight";color:var(--mut);margin-top:4px}
 .ptv .clipbox{position:absolute;right:var(--m);top:300px;width:720px;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 80px -30px rgba(0,0,0,.7)}
@@ -155,7 +155,7 @@
 
 /* ident: prelaz između ekrana */
 .ptv .ident{position:absolute;inset:0;z-index:20;display:grid;place-items:center;pointer-events:none;visibility:hidden}
-.ptv .ident .pane{position:absolute;inset:0;background:radial-gradient(900px 600px at 50% 50%,#1a2b60,#0b1430 60%,#050913);clip-path:circle(0 at 50% 50%)}
+.ptv .ident .pane{position:absolute;inset:0;background:radial-gradient(900px 600px at 50% 50%,#1a2b60,#0d1730 60%,#050913);clip-path:circle(0 at 50% 50%)}
 .ptv .ident .lk{position:relative;display:flex;align-items:center;gap:34px;opacity:0}
 .ptv .ident .mark{width:200px;height:200px}
 .ptv .ident .wm b{font-size:84px}
@@ -300,9 +300,9 @@
 /* repriza: snimak sednice (ne uživo) */
 .ptv .since.rec i{background:var(--amber);border-radius:2px}
 .ptv .ident.rec .band{background:linear-gradient(90deg,#b27a0f,var(--amber))}
-.ptv .ident.rec .band b{color:#0b1430}
-.ptv .ident.rec .band b i{background:#0b1430;animation:none;border-radius:4px}
-.ptv .ident.rec .band span{color:#0b1430}
+.ptv .ident.rec .band b{color:#0d1730}
+.ptv .ident.rec .band b i{background:#0d1730;animation:none;border-radius:4px}
+.ptv .ident.rec .band span{color:#0d1730}
 
 /* reč po reč: reč koja se upravo izgovara je žuta (kao titlovi na Instagramu) */
 .ptv .capt .k,.ptv .vcap .k{transition:color .08s linear}
@@ -350,7 +350,7 @@
 .ptv .dn-wall .lay .it.osoba .fg:not(.cov){background-position:72% center}
 
 /* Dnevnik: kartice u ekranu (citat, broj, mapa) */
-.ptv .dn-wall .lay .it.kart{background:radial-gradient(120% 90% at 20% 10%,#1b2b63,#0b1430 60%,#070d20)}
+.ptv .dn-wall .lay .it.kart{background:radial-gradient(120% 90% at 20% 10%,#1b2b63,#0d1730 60%,#070d20)}
 .ptv .dn-wall .cit{position:absolute;inset:0;padding:70px 90px 80px 120px;display:flex;flex-direction:column;justify-content:center}
 .ptv .dn-wall .cit i{position:absolute;left:44px;top:74px;font:800 220px/1 "Playfair Display",Georgia,serif;color:var(--red);font-style:normal;opacity:.9}
 .ptv .dn-wall .cit q{quotes:none;font:600 46px/1.28 "Playfair Display",Georgia,serif;color:#fff;text-wrap:balance;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
