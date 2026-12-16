@@ -34,7 +34,7 @@
   "kurs evra decembar 2026"
  ],
  "published": "2026-12-15T17:00:03.645239+00:00",
- "updated": "2026-12-16T02:11:37.161907+00:00",
+ "updated": "2026-12-16T17:05:11.293693+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -59,13 +59,20 @@
    "url": "https://biznis.telegraf.rs/info-biz/4452523-srednji-kurs-dinara-za-evro-u-sredu-1177860-dinara",
    "title": "Srednji kurs dinara za evro u sredu 117,7860 dinara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257821-devizni-kurs-evro-sutra-117-78-dinara",
+   "title": "Devizni kurs: Evro sutra 117,78 dinara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Devizni kurs: Evro sutra 117,78 dinara - najslabija vrednost dinara ove godine",
   "Dinar će sutra imati najslabiju vrednosti prema evru ove godine",
   "Srednji kurs dinara za evro u sredu 117,7860 dinara",
-  "Srednji kurs dinara za evro u sredu 117,7860 dinara"
+  "Srednji kurs dinara za evro u sredu 117,7860 dinara",
+  "Devizni kurs: Evro sutra 117,78 dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Beograd_-_Narodna_banka_Srbije_(44377815534).jpg",
   "alt": "Kurs dinara: evro sutra 117,7860 dinara, najslabija vrednost dinara ove godine"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
