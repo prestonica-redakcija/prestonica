@@ -46,6 +46,7 @@ import requests
 
 import dnevnik as DN
 from naslov import Naslov
+from dogadjaji import Dogadjaji
 
 log = logging.getLogger("tv")
 TZ = ZoneInfo("Europe/Belgrade")
@@ -226,10 +227,14 @@ def rucno() -> dict | None:
     return None
 
 
+SVE_NAJAVE: list[dict] = []   # svi zakazani prenosi zvaničnih kanala (za prenose događaja, dogadjaji.py)
+
+
 def pogledaj_kanale() -> tuple[dict | None, dict | None]:
-    """Vraća (prenos uživo, najava u narednih 60 min)."""
+    """Vraća (prenos uživo, najava u narednih 60 min); sve zakazane upisuje u SVE_NAJAVE."""
     uzivo = rucno()
     najava = None
+    sve = []
     for cid, izvor, kratko in KANALI:
         nadjeni = []
         stavke = []
@@ -254,9 +259,11 @@ def pogledaj_kanale() -> tuple[dict | None, dict | None]:
             n["izvor"], n["kratko"] = izvor, kratko
             if n["status"] == "live" and not uzivo:
                 uzivo = n
-            elif n["status"] == "upcoming" and n["pocetak"] and timedelta(0) < n["pocetak"] - sad() < timedelta(minutes=60):
-                if not najava or n["pocetak"] < najava["pocetak"]:
+            elif n["status"] == "upcoming" and n["pocetak"]:
+                sve.append(n)
+                if timedelta(0) < n["pocetak"] - sad() < timedelta(minutes=60) and (not najava or n["pocetak"] < najava["pocetak"]):
                     najava = n
+    SVE_NAJAVE[:] = sorted(sve, key=lambda n: n["pocetak"])
     return uzivo, najava
 
 
@@ -1059,6 +1066,8 @@ def glavna():
     rpz = Reprize()
     rp = None                     # repriza koja je sada na programu
     nsl = Naslov(claude)          # naslov i opis prenosa na YouTube-u prate temu
+    dg = Dogadjaji(nsl, claude)   # poseban zakazani prenos za svaki događaj, pored 24/7 kanala
+    nsl.iskljuci = dg.ids
 
     while True:
         try:
@@ -1166,6 +1175,7 @@ def glavna():
                        dnevnik=dnv.dn, dnevnik_od=iso(dnv.na_programu()) if stanje == "dnevnik" else None,
                        **({} if stanje == "uzivo" else {"govornik": None}))
             nsl.korak(stanje, dog if (prenos or naj or rp) else None, sledeci, rpz.d.get("red", []), sad())
+            dg.korak(SVE_NAJAVE, uz, dnevni_red)
         except Exception as e:
             log.exception("Greška u krugu: %s", e)
         time.sleep(20)
