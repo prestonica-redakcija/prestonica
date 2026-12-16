@@ -26,36 +26,11 @@ jobs:
           TV_SERVER: ${{ secrets.TV_SERVER }}
           TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
         run: |
+          # proba (Daniel odobrio 16.12.): ponovo pokreni samo Chromium programa (emiter ga sam podiže za ~3 s)
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv pkill -f -- '--kiosk'" || true
+          sleep 60
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "uptime; nproc; top -bn1 -o %CPU | head -20; cd /opt/prestonica/tv && docker compose exec -T tv sh -c 'pactl list sinks short; ffmpeg -nostdin -loglevel error -f pulse -i tv.monitor -t 30 -ac 2 -ar 48000 -y /tmp/izlaz.wav; ffmpeg -nostdin -hide_banner -i /tmp/izlaz.wav -af silencedetect=n=-45dB:d=0.15,astats=metadata=0:reset=0 -f null - 2>&1 | grep -E \"silence_|Peak level|RMS level|Number of samples|Zero crossings rate|Flat_factor|Peak count\" | head -40'"
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv cat /tmp/izlaz.wav" > izlaz.wav
-          cat > test.sh <<'SKRIPTA'
-          D=$(ls -td /data/snimak/*/ | head -1)
-          S=$(ls -t "$D"d*.ts | head -12 | tail -8 | sort | tr '\n' '|' | sed 's/|$//')
-          rm -rf /data/snimak/zz-test; mkdir -p /data/snimak/zz-test && cd /data/snimak/zz-test
-          ffmpeg -nostdin -loglevel error -y -i "concat:$S" -c copy -f hls -hls_time 4 -hls_list_size 0 -hls_playlist_type vod -hls_segment_filename 's%03d.ts' s.m3u8
-          ffmpeg -nostdin -loglevel error -y -i "concat:$S" -c:v copy -c:a aac -b:a 128k -ar 48000 -ac 1 -f hls -hls_time 4 -hls_list_size 0 -hls_playlist_type vod -hls_segment_filename 'm%03d.ts' m.m3u8
-          ffmpeg -nostdin -loglevel error -y -i "concat:$S" -vn -ac 1 -ar 48000 /tmp/t_ref.wav
-          D2=$(ls -td /data/snimak/*/ | grep -v zz-test | head -1); S2=$(ls -t "$D2"d*.ts | head -20 | sort | tr '\n' '|' | sed 's/|$//'); ffmpeg -nostdin -loglevel error -y -i "concat:$S2" -vn -ac 1 -ar 48000 /tmp/t_sn.wav
-          ffprobe -v error -show_entries stream=codec_name,profile,sample_rate,channels -of compact s000.ts m000.ts
-          cat > t.html <<'HTML'
-          <html><body><video id=v autoplay></video><script src="/hls.min.js"></script><script>
-          const v=document.getElementById('v'),src=location.hash.slice(1),h=new Hls();h.loadSource(src);h.attachMedia(v);v.muted=false;v.play().catch(()=>{});
-          </script></body></html>
-          HTML
-          M=$(pactl load-module module-null-sink sink_name=test); echo "test modul $M"
-          Xvfb :98 -screen 0 1920x1080x24 -nolisten tcp & XP=$!; sleep 1
-          for k in s m p; do
-            ffmpeg -nostdin -loglevel error -f pulse -i test.monitor -t 40 -ac 1 -ar 48000 -y /tmp/t_$k.wav & CP=$!
-            P=$(mktemp -d); DISPLAY=:98 PULSE_SINK=test timeout 42 chromium --no-sandbox --user-data-dir="$P" --autoplay-policy=no-user-gesture-required --no-first-run --disable-dev-shm-usage "$( [ $k = p ] && echo http://127.0.0.1:8090/ || echo http://127.0.0.1:8090/snimak/zz-test/t.html#/snimak/zz-test/$k.m3u8 )" >/dev/null 2>&1 &
-            wait $CP; sleep 3
-          done
-          kill $XP 2>/dev/null
-          [ -n "$M" ] && pactl unload-module "$M"; pactl set-default-sink tv; pactl list sinks short
-          rm -rf /data/snimak/zz-test; ls -la /tmp/t_*.wav
-          SKRIPTA
-          scp -i ~/.ssh/tv test.sh root@"$TV_SERVER":/opt/prestonica/tv/podaci/test.sh
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv bash /data/test.sh" || true
-          for f in t_ref t_s t_m t_p t_sn; do ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv cat /tmp/$f.wav" > $f.wav || true; done
           # poređenje: zvuk koji snimač upisuje (posle filtera) i isti trenutak u originalu sa YouTube-a
           cat > uporedi.sh <<'SKRIPTA'
           D=$(ls -td /data/snimak/*/ | head -1); V=$(basename "$D")
