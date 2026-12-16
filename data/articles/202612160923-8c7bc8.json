@@ -40,17 +40,38 @@
   "nameštanje mečeva osijek"
  ],
  "published": "2026-12-16T08:23:16.772197+00:00",
- "updated": "2026-12-16T08:23:16.772197+00:00",
+ "updated": "2026-12-16T08:38:25.141003+00:00",
  "sources": [
   {
    "name": "Sport Klub",
    "url": "https://sportklub.rs/tenis/atp/skandal-hrvatska-tenis-suspenzije-namestanje-meceva-ostre-kazne/",
    "title": "Bivši direktor TS Hrvatske suspendovan na 18, a igrač na 5 godina",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/tenis/1681228/veliki-skandal-potresa-hrvatsku-zbog-namestanja-meceva-suspenzije-5-18-godina",
+   "title": "Veliki skandal potresa Hrvatsku zbog nameštanja mečeva, suspenzije na 5 i 18 godina",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/tenis/vesti/293978/hrvat-kaznjen-18-godina-delio-pozivnice-teniserima-koji-su-namestali-meceve/vest",
+   "title": "Hrvat kažnjen 18 godina! Delio pozivnice teniserima koji su nameštali mečeve",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/tenis/skandal-potresao-balkan-hrvatski-celnik-suspendovan-na-18-godina-namestao-meceve-za-kriminalnu-mrezu/",
+   "title": "Skandal potresao Balkan: Hrvatski čelnik suspendovan na 18 godina, nameštao mečeve za kriminalnu mrežu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Bivši direktor TS Hrvatske suspendovan na 18, a igrač na 5 godina"
+  "Bivši direktor TS Hrvatske suspendovan na 18, a igrač na 5 godina",
+  "Veliki skandal potresa Hrvatsku zbog nameštanja mečeva, suspenzije na 5 i 18 godina",
+  "Hrvat kažnjen 18 godina! Delio pozivnice teniserima koji su nameštali mečeve",
+  "Skandal potresao Balkan: Hrvatski čelnik suspendovan na 18 godina, nameštao mečeve za kriminalnu mrežu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +83,7 @@
   "local": false,
   "alt": "blue tennis court",
   "link": "https://unsplash.com/@rkdamedia"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

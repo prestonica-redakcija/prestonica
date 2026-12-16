@@ -44,7 +44,7 @@
   "košava danas"
  ],
  "published": "2026-12-15T06:20:02.006238+00:00",
- "updated": "2026-12-16T08:23:16.772197+00:00",
+ "updated": "2026-12-16T08:38:25.141003+00:00",
  "sources": [
   {
    "name": "N1",
@@ -147,6 +147,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1635227/vremenska-prognoza-do-kraja-decembra",
    "title": "Temperature idu i do 15 stepeni: Vremenska prognoza do kraja decembra",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4452647-bice-i-do-20-stepeni-nakon-jutrosnjeg-minusa-i-mraza-zapadnu-srbiju-ocekuje-veliki-preokret-poznato-i-kad",
+   "title": "Biće i do 20 stepeni! Nakon jutrošnjeg minusa i mraza, Zapadnu Srbiju očekuje veliki preokret, poznato i kad",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635235/jutros-mraz-u-sjenici",
+   "title": "Mraz okovao ovaj deo Srbije, ali stiže nagli preokret: Biće čak 20 stepeni, objavljeno i kada",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -166,7 +178,9 @@
   "Ujutru oblačno, popodne razvedravanje, najviša dnevna temperatura 12 stepeni",
   "U Srbiji jutarnji mraz i magla, tokom dana razvedravanje i temperatura do 12 stepeni",
   "Vremenska prognoza za sredu, 16. decembar: Temperatura do 12 stepeni",
-  "Temperature idu i do 15 stepeni: Vremenska prognoza do kraja decembra"
+  "Temperature idu i do 15 stepeni: Vremenska prognoza do kraja decembra",
+  "Biće i do 20 stepeni! Nakon jutrošnjeg minusa i mraza, Zapadnu Srbiju očekuje veliki preokret, poznato i kad",
+  "Mraz okovao ovaj deo Srbije, ali stiže nagli preokret: Biće čak 20 stepeni, objavljeno i kada"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -179,7 +193,7 @@
   "alt": "green trees covered with fog",
   "link": "https://unsplash.com/@filipz"
  },
- "novo_od_pisanja": 7,
+ "novo_od_pisanja": 9,
  "boost": 1.6,
  "prepisano": "2026-12-15T23:57:10.737876+00:00",
  "verzija": 3

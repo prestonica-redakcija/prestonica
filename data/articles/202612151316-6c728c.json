@@ -37,7 +37,7 @@
   "eporezi obrazac olz"
  ],
  "published": "2026-12-15T12:16:45.790303+00:00",
- "updated": "2026-12-15T12:31:40.578562+00:00",
+ "updated": "2026-12-16T08:38:25.141003+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -56,12 +56,19 @@
    "url": "https://www.espreso.co.rs/vesti/ekonomija/1635121/za-preduzetnike-i-preduzetnike-poljoprivrednike-danas-istice-rok-za-isplatu-licne-zarade",
    "title": "Važno obaveštenje za dve grupe građana Srbije: Danas ističe važan rok, evo i za šta",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635231/vba-nismo-nadlezni-za-bezbednost-fabrike-eksploziva-prva-iskra",
+   "title": "Važno obaveštenje Vojnobezbednosne agencije Srbije!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Važno za preduzetnike i poljoprivrednike: Danas ističe rok za prijavu isplate lične zarade",
   "Danas ističe rok za obaveštenje o ličnoj zaradi za preduzetnike i poljoprivrednike",
-  "Važno obaveštenje za dve grupe građana Srbije: Danas ističe važan rok, evo i za šta"
+  "Važno obaveštenje za dve grupe građana Srbije: Danas ističe važan rok, evo i za šta",
+  "Važno obaveštenje Vojnobezbednosne agencije Srbije!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,6 +81,6 @@
   "alt": "person using MacBook",
   "link": "https://unsplash.com/@christinhumephoto"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
