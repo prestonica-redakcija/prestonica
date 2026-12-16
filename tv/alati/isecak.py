@@ -70,7 +70,7 @@ def naslovi() -> dict:
             if isinstance(x, dict):
                 vid = x.get("id") or x.get("src")
                 if isinstance(vid, str) and YT_ID.match(vid) and x.get("naslov"):
-                    out[vid] = {"naslov": x.get("naslov"), "izvor": x.get("kratko") or x.get("izvor", "")}
+                    out[vid] = {"naslov": x.get("naslov"), "kanal": x.get("kratko") or x.get("izvor", "")}
     return out
 
 
@@ -99,7 +99,7 @@ def spisak():
         dl = delovi(d.name)
         poc = (d / "pocetak.txt").read_text().strip() if (d / "pocetak.txt").exists() else ""
         out.append({"id": d.name, "pocetak": poc, "trajanje_s": round(dl[-1][0] + dl[-1][1]) if dl else 0,
-                    "naslov": n.get(d.name, {}).get("naslov", ""), "izvor": n.get(d.name, {}).get("izvor", ""),
+                    "naslov": n.get(d.name, {}).get("naslov", ""), "kanal": n.get(d.name, {}).get("kanal", ""),
                     "prepis": any((d / x).exists() for x in ("titlovi.json", "prepis.jsonl")),
                     "izmenjen": datetime.fromtimestamp(d.stat().st_mtime).isoformat(timespec="minutes")})
     return {"snimci": out}
@@ -155,7 +155,7 @@ def preuzmi(url: str, od: float | None, do: float | None, izlaz: Path, zvuk: boo
                            capture_output=True, text=True, timeout=120)
         p = r.stdout.strip().split("\t")
         if len(p) == 5:
-            info = dict(zip(("naslov", "autor", "trajanje_s", "datum", "url"), (json.loads(x) for x in p)))
+            info = dict(zip(("naslov", "autor", "trajanje_videa_s", "datum", "url"), (json.loads(x) for x in p)))
     except Exception:
         pass
     sek = []
@@ -206,8 +206,8 @@ def iseci(izvor: str, od: str | None, do: str | None, zvuk: bool):
         raise SystemExit("Nema izlaznog fajla")
     tr = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(izlaz)],
                         capture_output=True, text=True).stdout.strip()
-    return {"fajl": naziv, "izvor": izvor, "od": o, "do": d, "nacin": nacin, "trajanje_s": float(tr or 0),
-            "bajtova": izlaz.stat().st_size, **info}
+    return {**info, "fajl": naziv, "izvor": izvor, "od": o, "do": d, "nacin": nacin, "trajanje_s": float(tr or 0),
+            "bajtova": izlaz.stat().st_size}
 
 
 def main(a: list[str]):
