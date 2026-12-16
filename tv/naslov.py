@@ -49,6 +49,7 @@ class Naslov:
         self.claude = claude                 # fn(prompt, model, maks) -> dict | None, za temu iz dnevnog reda
         self.kljuc, self.poslednje, self.pristup, self.istice = None, 0.0, None, 0.0
         self.id, self.teme = None, {}
+        self.iskljuci = lambda: set()        # prenosi događaja (dogadjaji.py): njih ne diramo
         self.cid, self.tajna = os.environ.get("YT_CLIENT_ID"), os.environ.get("YT_CLIENT_SECRET")
 
     def spreman(self) -> bool:
@@ -68,10 +69,10 @@ class Naslov:
 
     def _prenos(self, h: dict) -> str | None:
         r = requests.get(f"{API}/liveBroadcasts", headers=h, timeout=20,
-                         params={"part": "id", "broadcastStatus": "active", "broadcastType": "all"})
+                         params={"part": "id", "broadcastStatus": "active", "broadcastType": "all", "maxResults": 10})
         r.raise_for_status()
-        it = r.json().get("items") or []
-        return it[0]["id"] if it else None
+        it = [x["id"] for x in r.json().get("items") or [] if x["id"] not in self.iskljuci()]
+        return it[0] if it else None
 
     def _upisi(self, naslov: str, opis: str, oznake: list[str]):
         h = {"Authorization": f"Bearer {self._token()}"}

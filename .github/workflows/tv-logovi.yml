@@ -8,8 +8,9 @@ on:
 jobs:
   logovi:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
       - name: Logovi
         env:
           TV_SERVER: ${{ secrets.TV_SERVER }}
@@ -20,6 +21,15 @@ jobs:
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose ps && docker compose logs --tail ${REDOVA//[^0-9]/} 2>&1 | grep -v -i 'dbus\|gpu\|fontconfig' ; ls -la /opt/prestonica/tv; docker compose exec -T tv sh -c 'ls -R /data/dnevnik | head -40; df -h /data | tail -1'" \
             | sed -E 's/(key=|xi-api-key[": ]+|live2\/)[A-Za-z0-9_-]+/\1***/g'
+      - name: Test prenosa događaja (privremeno)
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "mkdir -p /opt/prestonica/tv/podaci/dgtest"
+          scp -i ~/.ssh/tv tv/dogadjaji.py tv/alati/test_dogadjaj.py root@"$TV_SERVER":/opt/prestonica/tv/podaci/dgtest/
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv python3 /data/dgtest/test_dogadjaj.py 2>&1" \
+            | sed -E 's/(key=|live2\/)[A-Za-z0-9_-]+/\1***/g'
       - name: Zvuk i opterećenje
         if: ${{ inputs.zvuk == 'da' }}
         env:
