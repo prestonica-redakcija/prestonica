@@ -38,17 +38,24 @@
   "stanje na putevima srbije"
  ],
  "published": "2026-12-15T14:15:58.862816+00:00",
- "updated": "2026-12-15T14:15:58.862816+00:00",
+ "updated": "2026-12-16T02:41:13.066208+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/306733/izmene-saobracaja-do-17-decembra-zbog-radova-od-petlje-sirig-do-petlje-nsad-sever/vest",
    "title": "Izmene saobraćaja do 17. decembra zbog radova od petlje Sirig do petlje N.Sad sever",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4452525-izmene-saobracaja-do-17-decembra-zbog-radova-od-petlje-sirig-do-petlje-nsad-sever",
+   "title": "Izmene saobraćaja do 17. decembra zbog radova od petlje Sirig do petlje Novi Sad sever",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Izmene saobraćaja do 17. decembra zbog radova od petlje Sirig do petlje N.Sad sever"
+  "Izmene saobraćaja do 17. decembra zbog radova od petlje Sirig do petlje N.Sad sever",
+  "Izmene saobraćaja do 17. decembra zbog radova od petlje Sirig do petlje Novi Sad sever"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Petlja_Dobanovci_-_Ni%C5%A1_-_Budapest.jpg",
   "alt": "Zatvorena vozna traka od petlje Sirig do Novog Sada sever do 17. decembra"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
