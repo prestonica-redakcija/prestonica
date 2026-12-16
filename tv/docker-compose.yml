@@ -7,3 +7,12 @@ services:
     volumes:
       - ./podaci:/data
       - ../config:/config:ro
+  # YouTube objave (Posts) na @prestonica, 5 dnevno: tv/objave/objave.py
+  objave:
+    build: .
+    restart: always
+    shm_size: 512mb
+    env_file: .env
+    command: ["python3", "-m", "objave.objave"]
+    volumes:
+      - ./podaci:/data

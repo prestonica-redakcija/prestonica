@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Kartica za YouTube objavu u zajednici (Posts) kanala @prestonica, 1080x1080.
 
-Upotreba: python3 yt_kartica.py spec.json izlaz.jpg
+Upotreba: python3 kartica.py spec.json izlaz.jpg  (ili iz koda: kartica.napravi(spec, izlaz))
 spec.json:
 {
   "kicker": "BARIČ · DAN 5",            # crvena traka iznad naslova, velika slova
@@ -22,14 +22,21 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W = H = 1080
 NAVY = (13, 23, 48); INK = (6, 11, 26); WHITE = (255, 255, 255)
 STEEL = (150, 168, 206); MUTED = (120, 136, 172); LINE = (40, 58, 102); RED = (214, 38, 56)
-FI = "/usr/share/fonts/opentype/inter/"; FD = "/usr/share/fonts/truetype/dejavu/"
+import os as _os
+FI = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "fonts") + "/"   # Inter (SIL OFL), uz kod
+FD = "/usr/share/fonts/truetype/dejavu/"
 MESECI = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar", "decembar"]
 MX = 72
 FOTO_H = 660
 
 
 def F(name, s):
-    return ImageFont.truetype(name, s)
+    # na serveru (Debian paket fonts-inter) nema Inter Display: tada obični Inter iste debljine
+    import os
+    for kand in (name, name.replace("InterDisplay-", "Inter-"), FD + "DejaVuSans-Bold.ttf"):
+        if os.path.exists(kand):
+            return ImageFont.truetype(kand, s)
+    return ImageFont.load_default()
 
 
 DISPX = lambda s: F(FI + "InterDisplay-ExtraBold.otf", s)
@@ -78,10 +85,12 @@ def cover(img, w, h, fokus=(0.5, 0.42)):
 
 
 def main():
-    spec = json.load(open(sys.argv[1], encoding="utf-8"))
-    out = sys.argv[2]
+    napravi(json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2])
+
+
+def napravi(spec: dict, out: str) -> str:
     if not spec.get("foto"):
-        sys.exit("VIZUAL OBAVEZAN: kartica mora imati pravu fotografiju (foto)")
+        raise ValueError("VIZUAL OBAVEZAN: kartica mora imati pravu fotografiju (foto)")
     img = Image.new("RGB", (W, H), NAVY)
 
     foto = Image.open(spec["foto"]).convert("RGB")
@@ -163,8 +172,8 @@ def main():
     d.text((W - MX - dw, fy - 6), datum, font=REG(22), fill=MUTED)
     if y > fy - 34:
         print(f"UPOZORENJE: sadržaj prelazi u podnožje (y={y}); skrati naslov ili brojeve", file=sys.stderr)
-    img.save(out, quality=92)
-    print(out)
+    img.save(out, quality=90)
+    return out
 
 
 if __name__ == "__main__":
