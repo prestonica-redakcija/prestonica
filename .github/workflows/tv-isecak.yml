@@ -1,0 +1,59 @@
+# Prestonica TV server kao "preuzimač" za redakciju: isečci, zvuk i prepisi sa servera (YouTube preko
+# kućnog proxy-ja, ili iz snimaka koje server već ima). Rutine ga pokreću preko tools/tv_isecak.sh.
+# Rezultat je artefakt "isecak-<oznaka>" (čuva se 3 dana).
+name: Prestonica TV isečak
+run-name: "isečak ${{ inputs.oznaka }} ${{ inputs.radnja }} ${{ inputs.izvor }}"
+on:
+  workflow_dispatch:
+    inputs:
+      radnja: { description: "spisak | prepis | isecak | zvuk", default: "spisak" }
+      izvor: { description: "YouTube id ili link (YouTube, X, Instagram, TikTok...)", default: "" }
+      od: { description: "od (sekunde, mm:ss ili h:mm:ss)", default: "" }
+      do: { description: "do", default: "" }
+      oznaka: { description: "jedinstvena oznaka poziva (da rutina nađe svoj run)", default: "rucno" }
+concurrency:
+  group: "tv-isecak-${{ inputs.oznaka }}"
+  cancel-in-progress: false
+jobs:
+  isecak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Na serveru
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+          RADNJA: ${{ inputs.radnja }}
+          IZVOR: ${{ inputs.izvor }}
+          OD: ${{ inputs.od }}
+          DO: ${{ inputs.do }}
+          OZNAKA: ${{ inputs.oznaka }}
+        run: |
+          set -euo pipefail
+          case "$RADNJA" in spisak|prepis|isecak|zvuk) ;; *) echo "nepoznata radnja"; exit 1;; esac
+          # samo bezbedni znakovi idu u komandu na serveru
+          cisto() { printf '%s' "$1" | tr -cd 'A-Za-z0-9_.:/?=&%~+@-' | cut -c1-500; }
+          I=$(cisto "$IZVOR"); O=$(cisto "$OD" | tr -cd '0-9:.'); D=$(cisto "$DO" | tr -cd '0-9:.')
+          Z=$(printf '%s' "$OZNAKA" | tr -cd 'A-Za-z0-9_-' | cut -c1-40); Z=${Z:-rucno}
+          mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
+          ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
+          S="ssh -i $HOME/.ssh/tv root@$TV_SERVER"
+          ARGS="$RADNJA"; [ -n "$I" ] && ARGS="$ARGS '$I'"; [ -n "$O$D" ] && ARGS="$ARGS '${O:--}' '${D:--}'"
+          rc=0
+          $S "cd /opt/prestonica/tv && docker compose exec -T -e OZNAKA=$Z tv python3 /tv/alati/isecak.py $ARGS" \
+            | sed -E 's#://[^/ @]+@#://***@#g' || rc=$?
+          mkdir -p izlaz
+          for f in $($S "ls /opt/prestonica/tv/podaci/isecci/izlaz/$Z/ 2>/dev/null"); do
+            scp -q -i ~/.ssh/tv "root@$TV_SERVER:/opt/prestonica/tv/podaci/isecci/izlaz/$Z/$f" izlaz/
+          done
+          $S "rm -rf /opt/prestonica/tv/podaci/isecci/izlaz/$Z" || true
+          ls -la izlaz
+          exit $rc
+      - name: Sačuvaj
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: "isecak-${{ inputs.oznaka }}"
+          path: izlaz/
+          retention-days: 3
+          if-no-files-found: ignore
