@@ -129,6 +129,7 @@ class Dogadjaji:
                     "claude-haiku-5-5", 400) or {}
                 if j.get("udica"):
                     t = {k: str(j.get(k) or "").strip() for k in ("udica", "sta", "red1", "red2")}
+                    t["ok"] = True
             except Exception as e:
                 log.info("Događaji tema: %s", e)
         t["udica"] = skrati(t["udica"], 40).upper()
@@ -298,6 +299,22 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
                     except Exception as e:
                         self.greska_t = time.time()
                         log.info("Događaji zakazivanje: %s", e)
+                    break
+
+            # 1b) tema nije uspela (Claude nije odgovorio): ponovo, pa novi naslov, opis i sličica
+            for x in self.d["dog"].values():
+                if not x.get("kraj") and not x.get("relej_od") and not x["tema"].get("ok") and \
+                        time.time() - x.get("tema_t", 0) > 600:
+                    x["tema_t"] = time.time()
+                    t = self._tema(x)
+                    if t.get("ok"):
+                        x["tema"] = t
+                        poc = _dt(x["pocetak"])
+                        self._api("PUT", "videos", params={"part": "snippet"}, json={"id": x["bid"], "snippet": {
+                            "title": self._naslov(x), "description": self._opis(x), "categoryId": "25",
+                            "defaultLanguage": "sr", "defaultAudioLanguage": "sr"}})
+                        self._postavi_slicicu(x, f"UŽIVO {poc.astimezone(TZ):%H:%M}")
+                        log.info("Događaji: nova tema za %s: %s", x["bid"], self._naslov(x))
                     break
 
             # 2) koji događaj je sada na programu
