@@ -319,7 +319,11 @@ VEZA = ["-reconnect", "1", "-reconnect_streamed", "1", "-reconnect_on_network_er
 # Zvuk sale (merenje 16.12.): stari lanac je podizao pauze ~12 dB (šuškanje papira, udarci u mikrofon postaju glasni),
 # a izlaz posle pregledača je imao vrhove iznad 0 dB (pucketanje). Sada: adeclick skida udarce/pucketanja,
 # afftdn spušta šum prostorije (~12 dB tiše pauze), dynaudnorm sporije i blaže, limiter sa rezervom 3 dB.
-ZVUK = os.environ.get("ZVUK_FILTER", "highpass=f=90,adeclick,afftdn=nr=12:nf=-50:tn=1,"
+# 16.12. uveče: Daniel i dalje čuje šuškanje u pozadini (postoji već u signalu sale). RNNoise (arnndn, neuronska mreža
+# koja propušta samo govor; model somnolent-hogwash = "snimak" šum / "govor" signal, bez autorskih prava) skida šum
+# između reči: pauze -63 dB umesto -49 dB kod originala iste jačine. ~5 % jednog jezgra.
+MODEL = Path(__file__).with_name("modeli") / "sh.rnnn"
+ZVUK = os.environ.get("ZVUK_FILTER", f"highpass=f=80,arnndn=m={MODEL},"
                       "dynaudnorm=f=500:g=31:p=0.6:m=4,alimiter=limit=0.7:level=disabled")
 
 
