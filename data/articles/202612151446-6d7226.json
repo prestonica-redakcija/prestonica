@@ -44,17 +44,31 @@
   "račun za pomoć barič"
  ],
  "published": "2026-12-15T13:46:08.302148+00:00",
- "updated": "2026-12-15T13:46:08.302148+00:00",
+ "updated": "2026-12-16T09:22:53.665802+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/srbija/politika/256651/vlada-donela-nove-mere-za-gradane-u-baricu/vest",
    "title": "Vlada donela nove mere za građane pogođene eksplozijom u Bariču: Plaćeno odsustvo uz punu naknadu zarade",
    "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/radnicima-iz-barica-30-dana-placenog-odsustva-i-puna-naknada-zarade/",
+   "title": "Radnicima iz Bariča 30 dana plaćenog odsustva i puna naknada zarade",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/zaposleni-iz-barica-imace-pravo-na-placeno-odsustvo-i-pun-iznos-plate-tokom-bolovanja",
+   "title": "Zaposleni iz Bariča imaće pravo na plaćeno odsustvo i pun iznos plate tokom bolovanja",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Vlada donela nove mere za građane pogođene eksplozijom u Bariču: Plaćeno odsustvo uz punu naknadu zarade"
+  "Vlada donela nove mere za građane pogođene eksplozijom u Bariču: Plaćeno odsustvo uz punu naknadu zarade",
+  "Radnicima iz Bariča 30 dana plaćenog odsustva i puna naknada zarade",
+  "Zaposleni iz Bariča imaće pravo na plaćeno odsustvo i pun iznos plate tokom bolovanja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +80,7 @@
   "local": false,
   "alt": "a village in the middle of a valley with mountains in the background",
   "link": "https://unsplash.com/@thestefankostic"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
