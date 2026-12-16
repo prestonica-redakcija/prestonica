@@ -219,7 +219,7 @@ ${!d.snimak && d.pocetak_prenosa ? `<div class="since"><i></i><span>${esc(d.krat
 <div class="brk">${pauzaRed()}</div>
 <div class="rzt enter" style="right:var(--m)"><div class="big clamp1">${esc(r.naslov || 'Do sada u Skupštini')}</div></div>
 <div class="tl enter" style="width:${c || r.slika ? 960 : 1728}px">${(r.dogadjaji || []).slice(0, 4).map(e => `<div class="ev"><div class="t">${esc(e.t)}</div><div class="dot"></div><div class="x"><span class="clamp2">${esc(e.naslov)}</span>${e.opis ? `<small class="clamp1">${esc(e.opis)}</small>` : ''}</div></div>`).join('')}</div>
-${c ? `<div class="clipbox"><video class="clip" playsinline></video><p><b>${ico('play')}<em class="ct"></em></b><span class="cc"></span></p></div>`
+${c ? `<div class="clipbox"><video class="clip" playsinline></video><p><b>${ico('play')}<em class="cit"></em></b><span class="cc"></span></p></div>`
     : r.slika ? `<div class="clipbox"><div class="ph" style="${bg(r.slika)}"></div><p><b>${ico('play')}Snimak</b><span>${esc(r.slika_opis || 'Iz sale Narodne skupštine')}</span></p></div>` : ''}`; },
     posle() { const r = S.rezime || {}; const ims = (r.isecci || []).length || (r.klipovi || []).length; const n = ims ? 2 : 3; return `
 <div class="stage"></div>
@@ -276,6 +276,23 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
     const n = document.createElement('div');
     n.className = 'it kb' + (j % 4) + (x.ime ? ' osoba' : '');
     n.style.setProperty('--kb', (traje / 1000 + 1.4) + 's');
+    if (x.t === 'citat') {
+      n.classList.add('kart');
+      n.innerHTML = `<div class="cit"><i>“</i><q>${esc(x.tekst)}</q><div class="ko">${x.lik ? `<span class="lk" style="background-image:url('${img(x.lik).replace(/'/g, '%27')}')"></span>` : ''}<p><b>${esc(x.ko)}</b>${x.uloga ? `<small>${esc(x.uloga)}</small>` : ''}</p></div></div>`;
+      return n;
+    }
+    if (x.t === 'broj') {
+      n.classList.add('kart');
+      n.innerHTML = `<div class="br"><b>${esc(x.vrednost)}</b><span></span><p>${esc(x.opis)}</p></div>`;
+      return n;
+    }
+    if (x.t === 'mapa') {
+      // naša mapa: samo kopno i more (Natural Earth, javno dobro), bez granica i bez tuđih natpisa; crvena tačka sa imenom mesta
+      n.classList.add('kart');
+      n.innerHTML = `<div class="mp fg"><canvas width="1400" height="800"></canvas><div class="pin"><i></i><b>${esc(x.naziv)}</b></div></div>`;
+      crtajMapu(n.querySelector('canvas'), x.lat, x.lon);
+      return n;
+    }
     if (x.t === 'video') {
       const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.src = putanja(x.src); n.appendChild(v); play(v);
     } else {
@@ -285,6 +302,29 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
     }
     if (x.ime) n.insertAdjacentHTML('beforeend', `<div class="os"><b>${esc(x.ime)}</b>${x.uloga ? `<span>${esc(x.uloga)}</span>` : ''}</div>`);
     return n;
+  }
+  let kopno = null;
+  async function crtajMapu(cv, lat, lon) {
+    try { kopno = kopno || fetch(base + 'kopno.json').then(r => r.json()); const P = await kopno;
+      const g = cv.getContext('2d'), W = cv.width, H = cv.height, k = 256 * 2 ** 6 / (2 * Math.PI);
+      const my = f => Math.log(Math.tan(Math.PI / 4 + f * Math.PI / 360));
+      const cx = lon * Math.PI / 180, cy = my(lat);
+      const X = x => W / 2 + (x * Math.PI / 180 - cx) * k, Y = y => H / 2 - (my(Math.max(-85, Math.min(85, y))) - cy) * k;
+      const sea = g.createRadialGradient(W / 2, H / 2, 40, W / 2, H / 2, W * .7); sea.addColorStop(0, '#0d1838'); sea.addColorStop(1, '#040814');
+      g.fillStyle = sea; g.fillRect(0, 0, W, H);
+      g.strokeStyle = 'rgba(255,255,255,.05)'; g.lineWidth = 1;
+      for (let d = -180; d <= 180; d += 2) { g.beginPath(); g.moveTo(X(d), 0); g.lineTo(X(d), H); g.stroke(); }
+      for (let d = -80; d <= 80; d += 2) { g.beginPath(); g.moveTo(0, Y(d)); g.lineTo(W, Y(d)); g.stroke(); }
+      g.fillStyle = '#34498f'; g.strokeStyle = 'rgba(170,195,255,.7)'; g.lineWidth = 1.5;
+      for (const c of P) {
+        let minx = 1e9, maxx = -1e9, miny = 1e9, maxy = -1e9;
+        for (let i = 0; i < c.length; i += 2) { const px = X(c[i]), py = Y(c[i + 1]); if (px < minx) minx = px; if (px > maxx) maxx = px; if (py < miny) miny = py; if (py > maxy) maxy = py; }
+        if (maxx < 0 || minx > W || maxy < 0 || miny > H) continue;
+        g.beginPath(); for (let i = 0; i < c.length; i += 2) g[i ? 'lineTo' : 'moveTo'](X(c[i]), Y(c[i + 1])); g.closePath(); g.fill(); g.stroke();
+      }
+      const gl = g.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, 260); gl.addColorStop(0, 'rgba(224,40,62,.28)'); gl.addColorStop(1, 'rgba(224,40,62,0)');
+      g.fillStyle = gl; g.fillRect(0, 0, W, H);
+    } catch (e) {}
   }
   function zid(L) {
     clearTimeout(zidT); zidRec = null;
