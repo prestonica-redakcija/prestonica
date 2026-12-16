@@ -42,7 +42,7 @@
   "beogradski sajam evakuisane porodice"
  ],
  "published": "2026-12-15T08:18:46.579922+00:00",
- "updated": "2026-12-16T10:22:22.833794+00:00",
+ "updated": "2026-12-16T10:52:26.596105+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -73,6 +73,12 @@
    "url": "https://nova.rs/vesti/hronika/apel-mup-srbije-ne-bacajte-petarde-i-ne-ispaljujte-vatromet/",
    "title": "Apel MUP Srbije: Ne bacajte petarde i ne ispaljujte vatromet",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4452763-oglasio-se-mup-zbog-tragedije-u-baricu-ne-bacajte-petarde-i-vatromet-jak-prasak-vraca-bolna-secanja",
+   "title": "Oglasio se MUP zbog tragedije u Bariču: \"Ne bacajte petarde i vatromet, jak prasak vraća bolna sećanja!\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -80,7 +86,8 @@
   "\"Deca na sajmu vrište i plaču od zvuka petardi\" Potresan apel bahatim građanima nakon eksplozije u Bariču",
   "Iznenadni zvuk eksplozije uznemirava građane, a posebno decu: Izbegavati vatromet i petarde zbog tragedije u Bariču",
   "MUP OBJAVIO VAŽAN APEL GRAĐANIMA NAKON EKSPLOZIJE U BARIČU: Praznike proslavite bez petardi i vatrometa – pokažimo solidarnost nakon tragedije (foto)",
-  "Apel MUP Srbije: Ne bacajte petarde i ne ispaljujte vatromet"
+  "Apel MUP Srbije: Ne bacajte petarde i ne ispaljujte vatromet",
+  "Oglasio se MUP zbog tragedije u Bariču: \"Ne bacajte petarde i vatromet, jak prasak vraća bolna sećanja!\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,6 +99,6 @@
   "local": true,
   "alt": "Beograd: apel da se ne bacaju petarde i vatromet zbog dece povređene u Bariču"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
