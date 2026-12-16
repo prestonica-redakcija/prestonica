@@ -70,6 +70,11 @@ for _k in (os.environ.get("KANALI") or KANALI_PODRAZUMEVANO).split(","):
     _d = [x.strip() for x in _k.split(":")]
     if _d[0]:
         KANALI.append((_d[0], _d[1] if len(_d) > 1 else "prenos uživo", _d[2] if len(_d) > 2 else "Uživo"))
+# Teren (config/teren.yaml, u kontejneru /config): studenti, zborovi, stranke, institucije koji sami prenose.
+# Proveravaju se ređe (TEREN_PERIOD) i samo preko YouTube API-ja, da ne opterete proxy; idu posle KANALI.
+TEREN_FAJL = Path(os.environ.get("TEREN", "/config/teren.yaml"))
+TEREN_PERIOD = int(os.environ.get("TEREN_PERIOD", "1200"))
+TEREN_PO_KRUGU = 8
 TITLOVI = os.environ.get("TITLOVI", "1") != "0"
 KASNJENJE = int(os.environ.get("KASNJENJE", "30"))     # sekundi koliko program kasni za salom (titlovi)
 # 15.12.: "Prestonica anker B": stariji i ozbiljniji, izabrao Daniel (stari: anker 1 Y7RCPt1vjS46FIfcW4BF)
@@ -265,7 +270,82 @@ def pogledaj_kanale() -> tuple[dict | None, dict | None]:
                 if timedelta(0) < n["pocetak"] - sad() < timedelta(minutes=60) and (not najava or n["pocetak"] < najava["pocetak"]):
                     najava = n
     SVE_NAJAVE[:] = sorted(sve, key=lambda n: n["pocetak"])
+    t = teren_uzivo()
+    if not uzivo and t:
+        uzivo = t
     return uzivo, najava
+
+
+_TEREN: list[tuple[str, str, str]] | None = None
+_TEREN_T: dict[str, float] = {}
+_TEREN_UZIVO: dict = {}
+
+
+def teren_kanali() -> list[tuple[str, str, str]]:
+    """YouTube kanali iz config/teren.yaml sa tv: true, redom iz fajla, bez onih koji su već u KANALI."""
+    try:
+        import yaml
+        d = yaml.safe_load(TEREN_FAJL.read_text()) or {}
+    except Exception as e:
+        log.info("Teren: %s", e)
+        return []
+    vec, out = {c for c, _, _ in KANALI}, []
+    for lista in d.values():
+        for x in lista or []:
+            cid = str((x or {}).get("youtube") or "")
+            if x.get("tv") is True and re.match(r"^UC[A-Za-z0-9_-]{22}$", cid) and cid not in vec:
+                vec.add(cid)
+                out.append((cid, f"kanal: {x.get('ime', '')}", str(x.get("ime", "Teren"))))
+    log.info("Teren: %d kanala za prenose", len(out))
+    return out
+
+
+def teren_uzivo() -> dict | None:
+    """Prenos uživo sa terena: svaki kanal se proveri na TEREN_PERIOD, najviše TEREN_PO_KRUGU kanala po krugu,
+    sva videa u jednom API pozivu (bez yt-dlp rezerve). Pronađeni prenos se prati dok traje."""
+    global _TEREN
+    if os.environ.get("TEREN_TV", "1") == "0" or not os.environ.get("YOUTUBE_API_KEY"):
+        return None
+    if _TEREN is None:
+        _TEREN = teren_kanali()
+    if _TEREN_UZIVO:
+        try:
+            it = yt_api([_TEREN_UZIVO["id"]])
+            if it and it[0]["snippet"].get("liveBroadcastContent") == "live":
+                return dict(_TEREN_UZIVO)
+        except Exception as e:
+            log.info("Teren API: %s", e)
+            return dict(_TEREN_UZIVO)
+        log.info("Teren: prenos %s završen", _TEREN_UZIVO["id"])
+        _TEREN_UZIVO.clear()
+    sada = time.time()
+    na_redu = [k for k in _TEREN if sada - _TEREN_T.get(k[0], 0) >= TEREN_PERIOD][:TEREN_PO_KRUGU]
+    if not na_redu:
+        return None
+    ids, kanal = [], {}
+    for cid, izvor, kratko in na_redu:
+        _TEREN_T[cid] = sada
+        kanal[cid] = (izvor, kratko)
+        ids += rss(cid)[:5]
+    stavke = []
+    for i in range(0, len(ids), 50):
+        try:
+            stavke += yt_api(ids[i:i + 50])
+        except Exception as e:
+            log.info("Teren API: %s", e)
+    redosled = {c: n for n, (c, _, _) in enumerate(_TEREN)}
+    zivi = [it for it in stavke if it["snippet"].get("liveBroadcastContent") == "live" and it["snippet"].get("channelId") in kanal]
+    if not zivi:
+        return None
+    it = min(zivi, key=lambda x: redosled.get(x["snippet"]["channelId"], 999))
+    sn, ls = it["snippet"], it.get("liveStreamingDetails") or {}
+    t = ls.get("actualStartTime")
+    izvor, kratko = kanal[sn["channelId"]]
+    _TEREN_UZIVO.update({"id": it["id"], "naslov": sn.get("title", ""), "opis": sn.get("description", ""), "status": "live",
+                         "pocetak": datetime.fromisoformat(t.replace("Z", "+00:00")) if t else None,
+                         "izvor": izvor, "kratko": kratko, "teren": True})
+    log.info("Teren: uživo %s (%s)", kratko, it["id"])
+    return dict(_TEREN_UZIVO)
 
 
 CIR = str.maketrans({**dict(zip("абвгдђежзијклмнопрстћуфхцчшАБВГДЂЕЖЗИЈКЛМНОПРСТЋУФХЦЧШ",
@@ -1226,7 +1306,8 @@ def glavna():
                        dnevnik=dnv.dn, dnevnik_od=iso(dnv.na_programu()) if stanje == "dnevnik" else None,
                        **({} if stanje == "uzivo" else {"govornik": None}))
             nsl.korak(stanje, dog if (prenos or naj or rp) else None, sledeci, rpz.d.get("red", []), sad())
-            dg.korak(SVE_NAJAVE, uz, dnevni_red)
+            # za prenose sa terena se ne otvara poseban YouTube prenos događaja (samo na glavnom programu)
+            dg.korak(SVE_NAJAVE, None if (uz or {}).get("teren") else uz, dnevni_red)
             cz.korak(sn.dir if (uz or rp) and sn.radi() and sn.dir else None)
         except Exception as e:
             log.exception("Greška u krugu: %s", e)
