@@ -37,17 +37,24 @@
   "barič intenzivna nega"
  ],
  "published": "2026-12-16T12:21:32.781283+00:00",
- "updated": "2026-12-16T12:21:32.781283+00:00",
+ "updated": "2026-12-16T12:36:39.706392+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/ministarstvo-trenutno-u-bolnicama-212-pacijenata-povredjenih-u-baricu-23-na-intenzivnoj-nezi/",
    "title": "Ministarstvo: Trenutno u bolnicama 212 pacijenata povređenih u Bariču, 23 na intenzivnoj nezi",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/u-zdravstvenim-ustanovama-trenutno-212-pacijenata-iz-barica-njih-23-u-jedinicama-intenzivne-nege-ministarstvo-zdravlja-o-povredjenima/",
+   "title": "U zdravstvenim ustanovama trenutno 212 pacijenata iz Bariča, njih 23 u jedinicama intenzivne nege: Ministarstvo zdravlja o povređenima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Ministarstvo: Trenutno u bolnicama 212 pacijenata povređenih u Bariču, 23 na intenzivnoj nezi"
+  "Ministarstvo: Trenutno u bolnicama 212 pacijenata povređenih u Bariču, 23 na intenzivnoj nezi",
+  "U zdravstvenim ustanovama trenutno 212 pacijenata iz Bariča, njih 23 u jedinicama intenzivne nege: Ministarstvo zdravlja o povređenima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +65,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Barič: u bolnicama 212 povređenih, 23 pacijenta na intenzivnoj nezi"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
