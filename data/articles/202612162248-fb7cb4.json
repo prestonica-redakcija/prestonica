@@ -48,7 +48,7 @@
   "vaterpolo evrokup novi beograd"
  ],
  "published": "2026-12-16T21:48:01.172521+00:00",
- "updated": "2026-12-16T21:48:01.172521+00:00",
+ "updated": "2026-12-16T22:32:27.606679+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -67,12 +67,19 @@
    "url": "https://www.telegraf.rs/sport/ostali-sportovi/4453159-vaterpolisti-novog-beograda-savladali-splitski-jadran-u-ligi-sampiona",
    "title": "Vaterpolisti Novog Beograda pobedom u Splitu ispali iz LŠ, Radnički ubedljivo poražen, ali ide dalje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/vaterpolo/pirova-pobeda-novog-beograda-u-splitu-bezbolni-debakl-radnickog-u-denovi-590490",
+   "title": "Pirova pobeda Novog Beograda u Splitu, bezbolni debakl Radničkog u Đenovi",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Vaterpolisti Novog Beograda savladali splitski Jadran u Ligi šampiona",
   "Vaterpolisti Novog Beograda uprkos pobedi nad Jadranom u Splitu bez druge faze Lige šampiona, Radnički ubedljivo poražen",
-  "Vaterpolisti Novog Beograda pobedom u Splitu ispali iz LŠ, Radnički ubedljivo poražen, ali ide dalje"
+  "Vaterpolisti Novog Beograda pobedom u Splitu ispali iz LŠ, Radnički ubedljivo poražen, ali ide dalje",
+  "Pirova pobeda Novog Beograda u Splitu, bezbolni debakl Radničkog u Đenovi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,5 +91,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_-_The_SIV_building.jpg",
   "alt": "Vaterpolisti Novog Beograda pobedili Jadran u Splitu, ali ispali iz Lige šampiona"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
