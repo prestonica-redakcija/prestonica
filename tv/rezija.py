@@ -552,22 +552,26 @@ def izgleda_srpski(tekst: str) -> bool:
     return srp >= sum(x in STRANE_RECI for x in w)
 
 
-SRPSKI = {"srp", "hrv", "bos", "cnr", "sr", "hr", "bs", "sh", "hbs"}
+SRPSKI = {"srp", "hrv", "bos", "cnr", "sr", "hr", "bs", "sh", "hbs", "slv", "mkd"}   # slv/mkd: Scribe tako ponekad označi srpski govor
 
 
-def stt(mp3: Path) -> tuple[list[dict], str]:
-    """Prepis sa prepoznavanjem jezika: (reči sa vremenom, kod jezika)."""
+def stt(mp3: Path, jezik: str | None = None) -> tuple[list[dict], str]:
+    """Prepis sa prepoznavanjem jezika: (reči sa vremenom, kod jezika). jezik: zadati jezik umesto prepoznavanja."""
     key = os.environ.get("ELEVENLABS_KEY")
     if not key:
         return [], ""
     with open(mp3, "rb") as f:
         r = requests.post("https://api.elevenlabs.io/v1/speech-to-text", headers={"xi-api-key": key},
                           data={"model_id": os.environ.get("STT_MODEL", "scribe_v1"),
-                                "timestamps_granularity": "word", "tag_audio_events": "false"},
+                                "timestamps_granularity": "word", "tag_audio_events": "false",
+                                **({"language_code": jezik} if jezik else {})},
                           files={"file": f}, timeout=120)
     r.raise_for_status()
     j = r.json()
-    return [w for w in j.get("words", []) if w.get("type") == "word"], (j.get("language_code") or "").lower()
+    jez = (j.get("language_code") or "").lower()
+    if not jezik and jez and jez not in SRPSKI and float(j.get("language_probability") or 1) < 0.8:
+        jez += "?"                                   # nesiguran strani jezik: pozivalac odlučuje da li da ponovi na srpskom
+    return [w for w in j.get("words", []) if w.get("type") == "word"], jez
 
 
 def u_titlove(reci: list[dict]) -> list[dict]:
@@ -625,11 +629,16 @@ class Titlovi:
             return False
         # posle prekida ne vraćamo se daleko unazad: titl iza slike nikome ne treba
         if delovi[-1][0] - self.gotovo > KASNJENJE * 4:
+            log.info("Titl: preskačem %.0f s (zaostatak)", delovi[-1][0] - self.BLOK - self.gotovo)
             self.gotovo = delovi[-1][0] - self.BLOK
-        izabrani, do = [], None
+        # Blok kreće jedan deo (4 s) PRE mesta gde smo stali: reč koja je bila presečena granicom bloka
+        # sada se čuje cela, sa kontekstom. Zadržavamo samo reči od mesta gde smo stali.
+        izabrani, t0, do = [], None, None
         for i, (t, f) in enumerate(delovi[:-1]):
-            if t + 0.01 < self.gotovo:
+            if t + SEG + 0.01 < self.gotovo - 1.0:
                 continue
+            if t0 is None:
+                t0 = t
             izabrani.append(f)
             if delovi[i + 1][0] - self.gotovo >= self.BLOK:
                 do = delovi[i + 1][0]
@@ -642,14 +651,44 @@ class Titlovi:
         lista.write_text("".join(f"file '{f}'\n" for f in izabrani))
         subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista),
                         "-vn", "-ac", "1", "-ar", "16000", "-b:a", "48k", str(mp3)], timeout=60)
-        reci, jezik = [], ""
-        try:
-            reci, jezik = stt(mp3)
-        except Exception as e:
-            log.info("Titl: %s", e)
+        reci, jezik, ok = [], "", False
+        for pokusaj in range(3):
+            try:
+                reci, jezik = stt(mp3)
+                # Scribe na kratkom bloku ponekad "čuje" hrvatski/engleski u srpskom govoru i tada piše pogrešan tekst;
+                # nesiguran strani jezik usred srpske sednice -> isti blok ponovo, zadato na srpskom
+                if jezik.endswith("?"):
+                    jezik = jezik[:-1]
+                    skoro = [b["jezik"] for b in self.blokovi[-3:]]
+                    if skoro and all(x in SRPSKI for x in skoro):
+                        reci, jezik = stt(mp3, "srp")
+                ok = True
+                break
+            except Exception as e:
+                log.info("Titl (pokušaj %d): %s", pokusaj + 1, e)
+                time.sleep(2 + 3 * pokusaj)
+        if not ok and delovi[-1][0] - od < KASNJENJE:
+            return False                       # ima vremena: isti blok ponovo u sledećem krugu, ništa se ne gubi
         for w in reci:
-            w["start"] = w.get("start", 0) + od
-            w["end"] = w.get("end", 0) + od
+            w["start"] = w.get("start", 0) + t0
+            w["end"] = w.get("end", 0) + t0
+        # kraj bloka: poslednja pauza u govoru pred kraj snimka; reči posle nje idu u sledeći blok (cele)
+        kraj = min(do, reci[-1]["end"] + 0.02) if reci else do   # reč presečena krajem snimka nije u prepisu: ide u sledeći blok
+        if reci and do - reci[-1]["end"] < 0.4:
+            kraj = do - 1.5
+            for a, b in zip(reci[-2::-1], reci[:0:-1]):
+                if b["start"] < do - 4:
+                    break
+                if b["start"] - a["end"] >= 0.25:
+                    kraj = b["start"] - 0.01
+                    break
+        reci = [w for w in reci if od - 0.2 <= w["start"] < kraj]
+        # ista reč na samoj granici prepoznata u oba bloka (vremena se razlikuju za delić sekunde): samo jednom
+        pre = self.blokovi[-1]["reci"][-1] if self.blokovi and self.blokovi[-1]["reci"] else None
+        if pre and reci and reci[0]["text"].strip(" ,.?!").lower() == pre["t"].strip(" ,.?!").lower() \
+                and abs(reci[0]["start"] - pre["s"]) < 0.5:
+            reci = reci[1:]
+        do = max(kraj, od + 1.0)
         novi = u_titlove(reci)
         # svaki strani govornik dobija srpski titl: i kad je ceo blok na stranom jeziku, i kad u bloku
         # govore dvojica (npr. predsedavajući na srpskom, gost na engleskom) pa je jezik bloka prepoznat kao srpski
