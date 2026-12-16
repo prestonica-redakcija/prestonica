@@ -37,7 +37,7 @@
   "ulica alekse nenadovića napad"
  ],
  "published": "2026-12-16T17:05:11.293693+00:00",
- "updated": "2026-12-16T17:05:11.293693+00:00",
+ "updated": "2026-12-16T17:49:44.088811+00:00",
  "sources": [
   {
    "name": "N1",
@@ -50,11 +50,18 @@
    "url": "https://www.danas.rs/vesti/drustvo/otkriti-napadaca-iz-zgrade-u-kojoj-su-nase-redakcije-saopstenje-danasa-novine-nova-i-maxim-medije-video/",
    "title": "Hitno rasvetliti vandalizam i otkriti napadača iz zgrade u kojoj su naše redakcije: Saopštenje Danasa, novine Nova i Maxim medije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/nepoznati-napadac-gadjao-kamenom-redakcije/",
+   "title": "Nepoznati napadač gađao kamenom redakciju Danasa, novine Nova i Maksim medije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Kamenom na vrata zgrade u kojoj su redakcije Danasa, Nove i Maxim medije: Hitno rasvetliti vandalizam i otkriti napadača",
-  "Hitno rasvetliti vandalizam i otkriti napadača iz zgrade u kojoj su naše redakcije: Saopštenje Danasa, novine Nova i Maxim medije"
+  "Hitno rasvetliti vandalizam i otkriti napadača iz zgrade u kojoj su naše redakcije: Saopštenje Danasa, novine Nova i Maxim medije",
+  "Nepoznati napadač gađao kamenom redakciju Danasa, novine Nova i Maksim medije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "local": false,
   "alt": "grayscale photo of glass window",
   "link": "https://unsplash.com/@blanccreative"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
