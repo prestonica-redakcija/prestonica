@@ -167,9 +167,11 @@ class Server(SimpleHTTPRequestHandler):
 # ---------------------------------------------------------------- izvori: YouTube
 def rss(cid: str) -> list[str]:
     try:
-        r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=UA, timeout=15)
+        sadrzaj = DN.rss_xml(cid)
+        if not sadrzaj:
+            return []
         ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
-        return [e.findtext("yt:videoId", namespaces=ns) for e in ET.fromstring(r.content).findall("a:entry", ns)][:15]
+        return [e.findtext("yt:videoId", namespaces=ns) for e in ET.fromstring(sadrzaj).findall("a:entry", ns)][:15]
     except Exception as e:
         log.info("RSS %s: %s", cid, e)
         return []
@@ -282,6 +284,9 @@ def lepo(naslov: str, kratko: str = "") -> tuple[str, str]:
 # Izjednačavanje glasnoće: u sali su mikrofoni različito jaki (predsedavajući tih, govornik glasan).
 # dynaudnorm diže tihe delove i spušta glasne u hodu, limiter sprečava krčanje; slika ostaje netaknuta.
 # blago: samo podiže tihe mikrofone do 4x (12 dB), bez pumpanja šuma sale; highpass skida brum stola
+# ulaz sa mreže: ponovno spajanje i posle mrežne greške (YouTube često prekida dugačke veze), za SVAKI -i posebno
+VEZA = ["-reconnect", "1", "-reconnect_streamed", "1", "-reconnect_on_network_error", "1",
+        "-reconnect_on_http_error", "5xx", "-reconnect_delay_max", "20", "-rw_timeout", "30000000"]
 ZVUK = os.environ.get("ZVUK_FILTER", "highpass=f=80,dynaudnorm=f=300:g=21:p=0.7:m=4,alimiter=limit=0.89")
 
 
@@ -307,6 +312,7 @@ class Snimac:
         """od > 0 (ili snimak umesto prenosa): čita se brzinom stvarnog vremena (-re), od te sekunde snimka."""
         if self.id == vid and self.p and self.p.poll() is None:
             return
+        self.razlog_kraja(vid)
         # posle „nisi bot“ odgovora YouTube-a čeka se sve duže (2, 4, 8 ... do 30 min), da se adresa ne „spali“ upornim pitanjima
         if time.time() < getattr(self, "blok_do", 0.0):
             return
@@ -319,12 +325,12 @@ class Snimac:
                                 f"https://www.youtube.com/watch?v={vid}"), capture_output=True, text=True, timeout=90)
             uu = (r.stdout or "").strip().splitlines()[:2]
             greska = (r.stderr or "").strip().splitlines()[-2:]
-            ulaz = sum((["-re", "-ss", f"{od:.1f}", *DN.ff_proxy(x), "-i", x] for x in uu), [])
+            ulaz = sum((["-re", "-ss", f"{od:.1f}", *VEZA, *DN.ff_proxy(x), "-i", x] for x in uu), [])
             mapa = ["-map", "0:v:0", "-map", "1:a:0"] if len(uu) == 2 else []
             u = uu[0] if uu else None
         else:
             u = self.url(vid, izvor_url)
-            ulaz, mapa = [*DN.ff_proxy(u), "-i", u], []
+            ulaz, mapa = [*VEZA, *DN.ff_proxy(u), "-i", u], []
             greska = []
         if not u:
             log.warning("Ne mogu da dobijem adresu prenosa %s: %s", vid, " | ".join(greska)[-400:])
@@ -343,17 +349,46 @@ class Snimac:
         else:
             self.pocetak = datetime.fromisoformat((self.dir / "pocetak.txt").read_text().strip())
         # Nastavlja isti spisak delova posle prekida (append_list), da isečci i prepis imaju jedan vremenski tok
+        lf = self.dir / "ffmpeg.log"
+        if lf.exists() and lf.stat().st_size > 5_000_000:
+            lf.write_text("")
+        self.log = open(lf, "a")
+        self.log.write(f"--- {iso(sad())} {vid} od {od:.0f} s\n"); self.log.flush()
         self.p = subprocess.Popen(
-            ["ffmpeg", "-nostdin", "-loglevel", "error", "-reconnect", "1", "-reconnect_streamed", "1"]
+            ["ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "warning"]
             + ulaz + mapa + ["-c:v", "copy", "-af", ZVUK, "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-f", "hls", "-hls_time", str(SEG), "-hls_list_size", "0",
              "-hls_flags", "append_list+program_date_time+omit_endlist",
-             "-hls_segment_filename", str(self.dir / "d%06d.ts"), str(self.dir / "izvor.m3u8")])
+             "-hls_segment_filename", str(self.dir / "d%06d.ts"), str(self.dir / "izvor.m3u8")],
+            stderr=self.log)
         log.info("Snimam %s %s%s", "snimak" if self.vod else "prenos", vid, f" od {od:.0f} s" if self.vod else "")
 
     def radi(self) -> bool:
         return bool(self.p and self.p.poll() is None)
 
+    def razlog_kraja(self, vid: str = ""):
+        """Kad snimač sam stane, upiše u dnevnik izlazni kod i poslednje redove ffmpeg-a (da se vidi zašto)."""
+        if not (self.p and self.p.poll() is not None):
+            return
+        kod, self.p = self.p.returncode, None
+        rep = []
+        try:
+            rep = [x for x in (self.dir / "ffmpeg.log").read_text(errors="replace").splitlines()
+                   if "PPS" not in x and "no frame" not in x and "decode_slice" not in x][-4:]
+        except Exception:
+            pass
+        self._zatvori_log()
+        log.warning("Snimač %s stao (kod %s): %s", self.id or vid, kod, " | ".join(rep)[-600:])
+
+    def _zatvori_log(self):
+        if getattr(self, "log", None):
+            try:
+                self.log.close()
+            except Exception:
+                pass
+            self.log = None
+
     def zaustavi(self):
+        self._zatvori_log()
         if self.p and self.p.poll() is None:
             self.p.terminate()
             try:
@@ -861,8 +896,10 @@ class Reprize:
         red = {r["id"]: r for r in self.d.get("red", [])}
         for cid, potpis, kratko in KANALI[:2]:            # Narodna skupština, Grad Beograd
             try:
-                r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=UA, timeout=15)
-                for e in ET.fromstring(r.content).findall("a:entry", ns):
+                sadrzaj = DN.rss_xml(cid)
+                if not sadrzaj:
+                    continue
+                for e in ET.fromstring(sadrzaj).findall("a:entry", ns):
                     vid, nas = e.findtext("yt:videoId", namespaces=ns), e.findtext("a:title", namespaces=ns) or ""
                     op = latinica(e.findtext("media:group/media:description", namespaces=ns) or "")
                     kad = datetime.fromisoformat(e.findtext("a:published", namespaces=ns))

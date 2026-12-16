@@ -55,6 +55,86 @@ log = logging.getLogger("tv.dnevnik")
 TZ = ZoneInfo("Europe/Belgrade")
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) PrestonicaTV/1.0"}
 
+_RSS: dict[str, tuple[float, bytes]] = {}     # kanal -> (vreme, sadržaj): RSS se pita najviše jednom u 5 min
+_RSS_BLOK = [0.0, 0]                          # posle odbijanja (503/HTML umesto XML-a): pauza do, broj odbijanja
+
+
+def _rss_iz_api(cid: str) -> bytes:
+    """Rezerva kad YouTube RSS ne radi: poslednjih 15 snimaka kanala iz YouTube Data API-ja (1 jedinica kvote),
+    složeno u isti oblik kao RSS, da ostatak koda ne mora da se menja."""
+    from xml.sax.saxutils import escape
+    key = os.environ.get("YOUTUBE_API_KEY")
+    if not key or not cid.startswith("UC"):
+        return b""
+    r = requests.get("https://www.googleapis.com/youtube/v3/playlistItems", timeout=15, params={
+        "part": "snippet", "playlistId": "UU" + cid[2:], "maxResults": 15, "key": key})
+    if r.status_code != 200:
+        log.info("RSS %s preko API-ja: odgovor %s", cid, r.status_code)
+        return b""
+    st = []
+    for it in r.json().get("items", []):
+        sn = it.get("snippet", {})
+        vid = (sn.get("resourceId") or {}).get("videoId")
+        if not vid:
+            continue
+        st.append(f"<entry><yt:videoId>{escape(vid)}</yt:videoId><title>{escape(sn.get('title', ''))}</title>"
+                  f"<published>{escape(sn.get('publishedAt', '').replace('Z', '+00:00'))}</published>"
+                  f"<media:group><media:description>{escape(sn.get('description', ''))}</media:description></media:group></entry>")
+    return ('<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom" '
+            'xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/">'
+            + "".join(st) + "</feed>").encode()
+
+
+def rss_xml(cid: str) -> bytes:
+    """Spisak snimaka kanala u obliku YouTube RSS-a, sa kešom od 5 min. Ako YouTube RSS ne radi (od 16.12. vraća 503),
+    uzima se iz YouTube Data API-ja; posle odbijanja RSS se ne pita neko vreme. Vraća b"" kad nema ničeg."""
+    import time
+    sada = time.time()
+    if cid in _RSS and sada - _RSS[cid][0] < 300:
+        return _RSS[cid][1]
+    sadrzaj = b""
+    if sada >= _RSS_BLOK[0]:
+        try:
+            r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=UA, timeout=15)
+            if r.status_code == 200 and r.content.lstrip().startswith(b"<?xml"):
+                sadrzaj, _RSS_BLOK[1] = r.content, 0
+            else:
+                kod = r.status_code
+        except Exception as e:
+            kod = type(e).__name__
+        if not sadrzaj:
+            _RSS_BLOK[1] += 1
+            pauza = min(3600, 120 * 2 ** (_RSS_BLOK[1] - 1))
+            _RSS_BLOK[0] = sada + pauza
+            log.warning("YouTube RSS odgovara %s: koristim API, RSS ponovo za %d min", kod, pauza // 60)
+    if not sadrzaj:
+        try:
+            sadrzaj = _rss_iz_api(cid)
+        except Exception as e:
+            log.info("RSS %s preko API-ja: %s", cid, e)
+    if sadrzaj:
+        _RSS[cid] = (sada, sadrzaj)
+        return sadrzaj
+    return _RSS.get(cid, (0, b""))[1]
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
+    putevi = [{}] + ([{"http": PROXY, "https": PROXY}] if PROXY else [])
+    for px in putevi:
+        try:
+            r = requests.get(url, headers=UA, timeout=15, proxies=px or None)
+            if r.status_code == 200 and r.content.lstrip().startswith(b"<?xml"):
+                _RSS[cid] = (sada, r.content)
+                _RSS_BLOK[1] = 0
+                return r.content
+            kod = r.status_code
+        except Exception as e:
+            kod = type(e).__name__
+        log.info("RSS %s %s: odgovor %s", cid, "preko proxy-ja" if px else "direktno", kod)
+    _RSS_BLOK[1] += 1
+    pauza = min(1800, 120 * 2 ** (_RSS_BLOK[1] - 1))
+    _RSS_BLOK[0] = sada + pauza
+    log.warning("YouTube RSS ne odgovara: sledeći pokušaj za %d min", pauza // 60)
+    return _RSS.get(cid, (0, b""))[1]
+
 # Kako se skraćenice IZGOVARAJU. Na ekranu ostaje original, ovo važi samo za ono što glas čita.
 # Pravilo: skraćenica koja se u srpskom čita kao reč piše se kao reč (EPS -> Eps),
 # a ona koja se sriče piše se slovo po slovo (SNS -> Es-en-es).
@@ -141,8 +221,10 @@ def snimci_kanala(kanali: list[tuple], sati: int = 36) -> list[dict]:
     out = []
     for cid, potpis, kratko in kanali:
         try:
-            r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=UA, timeout=15)
-            for e in ET.fromstring(r.content).findall("a:entry", ns)[:12]:
+            sadrzaj = rss_xml(cid)
+            if not sadrzaj:
+                continue
+            for e in ET.fromstring(sadrzaj).findall("a:entry", ns)[:12]:
                 kad = datetime.fromisoformat(e.findtext("a:published", namespaces=ns))
                 if kad >= granica:
                     out.append({"id": e.findtext("yt:videoId", namespaces=ns), "naslov": e.findtext("a:title", namespaces=ns),
