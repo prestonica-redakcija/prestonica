@@ -10,6 +10,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+      - name: Dijagnoza teme (privremeno)
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
+          ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "mkdir -p /opt/prestonica/tv/podaci/dgtest"
+          scp -i ~/.ssh/tv tv/alati/dijag_tema.py root@"$TV_SERVER":/opt/prestonica/tv/podaci/dgtest/
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv python3 /data/dgtest/dijag_tema.py 2>&1" | sed -E 's/(sk-ant-)[A-Za-z0-9_-]+/\1***/g'
       - name: Logovi
         env:
           TV_SERVER: ${{ secrets.TV_SERVER }}
