@@ -562,14 +562,15 @@ def oceni_snimke(prica: str, kandidati: list[dict]) -> list[dict]:
                     {"type": "image", "source": {"type": "url", "url": sredina}}]
     sadrzaj.append({"type": "text", "text": (
         "Oceni svaki snimak od 0 do 10: koliko kadar stvarno prikazuje ljude, mesto ili događaj iz priče, da bi stajao iza "
-        "voditelja dok je čita. Daj 0 ako se vidi logo ili natpis televizije (RTS, N1, Nova, Pink, Informer, Prva, K1, "
+        "voditelja dok je čita. 9-10: ista osoba ili isti događaj iz priče (može i ranija prilika, npr. ista osoba na drugom "
+        "sastanku). 7-8: tačno mesto ili institucija iz priče. Ispod 7: sve ostalo, i kad samo naslov odgovara a kadar ne. Daj 0 ako se vidi logo ili natpis televizije (RTS, N1, Nova, Pink, Informer, Prva, K1, "
         "Euronews...), traka sa vestima, veliki tekst preko slike, crtež, karikatura, veštačka (AI) slika, mim, ili ako je "
         "kadar crn ili zamućen. Vrati SAMO JSON: {\"ocene\": [{\"snimak\": broj, \"ocena\": broj}]}")})
     try:
         r = requests.post("https://api.anthropic.com/v1/messages", timeout=120, headers={
             "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-            json={"model": os.environ.get("MODEL_SLIKE", "claude-haiku-5-5"), "max_tokens": 1024,
-                  "thinking": {"type": "disabled"}, "messages": [{"role": "user", "content": sadrzaj}]})
+            json={"model": os.environ.get("MODEL_SLIKE", "claude-sonnet-5-5"), "max_tokens": 4096,
+                  "messages": [{"role": "user", "content": sadrzaj}]})
         if r.status_code != 200:
             log.info("Ocena snimaka: %s %s", r.status_code, r.text[:300])
             return []
