@@ -36,7 +36,7 @@
   "udes most na adi"
  ],
  "published": "2026-12-16T21:48:01.172521+00:00",
- "updated": "2026-12-16T21:48:01.172521+00:00",
+ "updated": "2026-12-16T22:02:46.557434+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -49,11 +49,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4453163-teska-nesreca-kod-mosta-na-adi-policija-i-vatrogasci-stigli-vozilo-smrskano",
    "title": "Teška nesreća kod mosta na Adi: Policija i vatrogasci stigli, vozilo smrskano",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635388/vozilo-smrskano-u-nesreci-kod-mosta-na-adi-video",
+   "title": "Saobraćajna nesreća kod mosta na Adi: Vozilo potpuno smrskano, policija i vatrogasci na terenu! (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "TEŠKA NESREĆA NA MOSTU NA ADI Smrskani automobili, blokiran saobraćaj (VIDEO)",
-  "Teška nesreća kod mosta na Adi: Policija i vatrogasci stigli, vozilo smrskano"
+  "Teška nesreća kod mosta na Adi: Policija i vatrogasci stigli, vozilo smrskano",
+  "Saobraćajna nesreća kod mosta na Adi: Vozilo potpuno smrskano, policija i vatrogasci na terenu! (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +72,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Bozankaya_model_2021_most_na_Adi.jpg",
   "alt": "Beograd: teška saobraćajna nesreća na izlasku sa Mosta na Adi, saobraćaj blokiran"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

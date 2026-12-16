@@ -45,7 +45,7 @@
   "panatinaikos zvezda 91:103"
  ],
  "published": "2026-12-16T21:32:54.246694+00:00",
- "updated": "2026-12-16T21:48:01.172521+00:00",
+ "updated": "2026-12-16T22:02:46.557434+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -70,13 +70,34 @@
    "url": "https://www.espreso.co.rs/sport/kosarka/1635385/panatinaikos-crvena-zvezda-evroliga-2026-27",
    "title": "Muk u Atini: Zvezda izrešetala Panatinaikos i novom stotkom upisala veliku pobedu!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/sport/kosarka/1635387/tabela-evrolige-zvezda-ponovo-ispred-partizana",
+   "title": "Tabela Evrolige: Zvezda ponovo ispred Partizana!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1681518/crvena-zvezda-evroliga-pobeda-tabela-najnovije-vesti",
+   "title": "Ovako izgleda tabela Evrolige posle velike pobede Crvene zvezde u Atini",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/tabala-zvezda-u-plej-of-modu-pre-stigla-partizan-590483",
+   "title": "TABALA - Zvezda u plej-of modu (pre)stigla Partizan",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Zvezda bolja od Panatinaikosa: Crveno-beli slavili u Atini",
   "Zvezda prestigla Partizan i ide ka plej-ofu: Pogledajte tabelu Evrolige posle velike pobede u Atini",
   "Tabela Evrolige posle velike pobede Zvezde nad Panatinaikosom: Crveno-beli ponovo prestigli Partizan",
-  "Muk u Atini: Zvezda izrešetala Panatinaikos i novom stotkom upisala veliku pobedu!"
+  "Muk u Atini: Zvezda izrešetala Panatinaikos i novom stotkom upisala veliku pobedu!",
+  "Tabela Evrolige: Zvezda ponovo ispred Partizana!",
+  "Ovako izgleda tabela Evrolige posle velike pobede Crvene zvezde u Atini",
+  "TABALA - Zvezda u plej-of modu (pre)stigla Partizan"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +117,6 @@
    "opis": "David Kremer se razlikuje od češće verzije David Kramer (3 tekstova)"
   }
  ],
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
