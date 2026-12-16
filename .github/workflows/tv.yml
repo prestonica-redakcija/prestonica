@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tv/**", ".github/workflows/tv.yml"]
+    paths: ["tv/**", ".github/workflows/tv.yml", "config/teren.yaml"]
 concurrency: { group: tv, cancel-in-progress: false }
 jobs:
   postavi:

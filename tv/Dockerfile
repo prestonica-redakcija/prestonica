@@ -2,7 +2,7 @@
 # deno: yt-dlp ga koristi da reši YouTube JS izazov; bez njega nema formata snimka.
 FROM debian:bookworm-slim
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-      chromium xvfb pulseaudio pulseaudio-utils ffmpeg python3 python3-requests python3-numpy python3-pip \
+      chromium xvfb pulseaudio pulseaudio-utils ffmpeg python3 python3-requests python3-numpy python3-yaml python3-pip \
       fonts-noto-core fonts-dejavu-core ca-certificates tzdata curl unzip \
  && pip3 install --break-system-packages --no-cache-dir "yt-dlp[default]" \
  && curl -fsSL -o /tmp/deno.zip https://github.com/denoland/deno/releases/latest/download/deno-x86_64-unknown-linux-gnu.zip \

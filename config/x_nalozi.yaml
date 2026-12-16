@@ -53,6 +53,14 @@ nalozi:
   # --- studenti ---
   - {x: studentblokade,   ime: Studenti u blokadi,    grupa: studenti}
   - {x: sviublokade_fdu,  ime: FDU u blokadi,         grupa: studenti}
+  # 16.12.2026: nalozi fakulteta u blokadi i zborova (config/teren.yaml); nađeni preko pretrage, nisu ručno otvoreni na X-u
+  - {x: gefublokadi,      ime: Geografski u blokadi,  grupa: studenti}
+  - {x: blokadaHF,        ime: Hemijski fakultet u blokadi, grupa: studenti}
+  - {x: Blokada_Mfub,     ime: Medicinski fakultet u blokadi, grupa: studenti}
+  - {x: blokadamatf,      ime: MATF u blokadi,        grupa: studenti}
+  - {x: fasperublokadi,   ime: FASPER u blokadi,      grupa: studenti}
+  - {x: BlokadaRaf,       ime: RAF u blokadi,         grupa: studenti}
+  - {x: MZ_Novog_Sada,    ime: Mreža zborova Novog Sada, grupa: aktivisti}
   # --- institucije ---
   - {x: Vlada_Srbije,     ime: Vlada Srbije,          grupa: institucije}
 

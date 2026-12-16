@@ -1,0 +1,115 @@
+# =====================================================================
+#  TEREN: zvanični nalozi koji sami snimaju (studenti, fakulteti, zborovi, stranke, institucije,
+#  sindikati, klubovi). Odavde dolaze živi snimci i prenosi "sa terena", bez našeg čoveka na terenu.
+#
+#  Ko koristi ovaj spisak:
+#   - Prestonica TV (tv/rezija.py): kanali sa tv: true se proveravaju na prenose uživo (ređe od glavnih,
+#     na ~20 min), posle glavnih kanala iz KANALI. Za njih se NE otvara poseban YouTube prenos događaja.
+#   - Instagram redakcija i rils rutine: odavde traže snimke; preuzimaju preko TV servera
+#     (tools/tv_isecak.sh), jer YouTube iz oblaka ne da preuzimanje.
+#   - Grok Bot (X): x nalozi se prate preko @Prestonicars.
+#
+#  Pravila:
+#   - NIKAD televizije i portali (RTS, N1, Nova, Pink, Informer, Kurir...): Content ID gasi kanal.
+#   - Uvek potpis izvora na ekranu i u opisu ("Snimak: <ime>").
+#   - Klubovi i savezi: samo kratki isečci izjava i konferencija; utakmice imaju TV prava, nikad tv: true.
+#   - Snimak građanina (ne organizacije): samo uz dozvolu autora.
+#
+#  youtube = ID kanala (UC...), proveren na YouTube-u 16.12.2026 (pretraga kanala, ID iz YouTube-a).
+#  x / instagram / tiktok = korisničko ime bez @; "proveren: ne" znači da ime nije potvrđeno na mreži.
+#  Sve koje ovde dodaš sa tv: true kanal sam počne da gleda posle sledećeg postavljanja (tv.yml).
+# =====================================================================
+
+studenti:
+  - {ime: Studenti u blokadi, youtube: UCVzOMk75igzA-ZuOvQaI1xg, x: studentblokade, tv: true}
+  - {ime: FDU u blokadi (SVI U BLOKADE), youtube: UC0R__BvBHnq0u85JCcvBsBw, x: sviublokade_fdu, tv: true}
+  - {ime: ETF u blokadi, youtube: UCiAdJ_4BghgjNHWs-bPZJbQ, tv: true}
+  - {ime: Studenti u blokadi Niš, youtube: UCT9lqr045acQ1mygIO5tQVg, tv: true}
+  - {ime: Geografski fakultet u blokadi, x: gefublokadi}
+  - {ime: Hemijski fakultet u blokadi, x: blokadaHF}
+  - {ime: Medicinski fakultet Beograd u blokadi, x: Blokada_Mfub}
+  - {ime: MATF u blokadi, x: blokadamatf}
+  - {ime: FASPER u blokadi, x: fasperublokadi}
+  - {ime: RAF u blokadi, x: BlokadaRaf}
+  - {ime: Blokada INFO, youtube: UCIwoFj68vnzuugfz6UfSBCw, tv: false, napomena: "zbirni kanal, nije potvrđeno ko ga vodi; samo za traženje snimaka"}
+
+zborovi:
+  - {ime: Mreža zborova Novog Sada, x: MZ_Novog_Sada, instagram: mrezazborova, proveren: ne}
+  - {ime: Zborovi Novi Sad, instagram: zborovinovisad, proveren: ne}
+  - {ime: Zbor građana Novi Sad, instagram: zborgradjanans, proveren: ne}
+  - {ime: NS Zbor, youtube: UCeGD4bPwnWYMIIvQBUgZ-8w, tv: true}
+  - {ime: Zbor Bežanijska kosa, youtube: UCbSbudgYXJzojfMpdw5KfvQ, tv: true}
+  - {ime: Zbor građana Šid, youtube: UCuVMhpX4TnQbbnu4lsMOHWw, tv: true}
+  - {ime: Zbor građana Sajlovo, youtube: UCeoAHDeEib1RH-H0E_b0Lsw, tv: true}
+  # Pun spisak Instagram stranica zborova (153): baza "Dataset of Community Assemblies in Serbia" (zenodo.org/records/18455539,
+  # CC BY-NC); ne prepisuje se u javni repo, čuva se u projektnim fajlovima.
+
+stranke:
+  # vlast
+  - {ime: Srpska napredna stranka, youtube: UC00LEcknopICxyghUArwjXw, x: sns_srbija, tv: true}
+  - {ime: Socijalistička partija Srbije, youtube: UCaQNGOo_5GY1APp0e5WTlfw, tv: true}
+  - {ime: Jedinstvena Srbija, youtube: UCqkLgIwMKQBdkRkotsPzIeQ, tv: false, napomena: "kanal 'Jedinstvena Srbija Domaćinski', proveriti da li je zvaničan"}
+  - {ime: Pokret socijalista, youtube: UCEhDvRnJFJj0P8JfmHFM-ZQ, tv: true}
+  - {ime: Savez vojvođanskih Mađara, youtube: UCU72D6rvOEmGmWIBRZBGvsg, tv: true}
+  # opozicija
+  - {ime: Narodni pokret Srbije, youtube: UCMcEyUEVMBONmsi-JoQM_eg, x: NarodniPokretS, tv: true}
+  - {ime: Novo lice Srbije (Miloš Parandilović), youtube: UC2pSXNbuQtoYHZFDew5-tgQ, x: ParandilovicNLS, tv: true}
+  - {ime: Stranka slobode i pravde, youtube: UC7iN3ZMQnIlpousnUdcfOeA, tv: true}
+  - {ime: Zeleno-levi front, youtube: UC6lgZK5_o4VjS1cTelz063Q, tv: true}
+  - {ime: Kreni-Promeni, youtube: UCjb7sykA1PL6trr5R7xDHhg, tv: true}
+  - {ime: Demokratska stranka, youtube: UCn7vveSAT8i1rXibl4AwTsw, tv: true}
+  - {ime: Pokret slobodnih građana, youtube: UCxMUOHH3HXxcc1qSDkc1oDQ, tv: true}
+  - {ime: Srbija centar (SRCE), youtube: UCsBvyEObgk5a2n1DmMv7Rxg, tv: true}
+  - {ime: Zdravko Ponoš, youtube: UCQloxvJaJTiRC7qL3uUqfTw, x: ZdravkoPonos, tv: true}
+  - {ime: Narodna stranka, youtube: UCPTXaPTFSOFLV8PO9pFUNdw, tv: true}
+  - {ime: Ekološki ustanak, youtube: UCftj8f4xIXOrcwkblGh6LZg, tv: true}
+  - {ime: Građanski pokret URA, youtube: UC-J1vNCZ5OSIhjJ9-HNsHOA, tv: true}
+  - {ime: Liga socijaldemokrata Vojvodine, youtube: UCcMtgsAPSyvc41UsuizGZkA, tv: true}
+  - {ime: Nova DSS, youtube: UCoco_wuAfCtkrmAvv-S5Bzg, tv: true}
+  - {ime: Srpski pokret Dveri, youtube: UCBm3Jm96AyinTqWm2T4gMog, tv: true}
+  - {ime: Srpska radikalna stranka, youtube: UCRyeVSHfaW1UMipIBSkyQMQ, tv: true}
+  - {ime: Srpska stranka Zavetnici, youtube: UC_shpNZjWyIPxTBvAcRfYxw, tv: true}
+  - {ime: Mi glas iz naroda, youtube: UCoj-pmQhrVMf8926QnLZCcQ, tv: true}
+  - {ime: Mi snaga naroda, youtube: UCA3-jjLsaIKIDVLmz8FJVIg, tv: true}
+  - {ime: POKS, youtube: UCZ4QbifXLns6K3q0TjujXNA, tv: true}
+
+institucije:
+  - {ime: MUP Republike Srbije, youtube: UCT3PvQ98S7yEEhFko77HEKg, tv: true}
+  - {ime: Ministarstvo odbrane i Vojska Srbije, youtube: UCbB6xQdubQyHyDK8WGGm22A, tv: true}
+  - {ime: Vojska Srbije, youtube: UCI107ssP0hWe97m4b376KfQ, tv: true}
+  - {ime: Ministarstvo spoljnih poslova, youtube: UCmBlAl9DKH3YwD0edKro2bA, tv: true}
+  - {ime: Ministarstvo prosvete, youtube: UCDxfxwO6p1I4PBXvFRX_heQ, tv: true}
+  - {ime: Vlada Srbije, x: Vlada_Srbije, napomena: "nema pravi YouTube kanal"}
+  - {ime: Pokrajinska vlada Vojvodine, youtube: UCBJV9uZnR2Xf8Yg3l8Q1L_w, tv: true}
+  - {ime: Grad Niš, youtube: UCf7Tb0qpSXLPtsOA7pEGZRA, tv: true}
+  - {ime: Skupština grada Kragujevca, youtube: UCrQPXM73_TBLMwdjNtRl3Qg, tv: true}
+  - {ime: Gradska uprava Kragujevac, youtube: UCV1jplpvSZ3ebO9CVm58WGA, tv: true}
+  - {ime: Grad Subotica, youtube: UCYNPCC5xgfDyMFkKbL3K_QQ, tv: true}
+  - {ime: Narodna banka Srbije, youtube: UCEIlPXfJRifMj4U5RQg9zkQ, tv: true}
+  - {ime: Republička izborna komisija, youtube: UCjBsJcOKD0qQLWcQqhdFDuw, tv: true}
+  - {ime: REM, youtube: UC7Xea5itn1MAPkcHI745WQQ, tv: true}
+  - {ime: Zaštitnik građana, youtube: UCKw85mZ9oovAS_HZCrOrkww, tv: true}
+  - {ime: Elektroprivreda Srbije, youtube: UCxAY0QhaOM8roR-SwNopNNw, tv: false}
+  - {ime: Elektrodistribucija Srbije, youtube: UC1pMz6kBptyhCh10erqCesA, tv: false}
+  - {ime: Infrastruktura železnice Srbije, youtube: UCCSGwQWXOfJR4Nxqg1uzltg, tv: false}
+  - {ime: Putevi Srbije, youtube: UC1GJ8jwBh0Tr4hE0B-YMZHA, tv: false}
+  - {ime: Univerzitet u Beogradu, youtube: UCQ_yqpNVuL_g8HSJBciGq7g, tv: true}
+  - {ime: Pravni fakultet Univerziteta u Beogradu, youtube: UCF0jvo6hcFalV876lmC_MVA, tv: true}
+  - {ime: Advokatska komora Beograda, youtube: UC4wBxHC01TieHfIYO-nqI_w, tv: true}
+  - {ime: Advokatska komora Vojvodine, youtube: UCs_bRy1xbH0quePY3aAOEig, tv: true}
+  - {ime: CRTA, youtube: UCVvI74ipyn7bkjIFHqeknkQ, tv: true}
+
+sindikati:
+  - {ime: Sindikat visokog obrazovanja Srbije, youtube: UCxu3VF1JDvWk7Anp4oDC6RA, tv: true}
+  - {ime: Nezavisni sindikat prosvetnih radnika Srbije, youtube: UCzLJjKgQV2EHuLsex8rZCXA, tv: true}
+  - {ime: Forum beogradskih gimnazija, youtube: UCmsEfMbm8XkBwe3-vly4pmg, tv: true}
+
+klubovi:
+  # samo izjave i konferencije, kratko i sa potpisom; nikad snimci utakmica
+  - {ime: FK Crvena zvezda, youtube: UCgONdflkLRAluyngeXsmT4w, tv: false}
+  - {ime: KK Crvena zvezda, youtube: UC6_AhH45NQbI_xrOja3tvTw, tv: false}
+  - {ime: FK Partizan, youtube: UC1FIG4Re1RxTuYgRmGsJoFg, tv: false}
+  - {ime: KK Partizan, youtube: UCin-zbw5U0ctNtJCZ96XmFQ, tv: false}
+  - {ime: Fudbalski savez Srbije, youtube: UCZNXXPxDaNbc1mzr7g_nBSg, tv: false}
+  - {ime: Košarkaški savez Srbije, youtube: UC_CyXUDmzj2f87_gZ_Hdumw, tv: false}
+  - {ime: Olimpijski komitet Srbije, youtube: UCkbqO_hNT7iLdDeg_mxbcvg, tv: false}
