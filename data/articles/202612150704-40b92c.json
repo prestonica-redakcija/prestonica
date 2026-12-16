@@ -43,7 +43,7 @@
   "barič vanredno stanje saobraćaj"
  ],
  "published": "2026-12-15T06:04:54.566132+00:00",
- "updated": "2026-12-15T23:12:33.473955+00:00",
+ "updated": "2026-12-16T05:24:39.512367+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -68,13 +68,20 @@
    "url": "https://www.kurir.rs/vesti/srbija/10193111/zadrzavanje-teretnih-vozila-na-granici-srbije",
    "title": "STANJE NA GRANICAMA TOKOM VEČERI: Višesatna zadržavanja za kamione na izlazu iz Srbije! Na ovim prelazima se čeka najduže",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4452574-zadrzavanja-na-izlazu-na-vise-teretnih-terminala-najduza-na-sidu-i-horgosu-do-4-sata",
+   "title": "Zadržavanja na izlazu na više teretnih terminala, najduža na Šidu i Horgošu do 4 sata",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "AMSS: Na graničnim prelazima za kamione zadržavanja do dva sata",
   "PRESEK STANJA NA GRANICAMA TOKOM VEČERI: Nnema zadržavanja za putnička vozila, teretna čekaju do 3 sata",
   "AMSS: Na graničnim prelazima teretnjaci čekaju do dva sata",
-  "STANJE NA GRANICAMA TOKOM VEČERI: Višesatna zadržavanja za kamione na izlazu iz Srbije! Na ovim prelazima se čeka najduže"
+  "STANJE NA GRANICAMA TOKOM VEČERI: Višesatna zadržavanja za kamione na izlazu iz Srbije! Na ovim prelazima se čeka najduže",
+  "Zadržavanja na izlazu na više teretnih terminala, najduža na Šidu i Horgošu do 4 sata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +94,6 @@
   "alt": "A 3D render of a Mexico border sign and flag behind a chain-link fence with barbed wire",
   "link": "https://unsplash.com/@resourcedatabase"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
