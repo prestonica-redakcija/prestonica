@@ -35,7 +35,7 @@
   "kontrola goriva bih"
  ],
  "published": "2026-12-15T16:30:23.143775+00:00",
- "updated": "2026-12-16T15:20:55.030767+00:00",
+ "updated": "2026-12-16T15:50:45.330309+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -54,12 +54,26 @@
    "url": "https://balkans.aljazeera.net/news/2026/12/16/bih-uvodi-markiranje-goriva-sta-to-znaci-za-cijene?traffic_source=rss",
    "title": "BiH uvodi markiranje goriva: Šta to znači za cijene",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/region/vesti/293899/bosna-i-hercegovina-zapocinje-markiranje-tecnih-naftnih-goriva/vest",
+   "title": "BiH uvodi nova pravila za gorivo",
+   "spektar": "centar"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/16/markiranje-goriva-u-bih-jos-nije-pocelo-ceka-se-preciziranje-pravilnika?traffic_source=rss",
+   "title": "Markiranje goriva u BiH još nije počelo, čeka se preciziranje pravilnika",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Bosna i Hercegovina sutra započinje markiranje tečnih naftnih goriva",
   "Bosna i Hercegovina uvodi obavezno markiranje tečnih naftnih goriva",
-  "BiH uvodi markiranje goriva: Šta to znači za cijene"
+  "BiH uvodi markiranje goriva: Šta to znači za cijene",
+  "BiH uvodi nova pravila za gorivo",
+  "Markiranje goriva u BiH još nije počelo, čeka se preciziranje pravilnika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,6 +86,6 @@
   "alt": "a gas pump is connected to a car at a gas station",
   "link": "https://unsplash.com/@enginakyurt"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

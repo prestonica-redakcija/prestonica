@@ -39,7 +39,7 @@
   "informacioni sistemi studentski centri"
  ],
  "published": "2026-12-16T15:20:55.030767+00:00",
- "updated": "2026-12-16T15:20:55.030767+00:00",
+ "updated": "2026-12-16T15:50:45.330309+00:00",
  "sources": [
   {
    "name": "N1",
@@ -52,11 +52,18 @@
    "url": "https://www.danas.rs/vesti/drustvo/dri-utvrdio-nedovoljna-zastita-podataka-o-studentima-u-cetiri-studentska-centra/",
    "title": "DRI utvrdio: Nedovoljna zaštita podataka o studentima u četiri studentska centra",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/307041/drzavna-revizorska-institucija-nedovoljna-zastita-podataka-o-studentima-u-cetiri-studentska-centra/vest",
+   "title": "Državna revizorska institucija: Nedovoljna zaštita podataka o studentima u četiri studentska centra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Nedovoljna zaštita podataka o studentima: DRI otkrio nedostatke u IT sistemima za upravljanje studentskim karticama",
-  "DRI utvrdio: Nedovoljna zaštita podataka o studentima u četiri studentska centra"
+  "DRI utvrdio: Nedovoljna zaštita podataka o studentima u četiri studentska centra",
+  "Državna revizorska institucija: Nedovoljna zaštita podataka o studentima u četiri studentska centra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "DRI: podaci o studentima u studentskim centrima u Beogradu, Novom Sadu, Nišu i Kragujevcu nedovoljno zaštićeni"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
