@@ -18,6 +18,7 @@ import os
 import logging
 import re
 import subprocess
+import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -262,10 +263,19 @@ def isecak(vid: str, cilj: Path, gde: float = 0.2, duzina: int = 16) -> bool:
 WM_UA = {"User-Agent": "PrestonicaTV/1.0 (https://prestonica.rs; redakcija)"}
 
 
+def wm_get(url: str, params: dict) -> requests.Response:
+    """Wikimedia API sa jednim ponovnim pokušajem posle odbijanja zbog prečestih upita (429)."""
+    r = requests.get(url, headers=WM_UA, timeout=20, params=params)
+    if r.status_code == 429:
+        time.sleep(4)
+        r = requests.get(url, headers=WM_UA, timeout=20, params=params)
+    return r
+
+
 def commons(upit: str, vrsta: str = "bitmap", n: int = 2) -> list[dict]:
     """Slike (bitmap) ili snimci (video) sa Wikimedia Commons, sa autorom i licencom za potpis."""
     try:
-        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=WM_UA, timeout=20, params={
+        r = wm_get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 8,
             "gsrsearch": f"{upit} filetype:{vrsta}", "prop": "imageinfo", "iiprop": "url|extmetadata|mime|size",
             "iiurlwidth": 1600})
@@ -504,13 +514,13 @@ def portret(wiki: str) -> dict | None:
     if not wiki:
         return None
     try:
-        r = requests.get("https://en.wikipedia.org/w/api.php", headers=WM_UA, timeout=15, params={
+        r = wm_get("https://en.wikipedia.org/w/api.php", params={
             "action": "query", "format": "json", "titles": wiki, "redirects": 1, "prop": "pageimages", "piprop": "name"})
         pg = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
         fajl = pg.get("pageimage")
         if not fajl:
             return None
-        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=WM_UA, timeout=15, params={
+        r = wm_get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "format": "json", "titles": "File:" + fajl, "prop": "imageinfo",
             "iiprop": "url|extmetadata|size", "iiurlwidth": 1280})
         pg = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
