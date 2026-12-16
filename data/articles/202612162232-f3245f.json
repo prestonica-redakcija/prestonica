@@ -45,7 +45,7 @@
   "panatinaikos zvezda 91:103"
  ],
  "published": "2026-12-16T21:32:54.246694+00:00",
- "updated": "2026-12-16T21:32:54.246694+00:00",
+ "updated": "2026-12-16T21:48:01.172521+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -64,12 +64,19 @@
    "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4453155-tabela-evrolige-posle-velike-pobede-zvezde-nad-panatinaikosom-crveno-beli-ponovo-prestigli-partizan",
    "title": "Tabela Evrolige posle velike pobede Zvezde nad Panatinaikosom: Crveno-beli ponovo prestigli Partizan",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/sport/kosarka/1635385/panatinaikos-crvena-zvezda-evroliga-2026-27",
+   "title": "Muk u Atini: Zvezda izrešetala Panatinaikos i novom stotkom upisala veliku pobedu!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Zvezda bolja od Panatinaikosa: Crveno-beli slavili u Atini",
   "Zvezda prestigla Partizan i ide ka plej-ofu: Pogledajte tabelu Evrolige posle velike pobede u Atini",
-  "Tabela Evrolige posle velike pobede Zvezde nad Panatinaikosom: Crveno-beli ponovo prestigli Partizan"
+  "Tabela Evrolige posle velike pobede Zvezde nad Panatinaikosom: Crveno-beli ponovo prestigli Partizan",
+  "Muk u Atini: Zvezda izrešetala Panatinaikos i novom stotkom upisala veliku pobedu!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,5 +95,7 @@
    "ozbiljnost": "srednja",
    "opis": "David Kremer se razlikuje od češće verzije David Kramer (3 tekstova)"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -37,17 +37,24 @@
   "kosovo energetika plan"
  ],
  "published": "2026-12-16T15:50:45.330309+00:00",
- "updated": "2026-12-16T15:50:45.330309+00:00",
+ "updated": "2026-12-16T21:48:01.172521+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
    "url": "https://www.kosovo-online.com/vesti/politika/kurti-gazivode-su-25-godina-bile-pod-okupacijom-od-decembra-2024-pod-kontrolom",
    "title": "Kurti: Bez kontrole nad Gazivodama ne bismo mogli da pravimo nove energetske planove",
    "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/kurti-gazivode-bile-okupirane-25-godina-bez-kontrole-jezera-i-valaca-nove-termoelektrane-bile-su-pusti-snovi/",
+   "title": "Kurti: Gazivode bile okupirane 25 godina, bez kontrole jezera i Valača nove termoelektrane bile su „pusti snovi“",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Kurti: Bez kontrole nad Gazivodama ne bismo mogli da pravimo nove energetske planove"
+  "Kurti: Bez kontrole nad Gazivodama ne bismo mogli da pravimo nove energetske planove",
+  "Kurti: Gazivode bile okupirane 25 godina, bez kontrole jezera i Valača nove termoelektrane bile su „pusti snovi“"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "link": "https://commons.wikimedia.org/wiki/File:Albin_Kurti_2022.jpg",
   "osoba": "Aljbin Kurti",
   "alt": "Kurti najavio energetsku strategiju Kosova za 2027–2037, Gazivode nazvao „okupiranim“"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

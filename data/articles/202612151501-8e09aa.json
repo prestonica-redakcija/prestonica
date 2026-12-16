@@ -47,7 +47,7 @@
   "crvena zvezda danas utakmica"
  ],
  "published": "2026-12-15T14:01:01.566548+00:00",
- "updated": "2026-12-16T21:32:54.246694+00:00",
+ "updated": "2026-12-16T21:48:01.172521+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -108,6 +108,48 @@
    "url": "https://sportklub.rs/kosarka/euroleague/zeljko-obradovic-posle-panathinaikos-zvezda/",
    "title": "UŽIVO: Obradović posle Zvezde",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4453164-faca-zeljka-obradovica-na-kraju-meca-panatinaikos-zvezda-govori-vise-od-hiljadu-reci",
+   "title": "Faca Željka Obradovića na kraju meča Panatinaikos - Zvezda govori više od hiljadu reči",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/evroliga/prve-reci-zeljka-obradovica-posle-poraza-od-crvene-zvezde/",
+   "title": "Prve reči Željka Obradovića posle poraza od Crvene zvezde",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4453157-prve-reci-ibona-navara-posle-pobede-nad-zeljkom-obradovicem-i-panatinaikosom-sve-je-ovo-zbog-mojih-igraca",
+   "title": "Prve reči Ibona Navara posle pobede nad Željkom Obradovićem i Panatinaikosom: \"Sve je ovo zbog mojih igrača\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10194331/zeljko-obradovic-posle-poraza-od-crvene-zvezde",
+   "title": "ŽELJKO OBRADOVIĆ NIKAD KRAĆI: Ovako je trener Panatinaikosa prokomentarisao poraz od Crvene zvezde",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10194331/zeljko-obradovic-posle-poraza-od-crvene-zvezde",
+   "title": "ŽELJKO OBRADOVIĆ NIKAD KRAĆI: Ovako je trener Panatinaikosa prokomentarisao poraz od Crvene zvezde",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1681513/trener-panatinaikosa-iskreno-nakon-poraza-zeljko-obradovic-imao-jasnu-poruku-zvezdi",
+   "title": "Trener Panatinaikosa iskreno nakon poraza: Željko Obradović imao jasnu poruku o Zvezdi",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4453167-zeljko-obradovic-u-dve-recenice-opisao-zbog-cega-je-panatinaikos-izgubio-od-zvezde-u-atini",
+   "title": "Željko Obradović u dve rečenice opisao zbog čega je Panatinaikos izgubio od Zvezde u Atini",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -120,7 +162,14 @@
   "Zvezda ponovo protiv Željka – i sve je na njegovoj strani",
   "Zvezda na novom ispitu - Obradović čeka crveno-bele u Atini",
   "Željko Obradović vikao na igrače u porazu od Zvezde: \"Razumete li vi ovo!\"",
-  "UŽIVO: Obradović posle Zvezde"
+  "UŽIVO: Obradović posle Zvezde",
+  "Faca Željka Obradovića na kraju meča Panatinaikos - Zvezda govori više od hiljadu reči",
+  "Prve reči Željka Obradovića posle poraza od Crvene zvezde",
+  "Prve reči Ibona Navara posle pobede nad Željkom Obradovićem i Panatinaikosom: \"Sve je ovo zbog mojih igrača\"",
+  "ŽELJKO OBRADOVIĆ NIKAD KRAĆI: Ovako je trener Panatinaikosa prokomentarisao poraz od Crvene zvezde",
+  "ŽELJKO OBRADOVIĆ NIKAD KRAĆI: Ovako je trener Panatinaikosa prokomentarisao poraz od Crvene zvezde",
+  "Trener Panatinaikosa iskreno nakon poraza: Željko Obradović imao jasnu poruku o Zvezdi",
+  "Željko Obradović u dve rečenice opisao zbog čega je Panatinaikos izgubio od Zvezde u Atini"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -133,7 +182,7 @@
   "alt": "A view of a basketball court from the upper level of a stadium",
   "link": "https://unsplash.com/@dimaspros"
  },
- "novo_od_pisanja": 3,
+ "novo_od_pisanja": 10,
  "boost": 1.6,
  "prepisano": "2026-12-16T09:37:49.009342+00:00",
  "verzija": 2
