@@ -38,7 +38,7 @@
   "borac riga minut ćutanja"
  ],
  "published": "2026-12-16T12:06:47.826879+00:00",
- "updated": "2026-12-16T12:06:47.826879+00:00",
+ "updated": "2026-12-16T12:21:32.781283+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -75,6 +75,24 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4452804-uefa-donira-350000-evra-posle-tragedije-u-baricu",
    "title": "UEFA donirala 350.000 evra posle tragedije u Bariču!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/fudbal/306976/uefa-donira-350000-evra-za-baric-minut-cutanja-pred-mec-crvena-zvezda-trabzon/vest",
+   "title": "UEFA donira 350.000 evra za Barič, minut ćutanja pred meč Crvena zvezda-Trabzon",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Fudbal/a2327160/uefa-donirala-350-hiljada-evra-baricu.html",
+   "title": "UEFA donirala 350 hiljada evra Bariču: Deo novca za FK \"Prva iskra\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/fudbal/uefa-donira-350-000-evra-za-pomoc-zrtvama-tragedije-u-baricu/",
+   "title": "UEFA donira 350.000 evra za pomoć žrtvama tragedije u Bariču",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -83,7 +101,10 @@
   "UEFA donira 350.000 evra za Barič: Oglasila se saopštenjem i najavila minut ćutanja",
   "UEFA donirala 350.000 evra za Barič!",
   "UEFA donira 350.000 evra za pomoć žrtvama u Bariču",
-  "UEFA donirala 350.000 evra posle tragedije u Bariču!"
+  "UEFA donirala 350.000 evra posle tragedije u Bariču!",
+  "UEFA donira 350.000 evra za Barič, minut ćutanja pred meč Crvena zvezda-Trabzon",
+  "UEFA donirala 350 hiljada evra Bariču: Deo novca za FK \"Prva iskra\"",
+  "UEFA donira 350.000 evra za pomoć žrtvama tragedije u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,5 +116,7 @@
   "local": false,
   "alt": "high angel photography of football stadium",
   "link": "https://unsplash.com/@marioklassen"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
