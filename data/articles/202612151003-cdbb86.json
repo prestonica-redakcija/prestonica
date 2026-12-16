@@ -43,7 +43,7 @@
   "barič poginuli"
  ],
  "published": "2026-12-15T09:03:27.109813+00:00",
- "updated": "2026-12-16T12:36:39.706392+00:00",
+ "updated": "2026-12-16T14:36:07.629597+00:00",
  "sources": [
   {
    "name": "B92",
@@ -62,12 +62,26 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1635308/sahrana-milice-tesic",
    "title": "Sahrana Milice Tešić: Poslednji ispraćaj majke koja je dala život za svoju decu u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4452916-sahranjena-majorka-policije-milica-tesic-svojim-telom-stitila-dvoje-dece-tokom-stravicne-eksplozije-u-baricu",
+   "title": "Sahranjena majorka policije Milica Tešić! Svojim telom štitila dvoje dece tokom stravične eksplozije u Bariču",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635336/sahranjena-major-policije-milica-tesic",
+   "title": "Sahranjena major policije Milica Tešić: Svojim telom zaštitila dvoje dece tokom eksplozije u Bariču, tuga do neba",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Objavljeno kada će i gde biti sahranjeni heroji iz Bariča FOTO",
   "Poznato gde će biti sahranjeni heroji iz Bariča! Vatrogasac Vladimir iza sebe ostavio dvoje dece, Milica sinove spasila svojim telom",
-  "Sahrana Milice Tešić: Poslednji ispraćaj majke koja je dala život za svoju decu u Bariču"
+  "Sahrana Milice Tešić: Poslednji ispraćaj majke koja je dala život za svoju decu u Bariču",
+  "Sahranjena majorka policije Milica Tešić! Svojim telom štitila dvoje dece tokom stravične eksplozije u Bariču",
+  "Sahranjena major policije Milica Tešić: Svojim telom zaštitila dvoje dece tokom eksplozije u Bariču, tuga do neba"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +101,6 @@
    "opis": "Vladimir Garić se razlikuje od češće verzije Vladimir Gajić (12 tekstova)"
   }
  ],
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
