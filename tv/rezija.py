@@ -654,6 +654,49 @@ def stt(mp3: Path, jezik: str | None = None) -> tuple[list[dict], str]:
     return [w for w in j.get("words", []) if w.get("type") == "word"], jez
 
 
+def dopuni_rupe(mp3: Path, reci: list[dict], jezik: str, kraj_bloka: float, najvise: int = 3) -> list[dict]:
+    """Scribe na bloku od 12 s ponekad preskoči ceo deo govora (npr. kad dvojica pričaju u isto vreme).
+    Svaka tišina u prepisu duža od 2 s u kojoj se zvuk čuje kao govor prepisuje se ponovo, sama,
+    i nađene reči se ubacuju na svoje mesto. Vremena su u sekundama od početka mp3 bloka."""
+    import numpy as np
+    try:
+        raw = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", str(mp3), "-f", "s16le", "-ac", "1",
+                              "-ar", "8000", "-"], capture_output=True, timeout=30).stdout
+        x = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
+    except Exception:
+        return reci
+    if len(x) < 8000:
+        return reci
+    def db(a, b):
+        y = x[int(max(a, 0) * 8000):int(b * 8000)]
+        return 20 * np.log10(np.sqrt(np.mean(y * y)) + 1e-9) if len(y) > 800 else -99.0
+    # nivo govora: srednji nivo pod rečima koje je Scribe čuo
+    pod = [db(w["start"], w["end"]) for w in reci if w["end"] - w["start"] > 0.15]
+    govor = float(np.median(pod)) if pod else -26.0
+    granice = [0.0] + [t for w in reci for t in (w["start"], w["end"])] + [min(kraj_bloka, len(x) / 8000)]
+    rupe = [(granice[i], granice[i + 1]) for i in range(0, len(granice) - 1, 2)
+            if granice[i + 1] - granice[i] > 2.0 and db(granice[i], granice[i + 1]) > max(govor - 10, -40)]
+    rupe.sort(key=lambda r: r[0] - r[1])
+    dodato = []
+    for a, b in rupe[:najvise]:
+        a0 = max(a - 0.3, 0.0)
+        deo = mp3.with_name("rupa.mp3")
+        subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-ss", f"{a0:.2f}", "-t", f"{b - a0 + 0.3:.2f}",
+                        "-i", str(mp3), "-ac", "1", "-ar", "16000", "-b:a", "48k", str(deo)], timeout=30)
+        try:
+            nove, _ = stt(deo, "srp" if (not jezik or jezik in SRPSKI) else None)
+        except Exception as e:
+            log.info("Titl rupa: %s", e)
+            continue
+        for w in nove:
+            w["start"], w["end"] = w.get("start", 0) + a0, w.get("end", 0) + a0
+            if a - 0.1 <= w["start"] and w["end"] <= b + 0.15:
+                dodato.append(w)
+    if dodato:
+        log.info("Titl: dopunjeno %d reči u %d rupa", len(dodato), len(rupe[:najvise]))
+    return sorted(reci + dodato, key=lambda w: w["start"])
+
+
 def u_titlove(reci: list[dict]) -> list[dict]:
     """Reči -> redovi titla: najviše ~84 znaka, novi red na pauzi u govoru ili kraju rečenice."""
     out, cur = [], []
@@ -749,6 +792,8 @@ class Titlovi:
                 time.sleep(2 + 3 * pokusaj)
         if not ok and delovi[-1][0] - od < KASNJENJE:
             return False                       # ima vremena: isti blok ponovo u sledećem krugu, ništa se ne gubi
+        if ok:
+            reci = dopuni_rupe(mp3, reci, jezik, do - t0)
         for w in reci:
             w["start"] = w.get("start", 0) + t0
             w["end"] = w.get("end", 0) + t0
@@ -1057,7 +1102,7 @@ class Dnevnik:
 
 class Reprize:
     """Kad ništa nije uživo: snimci jučerašnjih sednica (odbori, plenum, Skupština grada) sa zvaničnih kanala,
-    jedan po jedan, od najstarijeg. Isti program kao prenos (titlovi, ime govornika), ali sa oznakom SNIMAK.
+    jedan po jedan, od najnovijeg. Isti program kao prenos (titlovi, ime govornika), ali sa oznakom SNIMAK.
     Urađeni se pamte u /data/reprize.json; dnevnik u :30 ih prekida, posle se nastavlja od iste sekunde."""
     SATI = 48
 
@@ -1069,14 +1114,23 @@ class Reprize:
             self.d = {"gotovo": [], "red": [], "osvezeno": 0, "pokusaji": {}}
         # posle restarta (npr. novi kolačići) svaki snimak dobija nove pokušaje
         self.d["pokusaji"] = {}
+        try:
+            self.d["red"] = self._poredaj(self.d.get("red", []))
+        except Exception:
+            pass
         self.pauza_od = 0.0
         self.tekuci = None
+
+    @staticmethod
+    def _poredaj(red) -> list:
+        return sorted(red, key=lambda x: (not re.search(r"седниц|sednic|заседањ|zasedanj", x["naslov"], re.I),
+                                          -datetime.fromisoformat(x["kad"]).timestamp()))
 
     def _sacuvaj(self):
         self.f.write_text(json.dumps(self.d, ensure_ascii=False))
 
     def osvezi(self):
-        if time.time() - self.d.get("osvezeno", 0) < (1800 if self.d.get("red") else 300):
+        if time.time() - self.d.get("osvezeno", 0) < (900 if self.d.get("red") else 300):
             return
         self.d["osvezeno"] = time.time()
         ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -1113,8 +1167,9 @@ class Reprize:
                                 "datum_broj": f"{dan.day}. {dan.month}. {dan.year}."}
             except Exception as e:
                 log.info("Reprize %s: %s", cid, e)
-        # prvo sednice (odbori, plenum), pa ostalo (sastanci, konferencije); u okviru grupe od najstarije
-        self.d["red"] = sorted(red.values(), key=lambda x: (not re.search(r"седниц|sednic|заседањ|zasedanj", x["naslov"], re.I), x["kad"]))
+        # prvo sednice (odbori, plenum), pa ostalo (sastanci, konferencije); u okviru grupe OD NAJNOVIJE:
+        # današnja sednica ide pre jučerašnje i prekida je (jučerašnja se kasnije nastavlja od iste sekunde)
+        self.d["red"] = self._poredaj(red.values())
         self._sacuvaj()
 
     def sledeca(self) -> dict | None:
