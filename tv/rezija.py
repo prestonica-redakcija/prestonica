@@ -482,7 +482,9 @@ def claude(prompt: str, model: str, maks: int = 2000) -> dict | None:
         return None
     r = requests.post("https://api.anthropic.com/v1/messages", timeout=180, headers={
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-        json={"model": model, "max_tokens": maks, "messages": [{"role": "user", "content": prompt + "\n\nCeo odgovor predaj isključivo pozivom alata odgovor."}],
+        # Haiku 5.5 inače razmišlja i potroši ceo max_tokens pre odgovora (stop max_tokens, prazan odgovor)
+        json={**({"thinking": {"type": "disabled"}} if "haiku" in model else {}),
+              "model": model, "max_tokens": max(maks, 1024), "messages": [{"role": "user", "content": prompt + "\n\nCeo odgovor predaj isključivo pozivom alata odgovor."}],
               # odgovor kao poziv alata: API vraća već raščlanjen objekat, pa navodnik u tekstu ne može da pokvari JSON
               "tools": [{"name": "odgovor", "description": "Ceo odgovor, tačno u traženom JSON obliku.",
                          "input_schema": {"type": "object", "additionalProperties": True}}],

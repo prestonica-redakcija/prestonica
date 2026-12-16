@@ -39,6 +39,7 @@ FONTOVI = Path(__file__).resolve().parent / "program" / "fonts" / "fonts.css"
 TZ = ZoneInfo("Europe/Belgrade")
 UNAPRED = timedelta(hours=24)       # zakazujemo događaje koji počinju u narednih 24 h
 RANIJE = timedelta(minutes=10)      # prenos događaja kreće toliko pre početka (naša najava)
+KASNI = timedelta(minutes=45)       # izvor nije krenuo toliko posle zakazanog početka -> odustajemo
 POSLE = 180                         # sekundi čekanja posle kraja izvora pre zatvaranja (kratak prekid signala)
 PRIVATNOST = {"javno": "public", "neizlistano": "unlisted", "privatno": "private"}
 
@@ -129,6 +130,7 @@ class Dogadjaji:
                     "claude-haiku-5-5", 400) or {}
                 if j.get("udica"):
                     t = {k: str(j.get(k) or "").strip() for k in ("udica", "sta", "red1", "red2")}
+                    t["ok"] = True
             except Exception as e:
                 log.info("Događaji tema: %s", e)
         t["udica"] = skrati(t["udica"], 40).upper()
@@ -281,6 +283,21 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
             log.info("Događaji posle kraja: %s", e)
         log.info("Događaji: prenos %s završen, ostaje kao snimak", x["bid"])
 
+    def _zavrsi_ili_obrisi(self, x: dict):
+        """Izvor je bio uživo na programu -> ostaje snimak. Inače je na prenosu bila samo naša
+        najava/punjenje (izvor kasni, otkazan ili ga je pretekao drugi prenos): takav video ne
+        sme da ostane javno pod imenom događaja, pa ga brišemo; ako izvor kasnije krene, zakazuje se novi."""
+        if x.get("izvor_uzivo"):
+            self._zavrsi(x)
+            return
+        self._zaustavi_relej()
+        try:
+            self._api("DELETE", "videos", params={"id": x["bid"]})
+            log.info("Događaji: obrisan prenos %s (izvor nije bio uživo, bila je samo najava)", x["bid"])
+        except Exception as e:
+            log.info("Događaji brisanje prenosa bez izvora: %s", e)
+        x["kraj"], x["obrisan"], x["ponovo"] = datetime.now(timezone.utc).isoformat(), True, True
+
     # ------------------------------------------------------------ krug (poziva ga režija svakih ~20 s)
     def korak(self, najave: list[dict], uzivo: dict | None, dnevni_red=None):
         if not self.aktivan():
@@ -292,12 +309,34 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
             kandidati = ([uzivo] if uzivo and not str(uzivo["id"]).startswith("rucno-") else []) + [
                 n for n in najave if n.get("pocetak") and timedelta(minutes=-30) < n["pocetak"] - sad < UNAPRED]
             for n in kandidati:
+                st = self.d["dog"].get(n["id"])
+                if st and st.get("ponovo") and uzivo and n["id"] == uzivo["id"]:
+                    del self.d["dog"][n["id"]]   # izvor je ipak krenuo posle brisanja: novi prenos
                 if n["id"] not in self.d["dog"] and time.time() - self.greska_t > 900:
                     try:
                         self.zakazi(n, dnevni_red(n.get("opis", "")) if dnevni_red else None)
                     except Exception as e:
                         self.greska_t = time.time()
                         log.info("Događaji zakazivanje: %s", e)
+                    break
+
+            # 1b) tema nije uspela (Claude nije odgovorio): ponovo, pa novi naslov, opis i sličica
+            for x in self.d["dog"].values():
+                if not x.get("kraj") and not x["tema"].get("ok") and \
+                        time.time() - x.get("tema_t", 0) > 600:
+                    x["tema_t"] = time.time()
+                    t = self._tema(x)
+                    if t.get("ok"):
+                        x["tema"] = t
+                        poc = _dt(x["pocetak"])
+                        self._api("PUT", "videos", params={"part": "snippet"}, json={"id": x["bid"], "snippet": {
+                            "title": self._naslov(x), "description": self._opis(x), "categoryId": "25",
+                            "defaultLanguage": "sr", "defaultAudioLanguage": "sr"}})
+                        if x.get("relej_od"):
+                            self._postavi_slicicu(x, "UŽIVO", self._kadar(x["src"]))
+                        else:
+                            self._postavi_slicicu(x, f"UŽIVO {poc.astimezone(TZ):%H:%M}")
+                        log.info("Događaji: nova tema za %s: %s", x["bid"], self._naslov(x))
                     break
 
             # 2) koji događaj je sada na programu
@@ -307,14 +346,16 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
             else:
                 for n in najave:
                     x = self.d["dog"].get(n["id"])
-                    if x and not x.get("kraj") and n.get("pocetak") and n["pocetak"] - sad < RANIJE:
+                    if x and not x.get("kraj") and n.get("pocetak") and -KASNI < n["pocetak"] - sad < RANIJE:
                         cilj = x
                         break
             if cilj:
                 self.bez_izvora = None
+                if uzivo and uzivo["id"] == cilj["src"]:
+                    cilj["izvor_uzivo"] = True
                 if self.relej_za != cilj["src"] or not self.relej or self.relej.poll() is not None:
                     if self.relej_za and self.relej_za != cilj["src"]:
-                        self._zavrsi(self.d["dog"][self.relej_za])
+                        self._zavrsi_ili_obrisi(self.d["dog"][self.relej_za])
                     if time.time() - self.greska_t > 120:
                         try:
                             self._pokreni_relej(cilj)
@@ -330,7 +371,7 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
             elif self.relej_za:
                 self.bez_izvora = self.bez_izvora or time.time()
                 if time.time() - self.bez_izvora > POSLE:
-                    self._zavrsi(self.d["dog"][self.relej_za])
+                    self._zavrsi_ili_obrisi(self.d["dog"][self.relej_za])
                     self.bez_izvora = None
 
             # 3) otkazani događaji: zakazan, nikad nije krenuo, prošlo 2 h od početka -> obriši
