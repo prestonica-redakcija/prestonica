@@ -119,6 +119,10 @@ x_objave:
   link_od_vaznosti: 7          # link za važnije vesti (7 i više) i analize; ostalo grafička kartica
   linkova_dnevno: 8            # najviše 8 objava sa linkom dnevno (link je ~13x skuplji)
   kartica_i_uz_link: false     # uz link X sam pravi pregled stranice
+  oznake:                      # Daniel 16.12.2026: označi ličnosti i ustanove iz vesti (spisak: config/oznake.yaml)
+    ukljuceno: true
+    hestagovi: 2               # najviše 2 heštaga po objavi (više smanjuje doseg na X-u)
+    pominjanja: 0              # @nalozi u glavnoj objavi; 0 dok Daniel i Grok Bot ne potvrde (rizik: X automatska pominjanja smatra spamom)
   stil: B                      # B = vest bez linka + kartica v2 + link u prvom odgovoru (vlasnik 9.12.2026: uvek, i za hitne); A = link u objavi (ugašeno); test = smenjuju se
 
 # Ličnosti: profil dobija svako ko se pojavi u najmanje min_tekstova tekstova za poslednjih dana (sport, kultura, svet...)
