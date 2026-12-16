@@ -314,3 +314,37 @@
 .ptv .vcap span{display:inline-block;max-width:980px;padding:10px 26px 12px;border-radius:14px;background:rgba(4,7,16,.62);line-height:1.3;
   -webkit-box-decoration-break:slice;box-decoration-break:slice;box-shadow:0 12px 40px -12px rgba(0,0,0,.65)}
 .ptv .capt .k,.ptv .vcap .k{background:none;padding:0;margin:0}
+
+/* Dnevnik: kadrovi sa sporim pomeranjem (Ken Burns), pretapanje sa blagim izoštravanjem, natpis osobe */
+.ptv .dn-wall .lay .it{overflow:hidden;transition:opacity 1.2s cubic-bezier(.4,0,.2,1),filter 1.2s;filter:blur(6px)}
+.ptv .dn-wall .lay .it.on{filter:none}
+.ptv .dn-wall .lay .it video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ptv .dn-wall .lay .it .fg,.ptv .dn-wall .lay .it .bl{position:absolute;inset:0;background-position:center;background-repeat:no-repeat}
+.ptv .dn-wall .lay .it .fg.cov{background-size:cover}
+.ptv .dn-wall .lay .it .fg:not(.cov){background-size:contain;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+.ptv .dn-wall .lay .it .bl{inset:-8%;background-size:cover;filter:blur(38px) brightness(.55) saturate(1.2)}
+.ptv .dn-wall .lay .it .fg{animation:ptv-kb0 var(--kb,8s) linear both}
+.ptv .dn-wall .lay .it.kb1 .fg{animation-name:ptv-kb1}
+.ptv .dn-wall .lay .it.kb2 .fg{animation-name:ptv-kb2}
+.ptv .dn-wall .lay .it.kb3 .fg{animation-name:ptv-kb3}
+.ptv .dn-wall .lay .it video{animation:ptv-kb0 var(--kb,10s) linear both}
+@keyframes ptv-kb0{from{transform:scale(1.02)}to{transform:scale(1.13)}}
+@keyframes ptv-kb1{from{transform:scale(1.14) translate3d(2.5%,0,0)}to{transform:scale(1.06) translate3d(-2.5%,0,0)}}
+@keyframes ptv-kb2{from{transform:scale(1.12) translate3d(0,2%,0)}to{transform:scale(1.03) translate3d(0,-1%,0)}}
+@keyframes ptv-kb3{from{transform:scale(1.05) translate3d(-2.5%,1%,0)}to{transform:scale(1.14) translate3d(2%,-1%,0)}}
+.ptv .dn-wall .lay .it .os{position:absolute;left:26px;bottom:96px;z-index:2;display:flex;flex-direction:column;gap:4px;padding:12px 22px 13px 18px;
+  border-left:6px solid var(--red);border-radius:4px 12px 12px 4px;background:rgba(255,255,255,.95);color:var(--navy);
+  box-shadow:0 18px 40px -16px rgba(0,0,0,.7);opacity:0;transform:translate3d(-24px,0,0);transition:opacity .6s .5s,transform .7s .5s cubic-bezier(.2,.8,.2,1)}
+.ptv .dn-wall .lay .it.on .os{opacity:1;transform:none}
+.ptv .dn-wall .lay .it .os b{font:800 30px/1.1 "Inter Tight"}
+.ptv .dn-wall .lay .it .os span{font:600 19px/1.2 "Inter Tight";color:#3a4670;max-width:560px}
+
+/* pauza: slika vesti se polako pomera, a kad Dnevnik ima više kadrova za istu vest, smenjuju se */
+.ptv .nw .bgimg{animation:ptv-kb0 12s linear both}
+.ptv .nw .bgimg.x{opacity:0;transition:opacity 1.2s}
+.ptv .nw .bgimg.x.on{opacity:1}
+.ptv .nw .bgimg.x.kb1{animation-name:ptv-kb1}
+.ptv .nw .bgimg.x.kb2{animation-name:ptv-kb2}
+.ptv .nw .bgimg.x.kb3{animation-name:ptv-kb3}
+@media (prefers-reduced-motion:reduce){.ptv .dn-wall .lay .it .fg,.ptv .dn-wall .lay .it video,.ptv .nw .bgimg{animation:none}}
+.ptv .dn-wall .lay .it.osoba .fg:not(.cov){background-position:72% center}

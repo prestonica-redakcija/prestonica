@@ -269,23 +269,52 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
     if (p.slika) L.push({t: 'slika', src: p.slika, potpis: p.foto || 'Ilustracija'});
     return L;
   }
-  let zidT = null;
+  let zidT = null, zidRec = null;
+  /* Jedan kadar zida: slika sa sporim pomeranjem (Ken Burns, smer se smenjuje), uspravna slika preko zamućene iste slike,
+     snimak bez zvuka. Osoba dobija natpis sa imenom i funkcijom. */
+  function kadar(x, j, traje) {
+    const n = document.createElement('div');
+    n.className = 'it kb' + (j % 4) + (x.ime ? ' osoba' : '');
+    n.style.setProperty('--kb', (traje / 1000 + 1.4) + 's');
+    if (x.t === 'video') {
+      const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.src = putanja(x.src); n.appendChild(v); play(v);
+    } else {
+      const u = `url('${img(x.src).replace(/'/g, '%27')}')`;
+      if (x.fit === 'contain') n.innerHTML = `<div class="bl" style="background-image:${u}"></div><div class="fg" style="background-image:${u}"></div>`;
+      else n.innerHTML = `<div class="fg cov" style="background-image:${u}"></div>`;
+    }
+    if (x.ime) n.insertAdjacentHTML('beforeend', `<div class="os"><b>${esc(x.ime)}</b>${x.uloga ? `<span>${esc(x.uloga)}</span>` : ''}</div>`);
+    return n;
+  }
   function zid(L) {
-    clearTimeout(zidT);
+    clearTimeout(zidT); zidRec = null;
     const lay = root.querySelector('.dn-wall .lay'), tag = root.querySelector('.dn-wall .tag');
     if (!lay || !L.length) return;
-    let j = 0;
-    const sledeci = () => {
+    let j = 0, poslednji = 0;
+    const prikazi = (x) => {
       if (!lay.isConnected) return;
-      const x = L[j % L.length]; j++;
-      const n = document.createElement(x.t === 'video' ? 'video' : 'div');
-      n.className = 'it' + (x.t === 'video' ? '' : ' bgimg');
-      if (x.t === 'video') { n.muted = true; n.playsInline = true; n.src = putanja(x.src); n.onended = () => { clearTimeout(zidT); if (L.length > 1) sledeci(); else play(n); }; play(n); }
-      else n.style.backgroundImage = `url('${img(x.src).replace(/'/g, '%27')}')`;
+      clearTimeout(zidT);
+      // kraće kad ima mnogo kadrova, da se priča ne zadrži na jednom; snimak najviše 10 s
+      const traje = x.t === 'video' ? 10000 : (L.length >= 7 ? 5200 : L.length >= 4 ? 6200 : 7500);
+      const n = kadar(x, j, traje);
       lay.appendChild(n); requestAnimationFrame(() => requestAnimationFrame(() => n.classList.add('on')));
-      const stari = [...lay.children].slice(0, -1); later(() => stari.forEach(o => o.remove()), 1200);
+      const stari = [...lay.children].slice(0, -1); later(() => stari.forEach(o => o.remove()), 1400);
       tag.textContent = x.potpis || ''; tag.classList.toggle('on', !!x.potpis);
-      if (L.length > 1) zidT = later(sledeci, x.t === 'video' ? 14000 : 7000);
+      poslednji = Date.now();
+      if (L.length > 1) zidT = later(sledeci, traje);
+    };
+    const sledeci = () => { const x = L[j % L.length]; j++; prikazi(x); };
+    // kad voditelj izgovori prezime osobe, odmah njena fotografija (jednom po priči)
+    const osobe = L.map((x, k) => [x, k]).filter(([x]) => x.rec);
+    const bilo = new Set();
+    zidRec = tekst => {
+      const t = ' ' + tekst.toLowerCase();
+      for (const [x, k] of osobe) {
+        if (bilo.has(k) || !t.includes(' ' + x.rec)) continue;
+        bilo.add(k);
+        if (Date.now() - poslednji < 1500) return;
+        j = k + 1; prikazi(x); return;
+      }
     };
     sledeci();
   }
@@ -306,8 +335,31 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
     const sp = box.firstElementChild;
     if (on && sp.dataset.t !== c.t) { sp.dataset.t = c.t; sp.innerHTML = reciHTML(c); }
     if (on) zutaRec(sp, c, t);
+    if (on && zidRec) { const tk = (c.t || '').split(/\s+/), w = c.w || []; let n = tk.length; if (w.length === tk.length) { n = 0; while (n < w.length && w[n][0] <= t + 0.05) n++; } zidRec(tk.slice(0, n).join(' ')); }
     box.classList.toggle('on', on);
   }, 60);
+
+  /* pauza: ako Dnevnik ima kadrove za istu vest (osobe, mesta, zvanični snimci), smenjuju se iza naslova */
+  let vkT = null;
+  function vestKadrovi(a) {
+    clearTimeout(vkT);
+    const nw = root.querySelector('.nw'); if (!nw || !a.u) return;
+    const p = ((S.dnevnik || {}).price || []).find(x => x.u && x.u === a.u);
+    const L = ((p && p.vizuali) || []).filter(x => x.t === 'slika' && x.fit !== 'contain' && x.src !== a.i);
+    if (!L.length) return;
+    let j = 0;
+    const dalje = () => {
+      if (!nw.isConnected) return;
+      const x = L[j % L.length], n = document.createElement('div');
+      n.className = 'bgimg x kb' + ((j + 1) % 4); j++;
+      n.style.backgroundImage = `url('${img(x.src).replace(/'/g, '%27')}')`;
+      nw.insertBefore(n, nw.querySelector('.fade'));
+      requestAnimationFrame(() => requestAnimationFrame(() => n.classList.add('on')));
+      const st = [...nw.querySelectorAll('.bgimg.x')].slice(0, -1); later(() => st.forEach(o => o.remove()), 1400);
+      vkT = later(dalje, 4500);
+    };
+    vkT = later(dalje, 4500);
+  }
 
   function klipovi() {
     const v = root.querySelector('video.clip'); if (!v) return;
@@ -325,6 +377,7 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
       const N = (S.vesti || []).slice(0, 8);
       const nx = () => {
         el.scene.innerHTML = DRAW.vesti(iV); sat();
+        if (N.length) vestKadrovi(N[iV % N.length]);
         const a = N.length ? N[iV % N.length] : null, dalje = () => { iV++; if (cur === 'vesti') { sting('prelaz', 0.2); nx(); } };
         if (a && a.g && Z.on) {
           // vest traje koliko je voditelj čita (najmanje 9 s)
