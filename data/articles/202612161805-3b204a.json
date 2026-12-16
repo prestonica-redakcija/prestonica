@@ -37,7 +37,7 @@
   "ulica alekse nenadovića napad"
  ],
  "published": "2026-12-16T17:05:11.293693+00:00",
- "updated": "2026-12-16T17:49:44.088811+00:00",
+ "updated": "2026-12-16T18:34:18.863347+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,12 +56,26 @@
    "url": "https://nova.rs/vesti/hronika/nepoznati-napadac-gadjao-kamenom-redakcije/",
    "title": "Nepoznati napadač gađao kamenom redakciju Danasa, novine Nova i Maksim medije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257832-kamenovana-zgrada-u-kojoj-su-redakcije-danasa-i-nove-trazi-se-hitna-reakcija-mup-a",
+   "title": "Kamenovana zgrada u kojoj su redakcije Danasa i Nove: Traži se hitna reakcija MUP-a",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/iraola-trazi-reakciju-590417",
+   "title": "Iraola traži reakciju",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Kamenom na vrata zgrade u kojoj su redakcije Danasa, Nove i Maxim medije: Hitno rasvetliti vandalizam i otkriti napadača",
   "Hitno rasvetliti vandalizam i otkriti napadača iz zgrade u kojoj su naše redakcije: Saopštenje Danasa, novine Nova i Maxim medije",
-  "Nepoznati napadač gađao kamenom redakciju Danasa, novine Nova i Maksim medije"
+  "Nepoznati napadač gađao kamenom redakciju Danasa, novine Nova i Maksim medije",
+  "Kamenovana zgrada u kojoj su redakcije Danasa i Nove: Traži se hitna reakcija MUP-a",
+  "Iraola traži reakciju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,6 +88,6 @@
   "alt": "grayscale photo of glass window",
   "link": "https://unsplash.com/@blanccreative"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
