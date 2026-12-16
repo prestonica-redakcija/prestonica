@@ -40,7 +40,7 @@
   "savet rem beograd"
  ],
  "published": "2026-12-16T12:06:47.826879+00:00",
- "updated": "2026-12-16T14:06:19.228203+00:00",
+ "updated": "2026-12-16T14:21:10.446212+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -89,6 +89,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4452898-rem-izrekao-mere-kanalima-tv-superstar-i-superstar-3-zabranjeno-oglasavanje",
    "title": "REM izrekao mere kanalima TV Superstar i Superstar 3: Zabranjeno oglašavanje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307011/savet-rem-a-zabrana-oglasavanja-na-tv-superstar-i-superstar-3/vest",
+   "title": "Savet REM-a: Zabrana oglašavanja na TV Superstar i Superstar 3",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1681405/rem-presek-pracenja-izbora-predsednika",
+   "title": "SAVET REM: Predstavljen prvi presek praćenja programa u kampanji za predsedničke izbore",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -99,7 +111,9 @@
   "SEDNICA SAVETA REM-A POČELA U PODNE MINUTOM ĆUTANJA: Na dnevnom redu ispitni postupci protiv Pinka i Superstar 1, 2, 3",
   "REM: Izrečena kazna za TV Pink",
   "SAVET REM-A: Zabrana oglašavanja na TV Superstar i Superstar 3",
-  "REM izrekao mere kanalima TV Superstar i Superstar 3: Zabranjeno oglašavanje"
+  "REM izrekao mere kanalima TV Superstar i Superstar 3: Zabranjeno oglašavanje",
+  "Savet REM-a: Zabrana oglašavanja na TV Superstar i Superstar 3",
+  "SAVET REM: Predstavljen prvi presek praćenja programa u kampanji za predsedničke izbore"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -111,8 +125,8 @@
   "local": true,
   "alt": "Savet REM-a u Beogradu razmatra mere protiv TV Pink i Superstar televizija"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 2,
+ "boost": 1.56,
  "prepisano": "2026-12-16T14:06:19.228203+00:00",
  "verzija": 2
 }
