@@ -36,7 +36,7 @@
   "izbori za predsednika srbije 2026"
  ],
  "published": "2026-12-16T19:04:17.579529+00:00",
- "updated": "2026-12-16T19:19:02.041309+00:00",
+ "updated": "2026-12-16T19:33:51.044983+00:00",
  "sources": [
   {
    "name": "N1",
@@ -61,13 +61,27 @@
    "url": "https://beta.rs/content/257835-rik-problemi-sa-popunjavanjem-birackih-odbora-za-izbore",
    "title": "RIK: Problemi sa popunjavanjem biračkih odbora za izbore",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/rik-imenovao-clanove-birackih-odbora-za-glasanje-u-inostranstvu-i-zatvorima",
+   "title": "RIK imenovao članove biračkih odbora za glasanje u inostranstvu i zatvorima",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10194252/rik-imenovao-clanove-i-zamenike-clanova-odbora-na-birackim-mestima-u-inostranstvu",
+   "title": "RIK imenovao članove i zamenike članova odbora na biračkim mestima u inostranstvu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "RIK doneo rešenja o imenovanju članova i zamenika članova biračkih odbora",
   "RIK doneo rešenja o imenovanju članova i zamenika članova biračkih odbora",
   "RIK imenovao članove i zamenike članova odbora na biračkim mestima u inostranstvu",
-  "RIK: Problemi sa popunjavanjem biračkih odbora za izbore"
+  "RIK: Problemi sa popunjavanjem biračkih odbora za izbore",
+  "RIK imenovao članove biračkih odbora za glasanje u inostranstvu i zatvorima",
+  "RIK imenovao članove i zamenike članova odbora na biračkim mestima u inostranstvu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +94,6 @@
   "alt": "a person is casting a vote into a box",
   "link": "https://unsplash.com/@element5digital"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
