@@ -68,6 +68,11 @@ for w in reci:
 
 # 2. mediji: snimci u kadrove (1080x1920, 30 fps), fotografije sa dimenzijama
 from PIL import Image
+sys.path.insert(0, str(AL.parent))
+try:
+    import kadar as KADAR                      # pametan kadar po licu, tools/reels/kadar.py
+except Exception as e:
+    print("UPOZORENJE: kadar.py nije učitan:", e); KADAR = None
 MED = RAD / "_med"; MED.mkdir(exist_ok=True)
 def kraj_vesti(i): return (SEG[i + 1] if i < N - 1 else OUT)
 html_med = ""
@@ -80,14 +85,22 @@ for i, s in enumerate(ST):
             d = MED / f"k{i}_{j}"
             if d.exists(): shutil.rmtree(d)
             d.mkdir()
+            isecak = (KADAR.ffmpeg_isecak(1080, 1920, k["fx"] if "fx" in k else KADAR.video_fokus_x(str(src), float(k.get("ss", 0)), min(dur, 6.0)))
+                      if KADAR else "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920")
             run("ffmpeg", "-v", "error", "-y", "-ss", k.get("ss", 0), "-i", src, "-t", f"{dur:.2f}",
-                "-vf", f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps={FPS},tpad=stop_mode=clone:stop_duration=5,eq=contrast=1.06:saturation=0.92",
+                "-vf", f"{isecak},fps={FPS},tpad=stop_mode=clone:stop_duration=5,eq=contrast=1.06:saturation=0.92",
                 "-frames:v", str(int(dur * FPS) + 2), "-q:v", "3", d / "%04d.jpg")
             k["tip"] = "video"; k["dir"] = d.as_uri(); k["n"] = len(list(d.glob("*.jpg")))
             html_med += f'<div class="med" id="m{i}_{j}"><img class="v" src="{(d / "0001.jpg").as_uri()}"></div>'
         else:
             im = Image.open(src).convert("RGB")
             if max(im.size) > 2600: im.thumbnail((2600, 2600))
+            # 16.12.2026 (Daniel: "svuda cijelu sliku ... ne iseckano"): fotografija sa licem se kadrira po licu
+            # (kadar.py): lice celo, iznad grafike i titla, slika preko celog ekrana; malo mesta za Ken Burns ostaje
+            if KADAR and not k.get("bez_kadra"):
+                inf = {}; fr = KADAR.uokviri(im, 1188, 2112, fokus_y=k.get("fokus_y", 0.30),
+                                             fokus=k.get("fokus"), info=inf)
+                if inf.get("lica") or k.get("fokus"): im = fr; print(f"kadar {i}.{j}: {inf}")
             p = MED / f"f{i}_{j}.jpg"; im.save(p, quality=92)
             k["tip"] = "foto"; k["w"], k["h"] = im.size
             html_med += f'<div class="med" id="m{i}_{j}"><img src="{p.as_uri()}"></div>'
