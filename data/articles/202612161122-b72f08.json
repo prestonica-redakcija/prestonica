@@ -39,17 +39,31 @@
   "narodna banka srbije naknade donacije"
  ],
  "published": "2026-12-16T10:22:22.833794+00:00",
- "updated": "2026-12-16T10:22:22.833794+00:00",
+ "updated": "2026-12-16T10:37:12.229588+00:00",
  "sources": [
   {
    "name": "B92",
    "url": "https://www.b92.net/biz/srbija/vesti/294026/nbs-bez-naknada-za-uplate-donacija-za-baric-besplatna-zamena-ostecenog-novca/vest",
    "title": "NBS: Bez naknada za uplate donacija za Barič, besplatna zamena oštećenog novca",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10193384/peti-dan-tragedije-u-baricu-najnovije-blog-uzivo",
+   "title": "UŽIVO 5. DAN TRAGEDIJE U BARIČU Opština Obrenovac: Prema najnovijim informacijama, vazduh je bezbedan! NBS: Bez naknada za uplate donacija za Barič",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/nbs-ukinula-provizije-na-uplate-pomoci-za-baric-i-uvela-besplatnu-zamenu-novca-ostecenog-u-eksplozijama/",
+   "title": "NBS ukinula provizije na uplate pomoći za Barič i uvela besplatnu zamenu novca oštećenog u eksplozijama",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "NBS: Bez naknada za uplate donacija za Barič, besplatna zamena oštećenog novca"
+  "NBS: Bez naknada za uplate donacija za Barič, besplatna zamena oštećenog novca",
+  "UŽIVO 5. DAN TRAGEDIJE U BARIČU Opština Obrenovac: Prema najnovijim informacijama, vazduh je bezbedan! NBS: Bez naknada za uplate donacija za Barič",
+  "NBS ukinula provizije na uplate pomoći za Barič i uvela besplatnu zamenu novca oštećenog u eksplozijama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +74,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "NBS ukinula naknade za uplate donacija za Barič i zamenu oštećenog novca"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

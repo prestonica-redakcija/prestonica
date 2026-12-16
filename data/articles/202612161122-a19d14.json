@@ -39,7 +39,7 @@
   "aleksandar baucal vlada"
  ],
  "published": "2026-12-16T10:22:22.833794+00:00",
- "updated": "2026-12-16T10:22:22.833794+00:00",
+ "updated": "2026-12-16T10:37:12.229588+00:00",
  "sources": [
   {
    "name": "N1",
@@ -58,12 +58,47 @@
    "url": "https://www.telegraf.rs/4452740-n1-studentski-pokret-usvojio-novi-model-izbora-kandidata-za-premijera",
    "title": "N1: Studentski pokret usvojio novi model izbora kandidata za premijera",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10193616/studentski-pokret-usvojio-novi-model-za-kandidata-za-premijera",
+   "title": "Studentski pokret usvojio novi model za kandidata za premijera: Poznat datum i rok do kada će se znati ime",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/294036/studentski-pokret-usvojio-novi-model-za-kandidata-za-premijera-odredili-i-rok-do-kada-ce-se-znati-ime/vest",
+   "title": "Studentski pokret usvojio novi model za kandidata za premijera, odredili i rok do kada će se znati ime",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1635276/studentski-pokret-usvojio-novi-model-za-kandidata-za-premijera",
+   "title": "Studentski pokret usvojio novi model za kandidata za premijera: Odredili i rok do kada će se znati ime",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1179214/studentski-pokret-novi-model-glasanja",
+   "title": "Studentski pokret usvojio novi model za kandidata za premijera, odredili i rok do kada će se znati ime",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/otkriveno-do-kog-datuma-bi-trebalo-da-dobijemo-kandidata-za-mandatara-studentske-liste/",
+   "title": "Otkriveno do kog datuma bi trebalo da dobijemo kandidata za mandatara Studentske liste",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Studentski pokret usvojio novi model za kandidata za premijera, odredili i rok do kada će se znati ime",
   "Studentski pokret usvojio novi model za izbor mandatara: Plenumi i kandidati sa Studentske liste biraće zajedno novog premijera",
-  "N1: Studentski pokret usvojio novi model izbora kandidata za premijera"
+  "N1: Studentski pokret usvojio novi model izbora kandidata za premijera",
+  "Studentski pokret usvojio novi model za kandidata za premijera: Poznat datum i rok do kada će se znati ime",
+  "Studentski pokret usvojio novi model za kandidata za premijera, odredili i rok do kada će se znati ime",
+  "Studentski pokret usvojio novi model za kandidata za premijera: Odredili i rok do kada će se znati ime",
+  "Studentski pokret usvojio novi model za kandidata za premijera, odredili i rok do kada će se znati ime",
+  "Otkriveno do kog datuma bi trebalo da dobijemo kandidata za mandatara Studentske liste"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,5 +110,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Studentska_lista,_skup_ispred_rektorata_2.jpg",
   "alt": "Studentski pokret usvojio novi model izbora kandidata za premijera, ime do 22. decembra"
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
