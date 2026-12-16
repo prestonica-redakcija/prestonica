@@ -46,17 +46,24 @@
   "isključenje struje surčin"
  ],
  "published": "2026-12-15T04:35:45.209666+00:00",
- "updated": "2026-12-15T04:35:45.209666+00:00",
+ "updated": "2026-12-16T05:09:50.588983+00:00",
  "sources": [
   {
    "name": "Espreso",
    "url": "https://www.espreso.co.rs/vesti/beograd/1634834/iskljucenje-struje-za-15-decembar-2026",
    "title": "Isključenje struje za 15. decembar: Ovi delovi Beograda su na spisku",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10192666/bez-struje-danas-u-beogradu",
+   "title": "STRUJU DANAS NEMA OVIH 8 DELOVA BEOGRADA: Isključenja počinju od 8.30 sati",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Isključenje struje za 15. decembar: Ovi delovi Beograda su na spisku"
+  "Isključenje struje za 15. decembar: Ovi delovi Beograda su na spisku",
+  "STRUJU DANAS NEMA OVIH 8 DELOVA BEOGRADA: Isključenja počinju od 8.30 sati"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_test.jpg",
   "alt": "Isključenje struje u Beogradu 15. decembra: spisak delova grada i termini"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
