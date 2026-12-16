@@ -369,8 +369,8 @@ class Snimac:
             (self.dir / "pocetak.txt").write_text(iso(self.pocetak))
         else:
             self.pocetak = datetime.fromisoformat((self.dir / "pocetak.txt").read_text().strip())
-        # Zvuk MONO: hls.js u Chromium-u stereo AAC bez oznake kodeka najavljuje kao HE-AAC, pa ga ovaj Chromium
-        # na serveru pušta oktavu niže i razvučeno („anonimni glas“, izmereno 16.12.); mono ide kao običan AAC-LC.
+        # Zvuk MONO: hls.js u Chromium-u stereo AAC bez oznake kodeka najavljuje kao HE-AAC (SBR, dvostruka
+        # frekvencija); verovatan uzrok zvuka oktavu niže (16.12.). Mono hls.js najavljuje kao običan AAC-LC.
         # Nastavlja isti spisak delova posle prekida (append_list), da isečci i prepis imaju jedan vremenski tok
         lf = self.dir / "ffmpeg.log"
         if lf.exists() and lf.stat().st_size > 5_000_000:

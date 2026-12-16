@@ -26,9 +26,6 @@ jobs:
           TV_SERVER: ${{ secrets.TV_SERVER }}
           TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
         run: |
-          # proba (Daniel odobrio 16.12.): ponovo pokreni samo Chromium programa (emiter ga sam podiže za ~3 s)
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv pkill -f -- '--kiosk'" || true
-          sleep 60
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "uptime; nproc; top -bn1 -o %CPU | head -20; cd /opt/prestonica/tv && docker compose exec -T tv sh -c 'pactl list sinks short; ffmpeg -nostdin -loglevel error -f pulse -i tv.monitor -t 30 -ac 2 -ar 48000 -y /tmp/izlaz.wav; ffmpeg -nostdin -hide_banner -i /tmp/izlaz.wav -af silencedetect=n=-45dB:d=0.15,astats=metadata=0:reset=0 -f null - 2>&1 | grep -E \"silence_|Peak level|RMS level|Number of samples|Zero crossings rate|Flat_factor|Peak count\" | head -40'"
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv cat /tmp/izlaz.wav" > izlaz.wav
           # poređenje: zvuk koji snimač upisuje (posle filtera) i isti trenutak u originalu sa YouTube-a
