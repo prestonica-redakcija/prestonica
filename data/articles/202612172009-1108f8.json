@@ -40,17 +40,31 @@
   "haradinaj 48 sati zadržavanje"
  ],
  "published": "2026-12-17T19:09:47.767283+00:00",
- "updated": "2026-12-17T19:09:47.767283+00:00",
+ "updated": "2026-12-17T19:24:45.552013+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/ambasada-upozorila-drzavljane-sad-na-eskalaciju-protesta-u-pristini/",
    "title": "Ambasada upozorila državljane SAD na eskalaciju protesta u Prištini",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/ambasada-upozorila-drzavljane-sad-na-eskalaciju-protesta-u-pristini/",
+   "title": "Ambasada upozorila državljane SAD na eskalaciju protesta u Prištini",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/politika/ambasada-sad-upozorila-svoje-gradjane-da-izbegavaju-podrucja-demonstracija-u",
+   "title": "Ambasada SAD upozorila svoje građane da izbegavaju područja demonstracija u Prištini",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Ambasada upozorila državljane SAD na eskalaciju protesta u Prištini"
+  "Ambasada upozorila državljane SAD na eskalaciju protesta u Prištini",
+  "Ambasada upozorila državljane SAD na eskalaciju protesta u Prištini",
+  "Ambasada SAD upozorila svoje građane da izbegavaju područja demonstracija u Prištini"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +75,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Ambasada SAD upozorila državljane na proteste u Prištini, sukob policije i demonstranata"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
