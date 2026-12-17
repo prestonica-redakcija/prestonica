@@ -38,7 +38,7 @@
   "sekretarijat za saobraćaj dozvola za teretna vozila"
  ],
  "published": "2026-12-17T21:56:24.581551+00:00",
- "updated": "2026-12-17T21:56:24.581551+00:00",
+ "updated": "2026-12-17T22:11:29.979370+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,11 +51,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4453823-promenjen-rezim-saobracaja-na-pancevackom-mostu-kamionima-iznad-35-tone-zabranjeno-osim-uz-posebnu-dozvolu",
    "title": "Promenjen režim saobraćaja na Pančevačkom mostu: Kamionima iznad 3,5 tone zabranjeno, osim uz posebnu dozvolu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10195380/pancevacki-most-teretnjaci-posebno-odobrenje",
+   "title": "KAMIONI PREKO 3,5 T PREKO PANČEVAČKOG MOSTA SAMO UZ ODOBRENJE SEKRETARIJATA Oglasilo se JP \"Putevi Srbije\": Objašnjeno kako funkcioniše novi režim saobraćaja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Putevi Srbije: Kamioni mase veće od 3,5 tona mogu preko Pančevačkog mosta uz odobrenje Sekretarijata za saobraćaj",
-  "Promenjen režim saobraćaja na Pančevačkom mostu: Kamionima iznad 3,5 tone zabranjeno, osim uz posebnu dozvolu"
+  "Promenjen režim saobraćaja na Pančevačkom mostu: Kamionima iznad 3,5 tone zabranjeno, osim uz posebnu dozvolu",
+  "KAMIONI PREKO 3,5 T PREKO PANČEVAČKOG MOSTA SAMO UZ ODOBRENJE SEKRETARIJATA Oglasilo se JP \"Putevi Srbije\": Objašnjeno kako funkcioniše novi režim saobraćaja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:View_from_the_Pan%C4%8Devo_Bridge_(%D0%9F%D0%B0%D0%BD%D1%87%D0%B5%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%BC%D0%BE%D1%81%D1%82)_to_train_station_with_the_same_name._Belgrade,_Serbia_-_panoramio.jpg",
   "alt": "Pančevački most u Beogradu: teretna vozila preko 3,5 tone samo uz odobrenje Sekretarijata"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

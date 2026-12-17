@@ -39,7 +39,7 @@
   "batut barič"
  ],
  "published": "2026-12-17T19:42:05.705911+00:00",
- "updated": "2026-12-17T19:42:05.705911+00:00",
+ "updated": "2026-12-17T22:11:29.979370+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,11 +52,32 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4453770-batut-izdao-preporuke-za-boravak-u-baricu-ne-ulaziti-u-ostecene-objekte",
    "title": "Batut izdao preporuke za boravak u Bariču: Ne ulaziti u oštećene objekte",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257919-institut-batut-objavio-preporuke-za-boravak-u-zoni-eksplozije-u-baricu",
+   "title": "Institut Batut objavio preporuke za boravak u zoni eksplozije u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/institut-batut-objavio-preporuke-za-boravak-u-zoni-eksplozije-u-baricu/",
+   "title": "Institut Batut objavio preporuke za boravak u zoni eksplozije u Bariču",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/batut-preporuke-boravak-u-zoni-eksplozije-baric/",
+   "title": "Batut objavio preporuke za boravak u zoni pogođenoj eksplozijom u Bariču",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Batut izdao preporuke za boravak u Bariču: Ne ulaziti u oštećene objekte",
-  "Batut izdao preporuke za boravak u Bariču: Ne ulaziti u oštećene objekte"
+  "Batut izdao preporuke za boravak u Bariču: Ne ulaziti u oštećene objekte",
+  "Institut Batut objavio preporuke za boravak u zoni eksplozije u Bariču",
+  "Institut Batut objavio preporuke za boravak u zoni eksplozije u Bariču",
+  "Batut objavio preporuke za boravak u zoni pogođenoj eksplozijom u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +89,7 @@
   "local": false,
   "alt": "a car is parked in front of a destroyed building",
   "link": "https://unsplash.com/@oskaycaglar"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
