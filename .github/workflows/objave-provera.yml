@@ -6,6 +6,8 @@ on:
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch:
+    inputs:
+      prijava: { description: "Odmah proveri prijavu na serveru (otvori stranicu objava kao robot): da/ne", default: "ne" }
 jobs:
   provera:
     runs-on: ubuntu-latest
@@ -19,6 +21,9 @@ jobs:
           if [ -z "$TV_SERVER" ] || [ -z "$TV_SSH_KEY" ]; then echo "Server nije podešen"; exit 0; fi
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
+          if [ "${{ inputs.prijava }}" = "da" ]; then
+            ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cd /opt/prestonica/tv && timeout 240 docker compose exec -T objave python3 -m objave.objave prijava 2>&1 | grep -v -i "dbus\|gpu\|fontconfig" | tail -15' || true
+          fi
           ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cat /opt/prestonica/tv/podaci/objave/stanje.json 2>/dev/null || echo "{}"' > stanje.json
           python3 - <<'PY'
           import json, sys
