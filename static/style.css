@@ -3348,18 +3348,8 @@ html.tema-prelaz,html.tema-prelaz *,html.tema-prelaz *::before,html.tema-prelaz 
 :root[data-theme="dark"] .sh-x{--b:#e9ecf3}:root[data-theme="dark"] .sh-x:hover{color:#111}
 
 /* --- tri brojke i Dok: samo telefon i tablet --- */
-.mbr,.mdok{display:none}
 @media (max-width:1100px){
   .mast-in.m5 .msoc,.mast-in.m5>.mprev{display:none!important}
-  .mbr{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:460px;justify-self:center;margin:6px auto 2px;padding:8px 2px;border-block:1px solid var(--line)}
-  .mbr-i{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:6px;row-gap:3px;min-width:0}
-  .mbr-i+.mbr-i{border-left:1px solid var(--line)}
-  .mbr-ic{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:color-mix(in srgb,var(--brand) 10%,transparent);color:var(--brand)}
-  .mbr-ic svg{display:block}
-  .mbr-yt{background:rgba(238,0,0,.08);color:#e00}
-  .mbr-i b{font:700 15px/1 var(--display);font-variant-numeric:lining-nums tabular-nums;color:var(--ink);white-space:nowrap;transition:color .6s ease}
-  .mbr-i b.up{color:var(--brand);transition:none}
-  .mbr-i small{grid-column:1/-1;text-align:center;font:500 10px/1.15 var(--sans);color:var(--ink-3);white-space:nowrap}
 
   .mdok{display:block;background:var(--surface)}
   .mast.scrolled .mdok{display:none}
@@ -3394,4 +3384,76 @@ html.tema-prelaz,html.tema-prelaz *,html.tema-prelaz *::before,html.tema-prelaz 
   :root[data-theme="dark"] .dk-x,:root[data-theme="dark"] .dk-tiktok{--c:#e9ecf3}
   :root[data-theme="dark"] a.dk-x.on,:root[data-theme="dark"] a.dk-tiktok.on{color:#111}
 }
-@media (prefers-reduced-motion:reduce){.tb-tema svg,.dk-b,.mbr-i b{transition:none!important}.dk-soon.ping{animation:none}}
+@media (prefers-reduced-motion:reduce){.tb-tema svg,.dk-b,.pbr b{transition:none!important}.dk-soon.ping{animation:none}}
+
+.mast-in>.mdok{display:none}
+/* ===== v12 (Daniel 17.12.2026): mreže ispod imena u plavom staklu, brojke kao traka posle glavnih vesti, vrh rubrike sa podkategorijama ===== */
+@media (max-width:1100px){
+  .mast-in>.mdok{grid-column:1/-1;display:flex;flex-direction:column;align-items:stretch;width:100%;margin:6px 0 2px;background:none}
+  .mdok .mprev{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));width:auto}
+  .mdok .dk,:root[data-theme] .mdok .dk,:root:not([data-theme="light"]) .mdok .dk{position:relative;isolation:isolate;overflow:hidden;width:100%;justify-content:space-between;padding:5px 6px;border-radius:18px;
+    background:linear-gradient(180deg,rgba(28,44,86,.92),rgba(13,23,48,.96));border:1px solid rgba(255,255,255,.14);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(0,0,0,.35),0 14px 30px -14px rgba(13,23,48,.75);
+    -webkit-backdrop-filter:blur(22px) saturate(1.6);backdrop-filter:blur(22px) saturate(1.6)}
+  .mdok .dk::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(110% 100% at 15% -40%,rgba(255,255,255,.22),transparent 55%),radial-gradient(70% 120% at 105% 140%,rgba(214,38,56,.28),transparent 60%)}
+  .mdok .dk::after{content:"";position:absolute;left:6%;right:6%;top:1px;height:42%;z-index:-1;border-radius:18px 18px 40% 40%;background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0));pointer-events:none}
+  .mdok .dk>li:not(.dk-us){flex:1;justify-content:center}
+  .mdok .dk-b,:root[data-theme] .mdok .dk-b,:root:not([data-theme="light"]) .mdok .dk-b{border-radius:13px;color:#f4f1ea}
+  .mdok a.dk-b:hover{background:rgba(255,255,255,.08)}
+  .mdok a.dk-b.on{border-radius:13px;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 18px -8px var(--c)}
+  .mdok a.dk-x.on,.mdok a.dk-tiktok.on,:root[data-theme] .mdok a.dk-x.on,:root[data-theme] .mdok a.dk-tiktok.on{--c:#f4f1ea;color:#0d1730}
+  .mdok .dk-us{flex:0 0 auto;border-radius:13px;background:rgba(0,0,0,.22);box-shadow:inset 0 1px 3px rgba(0,0,0,.35),inset 0 -1px 0 rgba(255,255,255,.08)}
+  .mdok .dk-us::before{background:rgba(255,255,255,.18)}
+  .mdok .dk-soon svg{opacity:.5}
+  .sada{padding-top:12px!important}
+  body:has(.rh) .sada{display:none}
+}
+@media (max-width:1100px) and (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mdok .dk-x,:root:not([data-theme="light"]) .mdok .dk-tiktok{--c:#f4f1ea}}
+
+/* Brojke: traka posle glavnih vesti */
+.pbr{position:relative;overflow:hidden;margin:26px 0 8px;padding:22px 18px 18px;color:#f2efe8;
+  background:radial-gradient(120% 140% at 100% 0,rgba(211,38,58,.28),transparent 55%),linear-gradient(160deg,#13254a,#0b1a33 70%)}
+.pbr::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),transparent);transform:translateX(-100%);animation:pbr-sjaj 6s ease-in-out infinite}
+@keyframes pbr-sjaj{60%,100%{transform:translateX(100%)}}
+.pbr-h{display:flex;align-items:center;gap:8px;font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.pbr-dot{width:7px;height:7px;border-radius:50%;background:#ff3b4e;box-shadow:0 0 0 4px rgba(255,59,78,.22);animation:pbr-puls 2.4s ease-in-out infinite}
+@keyframes pbr-puls{50%{box-shadow:0 0 0 7px rgba(255,59,78,0)}}
+.pbr-t{margin-left:auto;font-weight:600;letter-spacing:.08em;opacity:.6}
+.pbr-g{display:grid;grid-template-columns:1.25fr 1fr .8fr;margin-top:16px}
+.pbr-g>div{min-width:0;padding:0 10px;border-left:1px solid rgba(255,255,255,.14)}.pbr-g>div:first-child{padding-left:0;border:0}
+.pbr b{display:block;font:600 25px/1.05 var(--display);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.01em;white-space:nowrap;transition:color .6s ease}
+.pbr-g>div:first-child b{font-size:29px;color:#fff}
+.pbr b.up{color:#ff8a96;transition:none}
+.pbr-g span{display:block;margin-top:6px;font:500 11px/1.3 var(--sans);opacity:.72}
+.pbr-f{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.12);font:500 11px/1 var(--sans);opacity:.55}
+@media (min-width:621px){.pbr{padding:26px 28px 22px}.pbr b{font-size:34px}.pbr-g>div:first-child b{font-size:40px}.pbr-g>div{padding:0 22px}.pbr-g span{font-size:12.5px}}
+@media (max-width:380px){.pbr b{font-size:21px}.pbr-g>div:first-child b{font-size:24px}}
+@media (prefers-reduced-motion:reduce){.pbr::after,.pbr-dot{animation:none}}
+
+/* Vrh rubrike: plava traka, povratak na Naslovnu, podkategorije sa kliznom crtom */
+.rh{color:#f2efe8;background:radial-gradient(90% 120% at 100% 0,rgba(211,38,58,.3),transparent 60%),linear-gradient(160deg,#13254a,#0b1a33)}
+.rh-in{position:relative;padding-block:20px 18px}
+.rh-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:26px}
+.rh-e{display:block;font:700 10.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#ff6b78}
+.rh-t{margin:4px 0 0;font:700 40px/1 var(--display);letter-spacing:-.015em;color:#fff}
+.rh-m{margin:8px 0 0;font:500 12.5px/1.3 var(--sans);color:rgba(242,239,232,.65)}
+.rh-bc{display:inline-flex;align-items:center;gap:4px;margin-right:-4px;padding:6px 4px;font:600 12.5px/1 var(--sans);color:rgba(242,239,232,.8);text-decoration:none}
+.rh-bc:hover{color:#fff}
+.rh-ak{display:inline-flex;align-items:center;gap:18px}
+.rh-tr{font:600 12.5px/1 var(--sans);color:rgba(242,239,232,.8);text-decoration:none;border-bottom:1px solid rgba(242,239,232,.3);padding-bottom:3px}
+@media (max-width:620px){.rh-tr{display:none}}
+@media (min-width:621px){.rh-in{padding-block:30px 26px}.rh-t{font-size:52px}}
+.rh-tw{border-bottom:1px solid var(--line);background:var(--surface)}
+.rh-tabs{position:relative;display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rh-tabs::-webkit-scrollbar{display:none}
+@media (max-width:620px){.rh-tabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}}
+.rh-tabs button{flex:0 0 auto;padding:14px 0 12px;border:0;background:none;cursor:pointer;font:700 12px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);transition:color .3s ease}
+.rh-tabs button.on{color:var(--ink)}
+.rh-tabs button[hidden]{display:none}
+.rh-ln{position:absolute;left:0;bottom:0;width:0;height:3px;border-radius:3px 3px 0 0;background:var(--brand);transition:transform .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1)}
+.rh-skr{display:none!important}
+.rh-ulaz{animation:rh-ulaz .42s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rh-ulaz{from{opacity:0;transform:translateY(8px)}}
+.rh-prazno{margin:22px 0;font:500 14px/1.5 var(--sans);color:var(--ink-3)}
+.rh-prazno button{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--brand);cursor:pointer}
+@media (prefers-reduced-motion:reduce){.rh-ln{transition:none}.rh-ulaz{animation:none}}

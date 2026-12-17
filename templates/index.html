@@ -39,6 +39,17 @@
   </aside>
 </section>
 {% endif %}
+{% if brojke and brojke.p %}{% macro bf(n) %}{{ '{:,}'.format(n|int).replace(',', '.') }}{% endmacro %}
+<section class="pbr" data-brojke="{{ root }}brojke.json" aria-label="Prestonica u brojkama">
+  <div class="pbr-h"><span class="pbr-dot" aria-hidden="true"></span>Prestonica u brojkama<span class="pbr-t">uživo</span></div>
+  <div class="pbr-g">
+    <div title="Pregledi videa: YouTube ukupno + Instagram poslednjih 30 dana"><b data-k="v">{{ bf(brojke.v) }}</b><span>pregleda videa<br>na svim mrežama</span></div>
+    <div title="Ukupni pregledi YouTube kanala"><b data-k="y">{{ bf(brojke.y) }}</b><span>pregleda<br>na YouTube-u</span></div>
+    <div title="Pročitani tekstovi na portalu od 19. novembra 2026."><b data-k="p">{{ bf(brojke.p) }}</b><span>čitanja<br>portala</span></div>
+  </div>
+  <div class="pbr-f">Brojke se same osvežavaju svakog minuta</div>
+</section>
+{% endif %}
 
 {% if top %}
 <section class="grid4" aria-label="Izdvojeno">

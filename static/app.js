@@ -1740,7 +1740,7 @@ document.addEventListener("error", function (e) {
   oznaci();
 })();
 
-/* ---------- tri brojke ispod imena: odbrojavanje do prave vrednosti, osvežava se sama (Daniel 17.12.2026) ---------- */
+/* ---------- Prestonica u brojkama (traka posle glavnih vesti): odbrojavanje do prave vrednosti, osvežava se sama (Daniel 17.12.2026) ---------- */
 (function () {
   var box = document.querySelector("[data-brojke]"); if (!box) return;
   var el = {}; box.querySelectorAll("[data-k]").forEach(function (b) { el[b.getAttribute("data-k")] = b; });
@@ -1756,10 +1756,15 @@ document.addEventListener("error", function (e) {
       b.textContent = fmt(od + (do_ - od) * e); if (x < 1) requestAnimationFrame(k); }
     requestAnimationFrame(k);
   }
-  /* pri otvaranju brojke kratko dolaze odozdo do stvarne vrednosti */
-  if (!RM) Object.keys(el).forEach(function (k) {
-    var b = el[k], n = broj(b); b.textContent = fmt(n * 0.97); setTimeout(function () { okreni(b, n); }, 250);
-  });
+  /* kad traka uđe u ekran, brojke kratko dolaze odozdo do stvarne vrednosti */
+  if (!RM) {
+    var cilj = {}; Object.keys(el).forEach(function (k) { cilj[k] = broj(el[k]); el[k].textContent = fmt(cilj[k] * 0.97); });
+    var kreni = function () { Object.keys(el).forEach(function (k, i) { setTimeout(function () { okreni(el[k], cilj[k]); }, 120 * i); }); };
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { io.disconnect(); kreni(); } }, { threshold: 0.35 });
+      io.observe(box);
+    } else kreni();
+  }
   function osvezi() {
     if (document.hidden) return;
     fetch(box.getAttribute("data-brojke"), { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; })
@@ -1767,4 +1772,39 @@ document.addEventListener("error", function (e) {
   }
   setInterval(osvezi, 60000);
   document.addEventListener("visibilitychange", function () { if (!document.hidden) osvezi(); });
+})();
+
+/* ---------- vrh rubrike: podkategorije filtriraju tekstove na strani, crta klizi do izabrane (Daniel 17.12.2026) ---------- */
+(function () {
+  var tabs = document.querySelector("[data-rh-tabs]"); if (!tabs) return;
+  var ln = tabs.querySelector(".rh-ln"), dug = [].slice.call(tabs.querySelectorAll("button"));
+  var glavna = document.querySelector("#sadrzaj .col-main"); if (!glavna) return;
+  var stavke = [].slice.call(glavna.querySelectorAll("article.card, li.row"));
+  var prazno = document.querySelector("[data-rh-prazno]");
+  function norm(t) { return " " + (t || "").toLowerCase().replace(/đ/g, "dj").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ") + " "; }
+  var tekst = stavke.map(function (s) { var h = s.querySelector("h2,h3,.card-t,.row-t"); return norm(h ? h.textContent + " " + s.textContent : s.textContent); });
+  function pravila(d) { return (d.getAttribute("data-k") || "").split("|").filter(Boolean).map(function (r) {
+    var cela = r.slice(-1) === "="; r = norm(cela ? r.slice(0, -1) : r).trim(); return " " + r + (cela ? " " : ""); }); }
+  function pogodi(i, pr) { if (!pr.length) return true; var t = tekst[i]; for (var j = 0; j < pr.length; j++) if (t.indexOf(pr[j]) > -1) return true; return false; }
+  dug.forEach(function (d) { var pr = pravila(d); d._pr = pr; if (pr.length && !stavke.some(function (s, i) { return pogodi(i, pr); })) d.hidden = true; });
+  if (dug.filter(function (d) { return !d.hidden; }).length < 2) { tabs.parentNode.parentNode.hidden = true; return; }
+  function crta(d, bez) { if (!ln || !d) return; if (bez) ln.style.transition = "none";
+    ln.style.width = d.offsetWidth + "px"; ln.style.transform = "translateX(" + d.offsetLeft + "px)";
+    if (bez) { ln.offsetWidth; ln.style.transition = ""; } }
+  function izaberi(d) {
+    dug.forEach(function (x) { var on = x === d; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
+    crta(d);
+    var l = d.offsetLeft - (tabs.clientWidth - d.offsetWidth) / 2; tabs.scrollTo({ left: Math.max(0, l), behavior: "smooth" });
+    var n = 0;
+    stavke.forEach(function (s, i) { var da = pogodi(i, d._pr); s.classList.toggle("rh-skr", !da); s.classList.remove("rh-ulaz");
+      if (da) { n++; void s.offsetWidth; s.classList.add("rh-ulaz"); s.style.animationDelay = Math.min(n, 8) * 35 + "ms"; } });
+    [].slice.call(glavna.querySelectorAll(".shead")).forEach(function (h) { var nx = h.nextElementSibling;
+      h.classList.toggle("rh-skr", !!nx && !nx.querySelector("li.row:not(.rh-skr)")); });
+    if (prazno) prazno.hidden = n > 0;
+  }
+  dug.forEach(function (d) { d.addEventListener("click", function () { izaberi(d); }); });
+  var sve = document.querySelector("[data-rh-sve]"); if (sve) sve.addEventListener("click", function () { izaberi(dug[0]); });
+  crta(tabs.querySelector("button.on"), true);
+  window.addEventListener("resize", function () { crta(tabs.querySelector("button.on"), true); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { crta(tabs.querySelector("button.on"), true); });
 })();
