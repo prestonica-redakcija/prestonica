@@ -1330,7 +1330,7 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   box.querySelector(".mp-x").addEventListener("click", zatvori);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && cur) zatvori(); });
   /* uskoro: kratak znak umesto akcije */
-  [].slice.call(document.querySelectorAll(".msoc .ms-soon")).forEach(function (s) {
+  [].slice.call(document.querySelectorAll(".msoc .ms-soon, .dk .dk-soon")).forEach(function (s) {
     s.addEventListener("click", function () { s.classList.remove("ping"); void s.offsetWidth; s.classList.add("ping"); });
   });
   if ("requestIdleCallback" in window) requestIdleCallback(function () { load(); }, { timeout: 4000 });
@@ -1709,4 +1709,62 @@ document.addEventListener("error", function (e) {
   document.addEventListener("load", function (e) { kadar(e.target); }, true);
   function sve() { [].slice.call(document.querySelectorAll((SEL + "," + SEL2).split(",").map(function (x) { return x + " img"; }).join(","))).forEach(function (i) { if (i.complete) kadar(i); }); }
   if (document.readyState !== "loading") sve(); else document.addEventListener("DOMContentLoaded", sve);
+})();
+
+
+/* ---------- jedno dugme tamno/svetlo u gornjoj traci (Daniel 17.12.2026) ---------- */
+(function () {
+  var html = document.documentElement, K = "prestonica-tema";
+  var mq = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+  function tamno() { var t = html.getAttribute("data-theme"); return t ? t === "dark" : !!(mq && mq.matches); }
+  function oznaci() {
+    var d = tamno();
+    document.querySelectorAll("[data-tema]").forEach(function (b) {
+      b.setAttribute("aria-label", d ? "Svetla tema" : "Tamna tema"); b.setAttribute("aria-pressed", d ? "true" : "false");
+    });
+  }
+  document.querySelectorAll("[data-tema]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var nova = tamno() ? "light" : "dark";
+      html.classList.add("tema-prelaz");
+      html.setAttribute("data-theme", nova);
+      try { localStorage.setItem(K, nova); } catch (e) {}
+      oznaci();
+      setTimeout(function () { html.classList.remove("tema-prelaz"); }, 450);
+    });
+  });
+  if (mq && mq.addEventListener) mq.addEventListener("change", oznaci);
+  window.addEventListener("storage", function (e) {
+    if (e.key === K && (e.newValue === "dark" || e.newValue === "light")) { html.setAttribute("data-theme", e.newValue); oznaci(); }
+  });
+  oznaci();
+})();
+
+/* ---------- tri brojke ispod imena: odbrojavanje do prave vrednosti, osvežava se sama (Daniel 17.12.2026) ---------- */
+(function () {
+  var box = document.querySelector("[data-brojke]"); if (!box) return;
+  var el = {}; box.querySelectorAll("[data-k]").forEach(function (b) { el[b.getAttribute("data-k")] = b; });
+  var RM = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function fmt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+  function broj(b) { return parseInt((b.textContent || "").replace(/\D/g, ""), 10) || 0; }
+  function okreni(b, do_) {
+    var od = broj(b); if (!do_ || do_ === od) return;
+    b.classList.add("up"); setTimeout(function () { b.classList.remove("up"); }, 60);
+    if (RM) { b.textContent = fmt(do_); return; }
+    var t0 = 0, T = 1400;
+    function k(t) { if (!t0) t0 = t; var x = Math.min(1, (t - t0) / T), e = 1 - Math.pow(1 - x, 3);
+      b.textContent = fmt(od + (do_ - od) * e); if (x < 1) requestAnimationFrame(k); }
+    requestAnimationFrame(k);
+  }
+  /* pri otvaranju brojke kratko dolaze odozdo do stvarne vrednosti */
+  if (!RM) Object.keys(el).forEach(function (k) {
+    var b = el[k], n = broj(b); b.textContent = fmt(n * 0.97); setTimeout(function () { okreni(b, n); }, 250);
+  });
+  function osvezi() {
+    if (document.hidden) return;
+    fetch(box.getAttribute("data-brojke"), { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (!d) return; ["v", "p", "y"].forEach(function (k) { if (el[k] && d[k]) okreni(el[k], d[k]); }); }, function () {});
+  }
+  setInterval(osvezi, 60000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) osvezi(); });
 })();

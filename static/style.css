@@ -3327,3 +3327,71 @@ html.sada-lock,html.sada-lock body{overflow:hidden!important}
 /* kontrole u ugrađenom ekranu uvek ostaju traka na dnu, i posle uvećanja */
 html.uz-ekran .uz-player.uz-full .uz-ctrl,html.uz-ekran .uz-player:fullscreen .uz-ctrl{left:0;right:0;width:auto;bottom:0;transform:translateY(100%)}
 html.uz-ekran .uz-player.uz-full.uz-show .uz-ctrl,html.uz-ekran .uz-player.uz-full.uz-paused .uz-ctrl,html.uz-ekran .uz-player.uz-full:hover .uz-ctrl{transform:translateY(0)}
+
+/* =====================================================================
+   v11 (17.12.2026, Daniel): vrh na telefonu = ime, tri brojke u redu (varijanta 27),
+   rubrike, pa Dok sa mrežama; jedno dugme tamno/svetlo u gornjoj traci
+   ===================================================================== */
+/* --- dugme za temu: mesec u svetloj, sunce u tamnoj --- */
+.tb-tema{display:inline-grid;place-items:center;width:26px;height:26px;margin:-4px 0;padding:0;border:1px solid color-mix(in srgb,currentColor 28%,transparent);border-radius:50%;background:transparent;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background-color .2s var(--ease),transform .2s var(--ease)}
+.tb-tema:hover,.tb-tema:focus-visible{background:color-mix(in srgb,currentColor 14%,transparent)}
+.tb-tema:active{transform:scale(.9)}
+.tb-tema svg{grid-area:1/1;transition:opacity .25s var(--ease),transform .35s var(--ease)}
+.tb-tema .tt-sun{opacity:0;transform:rotate(-60deg) scale(.6)}
+:root[data-theme="dark"] .tb-tema .tt-sun{opacity:1;transform:none}
+:root[data-theme="dark"] .tb-tema .tt-moon{opacity:0;transform:rotate(40deg) scale(.6)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .tb-tema .tt-sun{opacity:1;transform:none}
+  :root:not([data-theme="light"]) .tb-tema .tt-moon{opacity:0;transform:rotate(40deg) scale(.6)}
+}
+html.tema-prelaz,html.tema-prelaz *,html.tema-prelaz *::before,html.tema-prelaz *::after{transition:background-color .35s ease,color .35s ease,border-color .35s ease!important}
+:root[data-theme="dark"] .sh-x{--b:#e9ecf3}:root[data-theme="dark"] .sh-x:hover{color:#111}
+
+/* --- tri brojke i Dok: samo telefon i tablet --- */
+.mbr,.mdok{display:none}
+@media (max-width:1100px){
+  .mast-in.m5 .msoc,.mast-in.m5>.mprev{display:none!important}
+  .mbr{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:460px;justify-self:center;margin:6px auto 2px;padding:8px 2px;border-block:1px solid var(--line)}
+  .mbr-i{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:6px;row-gap:3px;min-width:0}
+  .mbr-i+.mbr-i{border-left:1px solid var(--line)}
+  .mbr-ic{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:color-mix(in srgb,var(--brand) 10%,transparent);color:var(--brand)}
+  .mbr-ic svg{display:block}
+  .mbr-yt{background:rgba(238,0,0,.08);color:#e00}
+  .mbr-i b{font:700 15px/1 var(--display);font-variant-numeric:lining-nums tabular-nums;color:var(--ink);white-space:nowrap;transition:color .6s ease}
+  .mbr-i b.up{color:var(--brand);transition:none}
+  .mbr-i small{grid-column:1/-1;text-align:center;font:500 10px/1.15 var(--sans);color:var(--ink-3);white-space:nowrap}
+
+  .mdok{display:block;background:var(--surface)}
+  .mast.scrolled .mdok{display:none}
+  .mdok-in{display:flex;flex-direction:column;align-items:center;padding-block:12px 12px}
+  .dk{display:flex;align-items:center;gap:2px;margin:0;padding:5px;list-style:none;border-radius:999px;
+    background:color-mix(in srgb,var(--surface) 78%,transparent);border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);
+    box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 10px 26px -18px rgba(13,23,48,.55);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
+  .dk li{display:flex}
+  .dk-b{position:relative;display:inline-grid;place-items:center;width:clamp(36px,9.6vw,42px);height:clamp(36px,9.6vw,42px);border-radius:50%;color:var(--navy);
+    transition:background-color .25s var(--ease),color .25s var(--ease),transform .2s var(--ease);-webkit-tap-highlight-color:transparent}
+  a.dk-b:active{transform:scale(.9)}
+  a.dk-b:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+  .dk-instagram{--c:#d6336c}.dk-youtube{--c:#e62117}.dk-x{--c:#15181d}.dk-tiktok{--c:#0f1115}.dk-facebook{--c:#1877f2}.dk-linkedin{--c:#0a66c2}.dk-whatsapp{--c:#1da851}.dk-telefon{--c:var(--navy)}
+  a.dk-b.on{background:var(--c);color:#fff;box-shadow:0 8px 18px -10px var(--c)}
+  .dk-us{position:relative;display:flex;gap:0;margin-left:7px;padding:0 3px;border-radius:999px;background:color-mix(in srgb,var(--ink) 5.5%,transparent)}
+  .dk-us::before{content:"";position:absolute;left:-5px;top:22%;bottom:22%;width:1px;background:color-mix(in srgb,var(--ink) 14%,transparent)}
+  .dk-soon{width:clamp(30px,8.4vw,36px);color:var(--ink);cursor:default}
+  .dk-soon svg{opacity:.42}
+  .dk-soon.ping{animation:mp-ping .5s var(--ease)}
+  .mdok .mprev{width:calc(100% + 2 * max(16px,env(safe-area-inset-left,0px)));align-self:stretch}
+  .mdok .mprev.on{margin-top:12px}
+}
+@media (max-width:1100px) and (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .dk{background:color-mix(in srgb,var(--surface-2) 80%,transparent);border-color:rgba(255,255,255,.09);box-shadow:0 10px 26px -18px #000}
+  :root:not([data-theme="light"]) .dk-b{color:var(--ink)}
+  :root:not([data-theme="light"]) .dk-x,:root:not([data-theme="light"]) .dk-tiktok{--c:#e9ecf3}
+  :root:not([data-theme="light"]) a.dk-x.on,:root:not([data-theme="light"]) a.dk-tiktok.on{color:#111}
+}
+@media (max-width:1100px){
+  :root[data-theme="dark"] .dk{background:color-mix(in srgb,var(--surface-2) 80%,transparent);border-color:rgba(255,255,255,.09);box-shadow:0 10px 26px -18px #000}
+  :root[data-theme="dark"] .dk-b{color:var(--ink)}
+  :root[data-theme="dark"] .dk-x,:root[data-theme="dark"] .dk-tiktok{--c:#e9ecf3}
+  :root[data-theme="dark"] a.dk-x.on,:root[data-theme="dark"] a.dk-tiktok.on{color:#111}
+}
+@media (prefers-reduced-motion:reduce){.tb-tema svg,.dk-b,.mbr-i b{transition:none!important}.dk-soon.ping{animation:none}}
