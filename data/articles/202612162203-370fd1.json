@@ -41,7 +41,7 @@
   "nis mol gasprom preuzimanje"
  ],
  "published": "2026-12-16T21:03:09.094548+00:00",
- "updated": "2026-12-17T07:43:13.689802+00:00",
+ "updated": "2026-12-17T09:42:10.638200+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -54,11 +54,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4453236-sva-skladista-su-puna-gradjani-ne-treba-da-brinu-kojcic-o-stanju-rezervi-i-rokovima-za-nis",
    "title": "\"Sva skladišta su puna, građani ne treba da brinu\": Kojčić o stanju rezervi i rokovima za NIS",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/294273/kojcic-puna-sva-skladista-ukljucena-u-sistem-obaveznih-i-operativnih-naftnih-rezervi/vest",
+   "title": "Za Srbiju nema zime: \"Puna sva skladišta obaveznih i operativnih naftnih rezervi\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "DOBRE VESTI ZA VOZAČE: Sva skladišta goriva u Srbiji su puna, Rafinerija u Pančevu obezbeđuje 80% tržišta, čeka se odluka OFAC-a o NIS-u",
-  "\"Sva skladišta su puna, građani ne treba da brinu\": Kojčić o stanju rezervi i rokovima za NIS"
+  "\"Sva skladišta su puna, građani ne treba da brinu\": Kojčić o stanju rezervi i rokovima za NIS",
+  "Za Srbiju nema zime: \"Puna sva skladišta obaveznih i operativnih naftnih rezervi\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +77,6 @@
   "local": true,
   "alt": "Kojčić: Skladišta goriva u Srbiji puna, pančevačka rafinerija pokriva 70-80 odsto tržišta"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
