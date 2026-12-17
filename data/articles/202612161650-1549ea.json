@@ -41,17 +41,24 @@
   "rtv trstenik prenos sednice"
  ],
  "published": "2026-12-16T15:50:45.330309+00:00",
- "updated": "2026-12-16T15:50:45.330309+00:00",
+ "updated": "2026-12-17T11:11:26.181224+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/nuns-predsednik-skupstine-opstine-trstenik-uskratio-novinarki-prisustvo-sednici/",
    "title": "NUNS: Predsednik Skupštine opštine Trstenik uskratio novinarki portala \"Odjek\" prisustvo sednici",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/dopisnici-portala-odjek-zabranjen-ulazak-na-sednicu-so-trstenik/",
+   "title": "Dopisnici portala Odjek zabranjen ulazak na sednicu SO Trstenik",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "NUNS: Predsednik Skupštine opštine Trstenik uskratio novinarki portala \"Odjek\" prisustvo sednici"
+  "NUNS: Predsednik Skupštine opštine Trstenik uskratio novinarki portala \"Odjek\" prisustvo sednici",
+  "Dopisnici portala Odjek zabranjen ulazak na sednicu SO Trstenik"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +69,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "NUNS osudio odluku predsednika SO Trstenik da novinarki portala Odjek uskrati prisustvo sednici"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
