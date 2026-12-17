@@ -40,6 +40,7 @@ TZ = ZoneInfo("Europe/Belgrade")
 UNAPRED = timedelta(hours=24)       # zakazujemo događaje koji počinju u narednih 24 h
 RANIJE = timedelta(minutes=10)      # prenos događaja kreće toliko pre početka (naša najava)
 KASNI = timedelta(minutes=45)       # izvor nije krenuo toliko posle zakazanog početka -> odustajemo
+POSLE_SNIMAK = 20 * 60               # za snimak sednice: Dnevnik ili kratka vest između delova
 POSLE = 180                         # sekundi čekanja posle kraja izvora pre zatvaranja (kratak prekid signala)
 PRIVATNOST = {"javno": "public", "neizlistano": "unlisted", "privatno": "private"}
 
@@ -136,8 +137,9 @@ class Dogadjaji:
         t["udica"] = skrati(t["udica"], 40).upper()
         return t
 
-    def _naslov(self, x: dict, prefiks: str = "UŽIVO") -> str:
-        t, poc = x["tema"], _dt(x["pocetak"])
+    def _naslov(self, x: dict, prefiks: str | None = None) -> str:
+        prefiks = prefiks or ("PRENOS" if x.get("snimak") else "UŽIVO")
+        t, poc = x["tema"], _dt(x.get("original") or x["pocetak"])
         rep = f" | {x.get('kratko') or 'Uživo'}, {datum(poc)}"
         glava = f"{prefiks} – {t['udica']}"
         sredina = (": " + skrati(t["sta"], max(0, 100 - len(glava) - len(rep) - 2))) if t.get("sta") and len(glava) + len(rep) < 90 else ""
@@ -146,7 +148,9 @@ class Dogadjaji:
     def _opis(self, x: dict, snimak: bool = False) -> str:
         poc = _dt(x["pocetak"]).astimezone(TZ)
         red = [r for r in (x.get("dnevni_red") or [])][:6]
-        prvi = (f"Snimak prenosa: {x.get('kratko', '')}, {datum(poc)}" if snimak else
+        orig = _dt(x["original"]).astimezone(TZ) if x.get("original") else None
+        prvi = (f"Snimak prenosa: {x.get('kratko', '')}, {datum(orig or poc)}" if snimak else
+                f"Prenos snimka: {x.get('kratko', '')}, {datum(orig).rstrip('.')}" if orig else
                 f"Uživo: {x.get('kratko', '')}, {datum(poc)} u {poc:%H:%M}") + ". " + ((x['tema'].get('sta') or x.get('naslov', ''))[:1].upper() + (x['tema'].get('sta') or x.get('naslov', ''))[1:]).rstrip(".") + "."
         delovi = [prvi, "Prestonica TV uživo 24/7: https://www.youtube.com/@prestonica/live"]
         if red:
@@ -218,6 +222,8 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
         x = {"src": src["id"], "naslov": src.get("naslov", ""), "kratko": src.get("kratko", ""),
              "izvor": src.get("izvor", ""), "pocetak": poc.isoformat(), "dnevni_red": dnevni_red or [],
              "napravljen": datetime.now(timezone.utc).isoformat()}
+        if src.get("snimak"):                  # snimak sednice koji ide na programu: nije uživo, naslov kaže PRENOS
+            x["snimak"], x["original"] = True, src.get("kad")
         x["tema"] = self._tema(src)
         j = self._api("POST", "liveBroadcasts", params={"part": "snippet,status,contentDetails"}, json={
             "snippet": {"title": self._naslov(x), "description": self._opis(x),
@@ -235,7 +241,7 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
             self._api("PUT", "videos", params={"part": "snippet"}, json={"id": x["bid"], "snippet": {
                 "title": self._naslov(x), "description": self._opis(x), "categoryId": "25",
                 "defaultLanguage": "sr", "defaultAudioLanguage": "sr"}})
-            self._postavi_slicicu(x, f"UŽIVO {poc.astimezone(TZ):%H:%M}")
+            self._postavi_slicicu(x, "PRENOS" if x.get("snimak") else f"UŽIVO {poc.astimezone(TZ):%H:%M}")
         except Exception as e:
             log.info("Događaji sličica/opis: %s", e)
 
@@ -299,7 +305,7 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
         x["kraj"], x["obrisan"], x["ponovo"] = datetime.now(timezone.utc).isoformat(), True, True
 
     # ------------------------------------------------------------ krug (poziva ga režija svakih ~20 s)
-    def korak(self, najave: list[dict], uzivo: dict | None, dnevni_red=None):
+    def korak(self, najave: list[dict], uzivo: dict | None, dnevni_red=None, gotovi=()):
         if not self.aktivan():
             self._zaustavi_relej()
             return
@@ -333,7 +339,7 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
                             "title": self._naslov(x), "description": self._opis(x), "categoryId": "25",
                             "defaultLanguage": "sr", "defaultAudioLanguage": "sr"}})
                         if x.get("relej_od"):
-                            self._postavi_slicicu(x, "UŽIVO", self._kadar(x["src"]))
+                            self._postavi_slicicu(x, "PRENOS" if x.get("snimak") else "UŽIVO", self._kadar(x["src"]))
                         else:
                             self._postavi_slicicu(x, f"UŽIVO {poc.astimezone(TZ):%H:%M}")
                         log.info("Događaji: nova tema za %s: %s", x["bid"], self._naslov(x))
@@ -367,10 +373,12 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
                     k = self._kadar(cilj["src"])
                     cilj["kadar"] = True
                     if k:
-                        self._postavi_slicicu(cilj, "UŽIVO", k)
+                        self._postavi_slicicu(cilj, "PRENOS" if cilj.get("snimak") else "UŽIVO", k)
             elif self.relej_za:
                 self.bez_izvora = self.bez_izvora or time.time()
-                if time.time() - self.bez_izvora > POSLE:
+                # snimak sednice prekida Dnevnik (oko 8 min), pa se posle nastavlja: prenos tada ne zatvaramo
+                pauza = POSLE_SNIMAK if self.d["dog"][self.relej_za].get("snimak") and self.relej_za not in gotovi else POSLE
+                if time.time() - self.bez_izvora > pauza:
                     self._zavrsi_ili_obrisi(self.d["dog"][self.relej_za])
                     self.bez_izvora = None
 
