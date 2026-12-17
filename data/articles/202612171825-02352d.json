@@ -40,17 +40,38 @@
   "kosovo protest policijska stanica"
  ],
  "published": "2026-12-17T17:25:22.882742+00:00",
- "updated": "2026-12-17T17:25:22.882742+00:00",
+ "updated": "2026-12-17T17:40:17.345860+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
    "url": "https://www.kosovo-online.com/vesti/politika/protest-zbog-zadrzavanja-haradinaja-okupljeni-od-vlade-otisli-do-policijske-stanice",
    "title": "Protest zbog zadržavanja Haradinaja: Okupljeni bacili pirotehniku i kamenje na policijsku stanicu",
    "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/sukobi-na-protestu-za-oslobadjanje-haradinaja-u-pristini-razbijena-stakla-policijske-stanice-policija-upotrebila-sprej-i-palice/",
+   "title": "Sukobi na protestu za oslobađanje Haradinaja u Prištini: Razbijena stakla policijske stanice, policija upotrebila sprej i palice",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4453707-dramaticno-na-ulicama-pristine-protesti-zbog-zadrzavanja-haradinaja-baceno-kamenje-na-policijsku-stanicu",
+   "title": "Dramatično na ulicama Prištine: Protesti zbog zadržavanja Haradinaja, bačeno kamenje na policijsku stanicu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/sukobi-na-protestu-za-oslobadjanje-haradinaja-u-pristini-razbijena-stakla-policijske-stanice-policija-upotrebila-sprej-i-palice/",
+   "title": "Sukobi na protestu za oslobađanje Haradinaja u Prištini: Razbijena stakla policijske stanice, policija upotrebila sprej i palice",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Protest zbog zadržavanja Haradinaja: Okupljeni bacili pirotehniku i kamenje na policijsku stanicu"
+  "Protest zbog zadržavanja Haradinaja: Okupljeni bacili pirotehniku i kamenje na policijsku stanicu",
+  "Sukobi na protestu za oslobađanje Haradinaja u Prištini: Razbijena stakla policijske stanice, policija upotrebila sprej i palice",
+  "Dramatično na ulicama Prištine: Protesti zbog zadržavanja Haradinaja, bačeno kamenje na policijsku stanicu",
+  "Sukobi na protestu za oslobađanje Haradinaja u Prištini: Razbijena stakla policijske stanice, policija upotrebila sprej i palice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +89,7 @@
    "ozbiljnost": "srednja",
    "opis": "Saljih Zibe se razlikuje od češće verzije Saljih Ziba (4 tekstova)"
   }
- ]
+ ],
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
