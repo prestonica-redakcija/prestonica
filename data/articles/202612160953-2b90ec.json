@@ -36,7 +36,7 @@
   "novi bečej vesti danas"
  ],
  "published": "2026-12-16T08:53:04.926964+00:00",
- "updated": "2026-12-17T07:13:13.646441+00:00",
+ "updated": "2026-12-17T08:12:51.850448+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -157,6 +157,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4453233-uhapsen-napadac-iz-beocina-palicom-pretukao-muskarca-u-parku-policija-mu-u-stanu-nasla-i-heroin",
    "title": "Uhapšen napadač iz Beočina: Palicom pretukao muškarca u parku, policija mu u stanu našla i heroin",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/307208/u-novom-sadu-uhapsen-muskarac-osumnjicen-za-nanosenje-teske-telesne-povrede/vest",
+   "title": "U Novom Sadu uhapšen muškarac osumnjičen za nanošenje teške telesne povrede",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/u-novom-sadu-uhapsen-muskarac-osumnjicen-za-nanosenje-teske-telesne-povrede",
+   "title": "U Novom Sadu uhapšen muškarac osumnjičen za nanošenje teške telesne povrede",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -179,7 +191,9 @@
   "JOŠ JEDNO UBISTVO U NOVOM BEČEJU: Korisnik doma iskasapio ženu u kupatilu, nije joj bilo pomoći!",
   "Detalji strašnog zločina u Banjaluci: Sin nasmrt pretukao oca",
   "Užas u Novom Bečeju: Ubio čoveka (72) u dvorištu kuće, telo pronađeno sa jezivim povredama",
-  "Uhapšen napadač iz Beočina: Palicom pretukao muškarca u parku, policija mu u stanu našla i heroin"
+  "Uhapšen napadač iz Beočina: Palicom pretukao muškarca u parku, policija mu u stanu našla i heroin",
+  "U Novom Sadu uhapšen muškarac osumnjičen za nanošenje teške telesne povrede",
+  "U Novom Sadu uhapšen muškarac osumnjičen za nanošenje teške telesne povrede"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -191,7 +205,7 @@
   "local": true,
   "alt": "Novi Bečej: uhapšen osumnjičeni za ubistvo muškarca (72) pronađenog u dvorištu kuće"
  },
- "novo_od_pisanja": 2,
+ "novo_od_pisanja": 4,
  "boost": 1.6,
  "prepisano": "2026-12-16T15:50:45.330309+00:00",
  "verzija": 2
