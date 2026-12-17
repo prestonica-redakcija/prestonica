@@ -42,7 +42,7 @@
   "david vitezi pruga"
  ],
  "published": "2026-12-17T09:57:12.310685+00:00",
- "updated": "2026-12-17T09:57:12.310685+00:00",
+ "updated": "2026-12-17T10:11:58.036801+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -55,11 +55,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4453327-softverska-greska-odlozila-pocetak-saobracaja-na-pruzi-beograd-budimpesta",
    "title": "Softverska greška odložila početak saobraćaja na pruzi Beograd - Budimpešta",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/region/vesti/294319/softverska-greska-na-neodredjeno-odlozila-pocetak-saobracaja-na-pruzi-bg-bud/vest",
+   "title": "Odloženo na neodređeno otvaranje brze pruge Beograd-Budimpešta: Poznat i razlog",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Brzi voz između Beograda i Budimpešte ponovo na čekanju: Softverski problemi odložili početak saobraćaja",
-  "Softverska greška odložila početak saobraćaja na pruzi Beograd - Budimpešta"
+  "Softverska greška odložila početak saobraćaja na pruzi Beograd - Budimpešta",
+  "Odloženo na neodređeno otvaranje brze pruge Beograd-Budimpešta: Poznat i razlog"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
   "local": false,
   "alt": "High-speed trains are stopped at a platform",
   "link": "https://unsplash.com/@kaden_t"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -38,17 +38,31 @@
   "luka čaušić barič"
  ],
  "published": "2026-12-16T17:05:11.293693+00:00",
- "updated": "2026-12-16T17:05:11.293693+00:00",
+ "updated": "2026-12-17T10:11:58.036801+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/english/news/ministry-fire-extinguished-in-block-a-of-baric-defense-plant-firefighters-remain-on-standby/",
    "title": "Ministry: Fire extinguished in Block A of Baric defense plant, firefighters remain on standby",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/pozar-kod-hajata-vatrogasci-na-terenu-video/",
+   "title": "Požar kod Hajata, vatrogasci na terenu VIDEO",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4453366-pozar-kod-hajata-vatrogasci-na-licu-mesta",
+   "title": "Požar kod Hajata: Vatrogasci na licu mesta",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Ministry: Fire extinguished in Block A of Baric defense plant, firefighters remain on standby"
+  "Ministry: Fire extinguished in Block A of Baric defense plant, firefighters remain on standby",
+  "Požar kod Hajata, vatrogasci na terenu VIDEO",
+  "Požar kod Hajata: Vatrogasci na licu mesta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +74,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:VW_Crafter_-_MUP_Srbije.jpg",
   "alt": "Ugašen požar u bloku A fabrike Prva iskra u Baricu, vatrogasci ostaju na terenu"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
