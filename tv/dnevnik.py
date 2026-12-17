@@ -26,6 +26,8 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+from fokus import fokus
+
 # Prijava na YouTube (kolačići posebnog naloga), jer YouTube blokira servere iz data centara kao „robote”
 KOLACICI = Path(os.environ.get("YT_COOKIES", "/data/yt-cookies.txt"))
 
@@ -642,6 +644,13 @@ def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int, vidjeno: set 
         if k in vidjeno or len(out) >= 10:
             return False
         vidjeno.add(k)
+        if x.get("t") == "slika":
+            # glava se nikad ne seče: lica i odnos stranica; uspravna slika ide cela preko zamućene iste slike
+            f = fokus(x.get("src", ""))
+            if f:
+                x.update(f)
+                if f["ar"] < 0.9:
+                    x["fit"] = "contain"
         out.append(x)
         return True
 

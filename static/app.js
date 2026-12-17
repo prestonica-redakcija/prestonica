@@ -1685,9 +1685,16 @@ document.addEventListener("error", function (e) {
    a obična se seče sa težištem u gornjoj trećini, gde su lica. */
 (function () {
   var SEL = ".sada-ph,.st-ph,.card-ph,.sl-th,.op-ph,.sada-mi,.row-th";
+  var SEL2 = ".hero,.art-fig,.tl-th,.res-th,.vt-th,.vt-feat-ph,.uz-ph,.yt";
   function kadar(i) {
     if (!i || i.tagName !== "IMG" || i.classList.contains("sada-bgi") || i.closest(".sada-fon")) return;
-    var k = i.closest(SEL); if (!k || !i.naturalWidth) return;
+    var k = i.closest(SEL);
+    if (!k) {
+      // 17.12.2026: naslovna, slika u članku, liste i video: uspravna slika se seče ispod glave, ne preko nje
+      if (i.naturalWidth && i.closest(SEL2) && i.naturalWidth / i.naturalHeight < 0.95) i.style.objectPosition = "50% 8%";
+      return;
+    }
+    if (!i.naturalWidth) return;
     var nw = i.naturalWidth, nh = i.naturalHeight, r = nw / nh, kw = k.clientWidth, kh = k.clientHeight || 1, kr = kw / kh;
     var dpr = Math.min(window.devicePixelRatio || 1, 2), velik = kw >= 260;
     k.classList.remove("k-ceo");
@@ -1700,6 +1707,6 @@ document.addEventListener("error", function (e) {
     }
   }
   document.addEventListener("load", function (e) { kadar(e.target); }, true);
-  function sve() { [].slice.call(document.querySelectorAll(SEL.split(",").map(function (x) { return x + " img"; }).join(","))).forEach(function (i) { if (i.complete) kadar(i); }); }
+  function sve() { [].slice.call(document.querySelectorAll((SEL + "," + SEL2).split(",").map(function (x) { return x + " img"; }).join(","))).forEach(function (i) { if (i.complete) kadar(i); }); }
   if (document.readyState !== "loading") sve(); else document.addEventListener("DOMContentLoaded", sve);
 })();

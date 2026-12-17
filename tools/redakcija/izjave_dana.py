@@ -197,32 +197,187 @@ def titl_png(R, tekst):
     return img
 
 
+TAMNA_REC = (255, 255, 255, 105)  # reč koja još nije izgovorena (živi titl)
+
+
+ZUTA = (255, 209, 102)  # tekuća reč (ista kao rils v2): žuta podloga, teget slova
+
+
+def titl_traka(R, tekst, tekuca):
+    """Živi titl reč po reč (Daniel 17.12.): izgovorene reči bele, TEKUĆA reč na žutoj podlozi, buduće prigušene.
+    tekuca = indeks reči koja se upravo izgovara (-1 pre prve, len posle poslednje)."""
+    W = R["W"]
+    PAD = 20
+    h = R["titl_lh"] * B.TITL_REDOVA + 2 * PAD
+    img = Image.new("RGBA", (W, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    f = B.SEMI(R["titl_f"])
+    RAZ = 6  # dodatni razmak između reči da žuta podloga ne dodiruje susede
+    redovi = B.wrap(d, tekst, f, R["titl_w"] - 9 * RAZ)[: B.TITL_REDOVA]
+    vert = R["kod"] == "9x16"
+    sen = Image.new("RGBA", (W, h), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(sen)
+    mesta = []  # (rec, x, y) sa istim razmakom za senku i tekst
+    for j, r in enumerate(redovi):
+        reci = r.split()
+        sir = sum(d.textlength(w + " ", font=f) + RAZ for w in reci) - d.textlength(" ", font=f) - RAZ
+        x = R["MX"] if vert else (W - sir) / 2
+        y = PAD + j * R["titl_lh"]
+        for w in reci:
+            mesta.append((w, x, y))
+            sd.text((x + 2, y + 3), w, font=f, fill=(0, 0, 0, 190))
+            x += d.textlength(w + " ", font=f) + RAZ
+    img.alpha_composite(sen.filter(ImageFilter.GaussianBlur(4)))
+    d = ImageDraw.Draw(img)
+    for k, (w, x, y) in enumerate(mesta):
+        if k == tekuca:
+            ww = d.textlength(w, font=f)
+            bb = d.textbbox((x, y), w, font=f)
+            d.rounded_rectangle([x - 6, bb[1] - 7, x + ww + 6, bb[3] + 8], 9, fill=ZUTA)
+            d.text((x, y), w, font=f, fill=B.NAVY)
+        else:
+            d.text((x, y), w, font=f, fill=B.WHITE if k < tekuca else TAMNA_REC)
+    return img, PAD
+
+
+def sekvenca_titla(R, delovi, dur, folder):
+    """PNG niz (30 fps) živog titla za ceo isečak; isti kadrovi se ne crtaju ponovo (hardlink)."""
+    os.makedirs(folder, exist_ok=True)
+    keš, prazan, pad = {}, None, 20
+    n = int(round(dur * FPS))
+    for fr in range(n):
+        t = fr / FPS
+        stanje = None
+        for ci, (a, b, tx, rr) in enumerate(delovi):
+            if a - 0.15 <= t < b:
+                tek = -1
+                for q, (_, wa, wb) in enumerate(rr):
+                    if t >= wa - 0.04:
+                        tek = q
+                if rr and t > rr[-1][2] + 0.15:
+                    tek = len(rr)  # sve izgovoreno: sve belo
+                stanje = (ci, tek)
+                break
+        cilj = os.path.join(folder, f"{fr:05d}.png")
+        if stanje is None:
+            if prazan is None:
+                prazan = os.path.join(folder, "prazan.png")
+                Image.new("RGBA", (R["W"], R["titl_lh"] * B.TITL_REDOVA + 2 * pad), (0, 0, 0, 0)).save(prazan)
+            os.link(prazan, cilj)
+            continue
+        if stanje not in keš:
+            img, pad = titl_traka(R, delovi[stanje[0]][2], stanje[1])
+            keš[stanje] = os.path.join(folder, f"s{stanje[0]}_{stanje[1] + 1}.png")
+            img.save(keš[stanje])
+        os.link(keš[stanje], cilj)
+    return os.path.join(folder, "%05d.png"), pad
+
+
+_MODEL = None
+
+
+def _norm(w):
+    import unicodedata
+    w = unicodedata.normalize("NFKD", w.lower())
+    return "".join(c for c in w if c.isalnum())
+
+
+def vremena_iz_zvuka(video, t0, t1):
+    """Reči sa tačnim vremenom iz zvuka (faster-whisper, word_timestamps), u vremenu isečka. [] ako nema modela."""
+    global _MODEL
+    try:
+        from faster_whisper import WhisperModel
+    except Exception:
+        sys.stderr.write("UPOZORENJE: faster-whisper nije instaliran (pip install faster-whisper), titl ide po slovima\n")
+        return []
+    if _MODEL is None:
+        _MODEL = WhisperModel(os.environ.get("TITL_MODEL", "small"), device="cpu", compute_type="int8")
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", video,
+                          "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    audio = np.frombuffer(raw, dtype=np.float32)  # niz umesto fajla: ne zavisi od verzije PyAV
+    segs, _ = _MODEL.transcribe(audio, language="sr", word_timestamps=True, vad_filter=False, beam_size=1)
+    return [(w.word.strip(), w.start, w.end) for sg in segs for w in (sg.words or []) if w.word.strip()]
+
+
+def poravnaj(reci, izgovor, a, b):
+    """Svakoj reči titla da (početak, kraj): iz izgovora kad se poklope, inače između suseda / srazmerno slovima."""
+    import difflib
+    n = len(reci)
+    t = [None] * n
+    if izgovor:
+        A = [_norm(w) for w in reci]
+        Bz = [_norm(w[0]) for w in izgovor]
+        sm = difflib.SequenceMatcher(None, A, Bz, autojunk=False)
+        for blk in sm.get_matching_blocks():
+            for k in range(blk.size):
+                t[blk.a + k] = (izgovor[blk.b + k][1], izgovor[blk.b + k][2])
+        for i in range(n):  # približno: reč koja se razlikuje u jednom slovu
+            if t[i] is None:
+                best = None
+                for z in izgovor:
+                    r = difflib.SequenceMatcher(None, A[i], _norm(z[0])).ratio()
+                    if r > 0.75 and (best is None or r > best[0]):
+                        best = (r, z)
+                if best and (i == 0 or t[i - 1] is None or best[1][1] >= t[i - 1][0]):
+                    t[i] = (best[1][1], best[1][2])
+    # popuni rupe linearno između poznatih (ili a..b)
+    duz = [len(w) + 2 for w in reci]
+    i = 0
+    while i < n:
+        if t[i] is not None:
+            i += 1
+            continue
+        j = i
+        while j < n and t[j] is None:
+            j += 1
+        lo = t[i - 1][1] if i > 0 else a
+        hi = t[j][0] if j < n else b
+        if hi <= lo:
+            hi = lo + 0.25 * (j - i)
+        uk = sum(duz[i:j])
+        x = lo
+        for k in range(i, j):
+            dx = (hi - lo) * duz[k] / uk
+            t[k] = (x, x + dx)
+            x += dx
+        i = j
+    for k in range(1, n):  # monotono
+        if t[k][0] < t[k - 1][0]:
+            t[k] = (t[k - 1][0] + 0.05, max(t[k][1], t[k - 1][0] + 0.1))
+    return t
+
+
 def delovi_titla(R, isecak):
-    """[(a, b, tekst)] u vremenu isečka (0 = početak), svaki komad najviše dva reda."""
+    """Komadi titla (najviše dva reda), svaki sa rečima i tačnim vremenom svake reči (0 = početak isečka).
+    [(a, b, tekst, [(rec, od, do), ...])]"""
     d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
     f = B.SEMI(R["titl_f"])
     t0, t1 = isecak["od"], isecak["do"]
     seg = isecak.get("titl") or [{"a": t0, "b": t1, "t": isecak.get("tekst", "")}]
+    if "_izgovor" not in isecak:
+        isecak["_izgovor"] = vremena_iz_zvuka(isecak["video"], t0, t1) if not os.environ.get("TITL_BEZ_ZVUKA") else []
+    izg = isecak["_izgovor"]
     out = []
     for s in seg:
-        a, b = max(t0, s["a"]), min(t1, s["b"])
+        a, b = max(t0, s["a"]) - t0, min(t1, s["b"]) - t0
         if b <= a or not s["t"].strip():
             continue
+        sve = s["t"].strip().split()
+        blizu = [z for z in izg if z[2] >= a - 1.5 and z[1] <= b + 1.5]
+        vr = poravnaj(sve, blizu, a, b)
         redovi = B.wrap(d, s["t"].strip(), f, R["titl_w"])
-        komadi = [" ".join(redovi[k:k + 2]) for k in range(0, len(redovi), 2)]
-        if len(komadi) > 1:  # podeli po rečima ravnomerno, da nijedan komad ne bude jedna-dve reči
-            sve = s["t"].strip().split()
-            m = len(komadi)
-            vel = -(-len(sve) // m)
-            komadi = [" ".join(sve[k:k + vel]) for k in range(0, len(sve), vel)]
-        reci = [len(k.split()) for k in komadi]
-        uk = sum(reci)
-        x = a
-        for k, r in zip(komadi, reci):
-            dx = (b - a) * r / uk
-            out.append((x - t0, x - t0 + dx, k))
-            x += dx
-    return out
+        m = max(1, -(-len(redovi) // 2))
+        vel = -(-len(sve) // m)
+        for k in range(0, len(sve), vel):
+            rr = [(sve[q], vr[q][0], vr[q][1]) for q in range(k, min(len(sve), k + vel))]
+            out.append((rr[0][1], rr[-1][2], " ".join(w for w, _, _ in rr), rr))
+    # komad ostaje dok ne počne sledeći (najviše 0,6 s posle poslednje reči)
+    res = []
+    for i, (a, b, tx, rr) in enumerate(out):
+        nb = out[i + 1][0] if i + 1 < len(out) else b + 0.6
+        res.append((a, max(b, min(nb, b + 0.6)), tx, rr))
+    return res
 
 
 def sloj_tint(R):
@@ -350,9 +505,8 @@ def render_isecak(R, sp, isecak, i, n, tmp, out):
     ti = os.path.join(tmp, f"tint_{R['kod']}.png"); sloj_tint(R).save(ti)
     delovi = delovi_titla(R, isecak)
     ulazi = ["-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", isecak["video"], "-i", ti, "-i", ui]
-    for k, (_, _, tx) in enumerate(delovi):
-        p = os.path.join(tmp, f"t_{R['kod']}_{i}_{k}.png"); titl_png(R, tx).save(p)
-        ulazi += ["-i", p]
+    seq, pad = sekvenca_titla(R, delovi, dur, os.path.join(tmp, f"titl_{R['kod']}_{i}"))
+    ulazi += ["-framerate", str(FPS), "-i", seq]
     pre, vy = filtri_pozadine(R, sw, sh, float(isecak.get("fx", 0.5)))
     if "[mask]" in pre:
         mp = os.path.join(tmp, f"maska_{R['stil']}.png")
@@ -360,10 +514,8 @@ def render_isecak(R, sp, isecak, i, n, tmp, out):
         ulazi += ["-loop", "1", "-t", f"{dur:.3f}", "-i", mp]
         pre = pre.replace("[mask]", f"[{sum(1 for a in ulazi if a == '-i') - 1}:v]")
     fc = pre + "[bg][1:v]overlay=0:0[s1];[s1][fg]overlay=(W-w)/2:" + str(vy) + "[s2];[s2][2:v]overlay=0:0[s3]"
-    last = "s3"
-    for k, (a, b, _) in enumerate(delovi):
-        fc += f";[{last}][{k + 3}:v]overlay=0:0:enable='between(t,{a:.2f},{b:.2f})'[u{k}]"
-        last = f"u{k}"
+    fc += f";[s3][3:v]overlay=0:{R['titl_y'] - pad}:eof_action=pass[u0]"
+    last = "u0"
     nb = "0x0d1730"
     fc += f";[{last}]fade=t=in:st=0:d=0.25:color={nb},fade=t=out:st={max(0, dur - 0.25):.2f}:d=0.25:color={nb},format=yuv420p[v]"
     fc += f";[0:a]aresample=48000,afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.3):.2f}:d=0.3,loudnorm=I=-16:TP=-2:LRA=9[au]"

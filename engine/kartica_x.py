@@ -16,6 +16,7 @@ import requests
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from .config import ROOT
+from .lica import pomak
 
 log = logging.getLogger("prestonica")
 W, H = 1600, 900
@@ -104,7 +105,7 @@ def _background(a: dict) -> Image.Image:
     if photo:
         s = max(W / photo.width, H / photo.height)
         photo = photo.resize((int(photo.width * s) + 1, int(photo.height * s) + 1), Image.LANCZOS)
-        l, t = (photo.width - W) // 2, (photo.height - H) // 2
+        l, t = pomak(photo, W, H)                 # glava se ne seče (engine/lica.py)
         img.paste(photo.crop((l, t, l + W, t + H)).filter(ImageFilter.GaussianBlur(1.2)), (0, 0))
     # tamni sloj: s leva jači (tekst), dole jači (potpis)
     sw, sh = 160, 90
@@ -227,7 +228,7 @@ def render_b(a: dict, cfg) -> bytes:
         pw = BW - split + 160
         s = max(pw / photo.width, BH / photo.height)
         ph = photo.resize((int(photo.width * s) + 1, int(photo.height * s) + 1), Image.LANCZOS)
-        l, t = (ph.width - pw) // 2, int((ph.height - BH) * 0.38)
+        l, t = pomak(ph, pw, BH)                  # glava se ne seče (engine/lica.py)
         img.paste(ph.crop((l, t, l + pw, t + BH)), (BW - pw, 0))
         # preliv: fotografija se levo topi u tamnoplavu
         m = Image.new("L", (BW, 1))
