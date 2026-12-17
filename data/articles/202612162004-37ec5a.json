@@ -43,17 +43,24 @@
   "barič crveni krst pomoć"
  ],
  "published": "2026-12-16T19:04:17.579529+00:00",
- "updated": "2026-12-16T19:04:17.579529+00:00",
+ "updated": "2026-12-17T00:01:45.694409+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/mestani-dela-barica-peti-dan-cekaju-savetuju-im-da-se-evakuisu/",
    "title": "Meštani dela Bariča peti dan čekaju pomoć: Bez struje, savetuju im da se evakuišu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4453179-zajecar",
+   "title": "Deo Zaječara u četvrtak bez struje",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Meštani dela Bariča peti dan čekaju pomoć: Bez struje, savetuju im da se evakuišu"
+  "Meštani dela Bariča peti dan čekaju pomoć: Bez struje, savetuju im da se evakuišu",
+  "Deo Zaječara u četvrtak bez struje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +72,7 @@
   "local": false,
   "alt": "Houses nestled on a dark mountain slope under a sky with soft orange clouds",
   "link": "https://unsplash.com/@soham1991"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
