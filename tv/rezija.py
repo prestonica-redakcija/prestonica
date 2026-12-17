@@ -1258,6 +1258,13 @@ def osvezi_vesti():
         d = requests.get(VESTI_URL, headers=UA, timeout=20).json()
         v = [{"t": x["t"], "l": x.get("l", ""), "s": x.get("s", ""), "i": x.get("i", ""), "u": x.get("u", "")}
              for x in d.get("items", []) if x.get("k", "vest") == "vest" and x.get("t")][:14]
+        for a in v:                       # glava se ne seče: lica i odnos stranica naslovne slike (tv/fokus.py)
+            if a["i"]:
+                i = a["i"]
+                f = DN.fokus(i if i.startswith("http") else str(Path(__file__).parent / "program" / i)
+                             if i.startswith("slike/") else "https://prestonica.rs/" + i.lstrip("/"))
+                if f:
+                    a.update(f)
         for a in v[:8]:                   # vesti koje se čitaju u pauzi
             g = glas(f"{a['t']}. {prva_recenica(a['l'])}")
             if g:

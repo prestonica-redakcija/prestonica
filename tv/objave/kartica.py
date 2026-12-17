@@ -15,7 +15,7 @@ spec.json:
 Izgled: fotografija preko celog gornjeg dela (bez zamućenog okvira), tamnoplavi panel dole,
 crveni akcenat i tačka kao u logotipu, isti fontovi kao Instagram kartice (Inter / Inter Display).
 """
-import json, sys, datetime as dt
+import json, os, sys, datetime as dt
 from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -74,11 +74,29 @@ def wrap(d, text, font, maxw):
     return lines
 
 
-def cover(img, w, h, fokus=(0.5, 0.42)):
+def cover(img, w, h, fokus=None):
+    """Glava se nikad ne seče (17.12.): bez zadatog fokusa isečak prati lica (YuNet), uz prostor iznad glave."""
     iw, ih = img.size
     s = max(w / iw, h / ih)
     img = img.resize((max(w, round(iw * s)), max(h, round(ih * s))), Image.LANCZOS)
     iw, ih = img.size
+    if fokus is None:
+        fokus = (0.5, 0.42 if ih / iw < 1.05 else 0.08 + h / 2 / ih)
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+            from fokus import lica
+            lc = lica(img)
+        except Exception:
+            lc = []
+        if lc:
+            najv = lc[0][2] * lc[0][3]
+            gl = [r for r in lc if r[2] * r[3] >= 0.35 * najv]
+            x0 = min(r[0] for r in gl); x1 = max(r[0] + r[2] for r in gl)
+            y0 = min(r[1] for r in gl); y1 = max(r[1] + r[3] for r in gl)
+            t = y0 - 0.35 * (y1 - y0) - 0.08 * h
+            if y1 - t > h:
+                t = (y0 + y1) / 2 - h / 2
+            fokus = ((x0 + x1) / 2 / iw, (t + h / 2) / ih)
     x = min(max(0, round(fokus[0] * iw - w / 2)), iw - w)
     y = min(max(0, round(fokus[1] * ih - h / 2)), ih - h)
     return img.crop((x, y, x + w, y + h))
@@ -94,7 +112,7 @@ def napravi(spec: dict, out: str) -> str:
     img = Image.new("RGB", (W, H), NAVY)
 
     foto = Image.open(spec["foto"]).convert("RGB")
-    ph = cover(foto, W, FOTO_H + 120, tuple(spec.get("fokus") or (0.5, 0.42)))
+    ph = cover(foto, W, FOTO_H + 120, tuple(spec["fokus"]) if spec.get("fokus") else None)
     img.paste(ph, (0, 0))
     # prelaz fotografije u panel i blago zatamnjenje vrha za logotip
     grad = Image.new("L", (1, FOTO_H + 120))

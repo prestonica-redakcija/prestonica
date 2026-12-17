@@ -44,7 +44,24 @@ function mount(root, opt) {
   opt = opt || {};
   const base = opt.base || '';
   const img = u => !u ? '' : (/^(https?:|data:|slike\/|blob:)/.test(u) ? (u.startsWith('slike/') ? base + u : u) : 'https://prestonica.rs/' + u.replace(/^\//, ''));
-  const bg = u => u ? `background-image:url('${esc(img(u))}')` : 'background-image:linear-gradient(135deg,#16224a,#0d1730)';
+  /* Glava se nikad ne seče (17.12.): režija za svaku sliku dnevnika meri lica (fx, fy) i odnos stranica (ar), tv/fokus.py.
+     poz() pomera sliku tako da lica ostanu u kadru za dati odnos okvira; bez merenja: gornja trećina (glave su gore). */
+  const fok = u => {
+    if (!u) return null; const k = u.split('?')[0];
+    for (const a of (S.vesti || [])) if (a.fx != null && (a.i || '').split('?')[0] === k) return a;
+    for (const p of ((S.dnevnik || {}).price || [])) for (const x of (p.vizuali || [])) if (x.fx != null && (x.src || '').split('?')[0] === k) return x;
+    return null;
+  };
+  const poz = (u, B = 16 / 9) => {
+    const f = fok(u); let px = 50, py = 30;
+    if (f && f.ar) {
+      const c = v => Math.max(0, Math.min(1, v)) * 100;
+      if (f.ar < B) { const v = f.ar / B; py = v >= 1 ? 50 : c((f.fy - 0.42 * v) / (1 - v)); px = 50; }
+      else { const v = B / f.ar; px = v >= 1 ? 50 : c((f.fx - 0.5 * v) / (1 - v)); py = 50; }
+    }
+    return `background-position:${px.toFixed(1)}% ${py.toFixed(1)}%`;
+  };
+  const bg = (u, B) => u ? `background-image:url('${esc(img(u))}');${poz(u, B)}` : 'background-image:linear-gradient(135deg,#16224a,#0d1730)';
   const MUZ = (opt.muzika || ['muzika/A-puls.mp3', 'muzika/B-nocni-grad.mp3', 'muzika/C-istraga.mp3']).map(x => base + x);
 
   root.classList.add('ptv');
@@ -215,7 +232,7 @@ ${!d.snimak && d.pocetak_prenosa ? `<div class="since"><i></i><span>${esc(d.krat
 <div class="l3"><div class="nm ${ime.length > 26 || !(g && g.ime) ? 'long' : ''}">${logo()}<b>${esc(ime)}</b></div>${g && g.ime && g.uloga ? `<div class="ro">${esc(g.uloga)}</div>` : ''}${d.tema ? `<div class="tp">${esc(d.tema)}</div>` : ''}</div>
 <div class="srcn">Snimak: ${esc(d.izvor || 'zvanični prenos Narodne skupštine')}</div>`; },
     vesti(i) { const N = (S.vesti || []).slice(0, 8); if (!N.length) return DRAW.petlja(0); const k = i % N.length, a = N[k]; return `
-<div class="nw"><div class="bgimg" style="${bg(a.i)}"></div><div class="fade"></div>
+<div class="nw"><div class="bgimg" style="${bg(a.i, 1.12)}"></div><div class="fade"></div>
 <div class="brk">${pauzaRed()}</div>
 <div class="prog">${N.map((_, j) => `<span class="${j < k ? 'd' : j === k ? 'c' : ''}" style="--dur:9s"></span>`).join('')}</div>
 <div class="txt enter"><div class="chips"><span class="rub w">Srbija danas</span><span class="rub">${esc(RUB[a.s] || 'Vesti')}</span></div>
@@ -305,7 +322,7 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
     } else {
       const u = `url('${img(x.src).replace(/'/g, '%27')}')`;
       if (x.fit === 'contain') n.innerHTML = `<div class="bl" style="background-image:${u}"></div><div class="fg" style="background-image:${u}"></div>`;
-      else n.innerHTML = `<div class="fg cov" style="background-image:${u}"></div>`;
+      else n.innerHTML = `<div class="fg cov" style="background-image:${u};${poz(x.src)}"></div>`;
     }
     if (x.ime) n.insertAdjacentHTML('beforeend', `<div class="os"><b>${esc(x.ime)}</b>${x.uloga ? `<span>${esc(x.uloga)}</span>` : ''}</div>`);
     return n;
@@ -400,6 +417,7 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
       const x = L[j % L.length], n = document.createElement('div');
       n.className = 'bgimg x kb' + ((j + 1) % 4); j++;
       n.style.backgroundImage = `url('${img(x.src).replace(/'/g, '%27')}')`;
+      n.style.cssText += ';' + poz(x.src, 1.12);
       nw.insertBefore(n, nw.querySelector('.fade'));
       requestAnimationFrame(() => requestAnimationFrame(() => n.classList.add('on')));
       const st = [...nw.querySelectorAll('.bgimg.x')].slice(0, -1); later(() => st.forEach(o => o.remove()), 1400);

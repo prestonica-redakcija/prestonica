@@ -10,7 +10,7 @@
 .ptv .clamp1{-webkit-line-clamp:1}.ptv .clamp2{-webkit-line-clamp:2}.ptv .clamp3{-webkit-line-clamp:3}.ptv .clamp4{-webkit-line-clamp:4}
 
 /* pozadine */
-.ptv .bgimg{position:absolute;inset:-4%;background-size:cover;background-position:center;animation:ptv-kb 28s ease-in-out infinite alternate}
+.ptv .bgimg{position:absolute;inset:-4%;background-size:cover;background-position:50% 30%;animation:ptv-kb 28s ease-in-out infinite alternate}
 @keyframes ptv-kb{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.08) translate3d(-1.5%,-1%,0)}}
 .ptv .stage{position:absolute;inset:0;background:radial-gradient(1100px 760px at 82% 22%,#1c2f68 0,#0d1730 52%,#050913 100%)}
 .ptv .stage::after{content:"";position:absolute;right:-260px;top:-260px;width:1100px;height:1100px;border-radius:50%;border:2px solid rgba(255,255,255,.06);box-shadow:0 0 0 90px rgba(255,255,255,.015),0 0 0 180px rgba(255,255,255,.01)}
@@ -146,7 +146,7 @@
 .ptv .hero .hl{font-size:54px;margin-top:20px}
 .ptv .side{display:grid;gap:14px;min-height:0}
 .ptv .it{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;min-height:0;background:rgba(255,255,255,.06);border-radius:16px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
-.ptv .it .th{height:100%;background:#13204a center/cover}
+.ptv .it .th{height:100%;background:#13204a 50% 30%/cover}
 .ptv .it p{margin:0;padding:12px 22px 12px 0;font:600 25px/1.24 "Inter Tight"}
 .ptv .it p b{display:block;font:700 17px "Inter Tight";color:var(--red2);margin-bottom:6px;letter-spacing:.06em;text-transform:uppercase}
 .ptv .sch{display:flex;align-items:center;gap:20px;padding:18px 26px;background:var(--red);border-radius:16px;font:700 27px/1.2 "Inter Tight"}
@@ -287,7 +287,7 @@
 /* Dnevnik: vizuali se smenjuju u ekranu (pretapanje), potpis gore levo, titl voditelja dole */
 .ptv .dn-wall .lay{position:absolute;inset:0}
 .ptv .dn-wall .lay .it{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}
-.ptv .dn-wall .lay .it.bgimg{inset:0;background-size:cover;background-position:center}
+.ptv .dn-wall .lay .it.bgimg{inset:0;background-size:cover;background-position:50% 30%}
 .ptv .dn-wall .lay .it.on{opacity:1}
 .ptv .dn-wall .tag{top:20px;bottom:auto;left:22px;opacity:0;transition:opacity .6s}
 .ptv .dn-wall .tag.on{opacity:1}
