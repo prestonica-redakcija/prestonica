@@ -255,8 +255,12 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
         self._zaustavi_relej()
         self.relej = subprocess.Popen(
             ["ffmpeg", "-nostdin", "-loglevel", "error", "-fflags", "+genpts",
-             "-i", f"{UDP}?fifo_size=2000000&overrun_nonfatal=1&timeout=30000000",
-             "-c", "copy", "-bsf:a", "aac_adtstoasc", "-f", "flv", url],
+             "-i", f"{UDP}?fifo_size=5000000&buffer_size=8388608&overrun_nonfatal=1&timeout=30000000",
+             # slika se samo prepakuje; zvuk se ponovo kodira uz aresample, da izgubljen UDP paket ne pravi
+             # seckanje ni pomeranje zvuka u odnosu na sliku
+             "-map", "0:v:0", "-map", "0:a:0", "-c:v", "copy",
+             "-af", "aresample=async=1000:first_pts=0", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
+             "-f", "flv", url],
             stdout=subprocess.DEVNULL, stderr=open(PODACI / "dogadjaji-relej.log", "ab"))
         self.relej_za = x["src"]
         x.setdefault("relej_od", datetime.now(timezone.utc).isoformat())

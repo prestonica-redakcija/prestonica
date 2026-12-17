@@ -37,4 +37,4 @@ uvek ffmpeg -nostdin -loglevel warning \
   -map 0:v -map 1:a -af "alimiter=limit=0.94:level=disabled" \
   -c:v libx264 -preset veryfast -tune zerolatency -pix_fmt yuv420p -b:v "$BITRATE" -maxrate "$BITRATE" -bufsize 12000k \
   -g 60 -keyint_min 60 -sc_threshold 0 -c:a aac -b:a 160k -ar 48000 -ac 2 -flags +global_header \
-  -f tee "[f=flv:onfail=abort]$RTMP|[f=mpegts:onfail=ignore]udp://127.0.0.1:5000?pkt_size=1316"
+  -f tee "[f=flv:onfail=abort]$RTMP|[f=mpegts:onfail=ignore:bsfs/v=h264_mp4toannexb]udp://127.0.0.1:5000?pkt_size=1316"
