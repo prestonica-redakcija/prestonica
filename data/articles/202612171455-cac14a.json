@@ -46,7 +46,7 @@
   "depozitna stopa ecb 2,75"
  ],
  "published": "2026-12-17T13:55:12.318623+00:00",
- "updated": "2026-12-17T13:55:12.318623+00:00",
+ "updated": "2026-12-17T15:09:55.737858+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -59,11 +59,18 @@
    "url": "https://biznis.rs/vesti/eu/ecb-podigla-kamate-za-25-baznih-poena-depozitna-stopa-275-odsto/",
    "title": "ECB podigla kamate za 25 baznih poena, depozitna stopa 2,75 odsto",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4453612-evropska-centralna-banka-podigla-kamate-za-25-baznih-poena-i-revidirala-projekcije-inflacije-navise",
+   "title": "Evropska centralna banka podigla kamate za 25 baznih poena i revidirala projekcije inflacije naviše",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "ECB treći put ove godine podigla kamate: Energetski šok zbog rata u Iranu drži inflaciju visoko, Lagard uskoro odlazi",
-  "ECB podigla kamate za 25 baznih poena, depozitna stopa 2,75 odsto"
+  "ECB podigla kamate za 25 baznih poena, depozitna stopa 2,75 odsto",
+  "Evropska centralna banka podigla kamate za 25 baznih poena i revidirala projekcije inflacije naviše"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,5 +82,7 @@
   "local": false,
   "alt": "river in city",
   "link": "https://unsplash.com/@kaip"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
