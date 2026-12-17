@@ -21,6 +21,18 @@
   <p>Portal meri posećenost sopstvenim sistemom. Ne čuvamo IP adrese, imena ni adrese e-pošte i podatke ne prodajemo niti ustupamo oglašivačima.</p>
   <p>Ako to prihvatite, u vaš pregledač upisujemo jedan kolačić sa nasumičnim brojem, koji važi godinu dana. Služi samo da znamo koliko čitalaca se vraća na portal i koliko često. Bez vašeg pristanka taj kolačić se ne postavlja, a portal radi isto. Izbor možete da promenite u svakom trenutku: <a href="#" data-kolacici>Podešavanja kolačića</a>.</p>
   <p>Komentare i ankete obezbeđuju posebni servisi, koji mogu da koriste sopstvene tehničke kolačiće neophodne za rad.</p>
+{% elif page == 'privatnost' %}
+  <span class="eyebrow">Privatnost</span>
+  <h1>Politika privatnosti</h1>
+  <p>Ova politika važi za portal {{ portal.ime }} (prestonica.rs), YouTube kanal Prestonica i aplikaciju „Prestonica TV“ kojom redakcija upravlja sopstvenim YouTube kanalom. Rukovalac podacima je {{ imp.izdavac }}, kontakt: <b>{{ imp.kontakt }}</b>.</p>
+  <h2>Portal</h2>
+  <p>Portal meri posećenost sopstvenim sistemom. Ne čuvamo IP adrese, imena ni adrese e-pošte i podatke ne prodajemo niti ustupamo oglašivačima. Jedan kolačić sa nasumičnim brojem upisujemo samo uz vaš pristanak; izbor možete promeniti u svakom trenutku: <a href="#" data-kolacici>Podešavanja kolačića</a>.</p>
+  <h2>Aplikacija „Prestonica TV“ i Google podaci</h2>
+  <p>Aplikacija koristi YouTube Data API isključivo za nalog i kanal same redakcije (@prestonica): zakazivanje i vođenje prenosa uživo, menjanje naslova i sličica naših videa i objavljivanje naših snimaka. Ne pristupa nalogu nijednog drugog korisnika i ne prikuplja podatke gledalaca.</p>
+  <p>Pristupni token čuva se šifrovano samo na serveru redakcije i koristi se samo za navedene radnje. Podaci dobijeni preko Google API-ja ne prodaju se, ne ustupaju trećim licima i ne koriste se za oglašavanje. Upotreba podataka dobijenih od Google API-ja poštuje <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, uključujući zahteve o ograničenoj upotrebi (Limited Use). Na korišćenje YouTube servisa primenjuju se <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube uslovi korišćenja</a> i <a href="https://policies.google.com/privacy" rel="noopener">Google politika privatnosti</a>.</p>
+  <p>Pristup aplikaciji se može opozvati u svakom trenutku na stranici <a href="https://myaccount.google.com/permissions" rel="noopener">Google dozvole</a>; tada brišemo sačuvani token.</p>
+  <h2>Vaša prava</h2>
+  <p>Za uvid, ispravku ili brisanje podataka pišite na <b>{{ imp.kontakt }}</b>. Odgovaramo u roku od 30 dana, u skladu sa Zakonom o zaštiti podataka o ličnosti.</p>
 {% elif page == 'impresum' %}
   <span class="eyebrow">Impresum</span>
   <h1>Impresum</h1>
