@@ -41,7 +41,7 @@
   "formiranje vlade srbija 2026"
  ],
  "published": "2026-12-16T12:21:32.781283+00:00",
- "updated": "2026-12-16T23:16:59.230003+00:00",
+ "updated": "2026-12-17T16:25:46.032722+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -60,12 +60,19 @@
    "url": "https://radar.nova.rs/drustvo/dan-kad-je-nestalo-smederevo/",
    "title": "Dan kad je nestalo Smederevo",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/najave-emisija/n1-studio-live-obnova-i-istraga/",
+   "title": "N1 Studio live: Obnova i istraga",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Nestorović (Ekološki ustanak): Više od 50 dana od izbora, Srbija i dalje nema novu vladu",
   "N1 Studio live: Šta dalje za univerzitet?",
-  "Dan kad je nestalo Smederevo"
+  "Dan kad je nestalo Smederevo",
+  "N1 Studio live: Obnova i istraga"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,6 +91,6 @@
    "opis": "Broj 50 iz naslova nema u tekstu"
   }
  ],
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
