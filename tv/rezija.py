@@ -76,6 +76,7 @@ TEREN_FAJL = Path(os.environ.get("TEREN", "/config/teren.yaml"))
 TEREN_PERIOD = int(os.environ.get("TEREN_PERIOD", "1200"))
 TEREN_PO_KRUGU = 8
 TITLOVI = os.environ.get("TITLOVI", "1") != "0"
+SEDNICA = re.compile(r"седниц|sednic|заседањ|zasedanj|одбор|odbor|javno slušanje|јавно слушање", re.I)
 KASNJENJE = int(os.environ.get("KASNJENJE", "30"))     # sekundi koliko program kasni za salom (titlovi)
 # 15.12.: "Prestonica anker B": stariji i ozbiljniji, izabrao Daniel (stari: anker 1 Y7RCPt1vjS46FIfcW4BF)
 GLAS_VOICE = os.environ.get("GLAS_VOICE") or "SNefkZFJLHW1rJcS3FU1"
@@ -1146,7 +1147,7 @@ class Reprize:
 
     @staticmethod
     def _poredaj(red) -> list:
-        return sorted(red, key=lambda x: (not re.search(r"седниц|sednic|заседањ|zasedanj", x["naslov"], re.I),
+        return sorted(red, key=lambda x: (not SEDNICA.search(x["naslov"]),
                                           -datetime.fromisoformat(x["kad"]).timestamp()))
 
     def _sacuvaj(self):
@@ -1431,7 +1432,12 @@ def glavna():
                        **({} if stanje == "uzivo" else {"govornik": None}))
             nsl.korak(stanje, dog if (prenos or naj or rp) else None, sledeci, rpz.d.get("red", []), sad())
             # za prenose sa terena se ne otvara poseban YouTube prenos događaja (samo na glavnom programu)
-            dg.korak(SVE_NAJAVE, None if (uz or {}).get("teren") else uz, dnevni_red)
+            # snimak sednice na programu dobija i svoj poseban prenos na kanalu (kao Glas Srbije), označen kao PRENOS
+            rp_dog = ({"id": rp["id"], "naslov": rp["naslov"], "kratko": rp["kratko"], "izvor": rp["izvor"],
+                       "opis": rp.get("opis", ""), "snimak": True, "kad": rp.get("kad")}
+                      if rp and not uz and sn.id == rp["id"] and sn.radi() and SEDNICA.search(rp["naslov"]) else None)
+            dg.korak(SVE_NAJAVE, None if (uz or {}).get("teren") else (uz or rp_dog), dnevni_red,
+                     gotovi=set(rpz.d.get("gotovo", [])))
             cz.korak(sn.dir if (uz or rp) and sn.radi() and sn.dir else None)
         except Exception as e:
             log.exception("Greška u krugu: %s", e)
