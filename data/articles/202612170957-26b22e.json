@@ -40,17 +40,38 @@
   "zapaljeni automobili zvezdara"
  ],
  "published": "2026-12-17T08:57:25.400623+00:00",
- "updated": "2026-12-17T08:57:25.400623+00:00",
+ "updated": "2026-12-17T09:12:23.608720+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/crna-hronika/10194482/hapsenje-piromana-u-beogradu-zbog-pozara-na-zvezdari-i-vozdovcu",
    "title": "UHAPŠENI PIROMANI IZ BEOGRADA ZBOG PODMETANJA POŽARA: Jedan zapalio automobile na Zvezdari, drugi restoran na Voždovcu: Oglasio se MUP",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4453275-beogradska-policija-uhapsila-dvojicu-piromana-maloletnik-17-na-zvezdari-zapalio-mercedes-i-jos-7-kola",
+   "title": "Beogradska policija uhapsila dvojicu piromana: Maloletnik (17) na Zvezdari zapalio „mercedes“ i još 7 kola",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/307221/uhapsen-maloletnik-osumnjicen-za-paljenje-automobila/vest",
+   "title": "Uhapšen maloletnik osumnjičen za paljenje automobila",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/307225/uhapsen-osumnjiceni-za-izazivanje-pozara-na-ugostiteljskom-objektu-na-vozdovcu/vest",
+   "title": "Uhapšen osumnjičeni za izazivanje požara na ugostiteljskom objektu na Voždovcu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "UHAPŠENI PIROMANI IZ BEOGRADA ZBOG PODMETANJA POŽARA: Jedan zapalio automobile na Zvezdari, drugi restoran na Voždovcu: Oglasio se MUP"
+  "UHAPŠENI PIROMANI IZ BEOGRADA ZBOG PODMETANJA POŽARA: Jedan zapalio automobile na Zvezdari, drugi restoran na Voždovcu: Oglasio se MUP",
+  "Beogradska policija uhapsila dvojicu piromana: Maloletnik (17) na Zvezdari zapalio „mercedes“ i još 7 kola",
+  "Uhapšen maloletnik osumnjičen za paljenje automobila",
+  "Uhapšen osumnjičeni za izazivanje požara na ugostiteljskom objektu na Voždovcu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,5 +82,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Beograd: uhapšena dvojica osumnjičenih za podmetanje požara na Zvezdari i Voždovcu"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

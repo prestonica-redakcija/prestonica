@@ -36,7 +36,7 @@
   "požar stara šećerana kovin"
  ],
  "published": "2026-12-17T08:57:25.400623+00:00",
- "updated": "2026-12-17T08:57:25.400623+00:00",
+ "updated": "2026-12-17T09:12:23.608720+00:00",
  "sources": [
   {
    "name": "N1",
@@ -67,6 +67,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4453283-pozar-u-industrijskoj-zoni-u-kovinu-gust-crni-dim-se-nadvio-nad-gradom",
    "title": "Požar u industrijskoj zoni u Kovinu: Gust crni dim se nadvio nad gradom",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635426/ogroman-pozar-u-industrijskoj-zoni-u-kovinu",
+   "title": "Ogroman požar u industrijskoj zoni u Kovinu! Oblak crnog dima nadvio se nad gradom, prizori su jezivi (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635430/prvi-snimci-pozara-u-industrijskoj-zoni-u-kovinu",
+   "title": "Prvi snimci vatrene stihije u Kovinu: Požar izbio u industrijskoj zoni, ništa se ne vidi od gustog dima (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -74,7 +86,9 @@
   "Buknuo veliki požar u Kovinu; Gori u industrijskoj zoni, crni dim se širi VIDEO",
   "Požar u Kovinu: Vatra buknula u industrijskoj zoni",
   "VELIKI POŽAR U INDUSTRIJSKOJ ZONI U KOVINU! Gust crni dim širi se iznad fabričkih pogona: Sumnja se da gore gume i lako zapaljivi materijali (FOTO, VIDEO)",
-  "Požar u industrijskoj zoni u Kovinu: Gust crni dim se nadvio nad gradom"
+  "Požar u industrijskoj zoni u Kovinu: Gust crni dim se nadvio nad gradom",
+  "Ogroman požar u industrijskoj zoni u Kovinu! Oblak crnog dima nadvio se nad gradom, prizori su jezivi (VIDEO)",
+  "Prvi snimci vatrene stihije u Kovinu: Požar izbio u industrijskoj zoni, ništa se ne vidi od gustog dima (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -86,5 +100,7 @@
   "local": false,
   "alt": "a building with a fire escape next to it",
   "link": "https://unsplash.com/@foliumcore"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
