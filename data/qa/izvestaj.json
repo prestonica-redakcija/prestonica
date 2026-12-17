@@ -1,18 +1,15 @@
 {
- "vreme": "2026-12-09T05:57:09Z",
+ "vreme": "2026-12-17T05:57:09Z",
  "stranica": 6,
  "kvar": 2,
  "upozorenje": 5,
- "novih": 7,
+ "novih": 5,
  "reseno": [
-  "271255b1c7",
-  "f24dc74eca",
-  "21beef36b6",
-  "bd75cfa135",
-  "0b76ac42c7",
-  "f59e6bc7b0",
-  "f3867b0d75",
-  "1413cd20ef"
+  "d8f9ad0339",
+  "2b0d0dae54",
+  "0f42879056",
+  "2c159c1821",
+  "b27bbda52c"
  ],
  "nalazi": [
   {
@@ -21,55 +18,55 @@
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/light",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "8 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.on 71x30",
-    "button 114x30",
     "button 99x30",
     "button 72x30",
+    "button 81x30",
     "a 113x26",
+    "a 139x12",
     "a 67x20",
     "a 30x40"
    ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-09T05:57:09Z"
   },
   {
-   "id": "d8f9ad0339",
+   "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/francuska-trgovinski-deficit-u-oktobru-porastao-na-7-7-milijardi-evra.html",
+   "stranica": "vesti/auto-skole-ne-mogu-da-rade-zbog-novog-mup-sistema-axian-tvrdi.html",
    "uredjaj": "telefon/light",
    "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "a 113x26",
     "a 77x29",
-    "a 83x29",
+    "a 68x29",
     "button.pa-ask 221x29",
-    "a 119x17",
+    "a 134x20",
     "a 30x40"
    ],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-17T05:57:09Z"
   },
   {
-   "id": "2b0d0dae54",
+   "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html",
+   "stranica": "vesti/denver-nagetsi-traze-pojacanja-u-fokusu-trojica-kosarkasa-klipersa.html",
    "uredjaj": "telefon/light",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "a 113x26",
     "a 77x29",
     "a 53x29",
     "button.pa-ask 221x29",
-    "a 157x20",
-    "a 119x17",
+    "a 169x20",
     "a 30x40"
    ],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-17T05:57:09Z"
   },
   {
    "id": "f1d1a22de2",
@@ -77,98 +74,104 @@
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/dark",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "8 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.on 71x30",
-    "button 114x30",
     "button 99x30",
     "button 72x30",
+    "button 81x30",
     "a 113x26",
+    "a 139x12",
     "a 67x20",
     "a 30x40"
    ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-09T05:57:09Z"
   },
   {
-   "id": "0f42879056",
+   "id": "794d889bf1",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html",
+   "stranica": "vesti/denver-nagetsi-traze-pojacanja-u-fokusu-trojica-kosarkasa-klipersa.html",
    "uredjaj": "telefon/dark",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "a 113x26",
     "a 77x29",
     "a 53x29",
     "button.pa-ask 221x29",
-    "a 157x20",
-    "a 119x17",
+    "a 169x20",
     "a 30x40"
    ],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-17T05:57:09Z"
   },
   {
-   "id": "2c159c1821",
+   "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/francuska-trgovinski-deficit-u-oktobru-porastao-na-7-7-milijardi-evra.html",
+   "stranica": "vesti/auto-skole-ne-mogu-da-rade-zbog-novog-mup-sistema-axian-tvrdi.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-17T05:57:09Z"
   },
   {
-   "id": "b27bbda52c",
+   "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html",
+   "stranica": "vesti/denver-nagetsi-traze-pojacanja-u-fokusu-trojica-kosarkasa-klipersa.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-17T05:57:09Z"
   }
  ],
  "brzina": {
   "index.html": {
-   "telefon/light": 1.66,
-   "telefon/dark": 1.1,
-   "tablet/light": 0.84,
-   "tablet/dark": 1.29,
-   "racunar/light": 0.94
+   "telefon/light": 2.18,
+   "telefon/dark": 1.31,
+   "tablet/light": 1.89,
+   "tablet/dark": 0.98,
+   "racunar/light": 1.08
   },
   "najnovije.html": {
-   "telefon/light": 0.33,
-   "tablet/light": 0.6,
-   "racunar/light": 0.39
+   "telefon/light": 0.48,
+   "tablet/light": 0.64,
+   "racunar/light": 0.36
   },
   "beograd.html": {
-   "telefon/light": 0.35,
-   "tablet/light": 0.31,
-   "racunar/light": 1.53
+   "telefon/light": 0.34,
+   "tablet/light": 0.34,
+   "racunar/light": 0.54
   },
   "politika.html": {
-   "telefon/light": 0.37,
+   "telefon/light": 0.3,
    "tablet/light": 0.3,
-   "racunar/light": 0.43
+   "racunar/light": 0.46
   },
-  "vesti/francuska-trgovinski-deficit-u-oktobru-porastao-na-7-7-milijardi-evra.html": {
-   "telefon/light": 0.83,
-   "tablet/light": 1.04,
-   "racunar/light": 0.93
+  "vesti/auto-skole-ne-mogu-da-rade-zbog-novog-mup-sistema-axian-tvrdi.html": {
+   "telefon/light": 0.46,
+   "tablet/light": 0.59,
+   "racunar/light": 0.38
   },
-  "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html": {
-   "telefon/light": 0.36,
+  "vesti/denver-nagetsi-traze-pojacanja-u-fokusu-trojica-kosarkasa-klipersa.html": {
+   "telefon/light": 0.3,
    "telefon/dark": 0.32,
-   "tablet/light": 0.29,
-   "tablet/dark": 0.42,
-   "racunar/light": 0.28
+   "tablet/light": 0.35,
+   "tablet/dark": 0.32,
+   "racunar/light": 0.35
   }
  },
  "istorija": [
+  {
+   "vreme": "2026-12-17T05:57:09Z",
+   "kvar": 2,
+   "upozorenje": 5,
+   "novih": 5
+  },
   {
    "vreme": "2026-12-09T05:57:09Z",
    "kvar": 2,
