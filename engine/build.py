@@ -177,7 +177,15 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     ik_h = hashlib.md5(ik.encode("utf-8")).hexdigest()[:10]
     (out / "static" / f"ikone.{ik_h}.svg").write_text(ik, encoding="utf-8")
     ikone_href = f"static/ikone.{ik_h}.svg"
+    from . import brojke as _brojke
+    try:
+        brj = _brojke.izracunaj(cfg)
+        _brojke.upisi(out, brj)
+    except Exception as e:  # brojke nikad ne smeju da obore izgradnju
+        log.warning("brojke.json nije napravljen: %s", e)
+        brj = {}
     base_ctx = {
+        "brojke": brj,
         "portal": cfg.portal, "rubrike": cfg.rubrike, "css_href": css_href, "js_src": js_src, "ikone_href": ikone_href, "now": now,
         "today": sr_date(now, True), "w": w, "updated": now.strftime("%H:%M"),
         "newsletter": (cfg.portal.get("newsletter") or {}).get("akcija_url", ""),
