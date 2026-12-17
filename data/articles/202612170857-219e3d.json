@@ -39,7 +39,7 @@
   "kada će doći voda beograd"
  ],
  "published": "2026-12-17T07:57:54.098762+00:00",
- "updated": "2026-12-17T07:57:54.098762+00:00",
+ "updated": "2026-12-17T08:27:45.171445+00:00",
  "sources": [
   {
    "name": "N1",
@@ -52,11 +52,18 @@
    "url": "https://www.danas.rs/vesti/drustvo/pukla-vodovodna-cev-u-takovskoj-ulici-vodu-nemaju-i-pojedine-okolne-ulice/",
    "title": "Pukla vodovodna cev u Takovskoj ulici, vodu nemaju i pojedine okolne ulice",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/pukla-vodovodna-cev-deo-takovske-bez-vode/",
+   "title": "Pukla vodovodna cev, deo Takovske bez vode",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Zbog pucanja vodovodne cevi, deo Takovske bez vode",
-  "Pukla vodovodna cev u Takovskoj ulici, vodu nemaju i pojedine okolne ulice"
+  "Pukla vodovodna cev u Takovskoj ulici, vodu nemaju i pojedine okolne ulice",
+  "Pukla vodovodna cev, deo Takovske bez vode"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:FAP_2628_JKP_Beogradski_vodovod_i_kanalizacija.jpg",
   "alt": "Pukla vodovodna cev u Takovskoj ulici u Beogradu, deo grada bez vode do 15 sati"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

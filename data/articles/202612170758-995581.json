@@ -39,17 +39,24 @@
   "kamioni šid čekanje"
  ],
  "published": "2026-12-17T06:58:31.409671+00:00",
- "updated": "2026-12-17T06:58:31.409671+00:00",
+ "updated": "2026-12-17T08:27:45.171445+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/amss-lakse-za-voznju-zbog-boljeg-vremena-upozorenje-na-maglu-i-sumaglicu-ujutru-i-uvece/",
    "title": "AMSS: Lakše za vožnju zbog boljeg vremena, upozorenje na maglu i sumaglicu ujutru i uveče",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10194448/amss-upozorenje-na-maglu-i-sumaglicu",
+   "title": "AMSS: Upozorenje na maglu i sumaglicu, spisak puteva i na kojima ima raskvašenog snega",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "AMSS: Lakše za vožnju zbog boljeg vremena, upozorenje na maglu i sumaglicu ujutru i uveče"
+  "AMSS: Lakše za vožnju zbog boljeg vremena, upozorenje na maglu i sumaglicu ujutru i uveče",
+  "AMSS: Upozorenje na maglu i sumaglicu, spisak puteva i na kojima ima raskvašenog snega"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "AMSS: putevi u Srbiji prohodni, ujutru i uveče magla i sumaglica smanjuju vidljivost"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
