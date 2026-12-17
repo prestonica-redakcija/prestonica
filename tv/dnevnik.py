@@ -280,7 +280,7 @@ def commons(upit: str, vrsta: str = "bitmap", n: int = 2) -> list[dict]:
         r = wm_get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 8,
             "gsrsearch": f"{upit} filetype:{vrsta}", "prop": "imageinfo", "iiprop": "url|extmetadata|mime|size",
-            "iiurlwidth": 1600})
+            "iiurlwidth": 1280})
         out = []
         for pg in sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 99)):
             ii = (pg.get("imageinfo") or [{}])[0]
@@ -623,7 +623,7 @@ def portret(wiki: str) -> dict | None:
             return None
         r = wm_get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "format": "json", "titles": "File:" + fajl, "prop": "imageinfo",
-            "iiprop": "url|extmetadata|size", "iiurlwidth": 1600})
+            "iiprop": "url|extmetadata|size", "iiurlwidth": 1280})
         pg = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
         ii = (pg.get("imageinfo") or [{}])[0]
         if not ii.get("thumburl") or ii.get("width", 0) < 800:
