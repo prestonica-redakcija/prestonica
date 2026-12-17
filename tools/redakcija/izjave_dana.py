@@ -250,7 +250,7 @@ def sekvenca_titla(R, delovi, dur, folder):
         stanje = None
         for ci, (a, b, tx, rr) in enumerate(delovi):
             if a - 0.15 <= t < b:
-                tek = -1
+                tek = -1 if rr else 10 ** 6  # bez vremena reči (prevod): ceo komad belo, bez žute reči
                 for q, (_, wa, wb) in enumerate(rr):
                     if t >= wa - 0.04:
                         tek = q
@@ -356,7 +356,8 @@ def delovi_titla(R, isecak):
     t0, t1 = isecak["od"], isecak["do"]
     seg = isecak.get("titl") or [{"a": t0, "b": t1, "t": isecak.get("tekst", "")}]
     if "_izgovor" not in isecak:
-        isecak["_izgovor"] = vremena_iz_zvuka(isecak["video"], t0, t1) if not os.environ.get("TITL_BEZ_ZVUKA") else []
+        # "prevod": true (izjava na stranom jeziku, titl je prevod): reči ne mogu da prate govornika, pa nema žute reči
+        isecak["_izgovor"] = vremena_iz_zvuka(isecak["video"], t0, t1) if not (os.environ.get("TITL_BEZ_ZVUKA") or isecak.get("prevod")) else []
     izg = isecak["_izgovor"]
     out = []
     for s in seg:
@@ -371,7 +372,7 @@ def delovi_titla(R, isecak):
         vel = -(-len(sve) // m)
         for k in range(0, len(sve), vel):
             rr = [(sve[q], vr[q][0], vr[q][1]) for q in range(k, min(len(sve), k + vel))]
-            out.append((rr[0][1], rr[-1][2], " ".join(w for w, _, _ in rr), rr))
+            out.append((rr[0][1], rr[-1][2], " ".join(w for w, _, _ in rr), [] if isecak.get("prevod") else rr))
     # komad ostaje dok ne počne sledeći (najviše 0,6 s posle poslednje reči)
     res = []
     for i, (a, b, tx, rr) in enumerate(out):
