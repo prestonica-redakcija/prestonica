@@ -19,7 +19,7 @@ Kako radi (posebna usluga „videoteka“ u docker-compose.yml, isti image kao T
      „neizlistano“: ostaje dostupan preko linka, ali u kanalu je samo završna verzija. Ništa se ne briše.
   7. Međufajlovi se brišu kad je video otpremljen; plan montaže (plan.json) ostaje u /data/videoteka/gotovo/.
 
-Ručno (u kontejneru):  python3 /tv/videoteka.py petlja | spisak | obradi <id> [--bez-otpremanja] | javno
+Ručno (u kontejneru):  python3 /tv/videoteka.py petlja | spisak | obradi <id> [--bez-otpremanja] [--ponovo] | javno
 Režim: promenljiva VIDEOTEKA = javno | neizlistano | privatno | 0 (isključeno); inače `privatnost` iz konfiguracije.
 """
 from __future__ import annotations
@@ -974,6 +974,9 @@ def main():
         if not x:
             sys.exit(f"{a[1]} nije u spisku (kategorija ne odgovara ili je stariji od {k.get('unazad_sati', 36)} h)")
         x["pokusaji"] = 0
+        if "--ponovo" in a:          # nova završna verzija; stara ostaje na kanalu (ništa se ne briše)
+            for kljuc in ("yt", "meta", "prepis"):
+                x.pop(kljuc, None)
         print(obradi(st, k, x, otpremi="--bez-otpremanja" not in a))
         sacuvaj(st)
     elif a[0] == "javno":
