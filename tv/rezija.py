@@ -406,8 +406,8 @@ VEZA = ["-reconnect", "1", "-reconnect_streamed", "1", "-reconnect_on_network_er
 # 16.12. uveče: Daniel i dalje čuje šuškanje u pozadini (postoji već u signalu sale). RNNoise (arnndn, neuronska mreža
 # koja propušta samo govor; model somnolent-hogwash = "snimak" šum / "govor" signal, bez autorskih prava) skida šum
 # između reči: pauze -63 dB umesto -49 dB kod originala iste jačine. ~5 % jednog jezgra.
-MODEL = Path(__file__).with_name("modeli") / "sh.rnnn"
-ZVUK = os.environ.get("ZVUK_FILTER", f"highpass=f=80,arnndn=m={MODEL},"
+RNN_MODEL = Path(__file__).with_name("modeli") / "sh.rnnn"
+ZVUK = os.environ.get("ZVUK_FILTER", f"highpass=f=80,arnndn=m={RNN_MODEL},"
                       "dynaudnorm=f=500:g=31:p=0.6:m=4,alimiter=limit=0.7:level=disabled")
 
 
