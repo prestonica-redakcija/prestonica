@@ -422,6 +422,7 @@ def _pitaj(claude, prompt: str, model: str, maks: int) -> dict | None:
             d = claude(prompt, model, maks)
             if d and d.get("price"):
                 return d
+            log.info("Dnevnik, pokušaj %d: odgovor bez priča (%s)", pokusaj + 1, ", ".join(list(d or {})[:5]) or "prazno")
         except Exception as e:
             log.info("Dnevnik, pokušaj %d: %s", pokusaj + 1, e)
     return None
@@ -443,10 +444,10 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
     izg = ", ".join(f"{k} -> {v}" for k, v in IZGOVOR.items() if k.isupper())
     pr = PRAVILA.format(izgovor=izg)
     sc = _pitaj(claude, ZADATAK.format(datum=datum_tekst(sad), datum_govor=datum_tekst(sad), pravila=pr, vesti=vt, snimci=st,
-                               vreme_govor=_sledeci_govor(vreme)), model, 8000)
+                               vreme_govor=_sledeci_govor(vreme)), model, 16000)
     if not sc or not sc.get("price"):
         return None
-    p2 = _pitaj(claude, PROVERA.format(pravila=pr, vesti=vt, snimci=st, scenario=json.dumps(sc, ensure_ascii=False)), model, 8000)
+    p2 = _pitaj(claude, PROVERA.format(pravila=pr, vesti=vt, snimci=st, scenario=json.dumps(sc, ensure_ascii=False)), model, 16000)
     if p2:
         sc = p2
     else:
