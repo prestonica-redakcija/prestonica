@@ -35,7 +35,7 @@
   "temperatura beograd danas"
  ],
  "published": "2026-12-17T00:01:45.694409+00:00",
- "updated": "2026-12-17T05:29:06.951370+00:00",
+ "updated": "2026-12-17T06:28:34.267234+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -60,13 +60,20 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1635297/danas-je-pred-nama-lep-i-suncan-dan-temperatura-u-srbiji-ide-do-14-stepeni-i-to-nije-sve",
    "title": "DANAS JE PRED NAMA LEP I SUNČAN DAN: Temperatura u Srbiji ide do 14 stepeni i to nije sve!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307190/u-srbiji-danas-pretezno-suncano-uz-malu-oblacnost-najvisa-temperatura-14-stepeni/vest",
+   "title": "U Srbiji danas pretežno sunčano uz malu oblačnost, najviša temperatura 14 stepeni",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Vreme danas sunčano do 14 stepeni",
   "U Srbiji danas sunčano do 14 stepeni",
   "Pretežno sunčan dan pred nama: Ujutru i uveče magla po kotlinama i dolinama reka, temperatura do 14 stepeni",
-  "DANAS JE PRED NAMA LEP I SUNČAN DAN: Temperatura u Srbiji ide do 14 stepeni i to nije sve!"
+  "DANAS JE PRED NAMA LEP I SUNČAN DAN: Temperatura u Srbiji ide do 14 stepeni i to nije sve!",
+  "U Srbiji danas pretežno sunčano uz malu oblačnost, najviša temperatura 14 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,6 +86,6 @@
   "alt": "a view of a city in the middle of a foggy day",
   "link": "https://unsplash.com/@rruprrup"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
