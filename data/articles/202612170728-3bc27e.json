@@ -39,7 +39,7 @@
   "lučni i kosi most zaporožje"
  ],
  "published": "2026-12-17T06:28:34.267234+00:00",
- "updated": "2026-12-17T06:28:34.267234+00:00",
+ "updated": "2026-12-17T06:58:31.409671+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4453207-rusija-napala-teretni-brod-u-crnom-moru-pun-oruzja-ostecena-dva-mosta-u-ukrajini",
    "title": "Rusija napala teretni brod u Crnom moru pun oružja: Oštećena dva mosta u Ukrajini",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/294255/rusi-se-obrusili-na-vojni-brod-u-crnom-moru-ima-ostecenja-u-gradu-foto/vest",
+   "title": "Rusi se obrušili na vojni brod u Crnom moru – ima oštećenja u gradu FOTO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Ruske oružane snage su napale brod za suvi teret koji je prevozio oružje u Crnom moru",
-  "Rusija napala teretni brod u Crnom moru pun oružja: Oštećena dva mosta u Ukrajini"
+  "Rusija napala teretni brod u Crnom moru pun oružja: Oštećena dva mosta u Ukrajini",
+  "Rusi se obrušili na vojni brod u Crnom moru – ima oštećenja u gradu FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "local": false,
   "alt": "ocean near dock",
   "link": "https://unsplash.com/@obv_design"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -47,17 +47,38 @@
   "ubistvo senjak suđenje"
  ],
  "published": "2026-12-17T06:28:34.267234+00:00",
- "updated": "2026-12-17T06:28:34.267234+00:00",
+ "updated": "2026-12-17T06:58:31.409671+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/nastavak-sudjenja-milicu-danas-planirano-iznosenje-odbrane/",
    "title": "Nastavak suđenja Miliću: Danas planirano iznošenje odbrane",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/nastavak-sudenja-veselinu-milicu-danas-planirano-iznosenje-odbrane",
+   "title": "Nastavak suđenja Veselinu Miliću: Danas planirano iznošenje odbrane",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/veselin-milic-sudjenje-senjak/",
+   "title": "Nastavak suđenja Veselinu Miliću: Danas planirano iznošenje odbrane",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/nastavak-sudjenja-veselinu-milicu-danas-planirano-iznosenje-odbrane/",
+   "title": "Nastavak suđenja Veselinu Miliću: Danas planirano iznošenje odbrane",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Nastavak suđenja Miliću: Danas planirano iznošenje odbrane"
+  "Nastavak suđenja Miliću: Danas planirano iznošenje odbrane",
+  "Nastavak suđenja Veselinu Miliću: Danas planirano iznošenje odbrane",
+  "Nastavak suđenja Veselinu Miliću: Danas planirano iznošenje odbrane",
+  "Nastavak suđenja Veselinu Miliću: Danas planirano iznošenje odbrane"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,5 +99,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Aleksandar Vučić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

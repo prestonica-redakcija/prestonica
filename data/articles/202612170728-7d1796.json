@@ -35,7 +35,7 @@
   "nesreća na mostu na adi"
  ],
  "published": "2026-12-17T06:28:34.267234+00:00",
- "updated": "2026-12-17T06:28:34.267234+00:00",
+ "updated": "2026-12-17T06:58:31.409671+00:00",
  "sources": [
   {
    "name": "N1",
@@ -54,12 +54,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4453206-detalji-nezgode-na-mostu-na-adi-tri-osobe-tesko-povredjene-u-udesu-prevezene-na-vma",
    "title": "Detalji nezgode na mostu na Adi: Tri osobe teško povređene u udesu prevezene na VMA",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/hitna-pomoc-tri-osobe-teze-povredene-u-saobracajnoj-nezgodi-na-mostu-na-adi",
+   "title": "Hitna pomoć: Tri osobe teže povređene u saobraćajnoj nezgodi na mostu na Adi",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/tri-osobe-teze-povredjene-u-saobracajnoj-nezgodi-na-mostu-na-adi/",
+   "title": "Tri osobe teže povređene u saobraćajnoj nezgodi na mostu na Adi",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Tri osobe teže povređene u udesu na Mostu na Adi",
   "Tri osobe teško povređene u udesu na mostu na Adi",
-  "Detalji nezgode na mostu na Adi: Tri osobe teško povređene u udesu prevezene na VMA"
+  "Detalji nezgode na mostu na Adi: Tri osobe teško povređene u udesu prevezene na VMA",
+  "Hitna pomoć: Tri osobe teže povređene u saobraćajnoj nezgodi na mostu na Adi",
+  "Tri osobe teže povređene u saobraćajnoj nezgodi na mostu na Adi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +85,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Most_na_Adi.jpg",
   "alt": "Beograd: tri osobe teško povređene u udesu na mostu na Adi, prevezene na VMA"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

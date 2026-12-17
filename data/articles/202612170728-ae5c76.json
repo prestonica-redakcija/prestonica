@@ -46,7 +46,7 @@
   "stanje na putevima 17. decembar"
  ],
  "published": "2026-12-17T06:28:34.267234+00:00",
- "updated": "2026-12-17T06:28:34.267234+00:00",
+ "updated": "2026-12-17T06:58:31.409671+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,11 +59,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4453205-vozaci-oprez-na-putevima-raskvasen-sneg-na-pojedinim-deonicama-magla-i-odroni-bez-lanaca-ne-krecite",
    "title": "Vozači, oprez! Na putevima raskvašen sneg na pojedinim deonicama, magla i odroni: \"Bez lanaca ne krećite\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/294254/raskvasenog-snega-ima-na-pojedinim-deonicama-vozacima-se-savetuje-oprezna-voznja/vest",
+   "title": "Raskvašenog snega ima na pojedinim deonicama, vozačima se savetuje oprezna vožnja",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Raskvašenog snega ima na pojedinim deonicama, vozačima se savetuje oprezna vožnja",
-  "Vozači, oprez! Na putevima raskvašen sneg na pojedinim deonicama, magla i odroni: \"Bez lanaca ne krećite\""
+  "Vozači, oprez! Na putevima raskvašen sneg na pojedinim deonicama, magla i odroni: \"Bez lanaca ne krećite\"",
+  "Raskvašenog snega ima na pojedinim deonicama, vozačima se savetuje oprezna vožnja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,5 +82,7 @@
   "local": false,
   "alt": "Icy road after a heavy snowfall",
   "link": "https://unsplash.com/@carolhighsmith"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

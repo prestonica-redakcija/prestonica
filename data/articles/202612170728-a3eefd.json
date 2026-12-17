@@ -42,7 +42,7 @@
   "poništavanje veta kongres"
  ],
  "published": "2026-12-17T06:28:34.267234+00:00",
- "updated": "2026-12-17T06:28:34.267234+00:00",
+ "updated": "2026-12-17T06:58:31.409671+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,11 +55,25 @@
    "url": "https://www.telegraf.rs/vesti/svet/4453210-tramp-blokirao-zakon-o-epstajnovim-dosijeima-veto-u-poslednjim-minutima-pred-istek-toka",
    "title": "Tramp blokirao zakon o Epstajnovim dosijeima: Veto u poslednjim minutima pred istek roka",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10194388/tramp-u-klincu-sa-republikancima-stavio-veto-na-nove-epstajn-fajlove",
+   "title": "TRAMP U KLINČU SA REPUBLIKANCIMA, STAVIO VETO NA NOVE EPSTAJN FAJLOVE! U poslednjem trenu blokirao dokumente, sledi glasanje o poništenju odluke šefa Bele kuće!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/tramp-stavio-veto-na-zakon-o-dosijeu-o-epstinu-nekoliko-minuta-pre-isteka-roka/",
+   "title": "Tramp stavio veto na zakon o dosijeu o Epstinu nekoliko minuta pre isteka roka",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Tramp stavio veto na zakon o objavljivanju dokumenata o Epstinu",
-  "Tramp blokirao zakon o Epstajnovim dosijeima: Veto u poslednjim minutima pred istek roka"
+  "Tramp blokirao zakon o Epstajnovim dosijeima: Veto u poslednjim minutima pred istek roka",
+  "TRAMP U KLINČU SA REPUBLIKANCIMA, STAVIO VETO NA NOVE EPSTAJN FAJLOVE! U poslednjem trenu blokirao dokumente, sledi glasanje o poništenju odluke šefa Bele kuće!",
+  "Tramp stavio veto na zakon o dosijeu o Epstinu nekoliko minuta pre isteka roka"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +85,7 @@
   "local": false,
   "alt": "white concrete building under cloudy sky during daytime",
   "link": "https://unsplash.com/@haroldrmendoza"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
