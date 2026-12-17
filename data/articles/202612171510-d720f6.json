@@ -38,7 +38,7 @@
   "limit šest miliona evra kampanja"
  ],
  "published": "2026-12-17T14:10:28.524281+00:00",
- "updated": "2026-12-17T14:10:28.524281+00:00",
+ "updated": "2026-12-17T15:24:53.402749+00:00",
  "sources": [
   {
    "name": "N1",
@@ -51,11 +51,18 @@
    "url": "https://nova.rs/vesti/politika/crta-sns-prekoracio-zakonski-limit-za-kampanju-za-cak-54-odsto/",
    "title": "CRTA: SNS prekoračio zakonski limit za kampanju za čak 54 odsto",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/koliko-je-sns-potrosio-u-izbornoj-kampanji/",
+   "title": "CRTA: SNS potrošio 54 odsto više od zakonskog limita u izbornoj kampanji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "CRTA: Kampanja od milijardu dinara - SNS potrošio 54 odsto više od zakonskog limita",
-  "CRTA: SNS prekoračio zakonski limit za kampanju za čak 54 odsto"
+  "CRTA: SNS prekoračio zakonski limit za kampanju za čak 54 odsto",
+  "CRTA: SNS potrošio 54 odsto više od zakonskog limita u izbornoj kampanji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Studentska_lista,_skup_ispred_rektorata_2.jpg",
   "alt": "CRTA: lista SNS na izborima prijavila 1.085 miliona dinara troškova, 54 odsto iznad limita"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
