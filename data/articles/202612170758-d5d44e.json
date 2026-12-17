@@ -40,7 +40,7 @@
   "vreme beograd danas"
  ],
  "published": "2026-12-17T06:58:31.409671+00:00",
- "updated": "2026-12-17T11:56:07.078110+00:00",
+ "updated": "2026-12-17T15:39:40.406856+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -83,6 +83,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4453430-stize-15-stepeni-rhmz-objavio-najnoviju-prognozu-za-celu-srbiju",
    "title": "Stiže 15 stepeni, RHMZ objavio najnoviju prognozu za celu Srbiju",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635506/najnovija-vremenska-prognoza-za-novu-godinu",
+   "title": "Ovo je najnovija vremenska prognoza za Novu godinu: Evo da li će padati sneg - iznenadićete se",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -92,7 +98,8 @@
   "Vremenska prognoza za četvrtak, 17. decembar: Danas sunčano do 14 stepeni",
   "Proleće usred zime, od ovog dana će biti i do 20 stepeni! Nadprosečno topla završnica decembra, prognoza po danima",
   "Detaljna vremenska prognoza Marka Čubrila do Nove godine: Najavljuje prolećne temperature",
-  "Stiže 15 stepeni, RHMZ objavio najnoviju prognozu za celu Srbiju"
+  "Stiže 15 stepeni, RHMZ objavio najnoviju prognozu za celu Srbiju",
+  "Ovo je najnovija vremenska prognoza za Novu godinu: Evo da li će padati sneg - iznenadićete se"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,8 +111,8 @@
   "local": true,
   "alt": "RHMZ: do kraja nedelje toplije od proseka, u nedelju do 20 stepeni na zapadu Srbije"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-17T11:56:07.078110+00:00",
  "verzija": 2
 }
