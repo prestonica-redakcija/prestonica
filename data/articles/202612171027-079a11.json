@@ -41,7 +41,7 @@
   "ai čipovi krađa"
  ],
  "published": "2026-12-17T09:27:14.482529+00:00",
- "updated": "2026-12-17T09:42:10.638200+00:00",
+ "updated": "2026-12-17T12:55:36.788703+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,12 +60,19 @@
    "url": "https://www.euronews.rs/svet/planeta/256895/ukradeni-envidija-cipovi-vredni-200-miliona-dolara-pronadeni/vest",
    "title": "Filmska potera u Kaliforniji: Ukradeni Envidija čipovi vredni 200 miliona dolara",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/policija-zaplenila-cipove-firme-nvidia-koji-su-bili-ukradeni/",
+   "title": "Policija zaplenila čipove firme Nvidia koji su bili ukradeni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Kaliforniji zaplenjeni ukradeni Envidija čipovi vredni 200 miliona dolara",
   "Ukradeni Nvidia čipovi vredni 200 miliona dolara završili u rukama policije, istraga otkrila još jedan kamion",
-  "Filmska potera u Kaliforniji: Ukradeni Envidija čipovi vredni 200 miliona dolara"
+  "Filmska potera u Kaliforniji: Ukradeni Envidija čipovi vredni 200 miliona dolara",
+  "Policija zaplenila čipove firme Nvidia koji su bili ukradeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,6 +85,6 @@
   "alt": "a police car parked on the side of the road",
   "link": "https://unsplash.com/@wesleyphotography"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

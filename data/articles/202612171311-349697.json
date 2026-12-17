@@ -36,7 +36,7 @@
   "smanjenje akciza na gorivo 25 odsto"
  ],
  "published": "2026-12-17T12:11:00.253005+00:00",
- "updated": "2026-12-17T12:11:00.253005+00:00",
+ "updated": "2026-12-17T12:55:36.788703+00:00",
  "sources": [
   {
    "name": "N1",
@@ -55,12 +55,26 @@
    "url": "https://nova.rs/vesti/biznis/vlada-produzila-privremeno-smanjenje-akciza-na-pojedine-derivate-nafte-za-25-odsto/",
    "title": "Vlada produžila privremeno smanjenje akciza na pojedine derivate nafte za 25 odsto",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/vesti/vlada-srbije-odlucila-da-akcize-na-naftne-derivate-ostanu-smanjene-do-27-decembra/",
+   "title": "Vlada Srbije odlučila da akcize na naftne derivate ostanu smanjene do 27. decembra",
+   "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/vlada-srbije-odlucila-da-akcize-na-naftne-derivate-ostanu-smanjene-do-27-decembra/",
+   "title": "Vlada Srbije odlučila da akcize na naftne derivate ostanu smanjene do 27. decembra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Vlada produžila važenje nižih akciza na pojedine naftne derivate do 27. decembra",
   "Vlada Srbije: Akcize na naftne derivate ostaju smanjene do 27. decembra",
-  "Vlada produžila privremeno smanjenje akciza na pojedine derivate nafte za 25 odsto"
+  "Vlada produžila privremeno smanjenje akciza na pojedine derivate nafte za 25 odsto",
+  "Vlada Srbije odlučila da akcize na naftne derivate ostanu smanjene do 27. decembra",
+  "Vlada Srbije odlučila da akcize na naftne derivate ostanu smanjene do 27. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +86,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Vlada_Srbije_ulaz_5.jpg",
   "alt": "Vlada Srbije produžila smanjenje akciza na benzin i dizel za 25 odsto do 27. decembra"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
