@@ -29,13 +29,13 @@ kategorije:
     traka: "SKUPŠTINA SRBIJE"
     kanal: UCghngrfQwzJ4aaPZ-UgNIZQ
     naslov: "седниц|sednic|заседањ|zasedanj"
-    ne: "одбор|odbor|комисиј|komisij|пододбор|pododbor"
+    ne: "одбор|odbor|комисиј[аеу] за|komisij[aeu] za|пододбор|pododbor"
     prioritet: 1
   - id: skupstina-odbori
     naziv: "Narodna skupština · Odbori"
     traka: "ODBOR SKUPŠTINE"
     kanal: UCghngrfQwzJ4aaPZ-UgNIZQ
-    naslov: "одбор|odbor|комисиј|komisij"
+    naslov: "одбор|odbor|комисиј[аеу] за|komisij[aeu] za"
     prioritet: 2
   - id: skupstina-ostalo
     naziv: "Narodna skupština · Ostali događaji"

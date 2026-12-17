@@ -188,6 +188,12 @@ def pronadji(st: dict, k: dict):
                 if not c:
                     continue
                 poc = ls.get("actualStartTime") or sn.get("publishedAt")
+                m = re.search(r"(\d{1,2})\.\s?(\d{1,2})\.\s?(20\d\d)", naslov)
+                if m and not ls.get("actualStartTime"):   # otpremljen snimak: datum događaja je u naslovu, ne datum otpremanja
+                    try:
+                        poc = datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)), 12, tzinfo=TZ).isoformat()
+                    except ValueError:
+                        pass
                 st["v"][it["id"]] = {
                     "id": it["id"], "kanal": cid, "izvor": sn.get("channelTitle", ""), "naslov": naslov,
                     "opis": sn.get("description", "")[:3000], "kat": c["id"], "prenos": prenos,
@@ -282,6 +288,47 @@ def reci_youtube(vid: str, rd: Path) -> list[tuple[float, float, str]]:
     return sorted(out)
 
 
+def reci_whisper(izv: Path, rd: Path) -> list[tuple[float, float, str]]:
+    """Prepis na serveru (faster-whisper „small“, int8, bez troška): kad nema naših titlova ni YouTube titla.
+    Ide po 20 minuta (cela sednica od 5 h u memoriji bila bi 1 GB), sa VAD-om, reči sa vremenom.
+    Međurezultat se čuva u rd/whisper.jsonl, pa se posle prekida nastavlja."""
+    try:
+        import numpy as np
+        from faster_whisper import WhisperModel
+    except ImportError:
+        log.info("Videoteka: faster-whisper nije instaliran, prepis preskočen")
+        return []
+    f = rd / "whisper.jsonl"
+    gotovo = [json.loads(x) for x in f.read_text().splitlines() if x.strip()] if f.exists() else []
+    out = [tuple(w) for g in gotovo for w in g["reci"]]
+    od = gotovo[-1]["do"] if gotovo else 0.0
+    kraj = trajanje_fajla(izv)
+    if od >= kraj - 1:
+        return out
+    model = WhisperModel(os.environ.get("VIDEOTEKA_WHISPER", "small"), device="cpu", compute_type="int8",
+                         cpu_threads=int(NITI), download_root=str(PODACI / "modeli" / "whisper"))
+    KOMAD = 1200.0
+    while od < kraj - 1:
+        r = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-ss", f"{od:.1f}", "-t", f"{KOMAD:.0f}", "-i", str(izv),
+                            "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, timeout=900)
+        zvuk = np.frombuffer(r.stdout, dtype=np.float32)
+        reci = []
+        if len(zvuk) > 16000:
+            seg, _ = model.transcribe(zvuk, language="sr", word_timestamps=True, vad_filter=True,
+                                      vad_parameters={"min_silence_duration_ms": 1500}, beam_size=1,
+                                      condition_on_previous_text=False)
+            for sg in seg:
+                for w in sg.words or []:
+                    reci.append([round(float(od + w.start), 2), round(float(od + w.end), 2), latinica(w.word.strip())])
+        do = min(kraj, od + KOMAD)
+        with open(f, "a") as fh:
+            fh.write(json.dumps({"od": od, "do": do, "reci": reci}, ensure_ascii=False) + "\n")
+        out += [tuple(w) for w in reci]
+        log.info("Videoteka: prepis %s / %s", hms(do), hms(kraj))
+        od = do
+    return out
+
+
 def govor_iz_tisine(izv: Path) -> list[tuple[float, float]]:
     """Bez prepisa: govor = sve što nije tišina duža od 6 s (sala bez govora je tiha, šum skida RNNoise)."""
     r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", str(izv), "-vn", "-af",
@@ -365,7 +412,7 @@ def prepis_tekst(reci: list[tuple[float, float, str]], bl: list[tuple[float, flo
 
 def opisi(x: dict, kat: dict, reci, bl) -> dict:
     from rezija import claude          # isti poziv kao TV (alat „odgovor“, popravka JSON-a)
-    tekst = prepis_tekst(reci, bl)
+    tekst = prepis_tekst(reci, bl) or "(prepis nije dostupan: koristi samo zvaničan naslov i opis; poglavlja i govornici prazni)"
     if len(tekst) > 380_000:          # ~95k tokena: ravnomerno proređeno
         korak_r = -(-len(tekst) // 380_000)
         tekst = "\n".join(tekst.splitlines()[::korak_r])
@@ -390,7 +437,7 @@ def opisi(x: dict, kat: dict, reci, bl) -> dict:
             ' "govornici": [{"t": sekunda kad počinje da govori, "ime": "Ime Prezime", "uloga": "funkcija ili stranka, do 45 znakova, ili prazno"}]'
             ' (samo izgovorena imena; isti govornik ponovo samo kad ponovo uzme reč),'
             ' "oznake": ["do 10 kratkih oznaka za pretragu, malim slovima"]}\n\n' + tekst,
-            MODEL, 8000) if tekst else None
+            MODEL, 8000)
     except Exception as e:
         log.info("Videoteka Claude: %s", e)
     j = j or {}
@@ -554,7 +601,14 @@ def deo_snimak(izv: Path, a: float, b: float, okvir: Path, imena: list[dict], oc
 
 
 def montiraj(izv: Path, rd: Path, bl, mapa: Mapa, gr: dict, govornici: list[dict], ociscen: bool) -> Path:
-    delovi_dir = rd / "delovi"
+    # delovi zavise od plana (granice, imena): novi plan posle prekida ne sme da pokupi stare delove
+    import hashlib
+    otisak = hashlib.md5(json.dumps([bl, [(g["t"], g["ime"]) for g in govornici], sorted(str(v) for v in gr.values())],
+                                    default=str).encode()).hexdigest()[:10]
+    for star in rd.glob("delovi*"):
+        if star.name != f"delovi-{otisak}":
+            shutil.rmtree(star, ignore_errors=True)
+    delovi_dir = rd / f"delovi-{otisak}"
     delovi_dir.mkdir(exist_ok=True)
     w = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                         "-of", "csv=p=0", str(izv)], capture_output=True, text=True).stdout.strip().split(",")
@@ -744,8 +798,12 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True) -> str:
     if len(reci) < kraj / 20:              # manje od jedne reči na 20 s: titlovi nisu pratili ceo snimak
         reci = reci_youtube(x["id"], rd) or reci
     if len(reci) >= kraj / 20:
-        govor = [(a, b) for a, b, _ in reci]
         x["prepis"] = "titl" if nas else "youtube"
+    else:
+        reci = reci_whisper(izv, rd)
+        x["prepis"] = "whisper"
+    if len(reci) >= kraj / 60:
+        govor = [(a, b) for a, b, _ in reci]
     else:
         govor = govor_iz_tisine(izv)
         x["prepis"] = "tišina"
