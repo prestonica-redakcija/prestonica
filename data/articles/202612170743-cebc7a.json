@@ -34,7 +34,7 @@
   "novo rukovodstvo sns"
  ],
  "published": "2026-12-17T06:43:22.123911+00:00",
- "updated": "2026-12-17T07:43:13.689802+00:00",
+ "updated": "2026-12-17T14:10:28.524281+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -53,12 +53,26 @@
    "url": "https://www.b92.net/info/politika/294270/danas-izborna-skupstina-sns/vest",
    "title": "Danas Izborna skupština SNS; Vučić najavio velike promene",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10194890/pocela-izborna-skupstina-sns",
+   "title": "IZBORNA SKUPŠTINA SNS: Vučić najavio promene u vrhu stranke i formiranje Političkog saveta",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/294428/izborna-skupstina-srpske-napredne-stranke/vest",
+   "title": "Srpska napredna stranka održava Izbornu skupštinu; Najavljene kadrovske promene VIDEO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Veliki dan za SNS! Sledi potpuna promena rukovodstva - Evo šta se sve menja na današnjoj izbornoj skupštini stranke",
   "IZBORNA SKUPŠTINA SNS DANAS U 15 SATI Vučić: Biće potpuno otvorena za javnost",
-  "Danas Izborna skupština SNS; Vučić najavio velike promene"
+  "Danas Izborna skupština SNS; Vučić najavio velike promene",
+  "IZBORNA SKUPŠTINA SNS: Vučić najavio promene u vrhu stranke i formiranje Političkog saveta",
+  "Srpska napredna stranka održava Izbornu skupštinu; Najavljene kadrovske promene VIDEO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +84,6 @@
   "local": true,
   "alt": "SNS danas održava Izbornu skupštinu, Vučić najavio mnogo promena u radu stranke"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

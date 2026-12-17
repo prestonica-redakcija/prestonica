@@ -40,7 +40,7 @@
   "krušik plaćeno odsustvo"
  ],
  "published": "2026-12-17T13:10:42.290645+00:00",
- "updated": "2026-12-17T13:55:12.318623+00:00",
+ "updated": "2026-12-17T14:10:28.524281+00:00",
  "sources": [
   {
    "name": "N1",
@@ -59,12 +59,19 @@
    "url": "https://www.danas.rs/vesti/drustvo/krusik-nije-bilo-pozara-dogodio-se-kvar-na-trafostanici/",
    "title": "Krušik: Nije bilo požara, dogodio se kvar na trafostanici",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/krusik-doslo-do-kvara-na-gradskoj-trafostanici-nije-bilo-pozara",
+   "title": "Krušik: Došlo do kvara na gradskoj trafostanici, nije bilo požara",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Krušik: Dogodio se kvar na gradskoj trafostanici, nije bilo požara",
   "ZVUK U VIDU PRASKA UZNEMIRIO VALJEVCE: Iz pogona ispala gradska trafo-stanica, u Krušiku nema incidenata",
-  "Krušik: Nije bilo požara, dogodio se kvar na trafostanici"
+  "Krušik: Nije bilo požara, dogodio se kvar na trafostanici",
+  "Krušik: Došlo do kvara na gradskoj trafostanici, nije bilo požara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,6 +84,6 @@
   "alt": "A large grey electrical transformer with metal pipes and cables in a substation",
   "link": "https://unsplash.com/@publicpowerorg"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
