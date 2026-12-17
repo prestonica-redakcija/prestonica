@@ -573,7 +573,7 @@ def claude(prompt: str, model: str, maks: int = 2000) -> dict | None:
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         return None
-    r = requests.post("https://api.anthropic.com/v1/messages", timeout=180, headers={
+    r = requests.post("https://api.anthropic.com/v1/messages", timeout=180 if maks <= 4000 else 600, headers={
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
         # Haiku 5.5 inače razmišlja i potroši ceo max_tokens pre odgovora (stop max_tokens, prazan odgovor)
         json={**({"thinking": {"type": "disabled"}} if "haiku" in model else {}),
@@ -589,6 +589,10 @@ def claude(prompt: str, model: str, maks: int = 2000) -> dict | None:
     t = "".join(b.get("text", "") for b in r.json().get("content", []))
     m = re.search(r"\{.*\}", t, re.S)
     if not m:
+        # bez ovoga prazan odgovor (npr. razmišljanje potrošilo max_tokens) prolazi tiho
+        j = r.json()
+        log.info("Claude bez odgovora: model %s, stop %s, izlaz %s tokena, tekst %d znakova",
+                 model, j.get("stop_reason"), (j.get("usage") or {}).get("output_tokens"), len(t))
         return None
     try:
         return json.loads(m.group(0), strict=False)
@@ -1083,6 +1087,7 @@ class Dnevnik:
             izlaz = PODACI / "dnevnik" / termin.strftime("%Y-%m-%d-%H%M")
             sled = [(h, m) for h, m in DNEVNIK_TERMINI if (h, m) > (termin.hour, termin.minute)]
             sledeci = "%d:%02d" % sled[0] if sled else "sutra %d:%02d" % DNEVNIK_TERMINI[0]
+            log.info("Dnevnik %s: pravim izdanje (%s)", termin.strftime("%H:%M"), MODEL)
             dn = DN.napravi(claude, glas, KANALI, VESTI_URL, MODEL, izlaz, sledeci)
             if dn:
                 dn["glas"] = GLAS_VOICE
@@ -1091,6 +1096,8 @@ class Dnevnik:
                 self.traje = DN.trajanje(dn, PODACI)
                 self.dn = dn
                 log.info("Dnevnik %s napravljen: %d priča, %.0f s", dn["izdanje"], len(dn["price"]), self.traje)
+            else:
+                log.warning("Dnevnik %s nije napravljen, pokušavam ponovo kasnije", termin.strftime("%H:%M"))
         except Exception as e:
             log.warning("Dnevnik: %s", e)
         finally:

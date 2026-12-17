@@ -280,7 +280,7 @@ def commons(upit: str, vrsta: str = "bitmap", n: int = 2) -> list[dict]:
         r = wm_get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 8,
             "gsrsearch": f"{upit} filetype:{vrsta}", "prop": "imageinfo", "iiprop": "url|extmetadata|mime|size",
-            "iiurlwidth": 1600})
+            "iiurlwidth": 1280})
         out = []
         for pg in sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda x: x.get("index", 99)):
             ii = (pg.get("imageinfo") or [{}])[0]
@@ -422,6 +422,7 @@ def _pitaj(claude, prompt: str, model: str, maks: int) -> dict | None:
             d = claude(prompt, model, maks)
             if d and d.get("price"):
                 return d
+            log.info("Dnevnik, pokušaj %d: odgovor bez priča (%s)", pokusaj + 1, ", ".join(list(d or {})[:5]) or "prazno")
         except Exception as e:
             log.info("Dnevnik, pokušaj %d: %s", pokusaj + 1, e)
     return None
@@ -443,10 +444,10 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
     izg = ", ".join(f"{k} -> {v}" for k, v in IZGOVOR.items() if k.isupper())
     pr = PRAVILA.format(izgovor=izg)
     sc = _pitaj(claude, ZADATAK.format(datum=datum_tekst(sad), datum_govor=datum_tekst(sad), pravila=pr, vesti=vt, snimci=st,
-                               vreme_govor=_sledeci_govor(vreme)), model, 8000)
+                               vreme_govor=_sledeci_govor(vreme)), model, 16000)
     if not sc or not sc.get("price"):
         return None
-    p2 = _pitaj(claude, PROVERA.format(pravila=pr, vesti=vt, snimci=st, scenario=json.dumps(sc, ensure_ascii=False)), model, 8000)
+    p2 = _pitaj(claude, PROVERA.format(pravila=pr, vesti=vt, snimci=st, scenario=json.dumps(sc, ensure_ascii=False)), model, 16000)
     if p2:
         sc = p2
     else:
@@ -623,7 +624,7 @@ def portret(wiki: str) -> dict | None:
             return None
         r = wm_get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "format": "json", "titles": "File:" + fajl, "prop": "imageinfo",
-            "iiprop": "url|extmetadata|size", "iiurlwidth": 1600})
+            "iiprop": "url|extmetadata|size", "iiurlwidth": 1280})
         pg = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
         ii = (pg.get("imageinfo") or [{}])[0]
         if not ii.get("thumburl") or ii.get("width", 0) < 800:
