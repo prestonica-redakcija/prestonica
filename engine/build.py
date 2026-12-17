@@ -625,6 +625,14 @@ def _mreze_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict],
         return u
 
     ig: list[dict] = []
+    # zbirni rilsovi ("Četiri priče", "Pola minuta") nemaju link na tekst: slika prve priče iz data/rilsovi.json
+    zbirni: dict = {}
+    try:
+        for r in json.loads((root / "data" / "rilsovi.json").read_text(encoding="utf-8")):
+            if r.get("link") and r.get("vesti"):
+                zbirni[r["link"].rstrip("/")] = r["vesti"]
+    except Exception:
+        pass
     p = root / "data" / "instagram.json"
     if p.exists():
         d = json.loads(p.read_text(encoding="utf-8"))
@@ -634,6 +642,8 @@ def _mreze_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict],
             v = po_vid.get(put)
             if not o.get("permalink", "").startswith("https://www.instagram.com/"):
                 continue
+            if not a and not v:
+                a = next((po_id[i] for i in zbirni.get(o["permalink"].rstrip("/"), []) if i in po_id), None)
             # isti snimak ide i na YouTube Shorts pod istim naslovom: tada se prikazuje prava naslovna snimka
             yv = po_naslov.get(fold(o.get("naslov", "")).strip())
             ig.append({"u": o["permalink"], "t": o.get("naslov") or (a or {}).get("headline") or (v or {}).get("_h", ""), "d": o.get("posted_at", ""),
