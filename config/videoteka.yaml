@@ -1,0 +1,85 @@
+# =====================================================================
+#  VIDEOTEKA: završne verzije događaja na YouTube kanalu @prestonica (tv/videoteka.py).
+#
+#  Posle svakog zvaničnog prenosa ili snimka sednice server napravi jedan završen video:
+#  bez praznog hoda (pre početka, posle kraja i pauze duže od `pauza_s` se izbacuju), u našem okviru
+#  (uvod, traka sa događajem, ime govornika, odjava), sa poglavljima po govornicima, i stavi ga u
+#  plejlistu svoje kategorije („Videoteka · Skupština grada Beograda“...).
+#
+#  Kategorije se proveravaju redom; prva koja odgovara odlučuje. Polja:
+#    kanal      YouTube ID kanala (UC...), jedan ili lista
+#    naslov     regularni izraz koji naslov MORA da ima (ćirilica i latinica), neobavezno
+#    ne         regularni izraz koji naslov NE SME da ima, neobavezno
+#    samo_prenosi  true: samo završeni prenosi uživo (ne obični otpremljeni klipovi)
+#    min_min    najkraće trajanje izvornika u minutima (podrazumevano min_trajanje_min)
+#    prioritet  1 se obrađuje prvi
+#    traka      kratak natpis za sličicu (velika slova)
+#  Nikad televizije (RTS, N1, Nova, Pink...): Content ID gasi kanal.
+# =====================================================================
+
+privatnost: neizlistano     # javno | neizlistano | privatno; promenljiva VIDEOTEKA ima prednost, 0 = isključeno
+unazad_sati: 36             # koliko unazad se traže događaji
+pauza_s: 60                 # tišina duža od ovoga se izbacuje i zamenjuje karticom „Nastavak“
+min_trajanje_min: 5
+dnevno_sati: 14             # najviše sati izvornog snimka obrađenih u jednom danu (procesor servera)
+
+kategorije:
+  - id: skupstina-plenum
+    naziv: "Narodna skupština · Sednice"
+    traka: "SKUPŠTINA SRBIJE"
+    kanal: UCghngrfQwzJ4aaPZ-UgNIZQ
+    naslov: "седниц|sednic|заседањ|zasedanj"
+    ne: "одбор|odbor|комисиј|komisij|пододбор|pododbor"
+    prioritet: 1
+  - id: skupstina-odbori
+    naziv: "Narodna skupština · Odbori"
+    traka: "ODBOR SKUPŠTINE"
+    kanal: UCghngrfQwzJ4aaPZ-UgNIZQ
+    naslov: "одбор|odbor|комисиј|komisij"
+    prioritet: 2
+  - id: skupstina-ostalo
+    naziv: "Narodna skupština · Ostali događaji"
+    traka: "NARODNA SKUPŠTINA"
+    kanal: UCghngrfQwzJ4aaPZ-UgNIZQ
+    min_min: 15
+    prioritet: 4
+  - id: skupstina-grada
+    naziv: "Skupština grada Beograda"
+    traka: "SKUPŠTINA GRADA"
+    kanal: UCgbZ4CTwTf1JA5oaYFA-I0A
+    naslov: "скупштин|skup[sš]tin|седниц|sednic"
+    prioritet: 1
+  - id: grad-beograd
+    naziv: "Grad Beograd"
+    traka: "GRAD BEOGRAD"
+    kanal: UCgbZ4CTwTf1JA5oaYFA-I0A
+    min_min: 10
+    prioritet: 3
+  - id: predsednik
+    naziv: "Predsednik Republike"
+    traka: "PREDSEDNIK"
+    kanal: UCvq_-EH6c3LeBCay5o9LESg
+    samo_prenosi: true
+    min_min: 15
+    prioritet: 3
+  - id: opozicija
+    naziv: "Opozicija"
+    traka: "OPOZICIJA"
+    kanal: [UCMcEyUEVMBONmsi-JoQM_eg, UC2pSXNbuQtoYHZFDew5-tgQ]
+    min_min: 10
+    prioritet: 3
+  - id: studenti-gradjani
+    naziv: "Studenti i građani · Teren"
+    traka: "TEREN"
+    kanal: [UCVzOMk75igzA-ZuOvQaI1xg, UC0R__BvBHnq0u85JCcvBsBw, UCiAdJ_4BghgjNHWs-bPZJbQ, UCT9lqr045acQ1mygIO5tQVg, UCeGD4bPwnWYMIIvQBUgZ-8w]
+    samo_prenosi: true
+    min_min: 15
+    prioritet: 3
+  - id: evropski-parlament
+    naziv: "Evropski parlament o Srbiji"
+    traka: "EVROPSKI PARLAMENT"
+    kanal: UCvU4p_w08osQsrNi_I4ZtDA
+    naslov: "Serbia|Srbij|Србиј|Western Balkans|Zapadn|Kosovo|Enlargement|Proširenj"
+    samo_prenosi: true
+    min_min: 15
+    prioritet: 5

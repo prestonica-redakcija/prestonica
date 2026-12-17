@@ -16,3 +16,15 @@ services:
     command: ["python3", "-m", "objave.objave"]
     volumes:
       - ./podaci:/data
+  # Videoteka: završna verzija svakog zvaničnog događaja (bez pauza, naš okvir, poglavlja) u plejlisti
+  # svoje kategorije na @prestonica: tv/videoteka.py, kategorije u config/videoteka.yaml.
+  # Niži prioritet procesora (nice 15) da montaža ne smeta 24/7 programu.
+  videoteka:
+    build: .
+    restart: always
+    shm_size: 512mb
+    env_file: .env
+    command: ["nice", "-n", "15", "python3", "/tv/videoteka.py", "petlja"]
+    volumes:
+      - ./podaci:/data
+      - ../config:/config:ro
