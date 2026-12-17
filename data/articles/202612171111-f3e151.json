@@ -38,7 +38,7 @@
   "partizan navijači baklje arena"
  ],
  "published": "2026-12-17T10:11:58.036801+00:00",
- "updated": "2026-12-17T10:11:58.036801+00:00",
+ "updated": "2026-12-17T10:41:43.765295+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -57,12 +57,33 @@
    "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4453365-evroliga-ponovo-kaznila-partizan-baklje-na-tribinama-papreno-skupo-kostale-crno-bele",
    "title": "Evroliga ponovo kaznila Partizan, baklje na tribinama papreno skupo koštale crno-bele",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/evroliga/evroliga-kaznila-partizan-novi-udarac-po-dzepu-za-crno-bele/",
+   "title": "Evroliga kaznila Partizan, novi udarac \"po džepu\" za crno-bele",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/evroliga-ponovo-kaznila-partizan-590508",
+   "title": "Evroliga ponovo kaznila Partizan",
+   "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/partizan-mora-da-plati-8-000-evra/",
+   "title": "Partizan mora da plati 8.000 evra zbog baklji",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "EVROLIGA PONOVO KAZNILA PARTIZAN! Evo koliko će crno-beli morati da plate - sve zbog jedne situacije sa meča protiv Barselone!",
   "EVROLIGA PONOVO KAZNILA PARTIZAN! Evo koliko će crno-beli morati da plate - sve zbog jedne situacije sa meča protiv Barselone!",
-  "Evroliga ponovo kaznila Partizan, baklje na tribinama papreno skupo koštale crno-bele"
+  "Evroliga ponovo kaznila Partizan, baklje na tribinama papreno skupo koštale crno-bele",
+  "Evroliga kaznila Partizan, novi udarac \"po džepu\" za crno-bele",
+  "Evroliga ponovo kaznila Partizan",
+  "Partizan mora da plati 8.000 evra zbog baklji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +95,7 @@
   "local": false,
   "alt": "people watching football game during nighttime",
   "link": "https://unsplash.com/@mariuschristensen"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
