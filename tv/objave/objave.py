@@ -408,7 +408,8 @@ class Pregledac:
         self.ctx = self.pw.chromium.launch_persistent_context(
             str(PROFIL), executable_path=os.environ.get("CHROMIUM", "/usr/bin/chromium"), headless=True,
             proxy=_proxy(), locale="en-US", timezone_id="Europe/Belgrade", viewport={"width": 1280, "height": 1000},
-            args=["--no-sandbox", "--disable-dev-shm-usage", "--lang=en-US"])
+            args=["--no-sandbox", "--disable-dev-shm-usage", "--lang=en-US",
+                  "--disable-http2"])   # kroz ISP proxy Chromium visi na HTTP/2 za google/youtube (provereno 17.12.)
         _uvezi_kolacice(self.ctx)
         self.page = self.ctx.pages[0] if self.ctx.pages else self.ctx.new_page()
 
