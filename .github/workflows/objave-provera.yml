@@ -22,7 +22,7 @@ jobs:
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           if [ "${{ inputs.prijava }}" = "da" ]; then
-            ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cd /opt/prestonica/tv && timeout 240 docker compose exec -T objave python3 -m objave.objave prijava 2>&1 | grep -v -i "dbus\|gpu\|fontconfig" | tail -15' || true
+            ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cd /opt/prestonica/tv && timeout 240 docker compose exec -T objave sh -c "id; echo HOME=\$HOME; df -h /tmp | tail -1; python3 -m playwright --version; python3 -m objave.objave prijava" 2>&1 | grep -v -i "dbus\|gpu\|fontconfig" | tail -60' || true
           fi
           ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cat /opt/prestonica/tv/podaci/objave/stanje.json 2>/dev/null || echo "{}"' > stanje.json
           python3 - <<'PY'
