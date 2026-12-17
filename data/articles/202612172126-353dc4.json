@@ -35,7 +35,7 @@
   "barič eksplozija oštećene kuće"
  ],
  "published": "2026-12-17T20:26:40.035464+00:00",
- "updated": "2026-12-17T20:26:40.035464+00:00",
+ "updated": "2026-12-17T21:41:45.587450+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -48,11 +48,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1635556/uputstvo-za-nadoknadu-stete-u-baricu",
    "title": "Stiglo važno uputstvo za građane iz Bariča: Evo šta morate da uradite da biste dobili nadoknadu štete",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/objavljeno-uputstvo-za-nadoknadu-stete-slikati-pre-i-posle-radova-cuvati-racune",
+   "title": "Objavljeno uputstvo za nadoknadu štete: Slikati pre i posle radova, čuvati račune",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Objavljeno uputstvo za nadoknadu štete u Bariču: Slikati pre i posle radova, čuvati račune",
-  "Stiglo važno uputstvo za građane iz Bariča: Evo šta morate da uradite da biste dobili nadoknadu štete"
+  "Stiglo važno uputstvo za građane iz Bariča: Evo šta morate da uradite da biste dobili nadoknadu štete",
+  "Objavljeno uputstvo za nadoknadu štete: Slikati pre i posle radova, čuvati račune"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
   "local": false,
   "alt": "Dilapidated house with a damaged roof",
   "link": "https://unsplash.com/@rstar50"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
