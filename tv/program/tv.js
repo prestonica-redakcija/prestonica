@@ -203,8 +203,11 @@ function mount(root, opt) {
   setInterval(() => {
     if (cur !== 'uzivo' || !cues.length) { el.cap.classList.remove('on'); return; }
     const t = opt.demoTitlovi ? ((Date.now() - demoT0) / 1000) % (cues[cues.length - 1].do + 2) : el.vid.currentTime; let c = null;
-    for (let i = cues.length - 1; i >= 0; i--) { if (cues[i].od <= t + 0.15) { c = cues[i]; break; } }
-    if (c && t < c.do + 0.6) {
+    let nx = null;
+    for (let i = cues.length - 1; i >= 0; i--) { if (cues[i].od <= t + 0.15) { c = cues[i]; nx = cues[i + 1] || null; break; } }
+    // kratka pauza u govoru (do 4 s): titl ostaje dok ne krene sledeći, da ne treperi i ne izgleda kao da ga nema
+    const drzi = c && (t < c.do + 0.6 || (t < c.do + 4 && (!nx || nx.od - c.do < 4.5)));
+    if (drzi) {
       const h = (c.jezik ? `<em>${esc(c.jezik.slice(0, 2).toUpperCase())} → SR</em>` : '') + reciHTML(c);
       if (el.capt.dataset.h !== h) { el.capt.dataset.h = h; el.capt.innerHTML = h; }
       zutaRec(el.capt, c, t);
