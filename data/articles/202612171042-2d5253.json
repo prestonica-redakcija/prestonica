@@ -39,17 +39,31 @@
   "studentska lista poslanici premijer"
  ],
  "published": "2026-12-17T09:42:10.638200+00:00",
- "updated": "2026-12-17T09:42:10.638200+00:00",
+ "updated": "2026-12-17T09:57:12.310685+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/besic-ne-razumem-zasto-studenti-nemaju-poverenje-da-poslanici-izmedju-sebe-izaberu-premijera/",
    "title": "Bešić: Ne razumem zašto studenti nemaju poverenje da poslanici između sebe izaberu premijera",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10194575/profesor-milos-besic-o-izboru-mandatara",
+   "title": "PROFESOR BEŠIĆ (FPN): Otkud nepoverenje kod studenata da poslanici između sebe izaberu premijera",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/profesor-besic-otkud-nepoverenja-kod-studenata-da-poslanici-izmedju-sebe-izaberu-premijera/",
+   "title": "Profesor Bešić: Otkud nepoverenja kod studenata da poslanici između sebe izaberu premijera",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Bešić: Ne razumem zašto studenti nemaju poverenje da poslanici između sebe izaberu premijera"
+  "Bešić: Ne razumem zašto studenti nemaju poverenje da poslanici između sebe izaberu premijera",
+  "PROFESOR BEŠIĆ (FPN): Otkud nepoverenje kod studenata da poslanici između sebe izaberu premijera",
+  "Profesor Bešić: Otkud nepoverenja kod studenata da poslanici između sebe izaberu premijera"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +83,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Dejan Šoškić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
