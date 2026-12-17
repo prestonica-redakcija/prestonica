@@ -36,7 +36,7 @@
   "požar stara šećerana kovin"
  ],
  "published": "2026-12-17T08:57:25.400623+00:00",
- "updated": "2026-12-17T09:12:23.608720+00:00",
+ "updated": "2026-12-17T09:27:14.482529+00:00",
  "sources": [
   {
    "name": "N1",
@@ -79,6 +79,24 @@
    "url": "https://www.espreso.co.rs/vesti/hronika/1635430/prvi-snimci-pozara-u-industrijskoj-zoni-u-kovinu",
    "title": "Prvi snimci vatrene stihije u Kovinu: Požar izbio u industrijskoj zoni, ništa se ne vidi od gustog dima (VIDEO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307222/pozar-u-industrijskoj-zoni-u-kovinu-vatrogasci-na-terenu/vest",
+   "title": "Požar u industrijskoj zoni u Kovinu, vatrogasci na terenu",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/294302/buknuo-veliki-pozar-u-kovinu-b92net-gori-u-industrijskoj-zoni-kulja-crni-dim-fotovideo/vest",
+   "title": "Buknuo veliki požar u Kovinu; B92.net: Gori u industrijskoj zoni; Kulja crni dim FOTO/VIDEO",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/pozar-u-skladistu-starih-guma-u-kovinu-pod-kontrolom/",
+   "title": "Požar u skladištu starih guma u Kovinu pod kontrolom",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -88,7 +106,10 @@
   "VELIKI POŽAR U INDUSTRIJSKOJ ZONI U KOVINU! Gust crni dim širi se iznad fabričkih pogona: Sumnja se da gore gume i lako zapaljivi materijali (FOTO, VIDEO)",
   "Požar u industrijskoj zoni u Kovinu: Gust crni dim se nadvio nad gradom",
   "Ogroman požar u industrijskoj zoni u Kovinu! Oblak crnog dima nadvio se nad gradom, prizori su jezivi (VIDEO)",
-  "Prvi snimci vatrene stihije u Kovinu: Požar izbio u industrijskoj zoni, ništa se ne vidi od gustog dima (VIDEO)"
+  "Prvi snimci vatrene stihije u Kovinu: Požar izbio u industrijskoj zoni, ništa se ne vidi od gustog dima (VIDEO)",
+  "Požar u industrijskoj zoni u Kovinu, vatrogasci na terenu",
+  "Buknuo veliki požar u Kovinu; B92.net: Gori u industrijskoj zoni; Kulja crni dim FOTO/VIDEO",
+  "Požar u skladištu starih guma u Kovinu pod kontrolom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,6 +122,6 @@
   "alt": "a building with a fire escape next to it",
   "link": "https://unsplash.com/@foliumcore"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
