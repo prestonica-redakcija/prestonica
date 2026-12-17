@@ -5,6 +5,9 @@
 #  bez praznog hoda (pre početka, posle kraja i pauze duže od `pauza_s` se izbacuju), u našem okviru
 #  (uvod, traka sa događajem, ime govornika, odjava), sa poglavljima po govornicima, i stavi ga u
 #  plejlistu svoje kategorije („Videoteka · Skupština grada Beograda“...).
+#  Izgled (Daniel 17.12.): snimak preko celog ekrana, znak Prestonica TV gore levo, traka od ivice do ivice,
+#  titl reč po reč UVEK (strani govor preveden; bez titla se video ne objavljuje). Opcija po kategoriji:
+#    jezik      sr (podrazumevano) ili auto: prepis prepoznaje jezik, strani govor se prevodi u titlu
 #
 #  Kategorije se proveravaju redom; prva koja odgovara odlučuje. Polja:
 #    kanal      YouTube ID kanala (UC...), jedan ili lista
@@ -79,6 +82,7 @@ kategorije:
     naziv: "Evropski parlament o Srbiji"
     traka: "EVROPSKI PARLAMENT"
     kanal: UCvU4p_w08osQsrNi_I4ZtDA
+    jezik: auto
     naslov: "Serbia|Srbij|Србиј|Western Balkans|Zapadn|Kosovo|Enlargement|Proširenj"
     samo_prenosi: true
     min_min: 15

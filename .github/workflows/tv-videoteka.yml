@@ -1,18 +1,21 @@
 # Prestonica TV: videoteka (tv/videoteka.py) na serveru. Pokreće se ručno.
 #   spisak            događaji koje videoteka zna, sa statusom i linkom završne verzije
 #   obradi <id>       montira i otprema jedan događaj odmah (YouTube id zvaničnog snimka)
-#   ponovo <id>       nova završna verzija već otpremljenog (stara ostaje)
+#   ponovo <id>       nova završna verzija već otpremljenog (stara ostaje dok se ne obriše radnjom obrisi)
+#   obrisi <yt id>    naš video: prvo arhiva na serveru (/data/videoteka/arhiva), pa brisanje sa kanala
 #   javno             posle odobrenja: sve završne verzije i plejliste javno, sirovi prenosi neizlistani
+# obradi/ponovo zaustavljaju stalnu petlju videoteke dok traje ručna izrada (bez dva procesa na istom stanju).
 name: Prestonica TV videoteka
 on:
   workflow_dispatch:
     inputs:
-      radnja: { description: "spisak | obradi | ponovo | javno", default: "spisak" }
-      id: { description: "YouTube id (za obradi)", default: "" }
+      radnja: { description: "spisak | obradi | ponovo | obrisi | javno", default: "spisak" }
+      id: { description: "YouTube id (za obradi, ponovo, obrisi)", default: "" }
+      javno: { description: "da = ovaj video odmah javno (obradi, ponovo)", default: "ne" }
 jobs:
   videoteka:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 330
     steps:
       - name: Na serveru
         env:
@@ -20,10 +23,18 @@ jobs:
           TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
           RADNJA: ${{ inputs.radnja }}
           VID: ${{ inputs.id }}
+          JAVNO: ${{ inputs.javno }}
         run: |
-          case "$RADNJA" in spisak|obradi|javno) ;; ponovo) RADNJA="obradi"; PONOVO="--ponovo";; *) echo "::error::nepoznata radnja"; exit 1;; esac
+          DODATAK=""
+          case "$RADNJA" in spisak|obradi|javno|obrisi) ;; ponovo) RADNJA="obradi"; DODATAK="--ponovo";; *) echo "::error::nepoznata radnja"; exit 1;; esac
+          [ "$JAVNO" = "da" ] && DODATAK="$DODATAK --javno"
           VID=${VID//[^A-Za-z0-9_-]/}
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T videoteka python3 /tv/videoteka.py $RADNJA $VID ${PONOVO:-}; docker compose logs --tail 60 videoteka" \
+          if [ "$RADNJA" = "obradi" ]; then
+            KOM="docker compose stop videoteka; docker compose run --rm -T videoteka python3 /tv/videoteka.py $RADNJA $VID $DODATAK; docker compose up -d videoteka"
+          else
+            KOM="docker compose exec -T videoteka python3 /tv/videoteka.py $RADNJA $VID $DODATAK; docker compose logs --tail 60 videoteka"
+          fi
+          ssh -o ServerAliveInterval=60 -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && $KOM" \
             | sed -E 's#(https?://)[^/@ ]+@#\1***@#g'

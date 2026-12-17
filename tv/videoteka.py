@@ -19,7 +19,8 @@ Kako radi (posebna usluga „videoteka“ u docker-compose.yml, isti image kao T
      „neizlistano“: ostaje dostupan preko linka, ali u kanalu je samo završna verzija. Ništa se ne briše.
   7. Međufajlovi se brišu kad je video otpremljen; plan montaže (plan.json) ostaje u /data/videoteka/gotovo/.
 
-Ručno (u kontejneru):  python3 /tv/videoteka.py petlja | spisak | obradi <id> [--bez-otpremanja] [--ponovo] | javno
+Ručno (u kontejneru):  python3 /tv/videoteka.py petlja | spisak | obradi <id> [--bez-otpremanja] [--ponovo] [--javno]
+                       | obrisi <youtube id> (prvo arhiva u /data/videoteka/arhiva, pa brisanje) | javno
 Režim: promenljiva VIDEOTEKA = javno | neizlistano | privatno | 0 (isključeno); inače `privatnost` iz konfiguracije.
 """
 from __future__ import annotations
@@ -58,11 +59,10 @@ API = "https://www.googleapis.com/youtube/v3"
 PRIVATNOST = {"javno": "public", "neizlistano": "unlisted", "privatno": "private"}
 MODEL = os.environ.get("MODEL", "claude-sonnet-5-5")
 
-# kadar: snimak u okviru 1664x936 (tačno 16:9, parne mere) na 128,28; ispod linija i traka 964..1080
+# Daniel 17.12.2026 23:43: snimak preko celog ekrana, donja Prestonica traka od ivice do ivice, gore levo znak
+# Prestonica TV (kao Skupština uživo), titl reč po reč UVEK (strani govor preveden). Video bez titla se ne objavljuje.
 W, H = 1920, 1080
-VX, VY, VW, VH = 128, 28, 1664, 936
-TRAKA_Y = VY + VH          # odavde (linija + traka) se preko okvira stavlja ploča sa imenom
-UVOD_S, PAUZA_S, KRAJ_S, IME_S = 5.0, 3.0, 6.0, 8.0
+UVOD_S, PAUZA_S, KRAJ_S, IME_S = 6.0, 3.0, 6.0, 10.0
 KODIRANJE = ["-c:v", "libx264", "-preset", os.environ.get("VIDEOTEKA_PRESET", "veryfast"), "-crf", "21",
              "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
 NITI = os.environ.get("VIDEOTEKA_NITI", "3")
@@ -288,7 +288,14 @@ def reci_youtube(vid: str, rd: Path) -> list[tuple[float, float, str]]:
     return sorted(out)
 
 
-def reci_whisper(izv: Path, rd: Path) -> list[tuple[float, float, str]]:
+def jezici_whispera(rd: Path) -> list[tuple[float, str]]:
+    f = rd / "whisper.jsonl"
+    if not f.exists():
+        return []
+    return [(g["od"], g.get("jezik", "sr")) for g in (json.loads(x) for x in f.read_text().splitlines() if x.strip())]
+
+
+def reci_whisper(izv: Path, rd: Path, jezik: str = "sr", uvod: str = "") -> list[tuple[float, float, str]]:
     """Prepis na serveru (faster-whisper „small“, int8, bez troška): kad nema naših titlova ni YouTube titla.
     Ide po 20 minuta (cela sednica od 5 h u memoriji bila bi 1 GB), sa VAD-om, reči sa vremenom.
     Međurezultat se čuva u rd/whisper.jsonl, pa se posle prekida nastavlja."""
@@ -305,24 +312,26 @@ def reci_whisper(izv: Path, rd: Path) -> list[tuple[float, float, str]]:
     kraj = trajanje_fajla(izv)
     if od >= kraj - 1:
         return out
-    model = WhisperModel(os.environ.get("VIDEOTEKA_WHISPER", "small"), device="cpu", compute_type="int8",
+    # large-v3-turbo: titl mora da bude čitljiv (small je na sednici pisao „tektuškom oddaču“); ~0,3x realnog vremena
+    model = WhisperModel(os.environ.get("VIDEOTEKA_WHISPER", "large-v3-turbo"), device="cpu", compute_type="int8",
                          cpu_threads=int(NITI), download_root=str(PODACI / "modeli" / "whisper"))
     KOMAD = 1200.0
     while od < kraj - 1:
         r = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-ss", f"{od:.1f}", "-t", f"{KOMAD:.0f}", "-i", str(izv),
                             "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, timeout=900)
         zvuk = np.frombuffer(r.stdout, dtype=np.float32)
-        reci = []
+        reci, jez = [], jezik
         if len(zvuk) > 16000:
-            seg, _ = model.transcribe(zvuk, language="sr", word_timestamps=True, vad_filter=True,
+            seg, info = model.transcribe(zvuk, language=None if jezik == "auto" else jezik, word_timestamps=True, vad_filter=True,
                                       vad_parameters={"min_silence_duration_ms": 1500}, beam_size=1,
-                                      condition_on_previous_text=False)
+                                      condition_on_previous_text=False, initial_prompt=uvod or None)
             for sg in seg:
                 for w in sg.words or []:
                     reci.append([round(float(od + w.start), 2), round(float(od + w.end), 2), latinica(w.word.strip())])
+            jez = getattr(info, "language", None) or jezik
         do = min(kraj, od + KOMAD)
         with open(f, "a") as fh:
-            fh.write(json.dumps({"od": od, "do": do, "reci": reci}, ensure_ascii=False) + "\n")
+            fh.write(json.dumps({"od": od, "do": do, "jezik": jez, "reci": reci}, ensure_ascii=False) + "\n")
         out += [tuple(w) for w in reci]
         log.info("Videoteka: prepis %s / %s", hms(do), hms(kraj))
         od = do
@@ -434,6 +443,8 @@ def opisi(x: dict, kat: dict, reci, bl) -> dict:
             ' "opis": "3 do 5 rečenica: o čemu se radilo, ko je govorio, šta je odlučeno",'
             ' "poglavlja": [{"t": sekunda, "naslov": "do 60 znakova: ime i tema, npr. Aleksandar Šapić o budžetu"}]'
             ' (svaka promena govornika ili tačke dnevnog reda, hronološki, najviše 60),'
+            ' "tacke": [{"t": sekunda kad tačka počinje, "naslov": "do 80 znakova, tačka dnevnog reda kako je izgovorena"}]'
+            ' (samo tačke dnevnog reda koje predsedavajući najavi, hronološki, najviše 15; prazno ako ih nema),'
             ' "govornici": [{"t": sekunda kad počinje da govori, "ime": "Ime Prezime", "uloga": "funkcija ili stranka, do 45 znakova, ili prazno"}]'
             ' (samo izgovorena imena; isti govornik ponovo samo kad ponovo uzme reč),'
             ' "oznake": ["do 10 kratkih oznaka za pretragu, malim slovima"]}\n\n' + tekst,
@@ -455,7 +466,9 @@ ZNAK = ('<svg class="mk" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fi
         '48.7H42.7V61.5H47.2V63.5H32V61.5H37.4V31.6H32ZM42.7 31.6V46.7H47.7C52.4 46.7 54.8 43.9 54.8 39.1C54.8 34.4 '
         '52.4 31.6 47.7 31.6Z"/><circle cx="64.2" cy="58.6" r="3.6" fill="#d62638"/>'
         '<rect x="33" y="69.8" width="24.2" height="2.3" fill="#fff"/><rect x="57.2" y="69.8" width="9.8" height="2.3" fill="#d62638"/></svg>')
+ZNAK_TV = ZNAK.replace('class="mk"', 'class="mark"')
 
+# kartice (uvod, pauza, odjava): ceo ekran, teget
 CSS = """html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#0d1730}
 *{box-sizing:border-box}
 .s{position:relative;width:1920px;height:1080px;color:#fff;font-family:"Inter Tight",sans-serif;-webkit-font-smoothing:antialiased;
@@ -471,35 +484,49 @@ CSS = """html,body{margin:0;width:1920px;height:1080px;overflow:hidden;backgroun
 .big{font:800 96px/1.02 "Inter Tight";letter-spacing:-.01em;text-wrap:balance}
 .mid{font:600 40px/1.25 "Inter Tight";color:#96a8ce}
 .dt{font:700 26px/1 "Inter Tight";letter-spacing:.2em;color:#96a8ce;text-transform:uppercase}
-/* okvir oko snimka */
-.okvir{background:linear-gradient(180deg,#0d1730 0,#0a1226 100%)}
-.okvir::after{display:none}
-.rupa{position:absolute;left:@VX@px;top:@VY@px;width:@VW@px;height:@VH@px;background:#000}
-.lin{position:absolute;left:@VX@px;top:@LY@px;width:@VW@px;height:4px;background:linear-gradient(90deg,#fff 0 72%,#d62638 72% 100%)}
-.tr{position:absolute;left:@VX@px;right:@VX@px;top:@TY@px;bottom:0;display:flex;align-items:center;gap:26px}
-.tr .mk{width:66px;height:66px}
-.tr .wm b{font-size:30px}.tr .wm{gap:0}
-.tr .sep{width:2px;height:52px;background:#283a66;flex:none}
-.tr .ev{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
-.tr .ev em{font:800 19px/1 "Inter Tight";letter-spacing:.2em;color:#ff5468;font-style:normal;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tr .ev b{font:700 31px/1.05 "Inter Tight";white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tr .ev.ime b{font-size:34px}.tr .ev.ime em{color:#96a8ce;letter-spacing:.08em;text-transform:none;font:600 22px/1 "Inter Tight"}
-.tr .bar{width:8px;height:62px;background:#d62638;flex:none}
-.tr .d{font:700 22px/1 "Inter Tight";letter-spacing:.18em;color:#96a8ce;white-space:nowrap}
+.lst{margin:34px 0 0;padding:0;list-style:none;font:600 30px/1.3 "Inter Tight";color:#dbe2f3}
+.lst li{display:flex;gap:18px;margin-top:12px}.lst li b{color:#ff5468;font-weight:800;min-width:34px}
 """
-for _k, _v in {"VX": VX, "VY": VY, "VW": VW, "VH": VH, "LY": VY + VH, "TY": VY + VH + 4}.items():
-    CSS = CSS.replace(f"@{_k}@", str(_v))
+
+# grafika preko snimka: isti tv.css kao program uživo (Skupština), providna pozadina
+TV_CSS = OSNOVA / "program" / "tv.css"
+CSS_PREKO = """html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:transparent!important}
+.ptv{background:transparent!important}
+.ptv *{animation:none!important;transition:none!important}
+.ptv .since{top:178px;left:@PL@px;background:none;backdrop-filter:none;padding:0;height:auto}
+.ptv .bug{top:52px}
+.ptv .bugbg{position:absolute;left:56px;top:34px;width:@BW@px;height:200px;border-radius:20px;
+  background:linear-gradient(180deg,rgba(13,23,48,.94),rgba(9,16,36,.94));box-shadow:0 14px 40px -12px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.08)}
+.ptv .stat .clk{min-width:136px;height:100%}
+.ptv .srcn{top:148px;bottom:auto;font-size:18px;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.ptv .tick .lab{width:@LAB@px;padding-right:20px;white-space:nowrap;overflow:hidden}
+.ptv .tick .url{width:@URL@px;justify-content:flex-end}
+.ptv .l3{bottom:248px}
+.ptv .l3 .nm .kick{display:block;font:800 20px/1 "Inter Tight";letter-spacing:.16em;color:#d62638;margin-bottom:10px}
+.ptv .l3 .nm .tx{display:flex;flex-direction:column;min-width:0}
+.ptv .l3 .nm.tk b{white-space:normal;font-size:40px;line-height:1.12;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+"""
+TRAKA_LAB, TRAKA_URL, TRAKA_Y0, TRAKA_H = 470, 300, 1080 - 78 + 4, 74   # pokretna traka: između natpisa i adrese
+PLOCA = (0, 520, 1500, 320)        # isečak (x, y, š, v) u kom stoji natpis sa imenom (l3 na bottom 248)
+SAT_XY = (1920 - 96 - 68, 102)     # sredina polja za sat u gornjem desnom uglu (.stat .clk)
 
 
-def crtaj(telo: str, png: Path, klasa: str = ""):
-    stranica = (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTOVI.as_uri()}">'
-                f'<style>{CSS}</style></head><body><div class="s {klasa}">{telo}</div></body></html>')
+def crtaj(telo: str, png: Path, klasa: str = "", preko: bool = False, sirina_bug: int = 640):
+    if preko:
+        css = (CSS_PREKO.replace("@LAB@", str(TRAKA_LAB)).replace("@URL@", str(TRAKA_URL))
+               .replace("@PL@", "96").replace("@BW@", str(sirina_bug)))
+        stranica = (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTOVI.as_uri()}">'
+                    f'<link rel="stylesheet" href="{TV_CSS.as_uri()}"><style>{css}</style></head>'
+                    f'<body><div class="ptv">{telo}</div></body></html>')
+    else:
+        stranica = (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTOVI.as_uri()}">'
+                    f'<style>{CSS}</style></head><body><div class="s {klasa}">{telo}</div></body></html>')
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / "s.html"
         f.write_text(stranica)
         subprocess.run([os.environ.get("CHROMIUM", "chromium"), "--headless=new", "--no-sandbox", "--disable-gpu",
                         "--hide-scrollbars", "--force-device-scale-factor=1", "--window-size=1920,1080",
-                        "--allow-file-access-from-files", "--virtual-time-budget=4000",
+                        "--allow-file-access-from-files", "--virtual-time-budget=4000", "--default-background-color=00000000",
                         f"--user-data-dir={d}/p", f"--screenshot={png}", f.as_uri()], capture_output=True, timeout=90)
     if not png.exists():
         raise RuntimeError("Chromium nije nacrtao " + png.name)
@@ -509,7 +536,11 @@ def lock(tv: str = "VIDEOTEKA") -> str:
     return f'<div class="lock">{ZNAK}<div class="wm"><b>PRESTONICA<i>.</i></b><span>{tv}<i class="ul"></i></span></div></div>'
 
 
-def grafika(rd: Path, kat: dict, meta: dict, dan: str, govornici: list[dict], pauze: list[str],
+def izvor_tekst(x: dict) -> str:
+    return {"UCghngrfQwzJ4aaPZ-UgNIZQ": "zvanični prenos Narodne skupštine"}.get(x.get("kanal", ""), f"zvanični kanal {x['izvor']}")
+
+
+def grafika(rd: Path, kat: dict, meta: dict, dan: str, x: dict, ploce: list[dict], pauze: list[str],
             kadar: Path | None = None) -> dict:
     e = html.escape
     g = rd / "grafika"
@@ -519,37 +550,231 @@ def grafika(rd: Path, kat: dict, meta: dict, dan: str, govornici: list[dict], pa
     poz = (f'<div style="position:absolute;inset:-40px;background:url({kadar.as_uri()}) center/cover;filter:blur(18px) '
            f'brightness(.55)"></div><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,11,26,.97) 0,'
            f'rgba(13,23,48,.86) 55%,rgba(13,23,48,.55) 100%)"></div>') if kadar and kadar.exists() else ""
+    tacke = [t for t in (meta.get("tacke") or []) if t.get("naslov")][:5]
+    lista = ("<ol class=lst>" + "".join(f"<li><b>{i + 1}.</b><span>{e(skrati(latinica(str(t['naslov'])), 90))}</span></li>"
+                                         for i, t in enumerate(tacke)) + "</ol>") if tacke else ""
     out["uvod"] = g / "uvod.png"
-    crtaj(f"""{poz}{lock()}<div style="position:absolute;left:120px;top:330px;width:1500px">
+    crtaj(f"""{poz}{lock("TV")}<div style="position:absolute;left:120px;top:{280 if lista else 330}px;width:1560px">
 <div class="chip">{e(kat['naziv'])}</div>
-<div class="big" style="margin-top:44px">{e(meta['tema'])}</div>
-<div class="mid" style="margin-top:30px">{e(meta['dogadjaj'])}</div></div>
-<div class="dt" style="position:absolute;left:120px;bottom:96px">{e(dan)} · ceo snimak, bez pauza</div>""", out["uvod"])
+<div class="big" style="margin-top:40px;font-size:{84 if lista else 96}px">{e(meta['tema'])}</div>
+<div class="mid" style="margin-top:26px">{e(meta['dogadjaj'])}</div>{lista}</div>
+<div class="dt" style="position:absolute;left:120px;bottom:96px">{e(dan)} · ceo snimak, bez pauza, sa titlovima</div>""", out["uvod"])
     out["kraj"] = g / "kraj.png"
-    crtaj(f"""{poz}{lock()}<div style="position:absolute;left:120px;top:360px;width:1500px">
+    crtaj(f"""{poz}{lock("TV")}<div style="position:absolute;left:120px;top:360px;width:1500px">
 <div class="big">Hvala što ste uz Prestonicu</div>
 <div class="mid" style="margin-top:34px">Svi događaji na jednom mestu: Videoteka · {e(kat['naziv'])}</div>
 <div class="chip" style="margin-top:56px">Pretplatite se · prestonica.rs</div></div>""", out["kraj"])
 
-    def traka(ev: str) -> str:
-        return (f'<div class="rupa"></div><div class="lin"></div><div class="tr">{ZNAK}<div class="wm"><b>PRESTONICA<i>.</i></b></div>'
-                f'<div class="sep"></div>{ev}<div class="d">{e(dan.upper())}</div></div>')
-    out["okvir"] = g / "okvir.png"
-    crtaj(traka(f'<div class="ev"><em>{e(kat["naziv"])}</em><b>{e(meta["dogadjaj"])} · {e(meta["tema"])}</b></div>'),
-          out["okvir"], "okvir")
-    for i, gv in enumerate(govornici):
-        p = g / f"ime{i:03d}.png"
-        crtaj(traka(f'<div class="bar"></div><div class="ev ime"><b>{e(gv["ime"])}</b>'
-                    f'<em>{e(gv.get("uloga") or kat["naziv"])}</em></div>'), p, "okvir")
-        t = p.with_name(p.stem + "-traka.png")
-        ff("-i", str(p), "-vf", f"crop={W}:{H - TRAKA_Y}:0:{TRAKA_Y}", str(t), timeout=60)
-        gv["traka"] = str(t)
+    # stalna grafika preko snimka: znak Prestonica TV gore levo, SNIMAK + vreme sednice gore desno,
+    # donja traka od ivice do ivice (natpis kategorije, pokretni red sa podacima, adresa)
+    out["preko"] = g / "preko.png"
+    sat = '<div class="clk"></div>' if x.get("prenos") else ""
+    from PIL import ImageFont
+    sirina_bug = int(min(1300, max(470, 40 + 21 + ImageFont.truetype(str(TTF / "InterTight-SemiBold.ttf"), 22)
+                                   .getlength(f"{meta['dogadjaj']} · {dan}") + 44)))
+    crtaj(f"""<div class="shade"></div><div class="bugbg"></div>
+<div class="bug">{ZNAK_TV}<div class="wm"><b>PRESTONICA<i>.</i></b><span>TV<i class="uline"></i></span></div></div>
+<div class="since rec"><i></i><span>{e(meta['dogadjaj'])} · {e(dan)}</span></div>
+<div class="stat"><div class="pill am"><i></i><span>SNIMAK</span></div>{sat}</div>
+<div class="srcn">Snimak: {e(izvor_tekst(x))}</div>
+<div class="tick"><div class="lab">{ZNAK_TV}{e(kat.get('traka') or 'VIDEOTEKA')}</div><div class="run"></div><div class="url">prestonica.rs</div></div>""",
+          out["preko"], preko=True, sirina_bug=sirina_bug)
+    out["red"] = pokretni_red(g / "red.png", kat, meta, dan, ploce)
+
+    # natpisi: ime i funkcija govornika kad uzme reč, tačka dnevnog reda kad počne
+    for i, p in enumerate(ploce):
+        f = g / f"ploca{i:03d}.png"
+        if p["vrsta"] == "ime":
+            ime = e(p["ime"])
+            telo = (f'<div class="l3"><div class="nm {"long" if len(p["ime"]) > 26 else ""}">{ZNAK_TV}<b>{ime}</b></div>'
+                    + (f'<div class="ro">{e(p["uloga"])}</div>' if p.get("uloga") else "")
+                    + f'<div class="tp">{e(skrati(meta["tema"], 70))}</div></div>')
+        else:
+            telo = (f'<div class="l3"><div class="nm long tk">{ZNAK_TV}<span class="tx"><span class="kick">TAČKA DNEVNOG REDA'
+                    f'{" · " + str(p["br"]) if p.get("br") else ""}</span><b>{e(skrati(p["naslov"], 110))}</b></span></div>'
+                    f'<div class="ro">{e(meta["dogadjaj"])}</div></div>')
+        crtaj(telo, f, preko=True)
+        t = f.with_name(f.stem + "-c.png")
+        ff("-i", str(f), "-vf", "crop={2}:{3}:{0}:{1}".format(*PLOCA), str(t), timeout=60)
+        p["png"] = str(t)
     for i, t in enumerate(pauze):
         p = g / f"pauza{i:03d}.png"
-        crtaj(f"""{lock()}<div style="position:absolute;left:120px;top:410px;width:1600px">
+        crtaj(f"""{lock("TV")}<div style="position:absolute;left:120px;top:410px;width:1600px">
 <div class="chip">Pauza u radu</div><div class="big" style="margin-top:40px">{e(t)}</div></div>""", p)
         out[f"pauza{i}"] = p
     return out
+
+
+def pokretni_red(png: Path, kat: dict, meta: dict, dan: str, ploce: list[dict]) -> dict:
+    """Pokretni red u donjoj traci (kao vesti na kanalu uživo): događaj, tema, dnevni red, ko govori.
+    Crta se jednom kao dugačka slika (dva puta isti tekst), u montaži se kroz nju „klizi“ isečkom."""
+    from PIL import Image, ImageDraw, ImageFont
+    f_b = ImageFont.truetype(str(TTF / "InterTight-ExtraBold.ttf"), 27)
+    f_r = ImageFont.truetype(str(TTF / "InterTight-SemiBold.ttf"), 27)
+    stavke = [("DOGAĐAJ", f"{meta['dogadjaj']}, {dan}"), ("TEMA", meta["tema"])]
+    for i, t in enumerate([t for t in (meta.get("tacke") or []) if t.get("naslov")][:8]):
+        stavke.append((f"TAČKA {i + 1}", skrati(latinica(str(t["naslov"])), 110)))
+    imena = []
+    for p in ploce:
+        if p["vrsta"] == "ime" and p["ime"] not in imena:
+            imena.append(p["ime"])
+    if imena:
+        stavke.append(("GOVORE", ", ".join(imena[:12]) + (" i drugi" if len(imena) > 12 else "")))
+    stavke.append(("PRESTONICA", "ceo snimak bez pauza, sa titlovima · sve vesti na prestonica.rs"))
+    sirina_reda = W - TRAKA_LAB - TRAKA_URL
+    # širina jednog kruga
+    meri = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    delovi, x = [], 0
+    for k, t in stavke:
+        wk = meri.textlength(k, font=f_b)
+        wt = meri.textlength(t, font=f_r)
+        delovi.append((x, k, t, wk))
+        x += 30 + wk + 14 + wt + 30 + 9
+    krug = int(x)
+    sl = Image.new("RGB", (krug * 2 + sirina_reda, TRAKA_H), (13, 23, 48))
+    d = ImageDraw.Draw(sl)
+    y = TRAKA_H // 2
+    for ponovo in range(3):
+        o = ponovo * krug
+        if o > sl.width:
+            break
+        for x0, k, t, wk in delovi:
+            xx = o + x0 + 30
+            d.text((xx, y), k, font=f_b, fill=(255, 84, 104), anchor="lm")
+            d.text((xx + wk + 14, y), t, font=f_r, fill=(255, 255, 255), anchor="lm")
+            xt = xx + wk + 14 + d.textlength(t, font=f_r) + 30
+            d.ellipse((xt, y - 4, xt + 9, y + 5), fill=(214, 38, 56))
+    sl.save(png)
+    return {"png": str(png), "krug": krug, "sirina": sirina_reda}
+
+
+# ====================================================================== 5b. titlovi reč po reč (ASS, libass)
+TTF = OSNOVA / "program" / "fonts" / "ttf"
+ZUTA, BELA, AMBER = "&H0AD6FF&", "&HFFFFFF&", "&H33B2F2&"
+ASS_GLAVA = """[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Titl,Inter Tight SemiBold,42,&H00FFFFFF,&H00FFFFFF,&H5E100704,&H5E100704,0,0,0,0,100,100,0,0,4,16,0,2,230,230,122,1
+Style: Sat,Inter Tight SemiBold,30,&H00FFFFFF,&H00FFFFFF,&HFF000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+
+
+def ass_vreme(s: float) -> str:
+    s = max(0.0, s)
+    return f"{int(s // 3600)}:{int(s // 60) % 60:02d}:{s % 60:05.2f}"
+
+
+def ass_tekst(t: str) -> str:
+    return t.replace("\\", "/").replace("{", "(").replace("}", ")").replace("\n", " ")
+
+
+def titl_dogadjaji(cues: list[dict], a: float, b: float) -> list[str]:
+    """Titl u delu [a, b]: svaka reč je žuta od trenutka kad se izgovori do sledeće reči (kao uživo na kanalu)."""
+    out = []
+    for c in cues:
+        od, do = float(c["od"]), float(c["do"]) + 0.6
+        if do <= a or od >= b:
+            continue
+        tok = str(c.get("t") or "").split()
+        if not tok:
+            continue
+        prefiks = (f"{{\\c{AMBER}\\b1}}{ass_tekst(c['jezik'][:2].upper())} → SR{{\\c{BELA}\\b0}}  "
+                   if c.get("jezik") and c["jezik"][:2] not in ("sr", "hr", "bs", "sh") else "")
+        w = c.get("w") if isinstance(c.get("w"), list) and len(c.get("w")) == len(tok) else None
+        if not w:
+            out.append(f"Dialogue: 0,{ass_vreme(od - a)},{ass_vreme(min(do, b) - a)},Titl,,0,0,0,,{prefiks}{ass_tekst(' '.join(tok))}")
+            continue
+        granice = [od] + [max(od, float(x[0])) for x in w] + [do]
+        for i in range(-1, len(tok)):
+            t0, t1 = granice[i + 1], granice[i + 2]
+            if t1 - t0 < 0.02 or t1 <= a or t0 >= b:
+                continue
+            reci = [(f"{{\\c{ZUTA}}}{ass_tekst(r)}{{\\c{BELA}}}" if j == i else ass_tekst(r)) for j, r in enumerate(tok)]
+            out.append(f"Dialogue: 0,{ass_vreme(max(t0, a) - a)},{ass_vreme(min(t1, b) - a)},Titl,,0,0,0,,{prefiks}{' '.join(reci)}")
+    return out
+
+
+def sat_dogadjaji(poc: datetime | None, a: float, b: float) -> list[str]:
+    """Vreme sednice (po Beogradu) u gornjem desnom uglu, menja se svakog minuta."""
+    if not poc:
+        return []
+    out, t = [], a
+    while t < b:
+        stvarno = (poc + timedelta(seconds=t)).astimezone(TZ)
+        sledeci_min = t + (60 - stvarno.second - stvarno.microsecond / 1e6)
+        t1 = min(b, sledeci_min)
+        out.append(f"Dialogue: 1,{ass_vreme(t - a)},{ass_vreme(t1 - a)},Sat,,0,0,0,,"
+                   f"{{\\an5\\pos({SAT_XY[0]},{SAT_XY[1]})}}{stvarno:%H:%M}")
+        t = t1
+    return out
+
+
+def napisi_ass(f: Path, cues: list[dict], poc: datetime | None, a: float, b: float):
+    f.write_text(ASS_GLAVA + "\n".join(titl_dogadjaji(cues, a, b) + sat_dogadjaji(poc, a, b)) + "\n", encoding="utf-8")
+
+
+def titlovi_iz_reci(reci: list[tuple[float, float, str]], jezici: list[tuple[float, str]]) -> list[dict]:
+    """Reči (prepis) -> redovi titla sa vremenom svake reči; strani govor prevodi Claude na srpski."""
+    from rezija import u_titlove
+    cues = u_titlove([{"text": t, "start": float(s), "end": float(e)} for s, e, t in reci])
+    jez = sorted(jezici)
+    for c in cues:
+        c.pop("_r", None)
+        j = "sr"
+        for t, jj in jez:
+            if t <= c["od"]:
+                j = jj
+        if j not in ("sr", "hr", "bs", "sh"):
+            c["jezik"] = j
+    strani = [c for c in cues if c.get("jezik")]
+    if strani:
+        prevedi(strani, reci)
+    return cues
+
+
+def prevedi(cues: list[dict], reci) -> None:
+    """Prevod na srpski (latinica, ekavski) u grupama; reči prevoda se raspoređuju preko stvarnog govora."""
+    from rezija import claude, MODEL_BRZI
+    for i in range(0, len(cues), 40):
+        grupa = cues[i:i + 40]
+        j = None
+        try:
+            j = claude("Prevedi redove titla na srpski (latinica, ekavski, prirodno, kratko kao original, imena ostaju). "
+                       'Vrati JSON {"prevodi": ["...", ...]} istim redom, isti broj redova.\n\n'
+                       + "\n".join(f"{k + 1}. {c['t']}" for k, c in enumerate(grupa)), MODEL_BRZI, 4000)
+        except Exception as e:
+            log.info("Videoteka prevod: %s", e)
+        p = (j or {}).get("prevodi") or []
+        if len(p) != len(grupa):
+            continue
+        for c, t in zip(grupa, p):
+            t = latinica(str(t)).strip()
+            if not t:
+                continue
+            r = [(w[2], w[0], w[1]) for w in reci if c["od"] - 0.05 <= w[0] <= c["do"] + 0.05]
+            c["t"], c["w"] = t, DN.vreme_reci(t, r)
+
+
+def titlovi_lokalni(d: Path | None) -> list[dict]:
+    """Titlovi koje je TV već napravio uživo (/data/snimak/<id>/titlovi.json, sa prevodom i vremenom reči)."""
+    if not d:
+        return []
+    try:
+        cues = json.loads((d / "titlovi.json").read_text())["cues"]
+    except Exception:
+        return []
+    for c in cues:
+        c["t"] = latinica(str(c.get("t") or ""))
+    return [c for c in cues if c["t"]]
 
 
 # ====================================================================== 6. montaža
@@ -568,42 +793,49 @@ def deo_kartica(png: Path, zvuk: Path | None, trajanje: float, izlaz: Path):
         raise RuntimeError("kartica: " + r.stderr[-300:])
 
 
-def deo_snimak(izv: Path, a: float, b: float, okvir: Path, imena: list[dict], ociscen: bool, uspravan: bool, izlaz: Path):
-    """Jedan deo izvornika [a, b] u okviru; imena govornika (8 s) preko trake, u vremenu dela.
-    Slike se dekodiraju jednom i ponavljaju u filteru (loop); imena se pojavljuju tek kad dođe njihovo vreme,
-    pa ni sednica od 5 sati sa stotinu govornika ne drži slike u memoriji unapred."""
-    ul = ["-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", str(izv), "-i", str(okvir)]
+def deo_snimak(izv: Path, a: float, b: float, gr: dict, ploce: list[dict], ass: Path, ociscen: bool, uspravan: bool,
+               izlaz: Path):
+    """Jedan deo izvornika [a, b] preko celog ekrana: naša grafika (kao Skupština uživo), pokretni red u traci,
+    natpisi (ime govornika, tačka dnevnog reda) u svom trenutku i titl reč po reč.
+    Slike se dekodiraju jednom i ponavljaju u filteru (loop); natpisi se pojavljuju tek kad dođe njihovo vreme."""
+    red = gr["red"]
+    ul = ["-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", str(izv), "-i", str(gr["preko"]), "-i", red["png"]]
     fc = []
     if uspravan:   # uspravan snimak: cela visina, sa strane isti snimak zamućen (BREND 4)
-        fc.append(f"[0:v]split[s1][s2];[s1]scale={VW // 4}:{VH // 4}:force_original_aspect_ratio=increase,crop={VW // 4}:{VH // 4},"
-                  f"boxblur=10,scale={VW}:{VH},eq=brightness=-0.12[bg];[s2]scale={VW}:{VH}:force_original_aspect_ratio=decrease:force_divisible_by=2[fg];"
+        fc.append(f"[0:v]split[s1][s2];[s1]scale={W // 4}:{H // 4}:force_original_aspect_ratio=increase,crop={W // 4}:{H // 4},"
+                  f"boxblur=10,scale={W}:{H},eq=brightness=-0.12[bg];[s2]scale={W}:{H}:force_original_aspect_ratio=decrease:force_divisible_by=2[fg];"
                   f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,fps=30[vid]")
     else:
-        fc.append(f"[0:v]scale={VW}:{VH}:force_original_aspect_ratio=decrease:force_divisible_by=2,pad={VW}:{VH}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30[vid]")
-    fc.append(f"[1:v]format=yuv420p,loop=loop=-1:size=1,setpts=N/30/TB[ok];[ok][vid]overlay={VX}:{VY}:shortest=1[v0]")
-    zadnji = "v0"
+        fc.append(f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps=30[vid]")
+    fc.append(f"[1:v]format=rgba,loop=loop=-1:size=1,setpts=N/30/TB[pr];[vid][pr]overlay=0:0:shortest=1:format=auto[v0]")
+    fc.append(f"[2:v]loop=loop=-1:size=1,setpts=N/30/TB,crop={red['sirina']}:{TRAKA_H}:'mod(t*95,{red['krug']})':0[rd];"
+              f"[v0][rd]overlay={TRAKA_LAB}:{TRAKA_Y0}:shortest=1[v1]")
+    zadnji = "v1"
     n_okvira = int(IME_S * 30)
-    for i, gv in enumerate(imena):
-        n = i + 2
-        ul += ["-i", gv["traka"]]
-        t0 = gv["t_deo"]
+    for i, p in enumerate(ploce):
+        n = i + 3
+        ul += ["-i", p["png"]]
+        t0 = p["t_deo"]
         fc.append(f"[{n}:v]format=yuva420p,loop=loop={n_okvira - 1}:size=1,setpts=N/30/TB+{t0:.2f}/TB,"
-                  f"fade=t=in:st={t0:.2f}:d=0.35:alpha=1,fade=t=out:st={t0 + IME_S - 0.35:.2f}:d=0.35:alpha=1[i{i}];"
-                  f"[{zadnji}][i{i}]overlay=0:{TRAKA_Y}:eof_action=pass[v{i + 1}]")
-        zadnji = f"v{i + 1}"
+                  f"fade=t=in:st={t0:.2f}:d=0.4:alpha=1,fade=t=out:st={t0 + IME_S - 0.4:.2f}:d=0.4:alpha=1[p{i}];"
+                  f"[{zadnji}][p{i}]overlay={PLOCA[0]}:{PLOCA[1]}:eof_action=pass[w{i}]")
+        zadnji = f"w{i}"
+    fc.append(f"[{zadnji}]subtitles=filename={ass}:fontsdir={TTF},format=yuv420p[vz]")
     d = b - a
     zv = (ZVUK + "," if not ociscen else "") + f"aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:d=0.5,afade=t=out:st={max(0, d - 0.8):.2f}:d=0.8"
     fc.append(f"[0:a]{zv}[a]")
-    r = ff(*ul, "-filter_complex", ";".join(fc), "-map", f"[{zadnji}]", "-map", "[a]", "-t", f"{d:.2f}",
+    r = ff(*ul, "-filter_complex", ";".join(fc), "-map", "[vz]", "-map", "[a]", "-t", f"{d:.2f}",
            "-threads", NITI, *KODIRANJE, "-f", "mpegts", str(izlaz), timeout=int(d * 6) + 600)
     if r.returncode:
         raise RuntimeError("deo snimka: " + r.stderr[-400:])
 
 
-def montiraj(izv: Path, rd: Path, bl, mapa: Mapa, gr: dict, govornici: list[dict], ociscen: bool) -> Path:
-    # delovi zavise od plana (granice, imena): novi plan posle prekida ne sme da pokupi stare delove
+def montiraj(izv: Path, rd: Path, bl, mapa: Mapa, gr: dict, ploce: list[dict], cues: list[dict], poc: datetime | None,
+             ociscen: bool) -> Path:
+    # delovi zavise od plana (granice, natpisi, titlovi): novi plan posle prekida ne sme da pokupi stare delove
     import hashlib
-    otisak = hashlib.md5(json.dumps([bl, [(g["t"], g["ime"]) for g in govornici], sorted(str(v) for v in gr.values())],
+    otisak = hashlib.md5(json.dumps([bl, [(p["t"], p.get("ime") or p.get("naslov")) for p in ploce],
+                                     sorted(str(v) for v in gr.values()), len(cues), sum(len(c["t"]) for c in cues), "v2"],
                                     default=str).encode()).hexdigest()[:10]
     for star in rd.glob("delovi*"):
         if star.name != f"delovi-{otisak}":
@@ -626,14 +858,16 @@ def montiraj(izv: Path, rd: Path, bl, mapa: Mapa, gr: dict, govornici: list[dict
             redosled.append(f)
         f = delovi_dir / f"{i:03d}-snimak.ts"
         if not f.exists():
-            imena = []
-            for gv in govornici:
-                if a <= gv["t"] < b - 3:
-                    gg = dict(gv, t_deo=gv["t"] - a)
-                    if not imena or gg["t_deo"] - imena[-1]["t_deo"] >= IME_S:
-                        imena.append(gg)
+            moje = []
+            for p in ploce:
+                if a <= p["t"] < b - 3:
+                    pp = dict(p, t_deo=max(0.5, p["t"] - a))
+                    if not moje or pp["t_deo"] - moje[-1]["t_deo"] >= IME_S + 1:
+                        moje.append(pp)
+            ass = delovi_dir / f"{i:03d}.ass"
+            napisi_ass(ass, cues, poc, a, b)
             tmp = f.with_suffix(".tmp")
-            deo_snimak(izv, a, b, gr["okvir"], imena, ociscen, uspravan, tmp)
+            deo_snimak(izv, a, b, gr, moje, ass, ociscen, uspravan, tmp)
             tmp.replace(f)
             log.info("Videoteka: deo %d/%d gotov (%s)", i + 1, len(bl), hms(b - a))
         redosled.append(f)
@@ -728,6 +962,33 @@ class YT:
             "id": vid, "status": {"privacyStatus": priv, "selfDeclaredMadeForKids": False, "embeddable": True}})
 
 
+OZNAKE = Path(os.environ.get("OZNAKE", "/config/oznake.yaml"))
+_ZAM = str.maketrans({"đ": "dj", "Đ": "dj", "ž": "z", "Ž": "z", "č": "c", "Č": "c", "ć": "c", "Ć": "c", "š": "s", "Š": "s"})
+
+
+def oznake_za(tekst: str) -> list[dict]:
+    """Ko se pominje (config/oznake.yaml, isto pravilo kao engine/oznake.py): samo provereni nalozi."""
+    try:
+        spisak = (yaml.safe_load(OZNAKE.read_text()) or {}).get("oznake") or []
+    except Exception:
+        return []
+    t = latinica(tekst).translate(_ZAM).lower()
+    nadjeno = []
+    for o in spisak:
+        obrasci = []
+        for k in o.get("kljucne") or []:
+            reci = str(k).translate(_ZAM).lower().replace("-", " ").split()
+            if len(reci) == 1 and len(reci[0]) <= 3:
+                obrasci.append(r"\b" + re.escape(reci[0]) + r"\b")
+            elif reci:
+                obrasci.append(r"\b" + r"\s+".join(re.escape(r) + r"\w{0,3}" for r in reci) + r"\b")
+        m = re.search("|".join(obrasci), t) if obrasci else None
+        if m:
+            nadjeno.append((m.start(), o))
+    nadjeno.sort(key=lambda z: z[0])
+    return [o for _, o in nadjeno]
+
+
 def opis_videa(x: dict, kat: dict, meta: dict, mapa: Mapa, dan: str) -> str:
     pog = [(0.0, "Uvod")]
     for p in sorted(meta.get("poglavlja") or [], key=lambda p: float(p.get("t", 0))):
@@ -740,14 +1001,39 @@ def opis_videa(x: dict, kat: dict, meta: dict, mapa: Mapa, dan: str) -> str:
     delovi = [f"{meta['tema'].rstrip('.')}. {meta['dogadjaj']}, {dan}"]
     if meta.get("opis"):
         delovi.append(meta["opis"])
-    delovi.append(f"Ceo snimak, montiran bez pauza i praznog hoda. Videoteka · {kat['naziv']}.")
+    tacke = [t for t in (meta.get("tacke") or []) if t.get("naslov")]
+    if tacke:
+        delovi.append("DNEVNI RED\n" + "\n".join(f"{i + 1}. {latinica(str(t['naslov']))}" for i, t in enumerate(tacke[:15])))
+    imena = []
+    for g in meta.get("govornici") or []:
+        n = latinica(str(g.get("ime") or "")).strip()
+        u = latinica(str(g.get("uloga") or "")).strip()
+        if n and n not in [i[0] for i in imena]:
+            imena.append((n, u))
+    if imena:
+        delovi.append("GOVORE\n" + "\n".join(f"{n}{', ' + u if u else ''}" for n, u in imena[:30]))
+    delovi.append(f"Ceo snimak, montiran bez pauza i praznog hoda, sa titlovima reč po reč. Videoteka · {kat['naziv']}.")
     if len(pog) >= 3:
         delovi.append("POGLAVLJA\n" + "\n".join(f"{hms(t)} {n}" for t, n in pog))
     delovi += [f"Izvor: zvaničan snimak, kanal {x['izvor']} (https://www.youtube.com/watch?v={x['id']}). "
                "Snimak je skraćen samo za pauze; dodati su naša grafika, imena govornika i poglavlja. "
                "Izjave učesnika su njihovi stavovi, ne stavovi Prestonice.",
                "Prestonica TV uživo 24/7: https://www.youtube.com/@prestonica/live\nSve vesti: https://prestonica.rs",
-               "#Prestonica #Videoteka #" + re.sub(r"[^A-Za-zčćžšđČĆŽŠĐ]", "", kat["naziv"].split("·")[0].title())]
+               ]
+    ozn = oznake_za(" ".join([meta.get("tema", ""), meta.get("dogadjaj", ""), meta.get("opis", ""), x.get("naslov", "")]
+                             + [f"{n} {u}" for n, u in imena]))
+    pom = []
+    for o in ozn:
+        if o.get("youtube") and "@" + o["youtube"] not in pom:
+            pom.append("@" + o["youtube"])
+    if pom:
+        delovi.append("Označeni: " + " ".join(pom[:8]))
+    hes = ["#Prestonica", "#PrestonicaTV", "#" + re.sub(r"[^A-Za-zčćžšđČĆŽŠĐ]", "", kat["naziv"].split("·")[0].title())]
+    for o in ozn:
+        h = "#" + re.sub(r"[^\w]", "", str(o.get("hes") or ""))
+        if len(h) > 1 and h not in hes:
+            hes.append(h)
+    delovi.append(" ".join(hes[:10]))
     return "\n\n".join(delovi)[:4900]
 
 
@@ -785,7 +1071,7 @@ def sacuvaj(st: dict):
     tmp.replace(STANJE)
 
 
-def obradi(st: dict, k: dict, x: dict, otpremi: bool = True) -> str:
+def obradi(st: dict, k: dict, x: dict, otpremi: bool = True, privatnost: str | None = None) -> str:
     kat = next(c for c in k["kategorije"] if c["id"] == x["kat"])
     rd = RAD / "rad" / x["id"]
     rd.mkdir(parents=True, exist_ok=True)
@@ -794,19 +1080,20 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True) -> str:
     t0 = time.time()
     izv, nas = pripremi_izvor(x, rd)
     kraj = trajanje_fajla(izv)
+    jezik = str(kat.get("jezik") or "sr")
     reci = reci_lokalne(lokalni_snimak(x["id"])[0]) if nas else []
-    if len(reci) < kraj / 20:              # manje od jedne reči na 20 s: titlovi nisu pratili ceo snimak
+    if len(reci) < kraj / 20 and jezik == "sr":   # manje od jedne reči na 20 s: titlovi nisu pratili ceo snimak
         reci = reci_youtube(x["id"], rd) or reci
     if len(reci) >= kraj / 20:
         x["prepis"] = "titl" if nas else "youtube"
     else:
-        reci = reci_whisper(izv, rd)
+        reci = reci_whisper(izv, rd, jezik, uvod=(f"{latinica(x['naslov'])}. {x['izvor']}. Poštovane koleginice i kolege, "
+                                                   "narodni poslanici, predsedavajući, ministarka." if jezik == "sr" else ""))
         x["prepis"] = "whisper"
-    if len(reci) >= kraj / 60:
-        govor = [(a, b) for a, b, _ in reci]
-    else:
-        govor = govor_iz_tisine(izv)
-        x["prepis"] = "tišina"
+    if len(reci) < kraj / 60:
+        # STALNO PRAVILO (Daniel 17.12.): video bez titla se ne objavljuje
+        raise RuntimeError(f"nema prepisa za titl ({len(reci)} reči na {hms(kraj)})")
+    govor = [(a, b) for a, b, _ in reci]
     bl = blokovi(govor, float(k.get("pauza_s", 60)), kraj)
     if sum(b - a for a, b in bl) < 120:
         x["status"], x["razlog"] = "preskoceno", "manje od 2 minuta govora"
@@ -827,6 +1114,22 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True) -> str:
             continue
         if g.get("ime") and any(a <= t < b for a, b in bl):
             gov.append({"t": t, "ime": skrati(latinica(str(g["ime"])), 40), "uloga": skrati(latinica(str(g.get("uloga") or "")), 60)})
+    ploce = [dict(g, vrsta="ime") for g in gov]
+    for i, tk in enumerate(sorted(meta.get("tacke") or [], key=lambda g: float(g.get("t", 0) or 0))):
+        try:
+            t = float(tk["t"])
+        except (TypeError, ValueError, KeyError):
+            continue
+        if tk.get("naslov") and any(a <= t < b for a, b in bl):
+            ploce.append({"t": t, "vrsta": "tacka", "br": i + 1, "naslov": skrati(latinica(str(tk["naslov"])), 90)})
+    ploce.sort(key=lambda p: p["t"])
+    # titl reč po reč: naš titl uživo (već preveden) ili iz prepisa (strani govor prevodi Claude)
+    cues = titlovi_lokalni(lokalni_snimak(x["id"])[0]) if nas else []
+    if sum(len(c["t"].split()) for c in cues) < len(reci) * 0.6:
+        cues = titlovi_iz_reci(reci, jezici_whispera(rd) if x["prepis"] == "whisper" else [])
+    if not cues:
+        raise RuntimeError("titl nije napravljen")
+    (rd / "titlovi.json").write_text(json.dumps({"cues": cues}, ensure_ascii=False))
     # pauze: koliko je trajala i kad se nastavlja (vreme po Beogradu, ako je snimak prenosa)
     pauze = []
     for i in range(1, len(bl)):
@@ -835,8 +1138,8 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True) -> str:
     kadar = rd / "kadar.jpg"
     a0, b0 = max(bl, key=lambda p: p[1] - p[0])
     ff("-ss", f"{a0 + (b0 - a0) * 0.3:.1f}", "-i", str(izv), "-frames:v", "1", "-vf", "scale=1280:-2", str(kadar), timeout=120)
-    gr = grafika(rd, kat, meta, dan, gov, pauze, kadar)
-    mp4 = montiraj(izv, rd, bl, mapa, gr, gov, nas)
+    gr = grafika(rd, kat, meta, dan, x, ploce, pauze, kadar)
+    mp4 = montiraj(izv, rd, bl, mapa, gr, ploce, cues, poc if x.get("prenos") else None, nas)
     trajalo = time.time() - t0
     plan = {"id": x["id"], "kat": kat["id"], "izvor_s": kraj, "zavrsno_s": mapa.ukupno, "delovi": bl, "meta": meta,
             "prepis": x["prepis"], "montaza_s": round(trajalo)}
@@ -846,12 +1149,15 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True) -> str:
     if not otpremi:
         x["status"] = "montirano"
         return x["status"]
-    priv = PRIVATNOST.get(rezim(k), "unlisted")
+    priv = PRIVATNOST.get(privatnost or rezim(k), "unlisted")
     yt = YT()
     naslov = f"{meta['tema']} | {meta['dogadjaj']}, {dan}"
     if len(naslov) > 100:
         naslov = f"{skrati(meta['tema'], 100 - len(meta['dogadjaj']) - len(dan) - 6)} | {meta['dogadjaj']}, {dan}"[:100]
-    oznake = [str(o)[:30] for o in (meta.get("oznake") or [])][:10] + ["prestonica", "videoteka", kat["naziv"].split("·")[0].strip().lower()]
+    oznake = [str(o)[:30] for o in (meta.get("oznake") or [])][:10] + [g["ime"] for g in gov][:10] \
+        + ["prestonica", "prestonica tv", "videoteka", kat["naziv"].split("·")[0].strip().lower()]
+    while len(",".join(oznake)) > 480:
+        oznake.pop(-5)
     vid = x.get("yt") or yt.otpremi(mp4, {
         "snippet": {"title": naslov, "description": opis_videa(x, kat, meta, mapa, dan), "tags": oznake,
                     "categoryId": "25", "defaultLanguage": "sr", "defaultAudioLanguage": "sr"},
@@ -906,10 +1212,33 @@ def sakrij_sirovo(yt: YT, x: dict):
         log.info("Videoteka sirovi prenos: %s", e)
 
 
+def arhiviraj_obrisi(vid: str) -> str:
+    """Stalno pravilo (Daniel 16.12.): pre brisanja se pravi arhiva. Naš video se preuzme sa YouTube-a
+    (snimak + opis i podaci) u /data/videoteka/arhiva/<id>/, tek onda se briše sa kanala."""
+    yt = YT()
+    j = yt.api("GET", "videos", params={"part": "snippet,status,contentDetails", "id": vid})
+    if not j.get("items"):
+        return f"{vid}: nema ga na kanalu"
+    arh = RAD / "arhiva" / vid
+    arh.mkdir(parents=True, exist_ok=True)
+    (arh / "podaci.json").write_text(json.dumps(j["items"][0], ensure_ascii=False, indent=1))
+    mp4 = arh / f"{vid}.mp4"
+    if not mp4.exists() or mp4.stat().st_size < 1e6:
+        r = subprocess.run(DN.ytdlp("--no-warnings", "--no-progress", "-f", "bv*[height<=1080]+ba/b", "--merge-output-format", "mp4",
+                                    "-o", str(mp4), f"https://www.youtube.com/watch?v={vid}"),
+                           capture_output=True, text=True, timeout=4 * 3600)
+        if r.returncode or not mp4.exists() or mp4.stat().st_size < 1e6:
+            return f"{vid}: arhiva NIJE napravljena, video nije obrisan ({DN_maskiraj(r.stderr or '')[-200:]})"
+    yt.api("DELETE", "videos", params={"id": vid})
+    log.info("Videoteka: %s arhiviran (%s, %.0f MB) i obrisan sa kanala", vid, arh, mp4.stat().st_size / 1e6)
+    return f"{vid}: arhiviran u {arh} ({mp4.stat().st_size / 1e6:.0f} MB) i obrisan"
+
+
 def sledeci(st: dict, k: dict) -> dict | None:
     pr = {c["id"]: int(c.get("prioritet", 5)) for c in k["kategorije"]}
     zrelo = sad() - timedelta(minutes=30)          # YouTube treba vremena da obradi snimak prenosa
     kandidati = [x for x in st["v"].values() if x["status"] in ("ceka", "radi", "greska") and x["pokusaji"] < 3
+                 and not x.get("rucno")
                  and datetime.fromisoformat(x["kraj"]) < zrelo and time.time() >= x.get("ponovo_t", 0)]
     kandidati.sort(key=lambda x: (pr.get(x["kat"], 9), -datetime.fromisoformat(x["kraj"]).timestamp()))
     return kandidati[0] if kandidati else None
@@ -974,11 +1303,26 @@ def main():
         if not x:
             sys.exit(f"{a[1]} nije u spisku (kategorija ne odgovara ili je stariji od {k.get('unazad_sati', 36)} h)")
         x["pokusaji"] = 0
-        if "--ponovo" in a:          # nova završna verzija; stara ostaje na kanalu (ništa se ne briše)
+        if "--ponovo" in a:          # nova završna verzija; stara ostaje dok se ne arhivira i obriše (radnja obrisi)
+            if x.get("yt"):
+                x.setdefault("stare", []).append(x["yt"])
             for kljuc in ("yt", "meta", "prepis"):
                 x.pop(kljuc, None)
-        print(obradi(st, k, x, otpremi="--bez-otpremanja" not in a))
+        x["rucno"] = os.getpid()     # petlja ga ne uzima dok ga ovde radimo
         sacuvaj(st)
+        try:
+            print(obradi(st, k, x, otpremi="--bez-otpremanja" not in a,
+                         privatnost="javno" if "--javno" in a else None))
+        finally:
+            x.pop("rucno", None)
+            sveze = ucitaj()          # petlja je u međuvremenu možda upisala druge događaje
+            sveze["v"][x["id"]] = x
+            for kl in ("plejliste",):
+                if st.get(kl):
+                    sveze[kl] = {**(sveze.get(kl) or {}), **st[kl]}
+            sacuvaj(sveze)
+    elif a[0] == "obrisi" and len(a) > 1:
+        print(arhiviraj_obrisi(re.sub(r"[^A-Za-z0-9_-]", "", a[1])))
     elif a[0] == "javno":
         # posle Danielovog odobrenja: sve završne verzije i plejliste javno, sirovi prenosi neizlistani
         st, yt = ucitaj(), YT()
