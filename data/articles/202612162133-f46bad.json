@@ -41,7 +41,7 @@
   "da li će beograđani imati grejanje"
  ],
  "published": "2026-12-16T20:33:30.814593+00:00",
- "updated": "2026-12-17T10:11:58.036801+00:00",
+ "updated": "2026-12-17T10:26:51.663909+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -72,6 +72,12 @@
    "url": "https://n1info.rs/biznis/biznisrs-blokiran-racun-beogradskih-elektrana-zbog-duga-grada-beograda/",
    "title": "Biznis.rs: Blokiran račun Beogradskih elektrana zbog duga Grada Beograda",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257853-blokiran-racun-beogradskih-elektrana-zbog-visemilionskog-duga-grada",
+   "title": "Blokiran račun Beogradskih elektrana zbog višemilionskog duga Grada",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -79,7 +85,8 @@
   "ČUPIĆ: Ako Srbijagas ne odustane od naplate duga Beogradskim elektranama sazvaću Savet za nacionalnu bezbednost",
   "Aleksandar Čupić: \"Potencijalni prekid grejanja usred zime zbog duga Beogradskih elektrana je pitanje nacionalne bezbednosti\"",
   "Čupić: Ako Srbijagas ne odustane od naplate duga Beogradskim elektranama sazvaću Savet za nacionalnu bezbednost",
-  "Biznis.rs: Blokiran račun Beogradskih elektrana zbog duga Grada Beograda"
+  "Biznis.rs: Blokiran račun Beogradskih elektrana zbog duga Grada Beograda",
+  "Blokiran račun Beogradskih elektrana zbog višemilionskog duga Grada"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,8 +99,8 @@
   "alt": "a view of a city skyline with a river in the foreground",
   "link": "https://unsplash.com/@joshmccausland"
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-17T10:11:58.036801+00:00",
  "verzija": 2
 }
