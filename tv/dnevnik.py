@@ -249,11 +249,11 @@ def isecak(vid: str, cilj: Path, gde: float = 0.2, duzina: int = 16) -> bool:
             return False
         od = max(0.0, min(trajanje * gde, trajanje - duzina - 5, 3600))
         sirov = cilj.with_suffix(".sirov.mp4")
-        subprocess.run(ytdlp("--no-warnings", "-q", "-f", "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]",
+        subprocess.run(ytdlp("--no-warnings", "-q", "-f", "bv*[height<=1080][ext=mp4]/bv*[height<=1080]/b[height<=1080]",
                         "--download-sections", f"*{od:.0f}-{od + duzina:.0f}", "--force-keyframes-at-cuts",
                         "-o", str(sirov), f"https://www.youtube.com/watch?v={vid}"), timeout=300, check=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sirov), "-an", "-t", str(duzina),
-                        "-vf", "scale=1280:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24",
+                        "-vf", "scale=1920:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                         "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(cilj)], timeout=300, check=True)
         sirov.unlink(missing_ok=True)
         return cilj.exists()
@@ -307,7 +307,7 @@ def commons_snimak(url: str, cilj: Path, duzina: int = 14) -> bool:
         return True
     try:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "2", "-t", str(duzina), "-i", url, "-an",
-                        "-vf", "scale=1280:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p",
+                        "-vf", "scale=1920:-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                         "-movflags", "+faststart", str(cilj)], timeout=240, check=True)
         return cilj.exists() and cilj.stat().st_size > 50000
     except Exception as e:
@@ -381,7 +381,7 @@ Vrati SAMO JSON:
              "citat": {{"ko": "...", "uloga": "...", "tekst": "..."}}, "broj": {{"vrednost": "...", "opis": "..."}}, "mapa": ""}}],
   "odjava": {{"tekst": "...", "govor": "..."}}}}
 Najava: "Ovo je Dnevnik Prestonice za {datum_govor}." i jednom rečenicom najavi dve-tri glavne teme.
-Odjava: kratko, da se ceo tekst svih vesti nalazi na prestonica.rs i da je sledeći Dnevnik sutra u {vreme_govor}.
+Odjava: kratko, da se ceo tekst svih vesti nalazi na prestonica.rs i da je sledeći Dnevnik {vreme_govor}.
 
 VESTI:
 {vesti}
@@ -406,7 +406,13 @@ ZVANIČNI SNIMCI:
 SCENARIO:
 {scenario}"""
 
-BROJ_SLOVIMA = {"19:30": "devetnaest i trideset", "20:00": "dvadeset časova", "19:00": "devetnaest časova", "21:00": "dvadeset jedan čas"}
+BROJ_SLOVIMA = {"7:30": "sedam i trideset", "13:30": "trinaest i trideset", "19:30": "devetnaest i trideset", "20:00": "dvadeset časova", "19:00": "devetnaest časova", "21:00": "dvadeset jedan čas"}
+
+
+def _sledeci_govor(vreme: str) -> str:
+    """vreme = "sutra 7:30" ili "13:30" (sledeće izdanje danas) -> kako voditelj to izgovara."""
+    dan, _, hm = vreme.rpartition(" ")
+    return f"{'sutra' if dan == 'sutra' else 'danas'} u {BROJ_SLOVIMA.get(hm, hm)}"
 
 
 def _pitaj(claude, prompt: str, model: str, maks: int) -> dict | None:
@@ -437,7 +443,7 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
     izg = ", ".join(f"{k} -> {v}" for k, v in IZGOVOR.items() if k.isupper())
     pr = PRAVILA.format(izgovor=izg)
     sc = _pitaj(claude, ZADATAK.format(datum=datum_tekst(sad), datum_govor=datum_tekst(sad), pravila=pr, vesti=vt, snimci=st,
-                               vreme_govor=BROJ_SLOVIMA.get(vreme, vreme)), model, 8000)
+                               vreme_govor=_sledeci_govor(vreme)), model, 8000)
     if not sc or not sc.get("price"):
         return None
     p2 = _pitaj(claude, PROVERA.format(pravila=pr, vesti=vt, snimci=st, scenario=json.dumps(sc, ensure_ascii=False)), model, 8000)
@@ -617,11 +623,11 @@ def portret(wiki: str) -> dict | None:
             return None
         r = wm_get("https://commons.wikimedia.org/w/api.php", params={
             "action": "query", "format": "json", "titles": "File:" + fajl, "prop": "imageinfo",
-            "iiprop": "url|extmetadata|size", "iiurlwidth": 1280})
+            "iiprop": "url|extmetadata|size", "iiurlwidth": 1600})
         pg = next(iter((r.json().get("query") or {}).get("pages", {}).values()), {})
         ii = (pg.get("imageinfo") or [{}])[0]
-        if not ii.get("thumburl") or ii.get("width", 0) < 300:
-            return None                    # nije na Commons (npr. neslobodna slika sa en.wiki) ili premala
+        if not ii.get("thumburl") or ii.get("width", 0) < 800:
+            return None                    # nije na Commons (npr. neslobodna slika sa en.wiki) ili premala (mutna na ekranu)
         em = ii.get("extmetadata") or {}
         cist = lambda k: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html.unescape((em.get(k) or {}).get("value", "")))).strip()
         return {"url": ii["thumburl"], "uspravna": ii.get("height", 0) > ii.get("width", 1) * 0.9,
@@ -647,8 +653,14 @@ def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int, vidjeno: set 
         if x.get("t") == "slika":
             # glava se nikad ne seče: lica i odnos stranica; uspravna slika ide cela preko zamućene iste slike
             f = fokus(x.get("src", ""))
+            if not f and str(x.get("src", "")).startswith("http"):
+                return False                 # slika se ne otvara: ne ide na ekran
             if f:
-                x.update(f)
+                # samo oštro na 1920x1080: položena slika bar 1200 px širine, uspravna (cela preko zamućene) bar 900 px visine
+                if f.get("w") and not (f["w"] >= 1200 or (f["ar"] < 0.9 and f.get("h", 0) >= 900)):
+                    log.info("Vizual premali (%sx%s): %s", f.get("w"), f.get("h"), str(x.get("src"))[:90])
+                    return False
+                x.update({k: v for k, v in f.items() if k not in ("w", "h")})
                 if f["ar"] < 0.9:
                     x["fit"] = "contain"
         out.append(x)
@@ -688,8 +700,10 @@ def vizuali(p: dict, glavna: dict, ids: dict, izlaz: Path, i: int, vidjeno: set 
     for upit in (p.get("mesta") or [])[:2]:
         for v in commons(upit, "bitmap", 2):
             dodaj({"t": "slika", "src": v["url"], "potpis": v["potpis"], "fit": "contain" if v.get("uspravna") else ""})
-    for v in yt_zvanicni(p.get("trazi", ""), 2):
-        for u in yt_kadrovi(v["id"])[:3]:
+    # zvanični snimci o istoj temi: i njih Claude prvo pogleda, da kadar zaista prikazuje ono o čemu priča govori
+    zv = [dict(v, kanal=v["potpis"]) for v in yt_zvanicni(p.get("trazi", ""), 4)]
+    for v in oceni_snimke(p.get("govor") or p.get("tekst", ""), zv)[:2]:
+        for u in v["kadrovi"][:3]:
             dodaj({"t": "slika", "src": u, "potpis": f"Snimak: {v['potpis']}" + (f", {v['datum'][8:10]}.{v['datum'][5:7]}.{v['datum'][:4]}." if v["datum"] else "")})
     if len(out) < 8:
         # ostali kanali (ne TV kuće): samo kadrovi koje YouTube sam pravi, i samo snimci koje je Claude pregledao i odobrio

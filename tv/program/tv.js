@@ -264,7 +264,7 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
       if (k >= P.length) return `
 <div class="stage"></div><div class="dn-beam"></div>
 <div class="dn-kraj enter">${logo('dn-mk')}<div class="dn-big"><b>Hvala što ste uz Prestonicu</b></div>
- <p>Ceo tekst svih vesti iz ovog Dnevnika na <b>prestonica.rs</b></p><div class="dn-nx">${ico('kalendar')}Sledeći Dnevnik Prestonice u ${esc(D.vreme || '19:30')}</div></div>`;
+ <p>Ceo tekst svih vesti iz ovog Dnevnika na <b>prestonica.rs</b></p><div class="dn-nx">${ico('kalendar')}Sledeći Dnevnik Prestonice ${esc(/^sutra /.test(D.vreme || '') ? 'sutra u ' + D.vreme.slice(6) : 'u ' + (D.vreme || '19:30'))}</div></div>`;
       const p = P[k];
       return `
 <div class="stage"></div><div class="dn-beam"></div>

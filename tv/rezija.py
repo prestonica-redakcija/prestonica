@@ -86,7 +86,11 @@ MODEL_BRZI = os.environ.get("MODEL_BRZI", "claude-haiku-5-5")
 PAUZA_VESTI_MIN, PAUZA_REZIME_MIN, POSLE_MIN = 20, 8, 45
 # Dnevnik Prestonice: premijera u DNEVNIK_VREME, pravi se 25 minuta ranije; reprize svakog neparnog sata u :30
 DNEVNIK = os.environ.get("DNEVNIK", "1") != "0"
-DNEVNIK_VREME = os.environ.get("DNEVNIK_VREME") or "19:30"
+# Izdanja dnevno (podrazumevano jutarnje i večernje), svako sa najnovijim vestima; između njih se svakog neparnog sata u :30 ponavlja poslednje izdanje.
+# Jučerašnje izdanje se posle 04:00 više ne pušta: na ekranu je uvek današnji datum.
+DNEVNIK_TERMINI = [tuple(map(int, t.split(":"))) for t in
+                   (os.environ.get("DNEVNIK_TERMINI") or os.environ.get("DNEVNIK_VREME") or "07:30,19:30").split(",") if ":" in t]
+DNEVNIK_VREME = "%d:%02d" % DNEVNIK_TERMINI[-1]
 # Reprize jučerašnjih sednica kad ništa nije uživo
 REPRIZE = os.environ.get("REPRIZE", "1") != "0"
 TISINA_ZA_PAUZU = 2          # toliko uzastopnih delova prepisa (po 2 min) bez reči = pauza u sali
@@ -1057,24 +1061,36 @@ class Dnevnik:
         if not DNEVNIK or self.radi or time.time() - self.pokusaj < 1200:
             return
         n, s = self.napravljen(), sad().astimezone(TZ)
-        h, m = map(int, DNEVNIK_VREME.split(":"))
-        priprema = s.replace(hour=h, minute=m, second=0, microsecond=0) - timedelta(minutes=25)
         novi_glas = (self.dn or {}).get("glas") != GLAS_VOICE      # promenjen voditelj: novo izdanje odmah
-        if n and n > s - timedelta(hours=26) and not (s >= priprema and n < priprema) and not novi_glas:
+        termin = self.tekuci_termin(s)
+        if not termin:
+            return
+        priprema = termin - timedelta(minutes=25)
+        if n and n >= priprema and not novi_glas:
             return
         self.radi, self.pokusaj = True, time.time()
-        threading.Thread(target=self._napravi, daemon=True).start()
+        threading.Thread(target=self._napravi, args=(termin,), daemon=True).start()
 
-    def _napravi(self):
+    @staticmethod
+    def tekuci_termin(s: datetime) -> datetime | None:
+        """Poslednje izdanje čija je priprema (25 min ranije) već počela danas."""
+        za = [s.replace(hour=h, minute=m, second=0, microsecond=0) for h, m in DNEVNIK_TERMINI]
+        za = [t for t in za if t - timedelta(minutes=25) <= s]
+        return max(za) if za else None
+
+    def _napravi(self, termin: datetime):
         try:
-            dn = DN.napravi(claude, glas, KANALI, VESTI_URL, MODEL, PODACI / "dnevnik" / sad().astimezone(TZ).strftime("%Y-%m-%d"),
-                            DNEVNIK_VREME)
+            izlaz = PODACI / "dnevnik" / termin.strftime("%Y-%m-%d-%H%M")
+            sled = [(h, m) for h, m in DNEVNIK_TERMINI if (h, m) > (termin.hour, termin.minute)]
+            sledeci = "%d:%02d" % sled[0] if sled else "sutra %d:%02d" % DNEVNIK_TERMINI[0]
+            dn = DN.napravi(claude, glas, KANALI, VESTI_URL, MODEL, izlaz, sledeci)
             if dn:
                 dn["glas"] = GLAS_VOICE
-                (PODACI / "dnevnik" / dn["datum"] / "dnevnik.json").write_text(json.dumps(dn, ensure_ascii=False, indent=1))
+                dn["izdanje"] = termin.strftime("%H:%M")
+                (izlaz / "dnevnik.json").write_text(json.dumps(dn, ensure_ascii=False, indent=1))
                 self.traje = DN.trajanje(dn, PODACI)
                 self.dn = dn
-                log.info("Dnevnik napravljen: %d priča, %.0f s", len(dn["price"]), self.traje)
+                log.info("Dnevnik %s napravljen: %d priča, %.0f s", dn["izdanje"], len(dn["price"]), self.traje)
         except Exception as e:
             log.warning("Dnevnik: %s", e)
         finally:
@@ -1086,10 +1102,10 @@ class Dnevnik:
         if not n or not self.traje:
             return None
         s = sad().astimezone(TZ)
-        if s - n > timedelta(hours=26):
+        # samo današnje izdanje (a večernje još do 04:00): nikad stari datum na ekranu
+        if n.astimezone(TZ).date() != s.date() and not (s.hour < 4 and s - n < timedelta(hours=10)):
             return None
-        h, m = map(int, DNEVNIK_VREME.split(":"))
-        termini = {s.replace(hour=h, minute=m, second=0, microsecond=0)}
+        termini = {s.replace(hour=h, minute=m, second=0, microsecond=0) for h, m in DNEVNIK_TERMINI}
         for k in (0, 1):
             t = (s - timedelta(hours=k)).replace(minute=30, second=0, microsecond=0)
             if t.hour % 2:
