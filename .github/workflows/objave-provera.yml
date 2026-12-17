@@ -33,6 +33,10 @@ jobs:
             echo 'Y2QgL29wdC9wcmVzdG9uaWNhL3R2CnRvdWNoIHBvZGFjaS9wcmlqYXZhLWtyYWo7IHNsZWVwIDEyCmRvY2tlciBsb2dzIHl0cHJpamF2YSAyPiYxIHwgdGFpbCAtMwpkb2NrZXIgcm0gLWYgeXRwcmlqYXZhIHl0cHJpamF2YS10dW5lbCA+L2Rldi9udWxsIDI+JjEKcm0gLWYgcG9kYWNpL3ByaWphdmEta3JhaiBwb2RhY2kvcHJpamF2YV91aS5weQpkb2NrZXIgY29tcG9zZSBzdGFydCBvYmphdmU7IHNsZWVwIDUKdGltZW91dCAyMDAgZG9ja2VyIGNvbXBvc2UgZXhlYyAtVCBvYmphdmUgcHl0aG9uMyAtbSBvYmphdmUub2JqYXZlIHByaWphdmEgMj4mMSB8IHRhaWwgLTMK' | base64 -d > stop.sh
             ssh -i ~/.ssh/tv root@"$TV_SERVER" 'bash -s' < stop.sh || true
           fi
+          if [ "${{ inputs.prijava }}" = "dg2" ]; then
+            echo 'ZG9ja2VyIHBzIC0tZm9ybWF0ICd7ey5OYW1lc319IHt7LlN0YXR1c319JyB8IGdyZXAgeXRwcmlqYXZhCmRvY2tlciBsb2dzIHl0cHJpamF2YS10dW5lbCAyPiYxIHwgZ3JlcCAtdiB0cnljbG91ZGZsYXJlIHwgdGFpbCAtNiB8IGN1dCAtYzEtMTYwCmRvY2tlciBsb2dzIHl0cHJpamF2YSAyPiYxIHwgdGFpbCAtNSB8IGN1dCAtYzEtMjAwCmRvY2tlciBleGVjIHl0cHJpamF2YSBzaCAtYyAnY29tbWFuZCAtdiB3ZWJzb2NraWZ5IHgxMXZuYzsgcHMgYXV4IHwgZ3JlcCAtYyAiW3ddZWJzb2NraWZ5XHxbeF0xMXZuY1x8W2NdaHJvbWl1bSI7IHB5dGhvbjMgLWMgImltcG9ydCB1cmxsaWIucmVxdWVzdDtwcmludCh1cmxsaWIucmVxdWVzdC51cmxvcGVuKFwiaHR0cDovL2xvY2FsaG9zdDo2MDgwL3ZuYy5odG1sXCIpLnN0YXR1cykiJyAyPiYxIHwgdGFpbCAtNAo=' | base64 -d > dg.sh
+            ssh -i ~/.ssh/tv root@"$TV_SERVER" 'bash -s' < dg.sh || true
+          fi
           if [ "${{ inputs.prijava }}" = "da" ]; then
             ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cd /opt/prestonica/tv && timeout 240 docker compose exec -T objave python3 -m objave.objave prijava 2>&1 | grep -v -i "dbus\|gpu\|fontconfig" | tail -25' || true
           fi
