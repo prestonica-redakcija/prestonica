@@ -1,16 +1,20 @@
 {% extends "base.html" %}
 {% from "macros.html" import card, row, shead, label, rcls %}
 {% block desc %}{% if meta.uvod %}{{ meta.uvod }}{% else %}{{ meta.naziv }}: najnovije vesti danas iz Srbije i Beograda, analize i hronologija na portalu {{ portal.ime }}.{% endif %}{% endblock %}
-{% block main %}
-<section class="sec-hero r-{{ key }}">
-  <span class="sec-ring" aria-hidden="true"></span>
-  <div>
-    <span class="eyebrow">{% if key in rubrike %}Rubrika{% else %}Grad{% endif %}</span>
-    <h1>{{ meta.naziv }}</h1>
-    <p>{{ items|length + (1 if lead else 0) }} tekstova · osvežava se na svakih {{ portal.osvezavanje_minuta }} minuta</p>
+{% block podnav %}
+<section class="rh r-{{ key }}" aria-label="{{ meta.naziv }}">
+  <div class="wrap rh-in">
+    <div class="rh-top"><span class="rh-e">{% if key in rubrike %}Rubrika{% elif key == 'analiza' %}Autorski tekstovi{% else %}Grad{% endif %}</span><span class="rh-ak">{% if key in rubrike %}<a class="rh-tr" href="{{ root }}pretraga.html?s={{ key }}">Pretraži rubriku</a>{% else %}<a class="rh-tr" href="{{ root }}pretraga.html?q={{ meta.naziv }}">Pretraži</a>{% endif %}<a class="rh-bc" href="{{ root }}index.html"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Naslovna</a></span></div>
+    <h1 class="rh-t">{{ meta.naziv }}</h1>
+    <p class="rh-m">{{ items|length + (1 if lead else 0) }} tekstova · osvežava se na svakih {{ portal.osvezavanje_minuta }} minuta</p>
   </div>
-  {% if key in rubrike %}<a class="btn btn-ghost" href="{{ root }}pretraga.html?s={{ key }}">Pretraži rubriku</a>{% else %}<a class="btn btn-ghost" href="{{ root }}pretraga.html?q={{ meta.naziv }}">Pretraži</a>{% endif %}
 </section>
+{% set pk = (portal.podkategorije or {}).get(key) %}{% if pk and lead %}
+<div class="rh-tw"><div class="wrap"><nav class="rh-tabs" data-rh-tabs aria-label="Podkategorije: {{ meta.naziv }}"><span class="rh-ln" aria-hidden="true"></span><button type="button" class="on" aria-pressed="true" data-k="">Sve</button>{% for naziv, reci in pk.items() %}<button type="button" aria-pressed="false" data-k="{{ reci|join('|') }}">{{ naziv }}</button>{% endfor %}</nav></div></div>
+{% endif %}
+{% endblock %}
+{% block main %}
+<p class="rh-prazno" data-rh-prazno hidden>U ovoj podkategoriji trenutno nema tekstova. <button type="button" data-rh-sve>Prikaži sve</button></p>
 
 {% if lead %}
 <div class="layout">

@@ -69,11 +69,18 @@
       <span class="m5-motto m5-motto-l"><small>Najvažnije vesti iz Srbije</small><em>Bez buke.</em></span>
     </div>
     <a class="logo" href="{{ root }}index.html" aria-label="{{ portal.ime }}, naslovna">{{ portal.ime|upper }}<i>.</i></a>
-    {% if brojke and brojke.p %}{% macro bf(n) %}{{ '{:,}'.format(n|int).replace(',', '.') }}{% endmacro %}<div class="mbr" data-brojke="{{ root }}brojke.json" aria-label="Prestonica u brojkama">
-      <span class="mbr-i" title="Pregledi videa: YouTube ukupno + Instagram poslednjih 30 dana"><span class="mbr-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="11" height="11"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><b data-k="v">{{ bf(brojke.v) }}</b><small>Video, sve mreže</small></span>
-      <span class="mbr-i" title="Pročitani tekstovi na portalu od 19. novembra 2026."><span class="mbr-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></span><b data-k="p">{{ bf(brojke.p) }}</b><small>Portal, čitanja</small></span>
-      <span class="mbr-i" title="Ukupni pregledi YouTube kanala"><span class="mbr-ic mbr-yt" aria-hidden="true">{{ ico('youtube', 12) }}</span><b data-k="y">{{ bf(brojke.y) }}</b><small>YouTube</small></span>
-    </div>{% endif %}
+    <div class="mdok">
+      <ul class="dk" aria-label="Prestonica na mrežama">
+        {% for k, naziv, nalog in [('instagram','Instagram','@prestonica.rs'),('youtube','YouTube','@prestonica'),('x','X','@Prestonicars'),('tiktok','TikTok','@prestonica.rs')] %}{% if mr[k] %}<li><a class="dk-b dk-{{ k }}" href="{{ mr[k] }}" target="_blank" rel="noopener me" data-mprev="{{ k }}" data-naziv="{{ naziv }}" data-nalog="{{ nalog }}" aria-label="{{ naziv }}: poslednje objave" aria-expanded="false" aria-controls="mprev" title="{{ naziv }}">{{ ico(k, 18) }}</a></li>{% endif %}{% endfor %}
+        {% set kt = portal.kontakt or {} %}{% set dk_ost = [('facebook','Facebook', mr.facebook),('linkedin','LinkedIn', mr.linkedin),('whatsapp','WhatsApp', ('https://wa.me/' ~ mr.whatsapp) if mr.whatsapp else ''),('telefon','Telefon', ('tel:' ~ kt.telefon|replace(' ', '')) if kt.telefon else '')] %}
+        {% for k, naziv, href in dk_ost if href %}<li><a class="dk-b dk-{{ k }}" href="{{ href }}"{% if k != 'telefon' %} target="_blank" rel="noopener"{% endif %} aria-label="{{ naziv }}" title="{{ naziv }}">{{ ico(k, 18) }}</a></li>{% endfor %}
+        {% set dk_us = dk_ost|rejectattr(2)|list %}{% if dk_us %}<li class="dk-us" aria-label="Uskoro">{% for k, naziv, href in dk_us %}<span class="dk-b dk-soon dk-{{ k }}" role="img" aria-label="{{ naziv }}, uskoro" title="{{ naziv }} · uskoro">{{ ico(k, 17) }}</span>{% endfor %}</li>{% endif %}
+      </ul>
+      <div class="mprev" id="mprev" data-src="{{ root }}mreze.json" role="region" aria-label="Poslednje objave na mrežama" hidden><div class="mprev-in"><div class="mprev-box">
+        <div class="mp-head"><span class="mp-ic" aria-hidden="true"></span><span class="mp-who"><b></b><small></small></span><a class="mp-go" target="_blank" rel="noopener"><span>Otvori</span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button class="mp-x" type="button" aria-label="Zatvori pregled"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        <div class="mp-track" tabindex="0"></div>
+      </div></div></div>
+    </div>
     <div class="m5-wing m5-r">
       <span class="m5-motto m5-motto-r"><small>Nezavisno · Beograd · 24/7</small><em>Bez kompromisa.</em></span>
       <span class="m5-rule" aria-hidden="true"></span>
@@ -99,20 +106,6 @@
       <a class="nav-a nav-uz {% if active == 'uzivo' %}on{% endif %}" href="{{ root }}uzivo.html"><i class="nav-uz-dot" aria-hidden="true"></i>Uživo</a>
     </div>
   </nav>
-  <div class="mdok">
-    <div class="wrap mdok-in">
-      <ul class="dk" aria-label="Prestonica na mrežama">
-        {% for k, naziv, nalog in [('instagram','Instagram','@prestonica.rs'),('youtube','YouTube','@prestonica'),('x','X','@Prestonicars'),('tiktok','TikTok','@prestonica.rs')] %}{% if mr[k] %}<li><a class="dk-b dk-{{ k }}" href="{{ mr[k] }}" target="_blank" rel="noopener me" data-mprev="{{ k }}" data-naziv="{{ naziv }}" data-nalog="{{ nalog }}" aria-label="{{ naziv }}: poslednje objave" aria-expanded="false" aria-controls="mprev" title="{{ naziv }}">{{ ico(k, 18) }}</a></li>{% endif %}{% endfor %}
-        {% set kt = portal.kontakt or {} %}{% set dk_ost = [('facebook','Facebook', mr.facebook),('linkedin','LinkedIn', mr.linkedin),('whatsapp','WhatsApp', ('https://wa.me/' ~ mr.whatsapp) if mr.whatsapp else ''),('telefon','Telefon', ('tel:' ~ kt.telefon|replace(' ', '')) if kt.telefon else '')] %}
-        {% for k, naziv, href in dk_ost if href %}<li><a class="dk-b dk-{{ k }}" href="{{ href }}"{% if k != 'telefon' %} target="_blank" rel="noopener"{% endif %} aria-label="{{ naziv }}" title="{{ naziv }}">{{ ico(k, 18) }}</a></li>{% endfor %}
-        {% set dk_us = dk_ost|rejectattr(2)|list %}{% if dk_us %}<li class="dk-us" aria-label="Uskoro">{% for k, naziv, href in dk_us %}<span class="dk-b dk-soon dk-{{ k }}" role="img" aria-label="{{ naziv }}, uskoro" title="{{ naziv }} · uskoro">{{ ico(k, 17) }}</span>{% endfor %}</li>{% endif %}
-      </ul>
-      <div class="mprev" id="mprev" data-src="{{ root }}mreze.json" role="region" aria-label="Poslednje objave na mrežama" hidden><div class="mprev-in"><div class="mprev-box">
-        <div class="mp-head"><span class="mp-ic" aria-hidden="true"></span><span class="mp-who"><b></b><small></small></span><a class="mp-go" target="_blank" rel="noopener"><span>Otvori</span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button class="mp-x" type="button" aria-label="Zatvori pregled"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
-        <div class="mp-track" tabindex="0"></div>
-      </div></div></div>
-    </div>
-  </div>
 </header>
 <section class="sada sada--c" data-sada{% if not active or active == 'naslovna' %} data-ekran{% endif %} data-src="{{ root }}sada.json" data-rub="{{ active or '' }}" aria-label="Srbija sada">
   <div class="sada-aur" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -134,6 +127,7 @@
     {% if not active or active == 'naslovna' %}<div class="sada-teme" data-sada-teme hidden><p class="st-h">Po temama, sada</p><ol class="st-row"></ol></div>{% endif %}
   </div>
 </section>
+{% block podnav %}{% endblock %}
 {% if ticker %}
 <div class="wrap">
   <div class="ticker" role="region" aria-label="Najnovije ukratko">

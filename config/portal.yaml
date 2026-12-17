@@ -185,3 +185,45 @@ beograd:
   # vest sa samo rečju "Beograd" ne ide na stranicu ako je državna ili diplomatska (npr. "ambasador u Beogradu")
   drzavno: [skupstin, vlad, ambasad, izaslan, misij, ministar, predsednik, premijer, mandatar, savet evrope, evropsk, eu , nato, tuzilast, tužilašt,
             sud , suda, ekspo, rik , izbor, kandidat, stranka, stranke, sns, studentska lista, britan, nemack, nemač, ameri, rusij, kin]
+
+# Podkategorije na vrhu rubrike (telefon, Daniel 17.12.2026): jezičci filtriraju tekstove na strani bez učitavanja.
+# Reči se porede bez kvačica, od početka reči ("rec=" = cela reč); jezičak bez nijednog teksta se ne prikazuje.
+podkategorije:
+  beograd:
+    Saobraćaj: [saobracaj, gsp, autobus, tramvaj, trolejbus, metro, most, gužv, guzv, autoput, obilaznic, parking, bg bus]
+    Gradska vlast: [gradonacelnik, gradonačelnik, gradsko vec, gradsko već, skupstina grada, skupština grada, opstin, opštin, sapic, šapić, budzet grada, budžet grada]
+    Komunalije: [struj, voda, vode, vodu, vodom, vodovod, grejanj, toplan, beogradske elektrane, eps, kanalizacij, smec, smeć, cistoc, čistoć, gas]
+    Događaji: [koncert, festival, izlozb, izložb, manifestacij, docek, doček, sajam, proslav]
+  politika:
+    Vlada: [vlada, vlade, vladu, vladom, vladi=, vladin, ministar, ministark, premijer, mandatar]
+    Predsednik: [vucic, vučić, predsednik srbij, predsednik republik]
+    Opozicija: [opozicij, ssp, nps, nls, dss, zeleno-lev, kreni-promeni, novi dds, studentsk]
+    Skupština: [skupstin, skupštin, poslanik, poslanic, sednic, narodna skupstina]
+    Izbori: [izbor, rik=, glasanj, kandidat, biračk, birack, potpis]
+  ekonomija:
+    Cene: [cena, cene, cenu, cenam, cenovnik, poskup, pojeftin, inflacij, potrosac, potrošač]
+    Plate i penzije: [plat, penzij, zarad, minimalac, minimaln]
+    Banke i kurs: [bank, nbs, narodna banka, kamat, kurs, kredit, depozit, dinar, evro=, evra, evrima]
+    Energija: [struj, gas, eps, nis=, gorivo, benzin, dizel, naft]
+  drustvo:
+    Zdravlje: [zdravlj, bolnic, lekar, lekovi, virus, grip, epidemij, rfzo]
+    Obrazovanje: [skol, škol, ucenik, učenik, student, fakultet, nastav, prosvet, univerzitet]
+    Vreme: [vremensk, sneg, kisa, kiša, poledic, temperatur, rhmz, mraz, nevrem]
+  svet:
+    Rusija i Ukrajina: [rusij, rusk, ukrajin, putin, zelensk, kijev, moskv, kremlj]
+    SAD: [amerik, americk, američk, tramp, vasington, vašington, bela kuca, bela kuća]
+    Evropa: [evropsk, brisel, nemack, nemačk, francusk, britan, eu=]
+    Region: [hrvatsk, bosn, bih, republika srpsk, crn gor, crnogor, kosov, slovenij, makedonij, zagreb, sarajev, podgoric, pristin, prištin]
+  hronika:
+    Nesreće: [nesrec, nesreć, sudar, udes, pogin, povređen, povreden, pozar, požar, eksplozij]
+    Uhapšeni: [uhapsen, uhapšen, hapsen, hapšen, privoden, priveden, pritvor, policij, mup]
+    Sud: [sud=, suda, sudu, sudsk, sudij, tuzilast, tužilašt, presud, optuz, optuž, sudjenj, suđenj]
+  sport:
+    Fudbal: [fudbal, zvezd, partizan, superlig, liga sampion, liga šampion, liga konferencij, liga evrop, fifa, uefa, gol]
+    Košarka: [kosark, košark, evrolig, euroleague, nba, aba lig]
+    Tenis: [tenis, djokovic, đoković, atp, wta, grend slem]
+  kultura:
+    Film: [film, bioskop, festival, fest]
+    Muzika: [koncert, muzik, album, pevac, pevač, pevačic]
+    Knjige: [knjig, pisac, pisc, roman, sajam knjig]
+    Pozorište: [pozorist, pozorišt, predstava, predstave, predstavu, glumac, glumic]
