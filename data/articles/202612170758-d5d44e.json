@@ -40,7 +40,7 @@
   "vreme beograd danas"
  ],
  "published": "2026-12-17T06:58:31.409671+00:00",
- "updated": "2026-12-17T08:12:51.850448+00:00",
+ "updated": "2026-12-17T08:42:42.303438+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -65,13 +65,20 @@
    "url": "https://beta.rs/content/257847-vremenska-prognoza-za-cetvrtak-17-decembar-danas-suncano-do-14-stepeni",
    "title": "Vremenska prognoza za četvrtak, 17. decembar: Danas sunčano do 14 stepeni",
    "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635417/prolece-usred-zime-od-ovog-dana-ce-biti-i-do-20-stepeni",
+   "title": "Proleće usred zime, od ovog dana će biti i do 20 stepeni! Nadprosečno topla završnica decembra, prognoza po danima",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Vremenska prognoza za četvrtak, 17. decembar: Danas sunčano do 14 stepeni",
   "Proleće u Srbiji usred decembra, temperature ovog datuma skaču i do neverovatnih 20 stepeni: RHMZ objavio prognozu, jedan detalj za vikend posebno iznenađuje",
   "Temperature ovog datuma skaču i do 20 stepeni: Imaćemo proleće usred decembra, nova prognoza RHMZ",
-  "Vremenska prognoza za četvrtak, 17. decembar: Danas sunčano do 14 stepeni"
+  "Vremenska prognoza za četvrtak, 17. decembar: Danas sunčano do 14 stepeni",
+  "Proleće usred zime, od ovog dana će biti i do 20 stepeni! Nadprosečno topla završnica decembra, prognoza po danima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,6 +90,6 @@
   "local": true,
   "alt": "RHMZ: do kraja nedelje toplije od proseka, u nedelju do 20 stepeni na zapadu Srbije"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
