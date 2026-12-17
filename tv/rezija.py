@@ -1132,12 +1132,18 @@ class Reprize:
     def osvezi(self):
         if time.time() - self.d.get("osvezeno", 0) < (900 if self.d.get("red") else 300):
             return
+        if time.time() < self.d.get("blok_do", 0):
+            return                       # YouTube je tražio "nisam bot": ne kucamo dok ne prođe pauza
         self.d["osvezeno"] = time.time()
+        neusp = {k: v for k, v in self.d.get("neuspeh", {}).items() if time.time() - v < 6 * 3600}
+        self.d["neuspeh"] = neusp
         ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
               "media": "http://search.yahoo.com/mrss/"}
         granica = sad() - timedelta(hours=self.SATI)
         red = {r["id"]: r for r in self.d.get("red", [])}
         for cid, potpis, kratko in KANALI[:2]:            # Narodna skupština, Grad Beograd
+            if time.time() < self.d.get("blok_do", 0):
+                break
             try:
                 sadrzaj = DN.rss_xml(cid)
                 if not sadrzaj:
@@ -1146,7 +1152,7 @@ class Reprize:
                     vid, nas = e.findtext("yt:videoId", namespaces=ns), e.findtext("a:title", namespaces=ns) or ""
                     op = latinica(e.findtext("media:group/media:description", namespaces=ns) or "")
                     kad = datetime.fromisoformat(e.findtext("a:published", namespaces=ns))
-                    if kad < granica or vid in red or vid in self.d["gotovo"]:
+                    if kad < granica or vid in red or vid in self.d["gotovo"] or vid in neusp:
                         continue
                     if not re.search(r"седниц|sednic|одбор|odbor|скупштин|skup[sš]tin|заседањ|zasedanj", nas, re.I):
                         continue
@@ -1155,7 +1161,14 @@ class Reprize:
                                        capture_output=True, text=True, timeout=90)
                     dur, ls, ts = ((o.stdout or "").strip().splitlines() or ["||"])[-1].split("|")[:3]
                     if o.returncode or not re.fullmatch(r"[\d.]+", dur or ""):
-                        log.info("Reprize: %s nema trajanje (%s)", vid, (o.stderr or "").strip()[-160:])
+                        greska = (o.stderr or "").strip()
+                        log.info("Reprize: %s nema trajanje (%s)", vid, greska[-160:])
+                        if re.search(r"not a bot|cookies", greska, re.I):
+                            # svaki novi pokušaj samo produžava blokadu IP adrese: pauza 1 h za sve snimke
+                            self.d["blok_do"] = time.time() + 3600
+                            log.warning("Reprize: YouTube traži potvrdu da nismo bot, pauza 1 h")
+                            break
+                        neusp[vid] = time.time()
                         continue
                     if ls in ("is_live", "is_upcoming") or float(dur) < 300:
                         continue
