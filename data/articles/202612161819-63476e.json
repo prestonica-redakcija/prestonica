@@ -39,7 +39,7 @@
   "srbi na severu kosova"
  ],
  "published": "2026-12-16T17:19:53.218534+00:00",
- "updated": "2026-12-17T14:25:02.906695+00:00",
+ "updated": "2026-12-17T14:40:02.324021+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
@@ -52,11 +52,25 @@
    "url": "https://kossev.info/so-severna-mitrovica-o-politicko-bezbednosnoj-situaciji-radojevic-predstavio-15-spornih-slucajeva-razlicite-ocene-odbornika-najavljena-deklaracija/",
    "title": "SO Severna Mitrovica o političko-bezbednosnoj situaciji: Radojević predstavio 15 spornih slučajeva, različite ocene odbornika, najavljena deklaracija",
    "spektar": "centar"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/srpski-i-albanski-odbornici-razlicito-o-bezbednosti-u-severnoj-mitrovici-polemika-i-o-martovskom-nasilju-2004-godine/",
+   "title": "Srpski i albanski odbornici različito o bezbednosti u Severnoj Mitrovici, polemika i o martovskom nasilju 2004. godine",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/politika/so-severna-mitrovica-odbornici-vlasti-i-opozicije-pripremaju-zajednicku-deklaraciju",
+   "title": "SO Severna Mitrovica: Odbornici vlasti i opozicije pripremaju zajedničku deklaraciju o bezbednosnoj situaciji",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Radojević sa zamenikom komandanta Kfora o bezbednosnoj situaciji u Severnoj Mitrovici",
-  "SO Severna Mitrovica o političko-bezbednosnoj situaciji: Radojević predstavio 15 spornih slučajeva, različite ocene odbornika, najavljena deklaracija"
+  "SO Severna Mitrovica o političko-bezbednosnoj situaciji: Radojević predstavio 15 spornih slučajeva, različite ocene odbornika, najavljena deklaracija",
+  "Srpski i albanski odbornici različito o bezbednosti u Severnoj Mitrovici, polemika i o martovskom nasilju 2004. godine",
+  "SO Severna Mitrovica: Odbornici vlasti i opozicije pripremaju zajedničku deklaraciju o bezbednosnoj situaciji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,6 +82,6 @@
   "local": true,
   "alt": "Radojević razgovarao sa zamenikom komandanta Kfora o bezbednosti u Severnoj Mitrovici"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
