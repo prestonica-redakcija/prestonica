@@ -47,7 +47,7 @@
   "gašić jtok iskaz"
  ],
  "published": "2026-12-17T12:11:00.253005+00:00",
- "updated": "2026-12-17T12:11:00.253005+00:00",
+ "updated": "2026-12-17T12:25:49.992211+00:00",
  "sources": [
   {
    "name": "B92",
@@ -66,12 +66,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4453468-ugljesa-mrdic-dao-iskaz-u-jtok-u-zbog-barica-trazio-da-se-u-istragu-ukljuce-i-istrazitelji-iz-evropske-unije",
    "title": "Uglješa Mrdić dao iskaz u JTOK-u zbog Bariča: Tražio da se u istragu uključe i istražitelji iz Evropske unije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1681680/mrdic-dao-izjavu-jtok-svojstvu-gradjanina-govorio-zahtevu-istragu-nesreci-baricu-ukljuci",
+   "title": "MRDIĆ DAO IZJAVU U JTOK U SVOJSTVU GRAĐANINA: Govorio o zahtevu da se u istragu o nesreći u Bariču uključi EU",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Nakon Gašića iskaz u JTOK dao i Mrdić",
   "MRDIĆ DAO IZJAVU U JTOK U SVOJSTVU GRAĐANINA: Govorio o zahteua da se u istragu o nesreći u Bariču uključi EU",
-  "Uglješa Mrdić dao iskaz u JTOK-u zbog Bariča: Tražio da se u istragu uključe i istražitelji iz Evropske unije"
+  "Uglješa Mrdić dao iskaz u JTOK-u zbog Bariča: Tražio da se u istragu uključe i istražitelji iz Evropske unije",
+  "MRDIĆ DAO IZJAVU U JTOK U SVOJSTVU GRAĐANINA: Govorio o zahtevu da se u istragu o nesreći u Bariču uključi EU"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,5 +97,7 @@
    "ozbiljnost": "srednja",
    "opis": "Vladimir Gajić se razlikuje od češće verzije Vladimir Garić (17 tekstova)"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
