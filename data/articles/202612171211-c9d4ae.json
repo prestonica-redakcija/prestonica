@@ -40,7 +40,7 @@
   "beograd obrenovac autobus danas"
  ],
  "published": "2026-12-17T11:11:26.181224+00:00",
- "updated": "2026-12-17T11:11:26.181224+00:00",
+ "updated": "2026-12-17T11:26:16.863197+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,32 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4453412-aktuelni-rezim-javnog-prevoza-na-teritoriji-opstine-obrenovac",
    "title": "Aktuelni režim javnog prevoza na teritoriji opštine Obrenovac",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307260/aktuelni-rezim-javnog-prevoza-na-teritoriji-opstine-obrenovac/vest",
+   "title": "Aktuelni režim javnog prevoza na teritoriji opštine Obrenovac",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/opstina-obrenovac-u-toku-provera-trasa-javnog-prevoza-privremeni-rezim-saobracaja-i-dalje-na-snazi",
+   "title": "Opština Obrenovac: U toku provera trasa javnog prevoza, privremeni režim saobraćaja i dalje na snazi",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10194729/koji-autobusi-i-kuda-sada-idu-do-obrenovca",
+   "title": "KUDA I KOJI AUTOBUSI SADA IDU DO OBRENOVCA: U toku pregled trasa javnog prevoza zbog uspostavljanja redovnih linija",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Obrenovac: U toku pregled trasa javnog prevoza zbog uspostavljanja redovnih linija",
-  "Aktuelni režim javnog prevoza na teritoriji opštine Obrenovac"
+  "Aktuelni režim javnog prevoza na teritoriji opštine Obrenovac",
+  "Aktuelni režim javnog prevoza na teritoriji opštine Obrenovac",
+  "Opština Obrenovac: U toku provera trasa javnog prevoza, privremeni režim saobraćaja i dalje na snazi",
+  "KUDA I KOJI AUTOBUSI SADA IDU DO OBRENOVCA: U toku pregled trasa javnog prevoza zbog uspostavljanja redovnih linija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +89,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Obrenovac: pregled trasa javnog prevoza, linije 860 privremeno saobraćaju izmenjenim trasama"
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
