@@ -38,7 +38,7 @@
   "barič eksplozija krušik"
  ],
  "published": "2026-12-17T10:56:41.244873+00:00",
- "updated": "2026-12-17T11:11:26.181224+00:00",
+ "updated": "2026-12-17T11:41:09.527065+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -75,6 +75,24 @@
    "url": "https://n1info.rs/vesti/manji-pozar-na-trafo-stanici-u-krugu-krusika/",
    "title": "Manji požar na trafo-stanici u krugu Krušika",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635461/izbio-pozar-u-krusiku",
+   "title": "Izbio požar u Krušiku! Na terenu šest vatrogasnih vozila",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10194751/kratak-spoj-na-trafostanici-u-kursiku",
+   "title": "OTKRIVENO ŠTA JE IZAZVALO POŽAR U KRUŠIKU: Vatrogasci i radnik elektrodistribucije izašli na teren - Evo šta se desilo",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307264/kratki-spoj-na-trafo-stanici-u-krugu-krusika-sumnja-se-da-su-ga-izazvale-ptice/vest",
+   "title": "Kratki spoj na trafo stanici u krugu Krušika, sumnja se da su ga izazvale ptice",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -83,7 +101,10 @@
   "POŽAR U KRUŠIKU: Šest vatrogasnih kamiona na terenu",
   "Izbio požar u krugu fabrike „Krušik“: Vatrogasne ekipe odmah na terenu, šest kamiona gasi vatru, čeka se uzrok",
   "Izbio požar u Krušiku; Vatrogasci na terenu, deo Valjeva bez struje VIDEO",
-  "Manji požar na trafo-stanici u krugu Krušika"
+  "Manji požar na trafo-stanici u krugu Krušika",
+  "Izbio požar u Krušiku! Na terenu šest vatrogasnih vozila",
+  "OTKRIVENO ŠTA JE IZAZVALO POŽAR U KRUŠIKU: Vatrogasci i radnik elektrodistribucije izašli na teren - Evo šta se desilo",
+  "Kratki spoj na trafo stanici u krugu Krušika, sumnja se da su ga izazvale ptice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +117,6 @@
   "alt": "RV trailer on road",
   "link": "https://unsplash.com/@connorbetts"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
