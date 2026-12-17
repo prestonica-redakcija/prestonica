@@ -1,12 +1,13 @@
 # Prestonica TV: videoteka (tv/videoteka.py) na serveru. Pokreće se ručno.
 #   spisak            događaji koje videoteka zna, sa statusom i linkom završne verzije
 #   obradi <id>       montira i otprema jedan događaj odmah (YouTube id zvaničnog snimka)
+#   ponovo <id>       nova završna verzija već otpremljenog (stara ostaje)
 #   javno             posle odobrenja: sve završne verzije i plejliste javno, sirovi prenosi neizlistani
 name: Prestonica TV videoteka
 on:
   workflow_dispatch:
     inputs:
-      radnja: { description: "spisak | obradi | javno", default: "spisak" }
+      radnja: { description: "spisak | obradi | ponovo | javno", default: "spisak" }
       id: { description: "YouTube id (za obradi)", default: "" }
 jobs:
   videoteka:
@@ -20,9 +21,9 @@ jobs:
           RADNJA: ${{ inputs.radnja }}
           VID: ${{ inputs.id }}
         run: |
-          case "$RADNJA" in spisak|obradi|javno) ;; *) echo "::error::nepoznata radnja"; exit 1;; esac
+          case "$RADNJA" in spisak|obradi|javno) ;; ponovo) RADNJA="obradi"; PONOVO="--ponovo";; *) echo "::error::nepoznata radnja"; exit 1;; esac
           VID=${VID//[^A-Za-z0-9_-]/}
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T videoteka python3 /tv/videoteka.py $RADNJA $VID; docker compose logs --tail 60 videoteka" \
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T videoteka python3 /tv/videoteka.py $RADNJA $VID ${PONOVO:-}; docker compose logs --tail 60 videoteka" \
             | sed -E 's#(https?://)[^/@ ]+@#\1***@#g'
