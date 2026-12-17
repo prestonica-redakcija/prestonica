@@ -42,7 +42,7 @@
   "temperatura beograd narednih dana"
  ],
  "published": "2026-12-17T09:57:12.310685+00:00",
- "updated": "2026-12-17T09:57:12.310685+00:00",
+ "updated": "2026-12-17T11:56:07.078110+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -55,11 +55,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1635411/kakvo-nas-vreme-ceka-do-nove-godine-i-u-januaru",
    "title": "Evo kakvo nas vreme čeka do Nove godine i u januaru: Zima popušta, neće biti onako kako smo očekivali!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/hronika/narednih-dana-toplije-5/",
+   "title": "Narednih dana toplije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Umesto snega i hladnoće u Srbiji do Nove godine potpuno drugačije vreme: Evo kakvo će vreme biti do Nove godine i u januaru",
-  "Evo kakvo nas vreme čeka do Nove godine i u januaru: Zima popušta, neće biti onako kako smo očekivali!"
+  "Evo kakvo nas vreme čeka do Nove godine i u januaru: Zima popušta, neće biti onako kako smo očekivali!",
+  "Narednih dana toplije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
   "local": false,
   "alt": "city buildings near body of water during daytime",
   "link": "https://unsplash.com/@ljubazarkovic"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
