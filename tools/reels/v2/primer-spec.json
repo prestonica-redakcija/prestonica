@@ -60,7 +60,9 @@
      "sub": "još 68 dana",
      "t": 8.0
     }
-   }
+   },
+   "mesto": "Beograd",
+   "kratko": "Ko je mandatar"
   },
   {
    "rubrika": "Ekonomija",
@@ -106,7 +108,9 @@
      "t": 7.5,
      "blokova": 20
     }
-   }
+   },
+   "mesto": "Beograd",
+   "kratko": "EPS i restrikcije struje"
   },
   {
    "rubrika": "Hronika",
@@ -149,7 +153,9 @@
       9.2
      ]
     ]
-   }
+   },
+   "mesto": "Obrenovac",
+   "kratko": "Napadi u Obrenovcu"
   },
   {
    "rubrika": "Svet",
@@ -199,7 +205,13 @@
      "sub": "Cilj: oko 200 bunkera do kraja 2027.",
      "t": 8.9
     }
-   }
+   },
+   "mesto": "Talin",
+   "kratko": "Estonija i rovovi",
+   "ll": [
+    24.75,
+    59.44
+   ]
   }
  ]
 }
