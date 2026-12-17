@@ -42,10 +42,22 @@
  "updated": "2026-12-17T21:11:38.902115+00:00",
  "sources": [
   {
-   "name": "Beta",
-   "url": "https://beta.rs/content/257799-uefa-donira-350-000-evra-zrtvama-tragedije-u-baricu",
-   "title": "Uefa donira 350.000 evra žrtvama tragedije u Bariču",
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307232/fudbalski-klub-tsc-donira-milion-dinara-za-pogodene-tragedijom-u-baricu/vest",
+   "title": "Fudbalski klub TSC donira milion dinara za pogođene tragedijom u Bariču",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/fudbal/4453370-kapa-dole-fudbalski-klub-tsc-donira-milion-dinara-za-pogodjene-tragedijom-u-baricu",
+   "title": "Kapa dole: Fudbalski klub TSC donira milion dinara za pogođene tragedijom u Bariču",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/politika/kraljevo-izdvaja-pet-miliona-dinara-za-pomoc-stanovnicima-barica/",
+   "title": "Kraljevo izdvaja pet miliona dinara za pomoć stanovnicima Bariča",
+   "spektar": "opozicija"
   },
   {
    "name": "Danas",
@@ -60,22 +72,10 @@
    "spektar": "opozicija"
   },
   {
-   "name": "Večernje novosti",
-   "url": "https://www.novosti.rs/sport/fudbal/1681328/uefa-donirala-350-000-evra-baric",
-   "title": "UEFA donirala 350.000 evra za Barič!",
-   "spektar": "vlast"
-  },
-  {
    "name": "Sportske.net",
    "url": "https://sportske.net/vest/domaci-fudbal/uefa-donira-350-000-evra-za-baric-590437",
    "title": "UEFA donira 350.000 evra za pomoć žrtvama u Bariču",
    "spektar": "centar"
-  },
-  {
-   "name": "Telegraf",
-   "url": "https://www.telegraf.rs/sport/fudbal/4452804-uefa-donira-350000-evra-posle-tragedije-u-baricu",
-   "title": "UEFA donirala 350.000 evra posle tragedije u Bariču!",
-   "spektar": "vlast"
   },
   {
    "name": "Tanjug",
@@ -96,16 +96,46 @@
    "spektar": "centar"
   },
   {
-   "name": "N1",
-   "url": "https://n1info.rs/video/sport/uefa-donira-350000-evra-zrtvama-tragedije-u-baricu/",
-   "title": "Uefa donira 350.000 evra žrtvama tragedije u Bariču",
-   "spektar": "opozicija"
-  },
-  {
    "name": "Beta",
    "url": "https://beta.rs/content/257796-dve-zidinove-kompanije-u-srbiji-donirale-dva-miliona-evra-za-pomoc-stanovnicima-barica",
    "title": "Dve Ziđinove kompanije u Srbiji donirale dva miliona evra za pomoć stanovnicima Barića",
    "spektar": "centar"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/drustvo/uefa-izdvojila-350000-evra-za-pomoc-stanovnicima-barica-posle-eksplozije-u-fabrici-16",
+   "title": "Uefa izdvojila 350.000 evra za pomoć stanovnicima Bariča",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/307295/holcim-srbija-donira-1000000-evra-za-baric/vest",
+   "title": "Holcim Srbija donira 1.000.000 evra za Barič",
+   "spektar": "centar"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/drustvo/eu-odobrila-srbiji-pomoc-od-60-miliona-evra-uskoro-stize-i-225-miliona-za-reforme/",
+   "title": "EU odobrila Srbiji pomoć od 60 miliona evra, uskoro stiže i 225 miliona za reforme",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257799-uefa-donira-350-000-evra-zrtvama-tragedije-u-baricu",
+   "title": "Uefa donira 350.000 evra žrtvama tragedije u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1681328/uefa-donirala-350-000-evra-baric",
+   "title": "UEFA donirala 350.000 evra za Barič!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/video/sport/uefa-donira-350000-evra-zrtvama-tragedije-u-baricu/",
+   "title": "Uefa donira 350.000 evra žrtvama tragedije u Bariču",
+   "spektar": "opozicija"
   },
   {
    "name": "KoSSev",
@@ -114,10 +144,70 @@
    "spektar": "centar"
   },
   {
-   "name": "Kosovo Online",
-   "url": "https://www.kosovo-online.com/vesti/drustvo/uefa-izdvojila-350000-evra-za-pomoc-stanovnicima-barica-posle-eksplozije-u-fabrici-16",
-   "title": "Uefa izdvojila 350.000 evra za pomoć stanovnicima Bariča",
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/fudbal/10194711/klub-iz-druge-lige-tsc-spremio-veliku-donaciju-za-baric",
+   "title": "KLUB IZ DRUGE LIGE SPREMIO VELIKU DONACIJU ZA BARIČ: Prelep gest i milionska suma za ugrožene",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/fudbal/4452804-uefa-donira-350000-evra-posle-tragedije-u-baricu",
+   "title": "UEFA donirala 350.000 evra posle tragedije u Bariču!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/zabava/sudbine/koliko-je-estrada-donirala-baricu/",
+   "title": "Veliko srce estrade: Poznati donirali stotine hiljada evra porodicama iz Bariča",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10194358/bez-minuta-cutanja-za-baric",
+   "title": "SKANDAL U ATINI! SRBIJA OVO NIJE ZASLUŽILA: Grci nisu ispoštovali minut ćutanja za žrtve u Bariču iako je bio najavljen",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10194358/bez-minuta-cutanja-za-baric",
+   "title": "SKANDAL U ATINI! SRBIJA OVO NIJE ZASLUŽILA: Grci nisu ispoštovali minut ćutanja za žrtve u Bariču iako je bio najavljen",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/jetset/vesti-jetset/4453473-rekao-bih-sram-vas-bilo-ali-necu-glumac-se-oglasio-iz-unistene-kuce-u-baricu-pet-dana-cekaju-pomoc",
+   "title": "\"Rekao bih sram vas bilo, ali neću\": Glumac se oglasio iz uništene kuće u Bariču, pet dana čekaju pomoć",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ponos-ne-bi-skodilo-da-se-u-istrazi-uzroka-tragedije-u-baricu-zatrazi-pomoc/",
+   "title": "Ponoš: Ne bi škodilo da se u istrazi uzroka tragedije u Bariču zatraži pomoć",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/257907-eksplozija-u-baricu-ponos-trazi-medunarodnu-pomoc-u-istrazi",
+   "title": "Eksplozija u Bariču: Ponoš traži međunarodnu pomoć u istrazi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Fudbal/a2327988/navijaci-trabzona-nisu-postovali-minut-cutanja-za-baric.html",
+   "title": "Ružan gest Turaka na Marakani: Nisu poštovali minut ćutanja za Barič",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/fudbal/sramota-turaka-na-marakani-nisu-ispostovali-minut-cutanja-za-baric/",
+   "title": "Sramota Turaka na \"Marakani\", nisu ispoštovali minut ćutanja za Barič",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/ponos-ne-bi-skodilo-da-se-u-istrazi-uzroka-eksplozije-u-baricu-zatrazi-pomoc/",
+   "title": "Ponoš: Ne bi škodilo da se u istrazi uzroka eksplozije u Bariču zatraži pomoć",
+   "spektar": "opozicija"
   },
   {
    "name": "Sport Klub",
@@ -138,28 +228,10 @@
    "spektar": "opozicija"
   },
   {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10194358/bez-minuta-cutanja-za-baric",
-   "title": "SKANDAL U ATINI! SRBIJA OVO NIJE ZASLUŽILA: Grci nisu ispoštovali minut ćutanja za žrtve u Bariču iako je bio najavljen",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10194358/bez-minuta-cutanja-za-baric",
-   "title": "SKANDAL U ATINI! SRBIJA OVO NIJE ZASLUŽILA: Grci nisu ispoštovali minut ćutanja za žrtve u Bariču iako je bio najavljen",
-   "spektar": "vlast"
-  },
-  {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4453183-zasto-mec-panatinaikos-zvezda-nije-poceo-minutom-cutanja-zbog-tragedije-u-baricu",
    "title": "Zašto meč Panatinaikos - Zvezda nije počeo minutom ćutanja zbog tragedije u Bariču?",
    "spektar": "vlast"
-  },
-  {
-   "name": "Ozon press",
-   "url": "https://www.ozonpress.net/politika/kraljevo-izdvaja-pet-miliona-dinara-za-pomoc-stanovnicima-barica/",
-   "title": "Kraljevo izdvaja pet miliona dinara za pomoć stanovnicima Bariča",
-   "spektar": "opozicija"
   },
   {
    "name": "Večernje novosti",
@@ -180,18 +252,6 @@
    "spektar": "vlast"
   },
   {
-   "name": "Tanjug",
-   "url": "https://www.tanjug.rs/srbija/drustvo/307232/fudbalski-klub-tsc-donira-milion-dinara-za-pogodene-tragedijom-u-baricu/vest",
-   "title": "Fudbalski klub TSC donira milion dinara za pogođene tragedijom u Bariču",
-   "spektar": "centar"
-  },
-  {
-   "name": "Telegraf",
-   "url": "https://www.telegraf.rs/sport/fudbal/4453370-kapa-dole-fudbalski-klub-tsc-donira-milion-dinara-za-pogodjene-tragedijom-u-baricu",
-   "title": "Kapa dole: Fudbalski klub TSC donira milion dinara za pogođene tragedijom u Bariču",
-   "spektar": "vlast"
-  },
-  {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/politika/10194670/zdravko-ponos-o-prebacivanju-odgovornosti-nakon-tragedije",
    "title": "\"SRAM VAS BILO!\" Ponoš o prebacivanju odgovornosti nadležnih sa jedni na druge u slučaju \"Prve iskre\": Sve karakter do karaktera!",
@@ -202,18 +262,6 @@
    "url": "https://www.danas.rs/bbc-news-serbian/zasto-nisu-saopsteni-podaci-o-zrtvama-eksplozija-u-baricu/",
    "title": "Zašto nisu saopšteni podaci o žrtvama eksplozija u Bariču",
    "spektar": "opozicija"
-  },
-  {
-   "name": "Telegraf",
-   "url": "https://www.telegraf.rs/jetset/vesti-jetset/4453473-rekao-bih-sram-vas-bilo-ali-necu-glumac-se-oglasio-iz-unistene-kuce-u-baricu-pet-dana-cekaju-pomoc",
-   "title": "\"Rekao bih sram vas bilo, ali neću\": Glumac se oglasio iz uništene kuće u Bariču, pet dana čekaju pomoć",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Tanjug",
-   "url": "https://www.tanjug.rs/ekonomija/srbija/307295/holcim-srbija-donira-1000000-evra-za-baric/vest",
-   "title": "Holcim Srbija donira 1.000.000 evra za Barič",
-   "spektar": "centar"
   },
   {
    "name": "Telegraf",
@@ -232,96 +280,6 @@
    "url": "https://www.novosti.rs/sport/fudbal/1681800/vazno-saopstenje-policije-evo-sta-porucuju-pred-mec-zvezda-trabzon",
    "title": "Važno saopštenje policije! Evo šta poručuju pred meč Zvezda - Trabzon",
    "spektar": "vlast"
-  },
-  {
-   "name": "Danas",
-   "url": "https://www.danas.rs/kultura/fondacija-mozzart-teatar-humanosti-predstave/",
-   "title": "Decembar u znaku Teatra humanosti: Dve premijere, pet glumaca i jedna važna misija",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "N1",
-   "url": "https://n1info.rs/vesti/ponos-ne-bi-skodilo-da-se-u-istrazi-uzroka-tragedije-u-baricu-zatrazi-pomoc/",
-   "title": "Ponoš: Ne bi škodilo da se u istrazi uzroka tragedije u Bariču zatraži pomoć",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Tanjug",
-   "url": "https://www.tanjug.rs/sport/fudbal/307333/humanitarna-aukcija-dresova-crvene-zvezde-i-trabzonspora-za-stradale-u-baricu/vest",
-   "title": "Humanitarna aukcija dresova Crvene zvezde i Trabzonspora za stradale u Bariču",
-   "spektar": "centar"
-  },
-  {
-   "name": "Beta",
-   "url": "https://beta.rs/content/257907-eksplozija-u-baricu-ponos-trazi-medunarodnu-pomoc-u-istrazi",
-   "title": "Eksplozija u Bariču: Ponoš traži međunarodnu pomoć u istrazi",
-   "spektar": "centar"
-  },
-  {
-   "name": "Mondo",
-   "url": "https://mondo.rs/Sport/Fudbal/a2327988/navijaci-trabzona-nisu-postovali-minut-cutanja-za-baric.html",
-   "title": "Ružan gest Turaka na Marakani: Nisu poštovali minut ćutanja za Barič",
-   "spektar": "centar"
-  },
-  {
-   "name": "Tanjug",
-   "url": "https://www.tanjug.rs/sport/fudbal/307438/odrzan-minut-cutanja-za-zrtve-tragedije-u-baricu-uoci-meca-zvezda-trabzon-u-ligi-konferencije/vest",
-   "title": "Održan minut ćutanja za žrtve tragedije u Bariču uoči meča Zvezda - Trabzon u Ligi konferencije",
-   "spektar": "centar"
-  },
-  {
-   "name": "Ozon press",
-   "url": "https://www.ozonpress.net/drustvo/eu-odobrila-srbiji-pomoc-od-60-miliona-evra-uskoro-stize-i-225-miliona-za-reforme/",
-   "title": "EU odobrila Srbiji pomoć od 60 miliona evra, uskoro stiže i 225 miliona za reforme",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Nova",
-   "url": "https://nova.rs/sport/fudbal/sramota-turaka-na-marakani-nisu-ispostovali-minut-cutanja-za-baric/",
-   "title": "Sramota Turaka na \"Marakani\", nisu ispoštovali minut ćutanja za Barič",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/sport/fudbal/10194711/klub-iz-druge-lige-tsc-spremio-veliku-donaciju-za-baric",
-   "title": "KLUB IZ DRUGE LIGE SPREMIO VELIKU DONACIJU ZA BARIČ: Prelep gest i milionska suma za ugrožene",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Nova",
-   "url": "https://nova.rs/zabava/sudbine/koliko-je-estrada-donirala-baricu/",
-   "title": "Veliko srce estrade: Poznati donirali stotine hiljada evra porodicama iz Bariča",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Telegraf",
-   "url": "https://www.telegraf.rs/sport/fudbal/4453809-marakana-minutom-cutanja-odala-pocast-zrtvama-tragedije-u-baricu-delije-poslale-snaznu-poruku",
-   "title": "Marakana minutom ćutanja odala počast žrtvama tragedije u Bariču, Delije poslale snažnu poruku",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/sport/fudbal/10195320/navijaci-trabzona-nisu-ispostovali-minut-cutanja-za-stradale-u-baricu",
-   "title": "SRAMOTA U BEOGRADU: Navijači Trabzona pravili buku dok se odavala počast Bariču - Marakana im uzvratila žestoko",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/sport/fudbal/10195320/navijaci-trabzona-nisu-ispostovali-minut-cutanja-za-stradale-u-baricu",
-   "title": "SRAMOTA U BEOGRADU: Navijači Trabzona pravili buku dok se odavala počast Bariču - Marakana im uzvratila žestoko",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Tanjug",
-   "url": "https://www.tanjug.rs/sport/fudbal/307438/fudbaleri-zvezde-gube-na-poluvremenu-trabzon-vodi-10/vest",
-   "title": "Fudbaleri Zvezde gube na poluvremenu, Trabzon vodi 1:0",
-   "spektar": "centar"
-  },
-  {
-   "name": "Danas",
-   "url": "https://www.danas.rs/vesti/drustvo/ponos-ne-bi-skodilo-da-se-u-istrazi-uzroka-eksplozije-u-baricu-zatrazi-pomoc/",
-   "title": "Ponoš: Ne bi škodilo da se u istrazi uzroka eksplozije u Bariču zatraži pomoć",
-   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -384,8 +342,6 @@
   "alt": "high angel photography of football stadium",
   "link": "https://unsplash.com/@marioklassen"
  },
- "novo_od_pisanja": 23,
- "boost": 1.6,
  "prepisano": "2026-12-17T09:57:12.310685+00:00",
  "verzija": 5
 }
