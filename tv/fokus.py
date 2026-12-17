@@ -56,13 +56,13 @@ def izmeri(img) -> dict:
     lc = lica(img)
     ar = round(W / max(1, H), 3)
     if not lc:
-        return {"fx": 0.5, "fy": 0.3, "ar": ar}
+        return {"fx": 0.5, "fy": 0.3, "ar": ar, "w": W, "h": H}
     najv = lc[0][2] * lc[0][3]
     gl = [r for r in lc if r[2] * r[3] >= 0.35 * najv]  # sitna lica u pozadini se ne računaju
     x0 = min(r[0] for r in gl); x1 = max(r[0] + r[2] for r in gl)
     y0 = min(r[1] for r in gl); y1 = max(r[1] + r[3] for r in gl)
     return {"fx": round((x0 + x1) / 2 / W, 3), "fy": round((y0 + y1) / 2 / H, 3),
-            "ft": round(max(0, y0 - 0.25 * (y1 - y0)) / H, 3), "ar": ar}
+            "ft": round(max(0, y0 - 0.25 * (y1 - y0)) / H, 3), "ar": ar, "w": W, "h": H}
 
 
 def fokus(url: str) -> dict | None:
@@ -76,7 +76,7 @@ def fokus(url: str) -> dict | None:
         except Exception:
             _kes = {}
     k = url.split("?")[0] if "wikimedia" in url else url
-    if k in _kes:
+    if k in _kes and "w" in _kes[k]:              # stari zapisi bez dimenzija se mere ponovo
         return _kes[k]
     try:
         from PIL import Image

@@ -324,6 +324,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     render("search.html", "pretraga.html", active="pretraga", title="Pretraga", teme=teme)
     render("page.html", "o-nama.html", page="o-nama", active="", title="O nama")
     render("page.html", "impresum.html", page="impresum", active="", title="Impresum", imp=cfg.portal.get("impresum", {}))
+    render("page.html", "privatnost.html", page="privatnost", active="", title="Politika privatnosti", imp=cfg.portal.get("impresum", {}))
     # 404 se prikazuje na bilo kojoj dubini adrese, pa svi linkovi na njoj moraju da budu apsolutni
     render("page.html", "404.html", page="404", active="", title="Stranica nije pronađena", root="/")
 
