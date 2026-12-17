@@ -42,68 +42,85 @@ html,body{width:540px;height:960px;overflow:hidden;background:#05070d}
 .h{text-wrap:balance;margin-top:10px;font:800 28px/1.08 'Playfair Display',Georgia,serif;letter-spacing:-.005em}
 .h .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:3px;margin-bottom:-3px}.h .w>i{display:inline-block;font-style:normal;transform:translateY(105%)}
 .src{margin-top:10px;font:600 10.5px/1.3 Inter;color:rgba(255,255,255,.6);letter-spacing:.02em}
-/* prelaz */
-.wipe{position:absolute;inset:0;z-index:30;pointer-events:none;display:none}
-.wipe .a{position:absolute;top:-30%;height:160%;width:120%;left:0;background:var(--red);transform:skewX(-12deg)}
-.wipe .b{position:absolute;top:-30%;height:160%;width:120%;left:0;background:var(--navy);transform:skewX(-12deg);display:flex;align-items:center;justify-content:center}
-.wipe .b span{transform:skewX(12deg);font:900 150px/1 Inter;letter-spacing:-.06em;color:#fff}
-.wipe .b span small{color:var(--red);font-size:150px}
-/* uvod */
-.intro{position:absolute;inset:0;z-index:40;overflow:hidden;background:#05070d}
-.strip{position:absolute;top:0;height:960px;overflow:hidden}
-.strip img{position:absolute;top:0;height:960px;width:540px;object-fit:cover;filter:saturate(.85) contrast(1.05)}
-.strip .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.55),rgba(5,7,13,.15) 35%,rgba(5,7,13,.35) 60%,rgba(5,7,13,.9))}
-.strip .sl{position:absolute;left:0;right:0;top:206px;text-align:center;white-space:nowrap}
-.strip .sl b{display:block;font:900 30px/1 Inter;letter-spacing:-.03em}
-.strip .sl small{display:block;margin-top:6px;font:800 9px/1 Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--yel)}
-.strip+.strip{border-left:1px solid rgba(255,255,255,.18)}
-.band{position:absolute;left:0;right:0;top:300px;height:270px;background:linear-gradient(180deg,rgba(5,7,13,.94),rgba(11,20,40,.94));border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;align-items:center;justify-content:center}
-.band .bl{position:absolute;left:0;top:0;height:3px;background:var(--red)}
-.big{font:900 54px/1 'Playfair Display',Georgia,serif;letter-spacing:-.01em;display:flex}
-.big span{display:inline-block;overflow:hidden;padding-bottom:6px}.big span i{display:inline-block;font-style:normal}.big em{color:var(--red);font-style:normal}
-.il2{margin-top:14px;display:flex;align-items:center;gap:10px}
-.il2 .live{font-size:12px;padding:6px 10px}
-.il2 .dt{font:700 12px/1 Inter;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85)}
-.il4{margin-top:12px;font:800 9.5px/1 Inter;letter-spacing:.2em;color:var(--yel);opacity:.9}
-.il3{margin-top:16px;font:800 15px/1 Inter;letter-spacing:.06em;color:#fff}.il3 b{color:var(--yel)}
-/* odjava */
-.outro{position:absolute;inset:0;z-index:40;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(90% 60% at 50% 42%,#18264d 0,#0d1730 55%,#05070d 100%);overflow:hidden}
-.outro .logo{width:118px;height:118px;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.2),0 18px 50px -10px rgba(224,40,60,.55)}
-.outro .big{margin-top:22px;font-size:50px}
-.outro .ln{height:3px;width:0;background:linear-gradient(90deg,#fff 0 72%,var(--red) 72%);margin-top:12px}
-.outro .cta{margin-top:24px;font:800 13px/1 Inter;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.8)}
-.outro .url{margin-top:12px;font:900 26px/1 Inter;letter-spacing:-.01em;background:var(--red);padding:13px 22px 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(224,40,60,.85)}
-.outro .bio{margin-top:14px;font:600 12px/1 Inter;color:rgba(255,255,255,.65);letter-spacing:.04em}
-.ring{position:absolute;left:50%;top:41%;width:200px;height:200px;margin:-100px 0 0 -100px;border-radius:50%;border:1.5px solid rgba(255,255,255,.22)}
+/* PLANETA (Daniel 17.12.2026, "Isečci"): uvod sa planetom levo i vestima u isečcima oko nje, zaron u prvu vest,
+   između vesti let po mapi (ruta, "SLEDEĆE"), odjava na planeti sa celom rutom dana. Logika u mapa.js. */
+@font-face{font-family:PF;src:url(%PFLAT%) format('woff2');font-weight:400 900;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:PF;src:url(%PFEXT%) format('woff2');font-weight:400 900;unicode-range:U+0100-024F,U+1E00-1EFF}
+:root{--steel:#96A8CE;--line:#283A66;--ink2:#04070f}
+#gl{position:absolute;inset:0;z-index:40;overflow:hidden;background:#04070f}
+#gl .wm,#gl .kw,#gl .pf{font-family:PF,'Playfair Display',Georgia,serif}
+#map{position:absolute;left:0;top:0;width:540px;height:960px;z-index:1}
+#ov{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(4,7,15,.85) 0,rgba(4,7,15,0) 22%,rgba(4,7,15,0) 70%,rgba(4,7,15,.75) 100%)}
+#pan{position:absolute;inset:0;z-index:3}
+.pn{position:absolute;inset:0;overflow:hidden;opacity:0}
+.pn .pi{position:absolute;overflow:hidden}.pn .pi img{width:100%;height:100%;object-fit:cover;display:block;transform-origin:50% 50%}
+.pn .pg{position:absolute;inset:0;background:radial-gradient(120% 90% at 30% 50%,rgba(4,7,15,.05),rgba(4,7,15,.45))}
+#tg{position:absolute;left:0;right:0;top:0;height:250px;z-index:4;background:linear-gradient(180deg,rgba(4,7,15,.92) 0,rgba(4,7,15,.75) 45%,rgba(4,7,15,0) 100%);pointer-events:none}
+#deco{position:absolute;inset:0;z-index:5;pointer-events:none}
+.lb{position:absolute;z-index:6;width:132px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;padding:8px 10px 9px;background:rgba(4,7,15,.8);border-radius:8px;box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:0}
+.lb b{font:900 12px/1 Inter;background:var(--red);padding:3px 5px;border-radius:3px}
+.lb .pl{font:800 8.5px/1 Inter;letter-spacing:.22em;color:var(--steel);margin-top:3px;text-transform:uppercase}
+.lb .kw{font-weight:800;font-size:13px;line-height:1.1;text-wrap:balance}
+#lnk{position:absolute;inset:0;z-index:7;pointer-events:none}
+#cards{position:absolute;inset:0;z-index:8;perspective:800px;perspective-origin:50% 40%}
+.cd{position:absolute;left:159px;top:188px;width:222px;height:290px;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 30px 70px -20px rgba(0,0,0,.85),0 0 60px -10px rgba(214,38,56,.35);transform-origin:50% 100%;opacity:0}
+.cd img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
+.cd .gr{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,7,15,.35) 0,rgba(4,7,15,0) 28%,rgba(4,7,15,0) 45%,rgba(4,7,15,.92) 100%)}
+.cd .no{position:absolute;left:14px;top:14px;background:var(--red);font:900 13px/1 Inter;padding:6px 8px;border-radius:5px;letter-spacing:.04em}
+.cd .lv{position:absolute;right:14px;top:16px;font:800 9px/1 Inter;letter-spacing:.2em;display:flex;gap:6px;align-items:center}
+.cd .lv i{width:6px;height:6px;border-radius:50%;background:var(--red);display:block;box-shadow:0 0 0 3px rgba(214,38,56,.3)}
+.cd .cp{position:absolute;left:16px;right:16px;bottom:16px}
+.cd .pl{font:800 10px/1 Inter;letter-spacing:.26em;color:var(--steel);text-transform:uppercase}
+.cd .kw{margin-top:7px;font-weight:800;font-size:19px;line-height:1.08;text-wrap:balance}
+#hd{position:absolute;left:56px;width:428px;top:126px;text-align:center;z-index:9}
+#hd .wm{font-size:30px;font-weight:900;line-height:1.15}#hd .wm em,#od .wm em{color:var(--red);font-style:normal}
+#hd .sb{margin-top:9px;display:flex;justify-content:center;gap:10px;align-items:center;font:700 9.5px/1 Inter;letter-spacing:.24em;color:var(--steel);text-transform:uppercase;white-space:nowrap}
+#hd .sb b{color:#fff}
+#rm{position:absolute;left:56px;width:428px;top:186px;z-index:9;display:flex;align-items:center;justify-content:center;gap:6px;opacity:0;white-space:nowrap}
+#rm .st{display:flex;align-items:center;gap:5px;font:800 8.5px/1 Inter;letter-spacing:.16em;color:rgba(150,168,206,.7);padding:5px 7px;border-radius:4px;background:rgba(4,7,15,.72)}
+#rm .st b{font:900 9px/1 Inter;color:rgba(255,255,255,.6)}
+#rm .st.dn{color:#fff}#rm .st.dn b{color:var(--red)}#rm .st.on{background:var(--red);color:#fff}#rm .st.on b{color:#fff}
+#rm .ar{width:10px;height:1px;background:rgba(150,168,206,.5);flex:none}
+#nx{position:absolute;left:56px;width:428px;top:226px;text-align:center;z-index:9;font:800 11px/1 Inter;letter-spacing:.3em;color:var(--steel);opacity:0;white-space:nowrap;text-transform:uppercase}
+#nx b{color:#fff}
+#od{position:absolute;inset:0;z-index:9;pointer-events:none}
+#od .wm{position:absolute;left:56px;width:428px;top:186px;text-align:center;font-size:46px;font-weight:900;line-height:1.15;opacity:0}
+#od .cx{position:absolute;left:56px;width:428px;top:250px;text-align:center;font:800 12px/1 Inter;letter-spacing:.3em;color:var(--steel);opacity:0}
+#od .url{position:absolute;left:135px;width:270px;top:652px;text-align:center;font:900 26px/1 Inter;letter-spacing:-.01em;background:var(--red);padding:13px 0 14px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(214,38,56,.85);opacity:0}
+#od .bio{position:absolute;left:105px;width:330px;top:722px;text-align:center;font:600 12px/1 Inter;color:rgba(255,255,255,.65);letter-spacing:.04em;opacity:0}
+#flash{position:absolute;inset:0;z-index:30;background:#fff;opacity:0;pointer-events:none}
+.top,.bars{z-index:46!important}
+.sub{z-index:45!important}
+
 %GCSS%
 </style></head><body><div id="s">
 <div id="mw" style="position:absolute;inset:0;z-index:1;overflow:hidden">%MEDIA%</div>
 <div class="fx" style="position:absolute;inset:0;z-index:3;pointer-events:none"><div class="grade"></div><div class="vig"></div><div class="leak" id="leak"></div><div class="grain" id="grain"></div></div>
-<div class="top z" data-z="top"><div class="brand"><span class="live"><i id="dot"></i>UŽIVO</span><span class="wm">PRESTONICA<em>.</em></span></div><span class="clk" id="clk"></span></div>
-<div class="bars">%BARS%</div>
+<div class="top z" data-z="top" id="top"><div class="brand"><span class="live"><i id="dot"></i>UŽIVO</span><span class="wm">PRESTONICA<em>.</em></span></div><span class="clk" id="clk"></span></div>
+<div class="bars" id="bars">%BARS%</div>
 <div class="cred" id="cred"></div>
 %GRAF%
 <div class="sub z" data-z="sub" id="sub"></div>
 %CARDS%
-<div class="wipe" id="wipe"><div class="a" id="wa"></div><div class="b" id="wb"><span id="wn"></span></div></div>
-<div class="intro" id="intro">%STRIPS%
- <div class="band" id="band"><div class="bl" id="bl"></div>
-  <div class="big" id="ibig"></div>
-  <div class="il2" id="il2"><span class="live"><i id="dot2"></i>UŽIVO</span><span class="dt">%DATUM%</span></div>
-  <div class="il3" id="il3">%UVOD3%</div><div class="il4" id="il4">%RUBRIKE%</div>
- </div></div>
-<div class="outro" id="outro"><div class="ring" id="r1"></div><div class="ring" id="r2"></div><img class="logo" id="ologo" src="%LOGO%"><div class="big" id="obig"></div><div class="ln" id="oln"></div><div class="cta" id="octa">Sve vesti, uživo</div><div class="url" id="ourl">prestonica.rs</div><div class="bio" id="obio">Link je u biografiji</div></div>
+<div id="gl"><canvas id="map" width="1080" height="1920"></canvas><div id="ov"></div>
+ <div id="pan"></div><div id="tg"></div><svg id="deco" viewBox="0 0 540 960"></svg>
+ <svg id="lnk" viewBox="0 0 540 960"><line id="ln" x1="0" y1="0" x2="0" y2="0" stroke="#D62638" stroke-width="1.4" opacity="0"/></svg>
+ <div id="cards"></div>
+ <div id="hd" class="z" data-z="top"><div class="wm">PRESTONICA<em>.</em></div><div class="sb"><span class="live"><i class="pls"></i>UŽIVO</span><span>%DATUM% · %UVOD3%</span></div></div>
+ <div id="rm" class="z" data-z="rm"></div><div id="nx" class="z" data-z="nx">Sledeće · <b id="nxg"></b></div>
+ <div id="od"><div class="wm z" data-z="od1" id="ow">PRESTONICA<em>.</em></div><div class="cx z" data-z="od2" id="ocx">Sve vesti, uživo</div><div class="url z" data-z="od3" id="ourl">%URL%</div><div class="bio z" data-z="od4" id="obio">Link je u biografiji</div></div>
+ <div id="flash"></div>
+</div>
 </div>
 <script>window.SRB_PATH=%SRB%;</script>
 <script>
 const C=%CFG%, WORDS=%WORDS%, ST=%STORIES%;
 const $=id=>document.getElementById(id), cl=x=>x<0?0:x>1?1:x, eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},
  eb=x=>{x=cl(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}, ex=x=>x>=1?1:1-Math.pow(2,-10*cl(x));
-const S=C.SEG, N=S.length, END_AT=i=>i<N-1?S[i+1]:C.OUT;
-function letters(el,txt){el.innerHTML=txt.split('').map(c=>'<span><i>'+(c===' '?'&nbsp;':c)+'</i></span>').join('')+'<span><i><em>.</em></i></span>'}
-letters($('ibig'),'PRESTONICA'); letters($('obig'),'PRESTONICA');
+const S=C.SEG, N=S.length, END_AT=i=>i<N-1?S[i+1]:C.OUT, TL=C.TL, VS=TL.VS;
 const GR={}; // grafike po tipu, registruju se ispod
 %GJS%
+%MJS%
 let pend=[];
 function setSrc(img,src){ if(img.getAttribute('src')!==src){img.setAttribute('src',src); pend.push(img.decode().catch(()=>{}));} }
 function render(t){
@@ -122,7 +139,7 @@ function render(t){
    const lt=Math.max(0,t-a), D=Math.max(1,b-a), p=cl(lt/D);
    const im=el.firstElementChild;
    // udar na početku vesti (zoom) + lagani pokret
-   const punch = (j===0)? 0.10*(1-eo((t-st+0.05)/0.7)) : 0.05*(1-eo(lt/0.5));
+   const punch = (j===0)? 0.10*(1-eo((t-VS[i]+0.05)/0.7)) : 0.05*(1-eo(lt/0.5));
    if(k.tip==='video'){
      const f=Math.min(k.n-1,Math.max(0,Math.floor(lt*30)));
      setSrc(im,k.dir+'/'+String(f+1).padStart(4,'0')+'.jpg');
@@ -146,74 +163,28 @@ function render(t){
  $('grain').style.transform='translate('+(-((Math.floor(t*30)*37)%40))+'px,'+(-((Math.floor(t*30)*53)%40))+'px)';
  // ---- sat, tačka
  const sec=Math.floor(C.T0+t); $('clk').textContent=String(sec/3600%24|0).padStart(2,'0')+':'+String((sec/60|0)%60).padStart(2,'0')+':'+String(sec%60).padStart(2,'0');
- const pu=0.35+0.65*Math.max(0,Math.sin(t*Math.PI*2)); $('dot').style.opacity=pu; $('dot2').style.opacity=pu;
+ const pu=0.35+0.65*Math.max(0,Math.sin(t*Math.PI*2)); $('dot').style.opacity=pu; document.querySelectorAll('.pls').forEach(e=>e.style.opacity=pu);
  // ---- trake napretka
  for(let i=0;i<N;i++){ $('bar'+i).style.width=(100*cl((t-S[i])/(END_AT(i)-S[i])))+'%'; }
  // ---- kartice (naslov), grafike
  for(let i=0;i<N;i++){
   const st=S[i], en=END_AT(i), a=t-st, on=t>=st-0.05&&t<en;
-  const c=$('c'+i); c.style.opacity = on? (t>en-0.2? cl((en-t)/0.2):1) : 0;
-  if(on){
-   c.querySelectorAll('.w>i').forEach((w,k)=>{const b=eo((a-0.35-k*0.045)/0.5); w.style.transform='translateY('+(105*(1-b))+'%)'});
-   c.querySelector('.kick').style.opacity=eo((a-0.2)/0.4); c.querySelector('.src').style.opacity=eo((a-1.2)/0.5);
+  const E=Math.min(en, i<N-1? TL.TB[i+1] : TL.TBO); // vest se gasi kad krene skupljanje u karticu (prelaz po mapi)
+  const c=$('c'+i); c.style.opacity = on? (t>E-0.2? cl((E-t)/0.2):1) : 0;
+  if(on){ const v=t-VS[i]; // od trenutka kad se vest otvori preko celog ekrana (posle karte)
+   c.querySelectorAll('.w>i').forEach((w,k)=>{const b=eo((v-0.15-k*0.045)/0.5); w.style.transform='translateY('+(105*(1-b))+'%)'});
+   c.querySelector('.kick').style.opacity=eo((v-0.05)/0.4); c.querySelector('.src').style.opacity=eo((v-1.0)/0.5);
   }
-  const g=$('g'+i); const gop = on? cl((a-0.5)/0.3)*(t>en-0.25? cl((en-t)/0.25):1) : 0; g.style.opacity=gop;
+  const g=$('g'+i); const gop = on? cl((t-VS[i]-0.35)/0.3)*(t>E-0.25? cl((E-t)/0.25):1) : 0; g.style.opacity=gop;
   if(gop>0){ const sp=ST[i].grafika; (GR[sp.tip]||(()=>{}))(g,a,en-st,sp); }
  }
  // ---- titl (grupe do ~22 znaka)
  const cur=WORDS.findIndex(w=>t>=w.s-0.04&&t<w.e+0.22);
  if(t>S[0]-0.1&&t<C.OUT&&cur>=0){ const p=WORDS[cur].p, ws=WORDS.filter(w=>w.p===p), gs=[...new Set(ws.map(w=>w.g))]; $('sub').innerHTML=gs.map(g=>'<div class="red">'+ws.filter(w=>w.g===g).map(w=>'<span class="'+(w===WORDS[cur]?'on':(WORDS.indexOf(w)>cur?'posle':''))+'">'+w.w+'</span>').join('')+'</div>').join(''); }
  else $('sub').innerHTML='';
- // ---- prelaz između vesti: crveno + teget sa brojem
- let wp=-1,wi=0; for(let i=1;i<N;i++){const q=(t-(S[i]-0.36))/0.72; if(q>=0&&q<=1){wp=q;wi=i}}
- if(wp<0){$('wipe').style.display='none'} else {
-   $('wipe').style.display='block';
-   const xa=-130+250*eio(cl(wp/0.92)), xb=-140+250*eio(cl((wp-0.06)/0.94));
-   $('wa').style.left=xa+'%'; $('wb').style.left=xb+'%';
-   $('wn').innerHTML='0'+(wi+1)+'<small>.</small>'; $('wn').style.opacity=cl(1-Math.abs(wp-0.5)*2.6+0.4);
- }
- // ---- uvod
- introRender(t);
- // ---- odjava
- outroRender(t);
+ // ---- planeta: uvod, prelazi po mapi, odjava (mapa.js)
+ mapRender(t);
  return Promise.all(pend);
-}
-function introRender(t){
- const I=$('intro'), s0=S[0];
- if(t>s0+0.05){I.style.display='none';return} I.style.display='block';
- const strips=[...document.querySelectorAll('.strip')], n=strips.length, w=540/n;
- const ex0=s0-0.95; // početak širenja prve trake
- strips.forEach((el,k)=>{
-  const dly=k*0.07, a=eo((t+0.18-dly)/0.6);
-  const dir=k%2?1:-1; let y=dir*960*(1-a);
-  let left=k*w, wid=w, op=1;
-  if(t>ex0){ const e=eio((t-ex0)/0.85); if(k===0){left=0;wid=w+(540-w)*e} else {y+= (k%2?1:-1)*0; left=k*w+ (540-k*w)*e; } }
-  el.style.left=left+'px'; el.style.width=wid+'px'; el.style.transform='translateY('+y+'px)'; el.style.opacity=op;
-  const im=el.querySelector('img'); im.style.left=(-(k*w)+ (k===0?0:0))+'px';
-  if(k===0){ im.style.left = (-(0)*(1))+'px'; }
-  const z=1.12-0.08*eo(t/3.5); im.style.transform='scale('+z+')';
-  el.querySelector('.sl').style.transform='translateX('+(k===0?24:k===n-1?-24:0)+'px)'; el.querySelector('.sl').style.opacity = t>ex0? 1-cl((t-ex0)/0.3) : eo((t-0.5-k*0.08)/0.4);
- });
- // strips' images: each strip shows its own photo centered on the strip
- strips.forEach((el,k)=>{ const im=el.querySelector('img'); im.style.left=(el.offsetWidth/2-270)+'px'; });
- const B=$('band'); const bin=eo((t-0.3)/0.45), bout= t>ex0-0.15? eio((t-(ex0-0.15))/0.4):0;
- B.style.clipPath='inset('+(50*(1-bin)+50*bout)+'% 0 '+(50*(1-bin)+50*bout)+'% 0)';
- $('bl').style.width=(540*eo((t-0.45)/0.9))+'px';
- [...$('ibig').children].forEach((s,k)=>{const a=eo((t-0.5-k*0.04)/0.5); s.firstChild.style.transform='translateY('+(110*(1-a))+'%)'});
- $('il2').style.opacity=eo((t-1.05)/0.4); $('il2').style.transform='translateY('+(10*(1-eo((t-1.05)/0.4)))+'px)';
- $('il3').style.opacity=eo((t-1.5)/0.35); $('il4').style.opacity=eo((t-1.8)/0.35); $('il3').style.letterSpacing=(0.06+0.12*(1-eo((t-1.5)/0.6)))+'em';
-}
-function outroRender(t){
- const ot=t-C.OUT, O=$('outro');
- O.style.opacity=cl(ot/0.35); if(ot<0) return;
- $('ologo').style.transform='scale('+(0.6+0.4*eb(ot/0.55))+')';
- $('r1').style.transform='scale('+(0.7+1.6*eo(ot/1.6))+')';$('r1').style.opacity=1-cl(ot/1.6);
- $('r2').style.transform='scale('+(0.7+1.6*eo((ot-0.5)/1.6))+')';$('r2').style.opacity=ot<0.5?0:1-cl((ot-0.5)/1.6);
- [...$('obig').children].forEach((s,k)=>{const a=eo((ot-0.25-k*0.035)/0.45); s.firstChild.style.transform='translateY('+(110*(1-a))+'%)'});
- $('oln').style.width=(300*eo((ot-0.7)/0.7))+'px';
- $('octa').style.opacity=eo((ot-0.9)/0.4);
- $('ourl').style.opacity=eo((ot-1.1)/0.3); $('ourl').style.transform='scale('+(ot<1.1?0.8:(ot<1.6?0.8+0.2*eb((ot-1.1)/0.5):1+0.025*Math.sin((ot-1.6)*5)))+')';
- $('obio').style.opacity=eo((ot-1.6)/0.4);
 }
 // PROVERA: sve što se čita u sigurnoj zoni i bez preklapanja različitih zona
 function proveri(){
