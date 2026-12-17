@@ -36,7 +36,7 @@
   "novo rukovodstvo sns"
  ],
  "published": "2026-12-17T06:43:22.123911+00:00",
- "updated": "2026-12-17T14:40:02.324021+00:00",
+ "updated": "2026-12-17T14:54:53.470763+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -73,6 +73,24 @@
    "url": "https://www.danas.rs/vesti/politika/bez-vucica-sns-nema-buducnost-dok-sa-njim-buducnost-stranke-izgleda-kolapsicno-sagovornici-danasa-o-izbornoj-skupstini-sns-i-najavljenim-promenama/",
    "title": "Bez Vučića SNS nema budućnost, dok sa njim budućnost stranke izgleda kolapsično: Sagovornici Danasa o izbornoj skupštini SNS i najavljenim promenama",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1179559/sns-informer-tv",
+   "title": "Izborna skupština SNS: Bira se novi predsednik stranke (FOTO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/307326/skupstina-sns-usvojila-dnevni-red-bira-se-predsednik-i-rukovodstvo-stranke/vest",
+   "title": "Skupština SNS usvojila dnevni red, bira se predsednik i rukovodstvo stranke",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1681727/izborna-skupstina-sns-usvojen-novi-status-sns-bira-predsednik-stranke-video",
+   "title": "IZBORNA SKUPŠTINA SNS: Usvojen novi status SNS-a, bira se predsednik stranke (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -81,7 +99,10 @@
   "Danas Izborna skupština SNS; Vučić najavio velike promene",
   "IZBORNA SKUPŠTINA SNS: Vučić najavio promene u vrhu stranke i formiranje Političkog saveta",
   "Srpska napredna stranka održava Izbornu skupštinu; Najavljene kadrovske promene VIDEO",
-  "Bez Vučića SNS nema budućnost, dok sa njim budućnost stranke izgleda kolapsično: Sagovornici Danasa o izbornoj skupštini SNS i najavljenim promenama"
+  "Bez Vučića SNS nema budućnost, dok sa njim budućnost stranke izgleda kolapsično: Sagovornici Danasa o izbornoj skupštini SNS i najavljenim promenama",
+  "Izborna skupština SNS: Bira se novi predsednik stranke (FOTO)",
+  "Skupština SNS usvojila dnevni red, bira se predsednik i rukovodstvo stranke",
+  "IZBORNA SKUPŠTINA SNS: Usvojen novi status SNS-a, bira se predsednik stranke (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,8 +114,8 @@
   "local": true,
   "alt": "SNS danas održava Izbornu skupštinu, Vučić najavio mnogo promena u radu stranke"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 3,
+ "boost": 1.6,
  "prepisano": "2026-12-17T14:40:02.324021+00:00",
  "verzija": 2
 }

@@ -38,7 +38,7 @@
   "barič intenzivna nega"
  ],
  "published": "2026-12-16T12:21:32.781283+00:00",
- "updated": "2026-12-16T14:36:07.629597+00:00",
+ "updated": "2026-12-17T14:54:53.470763+00:00",
  "sources": [
   {
    "name": "N1",
@@ -75,6 +75,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4452866-najnoviji-podaci-o-povredjenima-u-baricu-na-bolnickom-lecenju-212-pacijenata-23-na-intenzivnoj-nezi",
    "title": "Najnoviji podaci o povređenima u Bariču: Na bolničkom lečenju 212 pacijenata, 23 na intenzivnoj nezi",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/294449/ministarstvo-zdravlja-voda-iz-obrenovackog-vodovoda-ponovo-dozvoljena-za-pice/vest",
+   "title": "Hitno se oglasilo Ministarstvo zdravlja: Najnovije informacije o vodi u Bariču",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -83,7 +89,8 @@
   "Ministarstvo zdravlja: Na bolničkom lečenju 212 povređenih u Bariču, 23 na intenzivnoj nezi",
   "Najnoviji podaci o povređenima u Bariču: 212 ljudi i dalje u bolnicama - Oglasilo se Ministarstvo zdravlja",
   "Oglasilo se Ministarstvo zdravlja: Ovo su najnovije informacije o povređenima u eksploziji u Bariču",
-  "Najnoviji podaci o povređenima u Bariču: Na bolničkom lečenju 212 pacijenata, 23 na intenzivnoj nezi"
+  "Najnoviji podaci o povređenima u Bariču: Na bolničkom lečenju 212 pacijenata, 23 na intenzivnoj nezi",
+  "Hitno se oglasilo Ministarstvo zdravlja: Najnovije informacije o vodi u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,8 +102,8 @@
   "local": true,
   "alt": "Barič: u bolnicama 212 povređenih, 23 pacijenta na intenzivnoj nezi"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-16T14:36:07.629597+00:00",
  "verzija": 2
 }
