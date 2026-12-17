@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tv/**", ".github/workflows/tv.yml", "config/teren.yaml"]
+    paths: ["tv/**", ".github/workflows/tv.yml", "config/teren.yaml", "config/videoteka.yaml"]
 concurrency: { group: tv, cancel-in-progress: false }
 jobs:
   postavi:
