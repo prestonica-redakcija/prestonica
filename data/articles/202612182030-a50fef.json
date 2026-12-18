@@ -38,17 +38,24 @@
   "dobrovoljni penzijski fondovi barič"
  ],
  "published": "2026-12-18T19:30:54.376505+00:00",
- "updated": "2026-12-18T19:30:54.376505+00:00",
+ "updated": "2026-12-18T20:00:59.919721+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://biznis.telegraf.rs/info-biz/4454397-hitna-preporuka-narodne-banke-srbije-posle-tragedije-u-baricu-ubrzajte-i-olaksajte-isplatu-odstete",
    "title": "Hitna preporuka Narodne banke Srbije posle tragedije u Bariču: Ubrzajte i olakšajte isplatu odštete",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1635725/nbs-uputila-hitnu-preporuku-nakon-tragedije-u-baricu",
+   "title": "NBS uputila hitnu preporuku nakon tragedije u Bariču!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Hitna preporuka Narodne banke Srbije posle tragedije u Bariču: Ubrzajte i olakšajte isplatu odštete"
+  "Hitna preporuka Narodne banke Srbije posle tragedije u Bariču: Ubrzajte i olakšajte isplatu odštete",
+  "NBS uputila hitnu preporuku nakon tragedije u Bariču!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,5 +67,7 @@
   "local": false,
   "alt": "a magnifying glass sitting on top of a piece of paper",
   "link": "https://unsplash.com/@vladdeep"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
