@@ -35,7 +35,7 @@
   "temperatura beograd danas"
  ],
  "published": "2026-12-17T00:01:45.694409+00:00",
- "updated": "2026-12-18T04:25:00.777032+00:00",
+ "updated": "2026-12-18T05:09:45.741779+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -84,6 +84,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4453790-ujutru-mraz-i-magla-a-onda-obrt-tokom-dana-pretezno-suncano-temperatura-i-do-15-stepeni",
    "title": "Ujutru mraz i magla, a onda obrt: Tokom dana pretežno sunčano, temperatura i do 15 stepeni",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635491/nakon-jutranje-magle-ceka-nas-lepo-vreme-u-celoj-srbiji-temperatura-ide-i-do-14-stepeni",
+   "title": "NAKON JUTRANJE MAGLE, ČEKA NAS LEPO VREME U CELOJ SRBIJI! Temperatura ide i do 14 stepeni",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -94,7 +100,8 @@
   "U Srbiji danas pretežno sunčano uz malu oblačnost, najviša temperatura 14 stepeni",
   "U Srbiji slab mraz, ponegde magla, tokom dana sunčano",
   "Ujutro slab mraz, ponegde magla, tokom dana sunčano",
-  "Ujutru mraz i magla, a onda obrt: Tokom dana pretežno sunčano, temperatura i do 15 stepeni"
+  "Ujutru mraz i magla, a onda obrt: Tokom dana pretežno sunčano, temperatura i do 15 stepeni",
+  "NAKON JUTRANJE MAGLE, ČEKA NAS LEPO VREME U CELOJ SRBIJI! Temperatura ide i do 14 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -107,6 +114,6 @@
   "alt": "a view of a city in the middle of a foggy day",
   "link": "https://unsplash.com/@rruprrup"
  },
- "novo_od_pisanja": 6,
- "boost": 1.48
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }
