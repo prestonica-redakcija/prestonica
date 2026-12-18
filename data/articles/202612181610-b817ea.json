@@ -37,7 +37,7 @@
   "eksplozija u bariču pomoć države"
  ],
  "published": "2026-12-18T15:10:02.576624+00:00",
- "updated": "2026-12-18T15:25:21.778196+00:00",
+ "updated": "2026-12-18T15:40:28.453946+00:00",
  "sources": [
   {
    "name": "N1",
@@ -62,13 +62,34 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10196109/drzava-placa-nova-dokumenta-gradjanima-barica",
    "title": "DRŽAVA PLAĆA NOVA DOKUMENTA GRAĐANIMA BARIČA Evo šta će sve biti besplatno",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635697/drzava-placa-nova-dokumenta-gradjanima-barica",
+   "title": "Država plaća nova dokumenta građanima Bariča",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/drzava-preuzima-troskove-izdavanja-dokumenata-za-ugrozene-u-baricu/",
+   "title": "Država preuzima troškove izdavanja dokumenata za ugrožene u Bariču",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/vlada-srbije-drzava-ce-snositi-troskove-izdavanja-dokumenata-za-pogodjene-u-baricu/",
+   "title": "Vlada Srbije: Država će snositi troškove izdavanja dokumenata za pogođene u Bariču",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vlada Srbije: Država će snositi troškove izdavanja dokumenata za pogođene u Bariču",
   "Vlada donela odluku: Država preuzima troškove izdavanja dokumenata građana Bariča",
   "Vlada Srbije: Država preuzima troškove izdavanja dokumenata građana Bariča",
-  "DRŽAVA PLAĆA NOVA DOKUMENTA GRAĐANIMA BARIČA Evo šta će sve biti besplatno"
+  "DRŽAVA PLAĆA NOVA DOKUMENTA GRAĐANIMA BARIČA Evo šta će sve biti besplatno",
+  "Država plaća nova dokumenta građanima Bariča",
+  "Država preuzima troškove izdavanja dokumenata za ugrožene u Bariču",
+  "Vlada Srbije: Država će snositi troškove izdavanja dokumenata za pogođene u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +102,6 @@
   "alt": "passport booklet on top of white paper",
   "link": "https://unsplash.com/@nicolegeri"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
