@@ -41,7 +41,7 @@
   "radna mesta srbija 2027"
  ],
  "published": "2026-12-17T10:26:51.663909+00:00",
- "updated": "2026-12-18T06:54:59.063566+00:00",
+ "updated": "2026-12-18T18:11:48.918088+00:00",
  "sources": [
   {
    "name": "N1",
@@ -54,11 +54,18 @@
    "url": "https://www.danas.rs/dijalog/pisma-citalaca/kako-je-rastao-baric-od-1938-do-danas/",
    "title": "Kako je rastao Barič od 1938. do danas",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kreni-Promeni",
+   "url": "https://www.youtube.com/watch?v=1pj3rd2PRFg",
+   "title": "Meštani se vraćaju u Barič, bez jasnih uputstva!",
+   "spektar": "stranka"
   }
  ],
  "source_titles": [
   "Arsić: Deo Studentske liste nema dovoljno jasnu svest da će osnovni zadatak nove vlade biti očuvanje radnih mesta i rast standarda",
-  "Kako je rastao Barič od 1938. do danas"
+  "Kako je rastao Barič od 1938. do danas",
+  "Meštani se vraćaju u Barič, bez jasnih uputstva!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,6 +77,6 @@
   "local": true,
   "alt": "Arsić: nova vlada mora da čuva radna mesta, posebno posle eksplozije u Baričima"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
