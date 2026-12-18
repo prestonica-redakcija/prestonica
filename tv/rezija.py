@@ -455,8 +455,10 @@ class Snimac:
             ulaz, mapa = [*VEZA, *DN.ff_proxy(u), "-i", u], []
             greska = []
         if not u:
-            log.warning("Ne mogu da dobijem adresu prenosa %s: %s", vid, " | ".join(greska)[-400:])
-            if "not a bot" in " ".join(greska):
+            log.warning("Ne mogu da dobijem adresu prenosa %s: %s", vid, DN.maskiraj(" | ".join(greska))[-400:])
+            if "not a bot" in " ".join(greska) and DN.rotiraj_proxy():
+                self.blok_do = time.time() + 20      # nova kućna adresa: kratak predah pa ponovo
+            elif "not a bot" in " ".join(greska):
                 self.blok_n = getattr(self, "blok_n", 0) + 1
                 pauza = min(1800, 60 * 2 ** self.blok_n)
                 self.blok_do = time.time() + pauza
@@ -1186,7 +1188,10 @@ class Reprize:
                     dur, ls, ts = ((o.stdout or "").strip().splitlines() or ["||"])[-1].split("|")[:3]
                     if o.returncode or not re.fullmatch(r"[\d.]+", dur or ""):
                         greska = (o.stderr or "").strip()
-                        log.info("Reprize: %s nema trajanje (%s)", vid, greska[-160:])
+                        log.info("Reprize: %s nema trajanje (%s)", vid, DN.maskiraj(greska)[-160:])
+                        if re.search(r"not a bot|cookies", greska, re.I) and DN.rotiraj_proxy():
+                            log.warning("Reprize: YouTube traži potvrdu da nismo bot, nastavljam preko druge adrese")
+                            break
                         if re.search(r"not a bot|cookies", greska, re.I):
                             # svaki novi pokušaj samo produžava blokadu IP adrese: pauza 1 h za sve snimke
                             self.d["blok_do"] = time.time() + 3600

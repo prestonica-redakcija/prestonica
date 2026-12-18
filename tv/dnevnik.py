@@ -32,26 +32,101 @@ from fokus import fokus
 KOLACICI = Path(os.environ.get("YT_COOKIES", "/data/yt-cookies.txt"))
 
 
-# Kućna (ISP) adresa za YouTube, jer YouTube sumnjiči adrese data centara: http://korisnik:lozinka@ip:port
-PROXY = os.environ.get("YT_PROXY", "").strip().splitlines()[0].strip() if os.environ.get("YT_PROXY", "").strip() else ""
-if PROXY and "://" not in PROXY and PROXY.count(":") == 3:      # oblik iz IPRoyal "Copy list": HOST:PORT:USER:PASS
-    _h, _p, _u, _l = PROXY.split(":")
-    PROXY = f"http://{_u}:{_l}@{_h}:{_p}"
-if PROXY and not re.match(r"^(https?|socks5h?)://([^@/\s]+@)?[A-Za-z0-9.-]*[.][A-Za-z0-9.-]+:\d{2,5}/?$", PROXY):
-    logging.getLogger(__name__).warning("YT_PROXY nije ispravna adresa proxy-ja (sadržaj se ne ispisuje); radim bez proxy-ja")
-    PROXY = ""
+# Kućne (ISP) adrese za YouTube, jer YouTube sumnjiči adrese data centara. YT_PROXY može imati više adresa
+# (jedna po redu ili odvojene zarezom), svaka http://korisnik:lozinka@ip:port ili IPRoyal "Copy list" HOST:PORT:USER:PASS.
+# Kad YouTube jednu blokira („nisi bot“), rotiraj_proxy() prelazi na sledeću. Vrednosti se nikad ne ispisuju.
+PROXY_STANJE = Path(os.environ.get("PROXY_STANJE", "/data/proxy-stanje.json"))
+PROXY_BLOK = 2 * 3600          # blokiranu adresu ne koristi ponovo ovoliko sekundi
+
+
+def _proxy_lista(sirovo: str) -> list[str]:
+    out = []
+    for p in re.split(r"[,;\s]+", sirovo or ""):
+        p = p.strip()
+        if not p:
+            continue
+        if "://" not in p and p.count(":") == 3:
+            _h, _p, _u, _l = p.split(":")
+            p = f"http://{_u}:{_l}@{_h}:{_p}"
+        if re.match(r"^(https?|socks5h?)://([^@/\s]+@)?[A-Za-z0-9.-]*[.][A-Za-z0-9.-]+:\d{2,5}/?$", p):
+            if p not in out:
+                out.append(p)
+        else:
+            logging.getLogger(__name__).warning("YT_PROXY: jedna stavka nije ispravna adresa proxy-ja (sadržaj se ne ispisuje), preskačem je")
+    return out
+
+
+PROXIES = _proxy_lista(os.environ.get("YT_PROXY", ""))
+PROXY = PROXIES[0] if PROXIES else ""
+
+
+def _pstanje() -> dict:
+    try:
+        d = json.loads(PROXY_STANJE.read_text())
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def aktivni_proxy() -> str:
+    """Trenutna adresa (deljena preko /data između procesa: režija, videoteka, objave)."""
+    global PROXY
+    if PROXIES:
+        PROXY = PROXIES[int(_pstanje().get("i", 0)) % len(PROXIES)]
+    return PROXY
+
+
+def rotiraj_proxy() -> bool:
+    """YouTube je blokirao trenutnu adresu: pređi na sledeću koja nije blokirana u poslednja 2 h.
+    Vraća False ako nema druge slobodne adrese (tada važe stare pauze)."""
+    global PROXY
+    if len(PROXIES) < 2:
+        return False
+    d = _pstanje()
+    sada = time.time()
+    i = int(d.get("i", 0)) % len(PROXIES)
+    blok = {k: v for k, v in (d.get("blok") or {}).items() if sada - float(v) < PROXY_BLOK}
+    blok[str(i)] = sada
+    for k in range(1, len(PROXIES)):
+        j = (i + k) % len(PROXIES)
+        if str(j) not in blok:
+            d.update(i=j, blok=blok, promena=sada)
+            try:
+                PROXY_STANJE.write_text(json.dumps(d))
+            except Exception as e:
+                logging.getLogger(__name__).warning("Proxy stanje se ne može sačuvati: %s", e)
+            PROXY = PROXIES[j]
+            logging.getLogger(__name__).warning("YouTube je blokirao adresu %d od %d: prelazim na adresu %d",
+                                                i + 1, len(PROXIES), j + 1)
+            return True
+    d["blok"] = blok
+    try:
+        PROXY_STANJE.write_text(json.dumps(d))
+    except Exception:
+        pass
+    logging.getLogger(__name__).warning("YouTube je blokirao svih %d adresa (poslednja 2 h): čekam", len(PROXIES))
+    return False
+
+
+def maskiraj(s: str) -> str:
+    s = re.sub(r"://[^/\s@]+@", "://***@", s or "")
+    for p in PROXIES:
+        s = s.replace(p, "***")
+    return s
 
 
 def ytdlp(*a: str) -> list[str]:
     # Sa kućnom adresom kolačići samo štete: Google ih je već vezao za adresu data centra i traži „nisi bot“.
-    kol = KOLACICI.exists() and not PROXY
+    px = aktivni_proxy()
+    kol = KOLACICI.exists() and not px
     return ["yt-dlp", *(["--cookies", str(KOLACICI)] if kol else []),
-            *(["--proxy", PROXY] if PROXY else []), *a]
+            *(["--proxy", px] if px else []), *a]
 
 
 def ff_proxy(url: str) -> list[str]:
     """ffmpeg ulaz sa YouTube servera mora ići preko iste adrese preko koje je yt-dlp dobio link."""
-    return ["-http_proxy", PROXY] if PROXY and "googlevideo.com" in (url or "") else []
+    px = aktivni_proxy() if "googlevideo.com" in (url or "") else ""
+    return ["-http_proxy", px] if px else []
 
 
 log = logging.getLogger("tv.dnevnik")
@@ -120,7 +195,8 @@ def rss_xml(cid: str) -> bytes:
         return sadrzaj
     return _RSS.get(cid, (0, b""))[1]
     url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
-    putevi = [{}] + ([{"http": PROXY, "https": PROXY}] if PROXY else [])
+    px = aktivni_proxy()
+    putevi = [{}] + ([{"http": px, "https": px}] if px else [])
     for px in putevi:
         try:
             r = requests.get(url, headers=UA, timeout=15, proxies=px or None)
