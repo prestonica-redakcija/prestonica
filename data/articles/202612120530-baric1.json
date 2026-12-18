@@ -4,8 +4,13 @@
  "kind": "vest",
  "section": "hronika",
  "headline": "Barič, sedmi dan: MUP potvrdio 16 stradalih, država plaća nova dokumenta građanima",
- "lead": "Na sednici Republičkog štaba za vanredne situacije saopšteno je da je u eksplozijama u „Prvoj iskri” stradalo 16 osoba, a Vlada je odlučila da država plati nova lična dokumenta građanima Bariča. Na račun za pomoć uplaćeno je skoro 920 miliona dinara, porodice iz Sajma sele se na Avalu.",
+ "lead": "Batut ne preporučuje vodu iz bunara i česmi u Bariču, a timovi EU mere vodu, vazduh i zemljište. Na sednici Republičkog štaba saopšteno je da je stradalo 16 osoba, a država plaća nova lična dokumenta građanima Bariča.",
  "body": [
+  "Dopuna u 19.20, petak 18. decembar:",
+  "Institut za javno zdravlje „Dr Milan Jovanović Batut” ne preporučuje građanima Bariča korišćenje vode iz privatnih bunara, javnih česmi i kaptaža, ni za piće ni za pripremu hrane, zbog mogućeg zagađenja zemljišta i podzemnih voda posle eksplozija. „Za piće i pripremu hrane treba koristiti isključivo flaširanu vodu ili vodu iz cisterni”, navodi Batut. Rezultati analiza vode nisu objavljeni (Tanjug, Insajder, Telegraf).",
+  "U Bariču od jutros rade timovi iz Evropske unije koji mere vodu, vazduh i zemljište; prvi nalazi, prema N1, pokazuju da je kvalitet vazduha zadovoljavajući, a ostali rezultati se očekuju. Štab za vanredne situacije opštine Obrenovac i Grada Beograda održao je zatvorenu sednicu od 15 časova (N1).",
+  "„Dunav osiguranje” saopštilo je da je primilo više od 300 prijava šteta i da su prve naknade isplaćene; ukupni iznosi nisu navedeni (Tanjug).",
+  "Patrijarh srpski Porfirije obišao je Crkvu Pokrova Presvete Bogorodice u Bariču i razgovarao sa sveštenstvom i meštanima; SPC prikuplja novčanu pomoć u hramovima Arhiepiskopije beogradsko-karlovačke (Tanjug, Kurir, Telegraf).",
   "Dopuna u 16.20, petak 18. decembar:",
   "MUP: na sednici Republičkog štaba za vanredne situacije, kojom je predsedavao ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić, saopšteno je da je u nesreći u Bariču stradalo 16 osoba, jedan vatrogasac-spasilac i 15 građana, među njima pripadnica Žandarmerije. Iz ruševina je spaseno 48 osoba. Načelnik Sektora za vanredne situacije Luka Čaušić rekao je da je požar u krugu fabrike, uključujući deo poznat kao „Sektor A”, ugašen 16. decembra; u intervenciji je učestvovalo 979 pripadnika Sektora. Koordinaciju otklanjanja posledica preuzimaju Grad Beograd i opština Obrenovac (B92, Nedeljnik, Mašina, Kosovo Online).",
   "Vlada Srbije u tehničkom mandatu usvojila je na današnjoj sednici zaključak da država plaća prijavu prebivališta i izdavanje ličnih karata, pasoša, vozačkih i saobraćajnih dozvola i registarskih tablica građanima Bariča i okoline pogođenim eksplozijama (N1, Telegraf).",
@@ -170,8 +175,68 @@
   "prva iskra namenska"
  ],
  "published": "2026-12-12T04:11:16.691725+00:00",
- "updated": "2026-12-18T15:20:00+00:00",
+ "updated": "2026-12-18T18:20:00+00:00",
  "sources": [
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307659/batut-ne-preporucuje-se-koriscenje-vode-iz-privatnih-bunara-u-baricu/vest",
+   "title": "Batut: Ne preporučuje se korišćenje vode iz privatnih bunara u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/batut-ne-preporucuje-se-koriscenje-vode-iz-privatnih-bunara-u-baricu",
+   "title": "Batut: Ne preporučuje se korišćenje vode iz privatnih bunara u Bariču",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4454336-vazno-upozorenje-batuta-za-gradjane-barica-ne-koristite-vodu-iz-bunara-i-cesmi",
+   "title": "Važno upozorenje Batuta za građane Bariča: Ne koristite vodu iz bunara i česmi",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10196278/najnovije-preporuke-za-koriscenje-vode-u-baricu",
+   "title": "Najnovije preporuke za korišćenje vode u Bariču, oglasio se Batut: Ne preporučuje se korišćenje vode iz privatnih bunara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635713/batut-izdao-hitno-upozorenje-za-gradjane",
+   "title": "Batut izdao hitno upozorenje za građane Bariča: Tiče se vode iz bunara i česmi!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/n1-u-baricu-timovi-iz-eu-vrse-istrazivanja-vode-vazduha-i-zemljista-u-toku-stab-go-obrenovac-i-grada-beograda/",
+   "title": "N1 u Bariču: Timovi iz EU vrše istraživanja vode, vazduha i zemljišta, u toku štab GO Obrenovac i Grada Beograda",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/307654/dunav-osiguranje-vise-od-300-prijava-steta-u-baricu-vec-se-isplacuju-naknade/vest",
+   "title": "\"Dunav osiguranje“: Više od 300 prijava šteta u Bariču, već se isplaćuju naknade",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307643/patrijarh-srpski-porfirije-obisao-baric-i-razgovarao-sa-mestanima/vest",
+   "title": "Patrijarh srpski Porfirije obišao Barič i razgovarao sa meštanima",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10196199/patrijarh-porfirije-posetio-baric-nakon-eksplozije",
+   "title": "Patrijarh srpski Porfirije obišao Barič nakon eksplozije: Razgovarao sa sveštenstvom i meštanima, SPC prikuplja pomoć za ugrožene porodice",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4454285-saosecanje-je-najlepsa-i-najvaznija-stvar-koju-ima-srpski-narod-patrijarh-srpski-porfirije-obisao-baric",
+   "title": "\"Saosećanje je najlepša i najvažnija stvar koju ima srpski narod\": Patrijarh srpski Porfirije obišao Barič",
+   "spektar": "vlast"
+  },
   {
    "name": "B92",
    "url": "https://www.b92.net/info/hronika/294764/mupu-nesreci-u-baricu-nastradalo-16-osoba-odrzana-sednica-republickog-staba/vest",
