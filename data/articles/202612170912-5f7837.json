@@ -44,17 +44,38 @@
   "ko je kriv za barič"
  ],
  "published": "2026-12-17T08:12:51.850448+00:00",
- "updated": "2026-12-17T08:12:51.850448+00:00",
+ "updated": "2026-12-18T16:56:40.645681+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/politika/10194124/lanac-odgovornosti-za-tragediju-u-baricu",
    "title": "KO JE KRIV ZA VIŠAK EKSPLOZIVA U BARIČU? Iz 'Prve iskre' krive Savet za nacionalnu bezbednost za blokadu izvoza, nadležna ministarstva odbacuju optužbe",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4454328-cupic-sazvao-sednicu-saveta-za-nacionalnu-bezbednost",
+   "title": "Čupić sazvao sednicu Saveta za nacionalnu bezbednost",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/294811/cupic-za-sutra-sazvao-sednicu-saveta-za-nacionalnu-bezbednost/vest",
+   "title": "Sazvana sednica Saveta za nacionalnu bezbednost",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257159/cupic-sazvao-sednicu-saveta-za-nacionalnu-bezbednost/vest",
+   "title": "Čupić sazvao sednicu Saveta za nacionalnu bezbednost",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "KO JE KRIV ZA VIŠAK EKSPLOZIVA U BARIČU? Iz 'Prve iskre' krive Savet za nacionalnu bezbednost za blokadu izvoza, nadležna ministarstva odbacuju optužbe"
+  "KO JE KRIV ZA VIŠAK EKSPLOZIVA U BARIČU? Iz 'Prve iskre' krive Savet za nacionalnu bezbednost za blokadu izvoza, nadležna ministarstva odbacuju optužbe",
+  "Čupić sazvao sednicu Saveta za nacionalnu bezbednost",
+  "Sazvana sednica Saveta za nacionalnu bezbednost",
+  "Čupić sazvao sednicu Saveta za nacionalnu bezbednost"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +93,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Zdravko Ponoš, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
