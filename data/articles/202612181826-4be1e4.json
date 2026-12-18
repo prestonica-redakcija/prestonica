@@ -41,17 +41,31 @@
   "radić vojni analitičar"
  ],
  "published": "2026-12-18T17:26:50.492111+00:00",
- "updated": "2026-12-18T17:26:50.492111+00:00",
+ "updated": "2026-12-18T17:56:39.033057+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/radic-o-ukidanju-poternice-i-pritvora-vrlo-uskoro-se-vracam-u-srbiju/",
    "title": "Radić za N1: Uskoro se vraćam u Srbiju, očekujem da saznamo ko je rukovao zvučnim topom",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4454355-radic-posle-ukidanja-poternice-vracam-se-u-srbiju-ocekujem-imena-operatera-koji-su-rukovali-zvucnim-topom",
+   "title": "Radić posle ukidanja poternice: Vraćam se u Srbiju, očekujem imena operatera koji su rukovali zvučnim topom",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/radic-uskoro-se-vracam-u-srbiju-ocekujem-da-saznamo-ko-je-rukovao-zvucnim-topom/",
+   "title": "Radić: \"Uskoro se vraćam u Srbiju, očekujem da saznamo ko je rukovao zvučnim topom\"",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Radić za N1: Uskoro se vraćam u Srbiju, očekujem da saznamo ko je rukovao zvučnim topom"
+  "Radić za N1: Uskoro se vraćam u Srbiju, očekujem da saznamo ko je rukovao zvučnim topom",
+  "Radić posle ukidanja poternice: Vraćam se u Srbiju, očekujem imena operatera koji su rukovali zvučnim topom",
+  "Radić: \"Uskoro se vraćam u Srbiju, očekujem da saznamo ko je rukovao zvučnim topom\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,5 +76,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Radić posle ukidanja pritvora i poternice: Vrlo brzo se vraćam u Srbiju"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

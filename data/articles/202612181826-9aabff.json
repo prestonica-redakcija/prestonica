@@ -37,7 +37,7 @@
   "batut upozorenje voda"
  ],
  "published": "2026-12-18T17:26:50.492111+00:00",
- "updated": "2026-12-18T17:26:50.492111+00:00",
+ "updated": "2026-12-18T17:56:39.033057+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,12 +56,26 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4454336-vazno-upozorenje-batuta-za-gradjane-barica-ne-koristite-vodu-iz-bunara-i-cesmi",
    "title": "Važno upozorenje Batuta za građane Bariča: Ne koristite vodu iz bunara i česmi",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10196278/najnovije-preporuke-za-koriscenje-vode-u-baricu",
+   "title": "Najnovije preporuke za korišćenje vode u Bariču, oglasio se Batut: Ne preporučuje se korišćenje vode iz privatnih bunara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635713/batut-izdao-hitno-upozorenje-za-gradjane",
+   "title": "Batut izdao hitno upozorenje za građane Bariča: Tiče se vode iz bunara i česmi!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Batut: Ne preporučuje se korišćenje vode iz privatnih bunara u Bariču",
   "Batut: Ne preporučuje se korišćenje vode iz privatnih bunara u Bariču",
-  "Važno upozorenje Batuta za građane Bariča: Ne koristite vodu iz bunara i česmi"
+  "Važno upozorenje Batuta za građane Bariča: Ne koristite vodu iz bunara i česmi",
+  "Najnovije preporuke za korišćenje vode u Bariču, oglasio se Batut: Ne preporučuje se korišćenje vode iz privatnih bunara",
+  "Batut izdao hitno upozorenje za građane Bariča: Tiče se vode iz bunara i česmi!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +87,7 @@
   "local": false,
   "alt": "a person is pouring water from a faucet",
   "link": "https://unsplash.com/@giger_00"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
