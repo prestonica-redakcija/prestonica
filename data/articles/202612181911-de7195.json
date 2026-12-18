@@ -41,7 +41,7 @@
   "flota u senci sankcije"
  ],
  "published": "2026-12-18T18:11:48.918088+00:00",
- "updated": "2026-12-18T18:11:48.918088+00:00",
+ "updated": "2026-12-18T18:26:56.448823+00:00",
  "sources": [
   {
    "name": "N1",
@@ -60,12 +60,19 @@
    "url": "https://www.b92.net/info/svet/294817/sreder-napusta-ruski-hiperglobus-zbog-novih-ogranicenja-eu/vest",
    "title": "Rusi su potvrdili – Gerhart Šreder odlazi",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/sreder-dao-ostavku-nakon-samo-dva-meseca-u-ruskoj-kompaniji/",
+   "title": "Šreder dao ostavku nakon samo dva meseca u ruskoj kompaniji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Šreder dao ostavku nakon samo dva meseca u ruskoj kompaniji",
   "Gerhard Šreder dao ostavku",
-  "Rusi su potvrdili – Gerhart Šreder odlazi"
+  "Rusi su potvrdili – Gerhart Šreder odlazi",
+  "Šreder dao ostavku nakon samo dva meseca u ruskoj kompaniji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,5 +83,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Gerhard Šreder napustio upravni odbor ruskog lanca Hiperglobus posle novih sankcija EU"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
