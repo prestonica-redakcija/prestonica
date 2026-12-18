@@ -35,7 +35,7 @@
   "nesreća na mostu na adi"
  ],
  "published": "2026-12-17T06:28:34.267234+00:00",
- "updated": "2026-12-17T08:27:45.171445+00:00",
+ "updated": "2026-12-18T06:24:49.874050+00:00",
  "sources": [
   {
    "name": "N1",
@@ -72,6 +72,30 @@
    "url": "https://beta.rs/content/257848-saobracajna-nezgoda-na-mostu-na-adi-tri-osobe-teze-povredene",
    "title": "Saobraćajna nezgoda na Mostu na Adi: Tri osobe teže povređene",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4453894-buknuo-pozar-na-rakovici-osoba-nagutana-dimom-hitno-prevezena-u-bolnicu",
+   "title": "Buknuo požar u Rakovici! Osoba nagutana dimom hitno prevezena u bolnicu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10195412/pozar-u-rakovici-jedna-osoba-povredjena",
+   "title": "JEDNA OSOBA POVREĐENA U POŽARU U RAKOVICI: Izveštaj Hitne pomoći, dogodile se i dve saobraćajne nesreće u Beogradu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/294570/izbio-pozar-u-stanu-u-rakovici-jedna-osoba-se-nagutala-dima/vest",
+   "title": "Izbio požar u stanu u Rakovici, jedna osoba se nagutala dima",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/hitna-pomoc-dve-osobe-povredjene-dve-saobracajne-nezgode-u-beogradu/",
+   "title": "Hitna pomoć: Dve osobe lakše povređene u dve saobraćajne nezgode u Beogradu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -80,7 +104,11 @@
   "Detalji nezgode na mostu na Adi: Tri osobe teško povređene u udesu prevezene na VMA",
   "Hitna pomoć: Tri osobe teže povređene u saobraćajnoj nezgodi na mostu na Adi",
   "Tri osobe teže povređene u saobraćajnoj nezgodi na mostu na Adi",
-  "Saobraćajna nezgoda na Mostu na Adi: Tri osobe teže povređene"
+  "Saobraćajna nezgoda na Mostu na Adi: Tri osobe teže povređene",
+  "Buknuo požar u Rakovici! Osoba nagutana dimom hitno prevezena u bolnicu",
+  "JEDNA OSOBA POVREĐENA U POŽARU U RAKOVICI: Izveštaj Hitne pomoći, dogodile se i dve saobraćajne nesreće u Beogradu",
+  "Izbio požar u stanu u Rakovici, jedna osoba se nagutala dima",
+  "Hitna pomoć: Dve osobe lakše povređene u dve saobraćajne nezgode u Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,6 +121,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Most_na_Adi.jpg",
   "alt": "Beograd: tri osobe teško povređene u udesu na mostu na Adi, prevezene na VMA"
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }

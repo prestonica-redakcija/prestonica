@@ -36,7 +36,7 @@
   "požar stara šećerana kovin"
  ],
  "published": "2026-12-17T08:57:25.400623+00:00",
- "updated": "2026-12-18T06:09:25.149186+00:00",
+ "updated": "2026-12-18T06:24:49.874050+00:00",
  "sources": [
   {
    "name": "N1",
@@ -187,6 +187,18 @@
    "url": "https://www.kurir.rs/vesti/beograd/10195409/pozar-u-lokalu-blizu-delta-sitija-tri-vatrogasne-ekipe-na-terenu",
    "title": "POŽAR NA NOVOM BEOGRADU! Tri vatrogasne ekipe na terenu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635572/pozar-u-lokalu-u-jurija-gagarina",
+   "title": "Požar u lokalu na Novom Beogradu: Na terenu tri vatrogasne ekipe",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/pozar-novi-beograd-jurija-gagarina/",
+   "title": "Požar u podzemnoj garaži na Novom Beogradu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -214,7 +226,9 @@
   "Opština Kovin: Vanredna kontrola kvaliteta vazduha zbog požara na skladištu guma",
   "Požar na Novom Beogradu! Na terenu tri vatrogasne ekipe",
   "U toku gašenje požara u lokalu na Novom Beogradu",
-  "POŽAR NA NOVOM BEOGRADU! Tri vatrogasne ekipe na terenu"
+  "POŽAR NA NOVOM BEOGRADU! Tri vatrogasne ekipe na terenu",
+  "Požar u lokalu na Novom Beogradu: Na terenu tri vatrogasne ekipe",
+  "Požar u podzemnoj garaži na Novom Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -227,7 +241,7 @@
   "alt": "a building with a fire escape next to it",
   "link": "https://unsplash.com/@foliumcore"
  },
- "novo_od_pisanja": 3,
+ "novo_od_pisanja": 5,
  "boost": 1.6,
  "prepisano": "2026-12-17T11:26:16.863197+00:00",
  "verzija": 3

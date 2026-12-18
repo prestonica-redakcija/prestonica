@@ -35,7 +35,7 @@
   "temperatura beograd danas"
  ],
  "published": "2026-12-17T00:01:45.694409+00:00",
- "updated": "2026-12-18T05:09:45.741779+00:00",
+ "updated": "2026-12-18T06:24:49.874050+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -90,6 +90,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1635491/nakon-jutranje-magle-ceka-nas-lepo-vreme-u-celoj-srbiji-temperatura-ide-i-do-14-stepeni",
    "title": "NAKON JUTRANJE MAGLE, ČEKA NAS LEPO VREME U CELOJ SRBIJI! Temperatura ide i do 14 stepeni",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307492/u-srbiji-danas-pretezno-suncano-temperatura-do-15-stepeni/vest",
+   "title": "U Srbiji danas pretežno sunčano, temperatura do 15 stepeni",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/hladno-i-maglovito-jutro-tokom-dana-suncano-i-natprosecno-toplo/",
+   "title": "Hladno i maglovito jutro, tokom dana sunčano i natprosečno toplo",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -101,7 +113,9 @@
   "U Srbiji slab mraz, ponegde magla, tokom dana sunčano",
   "Ujutro slab mraz, ponegde magla, tokom dana sunčano",
   "Ujutru mraz i magla, a onda obrt: Tokom dana pretežno sunčano, temperatura i do 15 stepeni",
-  "NAKON JUTRANJE MAGLE, ČEKA NAS LEPO VREME U CELOJ SRBIJI! Temperatura ide i do 14 stepeni"
+  "NAKON JUTRANJE MAGLE, ČEKA NAS LEPO VREME U CELOJ SRBIJI! Temperatura ide i do 14 stepeni",
+  "U Srbiji danas pretežno sunčano, temperatura do 15 stepeni",
+  "Hladno i maglovito jutro, tokom dana sunčano i natprosečno toplo"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -114,6 +128,6 @@
   "alt": "a view of a city in the middle of a foggy day",
   "link": "https://unsplash.com/@rruprrup"
  },
- "novo_od_pisanja": 7,
- "boost": 1.56
+ "novo_od_pisanja": 9,
+ "boost": 1.6
 }
