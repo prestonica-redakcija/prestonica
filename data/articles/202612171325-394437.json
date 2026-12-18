@@ -37,7 +37,7 @@
   "beogradske elektrane danas"
  ],
  "published": "2026-12-17T12:25:49.992211+00:00",
- "updated": "2026-12-18T10:39:00.338594+00:00",
+ "updated": "2026-12-18T10:53:59.291173+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,12 +56,26 @@
    "url": "https://nova.rs/vesti/biznis/problemi-elektrana-samo-vrh-ledenog-brega-komunalna-preduzeca-duguju-vise-od-33-milijarde-dinara/",
    "title": "\"Problemi Elektrana samo vrh ledenog brega, komunalna preduzeća duguju više od 33 milijarde dinara\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/beograd-u-pokretu-gradska-komunalna-preduzeca-duguju-vise-od-33-milijarde-dinara-beograd-tone-u-finansijsku-krizu/",
+   "title": "Beograd u pokretu: Gradska komunalna preduzeća duguju više od 33 milijarde dinara, Beograd tone u finansijsku krizu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/vesti/beograd-u-pokretu-gradska-komunalna-preduzeca-duguju-vise-od-33-milijarde-dinara/",
+   "title": "Beograd u pokretu: Gradska komunalna preduzeća duguju više od 33 milijarde dinara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Vukić: Nadam se će biti izmiren dug Beogradskim elektranama i rešen problem sa Srbijagasom",
   "Beograd u pokretu: Problemi Elektrana samo vrh ledenog brega, komunalna preduzeća duguju više od 33 milijarde dinara",
-  "\"Problemi Elektrana samo vrh ledenog brega, komunalna preduzeća duguju više od 33 milijarde dinara\""
+  "\"Problemi Elektrana samo vrh ledenog brega, komunalna preduzeća duguju više od 33 milijarde dinara\"",
+  "Beograd u pokretu: Gradska komunalna preduzeća duguju više od 33 milijarde dinara, Beograd tone u finansijsku krizu",
+  "Beograd u pokretu: Gradska komunalna preduzeća duguju više od 33 milijarde dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,6 +87,6 @@
   "local": true,
   "alt": "Beogradske elektrane duguju Srbijagasu manje od 4,8 milijardi dinara, Grad njima oko šest"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
