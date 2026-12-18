@@ -36,7 +36,7 @@
   "požar stara šećerana kovin"
  ],
  "published": "2026-12-17T08:57:25.400623+00:00",
- "updated": "2026-12-18T05:54:30.569059+00:00",
+ "updated": "2026-12-18T06:09:25.149186+00:00",
  "sources": [
   {
    "name": "N1",
@@ -175,6 +175,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4453897-pozar-na-novom-beogradu-na-terenu-tri-vatrogasne-ekipe",
    "title": "Požar na Novom Beogradu! Na terenu tri vatrogasne ekipe",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/307487/u-toku-gasenje-pozara-u-lokalu-na-novom-beogradu/vest",
+   "title": "U toku gašenje požara u lokalu na Novom Beogradu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10195409/pozar-u-lokalu-blizu-delta-sitija-tri-vatrogasne-ekipe-na-terenu",
+   "title": "POŽAR NA NOVOM BEOGRADU! Tri vatrogasne ekipe na terenu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -200,7 +212,9 @@
   "Slike požara u industrijskoj zoni u Kovinu: Vatra guta sve, radnici okolnih firmi pomažu vatrogascima",
   "Opština Kovin: Vanredna kontrola kvaliteta vazduha zbog požara na skladištu guma",
   "Opština Kovin: Vanredna kontrola kvaliteta vazduha zbog požara na skladištu guma",
-  "Požar na Novom Beogradu! Na terenu tri vatrogasne ekipe"
+  "Požar na Novom Beogradu! Na terenu tri vatrogasne ekipe",
+  "U toku gašenje požara u lokalu na Novom Beogradu",
+  "POŽAR NA NOVOM BEOGRADU! Tri vatrogasne ekipe na terenu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -213,7 +227,7 @@
   "alt": "a building with a fire escape next to it",
   "link": "https://unsplash.com/@foliumcore"
  },
- "novo_od_pisanja": 1,
+ "novo_od_pisanja": 3,
  "boost": 1.6,
  "prepisano": "2026-12-17T11:26:16.863197+00:00",
  "verzija": 3
