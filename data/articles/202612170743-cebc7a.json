@@ -37,7 +37,7 @@
   "novo rukovodstvo sns"
  ],
  "published": "2026-12-17T06:43:22.123911+00:00",
- "updated": "2026-12-18T14:54:57.092576+00:00",
+ "updated": "2026-12-18T15:55:29.841952+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -278,6 +278,12 @@
    "url": "https://nova.rs/vesti/politika/medju-potpredsednicima-sns-i-vuksa-dragovic-raspustaju-se-stranacki-odbori-u-velikim-gradovima/",
    "title": "Među potpredsednicima SNS i Vukša Dragović, raspuštaju se stranački odbori u velikim gradovima",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4454290-zavrsena-sednica-skupstine-novog-sada-usvojeno-svih-95-tacaka-dnevnog-reda",
+   "title": "Završena sednica Skupštine Novog Sada, usvojeno svih 95 tačaka dnevnog reda",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -320,7 +326,8 @@
   "Vučić ponovo preuzeo čelo SNS-a: \"Čast mi je, zajedno ćemo se boriti za bolju Srbiju\"",
   "Smena na čelu odborničke grupe SNS u Subotici, gradonačelnik ne isključuje nove kadrovske promene",
   "Vučić: Čast je biti predsednik SNS-a po drugi put; vodiću vas do pobede, borićemo se za Srbiju",
-  "Među potpredsednicima SNS i Vukša Dragović, raspuštaju se stranački odbori u velikim gradovima"
+  "Među potpredsednicima SNS i Vukša Dragović, raspuštaju se stranački odbori u velikim gradovima",
+  "Završena sednica Skupštine Novog Sada, usvojeno svih 95 tačaka dnevnog reda"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -333,5 +340,7 @@
   "alt": "SNS danas održava Izbornu skupštinu, Vučić najavio mnogo promena u radu stranke"
  },
  "prepisano": "2026-12-17T17:10:23.884473+00:00",
- "verzija": 7
+ "verzija": 7,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
