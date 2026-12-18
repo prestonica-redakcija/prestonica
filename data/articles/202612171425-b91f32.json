@@ -36,7 +36,7 @@
   "putevi srbije izmene saobraćaja 21. decembar"
  ],
  "published": "2026-12-17T13:25:26.898947+00:00",
- "updated": "2026-12-18T04:54:47.101639+00:00",
+ "updated": "2026-12-18T05:24:52.327479+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -49,11 +49,18 @@
    "url": "https://www.kurir.rs/vesti/srbija/10194893/radovi-na-putu-od-petlje-sirig-do-petlje-novi-sad",
    "title": "IZMENE U SAOBRAĆAJU: Od danas do 21. decembra radovi od petlje Sirig do petlje Novi Sad sever",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4453892-putevi-srbije-najavili-izmene-u-saobracaju-trajace-sve-do-21-decembra",
+   "title": "Putevi Srbije najavili izmene u saobraćaju: Trajaće sve do 21. decembra",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Izmene saobraćaja do 21. decembra zbog radova od petlje Sirig do petlje Novi Sad sever",
-  "IZMENE U SAOBRAĆAJU: Od danas do 21. decembra radovi od petlje Sirig do petlje Novi Sad sever"
+  "IZMENE U SAOBRAĆAJU: Od danas do 21. decembra radovi od petlje Sirig do petlje Novi Sad sever",
+  "Putevi Srbije najavili izmene u saobraćaju: Trajaće sve do 21. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,6 +72,6 @@
   "local": true,
   "alt": "Putevi Srbije: zatvorena preticajna traka kod Novog Sada ka Beogradu do 21. decembra"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
