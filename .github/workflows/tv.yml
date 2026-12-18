@@ -2,7 +2,8 @@
 # Pokreće se ručno (Actions > Prestonica TV > Run workflow) i sam posle svake izmene u tv/ na main.
 # Tajne: TV_SERVER (IP adresa servera), TV_SSH_KEY (privatni SSH ključ za root), YOUTUBE_STREAM_KEY;
 # ELEVENLABS_API_KEY, ANTHROPIC_API_KEY i YOUTUBE_API_KEY već postoje.
-# YT_PROXY (neobavezno): http://korisnik:lozinka@ip:port statičke kućne adrese za YouTube.
+# YT_PROXY (neobavezno): jedna ili više kućnih adresa za YouTube (jedna po redu: http://korisnik:lozinka@ip:port
+#   ili IPRoyal HOST:PORT:USER:PASS); kad YouTube blokira jednu, server prelazi na sledeću.
 # YT_CLIENT_ID, YT_CLIENT_SECRET (neobavezno): Google OAuth klijent za naslov prenosa (tv/naslov.py).
 # YT_COOKIES (neobavezno): cookies.txt posebnog YouTube naloga, za skidanje snimaka sa servera.
 # YT_OBJAVE_COOKIES (neobavezno): cookies.txt naloga koji upravlja kanalom @prestonica, za YouTube objave (tv/objave).
@@ -48,7 +49,8 @@ jobs:
             echo "BITRATE=6000k"
             echo "YT_CLIENT_ID=$YT_CLIENT_ID"
             echo "YT_CLIENT_SECRET=$YT_CLIENT_SECRET"
-            echo "YT_PROXY=$YT_PROXY"
+            # više adresa (jedna po redu u tajni) -> jedan red u .env, odvojene zarezom
+            printf 'YT_PROXY=%s\n' "$(printf '%s' "$YT_PROXY" | tr -s '\r\n\t ' ',,,,' | sed 's/^,*//; s/,*$//')"
             echo "OBJAVE_PROXY=$OBJAVE_PROXY"
           } > tv.env
           ssh -i ~/.ssh/tv root@"$TV_SERVER" 'curl -fsSL https://raw.githubusercontent.com/prestonica-redakcija/prestonica/main/tv/postavi.sh | bash'

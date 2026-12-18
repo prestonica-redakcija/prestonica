@@ -243,14 +243,13 @@ def pripremi_izvor(x: dict, rd: Path) -> tuple[Path, bool]:
     if r.returncode or not izv.exists():
         greska = (r.stderr or "").strip()
         if re.search(r"not a bot|cookies", greska, re.I):
-            raise BotBlok()
+            raise BotBlok("nova adresa" if DN.rotiraj_proxy() else "")
         raise RuntimeError("preuzimanje: " + DN_maskiraj(greska)[-300:])
     return izv, False
 
 
 def DN_maskiraj(s: str) -> str:
-    s = re.sub(r"://[^/\s@]+@", "://***@", s or "")
-    return s.replace(DN.PROXY, "***") if DN.PROXY else s
+    return DN.maskiraj(s)
 
 
 # ====================================================================== 3. reči i govor
@@ -1302,10 +1301,12 @@ def petlja():
         try:
             obradi(st, k, x)
             st["dan"][dan] = st["dan"].get(dan, 0) + x["trajanje"]
-        except BotBlok:
-            blok_do = time.time() + 3600
+        except BotBlok as e:
+            nova = bool(str(e))
+            blok_do = time.time() + (60 if nova else 3600)
             x["status"] = "ceka"
-            log.warning("Videoteka: YouTube traži potvrdu da nismo bot; pauza 1 h")
+            log.warning("Videoteka: YouTube traži potvrdu da nismo bot; %s",
+                        "ponovo za 1 min preko druge adrese" if nova else "pauza 1 h")
         except Exception as e:
             x["pokusaji"] += 1
             x["status"], x["greska"], x["ponovo_t"] = "greska", str(e)[:400], time.time() + 1800 * x["pokusaji"]
