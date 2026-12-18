@@ -45,7 +45,7 @@
   "nova vlada srbija mandatar"
  ],
  "published": "2026-12-17T21:41:45.587450+00:00",
- "updated": "2026-12-18T10:09:16.730789+00:00",
+ "updated": "2026-12-18T13:54:04.676162+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -58,11 +58,25 @@
    "url": "https://www.euronews.rs/srbija/politika/257071/od-reorganizacije-sns-a-do-izbora-mandatara/vest",
    "title": "Od reorganizacije SNS-a do izbora mandatara: Rasprava Kapelana i Todorovića u studiju Euronews Srbija",
    "spektar": "centar"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1179820/vucic-mandic-knezevic-dodik-cestitka",
+   "title": "Udarno! Dodik, Mandić i Knežević čestitali Vučiću izbor za predsednika SNS",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1682068/dodik-knezevic-mandic-cestitali-vucicu",
+   "title": "Dodik, Knežević i Mandić čestitali Vučiću",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Probudite se uz Euronews Jutro: Da li se politička scena Srbije priprema za novo preslaganje snaga?",
-  "Od reorganizacije SNS-a do izbora mandatara: Rasprava Kapelana i Todorovića u studiju Euronews Srbija"
+  "Od reorganizacije SNS-a do izbora mandatara: Rasprava Kapelana i Todorovića u studiju Euronews Srbija",
+  "Udarno! Dodik, Mandić i Knežević čestitali Vučiću izbor za predsednika SNS",
+  "Dodik, Knežević i Mandić čestitali Vučiću"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,6 +91,6 @@
   "izvor_x": true,
   "alt": "Vučić po drugi put izabran za predsednika SNS-a, Studentska lista bira kandidata za mandatara"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
