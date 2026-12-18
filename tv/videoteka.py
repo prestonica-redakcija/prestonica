@@ -335,6 +335,9 @@ def reci_whisper(izv: Path, rd: Path, jezik: str = "sr", uvod: str = "") -> list
         out += [tuple(w) for w in reci]
         log.info("Videoteka: prepis %s / %s", hms(do), hms(kraj))
         od = do
+    del model                 # ~1,5 GB; montaža posle treba memoriju
+    import gc
+    gc.collect()
     return out
 
 
@@ -793,13 +796,12 @@ def deo_kartica(png: Path, zvuk: Path | None, trajanje: float, izlaz: Path):
         raise RuntimeError("kartica: " + r.stderr[-300:])
 
 
-def deo_snimak(izv: Path, a: float, b: float, gr: dict, ploce: list[dict], ass: Path, ociscen: bool, uspravan: bool,
-               izlaz: Path):
+def deo_snimak(izv: Path, a: float, b: float, gr: dict, ploce: list[dict], ass: Path, uspravan: bool, izlaz: Path):
     """Jedan deo izvornika [a, b] preko celog ekrana: naša grafika (kao Skupština uživo), pokretni red u traci,
     natpisi (ime govornika, tačka dnevnog reda) u svom trenutku i titl reč po reč.
     Slike se dekodiraju jednom i ponavljaju u filteru (loop); natpisi se pojavljuju tek kad dođe njihovo vreme."""
     red = gr["red"]
-    ul = ["-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", str(izv), "-i", str(gr["preko"]), "-i", red["png"]]
+    ul = ["-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-an", "-i", str(izv), "-i", str(gr["preko"]), "-i", red["png"]]
     fc = []
     if uspravan:   # uspravan snimak: cela visina, sa strane isti snimak zamućen (BREND 4)
         fc.append(f"[0:v]split[s1][s2];[s1]scale={W // 4}:{H // 4}:force_original_aspect_ratio=increase,crop={W // 4}:{H // 4},"
@@ -822,12 +824,28 @@ def deo_snimak(izv: Path, a: float, b: float, gr: dict, ploce: list[dict], ass: 
         zadnji = f"w{i}"
     fc.append(f"[{zadnji}]subtitles=filename={ass}:fontsdir={TTF},format=yuv420p[vz]")
     d = b - a
-    zv = (ZVUK + "," if not ociscen else "") + f"aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:d=0.5,afade=t=out:st={max(0, d - 0.8):.2f}:d=0.8"
-    fc.append(f"[0:a]{zv}[a]")
-    r = ff(*ul, "-filter_complex", ";".join(fc), "-map", "[vz]", "-map", "[a]", "-t", f"{d:.2f}",
-           "-threads", NITI, *KODIRANJE, "-f", "mpegts", str(izlaz), timeout=int(d * 6) + 600)
+    vk = KODIRANJE[:KODIRANJE.index("-c:a")]
+    r = ff(*ul, "-filter_complex", ";".join(fc), "-map", "[vz]", "-t", f"{d:.2f}", "-an",
+           "-threads", NITI, *vk, "-f", "mpegts", str(izlaz), timeout=int(d * 6) + 600)
     if r.returncode:
-        raise RuntimeError("deo snimka: " + r.stderr[-400:])
+        raise RuntimeError(f"deo snimka (kod {r.returncode}{', nestalo memorije?' if r.returncode < 0 else ''}): "
+                           + r.stderr[-400:])
+
+
+KOMAD_S = 600.0     # dugačak blok (sednica bez pauze od 2,5 h) se crta u komadima: ffmpeg sa jednim komadom je rastao do 3,7 GB
+
+
+def spoji_blok(izv: Path, a: float, b: float, slike: list[Path], ociscen: bool, izlaz: Path):
+    """Komadi slike jednog bloka + zvuk tog bloka (kodiran jednom, bez rupa na spojevima komada)."""
+    lista = izlaz.with_suffix(".txt")
+    lista.write_text("".join(f"file '{p}'\n" for p in slike))
+    d = b - a
+    zv = (ZVUK + "," if not ociscen else "") + f"aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:d=0.5,afade=t=out:st={max(0, d - 0.8):.2f}:d=0.8"
+    r = ff("-f", "concat", "-safe", "0", "-i", str(lista), "-ss", f"{a:.2f}", "-t", f"{d:.2f}", "-vn", "-i", str(izv),
+           "-map", "0:v", "-map", "1:a", "-af", zv, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+           "-t", f"{d:.2f}", "-f", "mpegts", str(izlaz), timeout=int(d) + 1800)
+    if r.returncode:
+        raise RuntimeError(f"spajanje bloka (kod {r.returncode}): " + r.stderr[-400:])
 
 
 def montiraj(izv: Path, rd: Path, bl, mapa: Mapa, gr: dict, ploce: list[dict], cues: list[dict], poc: datetime | None,
@@ -835,7 +853,7 @@ def montiraj(izv: Path, rd: Path, bl, mapa: Mapa, gr: dict, ploce: list[dict], c
     # delovi zavise od plana (granice, natpisi, titlovi): novi plan posle prekida ne sme da pokupi stare delove
     import hashlib
     otisak = hashlib.md5(json.dumps([bl, [(p["t"], p.get("ime") or p.get("naslov")) for p in ploce],
-                                     sorted(str(v) for v in gr.values()), len(cues), sum(len(c["t"]) for c in cues), "v2"],
+                                     sorted(str(v) for v in gr.values()), len(cues), sum(len(c["t"]) for c in cues), "v3"],
                                     default=str).encode()).hexdigest()[:10]
     for star in rd.glob("delovi*"):
         if star.name != f"delovi-{otisak}":
@@ -858,17 +876,32 @@ def montiraj(izv: Path, rd: Path, bl, mapa: Mapa, gr: dict, ploce: list[dict], c
             redosled.append(f)
         f = delovi_dir / f"{i:03d}-snimak.ts"
         if not f.exists():
-            moje = []
+            # natpisi bloka (najmanje IME_S + 1 s razmaka), pa svaki u komad u kom počinje
+            svi = []
             for p in ploce:
-                if a <= p["t"] < b - 3:
-                    pp = dict(p, t_deo=max(0.5, p["t"] - a))
-                    if not moje or pp["t_deo"] - moje[-1]["t_deo"] >= IME_S + 1:
-                        moje.append(pp)
-            ass = delovi_dir / f"{i:03d}.ass"
-            napisi_ass(ass, cues, poc, a, b)
+                if a <= p["t"] < b - 3 and (not svi or p["t"] - svi[-1]["t"] >= IME_S + 1):
+                    svi.append(p)
+            n = max(1, round((b - a) / KOMAD_S))
+            # granice na celom kadru (1/30 s), da se slika i zvuk ne raziđu na spojevima komada
+            granice = [a + round((b - a) * j / n * 30) / 30 for j in range(n)] + [b]
+            slike = []
+            for j in range(n):
+                c0, c1 = granice[j], granice[j + 1]
+                fs = delovi_dir / f"{i:03d}-{j:03d}-slika.ts"
+                if not fs.exists():
+                    moje = [dict(p, t_deo=max(0.5, p["t"] - c0)) for p in svi if c0 <= p["t"] < c1 - 2]
+                    ass = delovi_dir / f"{i:03d}-{j:03d}.ass"
+                    napisi_ass(ass, cues, poc, c0, c1)
+                    tmp = fs.with_suffix(".tmp")
+                    deo_snimak(izv, c0, c1, gr, moje, ass, uspravan, tmp)
+                    tmp.replace(fs)
+                    log.info("Videoteka: deo %d/%d, komad %d/%d gotov", i + 1, len(bl), j + 1, n)
+                slike.append(fs)
             tmp = f.with_suffix(".tmp")
-            deo_snimak(izv, a, b, gr, moje, ass, ociscen, uspravan, tmp)
+            spoji_blok(izv, a, b, slike, ociscen, tmp)
             tmp.replace(f)
+            for fs in slike:
+                fs.unlink(missing_ok=True)
             log.info("Videoteka: deo %d/%d gotov (%s)", i + 1, len(bl), hms(b - a))
         redosled.append(f)
     f = delovi_dir / "zz-kraj.ts"
@@ -1313,6 +1346,9 @@ def main():
         try:
             print(obradi(st, k, x, otpremi="--bez-otpremanja" not in a,
                          privatnost="javno" if "--javno" in a else None))
+        except Exception as e:
+            x["status"], x["greska"] = "greska_rucno", str(e)[:400]
+            raise
         finally:
             x.pop("rucno", None)
             sveze = ucitaj()          # petlja je u međuvremenu možda upisala druge događaje
