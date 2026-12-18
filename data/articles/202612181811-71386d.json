@@ -40,7 +40,7 @@
   "privremeno finansiranje srbija"
  ],
  "published": "2026-12-18T17:11:59.851552+00:00",
- "updated": "2026-12-18T17:11:59.851552+00:00",
+ "updated": "2026-12-18T17:26:50.492111+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,39 @@
    "url": "https://biznis.telegraf.rs/info-biz/4454337-djedovic-vlada-donela-odluku-o-pomoci-od-6-milijardi-za-ems-eds-cekamo-za-srbijagas-2-milijarde",
    "title": "Đedović: Vlada donela odluku o pomoći od 6 milijardi za EMS-EDS, čekamo za Srbijagas 2 milijarde",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/dedovic-handanovic-vlada-u-tehnickom-mandatu-odlucila-da-sa-sest-milijardi-dinara-pomogne-ems-eds-ocekuje-se-i-odluka-o-kratkorocnij-pozajmici-srbijagasu",
+   "title": "Đedović Handanović: Vlada u tehničkom mandatu odlučila da sa šest milijardi dinara pomogne EMS-EDS, očekuje se i odluka o kratkoročnij pozajmici Srbijagasu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257160/drzava-daje-dest-milijardi-za-ems-i-eds-srbijagas-ceka-dve/vest",
+   "title": "Država daje šest milijardi za EMS i EDS: Srbijagas čeka još dve milijarde",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1635709/vlada-srbije-u-tehnickom-mandatu-donela-hitnu-odluku-tice-se-ems-a-i-eds-a",
+   "title": "Vlada Srbije u tehničkom mandatu donela hitnu odluku! Tiče se EMS-a i EDS-a: Oglasila se Đedović Handanović!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1682152/stize-pomoc-energetskim-gigantima-sest-milijardi-struju-jos-dve-srbijagas",
+   "title": "STIŽE POMOĆ ENERGETSKIM GIGANTIMA: Šest milijardi za struju, još dve za Srbijagas",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Đedović: Vlada donela odluku o pomoći od 6 milijardi za EMS-EDS, čekamo za Srbijagas 2 milijardi",
-  "Đedović: Vlada donela odluku o pomoći od 6 milijardi za EMS-EDS, čekamo za Srbijagas 2 milijarde"
+  "Đedović: Vlada donela odluku o pomoći od 6 milijardi za EMS-EDS, čekamo za Srbijagas 2 milijarde",
+  "Đedović Handanović: Vlada u tehničkom mandatu odlučila da sa šest milijardi dinara pomogne EMS-EDS, očekuje se i odluka o kratkoročnij pozajmici Srbijagasu",
+  "Država daje šest milijardi za EMS i EDS: Srbijagas čeka još dve milijarde",
+  "Vlada Srbije u tehničkom mandatu donela hitnu odluku! Tiče se EMS-a i EDS-a: Oglasila se Đedović Handanović!",
+  "STIŽE POMOĆ ENERGETSKIM GIGANTIMA: Šest milijardi za struju, još dve za Srbijagas"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +97,7 @@
   "local": false,
   "alt": "photo of truss towers",
   "link": "https://unsplash.com/@matthewhenry"
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
