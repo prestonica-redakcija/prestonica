@@ -40,7 +40,7 @@
   "pomoć za barič"
  ],
  "published": "2026-12-18T13:09:14.117065+00:00",
- "updated": "2026-12-18T13:09:14.117065+00:00",
+ "updated": "2026-12-18T18:46:09.655472+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,12 +59,26 @@
    "url": "https://biznis.telegraf.rs/info-biz/4454175-ekonomista-izneo-procenu-stete-od-eksplozije-u-baricu-najveci-gubitak-nisu-unisteni-objekti",
    "title": "Ekonomista izneo procenu štete od eksplozije u Bariču: „Najveći gubitak nisu uništeni objekti“",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/video/novi-dan/tema-jutra-ekonomske-posledice-tragedije-u-baricu/",
+   "title": "Tema jutra: Ekonomske posledice tragedije u Bariču",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/294724/ilic-ekonomske-posledice-u-baricu-manje-od-stete-na-objektima/vest",
+   "title": "\"Ekonomske posledice u Bariču manje od štete na objektima\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Milorad Ilić: Ekonomske posledice u Bariču manje od štete na objektima",
   "NAJVEĆA ŠTETA NIJE U IZGUBLjENOJ PROIZVODNjI: Ekonomista Ilić ukazao na posledice eksplozije u Bariču",
-  "Ekonomista izneo procenu štete od eksplozije u Bariču: „Najveći gubitak nisu uništeni objekti“"
+  "Ekonomista izneo procenu štete od eksplozije u Bariču: „Najveći gubitak nisu uništeni objekti“",
+  "Tema jutra: Ekonomske posledice tragedije u Bariču",
+  "\"Ekonomske posledice u Bariču manje od štete na objektima\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,5 +90,7 @@
   "local": false,
   "alt": "a very large building that has been destroyed",
   "link": "https://unsplash.com/@jadekoroliuk"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
