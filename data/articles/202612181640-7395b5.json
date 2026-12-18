@@ -41,7 +41,7 @@
   "crkva svetog nikole zemun"
  ],
  "published": "2026-12-18T15:40:28.453946+00:00",
- "updated": "2026-12-18T15:40:28.453946+00:00",
+ "updated": "2026-12-18T19:01:07.874967+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -54,11 +54,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4454278-sutra-je-sveti-nikola-slavska-trpeza-je-obavezno-posna",
    "title": "Sutra je Sveti Nikola: Slavska trpeza je obavezno posna",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/lifestyle/sutra-je-sveti-nikola-jedna-od-najcescih-slava-u-srbiji-ove-4-stvari-vaznije-su-od-bogate-slavske-trpeze/",
+   "title": "Sutra je Sveti Nikola, jedna od najčešćih slava u Srbiji: Ove 4 stvari važnije su od bogate slavske trpeze",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Posne ruske kape za Svetog Nikolu: Svečani starinski kolač koji uvek prvi nestane sa trpeze",
-  "Sutra je Sveti Nikola: Slavska trpeza je obavezno posna"
+  "Sutra je Sveti Nikola: Slavska trpeza je obavezno posna",
+  "Sutra je Sveti Nikola, jedna od najčešćih slava u Srbiji: Ove 4 stvari važnije su od bogate slavske trpeze"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,5 +77,7 @@
   "local": false,
   "alt": "lighted candle inside temple",
   "link": "https://unsplash.com/@olga_kononenko"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
