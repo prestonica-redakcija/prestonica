@@ -128,6 +128,12 @@
    "spektar": "vlast"
   },
   {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/18/mup-srbije-u-eksplozijama-u-baricu-poginulo-16-osoba?traffic_source=rss",
+   "title": "MUP Srbije: U eksplozijama u Bariču poginulo 16 osoba",
+   "spektar": "centar"
+  },
+  {
    "name": "Informer",
    "url": "https://informer.rs/politika/vesti/1179562/djuro-macut-evropa-baric",
    "title": "Macut dočekao Fon der Lajen i Martu Kos: Evropske zvaničnice doputovale u Srbiju zbog tragedije u Bariču",
@@ -282,30 +288,6 @@
    "url": "https://www.novosti.rs/vesti/politika/1681714/marta-kos-ursula-fon-der-lajen-stigle-srbiju-foto-video",
    "title": "MARTA KOS I URSULA FON DER LAJEN STIGLE U SRBIJU (FOTO/VIDEO)",
    "spektar": "vlast"
-  },
-  {
-   "name": "Al Jazeera Balkans",
-   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/18/mup-srbije-u-eksplozijama-u-baricu-poginulo-16-osoba?traffic_source=rss",
-   "title": "MUP Srbije: U eksplozijama u Bariču poginulo 16 osoba",
-   "spektar": "centar"
-  },
-  {
-   "name": "Nova",
-   "url": "https://nova.rs/vesti/hronika/muskarac-65-poginuo-u-sudaru-kod-leposavica/",
-   "title": "Muškarac (65) poginuo u sudaru kod Leposavića",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "KoSSev",
-   "url": "https://kossev.info/teska-saobracajna-nesreca-kod-leposavica-muskarac-preminuo-zena-tesko-povredjena/",
-   "title": "Teška saobraćajna nesreća kod Leposavića: Muškarac preminuo, žena teško povređena",
-   "spektar": "centar"
-  },
-  {
-   "name": "N1",
-   "url": "https://n1info.rs/vesti/sudar-kamiona-i-automobila-kod-leposavica-poginuo-muskarac-teze-povredjena-zena/",
-   "title": "Sudar kamiona i automobila kod Leposavića: Poginuo muškarac, teže povređena žena",
-   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -322,6 +304,7 @@
   "Oglasio se MUP Srbije: Važno obaveštenje o situaciji u Bariču je upravo stiglo",
   "EVO ŠTA SU ANICA I LAZAR URADILI NAKON TRAGEDIJE U BARIČU! Odmah su se OGLASILI, PA IM SE OBRATILA OVA OSOBA!",
   "MUP Srbije: U nesreći u Bariču nastradalo 16 osoba",
+  "MUP Srbije: U eksplozijama u Bariču poginulo 16 osoba",
   "Macut dočekao Fon der Lajen i Martu Kos: Evropske zvaničnice doputovale u Srbiju zbog tragedije u Bariču",
   "EVROPSKE ZVANIČNICE U BEOGRADU: Fon der Lajen i Kos obišle kamp EU za pomoć Bariču",
   "EVROPSKE ZVANIČNICE U BEOGRADU: Fon der Lajen i Kos obišle kamp EU za pomoć Bariču (FOTO)",
@@ -347,11 +330,7 @@
   "Ursula fon der Lajen i Marta Kos stigle u Srbiju; Dočekao ih Đuro Macut VIDEO",
   "Fon der Lajen i Marta Kos doputovale u Beograd, na aerodromu ih dočekao Macut",
   "Macut dočekao Fon der Lajen i Kos na aerodromu u Beogradu",
-  "MARTA KOS I URSULA FON DER LAJEN STIGLE U SRBIJU (FOTO/VIDEO)",
-  "MUP Srbije: U eksplozijama u Bariču poginulo 16 osoba",
-  "Muškarac (65) poginuo u sudaru kod Leposavića",
-  "Teška saobraćajna nesreća kod Leposavića: Muškarac preminuo, žena teško povređena",
-  "Sudar kamiona i automobila kod Leposavića: Poginuo muškarac, teže povređena žena"
+  "MARTA KOS I URSULA FON DER LAJEN STIGLE U SRBIJU (FOTO/VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -364,7 +343,5 @@
   "alt": "Fon der Lajen i Kos obišle evakuisane iz Bariča i timove EU na Makišu"
  },
  "prepisano": "2026-12-18T11:38:36.044251+00:00",
- "verzija": 6,
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "verzija": 6
 }
