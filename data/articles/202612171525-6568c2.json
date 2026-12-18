@@ -43,17 +43,24 @@
   "sns delegati sava centar"
  ],
  "published": "2026-12-17T14:25:02.906695+00:00",
- "updated": "2026-12-17T14:25:02.906695+00:00",
+ "updated": "2026-12-18T09:09:26.437929+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/vesti/politika/1681727/izborna-skupstina-sns-obraca-vucevic-ako-nas-pad-vlasti-morao-bude-cena-mira-ponosan-sam-sto-smo-platili-video",
    "title": "IZBORNA SKUPŠTINA SNS Obraća se Vučević: Ako je naš pad sa vlasti morao da bude cena mira, ponosan sam što smo je platili (VIDEO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4453988-zelenski-ukrajina-ne-moze-sama-da-plati-cenu-mira-spremni-smo-za-kompromis",
+   "title": "Zelenski: \"Ukrajina ne može sama da plati cenu mira, spremni smo za kompromis\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "IZBORNA SKUPŠTINA SNS Obraća se Vučević: Ako je naš pad sa vlasti morao da bude cena mira, ponosan sam što smo je platili (VIDEO)"
+  "IZBORNA SKUPŠTINA SNS Obraća se Vučević: Ako je naš pad sa vlasti morao da bude cena mira, ponosan sam što smo je platili (VIDEO)",
+  "Zelenski: \"Ukrajina ne može sama da plati cenu mira, spremni smo za kompromis\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Tomislav Nikolić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
