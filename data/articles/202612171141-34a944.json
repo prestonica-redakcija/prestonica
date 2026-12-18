@@ -38,7 +38,7 @@
   "pm čestice beograd danas"
  ],
  "published": "2026-12-17T10:41:43.765295+00:00",
- "updated": "2026-12-18T08:09:38.270746+00:00",
+ "updated": "2026-12-18T08:24:46.235291+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -57,12 +57,19 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10195480/zagadjen-vazduh-u-srbiji-beograd-i-nis-najugrozeniji",
    "title": "Zagađen vazduh u gradovima širom Srbije: Većina stanica u crvenoj i ljubičastoj zoni, u Beogradu na svakoj kvalitet veoma loš",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4453956-srbija-se-gusi-mapa-zagadjenja-u-crvenom-i-ljubicastom-u-beogradu-nijedna-stanica-ne-pokazuje-dobar-vazduh",
+   "title": "Srbija se guši: Mapa zagađenja u crvenom i ljubičastom, u Beogradu nijedna stanica ne pokazuje dobar vazduh!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Beoeko: Vazduh u Beogradu danas je zagađen",
   "Vazduh u Beogradu danas je zagađen",
-  "Zagađen vazduh u gradovima širom Srbije: Većina stanica u crvenoj i ljubičastoj zoni, u Beogradu na svakoj kvalitet veoma loš"
+  "Zagađen vazduh u gradovima širom Srbije: Većina stanica u crvenoj i ljubičastoj zoni, u Beogradu na svakoj kvalitet veoma loš",
+  "Srbija se guši: Mapa zagađenja u crvenom i ljubičastom, u Beogradu nijedna stanica ne pokazuje dobar vazduh!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,6 +81,6 @@
   "local": true,
   "alt": "Vazduh u Beogradu zagađen: na 20 od 30 mernih stanica loš kvalitet, u Lazarevcu izuzetno"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
