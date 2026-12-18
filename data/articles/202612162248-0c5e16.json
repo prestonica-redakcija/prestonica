@@ -38,7 +38,7 @@
   "tečni prirodni gas sad evropa"
  ],
  "published": "2026-12-16T21:48:01.172521+00:00",
- "updated": "2026-12-16T21:48:01.172521+00:00",
+ "updated": "2026-12-18T08:09:38.270746+00:00",
  "sources": [
   {
    "name": "N1",
@@ -51,11 +51,18 @@
    "url": "https://www.danas.rs/vesti/ekonomija/ruski-gas-manji-deo-uvoza-gasa-eu/",
    "title": "Ruski gas čini sve manji deo uvoza gasa u EU",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/eu/ruski-gas-cini-sve-manji-deo-uvoza-u-eu/",
+   "title": "Ruski gas čini sve manji deo uvoza u EU",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Rusija uprkos manjem udelu u uvozu gasa u EU povećala prihode za 16 odsto",
-  "Ruski gas čini sve manji deo uvoza gasa u EU"
+  "Ruski gas čini sve manji deo uvoza gasa u EU",
+  "Ruski gas čini sve manji deo uvoza u EU"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Rusija sa manjim udelom u uvozu gasa u EU zaradila 16 odsto više"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
