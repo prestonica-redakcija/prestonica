@@ -37,17 +37,31 @@
   "beogradske elektrane danas"
  ],
  "published": "2026-12-17T12:25:49.992211+00:00",
- "updated": "2026-12-17T12:25:49.992211+00:00",
+ "updated": "2026-12-18T10:39:00.338594+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/307285/vukic-nadam-se-ce-biti-izmiren-dug-beogradskim-elektranama-i-resen-problem-sa-srbijagasom/vest",
    "title": "Vukić: Nadam se će biti izmiren dug Beogradskim elektranama i rešen problem sa Srbijagasom",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/beograd-u-pokretu-komunalna-preduzeca-duguju-vise-od-33-milijarde-dinara/",
+   "title": "Beograd u pokretu: Problemi Elektrana samo vrh ledenog brega, komunalna preduzeća duguju više od 33 milijarde dinara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/problemi-elektrana-samo-vrh-ledenog-brega-komunalna-preduzeca-duguju-vise-od-33-milijarde-dinara/",
+   "title": "\"Problemi Elektrana samo vrh ledenog brega, komunalna preduzeća duguju više od 33 milijarde dinara\"",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Vukić: Nadam se će biti izmiren dug Beogradskim elektranama i rešen problem sa Srbijagasom"
+  "Vukić: Nadam se će biti izmiren dug Beogradskim elektranama i rešen problem sa Srbijagasom",
+  "Beograd u pokretu: Problemi Elektrana samo vrh ledenog brega, komunalna preduzeća duguju više od 33 milijarde dinara",
+  "\"Problemi Elektrana samo vrh ledenog brega, komunalna preduzeća duguju više od 33 milijarde dinara\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,5 +72,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Beogradske elektrane duguju Srbijagasu manje od 4,8 milijardi dinara, Grad njima oko šest"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

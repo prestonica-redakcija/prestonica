@@ -43,17 +43,24 @@
   "kosovo haradinaj vest"
  ],
  "published": "2026-12-17T20:41:59.765465+00:00",
- "updated": "2026-12-17T20:41:59.765465+00:00",
+ "updated": "2026-12-18T10:39:00.338594+00:00",
  "sources": [
   {
    "name": "Informer",
    "url": "https://informer.rs/politika/vesti/1179665/ramus-haradinaj-protest-pristina-policija",
    "title": "Oči povadiše jedni drugima u Prištini! Desetine povređenih u uličnom ratu oko Haradinaja - Pokušali da zapale policijsku stanicu (VIDEO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/pucnjava-u-pristini-policija-istrazuje-pokusaj-ubistva/",
+   "title": "Pucnjava u Prištini, policija istražuje pokušaj ubistva",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Oči povadiše jedni drugima u Prištini! Desetine povređenih u uličnom ratu oko Haradinaja - Pokušali da zapale policijsku stanicu (VIDEO)"
+  "Oči povadiše jedni drugima u Prištini! Desetine povređenih u uličnom ratu oko Haradinaja - Pokušali da zapale policijsku stanicu (VIDEO)",
+  "Pucnjava u Prištini, policija istražuje pokušaj ubistva"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Priština: protest zbog zadržavanja Ramuša Haradinaja, prema izveštajima povređene desetine ljudi"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
