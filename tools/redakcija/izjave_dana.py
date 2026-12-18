@@ -43,7 +43,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import brend as B  # noqa: E402
 
 FPS = B.VIDEO["fps"]
-TAMNO = 150  # alfa teget sloja preko zamućene pozadine (0..255)
+TAMNO = 215  # alfa teget sloja preko zamućene pozadine (0..255); 17.12. bilo 150, boja snimka probijala (Daniel: mora tamnoplavo)
 
 
 # ---------- raspored po formatu ----------
@@ -110,8 +110,8 @@ def sloj_ui(R, sp, isecak, i, n):
         if R["stil"] == "reels":
             for y in range(940, dno):
                 od.line([(0, y), (W, y)], fill=B.INK + (int(240 * (y - 940) / (dno - 940)),))
-            for y in range(dno, dno + 50):
-                od.line([(0, y), (W, y)], fill=B.INK + (int(240 + 15 * (y - dno) / 50),))
+            for y in range(dno, dno + 50):  # prelaz u pun teget donji deo (sloj_tint)
+                od.line([(0, y), (W, y)], fill=B.INK + (int(240 * (1 - (y - dno) / 50)),))
         else:
             for y in range(900, dno):
                 od.line([(0, y), (W, y)], fill=B.NAVY + (int(255 * (y - 900) / (dno - 900)),))
@@ -160,9 +160,15 @@ def sloj_ui(R, sp, isecak, i, n):
             while B.tracked_w(d, s, fk, 1.2) > R["SAFE_RIGHT"] - x_min and fk.size > 15:
                 fk = B.MED(fk.size - 1)
             if B.tracked_w(d, s, fk, 1.2) > R["SAFE_RIGHT"] - x_min:
-                s = s.split(" / ")[0]
-            kw = B.tracked_w(d, s, fk, 1.2)
-            B.tracked(d, (R["SAFE_RIGHT"] - kw, 1080 + (42 - fk.size) // 2), s, fk, B.KREDIT, 1.2)
+                s = s.split(" / ")[0].split(", ")[0]
+            if B.tracked_w(d, s, fk, 1.2) > R["SAFE_RIGHT"] - x_min:  # i dalje ne staje: ispod čipa
+                fk = B.MED(19)
+                kw = B.tracked_w(d, s, fk, 1.2)
+                B.tracked(d, (MX, 1080 + 52), s, fk, B.KREDIT, 1.2)
+                s = None
+            if s:
+                kw = B.tracked_w(d, s, fk, 1.2)
+                B.tracked(d, (R["SAFE_RIGHT"] - kw, 1080 + (42 - fk.size) // 2), s, fk, B.KREDIT, 1.2)
         elif vert:
             B.tracked(d, (R["SAFE_RIGHT"] - kw, yb - 30), s, fk, B.KREDIT, 1.2)
         else:  # 16:9: ispod rubrike gore desno, na tamnom prelazu
@@ -383,10 +389,19 @@ def delovi_titla(R, isecak):
 
 def sloj_tint(R):
     img = Image.new("RGBA", (R["W"], R["H"]), B.NAVY + (TAMNO,))
+    d = ImageDraw.Draw(img)
     if R["kod"] == "9x16" and R["stil"] in ("reels", "zamucen"):  # gore se vidi isti kadar zamućen, bez teget sloja
-        ImageDraw.Draw(img).rectangle([0, 0, R["W"], R["vid_dno"]], fill=(0, 0, 0, 0))
+        d.rectangle([0, 0, R["W"], R["vid_dno"]], fill=(0, 0, 0, 0))
     elif R["kod"] == "9x16" and R["stil"] == "teget":
         img = Image.new("RGBA", (R["W"], R["H"]), B.NAVY + (255,))
+        d = ImageDraw.Draw(img)
+    if R["kod"] == "9x16":  # 17.12. Daniel: donji deo UVEK pun tamnoplavi #0D1730, bez boje snimka ispod
+        dno = R["vid_dno"] if R["stil"] != "traka" else R["ime_y"] - 40
+        for y in range(max(0, dno - 160), dno):  # mek prelaz (vidi se na karticama uvoda i kraja)
+            a = TAMNO + int((255 - TAMNO) * (y - (dno - 160)) / 160)
+            if img.getpixel((0, y))[3] < a:
+                d.line([(0, y), (R["W"], y)], fill=B.NAVY + (a,))
+        d.rectangle([0, dno, R["W"], R["H"]], fill=B.NAVY + (255,))
     return img
 
 
@@ -525,9 +540,9 @@ def render_isecak(R, sp, isecak, i, n, tmp, out):
 
 def render_kartica(R, png_karta, izvor, t, dur, tmp, out, zvuk="whoosh"):
     """Kartica preko zamućenog kadra iz izvora (isti izgled kao isečci)."""
-    ti = os.path.join(tmp, f"tint_{R['kod']}.png")
+    ti = os.path.join(tmp, f"tint_kartica_{R['kod']}.png")  # kartice uvek teget preko zamućenja, u svakom stilu
     if not os.path.exists(ti):
-        sloj_tint(R).save(ti)
+        sloj_tint(dict(R, stil="traka")).save(ti)
     fc = (f"[0:v]fps={FPS},{bg_filter(R)}[bg];[bg][1:v]overlay=0:0[s1];[s1][2:v]overlay=0:0,"
           f"fade=t=in:st=0:d=0.3:color=0x0d1730,fade=t=out:st={dur - 0.3:.2f}:d=0.3:color=0x0d1730,format=yuv420p[v]")
     # zvuk: kratak "whoosh" (filtriran šum) pa tišina; bez muzike (autorska prava)
