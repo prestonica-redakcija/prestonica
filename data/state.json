@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.kurir.rs/vesti/beograd/10190271/gde-mozete-dati-krv-u-nedelju-13-decembra-spisak-lokacija-i-vazan-apel-instituta-za-transfuziju": "2026-12-13T04:15:17.150235+00:00",
   "https://www.kurir.rs/zabava/zena/10186533/recept-za-krompir-salatu": "2026-12-13T04:44:55.756459+00:00",
   "https://www.euronews.rs/sport/fudbal/256209/panini-priprema-album-za-svetsko-prvenstvo-u-fudbalu-za-zene/vest": "2026-12-13T05:14:36.314649+00:00",
   "https://mondo.rs/Sport/Ostali-sportovi/a2325407/dzudo-savez-srbije-o-tragediji-u-baricu.html": "2026-12-13T05:29:28.118649+00:00",
@@ -11171,18 +11170,15 @@
   "https://www.kurir.rs/vesti/srbija/10194610/grad-vranje-raspisao-konkurs-za-dodelu-nagrade-sveti-sava-za-2026-godinu": "2026-12-18T03:10:09.515412+00:00",
   "https://www.espreso.co.rs/svet/planeta/1635464/sistem-grejanja-u-danskoj": "2026-12-18T03:10:09.515412+00:00",
   "https://www.kurir.rs/sport/kosarka/evroliga/10194886/najbolji-kosarkas-evrolige-sasa-vezenkov-udara-na-partizan": "2026-12-18T04:10:12.095076+00:00",
-  "https://www.euronews.rs/biznis/biznis-vesti/257007/nbs-objavila-kurs-evra-za-petak-1177860/vest": "2026-12-18T04:10:12.095076+00:00"
+  "https://www.euronews.rs/biznis/biznis-vesti/257007/nbs-objavila-kurs-evra-za-petak-1177860/vest": "2026-12-18T04:10:12.095076+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4453790-ujutru-mraz-i-magla-a-onda-obrt-tokom-dana-pretezno-suncano-temperatura-i-do-15-stepeni": "2026-12-18T04:25:00.777032+00:00",
+  "https://www.kurir.rs/vesti/srbija/10194689/dz-nis-organizuje-besplatne-oftalmoloske-preglede": "2026-12-18T04:25:00.777032+00:00",
+  "https://www.kurir.rs/vesti/srbija/10193869/krstenje-odraslih-prirodni-put-u-pravoslavlje": "2026-12-18T04:25:00.777032+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-17T12:34+00:00",
-   "novih": 9,
-   "ukupno": 12466,
-   "sekundi": 520.0
-  },
   {
    "vreme": "2026-12-17T12:46+00:00",
    "novih": 8,
@@ -11536,6 +11532,12 @@
    "novih": 0,
    "ukupno": 12784,
    "sekundi": 236.7
+  },
+  {
+   "vreme": "2026-12-18T04:30+00:00",
+   "novih": 2,
+   "ukupno": 12786,
+   "sekundi": 308.2
   }
  ],
  "licnosti_foto": {
@@ -14970,7 +14972,7 @@
    "slug": "baric-dan-2-naselje-zatvoreno-porodice-bez-doma-od-17-h-na-1musqqnfh30"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -27925,18 +27927,6 @@
   }
  },
  "foto_cache": {
-  "t:internacionalno prvenstvo beograda": {
-   "t": 1796963076.2437975,
-   "items": []
-  },
-  "t:trofej beograda": {
-   "t": 1796963076.498934,
-   "items": []
-  },
-  "t:velika nagrada beograda": {
-   "t": 1796963077.6748993,
-   "items": []
-  },
   "t:savski venac": {
    "t": 1796963947.0198615,
    "items": [
@@ -40753,6 +40743,28 @@
   },
   "t:svetosavska nedelja": {
    "t": 1797563447.3601086,
+   "items": []
+  },
+  "t:dom zdravlja nis": {
+   "t": 1797567932.1890264,
+   "items": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Dom_zdravlja_Ni%C5%A1.jpg/1920px-Dom_zdravlja_Ni%C5%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 2048,
+     "h": 1536,
+     "god": 2010,
+     "credit": "Wikimedia Commons / Milstam86 at Serbian Wikipedia / CC BY-SA 3.0 rs",
+     "link": "https://commons.wikimedia.org/wiki/File:Dom_zdravlja_Ni%C5%A1.jpg",
+     "naslov": "Dom zdravlja Niš.jpg"
+    }
+   ]
+  },
+  "t:pravoslavna crkva": {
+   "t": 1797567951.5958152,
+   "items": []
+  },
+  "t:eparhija vranjska": {
+   "t": 1797567952.0678031,
    "items": []
   }
  },
@@ -54133,7 +54145,7 @@
   "yt": "3PwOS1mbSuE",
   "live": "none",
   "naslov": "Javno slušanje Odbora za kulturu i informisanje 16.12.2026.",
-  "provereno": "2026-12-18T04:11:25.286076+00:00",
+  "provereno": "2026-12-18T04:26:36.643911+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-17T21:13:06+00:00",
