@@ -11171,18 +11171,14 @@
   "https://biznis.telegraf.rs/info-biz/4453607-promet-na-beogradskoj-berzi-oko-373-miliona-dinara-na-listi-dobitnika-samo-jedna-kompanija": "2026-12-18T01:10:24.483091+00:00",
   "https://biznis.telegraf.rs/info-biz/4453788-srednji-kurs-dinara-za-evro-u-petak-1177860-dinara": "2026-12-18T02:10:18.030577+00:00",
   "https://www.kurir.rs/vesti/srbija/10194596/kako-je-vladimir-osvojio-nagradu-i-vratio-se-na-selo": "2026-12-18T02:10:18.030577+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4453778-uspesno-zavrsena-obuka-za-recne-diverzante-u-72-brigadi-za-specijalne-operacije": "2026-12-18T02:40:22.265784+00:00"
+  "https://www.telegraf.rs/vesti/srbija/4453778-uspesno-zavrsena-obuka-za-recne-diverzante-u-72-brigadi-za-specijalne-operacije": "2026-12-18T02:40:22.265784+00:00",
+  "https://www.kurir.rs/vesti/srbija/10194610/grad-vranje-raspisao-konkurs-za-dodelu-nagrade-sveti-sava-za-2026-godinu": "2026-12-18T03:10:09.515412+00:00",
+  "https://www.espreso.co.rs/svet/planeta/1635464/sistem-grejanja-u-danskoj": "2026-12-18T03:10:09.515412+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-17T11:17+00:00",
-   "novih": 10,
-   "ukupno": 12435,
-   "sekundi": 375.1
-  },
   {
    "vreme": "2026-12-17T11:29+00:00",
    "novih": 0,
@@ -11536,6 +11532,12 @@
    "novih": 0,
    "ukupno": 12782,
    "sekundi": 207.7
+  },
+  {
+   "vreme": "2026-12-18T03:14+00:00",
+   "novih": 2,
+   "ukupno": 12784,
+   "sekundi": 274.4
   }
  ],
  "licnosti_foto": {
@@ -40746,6 +40748,14 @@
   "t:plan rasta": {
    "t": 1797554466.0563693,
    "items": []
+  },
+  "t:nagrada sveti sava": {
+   "t": 1797563447.0731962,
+   "items": []
+  },
+  "t:svetosavska nedelja": {
+   "t": 1797563447.3601086,
+   "items": []
   }
  },
  "x_objave": {
@@ -54125,7 +54135,7 @@
   "yt": "3PwOS1mbSuE",
   "live": "none",
   "naslov": "Javno slušanje Odbora za kulturu i informisanje 16.12.2026.",
-  "provereno": "2026-12-18T02:56:01.162824+00:00",
+  "provereno": "2026-12-18T03:11:45.346160+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-17T21:13:06+00:00",
