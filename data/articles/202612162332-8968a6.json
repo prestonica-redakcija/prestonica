@@ -40,7 +40,7 @@
   "plenković evropski savet brisel"
  ],
  "published": "2026-12-16T22:32:27.606679+00:00",
- "updated": "2026-12-17T22:11:29.979370+00:00",
+ "updated": "2026-12-18T09:39:26.876267+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -83,6 +83,24 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4453846-hrvatska-i-crna-gora-na-korak-do-dogovora-granica-i-dalje-glavna-prepreka",
    "title": "Hrvatska i Crna Gora na korak do dogovora: Granica i dalje glavna prepreka",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/18/crna-gora-trazi-od-eu-posredovanje-u-rjesenju-za-prevlaku?traffic_source=rss",
+   "title": "Crna Gora traži od EU-a posredovanje u rješenju za Prevlaku",
+   "spektar": "centar"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/opinions/2026/12/18/prevlaka-crna-gora-vise-rizikuje-ali-i-hrvatska-ima-sta-izgubiti?traffic_source=rss",
+   "title": "Prevlaka: Crna Gora više rizikuje, ali i Hrvatska ima šta izgubiti",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/komersant-hrvatska-crna-gora-prevlaka-blokada-eu/",
+   "title": "Ruski list o blokadi Zagreba: Spor oko Prevlake preti da zaustavi Crnu Goru na putu ka EU",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -92,7 +110,10 @@
   "Hrvatska i Crna Gora: Optimistično o rešavanju otvorenih pitanja i granica",
   "Koje prepreke Crna Gora mora da savlada na putu ka EU? Za kraj pregovora ne čeka se samo Hrvatska",
   "Grlić Radman i Ibrahimović optimistični o razgraničenju Hrvatske i Crne Gore",
-  "Hrvatska i Crna Gora na korak do dogovora: Granica i dalje glavna prepreka"
+  "Hrvatska i Crna Gora na korak do dogovora: Granica i dalje glavna prepreka",
+  "Crna Gora traži od EU-a posredovanje u rješenju za Prevlaku",
+  "Prevlaka: Crna Gora više rizikuje, ali i Hrvatska ima šta izgubiti",
+  "Ruski list o blokadi Zagreba: Spor oko Prevlake preti da zaustavi Crnu Goru na putu ka EU"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,8 +125,8 @@
   "local": true,
   "alt": "Plenković: Crnoj Gori nije u interesu da sada otvara pitanje morske granice sa Hrvatskom"
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 3,
+ "boost": 1.6,
  "prepisano": "2026-12-17T22:11:29.979370+00:00",
  "verzija": 2
 }
