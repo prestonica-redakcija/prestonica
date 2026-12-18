@@ -47,7 +47,7 @@
   "eu pomoć srbiji barič"
  ],
  "published": "2026-12-17T13:10:42.290645+00:00",
- "updated": "2026-12-18T14:39:55.374440+00:00",
+ "updated": "2026-12-18T14:54:57.092576+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -318,6 +318,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4454243-odrzana-sednica-staba-nakon-tragedije-u-baricu-stradalo-16-osoba-utvrdjeni-prioriteti-za-pomoc-gradjanima",
    "title": "Održana sednica Štaba nakon tragedije u Bariču: Stradalo 16 osoba, utvrđeni prioriteti za pomoć građanima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/307616/mup-u-nesreci-u-baricu-nastradalo-16-osoba-odrzana-sednica-republickog-staba/vest",
+   "title": "MUP: U nesreći u Bariču nastradalo 16 osoba, održana sednica Republičkog štaba",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kreni-Promeni",
+   "url": "https://www.youtube.com/watch?v=3duhDdVBE1E",
+   "title": "Poslušajte kakva je trenutno situacija u Bariču.",
+   "spektar": "stranka"
   }
  ],
  "source_titles": [
@@ -365,7 +377,9 @@
   "Čupić posle sastanka sa predsednikom parlamenta RS: Razgovor je bio potpuno otvoren, prijateljski, bez zadrške",
   "Čupić: Razgovor sa Stevandićem bio potpuno otvoren, prijateljski, bez zadrške, iskren",
   "Oglasio se Čupić nakon sastanka sa Nenadom Stevandićem: Ovo je imao da poruči",
-  "Održana sednica Štaba nakon tragedije u Bariču: Stradalo 16 osoba, utvrđeni prioriteti za pomoć građanima"
+  "Održana sednica Štaba nakon tragedije u Bariču: Stradalo 16 osoba, utvrđeni prioriteti za pomoć građanima",
+  "MUP: U nesreći u Bariču nastradalo 16 osoba, održana sednica Republičkog štaba",
+  "Poslušajte kakva je trenutno situacija u Bariču."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -379,6 +393,6 @@
  },
  "prepisano": "2026-12-18T11:38:36.044251+00:00",
  "verzija": 6,
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }
