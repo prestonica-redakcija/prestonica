@@ -35,7 +35,7 @@
   "nezakonit ribolov kazna dinara"
  ],
  "published": "2026-12-17T14:10:28.524281+00:00",
- "updated": "2026-12-18T11:38:36.044251+00:00",
+ "updated": "2026-12-18T11:54:10.296161+00:00",
  "sources": [
   {
    "name": "N1",
@@ -48,11 +48,18 @@
    "url": "https://www.kosovo-online.com/vesti/hronika/specijalno-tuzilastvo-podiglo-optuznicu-protiv-zorana-stankovica-zbog-ratnih-zlocina",
    "title": "Specijalno tužilaštvo podiglo optužnicu protiv Z.S. zbog ratnih zločina u Matičanu",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/jos-jedan-srbin-optuzen-za-ratni-zlocin-na-kosovu/",
+   "title": "Još jedan Srbin optužen za ratni zločin na Kosovu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Tužba protiv dva Kineza jer su na Tamišu pecali ribu koristeći struju",
-  "Specijalno tužilaštvo podiglo optužnicu protiv Z.S. zbog ratnih zločina u Matičanu"
+  "Specijalno tužilaštvo podiglo optužnicu protiv Z.S. zbog ratnih zločina u Matičanu",
+  "Još jedan Srbin optužen za ratni zločin na Kosovu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,6 +71,6 @@
   "local": true,
   "alt": "Tužilaštvo u Pančevu podiglo optužni predlog protiv dvojice kineskih državljana zbog ribolova strujom na Tamišu"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
