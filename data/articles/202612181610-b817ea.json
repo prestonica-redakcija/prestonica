@@ -37,7 +37,7 @@
   "eksplozija u bariču pomoć države"
  ],
  "published": "2026-12-18T15:10:02.576624+00:00",
- "updated": "2026-12-18T15:10:02.576624+00:00",
+ "updated": "2026-12-18T15:25:21.778196+00:00",
  "sources": [
   {
    "name": "N1",
@@ -50,11 +50,25 @@
    "url": "https://www.telegraf.rs/4454264-vlada-donela-odluku-drzava-preuzima-troskove-izdavanja-dokumenata-gradjana-barica",
    "title": "Vlada donela odluku: Država preuzima troškove izdavanja dokumenata građana Bariča",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/307622/vlada-srbije-drzava-preuzima-troskove-izdavanja-dokumenata-gradana-barica/vest",
+   "title": "Vlada Srbije: Država preuzima troškove izdavanja dokumenata građana Bariča",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10196109/drzava-placa-nova-dokumenta-gradjanima-barica",
+   "title": "DRŽAVA PLAĆA NOVA DOKUMENTA GRAĐANIMA BARIČA Evo šta će sve biti besplatno",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Vlada Srbije: Država će snositi troškove izdavanja dokumenata za pogođene u Bariču",
-  "Vlada donela odluku: Država preuzima troškove izdavanja dokumenata građana Bariča"
+  "Vlada donela odluku: Država preuzima troškove izdavanja dokumenata građana Bariča",
+  "Vlada Srbije: Država preuzima troškove izdavanja dokumenata građana Bariča",
+  "DRŽAVA PLAĆA NOVA DOKUMENTA GRAĐANIMA BARIČA Evo šta će sve biti besplatno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +80,7 @@
   "local": false,
   "alt": "passport booklet on top of white paper",
   "link": "https://unsplash.com/@nicolegeri"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
