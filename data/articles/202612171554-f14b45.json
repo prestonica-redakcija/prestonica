@@ -38,7 +38,7 @@
   "belexline"
  ],
  "published": "2026-12-17T14:54:53.470763+00:00",
- "updated": "2026-12-18T01:10:24.483091+00:00",
+ "updated": "2026-12-18T19:16:14.754080+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,12 +57,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4453607-promet-na-beogradskoj-berzi-oko-373-miliona-dinara-na-listi-dobitnika-samo-jedna-kompanija",
    "title": "Promet na Beogradskoj berzi oko 37,3 miliona dinara, na listi dobitnika samo jedna kompanija",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/307624/promet-na-beogradskoj-berzi-oko-1412-miliona-dinara-indeksi-u-padu/vest",
+   "title": "Promet na Beogradskoj berzi oko 14,12 miliona dinara, indeksi u padu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Promet na Beogradskoj berzi oko 37,3 miliona dinara, indeksi u padu",
   "Beogradska berza: Nova blok transakcija akcijama Elana, ove nedelje prodato akcija za 72 miliona dinara",
-  "Promet na Beogradskoj berzi oko 37,3 miliona dinara, na listi dobitnika samo jedna kompanija"
+  "Promet na Beogradskoj berzi oko 37,3 miliona dinara, na listi dobitnika samo jedna kompanija",
+  "Promet na Beogradskoj berzi oko 14,12 miliona dinara, indeksi u padu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,6 +89,6 @@
    "opis": "Broj 37,3 iz naslova nema u tekstu"
   }
  ],
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

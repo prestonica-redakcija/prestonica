@@ -36,7 +36,7 @@
   "leposavić vesti"
  ],
  "published": "2026-12-18T16:56:40.645681+00:00",
- "updated": "2026-12-18T16:56:40.645681+00:00",
+ "updated": "2026-12-18T19:16:14.754080+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -49,11 +49,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4454326-sudar-kamiona-i-automobila-kod-leposavica-povredjene-dve-osobe",
    "title": "Sudar kamiona i automobila kod Leposavića: Povređene dve osobe",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/poginuo-vozac-automobila-u-sudaru-sa-kamionom-kod-leposavica/",
+   "title": "Poginuo vozač automobila u sudaru sa kamionom kod Leposavića",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "TEŽAK SUDAR KOD LEPOSAVIĆA! Kamion se zakucao u automobil beogradskih tablica: Najmanje dvoje povređenih",
-  "Sudar kamiona i automobila kod Leposavića: Povređene dve osobe"
+  "Sudar kamiona i automobila kod Leposavića: Povređene dve osobe",
+  "Poginuo vozač automobila u sudaru sa kamionom kod Leposavića"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,5 +72,7 @@
   "local": false,
   "link": "https://commons.wikimedia.org/wiki/File:Kosovska_Mitrovica_19.jpg",
   "alt": "Sudar kamiona i automobila beogradskih tablica kod Leposavića, povređene najmanje dve osobe"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
