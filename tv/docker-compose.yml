@@ -25,6 +25,8 @@ services:
     shm_size: 512mb
     env_file: .env
     command: ["nice", "-n", "15", "python3", "/tv/videoteka.py", "petlja"]
+    # najviše 2 od 4 jezgra, važi i za ručno "docker compose run videoteka ..."; program (tv) uvek ima prednost
+    cpus: 2.0
     volumes:
       - ./podaci:/data
       - ../config:/config:ro

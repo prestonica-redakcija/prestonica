@@ -1388,6 +1388,13 @@ def petlja():
 
 
 def main():
+    # Montaža uvek ispod 24/7 programa, i kad se pokrene ručno (docker compose run) bez "nice" u komandi:
+    # 19.12. ručno pokrenuta videoteka na prioritetu 0 uzimala je ~2 jezgra i prenos je štucao.
+    try:
+        if os.nice(0) < 15:
+            os.nice(15 - os.nice(0))
+    except OSError:
+        pass
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     a = sys.argv[1:] or ["petlja"]
     if a[0] == "petlja":
