@@ -41,7 +41,7 @@ def _otvori(img: dict, root: Path):
 
 def izmeri(img: dict, root: Path, kes: dict | None = None) -> list[float] | None:
     src = (img or {}).get("src", "")
-    if not src:
+    if not src or _ilustracija_arhive(img):
         return None
     k = "fokus:" + src
     if kes is not None and k in kes:
@@ -68,9 +68,16 @@ def izmeri(img: dict, root: Path, kes: dict | None = None) -> list[float] | None
     return f
 
 
+def _ilustracija_arhive(img: dict) -> bool:
+    """Ilustracija iz arhive (zgrade, zastave, grad): bez ljudi, a detektor u šarama zastava nađe "lica"
+    i pomeri kadar u ugao. Takva slika ostaje centrirana kao pre."""
+    return bool((img or {}).get("local") and (img or {}).get("ilustracija", True))
+
+
 def stil(a: dict) -> str:
     """Inline stil za <img>: object-position na lica (CSS object-position u procentima uvek drži tu tačku u kadru)."""
-    f = (a.get("image") or {}).get("fokus") if isinstance(a, dict) else None
+    img = (a.get("image") or {}) if isinstance(a, dict) else {}
+    f = None if _ilustracija_arhive(img) else img.get("fokus")
     if not (isinstance(f, (list, tuple)) and len(f) == 2):
         return ""
     return f' style="object-position:{f[0] * 100:.0f}% {f[1] * 100:.0f}%"'
