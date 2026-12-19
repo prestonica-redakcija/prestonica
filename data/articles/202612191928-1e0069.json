@@ -45,17 +45,31 @@
   "marsej protest pljačka"
  ],
  "published": "2026-12-19T18:28:14.379676+00:00",
- "updated": "2026-12-19T18:28:14.379676+00:00",
+ "updated": "2026-12-19T18:57:49.472045+00:00",
  "sources": [
   {
    "name": "Beta",
    "url": "https://beta.rs/content/258015-francuska-policija-zabranila-demonstrantima-setnje-kroz-gradske-centre",
    "title": "Francuska policija zabranila demonstrantima šetnje kroz gradske centre",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/307892/na-demonstracijama-u-francuskoj-policija-upotrebila-suzavac-oko-370-uhapsenih/vest",
+   "title": "Na demonstracijama u Francuskoj policija upotrebila suzavac, oko 370 uhapšenih",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10197059/na-demonstracijama-u-francuskoj-policija-upotrebila-suzavac",
+   "title": "DEMONSTRACIJE U FRANCUSKOJ: Na protestima oko 73.000 ljudi, policija upotrebila suzavac",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Francuska policija zabranila demonstrantima šetnje kroz gradske centre"
+  "Francuska policija zabranila demonstrantima šetnje kroz gradske centre",
+  "Na demonstracijama u Francuskoj policija upotrebila suzavac, oko 370 uhapšenih",
+  "DEMONSTRACIJE U FRANCUSKOJ: Na protestima oko 73.000 ljudi, policija upotrebila suzavac"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +82,7 @@
   "alt": "A burning car surrounded by thick smoke and people in a city street",
   "link": "https://unsplash.com/@plmieze",
   "fokus": null
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
