@@ -37,17 +37,24 @@
   "branko ružić sps"
  ],
  "published": "2026-12-19T15:13:41.805746+00:00",
- "updated": "2026-12-19T15:13:41.805746+00:00",
+ "updated": "2026-12-19T17:13:36.694977+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/politika/u-ponedeljak-osnivanje-partije-crvena-linija-socijaldemokrate-branka-ruzica/",
    "title": "U ponedeljak osnivanje partije Crvena linija – Socijaldemokrate Branka Ružića",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/u-ponedeljak-osnivanje-partije-crvena-linija-socijaldemokrate-branka-ruzica/",
+   "title": "U ponedeljak osnivanje partije Crvena linija - Socijaldemokrate Branka Ružića",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "U ponedeljak osnivanje partije Crvena linija – Socijaldemokrate Branka Ružića"
+  "U ponedeljak osnivanje partije Crvena linija – Socijaldemokrate Branka Ružića",
+  "U ponedeljak osnivanje partije Crvena linija - Socijaldemokrate Branka Ružića"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,5 +71,7 @@
    0.46,
    0.359
   ]
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
