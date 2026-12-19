@@ -239,14 +239,12 @@ def pripremi_izvor(x: dict, rd: Path) -> tuple[Path, bool]:
     potrebno = x["trajanje"] * 1.2e6        # ~1 MB/s za 1080p izvor + montažu
     if slobodno < potrebno + 15e9:
         raise RuntimeError(f"malo mesta na disku ({slobodno / 1e9:.0f} GB slobodno)")
-    r = subprocess.run(DN.ytdlp("--no-warnings", "--no-progress", "-f",
-                                "bv*[height<=1080][vcodec^=avc1]+ba[acodec^=mp4a]/b[height<=1080]/b",
-                                "--merge-output-format", "mp4", "-o", str(izv),
-                                f"https://www.youtube.com/watch?v={x['id']}"),
-                       capture_output=True, text=True, timeout=4 * 3600)
+    r = ytdlp_preuzmi("--no-warnings", "--no-progress", "-f",
+                      "bv*[height<=1080][vcodec^=avc1]+ba[acodec^=mp4a]/b[height<=1080]/b",
+                      "--merge-output-format", "mp4", "-o", str(izv), f"https://www.youtube.com/watch?v={x['id']}")
     if r.returncode or not izv.exists():
         greska = (r.stderr or "").strip()
-        if re.search(r"not a bot|cookies", greska, re.I):
+        if BOT.search(greska):
             raise BotBlok("nova adresa" if DN.rotiraj_proxy() else "")
         raise RuntimeError("preuzimanje: " + DN_maskiraj(greska)[-300:])
     return izv, False
@@ -278,6 +276,21 @@ def spoji_lokalni(d: Path, rd: Path, izv: Path, t: float) -> bool:
     return abs(dobijeno - t) <= 0.03 * t
 
 
+BOT = re.compile(r"not a bot|cookies|confirm you", re.I)
+
+
+def ytdlp_preuzmi(*a: str, timeout: int = 4 * 3600) -> subprocess.CompletedProcess:
+    """yt-dlp preko stalne kućne adrese (YT_PROXY); ako YouTube nju blokira, isti poziv još jednom preko rezervne
+    adrese koja se smenjuje (YT_PROXY_REZERVA). Tako preuzimanje ne čeka da blokada prođe."""
+    r = subprocess.run(DN.ytdlp(*a), capture_output=True, text=True, timeout=timeout)
+    if r.returncode and BOT.search(r.stderr or "") and DN.REZERVA:
+        log.info("Videoteka: YouTube blokira stalnu adresu, preuzimam preko rezervne kućne adrese")
+        r = subprocess.run(DN.ytdlp(*a, px=DN.rezerva_proxy()), capture_output=True, text=True, timeout=timeout)
+        if r.returncode:
+            log.warning("Videoteka: ni rezervna adresa nije prošla: %s", DN_maskiraj(r.stderr or "")[-200:])
+    return r
+
+
 def DN_maskiraj(s: str) -> str:
     return DN.maskiraj(s)
 
@@ -300,9 +313,9 @@ def reci_youtube(vid: str, rd: Path) -> list[tuple[float, float, str]]:
     """YouTube automatski titl (json3: reči sa vremenom), besplatno; za sednice ga YouTube obično pravi."""
     for f in rd.glob("titl*.json3"):
         f.unlink()
-    subprocess.run(DN.ytdlp("--no-warnings", "--skip-download", "--write-auto-subs", "--write-subs", "--sub-langs",
-                            "sr,sr-Latn,sr-orig,hr,bs,en", "--sub-format", "json3", "-o", str(rd / "titl"),
-                            f"https://www.youtube.com/watch?v={vid}"), capture_output=True, text=True, timeout=300)
+    ytdlp_preuzmi("--no-warnings", "--skip-download", "--write-auto-subs", "--write-subs", "--sub-langs",
+                  "sr,sr-Latn,sr-orig,hr,bs,en", "--sub-format", "json3", "-o", str(rd / "titl"),
+                  f"https://www.youtube.com/watch?v={vid}", timeout=300)
     fajlovi = sorted(rd.glob("titl*.json3"), key=lambda p: (".sr" not in p.name, p.name))
     if not fajlovi:
         return []
@@ -1303,9 +1316,8 @@ def arhiviraj_obrisi(vid: str) -> str:
     (arh / "podaci.json").write_text(json.dumps(j["items"][0], ensure_ascii=False, indent=1))
     mp4 = arh / f"{vid}.mp4"
     if not mp4.exists() or mp4.stat().st_size < 1e6:
-        r = subprocess.run(DN.ytdlp("--no-warnings", "--no-progress", "-f", "bv*[height<=1080]+ba/b", "--merge-output-format", "mp4",
-                                    "-o", str(mp4), f"https://www.youtube.com/watch?v={vid}"),
-                           capture_output=True, text=True, timeout=4 * 3600)
+        r = ytdlp_preuzmi("--no-warnings", "--no-progress", "-f", "bv*[height<=1080]+ba/b", "--merge-output-format", "mp4",
+                          "-o", str(mp4), f"https://www.youtube.com/watch?v={vid}")
         if r.returncode or not mp4.exists() or mp4.stat().st_size < 1e6:
             return f"{vid}: arhiva NIJE napravljena, video nije obrisan ({DN_maskiraj(r.stderr or '')[-200:]})"
     yt.api("DELETE", "videos", params={"id": vid})
@@ -1346,7 +1358,7 @@ def petlja():
             time.sleep(120)
             continue
         try:
-            obradi(st, k, x)
+            obradi(st, k, x, privatnost="javno" if x.get("javno") else None)
             st["dan"][dan] = st["dan"].get(dan, 0) + x["trajanje"]
         except BotBlok as e:
             nova = bool(str(e))
@@ -1394,6 +1406,12 @@ def main():
         try:
             print(obradi(st, k, x, otpremi="--bez-otpremanja" not in a,
                          privatnost="javno" if "--javno" in a else None))
+        except BotBlok:
+            # blokada nije greška videa: petlja ga sama završi čim YouTube pusti, sa traženom privatnošću
+            x["status"], x["greska"] = "ceka", "YouTube blokada, petlja ponavlja"
+            if "--javno" in a:
+                x["javno"] = True
+            print(f"{x['id']}: YouTube blokira preuzimanje; videoteka će ga sama napraviti čim blokada prođe")
         except Exception as e:
             x["status"], x["greska"] = "greska_rucno", str(e)[:400]
             raise

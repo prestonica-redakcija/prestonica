@@ -58,6 +58,22 @@ def _proxy_lista(sirovo: str) -> list[str]:
 
 PROXIES = _proxy_lista(os.environ.get("YT_PROXY", ""))
 PROXY = PROXIES[0] if PROXIES else ""
+# Rezervne kućne adrese koje se smenjuju (npr. IPRoyal Residential, plaća se po GB): koristi ih SAMO preuzimanje
+# snimaka (videoteka, arhiva) kad YouTube blokira YT_PROXY. Prenos uživo i režija ih nikad ne koriste (troše GB).
+REZERVA = _proxy_lista(os.environ.get("YT_PROXY_REZERVA", ""))
+
+
+def rezerva_proxy() -> str:
+    """Rezervna adresa sa „lepljivom“ sesijom: ceo jedan yt-dlp poziv (link + preuzimanje) ide preko iste kućne
+    adrese, jer YouTube link za preuzimanje važi samo za adresu koja ga je dobila. Svaki poziv dobija novu sesiju."""
+    if not REZERVA:
+        return ""
+    import secrets as _s
+    px = REZERVA[int(time.time()) % len(REZERVA)]
+    m = re.match(r"^([a-z0-9]+://)([^:@/]+):([^@/]+)@(.+)$", px)
+    if m and "iproyal" in m.group(4).lower() and "_session-" not in m.group(3):
+        px = f"{m.group(1)}{m.group(2)}:{m.group(3)}_session-{_s.token_hex(4)}_lifetime-3h@{m.group(4)}"
+    return px
 
 
 def _pstanje() -> dict:
@@ -110,14 +126,14 @@ def rotiraj_proxy() -> bool:
 
 def maskiraj(s: str) -> str:
     s = re.sub(r"://[^/\s@]+@", "://***@", s or "")
-    for p in PROXIES:
+    for p in PROXIES + REZERVA:
         s = s.replace(p, "***")
     return s
 
 
-def ytdlp(*a: str) -> list[str]:
+def ytdlp(*a: str, px: str | None = None) -> list[str]:
     # Sa kućnom adresom kolačići samo štete: Google ih je već vezao za adresu data centra i traži „nisi bot“.
-    px = aktivni_proxy()
+    px = aktivni_proxy() if px is None else px
     kol = KOLACICI.exists() and not px
     return ["yt-dlp", *(["--cookies", str(KOLACICI)] if kol else []),
             *(["--proxy", px] if px else []), *a]
