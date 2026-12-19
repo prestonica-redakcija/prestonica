@@ -40,7 +40,7 @@
   "alternativni pravac užice zlatibor"
  ],
  "published": "2026-12-19T16:28:45.374049+00:00",
- "updated": "2026-12-19T22:13:01.888833+00:00",
+ "updated": "2026-12-19T22:27:57.187023+00:00",
  "sources": [
   {
    "name": "N1",
@@ -95,6 +95,12 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/307909/ponovo-uspostavljen-saobracaj-na-putu-uzice-zlatibor-zatvorenom-zbog-odrona/vest",
    "title": "Ponovo uspostavljen saobraćaj na putu Užice-Zlatibor zatvorenom zbog odrona",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4454894-ponovo-uspostavljen-saobracaj-na-putu-uzice-zlatibor-zatvorenom-zbog-odrona",
+   "title": "Ponovo uspostavljen saobraćaj na putu Užice - Zlatibor, zatvorenom zbog odrona",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -106,7 +112,8 @@
   "Stena se obrušila na put ka Zlatiboru",
   "Odron na putu Užice – Zlatibor, obustavljen saobraćaj",
   "Zatvoren put Užice – Zlatibor zbog odrona: Oglasili se iz \"Puteva Srbije\", ovo je alternativni pravac! (FOTO)",
-  "Ponovo uspostavljen saobraćaj na putu Užice-Zlatibor zatvorenom zbog odrona"
+  "Ponovo uspostavljen saobraćaj na putu Užice-Zlatibor zatvorenom zbog odrona",
+  "Ponovo uspostavljen saobraćaj na putu Užice - Zlatibor, zatvorenom zbog odrona"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -119,8 +126,8 @@
   "alt": "Odron u Jevremovićima obustavio saobraćaj na putu Užice – Zlatibor",
   "fokus": null
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-19T22:13:01.888833+00:00",
  "verzija": 2
 }
