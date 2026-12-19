@@ -42,7 +42,7 @@
   "fabrika vode barič"
  ],
  "published": "2026-12-18T21:30:46.641093+00:00",
- "updated": "2026-12-19T06:45:20.865950+00:00",
+ "updated": "2026-12-19T07:00:05.691015+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -55,11 +55,18 @@
    "url": "https://www.b92.net/info/hronika/294907/eksplozija-u-baricu-19-decembar/vest",
    "title": "Osmi dan od eksplozije: Barič se oporavlja, leva strana naselja i dalje crvena zona",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4454491-sta-ceka-baric-i-obrenovac-od-ponedeljka-pocinje-procena-stete-leva-strana-barica-i-dalje-crvena-zona",
+   "title": "Šta čeka Barič i Obrenovac od ponedeljka: Počinje procena štete, leva strana Bariča i dalje crvena zona",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Štab Obrenovca za vanredne situacije: Leva stranu Bariča i dalje je crvena bezbednosna zona",
-  "Osmi dan od eksplozije: Barič se oporavlja, leva strana naselja i dalje crvena zona"
+  "Osmi dan od eksplozije: Barič se oporavlja, leva strana naselja i dalje crvena zona",
+  "Šta čeka Barič i Obrenovac od ponedeljka: Počinje procena štete, leva strana Bariča i dalje crvena zona"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,6 +79,6 @@
   "alt": "a car is parked in front of a destroyed building",
   "link": "https://unsplash.com/@oskaycaglar"
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
