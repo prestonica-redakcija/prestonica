@@ -38,7 +38,7 @@
   "dejvid kan pariz"
  ],
  "published": "2026-12-19T13:29:10.493798+00:00",
- "updated": "2026-12-19T13:44:17.009787+00:00",
+ "updated": "2026-12-19T14:14:05.894786+00:00",
  "sources": [
   {
    "name": "Meridian sport",
@@ -57,12 +57,26 @@
    "url": "https://www.tanjug.rs/sport/kosarka/307834/americki-kosarkas-ti-dzej-voren-napustio-pariz/vest",
    "title": "Američki košarkaš Ti Džej Voren napustio Pariz",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/evroliga/pariz-iznenada-ostao-bez-vaznog-igraca-amerikanac-naprasno-napustio-ekipu/",
+   "title": "Pariz iznenada ostao bez važnog igrača, Amerikanac naprasno napustio ekipu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4454667-bitan-kosarkas-napustio-pariz",
+   "title": "Bitan košarkaš napustio Pariz",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Pariz ostao bez jednog od najboljih: Amerikanac napustio klub zbog ličnih razloga",
   "Pariz ostao bez velikog imena: Bivši NBA as napustio klub",
-  "Američki košarkaš Ti Džej Voren napustio Pariz"
+  "Američki košarkaš Ti Džej Voren napustio Pariz",
+  "Pariz iznenada ostao bez važnog igrača, Amerikanac naprasno napustio ekipu",
+  "Bitan košarkaš napustio Pariz"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,6 +89,6 @@
   "alt": "Ti Džej Voren napustio Pariz zbog ličnih razloga",
   "fokus": null
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
