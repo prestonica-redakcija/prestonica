@@ -95,3 +95,18 @@ def test_logor_uz_crveni_krst():
     b = _a(headline="Godišnjica logora Crveni krst u Nišu", lead="Obeležena godišnjica koncentracionog logora (concentration camp).")
     assert osetljiv_naziv(img, b) == ""
     assert osetljiv_naziv({"src": "https://upload.wikimedia.org/x/Camp_Nou.jpg"}, _a(headline="Barselona slavila")) == ""
+
+
+def test_kvalitet_mutna_i_mala():
+    import random
+    from PIL import Image, ImageDraw
+    from engine.kvalitet import proveri_sliku
+    random.seed(0)
+    im = Image.new("RGB", (1600, 1000), "white")
+    d = ImageDraw.Draw(im)
+    for _ in range(400):
+        x, y = random.randint(0, 1590), random.randint(0, 990)
+        d.rectangle([x, y, x + random.randint(2, 40), y + random.randint(2, 40)], fill=(random.randint(0, 255),) * 3)
+    assert proveri_sliku(im)["ok"]
+    assert not proveri_sliku(im.resize((160, 100)).resize((1600, 1000)))["ok"]   # razvučena mala slika
+    assert not proveri_sliku(im.resize((600, 375)))["ok"]                         # mala rezolucija

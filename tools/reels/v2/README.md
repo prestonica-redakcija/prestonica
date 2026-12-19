@@ -1,3 +1,5 @@
+> **ZAKON 4, KVALITET (Daniel 19.12.2026):** nijedna mutna, mala ili amaterska slika ni snimak. Pre rendera: `python3 tools/reels/kvalitet.py --ceo-ekran <fajlovi>` mora da kaže OK za svaki fajl (izlaz 4 = loše). Nikad ne uvećavaj malu sliku.
+
 > **TRI ZAKONA (Daniel 19.12.2026), ispred svega:** 1) lice samo GLAVNE osobe naslova, 100% (nikad osoba iz teksta, nikad imenjak); 2) niko nikad nije isečen, kadriranje na lica u svakom formatu; 3) prvo uživo snimak događaja, pa današnji snimak, pa današnja fotografija, pa najnovija, tek onda foto-banka i stok. Detalji: /mnt/project-files/redakcija-alati/PRAVILA-VIZUAL.md odeljak 0.
 
 # Prestonica uživo v2 (od 9.12.2026)

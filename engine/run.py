@@ -151,6 +151,23 @@ def main() -> None:
                 _m += 1
             if _m:
                 log.info("Fokus lica izmeren za %d slika", _m)
+            # Zakon 4 (Daniel 19.12.2026): objavljene slike lošeg kvaliteta se menjaju same. Vidljive vesti iz
+            # poslednjih 14 dana, najnovije prvo, 40 merenja po ciklusu (svaka slika se meri jednom).
+            _q = _z = 0
+            for a in sorted(articles, key=lambda x: x.get("published", ""), reverse=True):
+                img = a.get("image") or {}
+                if _q >= 40 or a.get("hidden") or not img.get("src") or age_hours(a["published"]) > 24 * 14:
+                    continue
+                if "kvalitet" in img and (img["kvalitet"] is None or img["kvalitet"].get("ok", True)):
+                    continue
+                if "kvalitet" not in img:
+                    _q += 1
+                if images.los_kvalitet(a):
+                    a["image"] = images.choose(a, {})
+                    _z += 1
+                store.save_article(a)
+            if _q or _z:
+                log.info("Kvalitet slika: izmereno %d, zamenjeno %d", _q, _z)
         now = now_utc()
         imena_30 = provera.imena_30_dana(articles, age_hours) if provera.rezim() != "iskljuceno" else {}
 
