@@ -365,6 +365,19 @@ def govor_iz_tisine(izv: Path) -> list[tuple[float, float]]:
     return gov
 
 
+def pokrivenost(reci: list[tuple[float, float, str]], kraj: float) -> float:
+    """Deo snimka (prozori od 5 min) u kom prepis ima reči. Naš titl sa reprize ili delimičan YouTube titl
+    pokrivaju samo komad snimka; tada se pravi ceo prepis (whisper), inače bi se „sav govor“ sveo na taj komad."""
+    if kraj <= 0 or not reci:
+        return 0.0
+    n = max(1, int(kraj // 300) + 1)
+    broj = [0] * n
+    for a, _, _ in reci:
+        if 0 <= a <= kraj:
+            broj[min(n - 1, int(a // 300))] += 1
+    return sum(1 for b in broj if b >= 3) / n
+
+
 def blokovi(govor: list[tuple[float, float]], pauza: float, kraj: float) -> list[tuple[float, float]]:
     """Delovi koji ostaju: govor spojen preko pauza kraćih od `pauza` s, sa malo vazduha na ivicama.
     Kratki usamljeni delovi na početku i kraju (proba mikrofona, „dobar dan“ pre početka) otpadaju."""
@@ -1113,11 +1126,11 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True, privatnost: str | N
     izv, nas = pripremi_izvor(x, rd)
     kraj = trajanje_fajla(izv)
     jezik = str(kat.get("jezik") or "sr")
-    reci = reci_lokalne(lokalni_snimak(x["id"])[0]) if nas else []
-    if len(reci) < kraj / 20 and jezik == "sr":   # manje od jedne reči na 20 s: titlovi nisu pratili ceo snimak
-        reci = reci_youtube(x["id"], rd) or reci
-    if len(reci) >= kraj / 20:
-        x["prepis"] = "titl" if nas else "youtube"
+    reci, odakle = (reci_lokalne(lokalni_snimak(x["id"])[0]), "titl") if nas else ([], "")
+    if pokrivenost(reci, kraj) < 0.7 and jezik == "sr":   # naš titl nije pratio ceo snimak (npr. repriza)
+        reci, odakle = reci_youtube(x["id"], rd), "youtube"
+    if pokrivenost(reci, kraj) >= 0.7:
+        x["prepis"] = odakle
     else:
         reci = reci_whisper(izv, rd, jezik, uvod=(f"{latinica(x['naslov'])}. {x['izvor']}. Poštovane koleginice i kolege, "
                                                    "narodni poslanici, predsedavajući, ministarka." if jezik == "sr" else ""))
@@ -1156,7 +1169,7 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True, privatnost: str | N
             ploce.append({"t": t, "vrsta": "tacka", "br": i + 1, "naslov": skrati(latinica(str(tk["naslov"])), 90)})
     ploce.sort(key=lambda p: p["t"])
     # titl reč po reč: naš titl uživo (već preveden) ili iz prepisa (strani govor prevodi Claude)
-    cues = titlovi_lokalni(lokalni_snimak(x["id"])[0]) if nas else []
+    cues = titlovi_lokalni(lokalni_snimak(x["id"])[0]) if x["prepis"] == "titl" else []
     if sum(len(c["t"].split()) for c in cues) < len(reci) * 0.6:
         cues = titlovi_iz_reci(reci, jezici_whispera(rd) if x["prepis"] == "whisper" else [])
     if not cues:
