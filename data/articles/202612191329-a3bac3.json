@@ -37,17 +37,24 @@
   "izbori srbija decembar 2026"
  ],
  "published": "2026-12-19T12:29:26.875411+00:00",
- "updated": "2026-12-19T12:29:26.875411+00:00",
+ "updated": "2026-12-19T14:58:40.916113+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/dacic-nisam-kandidat-zapada-niti-poslusnik-nove-vlasti-za-donosenje-odluka-necu-cekati-odobrenje-plenuma/",
    "title": "Dačić: Nisam kandidat Zapada niti poslušnik nove vlasti, za donošenje odluka neću čekati odobrenje plenuma",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/295014/dacic-nisam-kandidat-zapada-niti-poslusnik-nove-vlasti-za-donosenje-odluka-necu-cekati-odobrenje-plenuma/vest",
+   "title": "Dačić: \"Nisam kandidat Zapada, niti poslušnik nove vlasti. Za donošenje odluka neću čekati odobrenje plenuma\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Dačić: Nisam kandidat Zapada niti poslušnik nove vlasti, za donošenje odluka neću čekati odobrenje plenuma"
+  "Dačić: Nisam kandidat Zapada niti poslušnik nove vlasti, za donošenje odluka neću čekati odobrenje plenuma",
+  "Dačić: \"Nisam kandidat Zapada, niti poslušnik nove vlasti. Za donošenje odluka neću čekati odobrenje plenuma\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,5 +70,7 @@
    0.467,
    0.913
   ]
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
