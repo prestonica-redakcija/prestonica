@@ -99,3 +99,27 @@ def strano_pismo(img: dict) -> bool:
     return any(0x0590 <= ord(c) <= 0x08FF or 0x0E00 <= ord(c) <= 0x0EFF or 0x1100 <= ord(c) <= 0x11FF
                or 0x3040 <= ord(c) <= 0x9FFF or 0xAC00 <= ord(c) <= 0xD7AF or 0xF900 <= ord(c) <= 0xFAFF
                for c in naziv)
+
+
+# Reči u nazivu Commons fajla koje znače drugu, tešku temu (logor, pokolj, rat, groblje). Takva slika ide samo
+# uz tekst koji o tome govori. Primer: "Crveni Krst concentration camp" (logor u Nišu) uz vest o Crvenom krstu
+# u Malom Iđošu (Daniel 19.12.2026, Zakon 1).
+OSETLJIVO = {"concentration", "logor", "massacre", "pokolj", "masakr", "genocide", "genocid", "holocaust",
+             "holokaust", "ww2", "wwii", "ww1", "wwi", "war", "rat", "battle", "bitka", "grave", "graves", "grob",
+             "groblje", "cemetery", "memorial", "spomen", "execution", "streljanje", "bombing", "bombardovanje",
+             "ruins", "ruševine", "nazi", "nacisti", "ustase", "ustaše", "jasenovac", "prison", "zatvor", "funeral",
+             "sahrana", "victims", "žrtve", "corpse", "disaster", "katastrofa"}
+
+
+def osetljiv_naziv(img: dict, a: dict) -> str:
+    """Reč teške teme iz naziva Commons slike koje nema u naslovu ni leadu teksta ("" kad je sve u redu)."""
+    from urllib.parse import unquote
+    src = (img or {}).get("src", "") + " " + (img or {}).get("link", "")
+    if "wikimedia" not in src or (img or {}).get("osoba"):
+        return ""
+    naziv = fold(unquote(unquote((img.get("link") or img.get("src", "")).split("?")[0].rsplit("/", 1)[-1])).replace("_", " "))
+    tekst = fold(a.get("headline", "") + " " + a.get("lead", "")).split()
+    for w in naziv.split():
+        if w in {fold(x) for x in OSETLJIVO} and _pozicija(w, tekst) is None:
+            return w
+    return ""

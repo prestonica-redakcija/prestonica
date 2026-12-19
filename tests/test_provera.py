@@ -84,3 +84,14 @@ def test_tema_mora_u_naslov_i_strano_pismo():
     assert tema_u_naslovu("Novi Sad", a)
     assert strano_pismo({"src": "https://upload.wikimedia.org/wikipedia/commons/8/83/%E6%A8%AA%E6%B5%9C.jpg"})
     assert not strano_pismo({"src": "https://upload.wikimedia.org/x/%D0%91%D0%BE%D1%98%D0%B0%D0%BD.jpg"})
+
+
+def test_logor_uz_crveni_krst():
+    from engine.subjekat import osetljiv_naziv
+    a = _a(headline="Crveni krst Mali Iđoš: predsednica podnela ostavku")
+    img = {"src": "https://thumb.wikimedia.org/x/Crveni_Krst_concentration_camp_03.jpg",
+           "link": "https://commons.wikimedia.org/wiki/File:Crveni_Krst_concentration_camp_(2024-09-05)_03.jpg"}
+    assert osetljiv_naziv(img, a) == "concentration"
+    b = _a(headline="Godišnjica logora Crveni krst u Nišu", lead="Obeležena godišnjica koncentracionog logora (concentration camp).")
+    assert osetljiv_naziv(img, b) == ""
+    assert osetljiv_naziv({"src": "https://upload.wikimedia.org/x/Camp_Nou.jpg"}, _a(headline="Barselona slavila")) == ""
