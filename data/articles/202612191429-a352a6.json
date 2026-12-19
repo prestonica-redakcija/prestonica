@@ -43,7 +43,7 @@
   "beograd centar zemun voz"
  ],
  "published": "2026-12-19T13:29:10.493798+00:00",
- "updated": "2026-12-19T13:29:10.493798+00:00",
+ "updated": "2026-12-19T16:28:45.374049+00:00",
  "sources": [
   {
    "name": "Espreso",
@@ -56,11 +56,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4454635-srbijavoz-izmenjen-red-voznje-stupa-na-snagu-22-decembra-jer-su-korisnici-trazili-promene",
    "title": "Srbijavoz: Izmenjen red vožnje stupa na snagu 22. decembra, jer su korisnici tražili promene",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/307869/srbijavoz-izmenjen-red-voznje-stupa-na-snagu-22-decembra/vest",
+   "title": "Srbijavoz: Izmenjen red vožnje stupa na snagu 22. decembra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Ova odluka Narodne banke Srbije stupa na snagu 21. decembra: Evo šta će se desiti sa evrom u ponedeljak",
-  "Srbijavoz: Izmenjen red vožnje stupa na snagu 22. decembra, jer su korisnici tražili promene"
+  "Srbijavoz: Izmenjen red vožnje stupa na snagu 22. decembra, jer su korisnici tražili promene",
+  "Srbijavoz: Izmenjen red vožnje stupa na snagu 22. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +80,7 @@
   "link": "https://commons.wikimedia.org/wiki/File:Corner_of_Bulevar_heroja_sa_Ko%C5%A1ara_and_To%C5%A1in_bunar_street_in_New_Belgrade.jpg",
   "alt": "Srbijavoz menja red vožnje od 22. decembra: Inter City vozovi staju na Tošinom Bunaru",
   "fokus": null
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
