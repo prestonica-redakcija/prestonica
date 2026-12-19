@@ -44,7 +44,7 @@
   "barič sabotaža"
  ],
  "published": "2026-12-19T17:58:22.233998+00:00",
- "updated": "2026-12-19T18:13:17.085970+00:00",
+ "updated": "2026-12-19T18:28:14.379676+00:00",
  "sources": [
   {
    "name": "N1",
@@ -57,11 +57,39 @@
    "url": "https://www.telegraf.rs/vesti/svet/4454780-new-york-times-ruska-vojna-obavestajna-sluzba-gru-odgovorna-za-eksplozije-u-baricu",
    "title": "New York Times: Ruska vojna obaveštajna služba GRU odgovorna za eksplozije u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10197029/njujork-tajms-americki-obavestajci-tvrde-da-je-ruski-gru-odgovoran-za-eksploziju-u-baricu",
+   "title": "Njujork tajms: Američki obaveštajci veruju da ruska služba GRU stoji iza eksplozija u Bariču",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/295062/new-york-times-ruska-vojna-obavestajna-sluzba-odgovorna-za-eksplozije-u-baricu/vest",
+   "title": "New York Times: Ruska vojna obaveštajna služba odgovorna za eksplozije u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635831/new-york-times-amerikanci-smatraju-da-je-ruska-vojna-obavestajna-sluzba-gru-odgovorna-za-eksplozije-u-baricu",
+   "title": "New York Times: Amerikanci veruju da je ruska vojna obaveštajna služba GRU odgovorna za eksplozije u Bariču",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/drustvo/njujork-tajms-ruska-sluzba-gru-stoji-iza-eksplozija-u-baricu/",
+   "title": "Njujork tajms: Ruska služba GRU stoji iza eksplozija u Bariču",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Njujork tajms: Američki obaveštajci veruju da ruska služba GRU stoji iza eksplozija u Bariču",
-  "New York Times: Ruska vojna obaveštajna služba GRU odgovorna za eksplozije u Bariču"
+  "New York Times: Ruska vojna obaveštajna služba GRU odgovorna za eksplozije u Bariču",
+  "Njujork tajms: Američki obaveštajci veruju da ruska služba GRU stoji iza eksplozija u Bariču",
+  "New York Times: Ruska vojna obaveštajna služba odgovorna za eksplozije u Bariču",
+  "New York Times: Amerikanci veruju da je ruska vojna obaveštajna služba GRU odgovorna za eksplozije u Bariču",
+  "Njujork tajms: Ruska služba GRU stoji iza eksplozija u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,6 +103,6 @@
   "link": "https://unsplash.com/@meddyhuduti",
   "fokus": null
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
