@@ -41,7 +41,7 @@
   "finska krizna pripravnost kompanije"
  ],
  "published": "2026-12-19T10:59:21.010798+00:00",
- "updated": "2026-12-19T10:59:21.010798+00:00",
+ "updated": "2026-12-19T11:29:27.091711+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,12 +60,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4454574-nato-upozorava-evropske-kompanije-da-se-pripreme-za-mogucnost-rata",
    "title": "NATO upozorava evropske kompanije: Pripremite se za mogućnost rata",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10196677/nato-pozvao-kompanije-da-se-pripreme-za-mogucnost-rata",
+   "title": "HITNO UPOZORENJE IZ NATO-a: PRIPREMITE SE ZA RAT! Visoki zvaničnik uputio dramatičnu poruku kompanijama",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "NATO upozorava evropske kompanije: Pripremite se za mogućnost rata",
   "NATO upozorio kompanije širom Alijanse: \"Pripremite se za rat\"",
-  "NATO upozorava evropske kompanije: Pripremite se za mogućnost rata"
+  "NATO upozorava evropske kompanije: Pripremite se za mogućnost rata",
+  "HITNO UPOZORENJE IZ NATO-a: PRIPREMITE SE ZA RAT! Visoki zvaničnik uputio dramatičnu poruku kompanijama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,5 +83,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "NATO poručio kompanijama u Alijansi da se pripreme za mogućnost rata"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

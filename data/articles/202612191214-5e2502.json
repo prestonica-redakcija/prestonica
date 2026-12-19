@@ -46,7 +46,7 @@
   "nenad stevandić pismo vučiću"
  ],
  "published": "2026-12-19T11:14:14.379641+00:00",
- "updated": "2026-12-19T11:14:14.379641+00:00",
+ "updated": "2026-12-19T11:29:27.091711+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -59,24 +59,32 @@
    "url": "https://informer.rs/politika/vesti/1179996/nenad-stevandic-aleksandar-vucic-cestitka",
    "title": "Stevandić čestitao Vučiću izbor za predsednika SNS: Potvrda poverenja, ali ujedno i odgovornost za dalji razvoj i političku stabilnost",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10196681/stevandic-cestitao-vucicu-na-ponovnom-izboru-na-celo-sns",
+   "title": "STEVANDIĆ ČESTITAO VUČIĆU PONOVNI IZBOR NA ČELO SNS: \"To predstavlja potvrdu poverenja, ali i veliku odgovornost za dalji razvoj i političku stabilnost“",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "STEVANDIĆ ČESTITAO VUČIĆU IZBOR ZA PREDSEDNIKA SNS-A: Želim Vam mnogo uspeha, snage i mudrosti",
-  "Stevandić čestitao Vučiću izbor za predsednika SNS: Potvrda poverenja, ali ujedno i odgovornost za dalji razvoj i političku stabilnost"
+  "Stevandić čestitao Vučiću izbor za predsednika SNS: Potvrda poverenja, ali ujedno i odgovornost za dalji razvoj i političku stabilnost",
+  "STEVANDIĆ ČESTITAO VUČIĆU PONOVNI IZBOR NA ČELO SNS: \"To predstavlja potvrdu poverenja, ali i veliku odgovornost za dalji razvoj i političku stabilnost“"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 5.014,
  "image": {
-  "src": "https://pbs.twimg.com/amplify_video_thumb/2134185483647283200/img/HqAGRk_H8yLruZHL.jpg",
-  "credit": "Foto: @avucic / X",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://x.com/avucic/status/2134185531437130239",
-  "osoba": "Aleksandar Vučić",
-  "izvor_x": true,
-  "alt": "Stevandić čestitao Vučiću ponovni izbor za predsednika SNS-a"
+  "src": "foto/izjava-mediji.jpg",
+  "credit": "Pexels",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Stevandić čestitao Vučiću ponovni izbor za predsednika SNS-a",
+  "fokus": [
+   0.478,
+   0.322
+  ]
  },
  "provera": [
   {
@@ -84,5 +92,7 @@
    "ozbiljnost": "visoka",
    "opis": "Na slici je Aleksandar Vučić, a ta osoba nije u naslovu ni leadu"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -56,12 +56,14 @@
  "hidden": false,
  "score_at_pub": 2.73,
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Vladan_Petrov_%28cropped%29.jpg/500px-Vladan_Petrov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "credit": "Wikimedia Commons / Elekes Andor / CC BY 4.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Vladan_Petrov_(cropped).jpg",
-  "osoba": "Vladan Petrov",
-  "alt": "Ustavni sud i Državni univerzitet u Novom Pazaru potpisali protokol o saradnji"
+  "src": "foto/beograd-sv-marko.jpg",
+  "credit": "Pexels / Kelly",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Ustavni sud i Državni univerzitet u Novom Pazaru potpisali protokol o saradnji",
+  "fokus": [
+   0.42,
+   0.526
+  ]
  }
 }
