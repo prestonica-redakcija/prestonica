@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/svet/planeta/256329/sve-vise-japanaca-zeli-princezu-aiko-na-prestolu-protesti-u-tokiju-i-peticija-sa-120000-potpisa-za-istorijsku-promenu/vest": "2026-12-14T01:03:57.654599+00:00",
-  "https://biznis.telegraf.rs/info-biz/4451079-izvrsni-odbor-nbs-utvrdio-program-monetarne-politike-centralne-banke-u-2027": "2026-12-14T01:03:57.654599+00:00",
-  "https://mondo.rs/Sport/Kosarka/a2325807/stefan-milivojevic-o-porazu-limana-od-uba.html": "2026-12-14T01:03:57.654599+00:00",
   "https://meridiansport.rs/kosarka/danijel-tajs-napusta-makabi-udvaraci-vec-stoje-u-redu/": "2026-12-14T01:18:43.296352+00:00",
   "https://www.kurir.rs/sport/kosarka/evroliga/10190924/danijel-tajs-makabi-odlazak": "2026-12-14T01:18:43.296352+00:00",
   "https://www.kurir.rs/region/hrvatska/10190715/zapaljen-smart-u-zagrebu-vlasnik-27-samo-gasio-pozar": "2026-12-14T01:18:43.296352+00:00",
@@ -11212,18 +11209,15 @@
   "https://www.b92.net/sport/kosarka/nba/294778/majami-nije-amerika/vest": "2026-12-19T00:15:44.621832+00:00",
   "https://www.telegraf.rs/vesti/svet/4454458-ukrajina-sve-blize-evropskoj-uniji-otvorena-poslednja-dva-pregovaracka-klastera": "2026-12-19T00:45:37.582053+00:00",
   "https://www.tanjug.rs/srbija/hronika/307618/tuzilastvo-trazi-pritvor-za-osumnjicenog-da-je-zapalio-automobil-na-karaburmi/vest": "2026-12-19T00:45:37.582053+00:00",
-  "https://insajder.net/prenosimo/tuzilastvo-trazi-pritvor-za-osumnjicenog-da-je-zapalio-automobil-na-karaburmi": "2026-12-19T00:45:37.582053+00:00"
+  "https://insajder.net/prenosimo/tuzilastvo-trazi-pritvor-za-osumnjicenog-da-je-zapalio-automobil-na-karaburmi": "2026-12-19T00:45:37.582053+00:00",
+  "https://www.kurir.rs/sport/fudbal/10196269/nemanja-gudelj-iskreno-o-reprezentaciji-srbije": "2026-12-19T01:15:35.524385+00:00",
+  "https://www.youtube.com/watch?v=sAU1b7aX1H4": "2026-12-19T01:15:35.524385+00:00",
+  "https://www.youtube.com/watch?v=lxarKt99rSs": "2026-12-19T01:15:35.524385+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-18T09:45+00:00",
-   "novih": 0,
-   "ukupno": 12791,
-   "sekundi": 352.4
-  },
   {
    "vreme": "2026-12-18T09:58+00:00",
    "novih": 0,
@@ -11577,6 +11571,12 @@
    "novih": 0,
    "ukupno": 13150,
    "sekundi": 343.8
+  },
+  {
+   "vreme": "2026-12-19T01:20+00:00",
+   "novih": 0,
+   "ukupno": 13150,
+   "sekundi": 319.9
   }
  ],
  "licnosti_foto": {
@@ -12180,6 +12180,42 @@
    "skip": false,
    "viewers": null,
    "slug": "krik-telekom-srbija-i-karleusa-potpisali-osam-ugovora-io3dsjgrmxy"
+  },
+  {
+   "id": "lxarKt99rSs",
+   "title": "Ivica Dačić - predsednik Srbije",
+   "kanal": "Socijalistička partija Srbije",
+   "published": "2026-12-19T01:15:28+00:00",
+   "thumb": "https://i.ytimg.com/vi/lxarKt99rSs/hqdefault.jpg",
+   "live": "none",
+   "desc": "",
+   "spektar": "stranka",
+   "viewers": null,
+   "skip": true
+  },
+  {
+   "id": "sAU1b7aX1H4",
+   "title": "Dačić - govor u Ujedinjenim nacijama",
+   "kanal": "Socijalistička partija Srbije",
+   "published": "2026-12-19T01:13:36+00:00",
+   "thumb": "https://i.ytimg.com/vi/sAU1b7aX1H4/hqdefault.jpg",
+   "live": "none",
+   "desc": "",
+   "spektar": "stranka",
+   "viewers": null,
+   "naslov": "Dačić - govor u Ujedinjenim nacijama",
+   "opis": "Na kanalu Socijalističke partije Srbije objavljen je snimak pod naslovom „Dačić - govor u Ujedinjenim nacijama“. Opis snimka nije naveden, pa povod i sadržaj govora iz dostupnih podataka nisu poznati.",
+   "tekst": [
+    "Prema naslovu, snimak prikazuje govor Ivice Dačića u Ujedinjenim nacijama. Objavila ga je Socijalistička partija Srbije, a uz snimak nema opisa, pa nisu poznate teme govora ni okolnosti u kojima je održan."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Ivica Dačić",
+    "Ujedinjene nacije",
+    "Socijalistička partija Srbije",
+    "govor"
+   ],
+   "slug": "dacic-govor-u-ujedinjenim-nacijama-sau1b7ax1h4"
   },
   {
    "id": "VQHfDT5eDSc",
@@ -14930,56 +14966,9 @@
    "skip": false,
    "viewers": null,
    "slug": "danas-bez-struje-delovi-novog-beograda-zvezdare-vozdovca-i-ug6-k3mpejo"
-  },
-  {
-   "id": "F9AJ0654UEk",
-   "title": "Trump’s G20 unnerves Europe | Brussels Playbook Podcast",
-   "kanal": "POLITICO Europe",
-   "published": "2026-12-15T05:30:20+00:00",
-   "thumb": "https://i.ytimg.com/vi/F9AJ0654UEk/hqdefault.jpg",
-   "live": "none",
-   "desc": "Russia is making its presence felt at the G20 summit in Miami, where Donald Trump’s warm welcome to Moscow is unsettling Europeans. Reporting from the summit, Zoya Sheftalovich tells Ian Wishart what’s happening behind the scenes, what Vladimir Putin said about Europe and Ukraine, and how European leaders are responding.\n\nMeanwhile, EU foreign policy chief Kaja Kallas is in Israel, looking to rebuild relations with the country’s new government after her former counterpart refused to speak to her for nearly six months.\n\nAnd birds beat Beethoven as the European Central Bank unveils the designs for its new euro banknotes. \n\nQuestions? Comments? Message us on WhatsApp here or at +32 491 05 06 29",
-   "spektar": "centar",
-   "viewers": null,
-   "naslov": "Trampov samit G20 u Majamiju uznemirava Evropu, Kalas u Izraelu",
-   "opis": "U podkastu Brussels Playbook Zoja Šeftalovič iz Majamija govori o samitu G20 i o tome kako evropski lideri reaguju na topao doček koji Donald Tramp priređuje Moskvi. U emisiji se govori i o poseti šefice evropske diplomatije Kaje Kalas Izraelu i o dizajnu novih evro novčanica.",
-   "tekst": [
-    "U epizodi podkasta Brussels Playbook novinarka Zoja Šeftalovič izveštava sa samita G20 u Majamiju i voditelju Ijanu Višartu objašnjava šta se događa iza kulisa. Prema opisu emisije, prisustvo Rusije na samitu osetno je, a topao doček koji Donald Tramp priređuje Moskvi uznemirava Evropljane.",
-    "Razgovor se bavi i onim što je Vladimir Putin rekao o Evropi i Ukrajini, kao i time kako evropski lideri odgovaraju na to.",
-    "Druga tema je poseta šefice diplomatije EU Kaje Kalas Izraelu. Prema opisu, ona pokušava da obnovi odnose sa novom izraelskom vladom, nakon što je njen prethodni sagovornik skoro šest meseci odbijao da razgovara s njom.",
-    "Na kraju se emisija osvrće na Evropsku centralnu banku, koja je predstavila dizajn novih evro novčanica. Prema opisu, ptice su na njima nadvladale Betovena."
-   ],
-   "rubrika": "politika",
-   "oznake": [
-    "G20",
-    "Donald Tramp",
-    "Vladimir Putin",
-    "Kaja Kalas",
-    "Evropska centralna banka"
-   ],
-   "slug": "trampov-samit-g20-u-majamiju-uznemirava-evropu-kalas-u-f9aj0654uek"
-  },
-  {
-   "id": "JYEibPP4obQ",
-   "title": "SNIMAK – NARODNA SKUPŠTINA: Treća sednica Odbora za privredu, regionalni razvoj… | 14. 12. 2026.",
-   "naslov": "SNIMAK – NARODNA SKUPŠTINA: Treća sednica Odbora za privredu, regionalni razvoj… | 14. 12. 2026.",
-   "kanal": "Prestonica",
-   "published": "2026-12-15T00:57:23+00:00",
-   "thumb": "https://i.ytimg.com/vi/JYEibPP4obQ/maxresdefault.jpg",
-   "live": "live",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "🔴 Prestonica TV, 24/7: Narodna skupština Srbije uživo kad zasedaju, a između prenosa snimci sednica odbora od 14. i 15. 12. 2026, vesti dana i Dnevnik Prestonice.",
-   "tekst": [
-    "Prestonica Live Stream"
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": "3",
-   "slug": "prestonica-live-stream-jyeibpp4obq"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -52768,7 +52757,7 @@
   "yt": "uAOygU6UM5k",
   "live": "none",
   "naslov": "Prva sednica Pododbora za energetiku i rudarstvo 18.12.2026.",
-  "provereno": "2026-12-19T01:01:59.740478+00:00",
+  "provereno": "2026-12-19T01:17:11.237850+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-18T16:45:14+00:00",
@@ -52820,29 +52809,6 @@
    ],
    "slug": "moze-li-zbog-proceduralnih-gresaka-biti-ponisteno-hddxiepbxoc",
    "spektar": "opozicija"
-  },
-  "Bw0llxIln5Q": {
-   "id": "Bw0llxIln5Q",
-   "title": "Učenik iz Kragujevca se tereti za teško ubistvo u pokušaju",
-   "kanal": "Kurir",
-   "published": "2026-11-25T15:06:32+00:00",
-   "naslov": "Kragujevac: uhapšen sedamnaestogodišnjak zbog sumnje na teško ubistvo u pokušaju u školi",
-   "opis": "Policija u Kragujevcu, u saradnji sa Višim javnim tužilaštvom, uhapsila je sedamnaestogodišnjeg učenika zbog sumnje da je u Prvoj tehničkoj školi izvršio teško ubistvo u pokušaju. Uhapšen je i njegov otac, osumnjičen za nedozvoljeno držanje oružja.",
-   "tekst": [
-    "Pripadnici MUP-a u Kragujevcu, u saradnji sa Višim javnim tužilaštvom, uhapsili su S. M. (1977) zbog osnova sumnje da je izvršio krivično delo nedozvoljeno držanje i nošenje vatrenog oružja, municije i eksplozivnih materija.",
-    "Sumnja se da je imao u posedu nelegalno oružje koje je, kako se sumnja, jutros u Prvoj tehničkoj školi u Kragujevcu upotrebio njegov sedamnaestogodišnji sin.",
-    "Sin je uhapšen zbog osnova sumnje da je učinio krivično delo teško ubistvo u pokušaju."
-   ],
-   "rubrika": "hronika",
-   "oznake": [
-    "Kragujevac",
-    "Prva tehnička škola",
-    "MUP Srbije",
-    "Više javno tužilaštvo",
-    "hapšenje"
-   ],
-   "slug": "kragujevac-uhapsen-sedamnaestogodisnjak-zbog-sumnje-na-bw0llxiln5q",
-   "spektar": "vlast"
   },
   "7BiZo3IlrQo": {
    "id": "7BiZo3IlrQo",
@@ -115162,6 +115128,26 @@
    "rubrika": "politika",
    "slug": "sutra-u-beogradu-subota-19-decembar-grejanje-sveti-nikola-o3x3gs3koti",
    "spektar": "centar"
+  },
+  "sAU1b7aX1H4": {
+   "id": "sAU1b7aX1H4",
+   "title": "Dačić - govor u Ujedinjenim nacijama",
+   "kanal": "Socijalistička partija Srbije",
+   "published": "2026-12-19T01:13:36+00:00",
+   "naslov": "Dačić - govor u Ujedinjenim nacijama",
+   "opis": "Na kanalu Socijalističke partije Srbije objavljen je snimak pod naslovom „Dačić - govor u Ujedinjenim nacijama“. Opis snimka nije naveden, pa povod i sadržaj govora iz dostupnih podataka nisu poznati.",
+   "tekst": [
+    "Prema naslovu, snimak prikazuje govor Ivice Dačića u Ujedinjenim nacijama. Objavila ga je Socijalistička partija Srbije, a uz snimak nema opisa, pa nisu poznate teme govora ni okolnosti u kojima je održan."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Ivica Dačić",
+    "Ujedinjene nacije",
+    "Socijalistička partija Srbije",
+    "govor"
+   ],
+   "slug": "dacic-govor-u-ujedinjenim-nacijama-sau1b7ax1h4",
+   "spektar": "stranka"
   }
  }
 }
