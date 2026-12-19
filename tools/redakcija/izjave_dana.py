@@ -21,6 +21,10 @@ spec = {
   "formati": ["9x16", "16x9"],             # opciono
   "stil": "reels",                         # 9:16: reels | zamucen | teget | traka (Daniel bira 17.12.)
   "bez_uvoda": false,                      # true za jednu živu izjavu (bez kartice uvoda)
+  "dva_ugla": {"tema": "SNS POSLE PORAZA",  # DVA UGLA (Daniel 19.12.2026): tačno 2 isečka, ista tema, dve strane.
+               "pitanje": "Ko je u pravu?",  # Umesto kartice uvoda: 2,2 s podeljen ekran (oba lica živo + tema),
+               "poziv": "Napiši u komentaru.",  # umesto kraja: oba lica, citati i pitanje. Isečak dobija "citat"
+               "sutra": "Sutra u 19:00, nova tema."},  # (do 32 znaka, reči govornika) za karticu kraja.
   "isecci": [
     {"video": "a.mp4", "od": 12.0, "do": 34.5,             # sekunde u fajlu
      "ime": "Aleksandar Čupić", "funkcija": "predsednik Narodne skupštine",
@@ -467,6 +471,194 @@ def kartica_kraj(R, sp):
     return img
 
 
+# ---------- DVA UGLA (Daniel 19.12.2026) ----------
+def _kadar_sa_lica(video, t, w, h, fokus_y=0.42, lice_max=0.32):
+    """(ulaz, izlaz) -> ffmpeg lanac koji daje w x h sa licem govornika celim (glava + gornji deo tela).
+    Kad bi lice pri popunjavanju bilo preveliko (tesan snimak telefonom), snimak se umanji tako da lice bude
+    oko lice_max visine, a ivice popuni isti snimak zamućen (ništa se ne seče, Daniel 17.12.)."""
+    import io
+    import kadar as K
+    sw, sh = probe(video)
+    s = max(w / sw, h / sh)
+    g, im = None, None
+    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", video, "-frames:v", "1", "-f", "image2pipe",
+                        "-vcodec", "png", "-"], capture_output=True)
+    if r.stdout:
+        im = Image.open(io.BytesIO(r.stdout))
+        g = K._glavna(K.lica(im))
+    if g:
+        k = sw / im.width
+        fh = g[4] * k
+        if fh * s > lice_max * h:
+            s = lice_max * h / fh
+        cx, cy = (g[0] + g[2]) / 2 * k * s, (g[1] + g[3]) / 2 * k * s
+    W2, H2 = int(round(sw * s / 2) * 2), int(round(sh * s / 2) * 2)
+    if not g:
+        cx, cy = W2 / 2, None
+    spusti = cy is not None and H2 >= h and cy - min(max(cy - fokus_y * h, 0), H2 - h) < (fokus_y - 0.08) * h
+    if W2 >= w and H2 >= h and not spusti:
+        ox = min(max(cx - w / 2, 0), W2 - w)
+        oy = min(max((cy - fokus_y * h) if cy is not None else (H2 - h) * 0.2, 0), H2 - h)
+        return lambda i, o: f"[{i}]scale={W2}:{H2},crop={w}:{h}:{int(ox)}:{int(oy)},setsar=1[{o}]"
+    px = int(min(max(w / 2 - cx, w - W2), 0)) if W2 >= w else int(w / 2 - cx)
+    py = int(fokus_y * h - cy) if cy is not None else int((h - H2) / 2)
+    px = max(min(px, 0), w - W2) if W2 >= w else px
+    py = min(max(py, h - H2), int(0.25 * h)) if spusti else (max(min(py, 0), h - H2) if H2 >= h else py)
+    q = 4
+    return lambda i, o: (f"[{i}]split[{o}a][{o}b];[{o}a]scale={w // q}:{h // q}:force_original_aspect_ratio=increase,"
+                         f"crop={w // q}:{h // q},boxblur=10:2,scale={w}:{h},setsar=1[{o}g];"
+                         f"[{o}b]scale={W2}:{H2},setsar=1[{o}f];[{o}g][{o}f]overlay={px}:{py}[{o}]")
+
+
+def _still(video, t, w, h, tmp, ime):
+    import kadar as K
+    p = os.path.join(tmp, f"still_{ime}.png")
+    run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", video, "-frames:v", "1", p])
+    return K.uokviri(Image.open(p), w, h, fokus_y=0.40, lice_h=0.30)
+
+
+def _cip(d, cx, cy, tekst, f, pad=34):
+    tw = d.textlength(tekst, font=f)
+    bb = d.textbbox((0, 0), tekst, font=f)
+    hh = bb[3] - bb[1]
+    d.rounded_rectangle([cx - tw / 2 - pad, cy - hh / 2 - 22, cx + tw / 2 + pad, cy + hh / 2 + 22], 999, fill=B.RED)
+    d.text((cx - tw / 2, cy - hh / 2 - bb[1]), tekst, font=f, fill=B.WHITE)
+
+
+def sloj_dva_otvaranje(R, sp, a, b):
+    W, H, MX = R["W"], R["H"], R["MX"]
+    vert = R["kod"] == "9x16"
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    if True:
+        for y in range(0, 300):  # zaglavlje čitljivo preko snimka
+            od.line([(0, y), (W, y)], fill=B.INK + (int(170 * (1 - y / 300)),))
+    img.alpha_composite(ov)
+    d = ImageDraw.Draw(img)
+    rub = sp.get("rubrika") or "DVA UGLA"
+    f = B.SEMI(26 if vert else 22)
+    if vert:  # manji logotip u uglu, iznad glave gornjeg govornika (lice je spušteno na 56% polovine)
+        B.logotip(d, MX, R["SAFE_TOP"] - 20, 44)
+        B.tracked(d, (R["SAFE_RIGHT"] - B.tracked_w(d, rub, f, 2.4), R["SAFE_TOP"] - 12), rub, f, B.WHITE, 2.4)
+    else:
+        y0 = R["SAFE_TOP"]
+        B.logotip(d, MX, y0, R["logo"])
+        B.tracked(d, (W - MX - B.tracked_w(d, rub, f, 2.4), y0 + 14), rub, f, B.WHITE, 2.4)
+    tema = (sp["dva_ugla"].get("tema") or "").upper()
+    fi, ff = B.DISP(40 if vert else 36), B.MED(24 if vert else 22)
+
+    def ploca(x, y, isecak, maxw):
+        ime, fun = isecak["ime"], isecak.get("funkcija", "")
+        fi2, ff2 = fi, ff
+        while d.textlength(ime, font=fi2) > maxw - 60 and fi2.size > 26:
+            fi2 = B.DISP(fi2.size - 1)
+        while d.textlength(fun, font=ff2) > maxw - 60 and ff2.size > 18:
+            ff2 = B.MED(ff2.size - 1)
+        sir = max(d.textlength(ime, font=fi2), d.textlength(fun, font=ff2)) + 64
+        glass(img, (x, y, x + sir, y + 100), alpha=190, radius=16)
+        d.rectangle([x + 16, y + 20, x + 22, y + 80], fill=B.RED)
+        d.text((x + 40, y + 12), ime, font=fi2, fill=B.WHITE)
+        d.text((x + 40, y + 62), fun, font=ff2, fill=B.KREDIT)
+
+    if vert:
+        h2 = H // 2
+        ploca(MX - 12, h2 - 150, a, R["SAFE_RIGHT"] - MX + 24)
+        ploca(MX - 12, h2 + 48, b, R["SAFE_RIGHT"] - MX + 24)
+        d = ImageDraw.Draw(img)
+        d.rectangle([0, h2 - 4, W, h2 + 4], fill=B.RED)
+        if tema:
+            fc = B.DISPX(46)
+            while d.textlength(tema, font=fc) > R["SAFE_RIGHT"] - MX - 60 and fc.size > 28:
+                fc = B.DISPX(fc.size - 2)
+            _cip(d, W / 2, h2, tema, fc)
+    else:
+        w2 = W // 2
+        ploca(MX - 12, R["SAFE_BOT"] - 130, a, w2 - MX - 40)
+        ploca(w2 + 48, R["SAFE_BOT"] - 130, b, w2 - MX - 40)
+        d = ImageDraw.Draw(img)
+        d.rectangle([w2 - 4, 0, w2 + 4, H], fill=B.RED)
+        if tema:
+            _cip(d, w2, H // 2, tema, B.DISPX(48))
+    return img
+
+
+def render_dva_otvaranje(R, sp, a, b, tmp, out, dur=2.2):
+    W, H = R["W"], R["H"]
+    vert = R["kod"] == "9x16"
+    hw, hh = (W, H // 2) if vert else (W // 2, H)
+    # 9:16: gornje lice niže (iznad je logotip), donje niže od ploče sa imenom koja stoji odmah ispod crte
+    ka = _kadar_sa_lica(a["video"], a["od"] + 1.0, hw, hh, 0.56 if vert else 0.40)
+    kb = _kadar_sa_lica(b["video"], b["od"] + 1.0, hw, hh, 0.42 if vert else 0.40)
+    ui = os.path.join(tmp, f"dva_ui_{R['kod']}.png")
+    sloj_dva_otvaranje(R, sp, a, b).save(ui)
+    poz = f"0:{hh}" if vert else f"{hw}:0"
+    fc = (f"color=c=0x0d1730:s={W}x{H}:r={FPS}:d={dur:.2f}[c];"
+          f"[0:v]fps={FPS}[ia];[1:v]fps={FPS}[ib];{ka('ia', 'va')};{kb('ib', 'vb')};"
+          f"[c][va]overlay=0:0:shortest=1[s1];[s1][vb]overlay={poz}:shortest=1[s2];[s2][2:v]overlay=0:0,"
+          f"fade=t=out:st={dur - 0.25:.2f}:d=0.25:color=0x0d1730,format=yuv420p[v];"
+          f"anoisesrc=d={dur:.2f}:c=pink:a=0.35:r=48000,highpass=f=300,lowpass=f=3200,"
+          f"afade=t=in:d=0.2,afade=t=out:st=0.3:d=0.5,volume=0.5,aformat=channel_layouts=stereo[au]")
+    run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{a['od']:.3f}", "-t", f"{dur:.3f}", "-i", a["video"],
+         "-ss", f"{b['od']:.3f}", "-t", f"{dur:.3f}", "-i", b["video"], "-i", ui,
+         "-filter_complex", fc, "-map", "[v]", "-map", "[au]"] + kodek(dur) + [out])
+
+
+def kartica_dva_kraj(R, sp, a, b, tmp):
+    W, H, MX = R["W"], R["H"], R["MX"]
+    vert = R["kod"] == "9x16"
+    du = sp["dva_ugla"]
+    img = Image.new("RGBA", (W, H), B.NAVY + (255,))
+    d = ImageDraw.Draw(img)
+    B.logotip(d, MX, R["SAFE_TOP"], R["logo"])
+    if vert:
+        tw, th, gap = (W - 2 * MX - 24) // 2, 540, 24
+        x0, ty = MX, R["SAFE_TOP"] + 150
+        cx_tekst, y_pit = W / 2, ty + th + 140
+    else:
+        tw, th, gap = 380, 500, 24
+        x0, ty = MX + 40, (H - th) // 2 - 30
+        cx_tekst, y_pit = x0 + 2 * tw + gap + (W - MX - (x0 + 2 * tw + gap)) / 2, H // 2 - 120
+    fq = B.SEMI(30 if vert else 28)
+    for k, x in enumerate((a, b)):
+        st = _still(x["video"], x["od"] + 1.0, tw, th, tmp, f"{R['kod']}_{k}")
+        m = Image.new("L", (tw, th), 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, tw - 1, th - 1], 28, fill=255)
+        xx = x0 + k * (tw + gap)
+        img.paste(st, (xx, ty), m)
+        c = x.get("citat")
+        if c:
+            redovi = B.wrap(d, "„" + c.strip("„“\"") + "“", fq, tw - 10)[:2]
+            for j, r in enumerate(redovi):
+                d.text((xx + (tw - d.textlength(r, font=fq)) / 2, ty + th + 22 + j * 40), r, font=fq, fill=B.WHITE)
+    fp = B.DISPX(92 if vert else 84)
+    pit = du.get("pitanje") or "Ko je u pravu?"
+    maxp = (W - 2 * MX) if vert else (W - MX - (x0 + 2 * tw + gap) - 60)
+    while d.textlength(pit, font=fp) > maxp and fp.size > 50:
+        fp = B.DISPX(fp.size - 4)
+    d.text((cx_tekst - d.textlength(pit, font=fp) / 2, y_pit), pit, font=fp, fill=B.WHITE)
+    fz = B.MED(40 if vert else 36)
+    poz = du.get("poziv") or "Napiši u komentaru."
+    d.text((cx_tekst - d.textlength(poz, font=fz) / 2, y_pit + fp.size + 34), poz, font=fz, fill=B.KREDIT)
+    yl = y_pit + fp.size + 34 + 90
+    d.rectangle([cx_tekst - 44, yl, cx_tekst + 44, yl + 5], fill=B.RED)
+    fs = B.MED(30)
+    su = du.get("sutra") or "Sutra u 19:00, nova tema."
+    d.text((cx_tekst - d.textlength(su, font=fs) / 2, yl + 36), su, font=fs, fill=B.STEEL)
+    if vert:
+        d.text((MX, R["SAFE_BOT"] + 20), "prestonica.rs", font=B.MED(28), fill=B.STEEL)
+    return img
+
+
+def render_dva_kraj(R, sp, a, b, tmp, out, dur=3.6):
+    p = os.path.join(tmp, f"dva_kraj_{R['kod']}.png")
+    kartica_dva_kraj(R, sp, a, b, tmp).convert("RGB").save(p)
+    fc = (f"[0:v]fps={FPS},format=yuv420p,fade=t=in:st=0:d=0.3:color=0x0d1730[v];"
+          f"anullsrc=r=48000:cl=stereo,atrim=0:{dur:.2f}[au]")
+    run(["ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-t", f"{dur:.3f}", "-i", p,
+         "-filter_complex", fc, "-map", "[v]", "-map", "[au]"] + kodek(dur) + [out])
+
+
 # ---------- ffmpeg ----------
 def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True)
@@ -575,12 +767,20 @@ def main(spec_path):
             raise SystemExit("Svaki isečak mora imati 'izvor' (zvaničan nalog). Snimci TV kuća su zabranjeni.")
         if x["do"] - x["od"] > 60:
             raise SystemExit(f"Isečak {x['ime']} je duži od 60 s; izjava dana ide 12-35 s.")
+    dva = sp.get("dva_ugla")
+    if dva:
+        if n != 2:
+            raise SystemExit("DVA UGLA traži tačno 2 isečka (dve strane, ista tema).")
+        sp.setdefault("rubrika", "DVA UGLA")
     tmp = tempfile.mkdtemp(prefix="izjave_")
     rezultat = {}
     for fmt in sp.get("formati", ["9x16", "16x9"]):
         R = raspored(fmt, sp.get("stil", "traka"))
         delovi = []
-        if not sp.get("bez_uvoda"):  # živa izjava: odmah govornik (prvi kadar je hook)
+        if dva:  # prvi kadar = oba lica i tema (udica), bez kartice uvoda
+            o = os.path.join(tmp, f"0_dva_{fmt}.mp4")
+            render_dva_otvaranje(R, sp, isecci[0], isecci[1], tmp, o); delovi.append(o)
+        elif not sp.get("bez_uvoda"):  # živa izjava: odmah govornik (prvi kadar je hook)
             p = os.path.join(tmp, f"uvod_{fmt}.png"); kartica_uvod(R, sp, n).save(p)
             o = os.path.join(tmp, f"0_uvod_{fmt}.mp4")
             render_kartica(R, p, isecci[0]["video"], isecci[0]["od"], 2.4, tmp, o); delovi.append(o)
@@ -588,9 +788,12 @@ def main(spec_path):
             o = os.path.join(tmp, f"{i}_{fmt}.mp4")
             render_isecak(R, sp, x, i, n, tmp, o); delovi.append(o)
             print(f"{fmt} isečak {i}/{n} gotov", flush=True)
-        p = os.path.join(tmp, f"kraj_{fmt}.png"); kartica_kraj(R, sp).save(p)
         o = os.path.join(tmp, f"9_kraj_{fmt}.mp4")
-        render_kartica(R, p, isecci[-1]["video"], isecci[-1]["od"], 3.2, tmp, o, zvuk="tisina"); delovi.append(o)
+        if dva:
+            render_dva_kraj(R, sp, isecci[0], isecci[1], tmp, o); delovi.append(o)
+        else:
+            p = os.path.join(tmp, f"kraj_{fmt}.png"); kartica_kraj(R, sp).save(p)
+            render_kartica(R, p, isecci[-1]["video"], isecci[-1]["od"], 3.2, tmp, o, zvuk="tisina"); delovi.append(o)
         out = os.path.join(izl, f"izjave-{fmt}.mp4")
         spoji(delovi, out, tmp)
         rezultat[fmt] = out
