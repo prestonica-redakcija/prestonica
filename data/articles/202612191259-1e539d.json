@@ -39,7 +39,7 @@
   "zadržavanje na granici horgoš danas"
  ],
  "published": "2026-12-19T11:59:24.313325+00:00",
- "updated": "2026-12-19T17:43:24.408533+00:00",
+ "updated": "2026-12-19T17:58:22.233998+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/307885/na-granicnim-prelazima-putnicka-vozila-cekaju-do-45-minuta-na-ulazu-u-srbiju/vest",
    "title": "Na graničnim prelazima putnička vozila čekaju do 45 minuta na ulazu u Srbiju",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4454775-na-granicnim-prelazima-ceka-se-do-45-minuta-na-ulazu-u-srbiju",
+   "title": "Na graničnim prelazima čeka se do 45 minuta na ulazu u Srbiju",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "AMSS: Uglavnom povoljni uslovi za vožnju, na Horgošu putnička vozila čekaju 45 minuta",
   "AMSS: Uglavnom povoljni uslovi za vožnju",
-  "Na graničnim prelazima putnička vozila čekaju do 45 minuta na ulazu u Srbiju"
+  "Na graničnim prelazima putnička vozila čekaju do 45 minuta na ulazu u Srbiju",
+  "Na graničnim prelazima čeka se do 45 minuta na ulazu u Srbiju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,6 +84,6 @@
   "link": "https://unsplash.com/@sendmaddie",
   "fokus": null
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

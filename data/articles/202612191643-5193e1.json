@@ -42,7 +42,7 @@
   "srbija češka rukomet datum utakmice"
  ],
  "published": "2026-12-19T15:43:34.875127+00:00",
- "updated": "2026-12-19T15:43:34.875127+00:00",
+ "updated": "2026-12-19T17:58:22.233998+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -67,13 +67,20 @@
    "url": "https://www.telegraf.rs/sport/ostali-sportovi/4454702-dobar-zreb-za-srbiju-rukometasice-dobile-rivala-u-barazu-za-svetsko-prvenstvo",
    "title": "Dobar žreb za Srbiju: Rukometašice dobile rivala u baražu za Svetsko prvenstvo",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/sport-ostalo/srbija-saznala-rivala-u-barazu-za-plasman-na-svetsko-prvenstvo/",
+   "title": "Srbija saznala rivala u baražu za plasman na Svetsko prvenstvo",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Rukometašice Srbije igraće protiv Češke u baražu za plasman na Svetsko prvenstvo",
   "SRBIJA NA ČEŠKU: Naše rukometašice u baražu sa SP iduće godine u Mađarskoj sastaće se sa Čehinjama",
   "Neće biti lako: Srbija dobila rivala za plasman na Svetsko prvenstvo",
-  "Dobar žreb za Srbiju: Rukometašice dobile rivala u baražu za Svetsko prvenstvo"
+  "Dobar žreb za Srbiju: Rukometašice dobile rivala u baražu za Svetsko prvenstvo",
+  "Srbija saznala rivala u baražu za plasman na Svetsko prvenstvo"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,5 +96,7 @@
    0.414,
    0.509
   ]
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
