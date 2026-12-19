@@ -74,7 +74,6 @@
         {% for k, naziv, nalog in [('instagram','Instagram','@prestonica.rs'),('youtube','YouTube','@prestonica'),('x','X','@Prestonicars'),('tiktok','TikTok','@prestonica.rs')] %}{% if mr[k] %}<li><a class="dk-b dk-{{ k }}" href="{{ mr[k] }}" target="_blank" rel="noopener me" data-mprev="{{ k }}" data-naziv="{{ naziv }}" data-nalog="{{ nalog }}" aria-label="{{ naziv }}: poslednje objave" aria-expanded="false" aria-controls="mprev" title="{{ naziv }}">{{ ico(k, 18) }}</a></li>{% endif %}{% endfor %}
         {% set kt = portal.kontakt or {} %}{% set dk_ost = [('facebook','Facebook', mr.facebook),('linkedin','LinkedIn', mr.linkedin),('whatsapp','WhatsApp', ('https://wa.me/' ~ mr.whatsapp) if mr.whatsapp else ''),('telefon','Telefon', ('tel:' ~ kt.telefon|replace(' ', '')) if kt.telefon else '')] %}
         {% for k, naziv, href in dk_ost if href %}<li><a class="dk-b dk-{{ k }}" href="{{ href }}"{% if k != 'telefon' %} target="_blank" rel="noopener"{% endif %} aria-label="{{ naziv }}" title="{{ naziv }}">{{ ico(k, 18) }}</a></li>{% endfor %}
-        {% set dk_us = dk_ost|rejectattr(2)|list %}{% if dk_us %}<li class="dk-us" aria-label="Uskoro">{% for k, naziv, href in dk_us %}<span class="dk-b dk-soon dk-{{ k }}" role="img" aria-label="{{ naziv }}, uskoro" title="{{ naziv }} · uskoro">{{ ico(k, 17) }}</span>{% endfor %}</li>{% endif %}
       </ul>
       <div class="mprev" id="mprev" data-src="{{ root }}mreze.json" role="region" aria-label="Poslednje objave na mrežama" hidden><div class="mprev-in"><div class="mprev-box">
         <div class="mp-head"><span class="mp-ic" aria-hidden="true"></span><span class="mp-who"><b></b><small></small></span><a class="mp-go" target="_blank" rel="noopener"><span>Otvori</span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button class="mp-x" type="button" aria-label="Zatvori pregled"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
@@ -193,7 +192,7 @@
       <h5>Kontakt</h5>
       <ul class="f5-cards">
         {% if mr.mejl %}<li><a class="f5-c" href="mailto:{{ mr.mejl }}"><span class="f5-ci">{{ ico('mejl', 17) }}</span><span><small>Redakcija</small><b>{{ mr.mejl }}</b></span></a></li>{% endif %}
-        <li>{% if mr.whatsapp %}<a class="f5-c f5-wa" href="https://wa.me/{{ mr.whatsapp }}" target="_blank" rel="noopener">{% else %}<span class="f5-c f5-wa f5-soon">{% endif %}<span class="f5-ci">{{ ico('whatsapp', 17) }}</span><span><small>WhatsApp</small><b>Pišite nam</b></span>{% if mr.whatsapp %}<span class="f5-go" aria-hidden="true">→</span></a>{% else %}<em>uskoro</em></span>{% endif %}</li>
+        {% if mr.whatsapp %}<li><a class="f5-c f5-wa" href="https://wa.me/{{ mr.whatsapp }}" target="_blank" rel="noopener"><span class="f5-ci">{{ ico('whatsapp', 17) }}</span><span><small>WhatsApp</small><b>Pišite nam</b></span><span class="f5-go" aria-hidden="true">→</span></a></li>{% endif %}
         <li>{% if kt.mapa %}<a class="f5-c" href="{{ kt.mapa }}" target="_blank" rel="noopener">{% else %}<span class="f5-c">{% endif %}<span class="f5-ci">{{ ico('pin', 17) }}</span><span><small>Predstavništvo</small><b>{{ kt.predstavnistvo or 'Beograd, Srbija' }}</b></span>{% if kt.mapa %}</a>{% else %}</span>{% endif %}</li>
       </ul>
     </div>
@@ -201,7 +200,7 @@
       <h5>Pratite nas</h5>
       <ul class="f5-sgrid">
         {% for k, naziv, nalog in [('instagram','Instagram','@prestonica.rs'),('youtube','YouTube','@prestonica'),('x','X','@Prestonicars'),('tiktok','TikTok','@prestonica.rs'),('facebook','Facebook','Prestonica'),('linkedin','LinkedIn','Prestonica')] %}
-        <li>{% if mr[k] %}<a class="f5-s f5-s-{{ k }}" href="{{ mr[k] }}" target="_blank" rel="noopener me" aria-label="{{ naziv }} {{ nalog }}">{% else %}<span class="f5-s f5-s-{{ k }} f5-soon" aria-label="{{ naziv }}, uskoro">{% endif %}{{ ico(k, 18) }}<span><b>{{ naziv }}</b><small>{% if mr[k] %}{{ nalog }}{% else %}uskoro{% endif %}</small></span>{% if mr[k] %}</a>{% else %}</span>{% endif %}</li>
+        {% if mr[k] %}<li><a class="f5-s f5-s-{{ k }}" href="{{ mr[k] }}" target="_blank" rel="noopener me" aria-label="{{ naziv }} {{ nalog }}">{{ ico(k, 18) }}<span><b>{{ naziv }}</b><small>{{ nalog }}</small></span></a></li>{% endif %}
         {% endfor %}
         <li><a class="f5-s f5-s-rss" href="{{ root }}feed.xml" aria-label="RSS">{{ ico('rss', 18) }}<span><b>RSS</b><small>sve vesti</small></span></a></li>
       </ul>
