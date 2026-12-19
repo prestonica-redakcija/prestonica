@@ -10,6 +10,7 @@ import requests
 
 from .config import Config
 from . import fokus as _fokus
+from . import kvalitet as _kv
 from .subjekat import glavna_osoba, ime_u_nazivu, slika_odgovara, strano_pismo, tema_u_naslovu, osetljiv_naziv
 from .util import age_hours, fold
 
@@ -480,13 +481,34 @@ class Images:
         if self.live and najbolji() < self.PRAG_STOK:
             dodaj(self._unsplash(hint.get("foto_upit_en", "")) or self._pexels(hint.get("foto_upit_en", "")), self.P_STOK)
 
-        img = max(kandidati)[2] if kandidati else (lib or self._fallback("analiza" if a["kind"] == "analiza" else a["section"]))
+        # Zakon 4 (Daniel 19.12.2026): nijedna mutna, mala ili amaterska slika. Kandidati redom po oceni,
+        # prvi koji prođe proveru kvaliteta; ako nijedan ne prođe, arhivska ilustracija rubrike.
+        img = None
+        for _, _, kand in sorted(kandidati, reverse=True):
+            q = _kv.proceni(kand, self.cfg.root, self.cache) if self.live else None
+            if q is not None:
+                kand["kvalitet"] = q
+            if q is None or q["ok"]:
+                img = kand
+                break
+        if img is None:
+            img = (lib if not kandidati else None) or self._fallback("analiza" if a["kind"] == "analiza" else a["section"])
         img.setdefault("alt", a["headline"])
         # Zakon 2: gde su lica, da ih nijedan format (naslovna, kartica, sličica) ne preseče
         if self.live and "fokus" not in img:
             img["fokus"] = _fokus.izmeri(img, self.cfg.root, self.cache)
         self.used[img["src"]] = self.used.get(img["src"], 0) + 1
         return img
+
+    def los_kvalitet(self, a: dict) -> bool:
+        """Zakon 4: postojeća slika koja ne prolazi proveru kvaliteta (meri se jednom, rezultat ostaje u članku)."""
+        img = a.get("image") or {}
+        if not img.get("src"):
+            return False
+        if "kvalitet" not in img:
+            img["kvalitet"] = _kv.proceni(img, self.cfg.root, self.cache)
+        q = img.get("kvalitet")
+        return bool(q) and not q.get("ok", True)
 
     def pogresna_osoba(self, a: dict) -> bool:
         """Postojeća slika sa licem osobe koja nije glavna osoba naslova (Daniel 19.12.2026): menja se."""
