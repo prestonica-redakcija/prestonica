@@ -44,7 +44,7 @@
   "ajzenkot manjinska vlada"
  ],
  "published": "2026-12-19T21:12:51.501384+00:00",
- "updated": "2026-12-19T21:57:50.488213+00:00",
+ "updated": "2026-12-19T22:13:01.888833+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -63,12 +63,26 @@
    "url": "https://www.kurir.rs/planeta/10197141/sest-policajaca-povredjeno-na-demonstracijama-u-tel-avivu",
    "title": "ANTIVLADINI PROTESTI NETANJAHUOVIH PRISTALICA: Šest policajaca povređeno na demonstracijama u Tel Avivu (FOTO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/sest-policajaca-povredeno-na-demonstracijama-u-tel-avivu-foto",
+   "title": "Šest policajaca povređeno na demonstracijama u Tel Avivu (FOTO)",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/257315/demonstranti-u-tel-avivu-palili-vatre-i-gadali-policiju/vest",
+   "title": "Šest policajaca povređeno na antivladinim demonstracijama u Tel Avivu, Netanjahu pozvao na protest ali nije učestvovao",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Netanjahu pozvao na protest protiv vlade u Tel Avivu, sporna podrška arapskih stranaka Ajzenkotu",
   "PROTESTI PROTIV NOVE VLADE IZRAELA: Skup desničarskih pristalica Benjamina Netanjahua u Tel Avivu",
-  "ANTIVLADINI PROTESTI NETANJAHUOVIH PRISTALICA: Šest policajaca povređeno na demonstracijama u Tel Avivu (FOTO)"
+  "ANTIVLADINI PROTESTI NETANJAHUOVIH PRISTALICA: Šest policajaca povređeno na demonstracijama u Tel Avivu (FOTO)",
+  "Šest policajaca povređeno na demonstracijama u Tel Avivu (FOTO)",
+  "Šest policajaca povređeno na antivladinim demonstracijama u Tel Avivu, Netanjahu pozvao na protest ali nije učestvovao"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -86,6 +100,6 @@
    0.24
   ]
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
