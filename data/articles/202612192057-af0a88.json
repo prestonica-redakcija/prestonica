@@ -38,7 +38,7 @@
   "jabusele otok kosti"
  ],
  "published": "2026-12-19T19:57:54.907968+00:00",
- "updated": "2026-12-19T19:57:54.907968+00:00",
+ "updated": "2026-12-19T20:12:43.000766+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -51,11 +51,18 @@
    "url": "https://www.espreso.co.rs/sport/kosarka/1635843/ogroman-udarac-za-zeljka-obradovica",
    "title": "Ogroman udarac za Željka Obradovića!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/gledajte-uzivo-dnevnik-tv-nova-19-12-2026/",
+   "title": "Gledajte uživo Dnevnik TV Nova",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Željko Obradović gleda i ne veruje: Nova povreda i to za jednog od najboljih košarkaša Panatinaikosa!",
-  "Ogroman udarac za Željka Obradovića!"
+  "Ogroman udarac za Željka Obradovića!",
+  "Gledajte uživo Dnevnik TV Nova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
    0.487,
    0.263
   ]
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
