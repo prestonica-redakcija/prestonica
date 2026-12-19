@@ -57,12 +57,14 @@
  "hidden": false,
  "score_at_pub": 3.007,
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sergey_Aksyonov_%282018%29.jpg/500px-Sergey_Aksyonov_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "credit": "Wikimedia Commons / Press Service / CC BY 4.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Sergey_Aksyonov_(2018).jpg",
-  "osoba": "Sergej Aksjonov",
-  "alt": "Ukrajinski dronovi gađali luku Temrjuk i objekte u Nižnjenovgorodskoj oblasti"
+  "src": "foto/zastave-zgrada.jpg",
+  "credit": "Pexels / Zehra Aynacı",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Ukrajinski dronovi gađali luku Temrjuk i objekte u Nižnjenovgorodskoj oblasti",
+  "fokus": [
+   0.582,
+   0.858
+  ]
  }
 }
