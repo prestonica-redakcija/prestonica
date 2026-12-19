@@ -8,6 +8,8 @@
 # YT_COOKIES (neobavezno): cookies.txt posebnog YouTube naloga, za skidanje snimaka sa servera.
 # YT_OBJAVE_COOKIES (neobavezno): cookies.txt naloga koji upravlja kanalom @prestonica, za YouTube objave (tv/objave).
 #   Uvozi se jednom u trajni profil /data/yt-profil; posle toga tajnu ne treba menjati dok prijava radi.
+# YT_PROXY_REZERVA (neobavezno): kućne adrese koje se smenjuju (IPRoyal Residential, isti oblik), samo za preuzimanje
+# snimaka u videoteci kad YouTube blokira YT_PROXY; prenos uživo ih ne koristi.
 # OBJAVE_PROXY (neobavezno): poseban proxy samo za objave (isti oblik kao YT_PROXY), da nalog ne deli adresu sa yt-dlp-om.
 name: Prestonica TV
 on:
@@ -34,6 +36,7 @@ jobs:
           OBJAVE_PROXY: ${{ secrets.OBJAVE_PROXY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_PROXY: ${{ secrets.YT_PROXY }}
+          YT_PROXY_REZERVA: ${{ secrets.YT_PROXY_REZERVA }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
         run: |
           if [ -z "$TV_SERVER" ] || [ -z "$TV_SSH_KEY" ]; then echo "Server još nije podešen (TV_SERVER, TV_SSH_KEY): preskačem."; exit 0; fi
@@ -51,6 +54,7 @@ jobs:
             echo "YT_CLIENT_SECRET=$YT_CLIENT_SECRET"
             # više adresa (jedna po redu u tajni) -> jedan red u .env, odvojene zarezom
             printf 'YT_PROXY=%s\n' "$(printf '%s' "$YT_PROXY" | tr -s '\r\n\t ' ',,,,' | sed 's/^,*//; s/,*$//')"
+            printf 'YT_PROXY_REZERVA=%s\n' "$(printf '%s' "$YT_PROXY_REZERVA" | tr -s '\r\n\t ' ',,,,' | sed 's/^,*//; s/,*$//')"
             echo "OBJAVE_PROXY=$OBJAVE_PROXY"
           } > tv.env
           ssh -i ~/.ssh/tv root@"$TV_SERVER" 'curl -fsSL https://raw.githubusercontent.com/prestonica-redakcija/prestonica/main/tv/postavi.sh | bash'
