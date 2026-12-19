@@ -13,7 +13,7 @@
 <article class="card card-{{ size }} {{ rcls(a) }}">
   <a class="card-link" href="{{ root }}{{ a._url }}">
     <div class="card-ph">
-      <img src="{{ a|img(root, 'l' if size == 'xl' else 'm') }}" alt="{{ a.image.alt or a.headline }}" loading="lazy" decoding="async">
+      <img src="{{ a|img(root, 'l' if size == 'xl' else 'm') }}"{{ a|fokus }} alt="{{ a.image.alt or a.headline }}" loading="lazy" decoding="async">
       <span class="chip">{{ label(a, rubrike) }}</span>
       {% if a._video %}<span class="card-play" title="Vest sa videom"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Video</span>{% endif %}
     </div>
@@ -32,7 +32,7 @@
 {% macro row(a, root, rubrike) -%}
 <li class="row {{ rcls(a) }}">
   <a href="{{ root }}{{ a._url }}">
-    <span class="row-th"><img src="{{ a|img(root, 's') }}" alt="" loading="lazy" decoding="async"></span>
+    <span class="row-th"><img src="{{ a|img(root, 's') }}"{{ a|fokus }} alt="" loading="lazy" decoding="async"></span>
     <span class="row-bd">
       <span class="row-meta"><b>{{ label(a, rubrike) }}</b><time data-t="{{ a.prepisano or a.published }}">{{ a._time }}</time></span>
       <span class="row-h">{{ a.headline }}</span>

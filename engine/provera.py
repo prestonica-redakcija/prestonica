@@ -7,8 +7,9 @@ Tri pravila iz skupa poznatih grešaka Prestonice (Riznica, 6.12.2026):
   3. broj: broj iz naslova kog nema u leadu ni u tekstu
 
 Režim se bira promenljivom PROVERA_PRE_OBJAVE:
-  "oznaci" (podrazumevano)  nalazi se upisuju u članak (polje "provera") i u log, objava ide dalje
-  "zameni"                  kao "oznaci", a sporna slika se menja neutralnom ilustracijom pre objave
+  "oznaci"                  nalazi se upisuju u članak (polje "provera") i u log, objava ide dalje
+  "zameni" (podrazumevano)  kao "oznaci", a sporna slika se menja neutralnom ilustracijom pre objave
+                            (Daniel 19.12.2026: pogrešna slika nikad ne sme da izađe, ni na sat vremena)
   "iskljuceno"              ništa
 """
 from __future__ import annotations
@@ -17,6 +18,7 @@ import os
 import re
 from urllib.parse import unquote
 
+from .subjekat import glavna_osoba, slika_odgovara
 from .util import fold
 
 # Reči koje u nazivu fajla znače predmet, ne osobu ni temu (pravi primer: Chevrolet Nova uz "N1 i Nova").
@@ -24,8 +26,8 @@ PREDMETI = {"chevrolet", "ford", "opel", "toyota", "volkswagen", "car", "automob
 
 
 def rezim() -> str:
-    r = os.environ.get("PROVERA_PRE_OBJAVE", "oznaci").strip().lower()
-    return r if r in {"oznaci", "zameni", "iskljuceno"} else "oznaci"
+    r = os.environ.get("PROVERA_PRE_OBJAVE", "zameni").strip().lower()
+    return r if r in {"oznaci", "zameni", "iskljuceno"} else "zameni"
 
 
 def _naziv_slike(img: dict) -> str:
@@ -73,11 +75,12 @@ def proveri(a: dict, poznata_imena: dict[str, int] | None = None) -> list[dict]:
 
     # 1. slika
     osoba = img.get("osoba") or ""
-    if osoba and not img.get("ilustracija"):
-        prezime = fold(osoba).split()[-1:] if fold(osoba) else []
-        if prezime and prezime[0] not in glava:
-            nalazi.append({"tip": "slika", "ozbiljnost": "visoka",
-                           "opis": f"Na slici je {osoba}, a ta osoba nije u naslovu ni leadu"})
+    if osoba and not img.get("ilustracija") and not slika_odgovara(osoba, a):
+        # Daniel 19.12.2026: lice na slici mora biti glavna osoba naslova (engine/subjekat.py), 100%
+        g = glavna_osoba(a)
+        nalazi.append({"tip": "slika", "ozbiljnost": "visoka",
+                       "opis": f"Na slici je {osoba}, a vest je o {g}" if g else
+                               f"Na slici je {osoba}, a ta osoba nije glavna osoba naslova"})
     if naziv and not nalazi:
         reci = set(naziv.split())
         tema = set(glava) | set(fold(" ".join(str(t) for t in a.get("tags") or [])).split())

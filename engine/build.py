@@ -14,8 +14,10 @@ from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup
 from PIL import Image
 
+from .fokus import stil as _fokus_stil
 from . import pravila, rank, widgets
 from .config import Config
 from .cluster import COMMON as _COMMON
@@ -162,6 +164,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
 
     env = Environment(loader=FileSystemLoader(root / "templates"), autoescape=select_autoescape(["html", "xml"]))
     env.filters["img"] = lambda a, root_rel, size="m": _img_url(a, root_rel, size)
+    # Zakon 2 (Daniel 19.12.2026): glava se ne seče ni u jednom formatu: object-position na lica (engine/fokus.py)
+    env.filters["fokus"] = lambda a: Markup(_fokus_stil(a))
     env.filters["xtext"] = _xtext
     css = (root / "static" / "style.css").read_text(encoding="utf-8") + _section_css(cfg)
     js = (root / "static" / "app.js").read_text(encoding="utf-8")

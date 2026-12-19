@@ -42,3 +42,36 @@ def test_auto_u_tekstu_o_autima_nije_greska():
     a = _a(headline="Ford povlači 700.000 vozila", lead="Ford povlači vozila.", tags=["Ford"],
            image={"src": "https://upload.wikimedia.org/x/Ford_Bronco_Sport.jpg"})
     assert not any(x["tip"] == "slika" for x in provera.proveri(a))
+
+
+# --- Daniel 19.12.2026: slika 100% vezana za vest ---
+from engine.subjekat import glavna_osoba, slika_odgovara  # noqa: E402
+
+
+def test_isto_prezime_druga_osoba():
+    a = _a(headline="Danijela Amodei iz Antropika najbogatija je Amerikanka", people=["Danijela Amodei", "Dario Amodei"],
+           image={"src": "https://upload.wikimedia.org/x/Dario_Amodei.jpg", "osoba": "Dario Amodei"})
+    assert glavna_osoba(a) == "Danijela Amodei"
+    assert any(x["tip"] == "slika" for x in provera.proveri(a))
+
+
+def test_osoba_iz_tela_ne_daje_lice():
+    a = _a(headline="Milo Lompar: glasao sam 25. oktobra", people=["Milo Lompar", "Bojan Pajtić"],
+           image={"src": "https://upload.wikimedia.org/x/Pajtic.jpg", "osoba": "Bojan Pajtić"})
+    assert any(x["tip"] == "slika" for x in provera.proveri(a))
+
+
+def test_druga_osoba_u_naslovu_ne_daje_lice():
+    a = _a(headline="Zalužni podneo ostavku, Zelenski najavio imenovanja", people=["Valerij Zalužni", "Volodimir Zelenski"])
+    assert not slika_odgovara("Volodimir Zelenski", a) and slika_odgovara("Valerij Zalužni", a)
+
+
+def test_padez_u_naslovu():
+    a = _a(headline="Vučiću stigla poruka iz Brisela", people=["Ana Brnabić", "Aleksandar Vučić"],
+           image={"src": "https://pbs.twimg.com/x.jpg", "osoba": "Aleksandar Vučić"})
+    assert provera.proveri(a) == []
+
+
+def test_kratko_prezime_trazi_ime():
+    a = _a(headline="Mali brod potonuo kod Ade", people=["Siniša Mali"])
+    assert glavna_osoba(a) == ""

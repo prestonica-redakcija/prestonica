@@ -20,7 +20,7 @@
 <section class="front">
   <article class="hero {{ rcls(hero) }}">
     <a class="hero-link" href="{{ root }}{{ hero._url }}">
-      <img src="{{ hero|img(root, 'l') }}" alt="{{ hero.image.alt or hero.headline }}" fetchpriority="high">
+      <img src="{{ hero|img(root, 'l') }}"{{ hero|fokus }} alt="{{ hero.image.alt or hero.headline }}" fetchpriority="high">
       <div class="hero-cap">
         <span class="chip chip-lg">{{ label(hero, rubrike) }}</span>
         <h1>{{ hero.headline }}</h1>
@@ -97,7 +97,7 @@
           {% for a in s.rest %}
           <li class="sl {{ rcls(a) }}">
             <a href="{{ root }}{{ a._url }}">
-              <span class="sl-th"><img src="{{ a|img(root, 's') }}" alt="" loading="lazy"></span>
+              <span class="sl-th"><img src="{{ a|img(root, 's') }}"{{ a|fokus }} alt="" loading="lazy"></span>
               <span class="sl-bd"><span class="sl-h">{{ a.headline }}</span><span class="sl-m">{{ srcline(a) }} · <time data-t="{{ a.prepisano or a.published }}">{{ a._time }}</time></span></span>
             </a>
           </li>
@@ -149,7 +149,7 @@
       {% for a in opinion %}
       <article class="op">
         <a href="{{ root }}{{ a._url }}">
-          <span class="op-ph"><img src="{{ a|img(root, 's') }}" alt="" loading="lazy"></span>
+          <span class="op-ph"><img src="{{ a|img(root, 's') }}"{{ a|fokus }} alt="" loading="lazy"></span>
           <span class="op-k">{{ label(a, rubrike) }}</span>
           <h3>{{ a.headline }}</h3>
           <p>{{ a.lead }}</p>
