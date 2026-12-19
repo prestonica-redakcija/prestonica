@@ -37,7 +37,7 @@
   "jak vetar banat danas"
  ],
  "published": "2026-12-19T00:00:52.211818+00:00",
- "updated": "2026-12-19T00:00:52.211818+00:00",
+ "updated": "2026-12-19T13:14:11.728871+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -50,11 +50,18 @@
    "url": "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-danas-oblacno-temperatura-do-18-stepeni/",
    "title": "U Srbiji danas oblačno, temperatura do 18 stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vremenska-prognoza-u-nedelju-oblacno-toplije-i-suvo-temperatura-do-21-stepen/",
+   "title": "Vremenska prognoza: U nedelju oblačno, toplije i suvo, temperatura do 21 stepen",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vreme danas oblačno, temperatura do 18 stepeni",
-  "U Srbiji danas oblačno, temperatura do 18 stepeni"
+  "U Srbiji danas oblačno, temperatura do 18 stepeni",
+  "Vremenska prognoza: U nedelju oblačno, toplije i suvo, temperatura do 21 stepen"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
   "local": false,
   "alt": "a view of a city skyline with a river in the foreground",
   "link": "https://unsplash.com/@joshmccausland"
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
