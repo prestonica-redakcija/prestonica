@@ -45,17 +45,24 @@
   "voz beograd budimpešta odloženo"
  ],
  "published": "2026-12-19T08:44:44.642422+00:00",
- "updated": "2026-12-19T08:44:44.642422+00:00",
+ "updated": "2026-12-19T13:44:17.009787+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/srbijavoz-novi-red-voznje-ukinuti-polasci-guzve-vozovi-ekspo/",
    "title": "Zbog vozova kojih ima samo na papiru, putnici ostali bez linija koje su svakodnevno koristili",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/srbijavoz-korigovo-novi-red-voznje-posle-niza-zalbi-i-primedbi-putnika/",
+   "title": "Srbijavoz korigovo novi red vožnje posle niza žalbi i primedbi putnika",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Zbog vozova kojih ima samo na papiru, putnici ostali bez linija koje su svakodnevno koristili"
+  "Zbog vozova kojih ima samo na papiru, putnici ostali bez linija koje su svakodnevno koristili",
+  "Srbijavoz korigovo novi red vožnje posle niza žalbi i primedbi putnika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "local": true,
   "alt": "Novi red vožnje Srbijavoza: manje polazaka za Novi Sad, skraćene linije ka Zemunu",
   "fokus": null
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
