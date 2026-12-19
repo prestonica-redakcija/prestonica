@@ -42,7 +42,7 @@
   "barič zaštitne maske rukavice"
  ],
  "published": "2026-12-19T14:58:40.916113+00:00",
- "updated": "2026-12-19T14:58:40.916113+00:00",
+ "updated": "2026-12-19T15:28:32.520580+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4454673-preporuke-za-zastitu-zdravlja-na-podrucju-barica-male-mostanice-i-dubokog-nosite-rukavice-i-masku",
    "title": "Preporuke za zaštitu zdravlja na području Bariča, Male Moštanice i Dubokog: Nosite rukavice i masku!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258006-batut-baric-mala-mostanica-i-duboko-bez-vode-ne-preporucuje-se-povratak-stanovnistva",
+   "title": "Batut: Barič, Mala Moštanica i Duboko bez vode, ne preporučuje se povratak stanovništva",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Batut izdao preporuke za zaštitu zdravlja na području Bariča",
   "Batut ne preporučuje povratak stanovnika Bariča, Male Moštanice i Dubokog dok se ne obezbedi voda za higijenske potrebe",
-  "Preporuke za zaštitu zdravlja na području Bariča, Male Moštanice i Dubokog: Nosite rukavice i masku!"
+  "Preporuke za zaštitu zdravlja na području Bariča, Male Moštanice i Dubokog: Nosite rukavice i masku!",
+  "Batut: Barič, Mala Moštanica i Duboko bez vode, ne preporučuje se povratak stanovništva"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,5 +89,7 @@
    0.72,
    0.698
   ]
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
