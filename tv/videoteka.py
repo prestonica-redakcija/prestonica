@@ -223,12 +223,16 @@ def pripremi_izvor(x: dict, rd: Path) -> tuple[Path, bool]:
     izv = rd / "izvor.mp4"
     d, t = lokalni_snimak(x["id"])
     if d and t >= 0.95 * x["trajanje"]:
-        if not izv.exists() or not (rd / "lokalni").exists():
-            r = ff("-i", str(d / "izvor.m3u8"), "-map", "0:v:0", "-map", "0:a:0", "-c", "copy", "-movflags", "+faststart", str(izv))
-            if r.returncode:
-                raise RuntimeError("remux našeg snimka: " + r.stderr[-300:])
+        if izv.exists() and (rd / "lokalni").exists() and abs(trajanje_fajla(izv) - t) <= 0.03 * t:
+            return izv, True
+        izv.unlink(missing_ok=True)
+        (rd / "lokalni").unlink(missing_ok=True)
+        dobro = spoji_lokalni(d, rd, izv, t)
+        if dobro:
             (rd / "lokalni").write_text(str(d))
-        return izv, True
+            return izv, True
+        izv.unlink(missing_ok=True)
+        log.warning("Videoteka: naš snimak %s se ne može spojiti u ceo fajl, uzimam zvaničan", x["id"])
     if izv.exists() and trajanje_fajla(izv) >= 0.97 * x["trajanje"]:
         return izv, False
     slobodno = shutil.disk_usage(PODACI).free
@@ -246,6 +250,32 @@ def pripremi_izvor(x: dict, rd: Path) -> tuple[Path, bool]:
             raise BotBlok("nova adresa" if DN.rotiraj_proxy() else "")
         raise RuntimeError("preuzimanje: " + DN_maskiraj(greska)[-300:])
     return izv, False
+
+
+def spoji_lokalni(d: Path, rd: Path, izv: Path, t: float) -> bool:
+    """Spaja delove našeg HLS snimka u jedan mp4 na vremenskoj osi spiska (EXTINF), istoj na kojoj su reči titla.
+    Snimač posle prekida nastavlja isti spisak (append_list) a vremenske oznake kreću ispočetka; običan remux
+    spiska tada daje fajl pogrešne dužine (19.12.: sednica od 2:26 ispala „manje od 2 minuta govora“).
+    Concat sa zadatim trajanjem svakog dela slaže delove redom, bez obzira na njihove oznake."""
+    redovi, dur = ["ffconcat version 1.0"], None
+    for l in (d / "izvor.m3u8").read_text().splitlines():
+        if l.startswith("#EXTINF:"):
+            dur = float(l[8:].split(",")[0])
+        elif l and not l.startswith("#") and dur is not None:
+            f = d / l.strip()
+            if f.exists():
+                redovi += [f"file '{f}'", f"duration {dur:.6f}"]
+            dur = None
+    lista = rd / "delovi.ffconcat"
+    lista.write_text("\n".join(redovi) + "\n")
+    r = ff("-f", "concat", "-safe", "0", "-i", str(lista), "-map", "0:v:0", "-map", "0:a:0", "-c", "copy",
+           "-avoid_negative_ts", "make_zero", "-movflags", "+faststart", str(izv))
+    if r.returncode:
+        log.warning("Videoteka: spajanje našeg snimka: %s", r.stderr[-300:])
+        return False
+    dobijeno = trajanje_fajla(izv)
+    log.info("Videoteka: naš snimak spojen, %s od %s po spisku (%d delova)", hms(dobijeno), hms(t), len(redovi) // 2)
+    return abs(dobijeno - t) <= 0.03 * t
 
 
 def DN_maskiraj(s: str) -> str:
@@ -1125,6 +1155,10 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True, privatnost: str | N
     t0 = time.time()
     izv, nas = pripremi_izvor(x, rd)
     kraj = trajanje_fajla(izv)
+    log.info("Videoteka: %s izvor %s (%s), očekivano %s", x["id"], hms(kraj), "naš snimak" if nas else "zvaničan",
+             hms(x["trajanje"]))
+    if x.get("trajanje") and kraj < 0.9 * x["trajanje"]:
+        raise RuntimeError(f"izvor kraći od snimka ({hms(kraj)} od {hms(x['trajanje'])})")
     jezik = str(kat.get("jezik") or "sr")
     reci, odakle = (reci_lokalne(lokalni_snimak(x["id"])[0]), "titl") if nas else ([], "")
     if pokrivenost(reci, kraj) < 0.7 and jezik == "sr":   # naš titl nije pratio ceo snimak (npr. repriza)
