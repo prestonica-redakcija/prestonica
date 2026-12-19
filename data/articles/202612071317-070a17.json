@@ -66,12 +66,14 @@
  "hidden": false,
  "score_at_pub": 2.88,
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg/500px-Rafael_Nadal_en_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "credit": "Wikimedia Commons / Barcex / CC BY-SA 4.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg",
-  "osoba": "Rafael Nadal",
-  "alt": "Ljubičić i Toni Nadal u knjizi o Velikoj trojci: kako su se spremali mečevi protiv Đokovića"
+  "src": "foto/beograd-ada.jpg",
+  "credit": "Pexels / Boris Hamer",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Ljubičić i Toni Nadal u knjizi o Velikoj trojci: kako su se spremali mečevi protiv Đokovića",
+  "fokus": [
+   0.32,
+   0.826
+  ]
  }
 }

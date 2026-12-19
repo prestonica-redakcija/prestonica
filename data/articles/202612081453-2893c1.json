@@ -71,12 +71,14 @@
  "hidden": false,
  "score_at_pub": 3.635,
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Blagoje_Jovovi%C4%87_sa_Nemcima.jpg/500px-Blagoje_Jovovi%C4%87_sa_Nemcima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "credit": "Wikimedia Commons / Unknown authorUnknown author / Public domain",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Blagoje_Jovovi%C4%87_sa_Nemcima.jpg",
-  "osoba": "Blagoje Jovović",
-  "alt": "Marija Jovović: Otac mi je o atentatu na Pavelića prvi put pričao posle Ostroga"
+  "src": "foto/zastave-zgrada.jpg",
+  "credit": "Pexels / Zehra Aynacı",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Marija Jovović: Otac mi je o atentatu na Pavelića prvi put pričao posle Ostroga",
+  "fokus": [
+   0.582,
+   0.858
+  ]
  }
 }
