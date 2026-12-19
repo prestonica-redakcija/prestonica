@@ -44,7 +44,7 @@
   "prva iskra eksplozija poginuli"
  ],
  "published": "2026-12-19T13:29:10.493798+00:00",
- "updated": "2026-12-19T14:43:56.346813+00:00",
+ "updated": "2026-12-19T15:58:35.604615+00:00",
  "sources": [
   {
    "name": "N1",
@@ -69,13 +69,27 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4454689-evrodzast-se-ukljucuje-u-istragu-katastrofe-u-baricu-pomoc-ponudili-fbi-i-velika-britanija",
    "title": "Evrodžast se uključuje u istragu katastrofe u Bariču, pomoć ponudili FBI i Velika Britanija",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/evrodzast-stize-u-baric/",
+   "title": "Evrodžast stiže u Barič",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/drustvo/evrodzast-se-ukljucuje-u-istragu-u-baricu-pomoc-ponudili-i-britanci-i-americki-fbi/",
+   "title": "Evrodžast se uključuje u istragu u Bariču, pomoć ponudili i Britanci i FBI",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Evrodžast se uključuje u istragu u Bariču, pomoć ponudili i Britanci i američki FBI",
   "Stamenković: Amerika stavila na raspolaganje rusurse FBI, tražili smo pomoć od Evrodžasta oko Bariča",
   "Tužilac: Evrodžast se uključuje u istragu u Bariču, pomoć ponudili Velika Britanija i FBI",
-  "Evrodžast se uključuje u istragu katastrofe u Bariču, pomoć ponudili FBI i Velika Britanija"
+  "Evrodžast se uključuje u istragu katastrofe u Bariču, pomoć ponudili FBI i Velika Britanija",
+  "Evrodžast stiže u Barič",
+  "Evrodžast se uključuje u istragu u Bariču, pomoć ponudili i Britanci i FBI"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +103,6 @@
   "link": "https://unsplash.com/@kingmaphotos",
   "fokus": null
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
