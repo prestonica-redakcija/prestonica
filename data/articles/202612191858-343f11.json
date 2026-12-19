@@ -44,17 +44,24 @@
   "barič sabotaža"
  ],
  "published": "2026-12-19T17:58:22.233998+00:00",
- "updated": "2026-12-19T17:58:22.233998+00:00",
+ "updated": "2026-12-19T18:13:17.085970+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/njujork-tajms-americki-obavestajci-veruju-da-ruska-sluzba-gru-stoji-iza-eksplozija-u-baricu/",
    "title": "Njujork tajms: Američki obaveštajci veruju da ruska služba GRU stoji iza eksplozija u Bariču",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4454780-new-york-times-ruska-vojna-obavestajna-sluzba-gru-odgovorna-za-eksplozije-u-baricu",
+   "title": "New York Times: Ruska vojna obaveštajna služba GRU odgovorna za eksplozije u Bariču",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Njujork tajms: Američki obaveštajci veruju da ruska služba GRU stoji iza eksplozija u Bariču"
+  "Njujork tajms: Američki obaveštajci veruju da ruska služba GRU stoji iza eksplozija u Bariču",
+  "New York Times: Ruska vojna obaveštajna služba GRU odgovorna za eksplozije u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,5 +74,7 @@
   "alt": "white clouds in the sky",
   "link": "https://unsplash.com/@meddyhuduti",
   "fokus": null
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
