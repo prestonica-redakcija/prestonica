@@ -11215,12 +11215,6 @@
  "fokus": [],
  "runs": [
   {
-   "vreme": "2026-12-18T12:30+00:00",
-   "novih": 11,
-   "ukupno": 12842,
-   "sekundi": 405.6
-  },
-  {
    "vreme": "2026-12-18T12:46+00:00",
    "novih": 8,
    "ukupno": 12850,
@@ -11573,6 +11567,12 @@
    "novih": 0,
    "ukupno": 13151,
    "sekundi": 252.4
+  },
+  {
+   "vreme": "2026-12-19T04:06+00:00",
+   "novih": 0,
+   "ukupno": 13151,
+   "sekundi": 346.8
   }
  ],
  "licnosti_foto": {
@@ -12114,6 +12114,33 @@
    "skip": false,
    "viewers": null,
    "slug": "prestonica-fon-der-lajen-i-marta-kos-stigle-u-beograd-posle-anuxkcxb-oq"
+  },
+  {
+   "id": "6OYBvuCUST0",
+   "title": "Wie radikal darf Politik sein: Ein Spaziergang mit Jette Nietzard",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-19T03:55:39+00:00",
+   "thumb": "https://i.ytimg.com/vi/6OYBvuCUST0/hqdefault.jpg",
+   "live": "none",
+   "desc": "Als ehemalige Vorsitzende der Grünen Jugend polarisiert Jette Nietzard wie kaum eine andere. Beim Spaziergang rund um das Kottbusser Tor prallen im Gespräch mit Gordon Repinski harte stadtpolitische Realitäten aufeinander. Es geht um verdrängte Familien, explodierende Mieten und die Frage, warum der Wohnungsmarkt versagt.\n\nKontrovers wird es auch bei der inneren Sicherheit und der Polizei. Nietzard verteidigt provokante Aussagen über Böller-Verletzungen an Silvester und äußert sich zur Empathie gegenüber Polizeibeamten. Das Gespräch offenbart, warum sie sich nicht für den richtigen Typ für  parlamentarische Kompromisse hält und stattdessen weiter auf radikale Forderungen pocht.\n\nDiese Folge ",
+   "spektar": "centar",
+   "viewers": null,
+   "naslov": "Šetnja sa Jete Nitzard: koliko radikalna sme da bude politika",
+   "opis": "U razgovoru sa Gordonom Repinskim, bivša predsednica Zelene omladine Jete Nitzard govori o stanarinama, raseljavanju porodica, unutrašnjoj bezbednosti i policiji. Razgovor je vođen u šetnji oko berlinskog Kotbuser Tora.",
+   "tekst": [
+    "Snimak prikazuje šetnju oko Kotbuser Tora, tokom koje Gordon Repinski razgovara sa Jete Nitzard, bivšom predsednicom Zelene omladine, koja važi za jednu od najpolarizujućih političarki. Tema su gradska politika, raseljavanje porodica, rast stanarina i pitanje zašto tržište stanova ne funkcioniše.",
+    "U drugom delu razgovora otvaraju se pitanja unutrašnje bezbednosti i policije. Nitzard brani provokativne izjave o povredama od petardi za Silvestrovo i govori o empatiji prema policajcima.",
+    "Prema opisu snimka, ona u razgovoru kaže da sebe ne smatra pravom osobom za parlamentarne kompromise i da i dalje insistira na radikalnim zahtevima. Razgovor je deo emisije portala Politico Europe."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Jete Nitzard",
+    "Zelena omladina",
+    "Gordon Repinski",
+    "Berlin",
+    "stanarine"
+   ],
+   "slug": "setnja-sa-jete-nitzard-koliko-radikalna-sme-da-bude-politika-6oybvucust0"
   },
   {
    "id": "lxarKt99rSs",
@@ -14940,31 +14967,9 @@
    "skip": false,
    "viewers": null,
    "slug": "baric-dan-4-mestani-do-kuca-danas-samo-do-15-casova-ju8wyqzkbam"
-  },
-  {
-   "id": "UG6_K3MpEJo",
-   "title": "Danas bez struje delovi Novog Beograda, Zvezdare, Voždovca i Zemuna",
-   "naslov": "Danas bez struje delovi Novog Beograda, Zvezdare, Voždovca i Zemuna",
-   "kanal": "Prestonica",
-   "published": "2026-12-15T08:54:00+00:00",
-   "thumb": "https://i.ytimg.com/vi/UG6_K3MpEJo/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Danas bez struje delovi Novog Beograda, Zvezdare, Voždovca i Zemuna",
-   "tekst": [
-    "Danas bez struje delovi Novog Beograda, Zvezdare, Voždovca i Zemuna",
-    "Elektrodistribucija je objavila spisak planiranih isključenja za utorak, 15. decembar. Na Novom Beogradu struje nema od 8.30 do 11 časova, na Zvezdari (Koste Nađa 5-9) od 8 do 13, na Voždovcu (Tetovska) od 8.30 do 14, a u Surčinu od 8 do 17 časova. Isključenja su najavljena i u Zemunu, Barajevu, Obrenovcu, Mladenovcu i Lazarevcu.",
-    "Izvor: Espreso, prema spisku EDS (jedan izvor)",
-    "Prati @prestonica.rs: vesti Beograda i Srbije, brzo i bez filtera."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "danas-bez-struje-delovi-novog-beograda-zvezdare-vozdovca-i-ug6-k3mpejo"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -52756,7 +52761,7 @@
   "yt": "uAOygU6UM5k",
   "live": "none",
   "naslov": "Prva sednica Pododbora za energetiku i rudarstvo 18.12.2026.",
-  "provereno": "2026-12-19T03:46:29.569351+00:00",
+  "provereno": "2026-12-19T04:01:59.181435+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-18T16:45:14+00:00",
@@ -52785,29 +52790,6 @@
    ],
    "slug": "opozicija-ne-ucestvuje-u-radu-skupstinskih-odbora-otvara-se-xhuwgig-jbc",
    "spektar": "centar"
-  },
-  "hddXIePBxOc": {
-   "id": "hddXIePBxOc",
-   "title": "Može li zbog proceduralnih grešaka biti poništeno pomilovanje Marka Pavlovića?",
-   "kanal": "Insajder",
-   "published": "2026-11-25T15:12:17+00:00",
-   "naslov": "Može li zbog proceduralnih grešaka biti poništeno pomilovanje Marka Pavlovića?",
-   "opis": "Insajder se bavi odlukom Apelacionog suda, koji je pre dva dana ukinuo odluku o ukidanju pritvora Marku Pavloviću i vratio je na ponovno odlučivanje. Pavlović je optužen za pokušaj teškog ubistva studentkinje Sonje Ponjavić.",
-   "tekst": [
-    "Prema navodima iz opisa snimka, Apelacioni sud ukinuo je odluku Višeg suda o ukidanju pritvora Marku Pavloviću, optuženom za pokušaj teškog ubistva studentkinje Sonje Ponjavić, i vratio predmet na ponovno odlučivanje.",
-    "Navodi se da je Viši sud napravio proceduralne propuste, a da je ukidanje pritvora zasnovao na odluci o pomilovanju, u kojoj se pominje bivši predsednik Srbije Aleksandar Vučić.",
-    "Postavlja se pitanje da li bi ovakve greške, osim eventualnog povratka okrivljenog u pritvor, mogle da dovedu i do poništenja odluke o pomilovanju."
-   ],
-   "rubrika": "hronika",
-   "oznake": [
-    "Marko Pavlović",
-    "Sonja Ponjavić",
-    "Apelacioni sud",
-    "Viši sud",
-    "pomilovanje"
-   ],
-   "slug": "moze-li-zbog-proceduralnih-gresaka-biti-ponisteno-hddxiepbxoc",
-   "spektar": "opozicija"
   },
   "7BiZo3IlrQo": {
    "id": "7BiZo3IlrQo",
@@ -115147,6 +115129,29 @@
    ],
    "slug": "dacic-govor-u-ujedinjenim-nacijama-sau1b7ax1h4",
    "spektar": "stranka"
+  },
+  "6OYBvuCUST0": {
+   "id": "6OYBvuCUST0",
+   "title": "Wie radikal darf Politik sein: Ein Spaziergang mit Jette Nietzard",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-19T03:55:39+00:00",
+   "naslov": "Šetnja sa Jete Nitzard: koliko radikalna sme da bude politika",
+   "opis": "U razgovoru sa Gordonom Repinskim, bivša predsednica Zelene omladine Jete Nitzard govori o stanarinama, raseljavanju porodica, unutrašnjoj bezbednosti i policiji. Razgovor je vođen u šetnji oko berlinskog Kotbuser Tora.",
+   "tekst": [
+    "Snimak prikazuje šetnju oko Kotbuser Tora, tokom koje Gordon Repinski razgovara sa Jete Nitzard, bivšom predsednicom Zelene omladine, koja važi za jednu od najpolarizujućih političarki. Tema su gradska politika, raseljavanje porodica, rast stanarina i pitanje zašto tržište stanova ne funkcioniše.",
+    "U drugom delu razgovora otvaraju se pitanja unutrašnje bezbednosti i policije. Nitzard brani provokativne izjave o povredama od petardi za Silvestrovo i govori o empatiji prema policajcima.",
+    "Prema opisu snimka, ona u razgovoru kaže da sebe ne smatra pravom osobom za parlamentarne kompromise i da i dalje insistira na radikalnim zahtevima. Razgovor je deo emisije portala Politico Europe."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "Jete Nitzard",
+    "Zelena omladina",
+    "Gordon Repinski",
+    "Berlin",
+    "stanarine"
+   ],
+   "slug": "setnja-sa-jete-nitzard-koliko-radikalna-sme-da-bude-politika-6oybvucust0",
+   "spektar": "centar"
   }
  }
 }
