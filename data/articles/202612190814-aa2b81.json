@@ -49,7 +49,7 @@
   "bruno rodrigez dijalog sad"
  ],
  "published": "2026-12-19T07:14:57.471308+00:00",
- "updated": "2026-12-19T07:14:57.471308+00:00",
+ "updated": "2026-12-19T10:14:33.403049+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -62,11 +62,25 @@
    "url": "https://www.euronews.rs/svet/fokus/257212/sad-razmatraju-mogucu-vojnu-operaciju-na-kubi/vest",
    "title": "Pentagon razmatra različite scenarije za Kubu: Trampova administracija ne isključuje ni vojnu opciju",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/moguca-americka-vojna-akcija-na-kubi/",
+   "title": "Moguća američka vojna akcija na Kubi",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/tramp-kuba-operacija-vojska/",
+   "title": "Tramp razmatra vojnu operaciju na Kubi: Posle Venecuele i Irana novi rizik za SAD?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "ABC njuz: Pentagon razmatra opcije za potencijalnu vojnu operaciju na Kubi",
-  "Pentagon razmatra različite scenarije za Kubu: Trampova administracija ne isključuje ni vojnu opciju"
+  "Pentagon razmatra različite scenarije za Kubu: Trampova administracija ne isključuje ni vojnu opciju",
+  "Moguća američka vojna akcija na Kubi",
+  "Tramp razmatra vojnu operaciju na Kubi: Posle Venecuele i Irana novi rizik za SAD?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,5 +91,7 @@
   "ilustracija": true,
   "local": true,
   "alt": "Pentagon razmatra opcije za moguću vojnu operaciju protiv Kube, javlja ABC News"
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
