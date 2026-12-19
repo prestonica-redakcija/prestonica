@@ -44,7 +44,7 @@
   "rat sad iran februar"
  ],
  "published": "2026-12-19T17:43:24.408533+00:00",
- "updated": "2026-12-19T17:43:24.408533+00:00",
+ "updated": "2026-12-19T23:27:46.752504+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,11 +57,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4454736-cnn-zastita-od-dronova-instalirana-na-kucama-rubija-i-besenta",
    "title": "CNN: Zaštita od dronova instalirana na kućama Rubija i Besenta",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/svet/planeta/1635825/pojaca-zastita-pripadnika-americke-vlasti-nakon-pretnje-irana",
+   "title": "U kućama američkih zvaničnika postavljena oprema za zaštitu od dronova: Šta se to dešava?",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "CNN: Zaštita od dronova je instalirana na kućama Rubija i Besenta",
-  "CNN: Zaštita od dronova instalirana na kućama Rubija i Besenta"
+  "CNN: Zaštita od dronova instalirana na kućama Rubija i Besenta",
+  "U kućama američkih zvaničnika postavljena oprema za zaštitu od dronova: Šta se to dešava?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,5 +92,7 @@
    "ostrina": 666.8,
    "razlog": ""
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

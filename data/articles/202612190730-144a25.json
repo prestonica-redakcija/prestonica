@@ -40,7 +40,7 @@
   "vremenska prognoza 19. decembar"
  ],
  "published": "2026-12-19T06:30:06.642274+00:00",
- "updated": "2026-12-19T06:30:06.642274+00:00",
+ "updated": "2026-12-19T23:27:46.752504+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4454480-jutro-uz-mraz-i-maglu-tokom-dana-i-do-18-stepeni",
    "title": "Jutro uz mraz i maglu, tokom dana i do 18 stepeni",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/vremeska-prognoza-za-nedelju-20-decembar/",
+   "title": "Danas oblačno, toplije i suvo, temperatura do 21 stepena",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Srbiji tokom dana umereno oblačno, najviša temperatura 18 stepeni",
-  "Jutro uz mraz i maglu, tokom dana i do 18 stepeni"
+  "Jutro uz mraz i maglu, tokom dana i do 18 stepeni",
+  "Danas oblačno, toplije i suvo, temperatura do 21 stepena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +80,7 @@
    0.665,
    0.323
   ]
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
