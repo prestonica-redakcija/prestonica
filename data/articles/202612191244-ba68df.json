@@ -45,7 +45,7 @@
   "josip dabro izlazak iz kluba"
  ],
  "published": "2026-12-19T11:44:23.350862+00:00",
- "updated": "2026-12-19T12:44:15.028579+00:00",
+ "updated": "2026-12-19T13:29:10.493798+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -58,11 +58,25 @@
    "url": "https://nova.rs/vesti/svet/raskol-u-domovinskom-pokretu-nakon-raskida-koalicije-sa-hdz-om-dvojica-ministara-podnela-ostavku/",
    "title": "Raskol u Domovinskom pokretu nakon raskida koalicije sa HDZ-om: Dvojica ministara podnela ostavku",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/19/kriza-u-plenkovicevoj-vladi-kukavica-ostaje-u-klubu-dp-a-sipic-podnio-ostavku?traffic_source=rss",
+   "title": "Preslagivanje u Plenkovićevoj vladi: Kukavica ostaje u Klubu DP-a, Šušnjar u Vladi, Šipić podnio ostavku",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/region/294996/raskol-u-domovinskom-pokretu-sipic-podneo-ostavku/vest",
+   "title": "Raskol u Domovinskom pokretu: Šipić podneo ostavku, Šušnjar ostaje ministar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Potres na političkoj sceni Hrvatske: Šipić podneo ostavku nakon raspada vladajuće koalicije",
-  "Raskol u Domovinskom pokretu nakon raskida koalicije sa HDZ-om: Dvojica ministara podnela ostavku"
+  "Raskol u Domovinskom pokretu nakon raskida koalicije sa HDZ-om: Dvojica ministara podnela ostavku",
+  "Preslagivanje u Plenkovićevoj vladi: Kukavica ostaje u Klubu DP-a, Šušnjar u Vladi, Šipić podnio ostavku",
+  "Raskol u Domovinskom pokretu: Šipić podneo ostavku, Šušnjar ostaje ministar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,6 +90,6 @@
   "link": "https://unsplash.com/@majavujic87",
   "fokus": null
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

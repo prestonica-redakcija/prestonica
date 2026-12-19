@@ -1,0 +1,66 @@
+{
+ "id": "202612191429-180874",
+ "slug": "openai-anthropic-i-meta-otkrili-rusku-mrezu-koja-je-laznim-poslovima",
+ "kind": "vest",
+ "section": "svet",
+ "headline": "OpenAI, Anthropic i Meta otkrili rusku mrežu koja je lažnim poslovima vrbovala strance za rat u Ukrajini",
+ "lead": "Tehnološke kompanije OpenAI, Anthropic i Meta objavile su da su otkrile rusku mrežu koja je lažnim oglasima za posao vrbovala strance za rat u Ukrajini. Prema njihovim nalazima, u operaciji su korišćeni ChatGPT i drugi alati veštačke inteligencije, kako navodi Kurir.",
+ "body": [
+  "Ljudima u teškoj ekonomskoj situaciji nuđeni su poslovi vozača, vodoinstalatera i tehničara u Rusiji, uz jednokratnu isplatu od 15.000 dolara i mesečnu platu od oko 2.500 dolara. Prema dokumentaciji koju su analizirali istraživači, kandidati bi po dolasku u Rusiju bili upućeni da potpišu vojne ugovore i budu angažovani na frontu u Ukrajini.",
+  "Iza operacije je, prema istrazi kompanije Anthropic, stajala moskovska softverska firma SKALA Technologies. Meta i druge tehnološke kompanije identifikovale su aktivnosti usmerene na ljude u najmanje 20 zemalja Afrike, Azije, Južne Amerike i Bliskog istoka, pre svega na one koji traže posao u inostranstvu. Anthropic navodi da je u razvoju i održavanju sistema učestvovalo najmanje 52 ljudi, a da je korišćeno više od 60 digitalnih servisa.",
+  "Prema izveštaju OpenAI-ja, ChatGPT je korišćen za generisanje fotografija za oglase na društvenim mrežama i za pripremu sadržaja za sajtove na engleskom i francuskom jeziku. Služio je i za sastavljanje instrukcija za Grok, kojim su pokušavali da naprave lažna video-svedočenja. Korišćeni su i Claude, Codex, Gemma, Qwen i drugi alati, a neki četbotovi su predstavljani kao stvarni zaposleni u agencijama za zapošljavanje.",
+  "Istraživači su otkrili i mobilnu aplikaciju OneClickVisa, koju su kandidati upućivani da instaliraju. Tražila je pristup lokaciji, kameri, mikrofonu, kontaktima, SMS porukama i evidenciji poziva, pa je organizatorima, prema nalazima Anthropica, omogućavala praćenje kretanja kandidata.",
+  "Anthropic je identifikovao oko 190 ljudi koji su u septembru 2026. ušli u proces regrutacije. Najmanje 61 osoba bila je u postupku dobijanja vize, a za najmanje 15 je zabeleženo da su stigli u Rusiju. Za jednu osobu postoji podatak da se priključila ruskim oružanim snagama, dok nije poznato koliko ih je završilo na frontu.",
+  "Meta je uklonila povezane naloge i stranice sa Facebooka, Instagrama, WhatsAppa i Threadsa, a OpenAI i Anthropic suspendovali su korišćene naloge. Kompanija SKALA Technologies negirala je umešanost u regrutovanje i obmanjujuće kampanje, navodi Rojters."
+ ],
+ "tags": [
+  "Rusija",
+  "Ukrajina",
+  "veštačka inteligencija",
+  "ChatGPT",
+  "regrutacija",
+  "OpenAI"
+ ],
+ "people": [],
+ "places": [
+  "Rusija",
+  "Ukrajina",
+  "Moskva"
+ ],
+ "importance": 5,
+ "seo_title": "Ruska mreža vrbovala strance za rat u Ukrajini uz pomoć ChatGPT-ja",
+ "meta_desc": "OpenAI, Anthropic i Meta navode da je ruska mreža lažnim oglasima za posao vrbovala ljude iz najmanje 20 zemalja za rat u Ukrajini, uz AI alate.",
+ "searches": [
+  "ruska mreža chatgpt vrbovanje rat ukrajina",
+  "lažni oglasi za posao rusija rat",
+  "skala technologies",
+  "anthropic openai meta ruska operacija",
+  "oneclickvisa aplikacija",
+  "vrbovanje stranaca za rat u ukrajini"
+ ],
+ "published": "2026-12-19T13:29:10.493798+00:00",
+ "updated": "2026-12-19T13:29:10.493798+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/vesti/10195963/chatgpt-u-sluzbi-prevare-vrbovanje-za-rat-u-ukrajini",
+   "title": "Lažni poslovi, plate od 2.500 dolara i put bez povratka: Ruska mreža koristila ChatGPT za vrbovanje stranaca u rat!",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Lažni poslovi, plate od 2.500 dolara i put bez povratka: Ruska mreža koristila ChatGPT za vrbovanje stranaca u rat!"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 2.262,
+ "image": {
+  "src": "https://images.unsplash.com/photo-1684369175833-4b445ad6bfb5?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyMGNoYXRib3QlMjBsYXB0b3AlMjByZWNydWl0bWVudHxlbnwxfDB8fHwxNzk3Njg3MTA0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Mohamed Nohassi",
+  "ilustracija": true,
+  "local": false,
+  "alt": "a white robot with blue eyes and a laptop",
+  "link": "https://unsplash.com/@coopery",
+  "fokus": null
+ }
+}
