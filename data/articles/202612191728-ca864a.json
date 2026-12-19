@@ -40,7 +40,7 @@
   "alternativni pravac užice zlatibor"
  ],
  "published": "2026-12-19T16:28:45.374049+00:00",
- "updated": "2026-12-19T16:28:45.374049+00:00",
+ "updated": "2026-12-19T16:43:40.664595+00:00",
  "sources": [
   {
    "name": "N1",
@@ -65,13 +65,27 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4454713-odron-u-jevremovicima-kod-cajetine-obustavljen-saobracaj",
    "title": "Odron u Jevremovićima kod Čajetine: Obustavljen saobraćaj",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307872/obustava-saobracaja-na-putu-uzice-zlatibor-u-jevremovicima-zbog-odrona/vest",
+   "title": "Obustava saobraćaja na putu Užice-Zlatibor u Jevremovićima zbog odrona",
+   "spektar": "centar"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/hronika/stena-se-obrusila-na-put-ka-zlatiboru/",
+   "title": "Stena se obrušila na put ka Zlatiboru",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Putevi Srbije: Na delu puta Užice - Zlatibor obustavljen saobraćaj zbog odrona",
   "Ogroman odron na putu kod Zlatibora, saobraćaj obustavljen",
   "OBUSTAVLJEN SAOBRAĆAJ NA PUTU UŽICE – ZLATIBOR! Ogroman odron zatvorio deonicu kod Jevremovića - oglasili se \"Putevi Srbije\", evo kojim putem da idete! (FOTO)",
-  "Odron u Jevremovićima kod Čajetine: Obustavljen saobraćaj"
+  "Odron u Jevremovićima kod Čajetine: Obustavljen saobraćaj",
+  "Obustava saobraćaja na putu Užice-Zlatibor u Jevremovićima zbog odrona",
+  "Stena se obrušila na put ka Zlatiboru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,5 +97,7 @@
   "local": true,
   "alt": "Odron u Jevremovićima obustavio saobraćaj na putu Užice – Zlatibor",
   "fokus": null
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
