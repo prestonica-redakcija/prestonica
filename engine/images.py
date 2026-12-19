@@ -9,6 +9,8 @@ import time
 import requests
 
 from .config import Config
+from . import fokus as _fokus
+from .subjekat import glavna_osoba, ime_u_nazivu, slika_odgovara
 from .util import age_hours, fold
 
 log = logging.getLogger("prestonica")
@@ -124,20 +126,22 @@ class Images:
         potpis čiji je nalog."""
         if not getattr(self, "xposts", None):
             return None
-        trazeni = {fold(str(p)) for p in (a.get("people") or [])}
-        trazeni |= {fold(str(t)) for t in (a.get("tags") or []) if len(str(t)) >= 5}
-        if not trazeni:
-            return None
+        # Daniel 19.12.2026: slika sa X-a samo sa naloga GLAVNE osobe naslova, ili institucije/stranke
+        # čije ime stoji u naslovu, i samo od danas (živa slika događaja, ne stara objava)
+        glavna = glavna_osoba(a)
+        naslov = " " + fold(a.get("headline", "")) + " "
+        ljudi = {fold(str(p)) for p in (a.get("people") or [])}
         kandidati = []
         for p in self.xposts:
-            if not p.get("slike") or age_hours(p.get("published", "")) > 72:
+            if not p.get("slike") or age_hours(p.get("published", "")) > self.X_SATI:
                 continue
-            ime = fold(str(p.get("ime") or ""))
+            ime = str(p.get("ime") or "").strip()
             if not ime:
                 continue
-            # tačno poklapanje naloga sa osobom ili temom iz teksta
-            if ime in trazeni or any(ime == t for t in trazeni):
+            if glavna and slika_odgovara(ime, a):
                 kandidati.append(p)
+            elif fold(ime) not in ljudi and len(fold(ime)) >= 3 and f" {fold(ime)} " in naslov and not glavna:
+                kandidati.append(p)   # nalog institucije ili stranke iz naslova, vest bez glavne osobe
         kandidati.sort(key=lambda p: p.get("published", ""), reverse=True)
         for p in kandidati:
             for src in p["slike"]:
@@ -145,7 +149,8 @@ class Images:
                     continue
                 return {"src": src, "credit": f"Foto: @{p.get('x', '')} / X", "ilustracija": False,
                         "local": False, "link": f"https://x.com/{p.get('x', '')}/status/{p.get('id', '')}",
-                        "osoba": p.get("ime", ""), "izvor_x": True}
+                        "osoba": glavna if glavna and slika_odgovara(str(p.get("ime", "")), a) else "", "izvor_x": True,
+                        "objavljeno": p.get("published", "")}
         return None
 
     def _person_photo(self, name: str, avoid: set[str]) -> dict | None:
@@ -375,7 +380,8 @@ class Images:
     # Poverenje: koliko je dokazano da slika prikazuje ono o cemu tekst govori.
     # Merilo nije lepota nego identifikacija, zato stok nikada ne pobedjuje
     # potvrdjeno lice, ma koliko bolje izgledao.
-    P_X = 9.0         # fotografija iz objave samog aktera
+    P_X = 9.5         # fotografija iz današnje objave samog aktera: živa slika događaja ima prednost (Zakon 3)
+    X_SATI = 24       # "skoro uživo": samo objave od poslednja 24 sata
     P_OSOBA = 9.0     # potvrdjen identitet: Wikidata zapis ili unos redakcije
     P_TEMA = 5.0      # Commons pretraga po pojmu iz teksta
     P_STOK = 3.0      # Unsplash ili Pexels: ilustracija, nikad dokaz
@@ -415,8 +421,19 @@ class Images:
         kandidati: list[tuple[float, int, dict]] = []
 
         def dodaj(img: dict | None, bod: float) -> None:
-            if img and img.get("src") and img["src"] not in avoid:
-                kandidati.append((bod, len(kandidati), img))
+            if not img or not img.get("src") or img["src"] in avoid:
+                return
+            # Zakon 1 (Daniel 19.12.2026): lice na slici mora biti glavna osoba naslova, 100%
+            if img.get("osoba") and not slika_odgovara(img["osoba"], a):
+                log.info("Slika odbijena (%s nije glavna osoba naslova): %s", img["osoba"], a.get("headline", "")[:60])
+                return
+            if "wikimedia" in img.get("src", "") + img.get("link", ""):
+                from urllib.parse import unquote
+                tudja = ime_u_nazivu(unquote(unquote(img.get("src", "") + " " + img.get("link", ""))).replace("_", " "), a)
+                if tudja:
+                    log.info("Slika odbijena (u nazivu je %s): %s", tudja, a.get("headline", "")[:60])
+                    return
+            kandidati.append((bod, len(kandidati), img))
 
         def najbolji() -> float:
             return max(kandidati)[0] if kandidati else 0.0
@@ -434,12 +451,15 @@ class Images:
             dodaj(lib, min(7.0, 2.0 + 0.6 * lib_s) - kazna)
         if self.live:
             dodaj(self._x_photo(a, avoid), self.P_X)
-            imena = [hint.get("foto_osoba", "")] + list(a.get("people", [])[:3])
-            for n in dict.fromkeys(x for x in imena if x):
-                osoba = self._person_photo(n, avoid)
+            # samo glavna osoba naslova; osoba pomenuta usput nikad ne daje lice vesti
+            glavna = glavna_osoba(a)
+            if glavna:
+                osoba = self._person_photo(glavna, avoid)
+                if not osoba and hint.get("foto_osoba") and slika_odgovara(hint["foto_osoba"], a):
+                    osoba = self._person_photo(hint["foto_osoba"], avoid)
                 if osoba:
+                    osoba["osoba"] = glavna
                     dodaj(osoba, self.P_OSOBA)
-                    break
 
         # 2. mreza, samo ako je potrebno
         if self.live and najbolji() < self.PRAG_MREZA:
@@ -453,5 +473,13 @@ class Images:
 
         img = max(kandidati)[2] if kandidati else (lib or self._fallback("analiza" if a["kind"] == "analiza" else a["section"]))
         img.setdefault("alt", a["headline"])
+        # Zakon 2: gde su lica, da ih nijedan format (naslovna, kartica, sličica) ne preseče
+        if self.live and "fokus" not in img:
+            img["fokus"] = _fokus.izmeri(img, self.cfg.root, self.cache)
         self.used[img["src"]] = self.used.get(img["src"], 0) + 1
         return img
+
+    def pogresna_osoba(self, a: dict) -> bool:
+        """Postojeća slika sa licem osobe koja nije glavna osoba naslova (Daniel 19.12.2026): menja se."""
+        img = a.get("image") or {}
+        return bool(img.get("osoba")) and not img.get("ilustracija") and not slika_odgovara(img["osoba"], a)

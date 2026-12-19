@@ -13,7 +13,7 @@
     <span class="tl-dot" aria-hidden="true"></span>
     <a class="tl-card" href="{{ root }}{{ a._url }}">
       <span class="tl-bd"><span class="chip chip-sm">{{ label(a, rubrike) }}</span><span class="tl-h">{{ a.headline }}</span><span class="tl-m">{{ srcline(a) }}</span></span>
-      <span class="tl-th"><img src="{{ a|img(root, 's') }}" alt="" loading="lazy"></span>
+      <span class="tl-th"><img src="{{ a|img(root, 's') }}"{{ a|fokus }} alt="" loading="lazy"></span>
     </a>
   </li>
   {% endfor %}

@@ -31,7 +31,7 @@
       {% if not v.tekst and v.opis %}<p>{{ v.opis }}</p>{% endif %}
       {% if art %}
       <a class="vp-art" href="{{ root }}{{ art._url }}">
-        <span class="vp-art-ph"><img src="{{ art|img(root, 's') }}" alt="" loading="lazy"></span>
+        <span class="vp-art-ph"><img src="{{ art|img(root, 's') }}"{{ art|fokus }} alt="" loading="lazy"></span>
         <span><span class="eyebrow">Vest o ovoj temi</span><b>{{ art.headline }}</b><small>{{ art.lead }}</small></span>
         <span class="vp-art-go" aria-hidden="true">→</span>
       </a>

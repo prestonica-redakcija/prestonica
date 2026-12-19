@@ -126,16 +126,31 @@ def main() -> None:
         # pa se starije greške isprave same kroz nekoliko osvežavanja.
         _lib = {"foto/" + f["fajl"] for f in images.lib}
         _fixed = 0
-        for a in articles:
+        for a in sorted(articles, key=lambda x: x.get("published", ""), reverse=True):   # najnovije prvo
             if _fixed >= 60 or a.get("hidden") or age_hours(a["published"]) > 24 * 30:
                 continue
             img = a.get("image") or {}
-            if (img.get("local") and img.get("src") not in _lib) or images.wrong_person(a) or images.pogresna_tema(a):
+            if ((img.get("local") and img.get("src") not in _lib) or images.wrong_person(a) or images.pogresna_tema(a)
+                    or images.pogresna_osoba(a)):
                 a["image"] = images.choose(a, {})
                 store.save_article(a)
                 _fixed += 1
         if _fixed:
             log.info("Fotografije zamenjene u %d vesti", _fixed)
+        # Zakon 2 (Daniel 19.12.2026): vesti iz poslednja 3 dana dobijaju fokus na lica, da ih nijedan format ne seče
+        if live:
+            from . import fokus as _fk
+            _m = 0
+            for a in articles:
+                img = a.get("image") or {}
+                if _m >= 40 or a.get("hidden") or not img.get("src") or "fokus" in img or age_hours(a["published"]) > 72:
+                    continue
+                img["fokus"] = _fk.izmeri(img, cfg.root, images.cache)
+                a["image"] = img
+                store.save_article(a)
+                _m += 1
+            if _m:
+                log.info("Fokus lica izmeren za %d slika", _m)
         now = now_utc()
         imena_30 = provera.imena_30_dana(articles, age_hours) if provera.rezim() != "iskljuceno" else {}
 
