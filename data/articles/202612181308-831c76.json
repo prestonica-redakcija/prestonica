@@ -40,7 +40,7 @@
   "fondovi eu uslovljavanje reformama"
  ],
  "published": "2026-12-18T12:08:55.029528+00:00",
- "updated": "2026-12-19T10:44:21.138819+00:00",
+ "updated": "2026-12-19T21:12:51.501384+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -59,12 +59,19 @@
    "url": "https://standard.rs/2026/12/19/evropske-muke-sa-budzetom/",
    "title": "Evropske muke sa budžetom",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/295083/evropa-strahuje-od-direktnog-sukoba-sa-rusijom/vest",
+   "title": "Novo upozorenje iz Evrope: \"Meseci, a ne godine\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Šef revizora EU strahuje od prevelike moći Komisije kod isplata iz novog budžeta",
   "Šef revizora EU strahuje od prevelike moći Komisije kod isplata iz novog budžeta",
-  "Evropske muke sa budžetom"
+  "Evropske muke sa budžetom",
+  "Novo upozorenje iz Evrope: \"Meseci, a ne godine\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,6 +84,6 @@
   "alt": "Evropski revizorski sud upozorava na preveliku moć Komisije u isplatama iz novog budžeta EU",
   "fokus": null
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
