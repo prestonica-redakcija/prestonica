@@ -454,6 +454,10 @@ mark{background:color-mix(in srgb,var(--gold) 30%,transparent);color:inherit;bor
 .vid-filter{justify-content:flex-start;margin:0 0 18px}
 .art-yt{margin:8px 0 28px}
 .art-yt figcaption{font-size:12.5px;color:var(--ink-3);padding-top:8px}
+.art-fig-v .yt{border-radius:var(--r-xl);box-shadow:var(--shadow-up)}
+.art-ceo,.art-vids{margin:34px 0 10px}
+.art-vids-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.art-vids-g .art-yt{margin:0}
 .nav-live{font-size:9.5px;font-weight:900;letter-spacing:.08em;background:#e11d2e;color:#fff;padding:3px 7px;border-radius:999px;margin-right:2px}
 
 /* ---------- responsive ---------- */

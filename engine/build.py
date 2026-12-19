@@ -144,6 +144,30 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
             best_for_video[v["id"]] = score
             by_id[v["id"]]["_article"] = a["_url"]
 
+    # Snimci uz tekst: glavni (vrh, umesto fotografije), ceo događaj (kraj teksta), dodatni (Daniel, 19.12.2026)
+    def _snimak(i: str, info: dict) -> dict | None:
+        if not i:
+            return None
+        v = by_id.get(i)
+        if v is None:
+            z = next((x for x in (state.get("skupstina_snimci") or []) if x["id"] == i), None) \
+                or (state.get("video_arhiva") or {}).get(i) or (dict(info[i], id=i) if i in info else None)
+            if not z or pravila.blokira(z):
+                return None
+            dt = parse_iso(z["published"]).astimezone(tz) if z.get("published") else None
+            v = dict(z, _h=z.get("naslov") or z.get("title") or "", live="none",
+                     _time=f"{dt.day}. {SR_MON_SHORT[dt.month - 1]} {dt:%H:%M}" if dt else "")
+            by_id[i] = v
+        return v
+    for a in visible:
+        m = a.get("mediji") or {}
+        inf = m.get("info") or {}
+        gl, ceo = _snimak(m.get("glavni", ""), inf), _snimak(m.get("ceo", ""), inf)
+        dod = [x for x in (_snimak(i, inf) for i in m.get("dodatno") or []) if x]
+        a["_mediji"] = {"glavni": gl, "ceo": ceo, "dodatno": dod} if (gl or ceo or dod) else None
+        if a["_mediji"] and a.get("_video") and a["_video"].get("id") in {x["id"] for x in [gl, ceo, *dod] if x}:
+            a["_video"] = None   # isti snimak se ne prikazuje dvaput u istom tekstu
+
     # --- X objave (samo one koje je Claude ocenio kao javno značajne) ---
     xgrupe = (cfg.portal.get("x") or {}).get("grupe", {})
     from .xposts import excluded as _x_excluded
@@ -388,7 +412,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
                               key=lambda x: (-len(tags & _tagset[id(x)]), x["section"] != sec, _negts[id(x)]))
         render("article.html", a["_url"], a=a, related=rel, active=a["section"], title=a.get("seo_title") or a["headline"], vid=a.get("_video"))
     for a in tiho:
-        a["_people"], a["_x"], a["_video"] = [], [], None
+        a["_people"], a["_x"], a["_video"], a["_mediji"] = [], [], None, None
         render("article.html", a["_url"], a=a, related=[], active=a["section"], title=a["headline"], vid=None, noindex=True)
 
     # --- slike iz arhive (dve veličine) ---

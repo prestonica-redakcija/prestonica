@@ -39,15 +39,37 @@
     <button class="pa-ask" type="button" data-pa-art="{{ a._url }}"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3.5c-4.97 0-9 3.36-9 7.5 0 2.1 1.04 4 2.72 5.36L5 20.5l4.2-2.1c.9.2 1.84.3 2.8.3 4.97 0 9-3.36 9-7.5S16.97 3.5 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 6.9l1.05 2.55 2.55 1.05-2.55 1.05L12 14.1l-1.05-2.55L8.4 10.5l2.55-1.05z" fill="currentColor"/></svg>Pitaj Prestonicu o ovom tekstu</button>
   </header>
 
+  {% set med = a._mediji %}
+  {% if med and med.glavni %}
+  <figure class="art-fig art-fig-v">
+    {{ ytp(med.glavni.id, med.glavni._h, '', '', med.glavni.live == 'live', True) }}
+    <figcaption><span class="ill">Video</span>{{ med.glavni._h }}{% if med.glavni.kanal %} · Izvor: {{ med.glavni.kanal }}{% endif %}</figcaption>
+  </figure>
+  {% else %}
   <figure class="art-fig">
     <img src="{{ a|img(root, 'l') }}"{{ a|fokus }} alt="{{ a.image.alt or a.headline }}">
     <figcaption>{% if a.image.ilustracija %}<span class="ill">Ilustracija</span>{% endif %}Foto: {% if a.image.link %}<a href="{{ a.image.link }}" target="_blank" rel="noopener nofollow">{{ a.image.credit }}</a>{% else %}{{ a.image.credit }}{% endif %}</figcaption>
   </figure>
+  {% endif %}
 
   <div class="art-wrap">
     <div class="art-body">
       {% macro umetak(u) %}{% if u.h %}<h2 class="art-h">{{ u.h }}</h2>{% elif u.tabela %}<div class="art-tabela"><table><thead><tr>{% for c in u.tabela.glava %}<th>{{ c }}</th>{% endfor %}</tr></thead><tbody>{% for r in u.tabela.redovi %}<tr>{% for c in r %}<td>{{ c }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>{% elif u.slika %}<figure class="art-foto"><img src="{{ u.slika.src }}" alt="{{ u.slika.alt }}" loading="lazy"><figcaption>{{ u.slika.potpis }}</figcaption></figure>{% endif %}{% endmacro %}{% for u in a.umetci or [] %}{% if u.posle == 0 %}{{ umetak(u) }}{% endif %}{% endfor %}{% for p in a.body %}{% set i = loop.index %}<p>{{ p }}</p>{% for u in a.umetci or [] %}{% if u.posle == i %}{{ umetak(u) }}{% endif %}{% endfor %}{% if loop.index == 2 and vid %}<figure class="art-yt">{{ ytp(vid.id, vid._h, '', '', vid.live == 'live', True) }}<figcaption><b>Video:</b> {% if vid._url %}<a href="{{ root }}{{ vid._url }}">{{ vid._h }}</a>{% else %}{{ vid._h }}{% endif %}{% if vid.kanal %} · Izvor: {{ vid.kanal }}{% endif %}</figcaption></figure>{% endif %}{% endfor %}
       {% if vid and a.body|length < 2 %}<figure class="art-yt">{{ ytp(vid.id, vid._h, '', '', False, True) }}<figcaption><b>Video:</b> {{ vid._h }}{% if vid.kanal %} · Izvor: {{ vid.kanal }}{% endif %}</figcaption></figure>{% endif %}
+      {% if med and med.ceo %}
+      <section class="art-ceo" id="ceo-dogadjaj">
+        <div class="shead"><span class="shead-dot"></span><h2>Ceo događaj</h2><span class="shead-line"></span></div>
+        <figure class="art-yt">{{ ytp(med.ceo.id, med.ceo._h, '', '', med.ceo.live == 'live', True) }}
+          <figcaption><b>{{ med.ceo._h }}</b>{% if med.ceo.kanal %} · {% if med.ceo.zvanicno %}Zvaničan snimak: {% else %}Izvor: {% endif %}{{ med.ceo.kanal }}{% endif %}{% if med.ceo._time %} · {{ med.ceo._time }}{% endif %}</figcaption>
+        </figure>
+      </section>
+      {% endif %}
+      {% if med and med.dodatno %}
+      <section class="art-vids">
+        <div class="shead"><span class="shead-dot"></span><h2>Još snimaka o ovome</h2><span class="shead-line"></span></div>
+        <div class="art-vids-g">{% for v in med.dodatno %}<figure class="art-yt">{{ ytp(v.id, v._h, '', '', v.live == 'live', False) }}<figcaption><b>{{ v._h }}</b>{% if v.kanal %} · {{ v.kanal }}{% endif %}</figcaption></figure>{% endfor %}</div>
+      </section>
+      {% endif %}
       {% if a._people %}
       <div class="art-people"><span class="eyebrow">Ličnosti u tekstu</span>
         <div class="pp-row">{% for p in a._people %}<a class="pp-chip" href="{{ root }}{{ p.slug }}.html"><span class="pp-av">{{ p.ime.split()[0][0] }}{{ p.ime.split()[-1][0] }}</span><span><b>{{ p.ime }}</b><small>{{ p.uloga }}</small></span></a>{% endfor %}</div>

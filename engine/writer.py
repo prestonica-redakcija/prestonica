@@ -225,6 +225,42 @@ class ClaudeWriter:
             log.error("Claude greška (uparivanje): %s", e)
         return []
 
+    def obogati(self, vids: list[dict], arts: list[dict]) -> list[dict]:
+        """Video uz tekst (Daniel, 19.12.2026): što više sadržaja direktno vezanog za vest.
+
+        Za svaku vest bira: glavni snimak (ključni momenat, ide na vrh umesto fotografije), ceo snimak
+        događaja (cela sednica ili konferencija, ide na kraj teksta) i do tri dodatna snimka. Jedan snimak
+        sme da ide uz više vesti o istom događaju."""
+        tool = {"name": "mediji", "description": "Snimci uz vesti.", "input_schema": {"type": "object", "properties": {
+            "vesti": {"type": "array", "items": {"type": "object", "properties": {
+                "vest": {"type": "string"},
+                "glavni": {"type": "string", "description": "id kratkog snimka sa ključnim momentom (izjava glavne osobe iz naslova, prilog o tom događaju), ili prazno"},
+                "ceo": {"type": "string", "description": "id celog snimka događaja o kom vest govori (cela sednica, konferencija, obraćanje), ili prazno"},
+                "dodatno": {"type": "array", "items": {"type": "string"}, "description": "do 3 id-ja drugih snimaka o istom konkretnom događaju"}},
+                "required": ["vest"]}}}, "required": ["vesti"]}}
+        vl = "\n".join(f"{v['id']} | {v.get('kanal', '')}{' (ZVANIČNO)' if v.get('zvanicno') else ''} | {v.get('published', '')[:16]} | "
+                        f"{v.get('naslov') or v.get('title', '')} | {' '.join((v.get('opis') or '').split())[:140]}" for v in vids)
+        al = "\n".join(f"{a['id']} | {a['published'][:16]} | {a['headline']} | {' '.join(a.get('lead', '').split())[:220]}" for a in arts)
+        prompt = ("Za svaku vest izaberi snimke koji su DIREKTNO o istom konkretnom događaju, izjavi ili odluci, da čitalac dobije što potpuniji sadržaj.\n"
+                  "- ceo: kompletan snimak događaja iz vesti (npr. vest o tome šta je Bajatović rekao na sednici Pododbora za energetiku -> "
+                  "zvanični snimak te sednice). Prednost imaju ZVANIČNI snimci Narodne skupštine. Datum i telo (odbor, pododbor, sednica) moraju da se poklapaju.\n"
+                  "- glavni: kraći snimak sa ključnim momentom vesti: izjava osobe iz naslova ili prilog baš o tom događaju; prednost ima kanal Prestonica, "
+                  "pa zvanični izvori. Ne sme da bude isti kao ceo. Ako na snimku nije glavna osoba ili događaj iz naslova, ostavi prazno.\n"
+                  "- dodatno: do 3 druga snimka o istom događaju (konferencija posle sednice, prilog medija).\n"
+                  "Ne uparuj samo po široj temi (npr. 'grejanje' uopšte) ili po istoj osobi u drugom povodu. Isti snimak sme uz više vesti o istom događaju. "
+                  "Vest bez odgovarajućih snimaka izostavi iz odgovora.\n\nSNIMCI (id | kanal | objavljen | naslov | opis):\n" + vl +
+                  "\n\nVESTI (id | objavljena | naslov | uvod):\n" + al)
+        try:
+            msg = self.client.messages.create(model=self.cfg.portal["model"], max_tokens=3000, tools=[tool], tool_choice={"type": "auto"},
+                                              messages=[{"role": "user", "content": prompt + "\n\nOdgovori isključivo pozivom alata mediji."}])
+            for block in msg.content:
+                if block.type == "tool_use":
+                    got = block.input.get("vesti", [])
+                    return json.loads(got) if isinstance(got, str) else list(got)
+        except Exception as e:
+            log.error("Claude greška (snimci uz vesti): %s", e)
+        return []
+
     def x_posts(self, posts: list[dict], arts: list[dict]) -> list[dict]:
         """Ocena X objava: šta je od javnog značaja i uz koju vest ide."""
         tool = {"name": "oceni_objave", "description": "Ocena X objava za portal.", "input_schema": {"type": "object", "properties": {
