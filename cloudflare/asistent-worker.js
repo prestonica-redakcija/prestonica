@@ -15,14 +15,14 @@
 // Obične promenljive (nije obavezno):
 //   MODEL (claude-sonnet-5-5: i tekst i razgovor glasom; MODEL_GLAS se više ne koristi)
 //   WEB ("1" = sme da traži po internetu kad naši tekstovi ne pokrivaju pitanje, "0" = ne), WEB_ALAT (web_search_20250305)
-//   Glas je zaključan: tHu19AquETbqcD1EtlLX + eleven_v4, isto kao rilsovi (VOICE_ID i TTS_MODEL se ne koriste); TTS_BRZINA (0.9 = 10 odsto sporije; 0.7 do 1.2), STT_MODEL (scribe_v1)
+//   Glas je zaključan: SNefkZFJLHW1rJcS3FU1 (Prestonica anker B, glas Prestonica TV) + eleven_v4, jedini glas Prestonice od 20.12.2026 (VOICE_ID i TTS_MODEL se ne koriste); TTS_BRZINA (0.9 = 10 odsto sporije; 0.7 do 1.2), STT_MODEL (scribe_v1)
 //   DNEVNI_LIMIT (1500 pitanja dnevno za sajt), PO_SATU (30 pitanja po adresi na sat)
 //   GLAS_DNEVNO (60000 znakova govora dnevno za sajt), SLUSAJ_DNEVNO (600 snimaka dnevno za sajt)
 // Ruta (Settings > Domains & Routes):  prestonica.rs/api/asistent*
 
 const ORIGINS = ["https://prestonica.rs", "https://www.prestonica.rs"];
 const TZ = "Europe/Belgrade";
-const GLAS = "tHu19AquETbqcD1EtlLX";
+const GLAS = "SNefkZFJLHW1rJcS3FU1";
 const MAX_PITANJE = 600;
 const MAX_CLANAKA = 12;
 const MAX_BAJTOVA = 48 * 1024;

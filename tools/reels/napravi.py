@@ -4,7 +4,7 @@ Upotreba:
   python3 napravi.py <radni_folder>
 Radni folder mora da ima:
   spec.json                      (vidi README.md)
-  glas_00.mp3 ... glas_NN.mp3    (naracija: 00 = uvod, 01..N = vesti redom, poslednji = odjava), ElevenLabs tHu19AquETbqcD1EtlLX
+  glas_00.mp3 ... glas_NN.mp3    (naracija: 00 = uvod, 01..N = vesti redom, poslednji = odjava), ElevenLabs SNefkZFJLHW1rJcS3FU1 (glas Prestonica TV)
   glas_XX.words.json (nije obavezno) reči sa vremenima [{"w","s","e"}] iz ElevenLabsa; bez njih se vreme reči deli srazmerno dužini
 Izlaz: <radni_folder>/rils.mp4 (1080x1920, 30 fps, H.264 + AAC, -14 LUFS)
 """

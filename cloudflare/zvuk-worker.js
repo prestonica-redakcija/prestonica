@@ -6,13 +6,14 @@
 //
 // Veze (Settings > Bindings):  R2 bucket "prestonica-zvuk" kao ZVUK
 // Tajna (Settings > Variables, tip Secret):  ELEVENLABS_KEY
-// Glas: "Prestonica, glas za Instagram" (ElevenLabs tHu19AquETbqcD1EtlLX), isti kao u rilsovima; VOICE_ID ga menja
+// Glas: "Prestonica anker B" (ElevenLabs SNefkZFJLHW1rJcS3FU1), jedini glas Prestonice od 20.12.2026 (Daniel: TV glas svuda).
+// Stari glas za Instagram (tHu19AquETbqcD1EtlLX) se više ne koristi; njegovi snimci ostaju u R2 pod v4/ kao arhiva.
 // Obične promenljive (nije obavezno):  glas zaključan na eleven_v4 kao u rilsovima (8.12.2026), DNEVNI_LIMIT (podrazumevano 10000 znakova, oko 6 tekstova)
 
 const SAJT = "https://prestonica.rs";
 const MAX_ZNAKOVA = 4500;   // najviše po tekstu
 const TZ = "Europe/Belgrade";
-const GLAS = "tHu19AquETbqcD1EtlLX";
+const GLAS = "SNefkZFJLHW1rJcS3FU1";
 
 function odg(body, status, extra) {
   return new Response(body, { status, headers: Object.assign({ "Access-Control-Allow-Origin": SAJT, "Cache-Control": "no-store" }, extra || {}) });
@@ -74,7 +75,7 @@ export default {
     if (req.method !== "GET" && req.method !== "HEAD") return odg("", 405);
     const put = (url.searchParams.get("u") || "").replace(/^\/+/, "");
     if (!/^vesti\/[a-z0-9-]+\.html$/.test(put)) return odg("los zahtev", 400);
-    const kljuc = "v4/" + put.replace(/^vesti\//, "").replace(/\.html$/, "") + ".mp3"; // v4/: novi snimci u glasu rilsova (8.12.2026)
+    const kljuc = "tv/" + put.replace(/^vesti\//, "").replace(/\.html$/, "") + ".mp3"; // tv/: snimci u glasu Prestonica TV (20.12.2026); stari v4/ se ne puštaju
     const ima = await env.ZVUK.head(kljuc);
     if (ima) return posalji({ bucket: env.ZVUK, key: kljuc, size: ima.size }, req);
 
