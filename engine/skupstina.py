@@ -90,6 +90,19 @@ def _velikim(s: str) -> str:
     return s[:1].upper() + s[1:] if s else s
 
 
+def _zapamti_snimke(state: dict, snimci: list[dict]) -> None:
+    """Pamti zvanične snimke Skupštine iz poslednjih 7 dana (state['skupstina_snimci']).
+
+    Iz ovog spiska članci dobijaju ceo snimak događaja (sednica, konferencija) na dnu teksta."""
+    staro = {v["id"]: v for v in state.get("skupstina_snimci") or []}
+    for v in snimci:
+        staro[v["id"]] = {"id": v["id"], "naslov": _velikim(v.get("naslov", ""))[:160], "published": v.get("published", ""),
+                          "kanal": "Narodna skupština Srbije", "zvanicno": True, "opis": (v.get("opis") or "")[:300]}
+    sve = [v for v in staro.values() if _mladje(v.get("published"), 24 * 7)]
+    sve.sort(key=lambda v: v.get("published", ""), reverse=True)
+    state["skupstina_snimci"] = sve[:80]
+
+
 def osvezi(cfg, state: dict) -> None:
     """Upisuje u state['skupstina'] šta stranica Skupština prikazuje kao glavnu vest.
 
@@ -99,6 +112,7 @@ def osvezi(cfg, state: dict) -> None:
 
     sk = state.setdefault("skupstina", {})
     snimci = fetch.fetch_nas_kanal(KANAL, limit=15)        # RSS zvaničnog kanala, bez kvote
+    _zapamti_snimke(state, snimci)
     uz_id, uz_naslov = _kanal_uzivo(KANAL)
     stari = _videonet()
 

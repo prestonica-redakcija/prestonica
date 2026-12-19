@@ -84,6 +84,68 @@ def _kratak_opis(redovi: list[str], granica: int = 230) -> str:
     return rez + "…"
 
 
+def obogati_vesti(writer, state: dict, articles: list[dict], max_vesti: int = 40) -> int:
+    """Snimci uz tekst (Daniel, 19.12.2026): uz svaku vest što više sadržaja direktno vezanog za nju.
+
+    a["mediji"] = {"glavni": id ključnog momenta (vrh teksta), "ceo": id celog snimka događaja (kraj teksta),
+    "dodatno": [id...], "t": kad je odlučeno, "n": koliko puta}. Vest se ponovo razmatra samo kad stigne
+    snimak objavljen posle poslednje odluke, najviše četiri puta."""
+    kand: dict[str, dict] = {}
+    for v in state.get("videos") or []:
+        if "naslov" in v and not v.get("skip") and v.get("live") != "upcoming" and v.get("published") \
+                and age_hours(v["published"]) < 96 and not pravila.blokira(v):
+            kand[v["id"]] = v
+    for v in state.get("skupstina_snimci") or []:
+        if v.get("published") and age_hours(v["published"]) < 96:
+            kand.setdefault(v["id"], v)
+    if not kand:
+        return 0
+    najnoviji = max(v["published"] for v in kand.values())
+    need = [a for a in articles if a["kind"] in ("vest", "analiza") and not a.get("hidden") and age_hours(a["published"]) < 48
+            and (not a.get("mediji") or (a["mediji"].get("t", "") < najnoviji and a["mediji"].get("n", 0) < 4))]
+    if not need:
+        return 0
+    need.sort(key=lambda a: a["published"], reverse=True)
+    need = need[:max_vesti]
+    vids = sorted(kand.values(), key=lambda v: v["published"], reverse=True)[:70]
+    ok = {v["id"] for v in vids}
+    got = {str(d.get("vest", "")): d for d in writer.obogati(vids, need)}
+    proveren: dict[str, bool] = {}
+
+    def moze(i: str) -> bool:
+        if not i or i not in ok:
+            return False
+        if i not in proveren:
+            proveren[i] = fetch.video_dostupan(i)
+        return proveren[i]
+
+    t = now_utc().isoformat()
+    n = 0
+    for a in need:
+        d = got.get(a["id"]) or {}
+        pre = a.get("mediji") or {}
+        ceo = d.get("ceo", "") if moze(d.get("ceo", "")) else ""
+        gl = d.get("glavni", "") if moze(d.get("glavni", "")) and d.get("glavni") != ceo else ""
+        dod = [x for x in dict.fromkeys(d.get("dodatno") or []) if x in ok and x not in (gl, ceo)][:3]
+        m = {"glavni": gl or pre.get("glavni", ""), "ceo": ceo or pre.get("ceo", ""), "dodatno": dod or pre.get("dodatno", []),
+             "t": t, "n": pre.get("n", 0) + 1}
+        if m["glavni"] == m["ceo"]:
+            m["glavni"] = ""
+        # podaci o snimku ostaju u članku: spisak snimaka u state-u se skraćuje posle par dana
+        info = dict(pre.get("info") or {})
+        for i in [m["glavni"], m["ceo"], *m["dodatno"]]:
+            if i in kand:
+                v = kand[i]
+                info[i] = {"naslov": v.get("naslov") or v.get("title", ""), "kanal": v.get("kanal", ""),
+                           "published": v.get("published", ""), "zvanicno": bool(v.get("zvanicno"))}
+        m["info"] = {i: x for i, x in info.items() if i in (m["glavni"], m["ceo"], *m["dodatno"])}
+        a["mediji"] = m
+        store.save_article(a)
+        n += bool(m["glavni"] or m["ceo"] or m["dodatno"])
+    log.info("Snimci uz vesti: %d od %d vesti dobilo snimke", n, len(need))
+    return n
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mock", action="store_true")
@@ -507,6 +569,13 @@ def main() -> None:
                         a["video_id"] = v["id"]
                         store.save_article(a)
                 log.info("Upareno %d snimaka sa vestima", len(pairs))
+
+        # 6b2a. Video uz tekst: glavni snimak na vrh, ceo snimak događaja na kraj, dodatni snimci (Daniel, 19.12.2026)
+        if live and hasattr(writer, "obogati"):
+            try:
+                obogati_vesti(writer, state, articles)
+            except Exception as e:
+                log.warning("Snimci uz vesti: %s", e)
 
         # 6b3. X objave: preuzimanje, ocena i povezivanje sa vestima
         if live:
