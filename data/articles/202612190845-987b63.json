@@ -41,7 +41,7 @@
   "partizan evroliga sudije"
  ],
  "published": "2026-12-19T07:45:07.475318+00:00",
- "updated": "2026-12-19T07:45:07.475318+00:00",
+ "updated": "2026-12-19T09:59:27.189573+00:00",
  "sources": [
   {
    "name": "Mondo",
@@ -54,11 +54,18 @@
    "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4454495-karlik-dzons-nezadovoljan-sudjenjem-ovo-nije-prvi-put-ne-bih-da-svaljujem",
    "title": "Karlik Džons nezadovoljan suđenjem: \"Ovo nije prvi put, ne bih da svaljujem\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/euroleague/294924/karlik-dzons-izjava-posle-olimpijakos-partizan/vest",
+   "title": "Karlik: \"Ne bih da svaljujem sve na sudije\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Karlik Džouns nezadovoljan suđenjem: \"Nije prvi put da se ovo dešava Partizanu\"",
-  "Karlik Džons nezadovoljan suđenjem: \"Ovo nije prvi put, ne bih da svaljujem\""
+  "Karlik Džons nezadovoljan suđenjem: \"Ovo nije prvi put, ne bih da svaljujem\"",
+  "Karlik: \"Ne bih da svaljujem sve na sudije\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,5 +88,7 @@
    "ozbiljnost": "srednja",
    "opis": "Karlik Džouns se razlikuje od češće verzije Karlik Džons (17 tekstova)"
   }
- ]
+ ],
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
