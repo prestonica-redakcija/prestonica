@@ -15,11 +15,3 @@ bl = V.blokovi([(a, b) for a, b, _ in reci], 60, t)
 print("bl", bl[:10], sum(b - a for a, b in bl))
 rd = V.RAD / "rad" / "Wo0vCGybumw"
 print("rd", rd.exists(), list(rd.iterdir()) if rd.exists() else "")
-import subprocess
-rd.mkdir(parents=True, exist_ok=True)
-st = V.ucitaj(); x = st["v"]["Wo0vCGybumw"]
-izv, nas = V.pripremi_izvor(x, rd)
-print("izvor", izv, nas, izv.stat().st_size, "trajanje", V.trajanje_fajla(izv))
-print(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,duration", "-of", "compact", str(izv)], capture_output=True, text=True).stdout)
-print(subprocess.run(["sh", "-c", f"head -c 600 {d}/izvor.m3u8; echo; tail -c 300 {d}/izvor.m3u8; grep -c EXTINF {d}/izvor.m3u8; grep -c DISCONT {d}/izvor.m3u8"], capture_output=True, text=True).stdout)
-import shutil; shutil.rmtree(rd)
