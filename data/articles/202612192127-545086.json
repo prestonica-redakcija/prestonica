@@ -40,7 +40,7 @@
   "gign vozač pušten"
  ],
  "published": "2026-12-19T20:27:42.238298+00:00",
- "updated": "2026-12-19T20:27:42.238298+00:00",
+ "updated": "2026-12-19T20:57:29.615634+00:00",
  "sources": [
   {
    "name": "B92",
@@ -53,11 +53,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4454836-makronovo-vozilo-ubilo-pesaka-vozac-pusten-na-slobodu",
    "title": "Makronovo vozilo ubilo pešaka: Vozač pušten na slobodu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/307902/vozilo-koje-pripada-makronovoj-pratnji-usmrtilo-pesaka/vest",
+   "title": "Vozilo koje pripada Makronovoj pratnji usmrtilo pešaka",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Vozilo iz Makronove pratnje usmrtilo pešaka",
-  "Makronovo vozilo ubilo pešaka: Vozač pušten na slobodu"
+  "Makronovo vozilo ubilo pešaka: Vozač pušten na slobodu",
+  "Vozilo koje pripada Makronovoj pratnji usmrtilo pešaka"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,5 +76,7 @@
   "local": true,
   "alt": "Versaj: vozilo žandarmerije iz Makronove pratnje udarilo i usmrtilo pešaka",
   "fokus": null
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
