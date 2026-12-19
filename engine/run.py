@@ -131,7 +131,7 @@ def main() -> None:
                 continue
             img = a.get("image") or {}
             if ((img.get("local") and img.get("src") not in _lib) or images.wrong_person(a) or images.pogresna_tema(a)
-                    or images.pogresna_osoba(a)):
+                    or images.pogresna_osoba(a) or images.pogresna_tema_pismo(a)):
                 a["image"] = images.choose(a, {})
                 store.save_article(a)
                 _fixed += 1
