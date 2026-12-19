@@ -41,7 +41,7 @@
   "finska krizna pripravnost kompanije"
  ],
  "published": "2026-12-19T10:59:21.010798+00:00",
- "updated": "2026-12-19T11:44:23.350862+00:00",
+ "updated": "2026-12-19T13:59:02.123833+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -72,6 +72,12 @@
    "url": "https://www.espreso.co.rs/svet/planeta/1635773/zvanicnik-nato-a-upozorio-zemlje-clanice-na-moguci-rat",
    "title": "Dramatična poruka zvaničnika NATO: \"Pripremite se za rat\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/world/2026/12/19/nato-upozorava-evropske-kompanije-pripremite-se-za-mogucnost-rata?traffic_source=rss",
+   "title": "Zvaničnik NATO-a upozorio evropske kompanije da se pripreme za slučaj izbijanja rata",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -79,7 +85,8 @@
   "NATO upozorio kompanije širom Alijanse: \"Pripremite se za rat\"",
   "NATO upozorava evropske kompanije: Pripremite se za mogućnost rata",
   "HITNO UPOZORENJE IZ NATO-a: PRIPREMITE SE ZA RAT! Visoki zvaničnik uputio dramatičnu poruku kompanijama",
-  "Dramatična poruka zvaničnika NATO: \"Pripremite se za rat\""
+  "Dramatična poruka zvaničnika NATO: \"Pripremite se za rat\"",
+  "Zvaničnik NATO-a upozorio evropske kompanije da se pripreme za slučaj izbijanja rata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "local": true,
   "alt": "NATO poručio kompanijama u Alijansi da se pripreme za mogućnost rata"
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
