@@ -288,6 +288,16 @@ def ytdlp_preuzmi(*a: str, timeout: int = 4 * 3600) -> subprocess.CompletedProce
         r = subprocess.run(DN.ytdlp(*a, px=DN.rezerva_proxy()), capture_output=True, text=True, timeout=timeout)
         if r.returncode:
             log.warning("Videoteka: ni rezervna adresa nije prošla: %s", DN_maskiraj(r.stderr or "")[-200:])
+        # potrošnja plaćenog saobraćaja (po GB): veličina preuzetog, zapis u /data/videoteka/rezerva.jsonl
+        izlaz = a[a.index("-o") + 1] if "-o" in a else ""
+        mb = sum(f.stat().st_size for f in Path(izlaz).parent.glob(Path(izlaz).name + "*") if f.is_file()) / 1e6 if izlaz else 0
+        url = next((x for x in a if "youtube.com/" in x), "")
+        try:
+            with open(RAD / "rezerva.jsonl", "a") as f:
+                f.write(json.dumps({"t": sad().isoformat(timespec="seconds"), "url": url, "mb": round(mb), "ok": not r.returncode}) + "\n")
+        except Exception:
+            pass
+        log.info("Videoteka: rezervna adresa potrošila oko %.0f MB", mb)
     return r
 
 
