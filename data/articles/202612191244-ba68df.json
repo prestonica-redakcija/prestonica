@@ -45,17 +45,24 @@
   "josip dabro izlazak iz kluba"
  ],
  "published": "2026-12-19T11:44:23.350862+00:00",
- "updated": "2026-12-19T11:44:23.350862+00:00",
+ "updated": "2026-12-19T12:44:15.028579+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/vesti/jugosfera/4454598-potres-na-politickoj-sceni-hrvatske-sipic-podneo-ostavku-nakon-raspada-vladajuce-koalicije",
    "title": "Potres na političkoj sceni Hrvatske: Šipić podneo ostavku nakon raspada vladajuće koalicije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/raskol-u-domovinskom-pokretu-nakon-raskida-koalicije-sa-hdz-om-dvojica-ministara-podnela-ostavku/",
+   "title": "Raskol u Domovinskom pokretu nakon raskida koalicije sa HDZ-om: Dvojica ministara podnela ostavku",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Potres na političkoj sceni Hrvatske: Šipić podneo ostavku nakon raspada vladajuće koalicije"
+  "Potres na političkoj sceni Hrvatske: Šipić podneo ostavku nakon raspada vladajuće koalicije",
+  "Raskol u Domovinskom pokretu nakon raskida koalicije sa HDZ-om: Dvojica ministara podnela ostavku"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,5 +75,7 @@
   "alt": "photo of beige building",
   "link": "https://unsplash.com/@majavujic87",
   "fokus": null
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

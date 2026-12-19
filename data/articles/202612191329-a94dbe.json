@@ -39,17 +39,24 @@
   "novi predsednik ecb"
  ],
  "published": "2026-12-19T12:29:26.875411+00:00",
- "updated": "2026-12-19T12:29:26.875411+00:00",
+ "updated": "2026-12-19T12:44:15.028579+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/svet/307816/lagard-nagovestila-mogucnost-povecanja-kamatnih-stopa-ecb-a-u-martu/vest",
    "title": "Lagard nagovestila mogućnost povećanja kamatnih stopa ECB-a u martu",
    "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/257252/lagard-ecb-bi-o-stopama-mogla-da-odlucuje-u-martu/vest",
+   "title": "ECB bi u martu 2027. mogla da poveća kamatne stope, Lagard najavila nove ekonomske projekcije",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Lagard nagovestila mogućnost povećanja kamatnih stopa ECB-a u martu"
+  "Lagard nagovestila mogućnost povećanja kamatnih stopa ECB-a u martu",
+  "ECB bi u martu 2027. mogla da poveća kamatne stope, Lagard najavila nove ekonomske projekcije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,5 +73,7 @@
    0.536,
    0.308
   ]
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
