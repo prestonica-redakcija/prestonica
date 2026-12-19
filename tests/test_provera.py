@@ -75,3 +75,12 @@ def test_padez_u_naslovu():
 def test_kratko_prezime_trazi_ime():
     a = _a(headline="Mali brod potonuo kod Ade", people=["Siniša Mali"])
     assert glavna_osoba(a) == ""
+
+
+def test_tema_mora_u_naslov_i_strano_pismo():
+    from engine.subjekat import strano_pismo, tema_u_naslovu
+    a = _a(headline="Novi red vožnje Srbijavoza: manje polazaka za Novi Sad")
+    assert not tema_u_naslovu("EXPO 2027", a)
+    assert tema_u_naslovu("Novi Sad", a)
+    assert strano_pismo({"src": "https://upload.wikimedia.org/wikipedia/commons/8/83/%E6%A8%AA%E6%B5%9C.jpg"})
+    assert not strano_pismo({"src": "https://upload.wikimedia.org/x/%D0%91%D0%BE%D1%98%D0%B0%D0%BD.jpg"})

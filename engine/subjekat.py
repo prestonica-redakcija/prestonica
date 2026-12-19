@@ -79,3 +79,23 @@ def ime_u_nazivu(naziv: str, a: dict) -> str:
         if d and len(d[-1]) >= 4 and _pozicija(d[-1], reci) is not None:
             return str(p)
     return ""
+
+
+def tema_u_naslovu(pojam: str, a: dict) -> bool:
+    """Svaka reč pojma (od 4 slova naviše, i brojevi) stoji u naslovu, u bilo kom padežu."""
+    reci = fold(a.get("headline", "")).split()
+    delovi = [w for w in fold(pojam).split() if len(w) >= 4 or w.isdigit()]
+    return bool(delovi) and all(_pozicija(w, reci) is not None for w in delovi)
+
+
+def strano_pismo(img: dict) -> bool:
+    """Commons fajl čiji naziv je na pismu koje portal ne koristi (CJK, kana, hangul, arapsko, tajlandsko...):
+    slika je sa druge strane sveta. Ćirilica je dozvoljena."""
+    from urllib.parse import unquote
+    src = (img or {}).get("src", "") + " " + (img or {}).get("link", "")
+    if "wikimedia" not in src:
+        return False
+    naziv = unquote(unquote(src.split("?")[0].rsplit("/", 1)[-1]))
+    return any(0x0590 <= ord(c) <= 0x08FF or 0x0E00 <= ord(c) <= 0x0EFF or 0x1100 <= ord(c) <= 0x11FF
+               or 0x3040 <= ord(c) <= 0x9FFF or 0xAC00 <= ord(c) <= 0xD7AF or 0xF900 <= ord(c) <= 0xFAFF
+               for c in naziv)

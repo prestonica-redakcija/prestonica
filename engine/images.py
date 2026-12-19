@@ -10,7 +10,7 @@ import requests
 
 from .config import Config
 from . import fokus as _fokus
-from .subjekat import glavna_osoba, ime_u_nazivu, slika_odgovara
+from .subjekat import glavna_osoba, ime_u_nazivu, slika_odgovara, strano_pismo, tema_u_naslovu
 from .util import age_hours, fold
 
 log = logging.getLogger("prestonica")
@@ -248,10 +248,19 @@ class Images:
             # samo konkretni pojmovi: vlastita imena ili višečlani nazivi (npr. "hotel Jugoslavija", "Narodna skupština")
             if len(t) < 5 or not (any(w[:1].isupper() for w in t.split()) and (len(t.split()) >= 2 or t[:1].isupper())):
                 continue
+            # Zakon 1 (Daniel 19.12.2026): pojam mora da stoji u naslovu. "EXPO 2027" iz oznaka teksta o redu
+            # vožnje Srbijavoza vratio je autobus iz Jokohame (Green×Expo 2027)
+            if not tema_u_naslovu(t, a):
+                continue
             img = self._pick(self._commons_search(t, person=False), avoid)
-            if img:
+            if img and not strano_pismo(img):
                 return img
         return None
+
+    def pogresna_tema_pismo(self, a: dict) -> bool:
+        """Postojeća Commons tematska slika čiji je naziv na stranom pismu (japanski, kineski, arapski...)."""
+        img = a.get("image") or {}
+        return not img.get("osoba") and not img.get("local") and strano_pismo(img)
 
     # --- 1. tvoja arhiva ---
     def _library(self, text: str, naslov: str = "", kazna: bool = True) -> tuple[dict | None, float]:
