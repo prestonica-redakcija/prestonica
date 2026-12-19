@@ -1,0 +1,62 @@
+{
+ "id": "202612191643-789c2a",
+ "slug": "napad-na-iphone-korisnike-preko-poznatih-sajtova-kod-ubacen-u",
+ "kind": "vest",
+ "section": "drustvo",
+ "headline": "Napad na iPhone korisnike preko poznatih sajtova: kod ubačen u Optimizely skripte",
+ "lead": "Korisnici iPhone telefona koji su 16. novembra posetili pojedine poznate sajtove, među njima BBC i CNN, mogli su da budu izloženi sajber-napadu bez ikakve radnje sa njihove strane, prenosi Kurir. Ključna zaštita je ažuriranje iOS-a.",
+ "body": [
+  "Istraživači su otkrili zlonamerni kod ubačen u skripte platforme Optimizely Web Experimentation, koju kompanije koriste za testiranje izgleda svojih sajtova, navodi Kurir. Napad je ciljao uređaje sa ranjivim verzijama operativnog sistema iOS, a u pojedinim slučajevima mogao je da se pokrene bez ikakve radnje korisnika, takozvani zero-click napad.",
+  "Prema istraživanju kompanije Report URI, od 1.611 analiziranih Optimizely skripti zaraženo je 188, raspoređenih na sajtovima 178 organizacija. Pored BBC-ja i CNN-a, pominju se Zoom, IKEA, Salesforce, GitLab, HSBC, Equifax, Air France-KLM i Ledger. Kako se navodi, to ne znači da su svi posetioci tih sajtova zaraženi, već da su mogli biti izloženi napadu, u zavisnosti od verzije softvera.",
+  "Zlonamerni kod je prvo proveravao koji operativni sistem posetilac koristi, a zatim je pokušavao da pokrene jedan od dva exploit alata, Coruna ili DarkSword, koji iskorišćavaju bezbednosne propuste. Istraživači su naveli da bi uspešan napad mogao da omogući krađu lozinki, podataka iz kriptovalutnih novčanika, kolačića sesija i pravljenje snimaka ekrana.",
+  "Apple je, prema istraživačima, objavio zakrpe za ranjivosti, a ažurirani uređaji bili su zaštićeni od opisanih napada. Kurir podseća da Apple ne obaveštava korisnike o svakom sajber-napadu, već šalje posebna upozorenja kada proceni da je neko bio meta špijunskog softvera, pa izostanak upozorenja ne znači da je uređaj bio bezbedan.",
+  "Korisnicima se savetuje da u podešavanjima provere najnoviju verziju sistema (Settings, General, Software Update) i instaliraju je. Za starije modele postoje posebna bezbednosna ažuriranja. Lockdown Mode, režim pojačane zaštite, namenjen je korisnicima koji bi mogli biti meta sofisticiranih napada, ali nije zamena za instaliranje zakrpa."
+ ],
+ "tags": [
+  "iPhone",
+  "sajber napad",
+  "iOS",
+  "Optimizely",
+  "bezbednost podataka",
+  "Apple"
+ ],
+ "people": [],
+ "places": [],
+ "importance": 4,
+ "seo_title": "iPhone napad preko BBC i CNN sajtova: kako da se zaštitite",
+ "meta_desc": "iPhone korisnici koji su 16. novembra posetili sajtove poput BBC-ja i CNN-a mogli su biti izloženi zero-click napadu. Evo šta treba da uradite.",
+ "searches": [
+  "iphone sajber napad",
+  "zero-click napad iphone",
+  "kako zaštititi iphone",
+  "ažuriranje ios zakrpa",
+  "optimizely napad",
+  "coruna darksword",
+  "lockdown mode iphone"
+ ],
+ "published": "2026-12-19T15:43:34.875127+00:00",
+ "updated": "2026-12-19T15:43:34.875127+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/vesti/10194638/sajber-napad-na-iphone-korisnike-kako-se-zastititi",
+   "title": "Pažnja, ako ste posetili ove poznate sajtove! Telefon vam je možda zaražen bez klika i preuzimanja",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Pažnja, ako ste posetili ove poznate sajtove! Telefon vam je možda zaražen bez klika i preuzimanja"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 1.855,
+ "image": {
+  "src": "https://images.unsplash.com/photo-1584433144859-1fc3ab64a957?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8aXBob25lJTIwY3liZXJzZWN1cml0eSUyMGhhY2tpbmd8ZW58MXwwfHx8MTc5NzY5NTE4M3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Dan Nelson",
+  "ilustracija": true,
+  "local": false,
+  "alt": "A smartphone displaying a security lock icon on a wooden desk with a succulent",
+  "link": "https://unsplash.com/@danny144",
+  "fokus": null
+ }
+}

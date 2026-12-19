@@ -43,17 +43,31 @@
   "ds studentska lista podrška"
  ],
  "published": "2026-12-19T15:28:32.520580+00:00",
- "updated": "2026-12-19T15:28:32.520580+00:00",
+ "updated": "2026-12-19T15:43:34.875127+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/politika/milivojevic-rasformiranje-bia-i-uspostavljanje-novog-bezbednosnog-sistema-medju-prioritetima-demokratske-transformacije-srbije/",
    "title": "Milivojević: Rasformiranje BIA i uspostavljanje novog bezbednosnog sistema među prioritetima demokratske transformacije Srbije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258007-milivojevic-ds-rasformiranje-bia-medu-prioritetima-za-demokratsku-transformaciju-srbije",
+   "title": "Milivojević (DS): Rasformiranje BIA među prioritetima za demokratsku transformaciju Srbije",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/milivojevic-ds-rasformiranje-bia-medju-prioritetima-za-demokratsku-transformaciju-srbije/",
+   "title": "Milivojević (DS): Rasformiranje BIA među prioritetima za demokratsku transformaciju Srbije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Milivojević: Rasformiranje BIA i uspostavljanje novog bezbednosnog sistema među prioritetima demokratske transformacije Srbije"
+  "Milivojević: Rasformiranje BIA i uspostavljanje novog bezbednosnog sistema među prioritetima demokratske transformacije Srbije",
+  "Milivojević (DS): Rasformiranje BIA među prioritetima za demokratsku transformaciju Srbije",
+  "Milivojević (DS): Rasformiranje BIA među prioritetima za demokratsku transformaciju Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,5 +84,7 @@
    0.5,
    0.391
   ]
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
