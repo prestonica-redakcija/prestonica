@@ -140,7 +140,7 @@ class Naslov:
 
     def _upisi(self, naslov: str, opis: str, oznake: list[str]):
         h = {"Authorization": f"Bearer {self._token()}"}
-        self.id = self.id or self._prenos(h) or self._obnovi(h)
+        self.id = self.id or self.proveri()   # isto kao provera: ne pravi novi dok jedan čeka
         if not self.id:
             raise RuntimeError("nema aktivnog prenosa na kanalu")
         body = {"id": self.id, "snippet": {"title": naslov, "description": opis, "categoryId": "25",
