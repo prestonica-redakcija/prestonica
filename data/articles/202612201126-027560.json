@@ -49,7 +49,7 @@
   "sdt crna gora ministar pritvor"
  ],
  "published": "2026-12-20T10:26:23.670169+00:00",
- "updated": "2026-12-20T15:34:43.727283+00:00",
+ "updated": "2026-12-20T16:04:44.482646+00:00",
  "sources": [
   {
    "name": "B92",
@@ -74,13 +74,20 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4455112-crnogorski-ministar-pod-sumnjom-da-je-trazio-300000-evra-za-gradjevinsku-dozvolu-za-vetroelektranu",
    "title": "Crnogorski ministar pod sumnjom da je tražio 300000 evra za građevinsku dozvolu za vetroelektranu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/mandic-radunovica-znam-kao-postenog-i-odanog-coveka-verujem-da-je-radio-zakonito/",
+   "title": "Mandić se oglasio o uhapšenom ministru: On mi je prijatelj",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Detalji korupcionaške afere u Crnoj Gori: Iza svega navodno stoji mito od 300.000 evra?",
   "NOVI DETALJI VELIKE KORUPCIONAŠKE AFERE U CRNOJ GORI: Uhapšeni ministar tražio 300.000 evra da se \"podmažu\" turbine na Sinjajevini, a OTKRIVENO je još toga",
   "Afera „Tarifa“ trese Crnu Goru: Ministar Radunović navodno tražio 300.000 evra mita, u Mandićevoj stranci pronađene hiljade evra",
-  "Crnogorski ministar pod sumnjom da je tražio 300000 evra za građevinsku dozvolu za vetroelektranu"
+  "Crnogorski ministar pod sumnjom da je tražio 300000 evra za građevinsku dozvolu za vetroelektranu",
+  "Mandić se oglasio o uhapšenom ministru: On mi je prijatelj"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -109,6 +116,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
