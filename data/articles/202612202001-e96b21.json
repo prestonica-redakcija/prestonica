@@ -39,7 +39,7 @@
   "nesreća peć autobus"
  ],
  "published": "2026-12-20T19:01:12.494407+00:00",
- "updated": "2026-12-20T19:01:12.494407+00:00",
+ "updated": "2026-12-20T22:51:35.849764+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -52,11 +52,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4455174-devojcica-poginula-u-sudaru-autobusa-i-automobila-kod-sela-iglareva",
    "title": "Devojčica poginula u sudaru autobusa i automobila kod sela Iglareva",
    "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/dete-stradalo-u-sudaru-autobusa-i-automobila-kod-kline-jos-cetiri-osobe-povredjene/",
+   "title": "Dete stradalo u sudaru autobusa i automobila kod Kline, još četiri osobe povređene",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "DEVOJČICA (6) POGINULA U SELU IGLAREVO: Stravičan sudar autobusa i auta, petoro povređenih - jednom se lekari bore za život",
-  "Devojčica poginula u sudaru autobusa i automobila kod sela Iglareva"
+  "Devojčica poginula u sudaru autobusa i automobila kod sela Iglareva",
+  "Dete stradalo u sudaru autobusa i automobila kod Kline, još četiri osobe povređene"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,5 +91,7 @@
   "t": "2026-12-20T19:47:51.041857+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
