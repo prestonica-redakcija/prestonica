@@ -3,20 +3,23 @@
  "slug": "ministarstvo-unutrasnjih-poslova-australije-bilo-meta-sajber-napada",
  "kind": "vest",
  "section": "svet",
- "headline": "Ministarstvo unutrašnjih poslova Australije bilo meta sajber-napada",
- "lead": "Ministarstvo unutrašnjih poslova Australije saopštilo je da je bilo meta sajber-napada koji je pogodio ograničen broj njegovih onlajn usluga. Kako prenosi Tanjug, reč je o najznačajnijem napadu na neku državnu instituciju u talasu hakerskih napada koji su ovog meseca zahvatili Australiju.",
+ "headline": "Australijsko ministarstvo unutrašnjih poslova izolovalo sajber-incident, deo portala isključen",
+ "lead": "Australijsko ministarstvo unutrašnjih poslova saopštilo je da je identifikovalo i izolovalo sajber-incident koji je pogodio javno dostupan sistem, dok su pojedini onlajn obrasci i portali privremeno isključeni. Napad je, kako je ranije prenosio Tanjug, najznačajniji na neku državnu instituciju u decembarskom talasu hakerskih napada u Australiji.",
  "body": [
-  "Prema saopštenju australijskog ministarstva, napadom su pogođene \"ograničene usluge koje nisu od ključnog značaja\". Pojedini onlajn obrasci i portali privremeno su isključeni dok traje istraga.",
-  "Ministarstvo nije preciziralo koje su konkretne usluge bile na meti napada, navodi Blumberg, na koji se poziva Tanjug.",
-  "Tanjug piše da je ovo najznačajniji napad na neku državnu instituciju u okviru talasa hakerskih napada na Australiju tokom decembra. Izvor ne navodi ko stoji iza napada niti kakve su posledice po podatke korisnika.",
-  "Tanjug ističe da je kompletan sadržaj vesti dostupan samo korisnicima njegovih servisa, pa dodatni detalji nisu poznati."
+  "Prema saopštenju objavljenom na sajtu ministarstva, koje prenosi Beta, reč je o incidentu u oblasti sajber-bezbednosti koji uključuje javno dostupan sistem. Taj sistem podržava određenu operativnu funkciju, ali nije deo osnovnih operativnih sistema ministarstva.",
+  "Ministarstvo navodi da je incident otkriveno i izolovano putem sopstvenih sistema za nadzor. Određeni onlajn obrasci i portali ostaju privremeno isključeni dok traje istraga, a za pogođene usluge obezbeđena su alternativna rešenja.",
+  "Ranije je Tanjug, pozivajući se na Blumberg, preneo da je napadom pogođen ograničen broj usluga koje nisu od ključnog značaja. Ministarstvo nije preciziralo koje su usluge u pitanju. Izvori ne navode ko stoji iza napada niti kakve su posledice po podatke korisnika.",
+  "Ministarstvo unutrašnjih poslova nadležno je za širok spektar oblasti, od imigracije i bezbednosti granica do pitanja državljanstva i kulturnih programa.",
+  "Ministar unutrašnjih poslova Toni Berk nedavno je, nakon hakerskog napada na lanac supermarketa Vulvorts, upozorio na sve veći potencijal veštačke inteligencije u sajber napadima. Prema njegovim rečima, posao za koji je hakerskim grupama ranije trebalo dve i po godine sada može da se obavi za 31 minut.",
+  "Berk je dodao da je pozitivno što organizacije imaju tehnologije za otkrivanje ranjivosti, ali da je \"duboko problematično\" to što ih imaju i kriminalne grupe. Vulvorts je posle napada isključio sajt za onlajn kupovinu, što je otežalo isporuku namirnica u prodavnice, a vlada je pozvala građane da ne paniče i ne prave zalihe."
  ],
  "tags": [
   "Australija",
-  "sajber-napad",
-  "hakerski napadi",
+  "sajber napad",
   "ministarstvo unutrašnjih poslova",
-  "sajber bezbednost"
+  "Vulvorts",
+  "veštačka inteligencija",
+  "hakeri"
  ],
  "people": [],
  "places": [
@@ -34,7 +37,7 @@
   "sajber napad državna institucija"
  ],
  "published": "2026-12-20T06:41:38.088185+00:00",
- "updated": "2026-12-20T10:41:15.627093+00:00",
+ "updated": "2026-12-20T20:45:50.465487+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,13 +62,20 @@
    "url": "https://insajder.net/prenosimo/ministarstvo-unutrasnjih-poslova-australije-bilo-meta-sajber-napada",
    "title": "Ministarstvo unutrašnjih poslova Australije bilo meta sajber-napada",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258050-australijsko-ministarstvo-unutrasnjih-poslova-na-meti-sajber-napada",
+   "title": "Australijsko ministarstvo unutrašnjih poslova na meti sajber napada",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Ministarstvo unutrašnjih poslova Australije bilo meta sajber-napada",
   "POGOĐENE DRŽAVNE INSTITUCIJE I MOĆNE KOMPANIJE! Izveden jedan od najjačih hakerskih napada! Ministar policije: \"Ovo nije zabeleženo\", uzbuna u Australiji",
   "Novi sajber-napad na državne institucije Australije: Na meti Ministarstvo unutrašnjih poslova, pogođeni onlajn servisi",
-  "Ministarstvo unutrašnjih poslova Australije bilo meta sajber-napada"
+  "Ministarstvo unutrašnjih poslova Australije bilo meta sajber-napada",
+  "Australijsko ministarstvo unutrašnjih poslova na meti sajber napada"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +104,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 0,
+ "boost": 1.32,
+ "prepisano": "2026-12-20T20:45:50.465487+00:00",
+ "verzija": 2
 }
