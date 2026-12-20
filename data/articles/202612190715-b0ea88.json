@@ -34,7 +34,7 @@
   "beograd saobraćajne nesreće lakše povređeni"
  ],
  "published": "2026-12-19T06:15:16.973538+00:00",
- "updated": "2026-12-20T06:41:38.088185+00:00",
+ "updated": "2026-12-20T07:26:22.101214+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -119,6 +119,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4454919-deset-udesa-u-beogradu-tokom-noci-nema-teze-povredjenih",
    "title": "Deset udesa u Beogradu tokom noći: Nema teže povređenih",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/hitna-pomoc-deset-osoba-lakse-povredeno-u-cetiri-saobracajne-nezgode-u-beogradu",
+   "title": "Hitna pomoć: Deset osoba lakše povređeno u četiri saobraćajne nezgode u Beogradu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/hitna-pomoc-imala-15-intervencija-na-javnim-mestima-cetiri-saobracajke-alhoholisanost/",
+   "title": "Hitna pomoć imala 15 intervencija na javnim mestima - četiri saobraćajke, alhoholisanost...",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -135,7 +147,9 @@
   "Požar u Prizrenu odneo život starijeg muškarca, dok je njegova supruga teško povređena",
   "Hitna pomoć: Deset osoba lakše povređeno u četiri saobraćajne nezgode, nema stradalih",
   "Noć puna udesa u Beogradu: Desetoro povređenih",
-  "Deset udesa u Beogradu tokom noći: Nema teže povređenih"
+  "Deset udesa u Beogradu tokom noći: Nema teže povređenih",
+  "Hitna pomoć: Deset osoba lakše povređeno u četiri saobraćajne nezgode u Beogradu",
+  "Hitna pomoć imala 15 intervencija na javnim mestima - četiri saobraćajke, alhoholisanost..."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -156,7 +170,7 @@
    "razlog": ""
   }
  },
- "novo_od_pisanja": 2,
+ "novo_od_pisanja": 4,
  "boost": 1.6,
  "prepisano": "2026-12-20T06:11:46.067332+00:00",
  "verzija": 3,
