@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/sport/fudbal/4451813-regragi-stigao-u-ren": "2026-12-15T01:22:28.487954+00:00",
   "https://www.kurir.rs/sport/fudbal/10191627/valid-regragui-novi-trener-francuskog-rena": "2026-12-15T01:37:30.978252+00:00",
   "https://www.kurir.rs/planeta/10191534/francuska-planira-budzetski-deficit-od-pet-odsto-bdp-a-u-2027-godini": "2026-12-15T02:07:08.341389+00:00",
   "https://biznis.telegraf.rs/info-biz/4451883-cene-nafte-blago-porasle-nakon-drasticnog-pada-prosle-nedelje-brent-oko-85-dolara": "2026-12-15T02:36:41.815973+00:00",
@@ -10065,18 +10064,14 @@
   "https://www.ozonpress.net/kultura/predstave-za-decu-u-np-uzice-od-21-do-25-decembra/": "2026-12-20T00:42:54.527820+00:00",
   "https://biznis.telegraf.rs/info-biz/4454739-akcije-antropika-porasle-12-odsto-trzisna-vrednost-premasila-dva-biliona-dolara": "2026-12-20T01:13:10.055837+00:00",
   "https://www.kurir.rs/sport/kosarka/evroliga/10197033/problemi-za-panatinaikos-jabusele-na-terapiji": "2026-12-20T01:13:10.055837+00:00",
-  "https://www.kurir.rs/vesti/srbija/10196546/novogodisnja-ponuda-na-vranjskom-setalistu": "2026-12-20T01:13:10.055837+00:00"
+  "https://www.kurir.rs/vesti/srbija/10196546/novogodisnja-ponuda-na-vranjskom-setalistu": "2026-12-20T01:13:10.055837+00:00",
+  "https://www.ozonpress.net/politika/djajic-ja-sam-od-onih-koji-ne-umeju-cutati/": "2026-12-20T01:27:57.945698+00:00",
+  "https://www.ozonpress.net/drustvo/bcbp-pokrenuo-dijalog-o-buducnosti-bezbednosno-obavestajnog-sistema-u-srbiji/": "2026-12-20T01:27:57.945698+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-19T10:23+00:00",
-   "novih": 9,
-   "ukupno": 13268,
-   "sekundi": 513.3
-  },
   {
    "vreme": "2026-12-19T10:35+00:00",
    "novih": 7,
@@ -10430,6 +10425,12 @@
    "novih": 1,
    "ukupno": 13625,
    "sekundi": 264.7
+  },
+  {
+   "vreme": "2026-12-20T01:33+00:00",
+   "novih": 0,
+   "ukupno": 13625,
+   "sekundi": 353.0
   }
  ],
  "licnosti_foto": {
@@ -10584,9 +10585,47 @@
  },
  "videos": [
   {
+   "id": "EHa-CVclry4",
+   "title": "PRENOS – DRUGA SEDNICA ODBORA ZA SPOLJNE POSLOVE: Druga sednica… | Narodna skupština, 18. 12. 2026.",
+   "naslov": "PRENOS – DRUGA SEDNICA ODBORA ZA SPOLJNE POSLOVE: Druga sednica… | Narodna skupština, 18. 12. 2026.",
+   "kanal": "Prestonica",
+   "published": "2026-12-20T01:25:31+00:00",
+   "thumb": "https://i.ytimg.com/vi/EHa-CVclry4/maxresdefault.jpg",
+   "live": "live",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Prenos snimka: Narodna skupština, 18. 12. 2026. Druga sednica Odbora za spoljne poslove, 18.12.2026.",
+   "tekst": [
+    "Prenos snimka: Narodna skupština, 18. 12. 2026. Druga sednica Odbora za spoljne poslove, 18.12.2026."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "prenos-druga-sednica-odbora-za-spoljne-poslove-druga-eha-cvclry4"
+  },
+  {
+   "id": "GV1CKOy0f5I",
+   "title": "SNIMAK – KONFERENCIJA POODBORA ZA ENERGETIKU: Članovi Pododbora… | Narodna skupština, 18. 12. 2026.",
+   "naslov": "SNIMAK – KONFERENCIJA POODBORA ZA ENERGETIKU: Članovi Pododbora… | Narodna skupština, 18. 12. 2026.",
+   "kanal": "Prestonica",
+   "published": "2026-12-20T01:15:46+00:00",
+   "thumb": "https://i.ytimg.com/vi/GV1CKOy0f5I/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Snimak prenosa: Narodna skupština, 18. 12. 2026.. Članovi Pododbora za energetiku i rudarstvo na konferenciji za novinare.",
+   "tekst": [
+    "Snimak prenosa: Narodna skupština, 18. 12. 2026.. Članovi Pododbora za energetiku i rudarstvo na konferenciji za novinare."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "snimak-konferencija-poodbora-za-energetiku-clanovi-gv1ckoy0f5i"
+  },
+  {
    "id": "HSm6W_xW9As",
-   "title": "PRENOS – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
-   "naslov": "PRENOS – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
+   "title": "SNIMAK – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
+   "naslov": "SNIMAK – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
    "kanal": "Prestonica",
    "published": "2026-12-19T22:46:21+00:00",
    "thumb": "https://i.ytimg.com/vi/HSm6W_xW9As/maxresdefault.jpg",
@@ -13783,51 +13822,6 @@
    "skip": false,
    "viewers": null,
    "slug": "prestonica-uzivo-cetiri-price-za-jedan-minut-czzl4wnorvq"
-  },
-  {
-   "id": "VKN62mduj3M",
-   "title": "Can EU lead in medical innovation? | POLITICO Healthcare Summit",
-   "kanal": "POLITICO Europe",
-   "published": "2026-12-16T15:25:08+00:00",
-   "thumb": "https://i.ytimg.com/vi/VKN62mduj3M/hqdefault.jpg",
-   "live": "none",
-   "desc": "Europe’s health systems need to change if the EU wants to lead in medical innovation, prepare for public health crises, and keep healthcare affordable for its citizens.\n\nAll these ambitions are being tested.\n\n#POLITICOHealthSummit showed us how. Our Health Reporter Claudia Chiappa knows more.\n\nVisit our website: https://www.politico.eu/\n\n-------- Social Media --------\nFollow us on Twitter: https://twitter.com/POLITICOEurope | https://twitter.com/LivePOLITICO\nFollow us on Facebook: https://www.facebook.com/POLITICOeu\nFollow us on LinkedIn: https://linkedin.com/company/politico-europe/",
-   "spektar": "centar",
-   "viewers": null,
-   "naslov": "Može li EU da predvodi u medicinskim inovacijama: samit POLITICO o zdravstvu",
-   "opis": "U snimku POLITICO Europe se navodi da evropski zdravstveni sistemi moraju da se menjaju ako EU želi da predvodi u medicinskim inovacijama. Povod je POLITICO samit o zdravstvu, a o temi govori reporterka Claudia Chiappa.",
-   "tekst": [
-    "Prema opisu snimka, da bi EU predvodila u medicinskim inovacijama, bila spremna za javnozdravstvene krize i održala dostupnu zdravstvenu zaštitu za građane, evropski zdravstveni sistemi moraju da se promene.",
-    "Navodi se da su sve te ambicije na probi, a da je to pokazao POLITICO Health Summit. Više o tome u snimku govori reporterka za zdravstvo Claudia Chiappa."
-   ],
-   "rubrika": "svet",
-   "oznake": [
-    "POLITICO Europe",
-    "Evropska unija",
-    "zdravstvo",
-    "medicinske inovacije",
-    "Claudia Chiappa"
-   ],
-   "slug": "moze-li-eu-da-predvodi-u-medicinskim-inovacijama-samit-vkn62mduj3m"
-  },
-  {
-   "id": "eLVDFCsFQ6c",
-   "title": "UŽIVO – BUILDING A SAFER AND MORE COMPETITIVE… | Evropski parlament, 16. 12. 2026.",
-   "naslov": "UŽIVO – BUILDING A SAFER AND MORE COMPETITIVE… | Evropski parlament, 16. 12. 2026.",
-   "kanal": "Prestonica",
-   "published": "2026-12-16T14:54:54+00:00",
-   "thumb": "https://i.ytimg.com/vi/eLVDFCsFQ6c/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Uživo: Evropski parlament, 16. 12. 2026. u 16:15. Building a safer and more competitive European space sector.",
-   "tekst": [
-    "Uživo: Evropski parlament, 16. 12. 2026. u 16:15. Building a safer and more competitive European space sector."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "uzivo-building-a-safer-and-more-competitive-evropski-elvdfcsfq6c"
   }
  ],
  "_novi_snimci": false,
@@ -13959,23 +13953,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "bibislav": {
     "since_id": "2133890201281847461",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "savomanojlovic": {
     "since_id": "2133648342253031907",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "zdravkoponos": {
     "since_id": "2134012219872415843",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "pavlegrbovic": {
     "since_id": "2134378244728033748",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "avucic": {
     "since_id": "2134185531437130239",
@@ -13991,7 +13985,7 @@
    },
    "sns_srbija": {
     "since_id": "2134360103687999952",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "vlada_srbije": {
     "since_id": null,
@@ -14051,7 +14045,7 @@
    },
    "acasapic": {
     "since_id": null,
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "borkostef": {
     "since_id": "2134385333793964134",
@@ -14063,11 +14057,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2134038455877325236",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
@@ -14075,15 +14069,15 @@
    },
    "srdjanmil037": {
     "since_id": "2131751772674769126",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "zoranlutovac": {
     "since_id": "2134429510330368009",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "pajticbojan": {
     "since_id": "2129383295494336781",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "n_zelenovic": {
     "since_id": "2134257289611608567",
@@ -14091,35 +14085,35 @@
    },
    "boskoobradovic": {
     "since_id": "2134284529741307992",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "sasaradulovich": {
     "since_id": "2133876079127310617",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "zaklina_prva": {
     "since_id": "2134221666247139431",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "stevanoccrp": {
     "since_id": "2134041637797941260",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "igorbrakus": {
     "since_id": "2130814483782148326",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "radoholicar": {
     "since_id": "2133679411048407485",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "borakonj": {
     "since_id": "2134355287330947496",
@@ -14127,7 +14121,7 @@
    },
    "narodnipokrets": {
     "since_id": "2133976151441936448",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "direktnors": {
     "since_id": "2134383977595326548",
@@ -14190,16 +14184,16 @@
     "t": 1797153340.1194906
    },
    "lazidetektor": {
-    "since_id": "2134388409141453293",
-    "t": 1797725653.4205632
+    "since_id": "2134456103484248273",
+    "t": 1797730113.8633282
    },
    "nedeljniknin": {
     "since_id": "2134363141614252197",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "trajkovic_rada": {
     "since_id": "2133910181826171263",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "stateinl": {
     "since_id": "2130314803008745601",
@@ -14215,19 +14209,19 @@
    },
    "zatrijebacki": {
     "since_id": "2134295528770777095",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "srbininfo": {
-    "since_id": "2134390436059836433",
-    "t": 1797725653.4205632
+    "since_id": "2134458294601388442",
+    "t": 1797730113.8633282
    },
    "mfaserbia": {
     "since_id": "2133882201343447346",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "izlaz_dot_com": {
     "since_id": "2134399634344686038",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "tihinavezi": {
     "since_id": "2134433205637759189",
@@ -14235,11 +14229,11 @@
    },
    "relativizacija": {
     "since_id": "2134382842788602280",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "seanmilanovic": {
     "since_id": "2134390112813568495",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "masinars": {
     "since_id": "2134226493882433629",
@@ -14247,7 +14241,7 @@
    },
    "claudedevs": {
     "since_id": "2134051927558324657",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -14267,42 +14261,88 @@
    },
    "tahirtblo": {
     "since_id": "2134388926626291811",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "brandonbutch": {
     "since_id": "2133971277677212145",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "blokadahf": {
     "since_id": null,
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "blokada_mfub": {
     "since_id": "2133879962079818178",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "blokadamatf": {
     "since_id": null,
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "blokadaraf": {
     "since_id": "2134364488933781763",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    },
    "mz_novog_sada": {
     "since_id": "2134213421360930980",
-    "t": 1797725653.4205632
+    "t": 1797730113.8633282
    }
   },
   "posts": [
+   {
+    "id": "2134458294601388442",
+    "x": "srbininfo",
+    "ime": "СРБИН инфо",
+    "grupa": "",
+    "uloga": "",
+    "text": "Svetski političari koji su imali aktivnu ulogu tokom bombardovanja Jugoslavije 1999. i ratova 90-ih danas su se povampirili u medijima i na Tviteru, svi redom optužuju Rusiju da je digla Barič u vazduh👇 https://t.co/fe48bSNZSb",
+    "published": "2026-12-20T01:18:08.000+00:00",
+    "lajk": 0,
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Optužbe protiv Rusije za eksploziju u Bariču, reakcije političara"
+   },
+   {
+    "id": "2134456103484248273",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "ANA BRNABIĆ: \"Ko se krije iza anonimnih profila plenuma? Da nije možda hrvaski špijun - Aleksandar Maršavelski?!\" https://t.co/Lcsqir5aG4",
+    "published": "2026-12-20T01:09:26.000+00:00",
+    "lajk": 3,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2134456060605775872/img/dkn_LFGoE69D8Iet.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Ana Brnabić o anonimnim profilima plenuma i navodnom špijunu"
+   },
+   {
+    "id": "2134455426041160076",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "ANA BRNABIĆ: \"Ljudi su glasali za našu decu - a dobili smo Saičića, glasali su za stručnost - dobili smo Kokanovića... STUDENTSKA LISTA JE NAJVEĆA PREVARA U ISTORIJI SVETA!\" https://t.co/zMhlnX3idj",
+    "published": "2026-12-20T01:06:44.000+00:00",
+    "lajk": 1,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2134455356738699264/img/pd9jLrNgrTLUfm2w.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Ana Brnabić o Studentskoj listi i poslanicima",
+    "vest": "202612192357-94e962"
+   },
    {
     "id": "2134433205637759189",
     "x": "TihiNaVezi",
@@ -25922,48 +25962,6 @@
     "prikazi": false,
     "rubrika": "politika",
     "tema": "Nejasna objava o pumpadžiji razočaranom, bez jasnog smisla"
-   },
-   {
-    "id": "2133294810949657028",
-    "x": "ZoranLutovac",
-    "ime": "Zoran Lutovac",
-    "grupa": "opozicija",
-    "uloga": "Demokratska stranka",
-    "text": "Andrei Tarkovsky - The Sacrifice - \n\n#NowPlaying \nJ.S. Bach - Matthew Passion \n\nhttps://t.co/cQPVBRgTCf via @YouTube",
-    "published": "2026-12-16T20:14:52.000+00:00",
-    "lajk": 3,
-    "prikazi": false,
-    "rubrika": "kultura",
-    "tema": "Privatna muzička/filmska objava"
-   },
-   {
-    "id": "2133294454291214704",
-    "x": "MZ_Novog_Sada",
-    "ime": "Mreža zborova Novog Sada",
-    "grupa": "aktivisti",
-    "uloga": "",
-    "text": "Новчану помоћ из Србије и иностранства можете уплатити на следеће наменске рачуне:\n\nЦРВЕНИ КРСТ СРБИЈЕ \n🇷🇸 Динарски рачун: 205-32824-71 \n🌍 IBAN: RS35205007080003980905 \nSWIFT: KOBBRSBG \nСврха девизне уплате: POMOC STANOVNISTVU BARIC \n\nВЛАДА РЕПУБЛИКЕ СРБИЈЕ \n🇷🇸 Динарски рачун: https://t.co/Ytc6nJAjcy",
-    "published": "2026-12-16T20:13:27.000+00:00",
-    "lajk": 4,
-    "slike": [
-     "https://pbs.twimg.com/media/HZr7_7IX0AAWxt4.jpg"
-    ],
-    "prikazi": true,
-    "rubrika": "drustvo",
-    "tema": "Računi za pomoć stanovništvu Bariča"
-   },
-   {
-    "id": "2133294174309073168",
-    "x": "ClaudeDevs",
-    "ime": "ClaudeDevs",
-    "grupa": "",
-    "uloga": "",
-    "text": "We also published this blog post detailing our approach to the Rust migration:\nhttps://t.co/RUy2ULUxGm",
-    "published": "2026-12-16T20:12:20.000+00:00",
-    "lajk": 34,
-    "prikazi": false,
-    "rubrika": "ekonomija",
-    "tema": "Tehnološka objava o migraciji na Rust"
    }
   ],
   "pratim": [
@@ -26789,14 +26787,6 @@
   }
  },
  "foto_cache": {
-  "t:river plejt": {
-   "t": 1797124632.1653066,
-   "items": []
-  },
-  "t:rosario sentral": {
-   "t": 1797124632.3542354,
-   "items": []
-  },
   "t:ministarstvo sporta": {
    "t": 1797133563.5397813,
    "items": []
@@ -48174,6 +48164,266 @@
   "fokus:https://images.unsplash.com/photo-1770588054033-6e9cfc7ad490?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y2hyaXN0bWFzJTIwbWFya2V0JTIwc3RhbGxzJTIwdG95cyUyMGJhbGxvb25zfGVufDF8MHx8fDE3OTc3MjkyMjZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1797729228.219981,
    "f": null
+  },
+  "kvalitet:https://images.unsplash.com/photo-1603796846097-bee99e4a601f?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8aW5zdXJhbmNlJTIwY2xhaW0lMjBkb2N1bWVudHMlMjBkZXNrfGVufDF8MHx8fDE3OTc2MjIzMTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730075.1804128,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1200,
+    "ostrina": 205.6,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1684698263866-7fcb6ac5b842?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8RXVyb3BlYW4lMjBVbmlvbiUyMGZsYWclMjBNb2xkb3ZhJTIwZmxhZ3xlbnwxfDB8fHwxNzk3NjIyNDY1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730075.2729235,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1205,
+    "ostrina": 928.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Yokohama-City-Subway_10111_Green-Expo-2027.jpg/1920px-Yokohama-City-Subway_10111_Green-Expo-2027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797730075.4125233,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1280,
+    "ostrina": 4686.6,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1626003573503-2e088d82c647?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGdhbWUlMjBhcmVuYSUyMHBsYXllcnN8ZW58MXwwfHx8MTc5NzYyMTU5Mnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730075.5214798,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 4609.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1781174849412-f998295ce354?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8U2VyYmlhbiUyMHBhcmxpYW1lbnQlMjBidWlsZGluZyUyMEJlbGdyYWRlfGVufDF8MHx8fDE3OTc2MjE0MzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730075.5865014,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 2230.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1641945512731-c0d1b3f82f84?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8cG9saXRpY2FsJTIwcGFydHklMjBjb25ncmF0dWxhdGlvbiUyMGxldHRlcnxlbnwxfDB8fHwxNzk3NjIxNTUzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730075.67669,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 939.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/SIV%2C_Palata_Srbija%2C_Lobby%2C_foto_Djordje_Tomic_%C2%A9.jpg/1920px-SIV%2C_Palata_Srbija%2C_Lobby%2C_foto_Djordje_Tomic_%C2%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797730075.755715,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1290,
+    "ostrina": 716.6,
+    "razlog": ""
+   }
+  },
+  "kvalitet:foto/uprava-zgrada.jpg": {
+   "t": 1797730075.7876885,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1200,
+    "ostrina": 1154.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1515920790630-ae39d5617d08?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8UnVzc2lhbiUyMGZvcmVpZ24lMjBtaW5pc3RyeSUyMHNwb2tlc3dvbWFuJTIwcHJlc3MlMjBicmllZmluZ3xlbnwxfDB8fHwxNzk3NjIxNTM1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730075.9441562,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 219.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1626003573503-2e088d82c647?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGFyZW5hJTIwcmVmZXJlZSUyMGdhbWV8ZW58MXwwfHx8MTc5NzYyMTUwNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730076.0590436,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 4609.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1653127182271-b58f3cadf8dd?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8b2lsJTIwcmVmaW5lcnklMjBTZXJiaWElMjBlbmVyZ3l8ZW58MXwwfHx8MTc5NzYyMDU3Mnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730076.3900635,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 704.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1576369897774-e13d62a8047d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8RGVudmVyJTIwTnVnZ2V0cyUyMGJhc2tldGJhbGwlMjBnYW1lfGVufDF8MHx8fDE3OTc2MTg2MjF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730076.4920976,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 919.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMHNlc3Npb24lMjBwb2xpdGljaWFuc3xlbnwxfDB8fHwxNzk3NjE4NTY4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730076.5733871,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 4655.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1684679674829-fc7b436ec8e8?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFuayUyMGJ1aWxkaW5nJTIwcHJvc2VjdXRvciUyMGludmVzdGlnYXRpb258ZW58MXwwfHx8MTc5NzYxODUzNHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730076.6532485,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 299.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://upload.wikimedia.org/wikipedia/commons/f/fa/Dmitry_Medvedev_and_Li_Keqiang_20191101_%28cropped-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+   "t": 1797730076.7968895,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1635,
+    "ostrina": 37.5,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1653127179142-1aaa70bbb836?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8cHJvc2VjdXRvciUyMGRvY3VtZW50cyUyMGNvdXJ0JTIwU2VyYmlhJTIwZm9vdGJhbGx8ZW58MXwwfHx8MTc5NzYxODQ5OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730076.8670294,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 682.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://pbs.twimg.com/amplify_video_thumb/2133921547991519232/img/ovqGMgtfO07AYBNG.jpg": {
+   "t": 1797730076.9453673,
+   "q": {
+    "ok": false,
+    "w": 848,
+    "h": 478,
+    "ostrina": 2155.7,
+    "razlog": "mala rezolucija 848x478"
+   }
+  },
+  "kvalitet:https://pbs.twimg.com/amplify_video_thumb/2134363143308468225/img/7hsp78IKTbwkoW8L.jpg": {
+   "t": 1797730077.1243956,
+   "q": {
+    "ok": false,
+    "w": 848,
+    "h": 384,
+    "ostrina": 579.3,
+    "razlog": "mala rezolucija 848x384"
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1543536833-6d65fcc64f66?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8cHJpc29uJTIwd2FsbCUyMGJhcnMlMjBlc2NhcGV8ZW58MXwwfHx8MTc5NzYxODU0N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730077.20708,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1025,
+    "ostrina": 398.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1776281207651-f647dd0b5995?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8Mnx8ZGlzdHJpY3QlMjBoZWF0aW5nJTIwcGxhbnQlMjB3aW50ZXIlMjBjaXR5fGVufDF8MHx8fDE3OTc2MDMwNzR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730077.2912288,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 706.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1551958219-acbc608c6377?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8c29jY2VyJTIwY29hY2glMjBuYXRpb25hbCUyMHRlYW18ZW58MXwwfHx8MTc5NzYxNzY4M3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730077.4133883,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 3440.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1614338577197-5812cb856df7?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZmlyZWZpZ2h0ZXJzJTIwbmlnaHQlMjBmaXJlJTIwcmVzdGF1cmFudHxlbnwxfDB8fHwxNzk3NjE3NjY3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730077.4754744,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1068,
+    "ostrina": 543.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1594810205183-18a8b0ce6c13?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8RXVyb3BlYW4lMjBDb21taXNzaW9uJTIwQnJ1c3NlbHMlMjBkZWZlbmNlfGVufDF8MHx8fDE3OTc2MTc2OTl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730077.556809,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 2289.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1515920790630-ae39d5617d08?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8UnVzc2lhbiUyMGZvcmVpZ24lMjBtaW5pc3RyeSUyMHNwb2tlc3BlcnNvbiUyMHByZXNzJTIwYnJpZWZpbmd8ZW58MXwwfHx8MTc5NzYxNzY0Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797730077.6293154,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 219.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/FK_Crvena_zvezda_-_30.titula.jpg/1920px-FK_Crvena_zvezda_-_30.titula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797730077.6843817,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1080,
+    "ostrina": 2994.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/%D0%97%D0%B2%D0%BE%D0%BD%D0%BE_%D0%9C%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80a_%D0%9C%D0%BE%D1%88%D1%82%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%28Bell_Tower%2C_Monastery_Mo%C5%A1tanica%2C_Republika_Srpska%29.jpg/1920px-%D0%97%D0%B2%D0%BE%D0%BD%D0%BE_%D0%9C%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80a_%D0%9C%D0%BE%D1%88%D1%82%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%28Bell_Tower%2C_Monastery_Mo%C5%A1tanica%2C_Republika_Srpska%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797730077.820704,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1446,
+    "ostrina": 7712.2,
+    "razlog": ""
+   }
   }
  },
  "x_objave": {
@@ -62431,7 +62681,7 @@
   "yt": "44Tgd6Pfi2U",
   "live": "none",
   "naslov": "Konferencija za novinare po završetku Saveta za nacionalnu bezbednost 19.12.2026.",
-  "provereno": "2026-12-20T01:14:41.696252+00:00",
+  "provereno": "2026-12-20T01:29:31.022071+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-19T19:01:15+00:00",
@@ -62456,46 +62706,6 @@
     "Informer"
    ],
    "slug": "petar-popovic-reagovao-na-snimak-sprovodjenja-dragana-j-r8kqqj0hbnw",
-   "spektar": "vlast"
-  },
-  "eIntr-dQ2S8": {
-   "id": "eIntr-dQ2S8",
-   "title": "VESTI U BOJI - CELA EMISIJA - 25.11.2026.",
-   "kanal": "Nova",
-   "published": "2026-11-26T10:32:23+00:00",
-   "naslov": "Vesti u boji: cela emisija od 25. novembra 2026.",
-   "opis": "Cela epizoda informativne emisije Vesti u boji, emitovana 25. novembra 2026. na Nova S. Opis snimka ne navodi teme koje su obrađene.",
-   "tekst": [
-    "Snimak sadrži celu emisiju Vesti u boji od 25. novembra 2026. godine."
-   ],
-   "rubrika": "mediji",
-   "oznake": [
-    "Vesti u boji",
-    "Nova S",
-    "dnevnik"
-   ],
-   "slug": "vesti-u-boji-cela-emisija-od-25-novembra-2026-eintr-dq2s8",
-   "spektar": "opozicija"
-  },
-  "S-wG_It5WHU": {
-   "id": "S-wG_It5WHU",
-   "title": "Specijal PRVE INFO",
-   "kanal": "Informer",
-   "published": "2026-11-26T10:30:19+00:00",
-   "naslov": "Specijal Prve info: gosti Nebojša Bakarec i Blažo Marković",
-   "opis": "U emisiji Specijal Prve info gosti u studiju su narodni poslanik Nebojša Bakarec i Blažo Marković iz pokreta Novi ljudi - nova snaga Srbije. Voditeljka je Verica Todorović.",
-   "tekst": [
-    "U studiju Informer TV razgovaraju narodni poslanik Nebojša Bakarec i Blažo Marković iz grupacije Novi ljudi - nova snaga Srbije.",
-    "Emisiju vodi Verica Todorović. Opis ne navodi konkretne teme razgovora."
-   ],
-   "rubrika": "politika",
-   "oznake": [
-    "Nebojša Bakarec",
-    "Blažo Marković",
-    "Verica Todorović",
-    "Prva info"
-   ],
-   "slug": "specijal-prve-info-gosti-nebojsa-bakarec-i-blazo-markovic-s-wg-it5whu",
    "spektar": "vlast"
   },
   "S5KMxkCFiX4": {
@@ -124796,16 +125006,44 @@
   },
   "HSm6W_xW9As": {
    "id": "HSm6W_xW9As",
-   "title": "PRENOS – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
+   "title": "SNIMAK – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
    "kanal": "Prestonica",
    "published": "2026-12-19T22:46:21+00:00",
-   "naslov": "PRENOS – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
+   "naslov": "SNIMAK – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
    "opis": "Prenos snimka: Narodna skupština, 18. 12. 2026. Prva sednica Pododbora za energetiku i rudarstvo.",
    "tekst": [
     "Prenos snimka: Narodna skupština, 18. 12. 2026. Prva sednica Pododbora za energetiku i rudarstvo."
    ],
    "rubrika": "politika",
    "slug": "prenos-pododbor-za-energetiku-2026-prva-sednica-pododbora-hsm6w-xw9as",
+   "spektar": "centar"
+  },
+  "EHa-CVclry4": {
+   "id": "EHa-CVclry4",
+   "title": "PRENOS – DRUGA SEDNICA ODBORA ZA SPOLJNE POSLOVE: Druga sednica… | Narodna skupština, 18. 12. 2026.",
+   "kanal": "Prestonica",
+   "published": "2026-12-20T01:25:31+00:00",
+   "naslov": "PRENOS – DRUGA SEDNICA ODBORA ZA SPOLJNE POSLOVE: Druga sednica… | Narodna skupština, 18. 12. 2026.",
+   "opis": "Prenos snimka: Narodna skupština, 18. 12. 2026. Druga sednica Odbora za spoljne poslove, 18.12.2026.",
+   "tekst": [
+    "Prenos snimka: Narodna skupština, 18. 12. 2026. Druga sednica Odbora za spoljne poslove, 18.12.2026."
+   ],
+   "rubrika": "politika",
+   "slug": "prenos-druga-sednica-odbora-za-spoljne-poslove-druga-eha-cvclry4",
+   "spektar": "centar"
+  },
+  "GV1CKOy0f5I": {
+   "id": "GV1CKOy0f5I",
+   "title": "SNIMAK – KONFERENCIJA POODBORA ZA ENERGETIKU: Članovi Pododbora… | Narodna skupština, 18. 12. 2026.",
+   "kanal": "Prestonica",
+   "published": "2026-12-20T01:15:46+00:00",
+   "naslov": "SNIMAK – KONFERENCIJA POODBORA ZA ENERGETIKU: Članovi Pododbora… | Narodna skupština, 18. 12. 2026.",
+   "opis": "Snimak prenosa: Narodna skupština, 18. 12. 2026.. Članovi Pododbora za energetiku i rudarstvo na konferenciji za novinare.",
+   "tekst": [
+    "Snimak prenosa: Narodna skupština, 18. 12. 2026.. Članovi Pododbora za energetiku i rudarstvo na konferenciji za novinare."
+   ],
+   "rubrika": "politika",
+   "slug": "snimak-konferencija-poodbora-za-energetiku-clanovi-gv1ckoy0f5i",
    "spektar": "centar"
   }
  },
