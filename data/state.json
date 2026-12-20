@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://nova.rs/magazin/vremenska-prognoza/vremeska-prognoza-za-utorak-15-decembar/": "2026-12-14T23:53:07.705137+00:00",
-  "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-suvo-i-hladnije/": "2026-12-14T23:53:07.705137+00:00",
-  "https://nova.rs/sport/fudbal/barselona-ponuda-psz-lamin-jamal-250-miliona-evra/": "2026-12-14T23:53:07.705137+00:00",
-  "https://www.kurir.rs/zabava/zanimljivosti/10186361/napravila-gta-aplikaciju-koja-kucne-poslove-pretvara-u-misije": "2026-12-14T23:53:07.705137+00:00",
-  "https://www.kurir.rs/vesti/beograd/10192252/vatromet-tokom-dana-zalosti": "2026-12-14T23:53:07.705137+00:00",
-  "https://www.tanjug.rs/svet/politika/306455/poslanik-cducsu-tramp-je-naseo-na-putinovu-igru-i-pravi-istorijsku-gresku/vest": "2026-12-14T23:53:07.705137+00:00",
-  "https://www.euronews.rs/svet/fokus/256513/retgen-tramp-naseo-putinu-o-ratu-u-ukrajini/vest": "2026-12-14T23:53:07.705137+00:00",
   "https://www.telegraf.rs/sport/fudbal/4451813-regragi-stigao-u-ren": "2026-12-15T01:22:28.487954+00:00",
   "https://www.kurir.rs/sport/fudbal/10191627/valid-regragui-novi-trener-francuskog-rena": "2026-12-15T01:37:30.978252+00:00",
   "https://www.kurir.rs/planeta/10191534/francuska-planira-budzetski-deficit-od-pet-odsto-bdp-a-u-2027-godini": "2026-12-15T02:07:08.341389+00:00",
@@ -10061,18 +10054,14 @@
   "https://www.telegraf.rs/vesti/srbija/4454873-delovi-ivanjice-u-ponedeljak-i-utorak-bice-bez-struje": "2026-12-19T23:27:46.752504+00:00",
   "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4454792-vezenkov-protiv-partizana-ispisao-istoriju-evrolige": "2026-12-19T23:42:52.725415+00:00",
   "https://www.kurir.rs/zabava/pop-kultura/10194539/suprugu-kanadskog-premijera-ismevaju-zbog-cipela": "2026-12-19T23:42:52.725415+00:00",
-  "https://sportklub.rs/tenis/vavrinka-se-oprostio-on-i-federer-podsetili-na-2008/": "2026-12-19T23:42:52.725415+00:00"
+  "https://sportklub.rs/tenis/vavrinka-se-oprostio-on-i-federer-podsetili-na-2008/": "2026-12-19T23:42:52.725415+00:00",
+  "https://radar.nova.rs/drustvo/snimak-udesa-nikola-petrovic-dete-u-kolima/": "2026-12-19T23:58:01.428782+00:00",
+  "https://www.kurir.rs/planeta/10196720/delsi-rodrigez-dobila-imunitet-u-sad": "2026-12-19T23:58:01.428782+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-19T08:52+00:00",
-   "novih": 9,
-   "ukupno": 13227,
-   "sekundi": 496.5
-  },
   {
    "vreme": "2026-12-19T09:06+00:00",
    "novih": 6,
@@ -10426,6 +10415,12 @@
    "novih": 1,
    "ukupno": 13622,
    "sekundi": 358.7
+  },
+  {
+   "vreme": "2026-12-20T00:02+00:00",
+   "novih": 0,
+   "ukupno": 13622,
+   "sekundi": 259.7
   }
  ],
  "licnosti_foto": {
@@ -10595,7 +10590,7 @@
    ],
    "spektar": "centar",
    "skip": false,
-   "viewers": null,
+   "viewers": "1",
    "slug": "prenos-pododbor-za-energetiku-2026-prva-sednica-pododbora-hsm6w-xw9as"
   },
   {
@@ -46374,6 +46369,346 @@
   "fokus:https://images.unsplash.com/flagged/photo-1576972405668-2d020a01cbfa?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwcGxheWVycyUyMGRvdWJsZXMlMjBleGhpYml0aW9uJTIwbWF0Y2h8ZW58MXwwfHx8MTc5NzcyMzgyM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1797723824.3954215,
    "f": null
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Lagarde%2C_Christine_%28official_portrait_2011%29.jpg/500px-Lagarde%2C_Christine_%28official_portrait_2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797724677.592857,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1644,
+    "ostrina": 214.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Lagarde%2C_Christine_%28official_portrait_2011%29.jpg/1280px-Lagarde%2C_Christine_%28official_portrait_2011%29.jpg": {
+   "t": 1797724677.592861,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1644,
+    "ostrina": 214.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1565278337999-a0f0ed90b6f2?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y2FyZ28lMjBzaGlwJTIwQmxhY2slMjBTZWF8ZW58MXwwfHx8MTc5NzY4MzQ4NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724677.676296,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 900,
+    "ostrina": 3753.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1653127179142-1aaa70bbb836?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8U2VyYmlhJTIwcHJlc2lkZW50aWFsJTIwZWxlY3Rpb24lMjBjYW1wYWlnbnxlbnwxfDB8fHwxNzk3NjgzNDIzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724677.778979,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 682.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1562517634-baa2da3acfbf?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8RzIwJTIwc3VtbWl0JTIwTWlhbWklMjBsZWFkZXJzfGVufDF8MHx8fDE3OTc2ODM0NjZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724677.8679614,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1200,
+    "ostrina": 5342.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Darko_Rajakovi%C4%87_pregame_interview.png/500px-Darko_Rajakovi%C4%87_pregame_interview.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797724678.3216746,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1360,
+    "ostrina": 59.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Darko_Rajakovi%C4%87_pregame_interview.png/1280px-Darko_Rajakovi%C4%87_pregame_interview.png": {
+   "t": 1797724678.3216784,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1360,
+    "ostrina": 59.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1548873957-0e9207b605fd?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8aGlnaHdheSUyMHdpbnRlciUyMGRyaXZpbmclMjBmb2d8ZW58MXwwfHx8MTc5NzY4MTYxN3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724678.4533417,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 3415.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:foto/banka-ulica.jpg": {
+   "t": 1797724678.4947987,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 2100,
+    "ostrina": 597.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:foto/beograd-fasada.jpg": {
+   "t": 1797724678.5293243,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 2100,
+    "ostrina": 1308.5,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1720750964326-bf707651fe24?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwcGxheWVyJTIwZ3JhbmQlMjBzbGFtJTIwdHJvcGh5fGVufDF8MHx8fDE3OTc2ODA3MTh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724678.616029,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1325,
+    "ostrina": 662.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1589322839712-022ad940ad64?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8UnVzc2lhbiUyMGFtYmFzc2Fkb3IlMjBpbnRlcnZpZXclMjBTZXJiaWF8ZW58MXwwfHx8MTc5NzY4MDc5MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724678.6932323,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 931.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1657650505323-b9397cedd97a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZmFjdG9yeSUyMGZpcmUlMjBzbW9rZSUyMEZyYW5jZXxlbnwxfDB8fHwxNzk3NjgwNzMyfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724678.769179,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1645.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1572455044327-7348c1be7267?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Q3JvYXRpYW4lMjBwYXJsaWFtZW50JTIwWmFncmViJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk3NjgwNzQzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724678.8559809,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1028,
+    "ostrina": 3416.6,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1764874298962-ac0c84307fc0?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZmlsbSUyMGZlc3RpdmFsJTIwYXdhcmQlMjBjZXJlbW9ueSUyMHN0YWdlfGVufDF8MHx8fDE3OTc2ODA3MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724678.9366755,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 999.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1672753305537-74ff4bbdea8b?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y29sbGVnZSUyMGJhc2tldGJhbGwlMjBnYW1lJTIwQXJrYW5zYXN8ZW58MXwwfHx8MTc5NzY3OTg0MHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724679.0122793,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 900,
+    "ostrina": 1658.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1626003573503-2e088d82c647?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMHBsYXllciUyMGVtb3Rpb25hbCUyME5CQSUyMGFyZW5hfGVufDF8MHx8fDE3OTc2Nzk4NzJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724679.0972922,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 4609.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://upload.wikimedia.org/wikipedia/commons/1/19/WZ-8_at_Airshow_China_Zhuhai_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+   "t": 1797724679.364329,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 685,
+    "ostrina": 1967.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dm90aW5nJTIwYmFsbG90JTIwYm94JTIwcG9sbGluZyUyMHN0YXRpb258ZW58MXwwfHx8MTc5NzY3OTg1OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724679.4269602,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 495.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1677442135703-1787eea5ce01?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyMHJlc2VhcmNoZXIlMjB3YXJuaW5nfGVufDF8MHx8fDE3OTc2NzkwMjJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724679.5048404,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 900,
+    "ostrina": 12080.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1635627026254-b652e62d1d07?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Z2FzJTIwc3RhdGlvbiUyMGZ1ZWwlMjBwcmljZXN8ZW58MXwwfHx8MTc5NzY3ODkyMHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724679.571674,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 599.9,
+    "razlog": ""
+   }
+  },
+  "kvalitet:foto/izjava-mediji.jpg": {
+   "t": 1797724679.592175,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 933,
+    "ostrina": 1145.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:foto/pravda-vaga.jpg": {
+   "t": 1797724679.614385,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 934,
+    "ostrina": 371.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://upload.wikimedia.org/wikipedia/commons/3/37/Takozvana_Republika_Srpska_Krajina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+   "t": 1797724679.9230583,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 960,
+    "ostrina": 530.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1585032083927-c7b26d6c1d07?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMHBsYXllciUyMEV1cm9sZWFndWUlMjBnYW1lfGVufDF8MHx8fDE3OTc2Nzg5OTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724680.0041451,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1317,
+    "ostrina": 1354.9,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1781174849412-f998295ce354?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8U2VyYmlhbiUyMHBhcmxpYW1lbnQlMjBidWlsZGluZyUyMEJlbGdyYWRlfGVufDF8MHx8fDE3OTc2NzgwMTJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724680.0765219,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 2230.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMG9ubGluZSUyMHNlcnZpY2VzJTIwbGFwdG9wfGVufDF8MHx8fDE3OTc2NzgwNzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724680.1557648,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1065,
+    "ostrina": 199.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Beach_in_Novi_Sad_-_%C5%A0trand_01.jpg/1920px-Beach_in_Novi_Sad_-_%C5%A0trand_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797724680.5494006,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1440,
+    "ostrina": 3215.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ana_Brnabi%C4%87_2023.jpg/500px-Ana_Brnabi%C4%87_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797724680.8708653,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1708,
+    "ostrina": 45.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ana_Brnabi%C4%87_2023.jpg/1280px-Ana_Brnabi%C4%87_2023.jpg": {
+   "t": 1797724680.8708684,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1708,
+    "ostrina": 45.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1760872645824-49f490ea9538?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGJ1aWxkaW5nJTIwaGFuZHNoYWtlJTIwcG9saXRpY2lhbnN8ZW58MXwwfHx8MTc5NzY3ODA5M3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724680.9460146,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 967,
+    "ostrina": 2173.5,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://upload.wikimedia.org/wikipedia/commons/2/27/KostaCavoski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+   "t": 1797724681.1686187,
+   "q": {
+    "ok": false,
+    "w": 1280,
+    "h": 1788,
+    "ostrina": 7.7,
+    "razlog": "mutna (oštrina 8)"
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1552127966-d24b805b9be7?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8d29tZW4lMjdzJTIwaGFuZGJhbGwlMjBuYXRpb25hbCUyMHRlYW0lMjBtYXRjaHxlbnwxfDB8fHwxNzk3Njc3MTgyfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724681.3426049,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1318.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1739301679780-fe9f807fd499?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGdhbWUlMjBBdGhlbnMlMjBhcmVuYXxlbnwxfDB8fHwxNzk3Njc3MTU0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797724681.423009,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1199,
+    "ostrina": 1187.1,
+    "razlog": ""
+   }
   }
  },
  "x_objave": {
@@ -47225,17 +47560,10 @@
    "video:DLoBAbZo8DY",
    "202612192027-87b539",
    "202612192057-ad5c1f",
-   "202612191957-3912a1"
+   "202612191957-3912a1",
+   "202612191928-74df78"
   ],
   "istorija": [
-   {
-    "t": 1797119273.9659193,
-    "id": "202612130017-4297af",
-    "x": "2131898859177566392",
-    "link": true,
-    "stil": "B",
-    "odgovor": "2131898869139067080"
-   },
    {
     "t": 1797138909.3831356,
     "id": "202612130102-62ee43",
@@ -47947,6 +48275,14 @@
     "link": true,
     "stil": "B",
     "odgovor": "2134430951572680740"
+   },
+   {
+    "t": 1797724730.3506691,
+    "id": "202612191928-74df78",
+    "x": "2134438327575289887",
+    "link": true,
+    "stil": "B",
+    "odgovor": "2134438337348010360"
    }
   ],
   "ankete": {
@@ -60630,7 +60966,7 @@
   "yt": "44Tgd6Pfi2U",
   "live": "none",
   "naslov": "Konferencija za novinare po završetku Saveta za nacionalnu bezbednost 19.12.2026.",
-  "provereno": "2026-12-19T23:44:53.128277+00:00",
+  "provereno": "2026-12-19T23:59:18.270558+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-19T19:01:15+00:00",
