@@ -37,17 +37,45 @@
   "račun za grejanje beograd"
  ],
  "published": "2026-12-20T11:26:17.752573+00:00",
- "updated": "2026-12-20T11:26:17.752573+00:00",
+ "updated": "2026-12-20T11:41:16.395204+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://biznis.telegraf.rs/info-biz/4455023-beograd-ce-dug-elektranama-izmiriti-u-celosti-u-prvom-kvartalu-2027-katarina-cubric-na-sednici-skupstine",
    "title": "Beograd će dug Elektranama izmiriti u celosti u prvom kvartalu 2027: Katarina Čubrić na sednici Skupštine",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/307980/cubric-dug-elektranama-bice-izmiren-u-celosti-u-prvom-kvartalu-2027/vest",
+   "title": "Čubrić: Dug Elektranama biće izmiren u celosti u prvom kvartalu 2027.",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10197394/dug-elektranama-bice-kompletno-izmiren-u-prvom-kvartalu-2027",
+   "title": "DUG ELEKTRANAMA BIĆE KOMPLETNO IZMIREN U PRVOM KVARTALU 2027: Evo šta se čulo na današnjoj sednici Skupštine Grada Beograda",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/gradska-sekretarka-dug-bg-elektranama-nesporan-u-prvom-kvartalu-2027-bice-izmiren-i-sveden-na-nulu/",
+   "title": "Gradska sekretarka: Dug BG elektranama nesporan, u prvom kvartalu 2027. biće izmiren i sveden na nulu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/sekretarka-za-finansije-beograda-dug-grada-prema-beogradskim-elektranama-bice-izmiren-u-prvom-kvartalu-2027/",
+   "title": "Sekretarka za finansije Beograda: Dug grada prema Beogradskim elektranama biće izmiren u prvom kvartalu 2027.",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Beograd će dug Elektranama izmiriti u celosti u prvom kvartalu 2027: Katarina Čubrić na sednici Skupštine"
+  "Beograd će dug Elektranama izmiriti u celosti u prvom kvartalu 2027: Katarina Čubrić na sednici Skupštine",
+  "Čubrić: Dug Elektranama biće izmiren u celosti u prvom kvartalu 2027.",
+  "DUG ELEKTRANAMA BIĆE KOMPLETNO IZMIREN U PRVOM KVARTALU 2027: Evo šta se čulo na današnjoj sednici Skupštine Grada Beograda",
+  "Gradska sekretarka: Dug BG elektranama nesporan, u prvom kvartalu 2027. biće izmiren i sveden na nulu",
+  "Sekretarka za finansije Beograda: Dug grada prema Beogradskim elektranama biće izmiren u prvom kvartalu 2027."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,5 +109,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
