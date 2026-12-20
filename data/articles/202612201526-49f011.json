@@ -42,7 +42,7 @@
   "dgsi istraga"
  ],
  "published": "2026-12-20T14:26:08.568348+00:00",
- "updated": "2026-12-20T14:26:08.568348+00:00",
+ "updated": "2026-12-20T14:50:03.023773+00:00",
  "sources": [
   {
    "name": "B92",
@@ -55,11 +55,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4455079-sprecen-teroristicki-napad-u-frncuskoj-uhapseni-tinejdzeri-na-meti-bili-politicari-i-mediji",
    "title": "Sprečen teroristički napad u Frncuskoj, uhapšeni tinejdžeri, na meti bili političari i mediji",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/spreceni-teroristicki-napadi-u-francuskoj-uhapsena-dvojica-tinejdzera-potencijalne-mete-bili-politicari-i-mediji/",
+   "title": "Sprečeni teroristički napadi u Francuskoj: Uhapšena dvojica tinejdžera, potencijalne mete bili političari i mediji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Planiran teroristički napad u Frncuskoj – mete političari i mediji",
-  "Sprečen teroristički napad u Frncuskoj, uhapšeni tinejdžeri, na meti bili političari i mediji"
+  "Sprečen teroristički napad u Frncuskoj, uhapšeni tinejdžeri, na meti bili političari i mediji",
+  "Sprečeni teroristički napadi u Francuskoj: Uhapšena dvojica tinejdžera, potencijalne mete bili političari i mediji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,8 +90,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-20T14:29:17.313358+00:00",
-  "n": 1,
+  "t": "2026-12-20T14:52:27.295002+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
