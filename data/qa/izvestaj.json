@@ -1,9 +1,9 @@
 {
- "vreme": "2026-12-18T05:57:07Z",
+ "vreme": "2026-12-20T05:56:55Z",
  "stranica": 6,
  "kvar": 2,
  "upozorenje": 7,
- "novih": 2,
+ "novih": 0,
  "reseno": [],
  "nalazi": [
   {
@@ -16,11 +16,11 @@
    "detalji": [
     "button.tb-tema 26x26",
     "button.on 71x30",
-    "button 98x30",
+    "button 114x30",
     "button 99x30",
     "button 72x30",
     "a 113x26",
-    "a 201x12",
+    "a 126x12",
     "a 67x20"
    ],
    "novo": false,
@@ -39,7 +39,7 @@
     "button.on 26x38",
     "a 30x40"
    ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-18T05:57:07Z"
   },
   {
@@ -55,22 +55,23 @@
     "button.on 26x38",
     "a 30x40"
    ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-18T05:57:07Z"
   },
   {
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/jokic-se-pozdravio-sa-gordonom-u-vazduhu-denver-izgubio-od-atlante.html",
+   "stranica": "vesti/beograd-danas-struja-se-iskljucuje-na-savskom-vencu-od-10-do-12-sati.html",
    "uredjaj": "telefon/light",
-   "opis": "6 premalih dugmadi/linkova za prst",
+   "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
-    "a 53x29",
+    "a 68x29",
     "button.pa-ask 221x29",
+    "a 160x20",
     "a 30x40"
    ],
    "novo": false,
@@ -80,7 +81,7 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/rukometasice-evropsko-prvenstvo-polufinale-madjarska-nemacka-i.html",
+   "stranica": "vesti/crvena-zvezda-u-beogradu-docekuje-fmp-u-aba-ligi-trener-navaro.html",
    "uredjaj": "telefon/light",
    "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
@@ -104,11 +105,11 @@
    "detalji": [
     "button.tb-tema 26x26",
     "button.on 71x30",
-    "button 98x30",
+    "button 114x30",
     "button 99x30",
     "button 72x30",
     "a 113x26",
-    "a 201x12",
+    "a 126x12",
     "a 67x20"
    ],
    "novo": false,
@@ -118,7 +119,7 @@
    "id": "794d889bf1",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/rukometasice-evropsko-prvenstvo-polufinale-madjarska-nemacka-i.html",
+   "stranica": "vesti/crvena-zvezda-u-beogradu-docekuje-fmp-u-aba-ligi-trener-navaro.html",
    "uredjaj": "telefon/dark",
    "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
@@ -136,7 +137,7 @@
    "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/jokic-se-pozdravio-sa-gordonom-u-vazduhu-denver-izgubio-od-atlante.html",
+   "stranica": "vesti/beograd-danas-struja-se-iskljucuje-na-savskom-vencu-od-10-do-12-sati.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
@@ -147,7 +148,7 @@
    "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/rukometasice-evropsko-prvenstvo-polufinale-madjarska-nemacka-i.html",
+   "stranica": "vesti/crvena-zvezda-u-beogradu-docekuje-fmp-u-aba-ligi-trener-navaro.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
@@ -157,41 +158,47 @@
  ],
  "brzina": {
   "index.html": {
-   "telefon/light": 1.41,
-   "telefon/dark": 0.87,
-   "tablet/light": 0.66,
-   "tablet/dark": 1.0,
-   "racunar/light": 0.75
+   "telefon/light": 1.37,
+   "telefon/dark": 0.68,
+   "tablet/light": 1.16,
+   "tablet/dark": 0.62,
+   "racunar/light": 0.66
   },
   "najnovije.html": {
-   "telefon/light": 0.16,
-   "tablet/light": 0.37,
-   "racunar/light": 0.27
+   "telefon/light": 0.21,
+   "tablet/light": 0.38,
+   "racunar/light": 0.24
   },
   "beograd.html": {
-   "telefon/light": 0.38,
-   "tablet/light": 0.24,
-   "racunar/light": 0.26
+   "telefon/light": 0.24,
+   "tablet/light": 0.25,
+   "racunar/light": 0.18
   },
   "politika.html": {
-   "telefon/light": 0.32,
-   "tablet/light": 0.21,
-   "racunar/light": 0.31
+   "telefon/light": 0.24,
+   "tablet/light": 0.25,
+   "racunar/light": 0.15
   },
-  "vesti/jokic-se-pozdravio-sa-gordonom-u-vazduhu-denver-izgubio-od-atlante.html": {
-   "telefon/light": 0.48,
-   "tablet/light": 0.53,
-   "racunar/light": 0.35
+  "vesti/beograd-danas-struja-se-iskljucuje-na-savskom-vencu-od-10-do-12-sati.html": {
+   "telefon/light": 0.43,
+   "tablet/light": 0.4,
+   "racunar/light": 0.43
   },
-  "vesti/rukometasice-evropsko-prvenstvo-polufinale-madjarska-nemacka-i.html": {
-   "telefon/light": 0.34,
-   "telefon/dark": 0.23,
-   "tablet/light": 0.29,
-   "tablet/dark": 0.26,
-   "racunar/light": 0.36
+  "vesti/crvena-zvezda-u-beogradu-docekuje-fmp-u-aba-ligi-trener-navaro.html": {
+   "telefon/light": 0.54,
+   "telefon/dark": 0.33,
+   "tablet/light": 0.24,
+   "tablet/dark": 0.31,
+   "racunar/light": 0.24
   }
  },
  "istorija": [
+  {
+   "vreme": "2026-12-20T05:56:55Z",
+   "kvar": 2,
+   "upozorenje": 7,
+   "novih": 0
+  },
   {
    "vreme": "2026-12-18T05:57:07Z",
    "kvar": 2,
