@@ -38,7 +38,7 @@
   "pirotehnika zaplena tuzi pijaca"
  ],
  "published": "2026-12-20T19:01:12.494407+00:00",
- "updated": "2026-12-20T19:01:12.494407+00:00",
+ "updated": "2026-12-20T20:16:01.929841+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -51,11 +51,18 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4455144-policija-u-tuzima-kod-podgorice-zaplenila-25000-petardi",
    "title": "Policija u Tuzima kod Podgorice zaplenila 25.000 petardi",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/region/podgoricka-policija-otkrila-i-oduzela-skoro-25000-petardi-i-oko-2300-ostalih-pirotehnickih-sredstava/",
+   "title": "Podgorička policija otkrila i oduzela skoro 25.000 petardi i oko 2.300 ostalih pirotehničkih sredstava",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Policija u Tuzima kod Podgorice zaplenila 25.000 petardi",
-  "Policija u Tuzima kod Podgorice zaplenila 25.000 petardi"
+  "Policija u Tuzima kod Podgorice zaplenila 25.000 petardi",
+  "Podgorička policija otkrila i oduzela skoro 25.000 petardi i oko 2.300 ostalih pirotehničkih sredstava"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,5 +96,7 @@
   "t": "2026-12-20T19:47:51.041857+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

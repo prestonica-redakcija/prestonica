@@ -46,16 +46,23 @@
   "barič eksplozija istraga"
  ],
  "published": "2026-12-20T20:01:07.050082+00:00",
- "updated": "2026-12-20T20:01:07.050082+00:00",
+ "updated": "2026-12-20T20:16:01.929841+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/politika/ceski-analiticari-srbija-ne-bi-mogla-da-zbog-barica-odmah-okrene-ledja-rusiji/",
    "title": "Češki analitičari: Srbija ne bi mogla da zbog Bariča odmah okrene leđa Rusiji",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/ceski-analiticari-srbija-baric-rusija/",
+   "title": "Češki analitičari: Srbija ne bi mogla da zbog Bariča odmah okrene leđa Rusiji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Češki analitičari: Srbija ne bi mogla da zbog Bariča odmah okrene leđa Rusiji",
   "Češki analitičari: Srbija ne bi mogla da zbog Bariča odmah okrene leđa Rusiji"
  ],
  "author": "Redakcija Prestonice",
@@ -67,7 +74,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Češki analitičari o Bariču: Srbija ne može naglo da okrene leđa Rusiji",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2139.8,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -76,5 +90,7 @@
   "t": "2026-12-20T20:05:28.977156+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
