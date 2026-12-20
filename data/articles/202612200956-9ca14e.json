@@ -46,7 +46,7 @@
   "tramp ambasadori senat potvrda"
  ],
  "published": "2026-12-20T08:56:26.129396+00:00",
- "updated": "2026-12-20T18:04:30.865505+00:00",
+ "updated": "2026-12-20T19:01:12.494407+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -83,6 +83,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4455169-nema-vise-intimiziranja-u-senatu-jednoglasno-odluceno-zabranjeni-polni-odnosi-senatora-sa-zaposlenima",
    "title": "Nema više intimiziranja u Senatu: Jednoglasno odlučeno - zabranjeni polni odnosi senatora sa zaposlenima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/senat-uz-glasove-republikanaca-odbio-trampovog-kandidata-za-clana-savezne-trgovinske-komisije",
+   "title": "Senat uz glasove republikanaca odbio Trampovog kandidata za člana Savezne trgovinske komisije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10197785/americki-senat-zabranio-seksualne-odnose-senatora-sa-zaposlenima",
+   "title": "NEMA VIŠE SEKSA SA ZAPOSLENIMA! Američki Senat uveo zabranu intimnih odnosa nakon niza skandala, pojedini kongresmeni podneli ostavke",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -91,7 +103,9 @@
   "Američki Senat zabranio senatorima seksualne odnose sa zaposlenima",
   "Američki Senat jednoglasno izmenio poslovnik: Zabranjeni seksualni odnosi mežu zaposlenima u toj instituciji",
   "Senat uz glasove republikanaca odbio Trampovog kandidata za člana FTC",
-  "Nema više intimiziranja u Senatu: Jednoglasno odlučeno - zabranjeni polni odnosi senatora sa zaposlenima"
+  "Nema više intimiziranja u Senatu: Jednoglasno odlučeno - zabranjeni polni odnosi senatora sa zaposlenima",
+  "Senat uz glasove republikanaca odbio Trampovog kandidata za člana Savezne trgovinske komisije",
+  "NEMA VIŠE SEKSA SA ZAPOSLENIMA! Američki Senat uveo zabranu intimnih odnosa nakon niza skandala, pojedini kongresmeni podneli ostavke"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -120,8 +134,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 2,
+ "boost": 1.56,
  "prepisano": "2026-12-20T18:04:30.865505+00:00",
  "verzija": 2
 }
