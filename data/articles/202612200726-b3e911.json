@@ -45,17 +45,24 @@
   "sneg srbija 20. decembar"
  ],
  "published": "2026-12-20T06:26:54.329438+00:00",
- "updated": "2026-12-20T06:26:54.329438+00:00",
+ "updated": "2026-12-20T06:56:32.909756+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/politika/307918/putevi-u-srbiji-prohodni-oprezna-voznja-savetuje-se-zbog-moguce-magle-i-poledice/vest",
    "title": "Putevi u Srbiji prohodni, oprezna vožnja savetuje se zbog moguće magle i poledice",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4454920-putevi-u-srbiji-prohodn-vozite-oprezno-moguca-je-poledica",
+   "title": "Putevi u Srbiji prohodn: Vozite oprezno, moguća je poledica",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Putevi u Srbiji prohodni, oprezna vožnja savetuje se zbog moguće magle i poledice"
+  "Putevi u Srbiji prohodni, oprezna vožnja savetuje se zbog moguće magle i poledice",
+  "Putevi u Srbiji prohodn: Vozite oprezno, moguća je poledica"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,5 +90,7 @@
   "t": "2026-12-20T06:29:19.329236+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
