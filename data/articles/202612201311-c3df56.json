@@ -36,7 +36,7 @@
   "reč godine srbija"
  ],
  "published": "2026-12-20T12:11:36.911105+00:00",
- "updated": "2026-12-20T12:26:35.488953+00:00",
+ "updated": "2026-12-20T12:41:31.702034+00:00",
  "sources": [
   {
    "name": "N1",
@@ -55,12 +55,19 @@
    "url": "https://nova.rs/magazin/prica-se/studenti-pobedjuju-rec-godine-blokaderi-lazirec/",
    "title": "\"Studenti pobeđuju\" reč godine, \"blokaderi\" - lažireč",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257367/ana-brnabic-u-sevojnu-zapaljen-auto-funkcionerke-sns/vest",
+   "title": "Brnabić: \"Politički teror u Srbiji postao nova normalnost od pobede Studentske liste\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "\"Studenti pobeđuju\" - reč godine, \"blokaderi\" - lažireč, a promptovanje nova reč",
   "Brnabić: Politički teror u Srbiji postao nova normalnost od pobede Studentske liste",
-  "\"Studenti pobeđuju\" reč godine, \"blokaderi\" - lažireč"
+  "\"Studenti pobeđuju\" reč godine, \"blokaderi\" - lažireč",
+  "Brnabić: \"Politički teror u Srbiji postao nova normalnost od pobede Studentske liste\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +95,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
