@@ -223,8 +223,9 @@ class Naslov:
                 self.proveri()
             except Exception as e:
                 log.info("Naslov prenosa: provera 24/7 prenosa: %s", e)
-        if stanje in ("dnevnik", "petlja") and self.kljuc and not self.kljuc.startswith("v:"):
-            # dnevnik ili kratka pauza ne menjaju naslov dok ne krene nešto drugo
+        if stanje in ("dnevnik", "petlja") and self.kljuc and self.kljuc.startswith("u:"):
+            # dnevnik ili kratka pauza ne menjaju naslov prenosa uživo dok ne krene nešto drugo;
+            # naslov „SNIMAK“ se ne drži: čim snimak ne ide, vraća se naslov 24/7 programa
             if not (stanje == "petlja" and time.time() - self.poslednje > 3600):
                 return
         if time.time() - self.poslednje < RAZMAK:
