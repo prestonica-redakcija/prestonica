@@ -46,7 +46,7 @@
   "program razvoja urbanih šuma beograd"
  ],
  "published": "2026-12-20T06:26:54.329438+00:00",
- "updated": "2026-12-20T09:41:18.657934+00:00",
+ "updated": "2026-12-20T09:56:22.395356+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -89,6 +89,12 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4454970-pocela-sednica-skupstine-grada-na-dnevnom-redu-rebalans-i-budzet-za-2027-godinu",
    "title": "Počela sednica Skupštine grada: Na dnevnom redu rebalans i budžet za 2027. godinu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/307948/pocela-sednica-skupstine-grada-o-rebalansu-budzeta-za-ovu-i-budzetu-za-narednu-godinu/vest",
+   "title": "Počela sednica Skupštine grada o rebalansu budžeta za ovu i budžetu za narednu godinu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -98,7 +104,8 @@
   "UŽIVO Pratite sednicu Skupštine grada na kojoj se odlučuje o rebalansu: Budžet Beograda za 2027. pred odbornicima, grad duguje Beogradskim elektranama 5,5 milijardi",
   "SEDNICA SKUPŠTINE GRADA: O rebalansu budžeta i budžetu za 2027. godinu",
   "Odbornici u Beogradu danas raspravljaju o četvrtom rebalansu budžeta",
-  "Počela sednica Skupštine grada: Na dnevnom redu rebalans i budžet za 2027. godinu"
+  "Počela sednica Skupštine grada: Na dnevnom redu rebalans i budžet za 2027. godinu",
+  "Počela sednica Skupštine grada o rebalansu budžeta za ovu i budžetu za narednu godinu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -137,8 +144,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-20T09:41:18.657934+00:00",
  "verzija": 2
 }
