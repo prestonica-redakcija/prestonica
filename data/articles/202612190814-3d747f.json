@@ -41,17 +41,24 @@
   "skupština grada beograda sednica nedelja"
  ],
  "published": "2026-12-19T07:14:57.471308+00:00",
- "updated": "2026-12-19T07:14:57.471308+00:00",
+ "updated": "2026-12-20T14:11:17.395819+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/video/n1-studio-live/n1-studio-live-obnova-i-istraga-18122026/",
    "title": "N1 Studio Live: Obnova i istraga (18.12.2026)",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/najave-emisija/n1-studio-live-internacionalizacija-istrage/",
+   "title": "N1 Studio Live: Internacionalizacija istrage",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "N1 Studio Live: Obnova i istraga (18.12.2026)"
+  "N1 Studio Live: Obnova i istraga (18.12.2026)",
+  "N1 Studio Live: Internacionalizacija istrage"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -114,5 +121,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
