@@ -42,7 +42,7 @@
   "barič voda za piće"
  ],
  "published": "2026-12-19T15:28:32.520580+00:00",
- "updated": "2026-12-19T15:28:32.520580+00:00",
+ "updated": "2026-12-20T06:41:38.088185+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,11 +55,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1635750/mirna-noc-u-baricu-gradjani-nastavljaju-sanaciju-svojih-domova",
    "title": "Mirna noć u Bariču, građani nastavljaju sanaciju svojih domova: Danas se očekuje i izlazak timova iz EU na teren",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/307930/u-baricu-noc-protekla-mirno/vest",
+   "title": "U Bariču noć protekla mirno",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U Bariču mirno, građani završavaju obilazak svojih domova za danas",
-  "Mirna noć u Bariču, građani nastavljaju sanaciju svojih domova: Danas se očekuje i izlazak timova iz EU na teren"
+  "Mirna noć u Bariču, građani nastavljaju sanaciju svojih domova: Danas se očekuje i izlazak timova iz EU na teren",
+  "U Bariču noć protekla mirno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,5 +103,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
