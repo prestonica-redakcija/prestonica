@@ -20,7 +20,7 @@
 #  Nikad televizije (RTS, N1, Nova, Pink...): Content ID gasi kanal.
 # =====================================================================
 
-privatnost: neizlistano     # javno | neizlistano | privatno; promenljiva VIDEOTEKA ima prednost, 0 = isključeno
+privatnost: javno           # Daniel 20.12.: sve odmah javno; javno | neizlistano | privatno; promenljiva VIDEOTEKA ima prednost, 0 = isključeno
 unazad_sati: 36             # koliko unazad se traže događaji
 pauza_s: 60                 # tišina duža od ovoga se izbacuje i zamenjuje karticom „Nastavak“
 min_trajanje_min: 5
