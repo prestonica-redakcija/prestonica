@@ -1,4 +1,5 @@
 # Prestonica TV: ponovno pokretanje programa (kontejner tv) na serveru, bez ponovnog postavljanja.
+# Kontejner se pravi iznova (restart ostavlja staru pulseaudio prijavu pa nestane zvuk tv.monitor).
 # Za slučaj kad se slika zaglavi ili Chromium prikaže "Aw, Snap!". Pokreće se ručno.
 name: Prestonica TV restart
 on:
@@ -15,5 +16,5 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose restart tv && sleep 25 && docker compose ps && docker compose logs --tail 20 tv 2>&1 | grep -v -i 'dbus\|gpu\|fontconfig'" \
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose up -d --force-recreate --no-deps tv && sleep 30 && docker compose ps && docker compose logs --tail 20 tv 2>&1 | grep -v -i 'dbus\|gpu\|fontconfig'" \
             | sed -E 's/(key=|xi-api-key[": ]+|live2\/)[A-Za-z0-9_-]+/\1***/g'
