@@ -39,7 +39,7 @@
   "sns sevojno pretnje"
  ],
  "published": "2026-12-20T14:26:08.568348+00:00",
- "updated": "2026-12-20T16:04:44.482646+00:00",
+ "updated": "2026-12-20T16:19:36.969183+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -52,11 +52,18 @@
    "url": "https://informer.rs/politika/vesti/1180297/milenko-jovanov-skupstina-srbije-obracanje",
    "title": "Milenko Jovanov se obraća iz Skupštine Srbije: Ovo je povod",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1682606/obraca-milenko-jovanov",
+   "title": "Obraća se Milenko Jovanov",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Udarno! Uživo na našem Jutjub kanalu: Jovanov se u 17 časova obraća iz Skupštine Srbije, ovo je povod (VIDEO)",
-  "Milenko Jovanov se obraća iz Skupštine Srbije: Ovo je povod"
+  "Milenko Jovanov se obraća iz Skupštine Srbije: Ovo je povod",
+  "Obraća se Milenko Jovanov"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +106,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
