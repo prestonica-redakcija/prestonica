@@ -94,6 +94,7 @@ DNEVNIK_TERMINI = [tuple(map(int, t.split(":"))) for t in
 DNEVNIK_VREME = "%d:%02d" % DNEVNIK_TERMINI[-1]
 # Reprize jučerašnjih sednica kad ništa nije uživo
 REPRIZE = os.environ.get("REPRIZE", "1") != "0"
+TIHO_DB = float(os.environ.get("TIHO_DB", "-45"))   # kad prepis ne radi: sala tiša od ovoga = pauza
 TISINA_ZA_PAUZU = 2          # toliko uzastopnih delova prepisa (po 2 min) bez reči = pauza u sali
 SEG = 4                      # sekundi po HLS delu
 
@@ -841,7 +842,7 @@ class Titlovi:
                         c["w"] = DN.vreme_reci(c["t"], c["_r"])   # prevod: reči raspoređene preko stvarnog govora
             except Exception as e:
                 log.info("Prevod titla: %s", e)
-        blok = {"od": od, "do": do, "jezik": jezik, "reci": [{"t": w["text"], "s": round(w["start"], 2), "e": round(w["end"], 2)} for w in reci]}
+        blok = {"od": od, "do": do, "jezik": jezik, "ok": ok, "reci": [{"t": w["text"], "s": round(w["start"], 2), "e": round(w["end"], 2)} for w in reci]}
         self.blokovi.append(blok)
         with open(self.fr, "a") as fh:
             fh.write(json.dumps(blok, ensure_ascii=False) + "\n")
@@ -860,6 +861,10 @@ class Titlovi:
             return None
         return latinica(" ".join(w["t"] for b in self.blokovi if b["do"] > od and b["od"] < do
                                  for w in b["reci"] if od <= w["s"] < do)).strip()
+
+    def bez_prepisa(self, od: float, do: float) -> bool:
+        """True ako prepis za [od, do) nije uspeo (npr. ElevenLabs 401 / nema kredita): prazan tekst tada NIJE tišina."""
+        return any(b.get("ok") is False for b in self.blokovi if b["do"] > od and b["od"] < do)
 
 
 def titlovi_petlja(tit: Titlovi):
@@ -947,6 +952,8 @@ class Prepis:
             tekst = self.tit.tekst(od, do)
             if tekst is None:
                 return False
+            if self.tit.bez_prepisa(od, do):
+                return self._zapisi(od, do, tekst, self._tiho([f for t, f in delovi if od <= t < do]))
             return self._zapisi(od, do, tekst)
         izabrani = [f for t, f in delovi if od <= t < do]
         mp3 = self.f.parent / "deo.mp3"
@@ -960,15 +967,37 @@ class Prepis:
             tekst = " ".join(w["text"] for w in reci).strip()
         except Exception as e:
             log.info("Prepis nije uspeo: %s", e)
+            return self._zapisi(od, do, tekst, self._tiho(izabrani))
         return self._zapisi(od, do, tekst)
 
-    def _zapisi(self, od: float, do: float, tekst: str) -> bool:
+    @staticmethod
+    def _tiho(delovi: list) -> bool:
+        """Kad prepis ne radi, tišinu u sali merimo jačinom zvuka: pauza = prosečno ispod TIHO_DB.
+        Ako ni merenje ne uspe, smatramo da se govori: bolje sala uživo nego vesti preko živog govornika."""
+        if not delovi:
+            return False
+        try:
+            r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", "concat:" + "|".join(str(f) for f in delovi),
+                                "-vn", "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True, timeout=60)
+            m = re.search(r"mean_volume:\s*(-?[\d.]+) dB", r.stderr)
+            if not m:
+                return False
+            db = float(m.group(1))
+            log.info("Prepis ne radi: jačina sale %.1f dB (%s)", db, "tišina" if db < TIHO_DB else "govor")
+            return db < TIHO_DB
+        except Exception as e:
+            log.info("Merenje jačine: %s", e)
+            return False
+
+    def _zapisi(self, od: float, do: float, tekst: str, tiho: bool | None = None) -> bool:
         red = {"od": od, "do": do, "tekst": tekst}
         self.redovi.append(red)
         with open(self.f, "a") as fh:
             fh.write(json.dumps(red, ensure_ascii=False) + "\n")
         self.gotovo = do
-        if os.environ.get("ELEVENLABS_KEY"):      # bez prepisa nema ni prepoznavanja tišine
+        if tiho is not None:                      # prepis nije uspeo: odlučuje jačina zvuka, ne prazan tekst
+            self.tihi = self.tihi + 1 if tiho else 0
+        elif os.environ.get("ELEVENLABS_KEY"):    # bez prepisa nema ni prepoznavanja tišine
             self.tihi = self.tihi + 1 if len(tekst.split()) < 8 else 0
         return True
 
