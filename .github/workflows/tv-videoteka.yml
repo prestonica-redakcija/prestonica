@@ -4,7 +4,7 @@
 #   ponovo <id>       nova završna verzija već otpremljenog (stara ostaje dok se ne obriše radnjom obrisi)
 #   obrisi <yt id>    naš video: prvo arhiva na serveru (/data/videoteka/arhiva), pa brisanje sa kanala
 #   javno             posle odobrenja: sve završne verzije i plejliste javno, sirovi prenosi neizlistani
-# obradi/ponovo zaustavljaju stalnu petlju videoteke dok traje ručna izrada (bez dva procesa na istom stanju).
+# obradi/ponovo stavljaju događaj prvi u red stalne petlje videoteke; napredak se vidi radnjom spisak.
 name: Prestonica TV videoteka
 on:
   workflow_dispatch:
@@ -32,7 +32,8 @@ jobs:
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           if [ "$RADNJA" = "obradi" ]; then
-            KOM="docker compose stop videoteka; docker compose run --rm -T videoteka python3 /tv/videoteka.py $RADNJA $VID $DODATAK; docker compose up -d videoteka"
+            # nalog ide petlji (prvi na redu): ne zavisi od trajanja ovog posla, nizak prioritet, nastavlja posle restarta
+            KOM="docker compose exec -T videoteka python3 /tv/videoteka.py $RADNJA $VID --u-red $DODATAK"
           else
             KOM="docker compose exec -T videoteka python3 /tv/videoteka.py $RADNJA $VID $DODATAK; docker compose logs --tail 60 videoteka"
           fi
