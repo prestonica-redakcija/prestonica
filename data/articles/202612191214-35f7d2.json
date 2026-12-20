@@ -35,17 +35,24 @@
   "kusari-ljila cene naftnih derivata"
  ],
  "published": "2026-12-19T11:14:14.379641+00:00",
- "updated": "2026-12-19T11:14:14.379641+00:00",
+ "updated": "2026-12-20T08:26:02.046187+00:00",
  "sources": [
   {
    "name": "KoSSev",
    "url": "https://kossev.info/cene-goriva-kosovo-dizel-benzin-poskupljenje/",
    "title": "Nafta i benzin skuplji za jedan cent po litru",
    "spektar": "centar"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/ekonomija/benzin-poskupeo-za-cent-za-litar-135-evra-dizel-153-evra-20-12-2026",
+   "title": "Benzin poskupeo za cent, litar košta 1,35 evra, dizel 1,53 evra",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Nafta i benzin skuplji za jedan cent po litru"
+  "Nafta i benzin skuplji za jedan cent po litru",
+  "Benzin poskupeo za cent, litar košta 1,35 evra, dizel 1,53 evra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +80,7 @@
   "t": "2026-12-20T07:59:07.524315+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -43,17 +43,38 @@
   "čukarica prijava štete"
  ],
  "published": "2026-12-20T08:11:22.147001+00:00",
- "updated": "2026-12-20T08:11:22.147001+00:00",
+ "updated": "2026-12-20T08:26:02.046187+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10197223/darko-glavas-uzivo-sa-sajma",
    "title": "DARKO GLAVAŠ UŽIVO SA SAJMA: Od sutra kreće prijava štete na 2 lokacije - u Obrenovcu i na Čukarici! Crvena zona je opasna, ne prilazite!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4454942-na-snazi-je-zabrana-prilaska-vecem-delu-barica-crvena-zona-je-opasna",
+   "title": "Na snazi je zabrana prilaska većem delu Bariča: Crvena zona je opasna!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635861/od-sutra-krece-prijava-stete-na-dve-lokacije",
+   "title": "Od sutra kreće prijava štete na dve lokacije: Oglasio se Darko Glavaš \"Crvena zona je opasna, ne prilazite\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/307940/glavas-na-beogradskom-sajmu-373-osobe-iz-barica-sutra-svi-timovi-krecu-u-procenu-stete/vest",
+   "title": "Glavaš: Na Beogradskom sajmu 373 osobe iz Bariča, sutra svi timovi kreću u procenu štete",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "DARKO GLAVAŠ UŽIVO SA SAJMA: Od sutra kreće prijava štete na 2 lokacije - u Obrenovcu i na Čukarici! Crvena zona je opasna, ne prilazite!"
+  "DARKO GLAVAŠ UŽIVO SA SAJMA: Od sutra kreće prijava štete na 2 lokacije - u Obrenovcu i na Čukarici! Crvena zona je opasna, ne prilazite!",
+  "Na snazi je zabrana prilaska većem delu Bariča: Crvena zona je opasna!",
+  "Od sutra kreće prijava štete na dve lokacije: Oglasio se Darko Glavaš \"Crvena zona je opasna, ne prilazite\"",
+  "Glavaš: Na Beogradskom sajmu 373 osobe iz Bariča, sutra svi timovi kreću u procenu štete"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,8 +99,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-20T08:15:13.553425+00:00",
-  "n": 1,
+  "t": "2026-12-20T08:27:48.781318+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

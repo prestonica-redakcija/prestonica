@@ -46,7 +46,7 @@
   "program razvoja urbanih šuma beograd"
  ],
  "published": "2026-12-20T06:26:54.329438+00:00",
- "updated": "2026-12-20T06:26:54.329438+00:00",
+ "updated": "2026-12-20T08:26:02.046187+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -59,11 +59,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4454734-skupstina-grada-danas-o-rebalansu-budzeta-za-ovu-i-budzetu-za-narednu-godinu",
    "title": "Skupština grada danas o rebalansu budžeta za ovu i budžetu za narednu godinu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/skupstina-grada-beograda-danas-o-rebalansu-budzeta-za-ovu-i-budzetu-za-narednu-godinu",
+   "title": "Skupština grada Beograda danas o rebalansu budžeta za ovu i budžetu za narednu godinu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Skupština grada danas o rebalansu budžeta za ovu i budžetu za narednu godinu",
-  "Skupština grada danas o rebalansu budžeta za ovu i budžetu za narednu godinu"
+  "Skupština grada danas o rebalansu budžeta za ovu i budžetu za narednu godinu",
+  "Skupština grada Beograda danas o rebalansu budžeta za ovu i budžetu za narednu godinu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,5 +101,7 @@
   "t": "2026-12-20T06:29:19.329236+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
