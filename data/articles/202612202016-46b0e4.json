@@ -37,7 +37,7 @@
   "lančani sudar auto-put beograd"
  ],
  "published": "2026-12-20T19:16:10.754960+00:00",
- "updated": "2026-12-20T19:16:10.754960+00:00",
+ "updated": "2026-12-20T19:46:14.511550+00:00",
  "sources": [
   {
    "name": "B92",
@@ -56,12 +56,26 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4455203-lancani-sudar-na-ulazu-u-beograd",
    "title": "Lančani sudar na ulazu u Beograd: Formirana kilometarska kolona, vozila mile, potrebno sat vremena da se prođe",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/308078/lancani-sudar-na-auto-putu-kod-ikee-kolone-u-smeru-ka-beogradu/vest",
+   "title": "Lančani sudar na auto-putu kod Ikee, kolone u smeru ka Beogradu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1635958/lancani-sudar-kod-ikee-potpuni-kolaps-kolona-duga-nekoliko-kilometara",
+   "title": "Lančani sudar kod Ikee: Potpuni kolaps, kolona duga nekoliko kilometara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Opšti kolaps na auto-putu: Lančani sudar u Beogradu; Kolona duga nekoliko kilometara",
   "OPŠTI KOLAPS NA AUTO-PUTU KA BEOGRADU! Lančani sudar kod Bubanj potoka: Kolona duga nekoliko kilometara, vozači čekaju oko sat vremena!",
-  "Lančani sudar na ulazu u Beograd: Formirana kilometarska kolona, vozila mile, potrebno sat vremena da se prođe"
+  "Lančani sudar na ulazu u Beograd: Formirana kilometarska kolona, vozila mile, potrebno sat vremena da se prođe",
+  "Lančani sudar na auto-putu kod Ikee, kolone u smeru ka Beogradu",
+  "Lančani sudar kod Ikee: Potpuni kolaps, kolona duga nekoliko kilometara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,8 +99,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-20T19:35:45.837719+00:00",
-  "n": 2,
+  "t": "2026-12-20T19:47:51.041857+00:00",
+  "n": 3,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
