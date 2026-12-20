@@ -25,8 +25,12 @@ PROFIL=$(mktemp -d)
 uvek chromium --kiosk --no-first-run --no-default-browser-check --disable-infobars --noerrdialogs \
   --autoplay-policy=no-user-gesture-required --window-position=0,0 --window-size=1920,1080 \
   --user-data-dir="$PROFIL" --disable-features=Translate,MediaRouter --disable-session-crashed-bubble \
-  --no-sandbox --disable-dev-shm-usage --force-device-scale-factor=1 http://127.0.0.1:8090/ &
+  --no-sandbox --disable-dev-shm-usage --force-device-scale-factor=1 \
+  --remote-debugging-address=127.0.0.1 --remote-debugging-port=9222 http://127.0.0.1:8090/ &
 sleep 8
+
+# čuvar slike: ako stranica programa padne ("Aw, Snap!") ili se zaglavi, restartuje pregledač
+uvek python3 cuvar_slike.py &
 
 # slika + zvuk -> YouTube. Ključni kadar na 2 s (YouTube preporuka), 30 fps.
 # Isti kodirani signal ide i na udp://127.0.0.1:5000: odatle ga dogadjaji.py prosleđuje na prenos događaja
