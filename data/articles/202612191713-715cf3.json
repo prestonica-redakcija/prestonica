@@ -39,17 +39,24 @@
   "jtok barič istraga"
  ],
  "published": "2026-12-19T16:13:55.582638+00:00",
- "updated": "2026-12-19T16:13:55.582638+00:00",
+ "updated": "2026-12-20T20:01:07.050082+00:00",
  "sources": [
   {
    "name": "KoSSev",
    "url": "https://kossev.info/evrodzast-stize-u-baric-istraga-eksplozije/",
    "title": "Evrodžast šalje misiju u Barič, stižu tri tužioca i dva eksperta",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/nova-pise-tuzioci-i-eksperti-evrodzasta-stizu-na-zgariste-u-baric/",
+   "title": "\"Nova\" piše: Tužioci i eksperti Evrodžasta stižu na zgarište u Barič",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Evrodžast šalje misiju u Barič, stižu tri tužioca i dva eksperta"
+  "Evrodžast šalje misiju u Barič, stižu tri tužioca i dva eksperta",
+  "\"Nova\" piše: Tužioci i eksperti Evrodžasta stižu na zgarište u Barič"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,5 +91,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
