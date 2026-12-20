@@ -39,7 +39,7 @@
   "novogodišnje manifestacije beograd troškovi"
  ],
  "published": "2026-12-20T09:26:19.815126+00:00",
- "updated": "2026-12-20T09:56:22.395356+00:00",
+ "updated": "2026-12-20T10:11:24.775199+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -52,11 +52,32 @@
    "url": "https://n1info.rs/vesti/skupstina-beograda-odbila-da-raspravlja-o-hitnim-merama-pomoci-baricu-i-o-zabrani-upotrebe-pirotehnike/",
    "title": "Skupština Beograda odbila da raspravlja o hitnim merama pomoći Bariču i o zabrani upotrebe pirotehnike",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258027-skupstina-beograda-nije-prihvatila-raspravu-o-hitnim-merama-pomoci-gradanima-barica",
+   "title": "Skupština Beograda nije prihvatila raspravu o hitnim merama pomoći građanima Bariča",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/skupstina-beograda-nije-prihvatila-da-raspravlja-o-zabrani-upotrebe-pirotehnike/",
+   "title": "Skupština Beograda nije prihvatila da raspravlja o zabrani upotrebe pirotehnike",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/vecina-u-skupstini-beograda-odbila-da-raspravlja-o-hitnim-merama-pomoci-gradjanima-barica/",
+   "title": "Većina u Skupštini Beograda odbila da raspravlja o hitnim merama pomoći građanima Bariča",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Kreni-Promeni na današnjoj sednici Skupštine Beograda traži zabranu petardi i vatrometa i hitne mere pomoći građanima Bariča",
-  "Skupština Beograda odbila da raspravlja o hitnim merama pomoći Bariču i o zabrani upotrebe pirotehnike"
+  "Skupština Beograda odbila da raspravlja o hitnim merama pomoći Bariču i o zabrani upotrebe pirotehnike",
+  "Skupština Beograda nije prihvatila raspravu o hitnim merama pomoći građanima Bariča",
+  "Skupština Beograda nije prihvatila da raspravlja o zabrani upotrebe pirotehnike",
+  "Većina u Skupštini Beograda odbila da raspravlja o hitnim merama pomoći građanima Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +112,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
