@@ -25,6 +25,9 @@ log = logging.getLogger("rezija")
 TOKEN = Path(os.environ.get("PODACI", "/data")) / "yt-oauth.json"
 API = "https://www.googleapis.com/youtube/v3"
 RAZMAK = 600                    # najmanje sekundi između dve izmene
+PROVERA = 300                   # na koliko sekundi se proverava da li 24/7 prenos još postoji (1 jedinica kvote)
+OBNOVA = 1800                   # najmanje sekundi između dva nova 24/7 prenosa (≈ 100 jedinica kvote)
+STRIM_DOGADJAJA = "Prestonica: prenosi događaja"   # drugi ključ (dogadjaji.py), nije 24/7
 
 OZNAKE = ["skupstina uzivo", "skupština srbije uživo", "narodna skupstina uzivo", "skupstina danas", "sednica odbora",
           "narodna skupština", "prestonica", "prestonica tv", "vesti srbija", "srbija danas", "skupstina srbije"]
@@ -49,6 +52,7 @@ class Naslov:
         self.claude = claude                 # fn(prompt, model, maks) -> dict | None, za temu iz dnevnog reda
         self.kljuc, self.poslednje, self.pristup, self.istice = None, 0.0, None, 0.0
         self.id, self.teme = None, {}
+        self.provereno, self.obnovljeno = 0.0, 0.0
         self.iskljuci = lambda: set()        # prenosi događaja (dogadjaji.py): njih ne diramo
         self.cid, self.tajna = os.environ.get("YT_CLIENT_ID"), os.environ.get("YT_CLIENT_SECRET")
 
@@ -67,16 +71,70 @@ class Naslov:
         self.pristup, self.istice = j["access_token"], time.time() + j.get("expires_in", 3600)
         return self.pristup
 
-    def _prenos(self, h: dict) -> str | None:
+    def _prenos(self, h: dict, status: str = "active") -> str | None:
         r = requests.get(f"{API}/liveBroadcasts", headers=h, timeout=20,
-                         params={"part": "id", "broadcastStatus": "active", "broadcastType": "all", "maxResults": 10})
+                         params={"part": "id", "broadcastStatus": status, "broadcastType": "all", "maxResults": 10})
         r.raise_for_status()
         it = [x["id"] for x in r.json().get("items") or [] if x["id"] not in self.iskljuci()]
         return it[0] if it else None
 
+    def _glavni_strim(self, h: dict) -> str | None:
+        """Ključ na koji emiter šalje 24/7 program (svaki strim kanala osim onog za događaje)."""
+        r = requests.get(f"{API}/liveStreams", headers=h, timeout=20,
+                         params={"part": "id,snippet,status", "mine": "true", "maxResults": 20})
+        r.raise_for_status()
+        it = [x for x in r.json().get("items") or [] if x["snippet"].get("title") != STRIM_DOGADJAJA]
+        it.sort(key=lambda x: x["status"].get("streamStatus") != "active")   # aktivan (emiter šalje) prvi
+        return os.environ.get("GLAVNI_STRIM") or (it[0]["id"] if it else None)
+
+    def _obnovi(self, h: dict) -> str | None:
+        """24/7 prenos je završen (npr. YouTube ga je zatvorio posle prekida signala pri restartu):
+        pravi novi javni prenos na istom ključu. Bez automatskog gašenja, da ga sledeći kratak prekid ne zatvori."""
+        if time.time() - self.obnovljeno < OBNOVA:
+            return None
+        self.obnovljeno = time.time()
+        sid = self._glavni_strim(h)
+        if not sid:
+            log.info("Naslov prenosa: nema ključa za 24/7 prenos")
+            return None
+        sada = datetime.now()
+        n = f"PRESTONICA TV UŽIVO: vesti dana {broj_datum(sada)} – Skupština, Beograd, Srbija"
+        r = requests.post(f"{API}/liveBroadcasts", headers=h, timeout=20,
+                          params={"part": "id,snippet,status,contentDetails"}, json={
+            "snippet": {"title": n, "description": "🔴 Prestonica TV 24/7.\n\n" + PODNOZJE.format(izvor=""),
+                        "scheduledStartTime": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())},
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False},
+            "contentDetails": {"enableAutoStart": True, "enableAutoStop": False, "enableDvr": True,
+                               "recordFromStart": True, "latencyPreference": "normal"}})
+        r.raise_for_status()
+        bid = r.json()["id"]
+        r = requests.post(f"{API}/liveBroadcasts/bind", headers=h, timeout=20,
+                          params={"id": bid, "part": "id,contentDetails", "streamId": sid})
+        r.raise_for_status()
+        log.warning("Naslov prenosa: 24/7 prenos nije postojao, napravljen novi %s", bid)
+        self.kljuc = None                     # sledeći korak upisuje pravi naslov za ono što je na programu
+        return bid
+
+    def proveri(self) -> str | None:
+        """Postoji li aktivan 24/7 prenos; ako ne postoji, pravi novi. Vraća njegov id."""
+        h = {"Authorization": f"Bearer {self._token()}"}
+        aktivan = self._prenos(h)
+        if not aktivan:
+            # novi prenos još čeka signal (autoStart): ne pravi drugi, nego ga pusti uživo
+            ceka = self._prenos(h, "upcoming")
+            if ceka:
+                r = requests.post(f"{API}/liveBroadcasts/transition", headers=h, timeout=20,
+                                  params={"id": ceka, "broadcastStatus": "live", "part": "id,status"})
+                log.info("Naslov prenosa: prenos %s čeka, prelazak uživo: %s", ceka, r.status_code)
+                return ceka
+        if self.id and aktivan != self.id:
+            self.id = None                    # zapamćeni prenos je završen
+        self.id = self.id or aktivan or self._obnovi(h)
+        return self.id
+
     def _upisi(self, naslov: str, opis: str, oznake: list[str]):
         h = {"Authorization": f"Bearer {self._token()}"}
-        self.id = self.id or self._prenos(h)
+        self.id = self.id or self._prenos(h) or self._obnovi(h)
         if not self.id:
             raise RuntimeError("nema aktivnog prenosa na kanalu")
         body = {"id": self.id, "snippet": {"title": naslov, "description": opis, "categoryId": "25",
@@ -153,6 +211,12 @@ class Naslov:
     def korak(self, stanje: str, dog: dict | None, sledeci: dict | None, red: list[dict], sada: datetime):
         if not self.spreman():
             return
+        if time.time() - self.provereno > PROVERA:
+            self.provereno = time.time()
+            try:
+                self.proveri()
+            except Exception as e:
+                log.info("Naslov prenosa: provera 24/7 prenosa: %s", e)
         if stanje in ("dnevnik", "petlja") and self.kljuc and not self.kljuc.startswith("v:"):
             # dnevnik ili kratka pauza ne menjaju naslov dok ne krene nešto drugo
             if not (stanje == "petlja" and time.time() - self.poslednje > 3600):
