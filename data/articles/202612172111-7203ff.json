@@ -58,16 +58,18 @@
  "hidden": false,
  "score_at_pub": 2.711,
  "image": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Branimir_Nestorovi%C4%87.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "credit": "Wikimedia Commons / СРБИН.инфо / CC BY 3.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Branimir_Nestorovi%C4%87.png",
-  "osoba": "Branimir Nestorović",
+  "src": "foto/izjava-mediji.jpg",
+  "credit": "Pexels",
+  "ilustracija": true,
+  "local": true,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 933,
+   "ostrina": 1145.1,
+   "razlog": ""
+  },
   "alt": "Nestorović o bolesti: lekari nisu očekivali da preživi, spasila ga supruga",
-  "fokus": [
-   0.544,
-   0.324
-  ]
+  "fokus": null
  }
 }
