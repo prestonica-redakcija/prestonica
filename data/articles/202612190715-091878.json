@@ -38,7 +38,7 @@
   "izbori 27. decembra srbija"
  ],
  "published": "2026-12-19T06:15:16.973538+00:00",
- "updated": "2026-12-19T13:29:10.493798+00:00",
+ "updated": "2026-12-20T00:42:54.527820+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -75,6 +75,12 @@
    "url": "https://www.euronews.rs/srbija/politika/257257/milo-lompar-o-glasanju-na-predsednickim-izborima/vest",
    "title": "Milo Lompar o glasanju na predsedničkim izborima",
    "spektar": "centar"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/kultura/predstave-za-decu-u-np-uzice-od-21-do-25-decembra/",
+   "title": "Predstave za decu u NP Užice od 21. do 25. decembra",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -83,7 +89,8 @@
   "LOMPAR: Na ove predsedničke izbore ne izlazim (VIDEO)",
   "\"NJEGA PITAJTE I ON ĆE VAM SIGURNO REĆI ZA KOGA SAM JA GLASAO\" Milo Lompar otkriva zašto neće izaći na predsedničke izbore",
   "Milo Lompar: Neću glasati na predsedničkim izborima",
-  "Milo Lompar o glasanju na predsedničkim izborima"
+  "Milo Lompar o glasanju na predsedničkim izborima",
+  "Predstave za decu u NP Užice od 21. do 25. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,7 +101,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Milo Lompar: glasao sam 25. oktobra, na predsedničkim izborima neću",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2139.8,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -103,8 +117,8 @@
    "opis": "Na slici je Bojan Pajtić, a ta osoba nije u naslovu ni leadu"
   }
  ],
- "novo_od_pisanja": 1,
- "boost": 1.4,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2026-12-19T13:14:11.728871+00:00",
  "verzija": 2
 }
