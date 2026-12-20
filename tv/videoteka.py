@@ -1335,13 +1335,53 @@ def arhiviraj_obrisi(vid: str) -> str:
     return f"{vid}: arhiviran u {arh} ({mp4.stat().st_size / 1e6:.0f} MB) i obrisan"
 
 
+RED = RAD / "red.json"      # ručni nalozi (workflow obradi/ponovo); petlja ih primenjuje, jedini piše stanje
+
+
+def u_red(vid: str, ponovo: bool, javno: bool):
+    red = json.loads(RED.read_text()) if RED.exists() else []
+    red.append({"id": vid, "ponovo": ponovo, "javno": javno, "t": time.time()})
+    RED.write_text(json.dumps(red))
+
+
+def primeni_red(st: dict, k: dict) -> bool:
+    """Ručni nalog ide kroz petlju (prvi na redu), ne kao poseban proces: ne zavisi od trajanja workflow-a ni
+    od SSH veze, ne takmiči se sa petljom za procesor, a posle restarta nastavlja od sačuvanih međurezultata."""
+    if not RED.exists():
+        return False
+    try:
+        red = json.loads(RED.read_text())
+    except Exception:
+        red = []
+    RED.unlink(missing_ok=True)
+    for n in red:
+        x = st["v"].get(n["id"])
+        if not x:
+            pronadji(st, k)
+            x = st["v"].get(n["id"])
+        if not x:
+            log.warning("Videoteka: ručni nalog %s nije u spisku, preskačem", n["id"])
+            continue
+        if n.get("ponovo"):
+            if x.get("yt"):
+                x.setdefault("stare", []).append(x["yt"])
+            for kljuc in ("yt", "meta", "prepis"):
+                x.pop(kljuc, None)
+        x.update(status="ceka", pokusaji=0, prednost=True, javno=bool(n.get("javno")))
+        for kljuc in ("rucno", "ponovo_t", "greska"):
+            x.pop(kljuc, None)
+        log.info("Videoteka: ručni nalog %s%s%s je prvi na redu", n["id"], " (nova verzija)" if n.get("ponovo") else "",
+                 ", javno" if n.get("javno") else "")
+    return True
+
+
 def sledeci(st: dict, k: dict) -> dict | None:
     pr = {c["id"]: int(c.get("prioritet", 5)) for c in k["kategorije"]}
     zrelo = sad() - timedelta(minutes=30)          # YouTube treba vremena da obradi snimak prenosa
     kandidati = [x for x in st["v"].values() if x["status"] in ("ceka", "radi", "greska") and x["pokusaji"] < 3
                  and not x.get("rucno")
-                 and datetime.fromisoformat(x["kraj"]) < zrelo and time.time() >= x.get("ponovo_t", 0)]
-    kandidati.sort(key=lambda x: (pr.get(x["kat"], 9), -datetime.fromisoformat(x["kraj"]).timestamp()))
+                 and (x.get("prednost") or datetime.fromisoformat(x["kraj"]) < zrelo) and time.time() >= x.get("ponovo_t", 0)]
+    kandidati.sort(key=lambda x: (not x.get("prednost"), pr.get(x["kat"], 9), -datetime.fromisoformat(x["kraj"]).timestamp()))
     return kandidati[0] if kandidati else None
 
 
@@ -1356,6 +1396,8 @@ def petlja():
             time.sleep(600)
             continue
         st = ucitaj()
+        if primeni_red(st, k):
+            sacuvaj(st)
         if time.time() - pronadjeno > 600:
             pronadjeno = time.time()
             pronadji(st, k)
@@ -1369,6 +1411,7 @@ def petlja():
             continue
         try:
             obradi(st, k, x, privatnost="javno" if x.get("javno") else None)
+            x.pop("prednost", None)
             st["dan"][dan] = st["dan"].get(dan, 0) + x["trajanje"]
         except BotBlok as e:
             nova = bool(str(e))
@@ -1412,6 +1455,10 @@ def main():
             x = st["v"].get(a[1])
         if not x:
             sys.exit(f"{a[1]} nije u spisku (kategorija ne odgovara ili je stariji od {k.get('unazad_sati', 36)} h)")
+        if "--u-red" in a:           # uobičajeno (workflow): nalog petlji, ona ga radi prvog
+            u_red(x["id"], "--ponovo" in a, "--javno" in a)
+            print(f"{x['id']}: u redu kao prvi; videoteka ga radi sama (napredak: radnja spisak / logovi)")
+            return
         x["pokusaji"] = 0
         if "--ponovo" in a:          # nova završna verzija; stara ostaje dok se ne arhivira i obriše (radnja obrisi)
             if x.get("yt"):
