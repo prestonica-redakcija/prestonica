@@ -41,7 +41,7 @@
   "demokrate većina kongres senat"
  ],
  "published": "2026-12-20T13:26:33.817058+00:00",
- "updated": "2026-12-20T13:26:33.817058+00:00",
+ "updated": "2026-12-20T13:56:14.684361+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,12 +60,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4455063-tramp-ozbiljno-optuzuje-podnet-izvestaj-o-izbornoj-prevari-i-stranom-mesanju-u-izbore-za-kongres-2026",
    "title": "Tramp ozbiljno optužuje: Podnet izveštaj o izbornoj prevari i stranom mešanju u izbore za Kongres 2026.",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/257379/tramp-izvestaj-o-prevari-na-izborima-je-poverljiv/vest",
+   "title": "Tramp: Podnet izveštaj o izbornoj prevari i stranom mešanju u izbore za Kongres 2026. godine",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Tramp: Podnet izveštaj o izbornoj prevari i stranom mešanju u izbore za Kongres 2026.",
   "Tramp najavio tajni izveštaj o izborima: \"Prevara i strano mešanja\"",
-  "Tramp ozbiljno optužuje: Podnet izveštaj o izbornoj prevari i stranom mešanju u izbore za Kongres 2026."
+  "Tramp ozbiljno optužuje: Podnet izveštaj o izbornoj prevari i stranom mešanju u izbore za Kongres 2026.",
+  "Tramp: Podnet izveštaj o izbornoj prevari i stranom mešanju u izbore za Kongres 2026. godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,7 +81,15 @@
   "src": "foto/zastave-zgrada.jpg",
   "credit": "Pexels / Zehra Aynacı",
   "ilustracija": true,
-  "local": true
+  "local": true,
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 1667.4,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -87,8 +102,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-20T13:30:07.596974+00:00",
-  "n": 1,
+  "t": "2026-12-20T14:00:18.609200+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
