@@ -38,7 +38,7 @@
   "emsc zemljotres"
  ],
  "published": "2026-12-19T22:27:57.187023+00:00",
- "updated": "2026-12-20T07:26:22.101214+00:00",
+ "updated": "2026-12-20T08:11:22.147001+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -75,6 +75,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4454928-snazan-zemljotres-pogodio-tursku-ima-povredjenih-usledila-74-naknadna-potresa-ljudi-noc-proveli-na-ulicama",
    "title": "Snažan zemljotres pogodio Tursku, ima povređenih: Usledila 74 naknadna potresa, ljudi noć proveli na ulicama",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/world/2026/12/20/zemljotres-od-57-stepeni-pogodio-istocnu-tursku-povrijedjeno-vise-osoba?traffic_source=rss",
+   "title": "Zemljotres od 5,7 stepeni pogodio istočnu Tursku, povrijeđeno više osoba",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -83,7 +89,8 @@
   "Zemljotres od 5,3 stepena pogodio istočnu Tursku, osetio se i u Jermeniji",
   "ZEMLJOTRES POGODIO TURSKU: Potres od 5,3 stepena zatresao istok zemlje, osetio se i u Jermeniji",
   "Zemljotres od 5,7 stepeni pogodio istočnu Tursku, povređeno pet osoba",
-  "Snažan zemljotres pogodio Tursku, ima povređenih: Usledila 74 naknadna potresa, ljudi noć proveli na ulicama"
+  "Snažan zemljotres pogodio Tursku, ima povređenih: Usledila 74 naknadna potresa, ljudi noć proveli na ulicama",
+  "Zemljotres od 5,7 stepeni pogodio istočnu Tursku, povrijeđeno više osoba"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -112,8 +119,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-20T07:26:22.101214+00:00",
  "verzija": 2
 }
