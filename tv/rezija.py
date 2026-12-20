@@ -1464,7 +1464,8 @@ def glavna():
                        kasnjenje=KASNJENJE if TITLOVI else 0,
                        dnevnik=dnv.dn, dnevnik_od=iso(dnv.na_programu()) if stanje == "dnevnik" else None,
                        **({} if stanje == "uzivo" else {"govornik": None}))
-            nsl.korak(stanje, dog if (prenos or naj or rp) else None, sledeci, rpz.d.get("red", []), sad())
+            # snimak ulazi u naslov tek kad se stvarno pušta; ako ne može da se otvori, naslov ostaje 24/7
+            nsl.korak(stanje, dog if (prenos or naj or (rp and sn.radi())) else None, sledeci, rpz.d.get("red", []), sad())
             # za prenose sa terena se ne otvara poseban YouTube prenos događaja (samo na glavnom programu)
             # snimak sednice na programu dobija i svoj poseban prenos na kanalu (kao Glas Srbije), označen kao PRENOS
             rp_dog = ({"id": rp["id"], "naslov": rp["naslov"], "kratko": rp["kratko"], "izvor": rp["izvor"],
