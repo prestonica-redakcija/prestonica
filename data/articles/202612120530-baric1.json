@@ -3,9 +3,13 @@
  "slug": "baric-niz-snaznih-eksplozija-iz-pravca-prve-iskre-uzivo",
  "kind": "vest",
  "section": "hronika",
- "headline": "Barič, deveti dan: mirna noć, procena štete i Evrodžast od ponedeljka",
- "lead": "MUP navodi da je u eksplozijama u „Prvoj iskri” stradalo 16 osoba, identitet 14 je utvrđen. Procena štete u Bariču, Maloj Moštanici i Mislođinu počinje u ponedeljak, kada stiže i prva misija Evrodžasta; Savet za nacionalnu bezbednost odlučio je da se istraga internacionalizuje.",
+ "headline": "Barič, deveti dan: prijava štete od ponedeljka u Obrenovcu i na Čukarici, Batut ne preporučuje povratak",
+ "lead": "MUP navodi da je u eksplozijama u „Prvoj iskri” stradalo 16 osoba. Od ponedeljka štetu primaju Opštinska uprava Posavina u Obrenovcu i Opštinska uprava Čukarica, kada počinje i procena štete i stiže prva misija Evrodžasta; Batut ne preporučuje povratak u Barič dok se ne obezbedi voda.",
  "body": [
+  "Dopuna u 10.20, nedelja 20. decembar:",
+  "Gradski sekretar za vanredne situacije Darko Glavaš rekao je jutros ispred Beogradskog sajma da od ponedeljka, 21. decembra, rade komisija za popis štete i stručno-operativni tim za bezbednost objekata, a šteta se prijavljuje u staroj zgradi Opštinske uprave Posavina u Obrenovcu i u zgradi Opštinske uprave Čukarica. Deo trafostanica mogao bi već danas da bude pušten u pogon. U prihvatnom centru na Sajmu trenutno su 373 osobe iz Bariča (Kurir, Telegraf, Tanjug).",
+  "Institut „Batut” ne preporučuje povratak u Barič, Malu Moštanicu i Duboko dok se ne obezbedi redovno snabdevanje vodom; za piće i hranu preporučuje se flaširana voda ili voda iz cisterni (Kurir). Prema Glavašu, vodovod planira da deo vode sa Dubokog dovede do Male Moštanice, a cevovod od Mislođina ka Bariču trebalo bi da bude testiran u ponedeljak (N1).",
+  "Privrednici iz industrijske zone kod fabrike, prema njihovim navodima za RTS, kažu da je stradalo između 76 i 100 firmi i traže pomoć države (N1, Nova).",
   "Dopuna u 7.20, nedelja 20. decembar:",
   "Noć u Bariču protekla je mirno. Ekipe u ponedeljak, 21. decembra, počinju procenu štete u Bariču, Maloj Moštanici i Mislođinu, a istog dana stiže i prva misija Evrodžasta da pomogne u istrazi (B92, Vrhovno javno tužilaštvo).",
   "Radnik Nikola Vasić ispričao je da se vratio u fabriku koja je gorela kada je telefonom čuo kolegu Vladimira Lazarevića kako zove u pomoć (B92).",
@@ -204,8 +208,62 @@
   "prva iskra namenska"
  ],
  "published": "2026-12-12T04:11:16.691725+00:00",
- "updated": "2026-12-20T06:20:00+00:00",
+ "updated": "2026-12-20T09:20:00+00:00",
  "sources": [
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/u-baricu-stradalo-izmedju-76-i-100-firmi-buducnost-vise-hiljada-zaposlenih-neizvesna/",
+   "title": "U Bariču stradalo između 76 i 100 firmi, budućnost više hiljada zaposlenih neizvesna",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/u-baricu-stradalo-76-firmi-buducnost-vise-hiljada-zaposlenih-neizvesna/",
+   "title": "U Bariču stradalo između 76 i 100 firmi, budućnost više hiljada zaposlenih neizvesna",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/blog-nadlezni-pokusavaju-da-beogradsku-vodu-dovedu-u-baric-inostrani-timovi-civilne-zastite-izlaze-na-teren/",
+   "title": "(BLOG) Nadležni pokušavaju da beogradsku vodu dovedu u Barič, inostrani timovi civilne zaštite izlaze na teren",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10197207/institut-batut-ne-preporucuje-povratak-stanovnika-u-baric",
+   "title": "BATUT NE SAVETUJE POVRATAK Struje nema, crvenoj zoni strogo zabranjen pristup, Mala Moštanica i Duboko bez vode, od sutra prijava štete, evo gde treba otići",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/glavas-od-sutra-javni-poziv-za-prijavu-stete-i-izlazak-timova-na-teren-na-sajmu-smestene-373-osobe-iz-barica",
+   "title": "Glavaš: Od sutra javni poziv za prijavu štete i izlazak timova na teren, na Sajmu smeštene 373 osobe iz Bariča",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/307940/glavas-na-beogradskom-sajmu-373-osobe-iz-barica-sutra-svi-timovi-krecu-u-procenu-stete/vest",
+   "title": "Glavaš: Na Beogradskom sajmu 373 osobe iz Bariča, sutra svi timovi kreću u procenu štete",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635861/od-sutra-krece-prijava-stete-na-dve-lokacije",
+   "title": "Od sutra kreće prijava štete na dve lokacije: Oglasio se Darko Glavaš \"Crvena zona je opasna, ne prilazite\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4454942-na-snazi-je-zabrana-prilaska-vecem-delu-barica-crvena-zona-je-opasna",
+   "title": "Na snazi je zabrana prilaska većem delu Bariča: Crvena zona je opasna!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10197223/darko-glavas-uzivo-sa-sajma",
+   "title": "DARKO GLAVAŠ UŽIVO SA SAJMA: Od sutra kreće prijava štete na 2 lokacije - u Obrenovcu i na Čukarici! Crvena zona je opasna, ne prilazite!",
+   "spektar": "vlast"
+  },
   {
    "name": "B92",
    "url": "https://www.b92.net/info/hronika/294907/eksplozija-u-baricu-19-decembar/vest",
