@@ -105,7 +105,8 @@ class Naslov:
                         "scheduledStartTime": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False},
             "contentDetails": {"enableAutoStart": True, "enableAutoStop": False, "enableDvr": True,
-                               "recordFromStart": True, "latencyPreference": "normal"}})
+                               "recordFromStart": True, "latencyPreference": "normal",
+                               "monitorStream": {"enableMonitorStream": False}}})
         r.raise_for_status()
         bid = r.json()["id"]
         r = requests.post(f"{API}/liveBroadcasts/bind", headers=h, timeout=20,
@@ -123,9 +124,14 @@ class Naslov:
             # novi prenos još čeka signal (autoStart): ne pravi drugi, nego ga pusti uživo
             ceka = self._prenos(h, "upcoming")
             if ceka:
-                r = requests.post(f"{API}/liveBroadcasts/transition", headers=h, timeout=20,
-                                  params={"id": ceka, "broadcastStatus": "live", "part": "id,status"})
-                log.info("Naslov prenosa: prenos %s čeka, prelazak uživo: %s", ceka, r.status_code)
+                # signal je već stizao kad je prenos vezan, pa autoStart ne okida; uživo ide preko „testing“
+                for korak in ("testing", "live"):
+                    r = requests.post(f"{API}/liveBroadcasts/transition", headers=h, timeout=20,
+                                      params={"id": ceka, "broadcastStatus": korak, "part": "id,status"})
+                    log.info("Naslov prenosa: prenos %s čeka, prelazak %s: %s %s", ceka, korak, r.status_code,
+                             "" if r.ok else r.text[:200])
+                    if korak == "testing" and r.ok:
+                        time.sleep(15)        # YouTube traži nekoliko sekundi u testing pre prelaska uživo
                 return ceka
         if self.id and aktivan != self.id:
             self.id = None                    # zapamćeni prenos je završen
