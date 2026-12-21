@@ -24,7 +24,20 @@ KLJUC = (os.environ.get("X_STREAM_KEY") or "").strip()
 ADRESA = os.environ.get("X_RTMP_URL", "rtmps://a.live.x.com/x").rstrip("/")
 UDP = os.environ.get("X_UDP", "udp://127.0.0.1:5001")
 FILTER = os.environ.get("X_PRENOSI", r"skup[sš]tin|grad beograd|^rucno-|^skupstina-")
-POSLE = int(os.environ.get("X_POSLE", "600"))   # kratka pauza u sednici ne prekida X prenos
+POSLE = int(os.environ.get("X_POSLE", "600"))
+NTFY = os.environ.get("NTFY_TEMA", "prestonica-uzivo-c213e4ef")   # obaveštenje na telefon (aplikacija ntfy); "0" isključuje   # kratka pauza u sednici ne prekida X prenos
+
+
+def obavesti(naslov: str, tekst: str, link: str = "https://x.com/i/live-studio"):
+    """Kratko obaveštenje na Danielov telefon (ntfy.sh), npr. da pritisne Go Live. Greška se samo loguje."""
+    if not NTFY or NTFY == "0":
+        return
+    try:
+        import requests
+        requests.post("https://ntfy.sh/", timeout=10, json={"topic": NTFY, "title": naslov, "message": tekst,
+                                                            "click": link, "priority": 4, "tags": ["red_circle"]})
+    except Exception as e:
+        log.info("ntfy: %s", e)
 
 
 def ide_na_x(izvor: dict | None) -> bool:
@@ -53,6 +66,8 @@ class XPrenos:
             stdout=subprocess.DEVNULL, stderr=open(PODACI / "x-prenos.log", "ab"))
         self.za = izvor.get("id")
         log.info("X: šaljem prenos %s na X (u Live Studio pritisnuti Go Live)", self.za)
+        obavesti("Uživo na X: pritisni Go Live", f"{izvor.get('naslov') or izvor.get('kratko') or 'Prenos'}: "
+                 "signal je na izvoru „Prestonica TV server”. Otvori Live Studio, New Livestream, Go Live.")
 
     def zaustavi(self):
         if self.radi():
