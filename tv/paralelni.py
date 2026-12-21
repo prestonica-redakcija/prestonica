@@ -22,6 +22,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import skupstina_prenosi as NS
+from x_prenos import obavesti
 
 log = logging.getLogger("rezija")
 
@@ -105,6 +106,11 @@ class Paralelni:
         izlazi = [f"[f=flv:onfail=abort]{s['adresa']}/{s['ime']}"]
         if x_kljuc(int(m)):
             izlazi.append(f"[f=flv:onfail=ignore]{X_ADRESA}/{x_kljuc(int(m))}")
+            x = self.d["aktivni"].get(m) or {}
+            if not x.get("obavesten"):
+                x["obavesten"] = True
+                obavesti(f"Uživo na X ({m}): pritisni Go Live", f"{x.get('naslov', 'Odbor')}: signal je na izvoru "
+                         f"„Prestonica prenos {m}”. Otvori Live Studio, New Livestream, izvor {m}, Go Live.")
         self.proc[m] = subprocess.Popen(
             ["ffmpeg", "-nostdin", "-loglevel", "error", "-reconnect", "1", "-reconnect_streamed", "1",
              "-reconnect_delay_max", "10", "-i", url, "-map", "0:v:0", "-map", "0:a:0", "-c", "copy",
