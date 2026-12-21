@@ -44,17 +44,31 @@
   "milan lazić vojna policija naredba"
  ],
  "published": "2026-12-21T07:06:58.559683+00:00",
- "updated": "2026-12-21T07:06:58.559683+00:00",
+ "updated": "2026-12-21T08:22:03.119351+00:00",
  "sources": [
   {
    "name": "BIRN",
    "url": "https://birn.rs/vojna-policija-u-skupstini-na-izborni-dan/",
    "title": "Naoružani vojnici u Skupštini na izborni dan",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/birn-kako-je-skupstina-na-izborni-dan-napunjena-naoruzanim-vojnicima/",
+   "title": "BIRN: Kako je Skupština na izborni dan napunjena naoružanim vojnicima",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/kako-je-skupstina-na-izborni-dan-napunjena-naoruzanim-vojnicima/",
+   "title": "\"Da li bi pucali?\": Kako je Skupština na izborni dan napunjena naoružanim vojnicima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Naoružani vojnici u Skupštini na izborni dan"
+  "Naoružani vojnici u Skupštini na izborni dan",
+  "BIRN: Kako je Skupština na izborni dan napunjena naoružanim vojnicima",
+  "\"Da li bi pucali?\": Kako je Skupština na izborni dan napunjena naoružanim vojnicima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,5 +95,7 @@
   "t": "2026-12-21T07:10:27.759323+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
