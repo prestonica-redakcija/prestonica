@@ -43,7 +43,7 @@
   "olujni vetar srbija"
  ],
  "published": "2026-12-20T20:16:01.929841+00:00",
- "updated": "2026-12-21T06:52:00.619996+00:00",
+ "updated": "2026-12-21T07:06:58.559683+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -86,6 +86,18 @@
    "url": "https://insajder.net/prenosimo/vreme-danas-pretezno-oblacno-kisno-i-toplo-temperatura-do-19-stepeni",
    "title": "Vreme danas pretežno oblačno, kišno i toplo, temperatura do 19 stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4455287-upozorenje-srbija-na-udaru-olujnog-vetra-preko-80-kmh-u-vrscu-i-na-planinama-danas-jos-jaci-udari",
+   "title": "Upozorenje: Srbija na udaru olujnog vetra preko 80 km/h: U Vršcu i na planinama danas još jači udari",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-vremenska-prognoza-oblacno/",
+   "title": "Vreme danas: Pretežno oblačno, kišno i toplo, do 19 stepeni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -95,7 +107,9 @@
   "Danas pretežno oblačno, kišno i toplo, do 19 stepeni",
   "Danas veoma toplo, ali i kišovito: Očekuju se olujni udari vetra! Temperatura do 20 stepeni",
   "U Srbiji danas pretežno oblačno, mestimično s kišom, ponegde i do 19 stepeni",
-  "Vreme danas pretežno oblačno, kišno i toplo, temperatura do 19 stepeni"
+  "Vreme danas pretežno oblačno, kišno i toplo, temperatura do 19 stepeni",
+  "Upozorenje: Srbija na udaru olujnog vetra preko 80 km/h: U Vršcu i na planinama danas još jači udari",
+  "Vreme danas: Pretežno oblačno, kišno i toplo, do 19 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -131,8 +145,8 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.4,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-21T06:22:07.919401+00:00",
  "verzija": 2
 }
