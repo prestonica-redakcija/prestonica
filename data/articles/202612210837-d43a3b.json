@@ -44,7 +44,7 @@
   "eksproprijacija novi sad tužilaštvo"
  ],
  "published": "2026-12-21T07:37:08.300228+00:00",
- "updated": "2026-12-21T12:35:00+00:00",
+ "updated": "2026-12-21T12:35:56.619205+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -285,6 +285,42 @@
    "url": "https://www.kosovo-online.com/vesti/politika/vucic-jasno-da-je-hapsenje-vucevica-politicka-zloupotreba-i-progon-21-12-2026",
    "title": "Vučić: Jasno da je hapšenje Vučevića politička zloupotreba i progon",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4455623-gradski-odbor-sns-u-novom-sadu-o-hapsenju-milosa-vucevica-nemaju-ni-viziju-ni-program",
+   "title": "Gradski odbor SNS u Novom Sadu o hapšenju Miloša Vučevića: \"Nemaju ni viziju ni program\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/295432/sinisa-mali-o-hapsenju-vucevica-nastavlja-se-progon-politickih-neistomisljenika-zakoni-vise-ne-vaze/vest",
+   "title": "Siniša Mali o hapšenju Vučevića: \"Nastavlja se progon političkih neistomišljenika\"; \"Zakoni više ne važe\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/308260/snsns-hapsenje-vucevica-dokaz-da-nova-vlast-sprovodi-teror-i-progoni-neistomisljenike/vest",
+   "title": "SNSNS: Hapšenje Vučevića dokaz da nova vlast sprovodi teror i progoni neistomišljenike",
+   "spektar": "centar"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1180510/sinisa-mali-hapsenje-milos-vucevic",
+   "title": "Siniša Mali o hapšenju Miloša Vučevića: Poslao udarnu poruku pristalicama nove vlasti (FOTO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257521/reakcije-na-hapsenje-milosa-vucevica/vest",
+   "title": "Reakcije na hapšenje Miloša Vučevića: Jedni tvrde da je u pitanju politički teror, a drugi hvale rad institucija",
+   "spektar": "centar"
+  },
+  {
+   "name": "Srpska napredna stranka",
+   "url": "https://www.youtube.com/watch?v=P4lg_b1fTg4",
+   "title": "Aleksandar Vučić - Obraćanje javnosti - 21.12.2026.",
+   "spektar": "stranka"
   }
  ],
  "source_titles": [
@@ -327,7 +363,13 @@
   "VUČIĆ SE OGLASIO O HAPŠENjU VUČEVIĆA: Ljudima će sve biti jasno! Svako ko se drzne protiv Studentske liste biće lišen slobode",
   "Vučić o hapšenju Vučevića: Ljudima će sve biti jasno, svako ko se drzne protiv Studentske liste biće lišen slobode",
   "Vučić o hapšenju Vučevića: Studentska lista nastavlja progon političkih protivnika",
-  "Vučić: Jasno da je hapšenje Vučevića politička zloupotreba i progon"
+  "Vučić: Jasno da je hapšenje Vučevića politička zloupotreba i progon",
+  "Gradski odbor SNS u Novom Sadu o hapšenju Miloša Vučevića: \"Nemaju ni viziju ni program\"",
+  "Siniša Mali o hapšenju Vučevića: \"Nastavlja se progon političkih neistomišljenika\"; \"Zakoni više ne važe\"",
+  "SNSNS: Hapšenje Vučevića dokaz da nova vlast sprovodi teror i progoni neistomišljenike",
+  "Siniša Mali o hapšenju Miloša Vučevića: Poslao udarnu poruku pristalicama nove vlasti (FOTO)",
+  "Reakcije na hapšenje Miloša Vučevića: Jedni tvrde da je u pitanju politički teror, a drugi hvale rad institucija",
+  "Aleksandar Vučić - Obraćanje javnosti - 21.12.2026."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -371,5 +413,7 @@
   }
  },
  "prepisano": "2026-12-21T11:36:27.780192+00:00",
- "verzija": 3
+ "verzija": 3,
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
