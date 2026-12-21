@@ -94,6 +94,8 @@ jobs:
         run: |
           git config user.name "prestonica-bot"
           git config user.email "bot@users.noreply.github.com"
+          # izmena koju je urednik upisao dok je osvežavanje trajalo ima prednost nad motorom
+          git fetch -q origin main && python -m engine.uskladi || echo "Usklađivanje preskočeno"
           git add data uploads inbox
           if ! git diff --cached --quiet; then
             git commit -m "Osvežavanje $(date -u +%Y-%m-%dT%H:%MZ)"

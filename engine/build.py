@@ -18,7 +18,7 @@ from markupsafe import Markup
 from PIL import Image
 
 from .fokus import stil as _fokus_stil
-from . import pravila, rank, widgets
+from . import kopije, pravila, rank, widgets
 from .config import Config
 from .cluster import COMMON as _COMMON
 from .util import age_hours, fold, now_utc, broken_body, paragraphs, parse_iso, quotes, slugify, sr_date, stems
@@ -414,6 +414,20 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     for a in tiho:
         a["_people"], a["_x"], a["_video"], a["_mediji"] = [], [], None, None
         render("article.html", a["_url"], a=a, related=[], active=a["section"], title=a["headline"], vid=None, noindex=True)
+
+    # Sakrivene kopije: stari link (Instagram, X, Google) vodi na pravu vest umesto na stranicu 404
+    _svi, _javni = {a["id"]: a for a in articles}, {id(a) for a in visible}
+    n_pre = 0
+    for a in articles:
+        if not a.get("hidden") or not a.get("spojeno_u") or (out / "vesti" / f"{a['slug']}.html").exists():
+            continue
+        prava = kopije.odrediste(a, _svi)
+        if prava is not None and id(prava) in _javni:
+            (out / "vesti" / f"{a['slug']}.html").write_text(
+                env.get_template("preusmerenje.html").render(a=prava, cilj=prava["slug"] + ".html", portal=cfg.portal,
+                                                             domain=cfg.portal.get("domen", "")), encoding="utf-8")
+            n_pre += 1
+    log.info("Preusmerenja sa sakrivenih kopija: %d", n_pre)
 
     # --- slike iz arhive (dve veličine) ---
     _copy_photos(root, out, visible + tiho)
