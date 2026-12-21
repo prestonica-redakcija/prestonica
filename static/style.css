@@ -3461,3 +3461,10 @@ html.tema-prelaz,html.tema-prelaz *,html.tema-prelaz *::before,html.tema-prelaz 
 .rh-prazno{margin:22px 0;font:500 14px/1.5 var(--sans);color:var(--ink-3)}
 .rh-prazno button{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--brand);cursor:pointer}
 @media (prefers-reduced-motion:reduce){.rh-ln{transition:none}.rh-ulaz{animation:none}}
+
+/* Tester 18.12.2026: dugme teme, trag "Naslovna" i kartica "Sve" na telefonu najmanje 32 px za prst */
+@media (hover:none),(pointer:coarse){
+  .tb-tema{width:32px;height:32px;margin:-6px 0}
+  .rh-bc{padding:10px 4px}
+  .rh-tabs button{min-width:32px}
+}
