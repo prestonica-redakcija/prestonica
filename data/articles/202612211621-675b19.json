@@ -40,7 +40,7 @@
   "narodna banka srbije alta banka izveštaj interne revizije"
  ],
  "published": "2026-12-21T15:21:04.361424+00:00",
- "updated": "2026-12-21T15:21:04.361424+00:00",
+ "updated": "2026-12-21T15:50:54.034331+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -53,11 +53,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4455736-slucaj-alta-banke-savet-guvernera-nbs-ne-prepoznaje-ozbiljan-razlog-za-smenu-guvernerke",
    "title": "Slučaj Alta banke: Savet guvernera NBS ne prepoznaje ozbiljan razlog za smenu guvernerke",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/308322/ivan-nikolic-savet-nije-video-dovoljno-razloga-za-pokretanje-smene-guvernera-nbs/vest",
+   "title": "Ivan Nikolić: Savet nije video dovoljno razloga za pokretanje smene guvernera NBS",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "SAVET GUVERNERA SE OGLASIO O SMENI TABAKOVIĆEVE: Nisu videli dovoljno razloga za pokretanje procedure",
-  "Slučaj Alta banke: Savet guvernera NBS ne prepoznaje ozbiljan razlog za smenu guvernerke"
+  "Slučaj Alta banke: Savet guvernera NBS ne prepoznaje ozbiljan razlog za smenu guvernerke",
+  "Ivan Nikolić: Savet nije video dovoljno razloga za pokretanje smene guvernera NBS"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,16 +88,26 @@
  "mediji": {
   "glavni": "",
   "ceo": "Vz7bUUFQ8rs",
-  "dodatno": [],
-  "t": "2026-12-21T15:39:47.358556+00:00",
-  "n": 2,
+  "dodatno": [
+   "jrIhGeLOYgk"
+  ],
+  "t": "2026-12-21T15:55:07.201803+00:00",
+  "n": 3,
   "info": {
    "Vz7bUUFQ8rs": {
     "naslov": "Četvrta sednica Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava",
     "kanal": "Narodna skupština Srbije",
     "published": "2026-12-21T15:22:48+00:00",
     "zvanicno": true
+   },
+   "jrIhGeLOYgk": {
+    "naslov": "Četvrta sednica Odbora za finansije, prenos uživo na kanalu Srbin.info",
+    "kanal": "Srbin.info",
+    "published": "2026-12-21T15:45:03+00:00",
+    "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
