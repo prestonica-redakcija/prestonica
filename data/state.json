@@ -9199,7 +9199,9 @@
   "https://www.telegraf.rs/vesti/srbija/4455212-komisije-za-procenu-danas-u-baricu-pocinju-prijave-za-nadoknadu-ocekuje-se-i-struja": "2026-12-21T02:06:33.456902+00:00",
   "https://www.telegraf.rs/vesti/svet/4455161-bundesver-integrisao-ukrajinsko-borbeno-iskustvo-u-novu-doktrinu-kopnenih-snaga": "2026-12-21T03:06:21.098207+00:00",
   "https://www.tanjug.rs/sport/ostali-sportovi/308062/francuski-skijas-azolan-zatrazio-da-mu-se-oduzme-osvojeno-drugo-mesto-u-slalomu/vest": "2026-12-21T03:36:43.032127+00:00",
-  "https://www.telegraf.rs/sport/ostali-sportovi/4455192-presedan-skijas-trazio-da-mu-se-oduzme-osvojeno-drugo-mesto": "2026-12-21T03:36:43.032127+00:00"
+  "https://www.telegraf.rs/sport/ostali-sportovi/4455192-presedan-skijas-trazio-da-mu-se-oduzme-osvojeno-drugo-mesto": "2026-12-21T03:36:43.032127+00:00",
+  "https://www.euronews.rs/biznis/novac/257359/kurs-evra-i-dolara-za-ponedeljak/vest": "2026-12-21T04:06:50.118511+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4455165-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-21T04:06:50.118511+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9207,12 +9209,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-20T11:18+00:00",
-   "novih": 6,
-   "ukupno": 13770,
-   "sekundi": 452.2
-  },
   {
    "vreme": "2026-12-20T11:33+00:00",
    "novih": 8,
@@ -9566,6 +9562,12 @@
    "novih": 0,
    "ukupno": 14086,
    "sekundi": 347.8
+  },
+  {
+   "vreme": "2026-12-21T04:11+00:00",
+   "novih": 0,
+   "ukupno": 14086,
+   "sekundi": 265.7
   }
  ],
  "licnosti_foto": {
@@ -10512,6 +10514,33 @@
    "skip": false,
    "viewers": null,
    "slug": "grejanje-bajatovic-preti-novom-blokadom-elektrana-bez-2-tk1hgktynvg"
+  },
+  {
+   "id": "2q_6z2UmYus",
+   "title": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-21T03:55:02+00:00",
+   "thumb": "https://i.ytimg.com/vi/2q_6z2UmYus/hqdefault.jpg",
+   "live": "none",
+   "desc": "Das POLITICO-Team blickt in dieser Weihnachts-Sonderfolge gemeinsam auf 2026 zurück. Kaum etwas hat das Jahr so geprägt wie der Iran-Krieg, der seit dem 28. Februar die Energiepreise nach oben trieb, die Debatten in der Koalition bestimmte und bis heute die Straße von Hormuz faktisch blockiert. Dazu ein Donald Trump, der mit der Entführung von Nicolás Maduro aus Venezuela und offenen Drohungen gegen Grönland die transatlantischen Beziehungen an den Rand der Zerreißprobe brachte.\n\nAuch in Berlin verging kaum eine Woche ohne Erschütterung. Friedrich Merz, im September von einer Krise bedroht und von vielen schon abgeschrieben, hat sich am Ende noch einmal gehalten, geht aber alles andere als s",
+   "spektar": "centar",
+   "viewers": null,
+   "naslov": "Osvrt tima POLITICO na 2026: rat u Iranu, Tramp, Venecuela i Grenland i Merc",
+   "opis": "U božićnoj specijalnoj epizodi tim POLITICO-a zajedno se osvrće na 2026. godinu. Kao najznačajnije teme izdvajaju se rat u Iranu, odnosi SAD i Evrope zbog poteza Donalda Trampa i politička situacija u Berlinu.",
+   "tekst": [
+    "U božićnoj specijalnoj epizodi tim POLITICO-a zajedno rezimira 2026. godinu. Prema opisu snimka, malo šta je obeležilo godinu kao rat u Iranu, koji je od 28. februara podizao cene energije, uticao na rasprave u koaliciji i, kako se navodi, do danas praktično blokira Hormuski moreuz.",
+    "U opisu se pominje i Donald Tramp, čija su otmica Nikolasa Madura iz Venecuele i otvorene pretnje Grenlandu, kako se navodi, dovele transatlantske odnose na ivicu ozbiljne krize.",
+    "Posebna pažnja posvećena je i dešavanjima u Berlinu, gde skoro nijedna nedelja nije prošla bez potresa. Friedrich Merc, kome je u septembru, prema opisu, pretila kriza i koga su mnogi već otpisali, ipak se održao, ali njegova pozicija nije potpuno stabilna. Opis snimka se na tom mestu prekida."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "POLITICO",
+    "Rat u Iranu",
+    "Donald Tramp",
+    "Fridrih Merc",
+    "Hormuski moreuz"
+   ],
+   "slug": "osvrt-tima-politico-na-2026-rat-u-iranu-tramp-venecuela-i-2q-6z2umyus"
   },
   {
    "id": "AetT_2hLhIk",
@@ -12938,28 +12967,9 @@
     "hronika"
    ],
    "slug": "vestak-o-nalazima-u-takozvanom-autu-smrti-sudija-procitala-8omwaumsdbi"
-  },
-  {
-   "id": "Ix0RA2v5b50",
-   "title": "Toplane: grejanje bi moglo da poskupi i do 37,5 odsto, blokirani računi u Beogradu",
-   "naslov": "Toplane: grejanje bi moglo da poskupi i do 37,5 odsto, blokirani računi u Beogradu",
-   "kanal": "Prestonica",
-   "published": "2026-12-18T16:54:34+00:00",
-   "thumb": "https://i.ytimg.com/vi/Ix0RA2v5b50/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Toplane dobavljačima duguju 14 milijardi dinara, a zbog dugova su blokirani računi toplana u Beogradu, Kragujevcu, Senti, Jagodini i Priboju, rekao je Dejan Stojanović iz udruženja Toplane Srbije na sednici Pododbora Skupštine za energetiku.",
-   "tekst": [
-    "Toplane dobavljačima duguju 14 milijardi dinara, a zbog dugova su blokirani računi toplana u Beogradu, Kragujevcu, Senti, Jagodini i Priboju, rekao je Dejan Stojanović iz udruženja Toplane Srbije na sednici Pododbora Skupštine za energetiku. Ako bi gas poskupeo po tržišnoj ceni, grejanje bi, prema njegovim rečima, poskupelo od 27 do 37,5 odsto. Direktor Srbijagasa Dušan Bajatović odgovorio je da će račun Beogradskih elektrana biti odblokiran i da isporuku gasa neće prekidati nikome."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "toplane-grejanje-bi-moglo-da-poskupi-i-do-37-5-odsto-ix0ra2v5b50"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -13321,7 +13331,7 @@
    },
    "lazidetektor": {
     "since_id": "2134708236661969009",
-    "t": 1797822404.65807
+    "t": 1797826046.5512002
    },
    "nedeljniknin": {
     "since_id": "2134725526925492262",
@@ -88714,7 +88724,7 @@
   "yt": "Z-Z0iSO8uLo",
   "live": "none",
   "naslov": "Konferencija za novinare narodnog poslanika Milenka Jovanova 20.12.2026.",
-  "provereno": "2026-12-21T03:52:56.362662+00:00",
+  "provereno": "2026-12-21T04:08:06.226647+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-20T16:35:16+00:00",
@@ -94954,29 +94964,6 @@
    ],
    "slug": "vremenska-prognoza-za-30-novembar-2026-godine-bowjwax8nic",
    "spektar": "vlast"
-  },
-  "nDJ7jhViNU4": {
-   "id": "nDJ7jhViNU4",
-   "title": "How Costa’s budget talks sparked a new crisis",
-   "kanal": "POLITICO Europe",
-   "published": "2026-11-27T03:00:00+00:00",
-   "naslov": "Kako su Kostini pregovori o budžetu EU izazvali novu krizu",
-   "opis": "U emisiji portala Politico Europe govori se o samitu Evropskog saveta koji je, prema opisu snimka, završen u neredu pošto su štedljive zemlje napustile pregovore o dugoročnom budžetu EU. Pregovore vodi predsednik Evropskog saveta Antonio Košta, a neke članice, navodi se, traže da odustane od uloge posrednika.",
-   "tekst": [
-    "Prema opisu snimka, samit Evropskog saveta u četvrtak završen je u neredu pošto su zemlje koje traže manji dugoročni budžet EU napustile planirane pregovore koje vodi predsednik Evropskog saveta Antonio Košta. Navodi se da pojedine članice čak traže da on odustane od uloge posrednika u postizanju dogovora.",
-    "U snimku se otvaraju pitanja šta je pošlo po zlu, da li će Košta biti smenjen s mesta pregovarača i zašto diplomate EU rezervišu dodatne noćenja u hotelima za decembarski samit Evropskog saveta. Kao polazna tačka navodi se da niko nije očekivao konačni dogovor o višegodišnjem finansijskom okviru na ovom samitu, ali da su razgovori ipak bili zaoštreni.",
-    "Emisiju vodi Ketrin Karlson, koja menja Saru Viton na porodiljskom odsustvu, i razmatra kako će izgledati dalji pregovori o budžetu posle samita."
-   ],
-   "rubrika": "svet",
-   "oznake": [
-    "Antonio Košta",
-    "Evropski savet",
-    "budžet EU",
-    "višegodišnji finansijski okvir",
-    "Politico Europe"
-   ],
-   "slug": "kako-su-kostini-pregovori-o-budzetu-eu-izazvali-novu-krizu-ndj7jhvinu4",
-   "spektar": "centar"
   },
   "hyTSL9Flh7o": {
    "id": "hyTSL9Flh7o",
@@ -150929,6 +150916,29 @@
    ],
    "rubrika": "politika",
    "slug": "budzet-beograda-za-2027-i-rebalans-za-2026-sednica-sv0wdseidlg",
+   "spektar": "centar"
+  },
+  "2q_6z2UmYus": {
+   "id": "2q_6z2UmYus",
+   "title": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
+   "kanal": "POLITICO Europe",
+   "published": "2026-12-21T03:55:02+00:00",
+   "naslov": "Osvrt tima POLITICO na 2026: rat u Iranu, Tramp, Venecuela i Grenland i Merc",
+   "opis": "U božićnoj specijalnoj epizodi tim POLITICO-a zajedno se osvrće na 2026. godinu. Kao najznačajnije teme izdvajaju se rat u Iranu, odnosi SAD i Evrope zbog poteza Donalda Trampa i politička situacija u Berlinu.",
+   "tekst": [
+    "U božićnoj specijalnoj epizodi tim POLITICO-a zajedno rezimira 2026. godinu. Prema opisu snimka, malo šta je obeležilo godinu kao rat u Iranu, koji je od 28. februara podizao cene energije, uticao na rasprave u koaliciji i, kako se navodi, do danas praktično blokira Hormuski moreuz.",
+    "U opisu se pominje i Donald Tramp, čija su otmica Nikolasa Madura iz Venecuele i otvorene pretnje Grenlandu, kako se navodi, dovele transatlantske odnose na ivicu ozbiljne krize.",
+    "Posebna pažnja posvećena je i dešavanjima u Berlinu, gde skoro nijedna nedelja nije prošla bez potresa. Friedrich Merc, kome je u septembru, prema opisu, pretila kriza i koga su mnogi već otpisali, ipak se održao, ali njegova pozicija nije potpuno stabilna. Opis snimka se na tom mestu prekida."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "POLITICO",
+    "Rat u Iranu",
+    "Donald Tramp",
+    "Fridrih Merc",
+    "Hormuski moreuz"
+   ],
+   "slug": "osvrt-tima-politico-na-2026-rat-u-iranu-tramp-venecuela-i-2q-6z2umyus",
    "spektar": "centar"
   }
  },

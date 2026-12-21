@@ -37,17 +37,24 @@
   "dolar dinar kurs nbs"
  ],
  "published": "2026-12-20T04:27:31.079589+00:00",
- "updated": "2026-12-20T04:27:31.079589+00:00",
+ "updated": "2026-12-21T04:06:50.118511+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/biznis/novac/257216/kurs-evra-i-dolara-za-nedelju-i-ponedeljak/vest",
    "title": "Dinar nastavlja da slabi u odnosu na dolar: Objavljen i najnoviji kurs evra, srpska valuta i tu zabeležila pad",
    "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/novac/257359/kurs-evra-i-dolara-za-ponedeljak/vest",
+   "title": "Novo slabljenje dinara prema dolaru: Srpska valuta danas zabeležila pad i u odnosu na evro",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Dinar nastavlja da slabi u odnosu na dolar: Objavljen i najnoviji kurs evra, srpska valuta i tu zabeležila pad"
+  "Dinar nastavlja da slabi u odnosu na dolar: Objavljen i najnoviji kurs evra, srpska valuta i tu zabeležila pad",
+  "Novo slabljenje dinara prema dolaru: Srpska valuta danas zabeležila pad i u odnosu na evro"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +81,7 @@
   "t": "2026-12-20T09:58:30.839035+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
