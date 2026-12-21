@@ -44,7 +44,7 @@
   "barič istraga tok"
  ],
  "published": "2026-12-20T13:56:14.684361+00:00",
- "updated": "2026-12-21T11:36:27.780192+00:00",
+ "updated": "2026-12-21T16:05:48.591762+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -63,12 +63,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4455581-eksperti-evrodzasta-stizu-u-beograd-zbog-eksplozije-u-baricu-diverzija-ne-moze-da-se-iskljuci",
    "title": "Eksperti Evrodžasta stižu u Beograd zbog eksplozije u Bariču: \"Diverzija ne može da se isključi\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/295506/strucni-timovi-mehanizma-civilne-zastite-evropske-unije-avrsili-su-rad-na-terenu-u-srbiji/vest",
+   "title": "Evropski stručnjaci završili misiju u Bariču: Šta je sve EU stavila Srbiji na raspolaganje?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "‘Sve opcije otvorene’ o uzrocima eksplozije u Bariču, kaže tužilac Stamenković",
   "Tužilac Vrhovnog javnog tužilaštva Branko Stamenković: Sve opcije o uzroku eksplozije u Bariču su otvorene, EU nam stavila sve na raspolaganje. Pitali ga i da li će prihvatiti rusku pomoć",
-  "Eksperti Evrodžasta stižu u Beograd zbog eksplozije u Bariču: \"Diverzija ne može da se isključi\""
+  "Eksperti Evrodžasta stižu u Beograd zbog eksplozije u Bariču: \"Diverzija ne može da se isključi\"",
+  "Evropski stručnjaci završili misiju u Bariču: Šta je sve EU stavila Srbiji na raspolaganje?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -106,6 +113,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

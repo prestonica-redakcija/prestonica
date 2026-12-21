@@ -42,7 +42,7 @@
   "posavina punktovi prijava štete"
  ],
  "published": "2026-12-20T14:50:03.023773+00:00",
- "updated": "2026-12-21T15:05:38.115063+00:00",
+ "updated": "2026-12-21T16:05:48.591762+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,19 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4455715-go-obrenovac-nastavljaju-se-aktivnosti-na-otklanjanju-posledica-eksplozije-u-baricu",
    "title": "GO Obrenovac: Nastavljaju se aktivnosti na otklanjanju posledica eksplozije u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/opstina-obrenovac-nastavljaju-se-aktivnosti-na-otklanjanju-posledica-eksplozije-u-baricu-gradanima-dostupni-punktovi-za-pomoc",
+   "title": "Opština Obrenovac: Nastavljaju se aktivnosti na otklanjanju posledica eksplozije u Bariču, građanima dostupni punktovi za pomoć",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Opština Obrenovac: Nastavljaju se aktivnosti na teritoriji Bariča, Mislođina i Male Moštanice",
   "Obnova nakon eksplozija u Bariču: Opština Obrenovac iznela detalje o aktivnostima i stanju na terenu",
-  "GO Obrenovac: Nastavljaju se aktivnosti na otklanjanju posledica eksplozije u Bariču"
+  "GO Obrenovac: Nastavljaju se aktivnosti na otklanjanju posledica eksplozije u Bariču",
+  "Opština Obrenovac: Nastavljaju se aktivnosti na otklanjanju posledica eksplozije u Bariču, građanima dostupni punktovi za pomoć"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,6 +109,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
