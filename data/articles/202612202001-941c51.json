@@ -47,7 +47,7 @@
   "darko glavaš barič"
  ],
  "published": "2026-12-20T19:01:12.494407+00:00",
- "updated": "2026-12-21T06:07:03.533981+00:00",
+ "updated": "2026-12-21T06:22:07.919401+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -90,6 +90,24 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/308070/komisije-za-procenu-stete-danas-u-baricu-pocinju-prijave-za-nadoknadu-ocekuje-se-i-struja/vest",
    "title": "Komisije za procenu štete danas u Bariču, počinju prijave za nadoknadu, očekuje se i struja",
    "spektar": "centar"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/21/danas-pocinje-procjena-stete-nakon-eksplozija-u-baricu?traffic_source=rss",
+   "title": "Danas počinje procjena štete nakon eksplozija u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/komisije-od-danas-obilaze-domacinstva-u-baricu-i-evidentiraju-stetu-nakon-eksplozije/",
+   "title": "Komisije od danas obilaze domaćinstva u Bariču i evidentiraju štetu nakon eksplozije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/komisije-pocinju-popisivanje-stete-u-baricu-mislodjinu-i-maloj-mostanici/",
+   "title": "Komisije danas počinju popisivanje štete u Bariču, Mislođinu i Maloj Moštanici",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -99,7 +117,10 @@
   "Sutra počinje procena štete u Bariču i okolini: Evo gde i kada građani mogu da prijave oštećenja",
   "Komisije za procenu danas u Bariču, počinju prijave za nadoknadu, očekuje se i struja",
   "Komisije za procenu danas u Bariču, počinju prijave za nadoknadu, očekuje se i struja",
-  "Komisije za procenu štete danas u Bariču, počinju prijave za nadoknadu, očekuje se i struja"
+  "Komisije za procenu štete danas u Bariču, počinju prijave za nadoknadu, očekuje se i struja",
+  "Danas počinje procjena štete nakon eksplozija u Bariču",
+  "Komisije od danas obilaze domaćinstva u Bariču i evidentiraju štetu nakon eksplozije",
+  "Komisije danas počinju popisivanje štete u Bariču, Mislođinu i Maloj Moštanici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -135,8 +156,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-21T06:07:03.533981+00:00",
  "verzija": 2
 }

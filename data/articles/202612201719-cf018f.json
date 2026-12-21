@@ -41,7 +41,7 @@
   "barič obrenovac evakuisani porodice"
  ],
  "published": "2026-12-20T16:19:36.969183+00:00",
- "updated": "2026-12-21T06:07:03.533981+00:00",
+ "updated": "2026-12-21T06:22:07.919401+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,11 +60,18 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/308041/danas-pocinje-useljenje-evakuisanih-porodica-iz-barica-u-suplju-stenu-na-avali/vest",
    "title": "Danas počinje useljenje evakuisanih porodica iz Bariča u \"Šuplju stenu\" na Avali",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4455155-danas-pocinje-useljenje-evakuisanih-porodica-iz-barica-u-suplju-stenu-na-avali",
+   "title": "Danas počinje useljenje evakuisanih porodica iz Bariča u \"Šuplju stenu\" na Avali",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Sutra počinje useljenje evakuisanih porodica iz Bariča u \"Šuplju stenu\" na Avali",
   "Porodice sa decom i stariji iz Bariča danas se useljavaju u Šuplju stenu na Avali",
+  "Danas počinje useljenje evakuisanih porodica iz Bariča u \"Šuplju stenu\" na Avali",
   "Danas počinje useljenje evakuisanih porodica iz Bariča u \"Šuplju stenu\" na Avali"
  ],
  "author": "Redakcija Prestonice",
@@ -100,6 +107,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

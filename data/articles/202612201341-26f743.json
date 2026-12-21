@@ -33,17 +33,24 @@
   "provera sirena ponedeljak utorak"
  ],
  "published": "2026-12-20T12:41:31.702034+00:00",
- "updated": "2026-12-20T12:41:31.702034+00:00",
+ "updated": "2026-12-21T06:22:07.919401+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/srbija/10197471/provera-sirena-za-uzbunjivanje-u-kragujevcu-u-ponedeljak-i-utorak",
    "title": "KRAGUJEVAC: Provera sirena za uzbunjivanje u ponedeljak i utorak",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4455289-vazno-upozorenje-za-gradjane-kragujevca-naredna-dva-dana-oglasavace-se-sirene-za-javno-uzbunjivanje",
+   "title": "Važno upozorenje za građane Kragujevca: Naredna dva dana oglašavaće se sirene za javno uzbunjivanje",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "KRAGUJEVAC: Provera sirena za uzbunjivanje u ponedeljak i utorak"
+  "KRAGUJEVAC: Provera sirena za uzbunjivanje u ponedeljak i utorak",
+  "Važno upozorenje za građane Kragujevca: Naredna dva dana oglašavaće se sirene za javno uzbunjivanje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,5 +78,7 @@
   "t": "2026-12-20T13:30:07.596974+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
