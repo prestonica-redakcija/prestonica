@@ -9208,12 +9208,6 @@
  "fokus": [],
  "runs": [
   {
-   "vreme": "2026-12-20T09:02+00:00",
-   "novih": 5,
-   "ukupno": 13707,
-   "sekundi": 372.5
-  },
-  {
    "vreme": "2026-12-20T09:17+00:00",
    "novih": 7,
    "ukupno": 13714,
@@ -9566,6 +9560,12 @@
    "novih": 0,
    "ukupno": 14085,
    "sekundi": 313.0
+  },
+  {
+   "vreme": "2026-12-21T01:55+00:00",
+   "novih": 0,
+   "ukupno": 14085,
+   "sekundi": 268.8
   }
  ],
  "licnosti_foto": {
@@ -10512,28 +10512,6 @@
    "skip": false,
    "viewers": null,
    "slug": "grejanje-bajatovic-preti-novom-blokadom-elektrana-bez-2-tk1hgktynvg"
-  },
-  {
-   "id": "DLoBAbZo8DY",
-   "title": "Barič, budžet, Srebrenica, Srbijavoz: četiri vesti za jedan minut",
-   "naslov": "Barič, budžet, Srebrenica, Srbijavoz: četiri vesti za jedan minut",
-   "kanal": "Prestonica",
-   "published": "2026-12-19T13:45:21+00:00",
-   "thumb": "https://i.ytimg.com/vi/DLoBAbZo8DY/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Prestonica uživo: četiri priče, jedan minut.",
-   "tekst": [
-    "Prestonica uživo: četiri priče, jedan minut.",
-    "Barič: od ponedeljka počinje popis i procena štete, a na Beogradskom sajmu je smešteno 92 meštana, među njima osmoro dece.",
-    "Srbija ulazi u novu godinu sa privremenim finansiranjem, jer budžet neće biti usvojen do 20. decembra.",
-    "Senat SAD usvojio je predlog da 11. jul bude dan sećanja na žrtve genocida u Srebrenici; sledi Predstavnički dom."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "baric-budzet-srebrenica-srbijavoz-cetiri-vesti-za-jedan-dlobabzo8dy"
   },
   {
    "id": "AetT_2hLhIk",
@@ -12084,6 +12062,28 @@
    "slug": "nikoljdan-izmedju-tradicije-i-obicaja-razgovor-s-teologom-benu1-iypuc"
   },
   {
+   "id": "DLoBAbZo8DY",
+   "title": "Barič, budžet, Srebrenica, Srbijavoz: četiri vesti za jedan minut",
+   "naslov": "Barič, budžet, Srebrenica, Srbijavoz: četiri vesti za jedan minut",
+   "kanal": "Prestonica",
+   "published": "2026-12-19T13:45:21+00:00",
+   "thumb": "https://i.ytimg.com/vi/DLoBAbZo8DY/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Prestonica uživo: četiri priče, jedan minut.",
+   "tekst": [
+    "Prestonica uživo: četiri priče, jedan minut.",
+    "Barič: od ponedeljka počinje popis i procena štete, a na Beogradskom sajmu je smešteno 92 meštana, među njima osmoro dece.",
+    "Srbija ulazi u novu godinu sa privremenim finansiranjem, jer budžet neće biti usvojen do 20. decembra.",
+    "Senat SAD usvojio je predlog da 11. jul bude dan sećanja na žrtve genocida u Srebrenici; sledi Predstavnički dom."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "baric-budzet-srebrenica-srbijavoz-cetiri-vesti-za-jedan-dlobabzo8dy"
+  },
+  {
    "id": "FIQv4ichbmQ",
    "title": "Hoće li Beograd ostati bez grejanja? Ćirić: propusta ima, panike nema",
    "naslov": "Hoće li Beograd ostati bez grejanja? Ćirić: propusta ima, panike nema",
@@ -13320,7 +13320,7 @@
    },
    "lazidetektor": {
     "since_id": "2134708236661969009",
-    "t": 1797813407.8569329
+    "t": 1797817916.2388675
    },
    "nedeljniknin": {
     "since_id": "2134725526925492262",
@@ -73392,6 +73392,256 @@
     "ostrina": 524.6,
     "razlog": ""
    }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8UHJpc3RpbmElMjBjaXR5JTIwYnVzaW5lc3MlMjBidWlsZGluZ3N8ZW58MXwwfHx8MTc5NjYzNTI1NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817884.3166223,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 4562.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff%2C_May_6%2C_2025_%28cropped%29.jpg/500px-A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff%2C_May_6%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797817884.6174617,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1709,
+    "ostrina": 83.9,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff%2C_May_6%2C_2025_%28cropped%29.jpg/1280px-A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff%2C_May_6%2C_2025_%28cropped%29.jpg": {
+   "t": 1797817884.6174662,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1709,
+    "ostrina": 83.9,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1677253170860-b5f20dab49c3?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8aWN5JTIwcm9hZCUyMGZvZyUyMHdpbnRlciUyMGNpdHl8ZW58MXwwfHx8MTc5NjYzMzQ4MHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817884.7278824,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1103.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1788924646002-f41fc6c4a115?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8d29ya2VycyUyMHRyYWRlJTIwdW5pb24lMjBwcm90ZXN0fGVufDF8MHx8fDE3OTY2MzM0NTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817885.4497097,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 864.6,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1631490238088-9e9dd50041a0?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBjb2FjaCUyMHN0YWRpdW0lMjBkaXNhcHBvaW50ZWR8ZW58MXwwfHx8MTc5NjYzMzQ2Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817885.527362,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 364.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1758611973525-b5a86f468b5e?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8c3R1ZGVudCUyMHVzaW5nJTIwc21hcnRwaG9uZSUyMHNjaG9vbCUyMGFwcHxlbnwxfDB8fHwxNzk2NjMzNDE4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817885.8560007,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 900,
+    "ostrina": 234.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1496368077930-c1e31b4e5b44?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8c3VydmVpbGxhbmNlJTIwd2lyZXRhcHBpbmclMjBzZWN1cml0eSUyMGFnZW5jeXxlbnwxfDB8fHwxNzk2NjMzNDA2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817886.0003033,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 865.2,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1507226353400-5ec8e43add88?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBjb2FjaCUyMHN0YWRpdW0lMjBiZW5jaHxlbnwxfDB8fHwxNzk2NjMyNjEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817886.0895448,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 3539.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1673808321852-6895e4552c51?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8T3NsbyUyMHBhcmxpYW1lbnQlMjBOb3J3YXklMjBTdG9ydGluZyUyMGJ1aWxkaW5nfGVufDF8MHx8fDE3OTY2MzI2MzJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817886.874882,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1613.5,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1610500796626-3363840d6ebc?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8U29tYWxpYSUyMGNvbmZsaWN0JTIwY2l0eSUyMHN0cmVldCUyMHNvbGRpZXJzfGVufDF8MHx8fDE3OTY2MzI2NjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817887.5290482,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1370.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1776159219972-91c9c53da28e?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZmlyZXdvb2QlMjBwZWxsZXRzJTIwd2ludGVyJTIwaGVhdGluZ3xlbnwxfDB8fHwxNzk2NjMyNTYxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817888.239123,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1043.9,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1503095396549-807759245b35?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9sayUyMGRhbmNlJTIwZW5zZW1ibGUlMjB0aGVhdHJlJTIwc3RhZ2V8ZW58MXwwfHx8MTc5NjYzMTY1NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817888.310021,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 43.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1564982547455-b9e810ae9223?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8U2VyYmlhJTIwcGFybGlhbWVudCUyMGdvdmVybm1lbnQlMjBzZXNzaW9ufGVufDF8MHx8fDE3OTY2MzE2MjJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817888.403018,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 900,
+    "ostrina": 2118.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1607778417094-1fef13315e6e?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGNvbW1pdHRlZSUyMHNlc3Npb24lMjBmaW5hbmNlfGVufDF8MHx8fDE3OTY2MzE2MTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817888.50002,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1201,
+    "ostrina": 2301.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1648835554106-ad32900e7117?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8aWN5JTIwcm9hZCUyMG1vcm5pbmclMjB0cmFmZmljJTIwY2l0eXxlbnwxfDB8fHwxNzk2NjMxNjY1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817888.633542,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1840.9,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1653127179142-1aaa70bbb836?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8U2VyYmlhJTIwcHJlc2lkZW50aWFsJTIwZWxlY3Rpb24lMjB2b3Rpbmd8ZW58MXwwfHx8MTc5NjYzMTY0MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817888.7193549,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 682.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1668532070436-75b44a9a1158?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8c25vd3klMjByb2FkJTIwdHJ1Y2tzJTIwd2ludGVyJTIwZm9nfGVufDF8MHx8fDE3OTY2MzA3MjB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817889.5387547,
+   "q": {
+    "ok": false,
+    "w": 1600,
+    "h": 898,
+    "ostrina": 16.0,
+    "razlog": "mutna (oštrina 16)"
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1725772287872-61ba12ada89d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8bmV3c3BhcGVycyUyMGZyb250JTIwcGFnZXMlMjBuZXdzc3RhbmR8ZW58MXwwfHx8MTc5NjYyOTg2Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817890.2043543,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1068,
+    "ostrina": 4738.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/NesOne%2C_Hogar_%28%D0%A5%D0%BE%D0%B3%D0%B0%D1%80%2C_H%C3%A4gar_the_Horrible%29%2C_Blok_45%2C_Novi_Beograd%2C_2019.jpg/1920px-NesOne%2C_Hogar_%28%D0%A5%D0%BE%D0%B3%D0%B0%D1%80%2C_H%C3%A4gar_the_Horrible%29%2C_Blok_45%2C_Novi_Beograd%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797817890.6244998,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1440,
+    "ostrina": 7070.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1721346933008-a5dd624c3219?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zmxvb2RlZCUyMHZpbGxhZ2UlMjByb2FkJTIwY29uc3RydWN0aW9ufGVufDF8MHx8fDE3OTY2Mjg5OTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817891.146909,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 900,
+    "ostrina": 1814.9,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1678044807180-9622569847f3?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8aWN5JTIwcm9hZCUyMHNhbHQlMjBzcHJlYWRpbmclMjBTZXJiaWF8ZW58MXwwfHx8MTc5NjYyODkzMnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817892.0769866,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 4386.6,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Stara_kompjuterska_kolekcija_11%2C_Matemati%C4%8Dki_fakultet%2C_Univerzitet_u_Beogradu.jpg/1920px-Stara_kompjuterska_kolekcija_11%2C_Matemati%C4%8Dki_fakultet%2C_Univerzitet_u_Beogradu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797817892.5109153,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1440,
+    "ostrina": 1660.5,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1656426743061-d9d7f5848912?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZHJvbmUlMjBhdHRhY2slMjByZXNpZGVudGlhbCUyMGJ1aWxkaW5nJTIwVWtyYWluZXxlbnwxfDB8fHwxNzk2NjI4MTc0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817892.7149155,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1061,
+    "ostrina": 5473.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1773391558758-3390ff3b726d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y29hbCUyMG1pbmUlMjBlbGVjdHJpY2l0eSUyMHBvd2VyJTIwcGxhbnQlMjB3aW50ZXJ8ZW58MXwwfHx8MTc5NjYyODI3MHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797817893.674909,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1068,
+    "ostrina": 3611.9,
+    "razlog": ""
+   }
   }
  },
  "x_objave": {
@@ -88079,7 +88329,7 @@
   "yt": "Z-Z0iSO8uLo",
   "live": "none",
   "naslov": "Konferencija za novinare narodnog poslanika Milenka Jovanova 20.12.2026.",
-  "provereno": "2026-12-21T01:37:06.424237+00:00",
+  "provereno": "2026-12-21T01:52:50.385926+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-20T16:35:16+00:00",
