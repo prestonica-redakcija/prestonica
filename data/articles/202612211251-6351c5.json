@@ -44,7 +44,7 @@
   "kancelarija za kim presuda kurtaj"
  ],
  "published": "2026-12-21T11:51:07.770692+00:00",
- "updated": "2026-12-21T12:35:56.619205+00:00",
+ "updated": "2026-12-21T14:05:42.867621+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -57,11 +57,18 @@
    "url": "https://www.tanjug.rs/srbija/politika/308253/nvo-kazna-kurtaju-ispod-zakonskog-minimuma-tuzilastvo-da-ulozi-zalbu/vest",
    "title": "NVO: Kazna Kurtaju ispod zakonskog minimuma, tužilaštvo da uloži žalbu",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1682880/poziv-tuzilastu-ulozi-zalbu-srpski-civilni-sektor-kim-presudi-kurtaju",
+   "title": "POZIV TUŽILAŠTU DA ULOŽI ŽALBU: Srpski civilni sektor sa KiM o presudi Kurtaju",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Pet NVO o presudi Kurtaju: Obe kazne ispod redovnog zakonskog minimuma, očekujemo žalbu tužilaštva",
-  "NVO: Kazna Kurtaju ispod zakonskog minimuma, tužilaštvo da uloži žalbu"
+  "NVO: Kazna Kurtaju ispod zakonskog minimuma, tužilaštvo da uloži žalbu",
+  "POZIV TUŽILAŠTU DA ULOŽI ŽALBU: Srpski civilni sektor sa KiM o presudi Kurtaju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +97,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
