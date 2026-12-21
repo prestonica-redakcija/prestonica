@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/biznis/biznis-vesti/256684/kursna-lista-nbs-za-16-decembar/vest": "2026-12-16T04:10:27.196101+00:00",
   "https://www.telegraf.rs/vesti/srbija/4452533-ujutro-oblacno-i-hladno-tokom-dana-pretezno-suncano-i-toplije-temperatura-do-13-stepeni": "2026-12-16T04:25:12.044739+00:00",
   "https://www.kurir.rs/vesti/beograd/10192370/sednica-skupstine-grada-beograda-u-nedelju-20-decembra": "2026-12-16T04:25:12.044739+00:00",
   "https://www.espreso.co.rs/vesti/beograd/1635046/iskljucenje-struje-za-16-decembar-2026": "2026-12-16T04:40:11.698355+00:00",
@@ -9201,7 +9200,11 @@
   "https://www.tanjug.rs/sport/ostali-sportovi/308062/francuski-skijas-azolan-zatrazio-da-mu-se-oduzme-osvojeno-drugo-mesto-u-slalomu/vest": "2026-12-21T03:36:43.032127+00:00",
   "https://www.telegraf.rs/sport/ostali-sportovi/4455192-presedan-skijas-trazio-da-mu-se-oduzme-osvojeno-drugo-mesto": "2026-12-21T03:36:43.032127+00:00",
   "https://www.euronews.rs/biznis/novac/257359/kurs-evra-i-dolara-za-ponedeljak/vest": "2026-12-21T04:06:50.118511+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4455165-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-21T04:06:50.118511+00:00"
+  "https://www.telegraf.rs/vesti/srbija/4455165-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-21T04:06:50.118511+00:00",
+  "https://nova.rs/magazin/vremenska-prognoza/vremeska-prognoza-za-ponedeljak-21-decembar/": "2026-12-21T04:21:45.378913+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4455222-danas-veoma-toplo-ali-i-kisovito-ocekuju-se-olujni-udari-vetra-temperatura-do-20-stepeni": "2026-12-21T04:21:45.378913+00:00",
+  "https://www.espreso.co.rs/vesti/drustvo/1635886/vremenska-prognoza-za-21-decembar-2026": "2026-12-21T04:21:45.378913+00:00",
+  "https://www.kurir.rs/vesti/srbija/10197502/besplatni-pregledi-u-subotici-nastavljaju-se-u-februaru": "2026-12-21T04:21:45.378913+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9209,12 +9212,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-20T11:33+00:00",
-   "novih": 8,
-   "ukupno": 13778,
-   "sekundi": 448.6
-  },
   {
    "vreme": "2026-12-20T11:49+00:00",
    "novih": 8,
@@ -9568,6 +9565,12 @@
    "novih": 0,
    "ukupno": 14086,
    "sekundi": 265.7
+  },
+  {
+   "vreme": "2026-12-21T04:28+00:00",
+   "novih": 1,
+   "ukupno": 14087,
+   "sekundi": 422.0
   }
  ],
  "licnosti_foto": {
@@ -12969,7 +12972,7 @@
    "slug": "vestak-o-nalazima-u-takozvanom-autu-smrti-sudija-procitala-8omwaumsdbi"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -13099,23 +13102,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "bibislav": {
     "since_id": "2133890201281847461",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "savomanojlovic": {
     "since_id": "2134555874366517665",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "zdravkoponos": {
     "since_id": "2134012219872415843",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "pavlegrbovic": {
     "since_id": "2134784244086108328",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "avucic": {
     "since_id": "2134185531437130239",
@@ -13131,7 +13134,7 @@
    },
    "sns_srbija": {
     "since_id": "2134761691850399873",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "vlada_srbije": {
     "since_id": null,
@@ -13191,7 +13194,7 @@
    },
    "acasapic": {
     "since_id": null,
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "borkostef": {
     "since_id": "2134385333793964134",
@@ -13203,11 +13206,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2134754734569406642",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
@@ -13215,15 +13218,15 @@
    },
    "srdjanmil037": {
     "since_id": "2131751772674769126",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "zoranlutovac": {
     "since_id": "2134748883632746582",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "pajticbojan": {
     "since_id": "2129383295494336781",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "n_zelenovic": {
     "since_id": "2134257289611608567",
@@ -13231,35 +13234,35 @@
    },
    "boskoobradovic": {
     "since_id": "2134622346518450475",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "sasaradulovich": {
     "since_id": "2134697160796999997",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "zaklina_prva": {
     "since_id": "2134221666247139431",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "stevanoccrp": {
     "since_id": "2134631282168549391",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "igorbrakus": {
     "since_id": "2130814483782148326",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "radoholicar": {
     "since_id": "2133679411048407485",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "borakonj": {
     "since_id": "2134809275104956843",
@@ -13267,7 +13270,7 @@
    },
    "narodnipokrets": {
     "since_id": "2133976151441936448",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "direktnors": {
     "since_id": "2134749080387821892",
@@ -13335,11 +13338,11 @@
    },
    "nedeljniknin": {
     "since_id": "2134725526925492262",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "trajkovic_rada": {
     "since_id": "2133910181826171263",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "stateinl": {
     "since_id": "2130314803008745601",
@@ -13355,19 +13358,19 @@
    },
    "zatrijebacki": {
     "since_id": "2134690226228662411",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "srbininfo": {
     "since_id": "2134813114675978629",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "mfaserbia": {
     "since_id": "2134617768049737876",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "izlaz_dot_com": {
     "since_id": "2134774604455465077",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "tihinavezi": {
     "since_id": "2134781547593216288",
@@ -13375,11 +13378,11 @@
    },
    "relativizacija": {
     "since_id": "2134733985259602097",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "seanmilanovic": {
     "since_id": "2134775582278009151",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "masinars": {
     "since_id": "2134761139074425169",
@@ -13387,7 +13390,7 @@
    },
    "claudedevs": {
     "since_id": "2134051927558324657",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -13407,43 +13410,43 @@
    },
    "tahirtblo": {
     "since_id": "2134766079146594765",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "brandonbutch": {
     "since_id": "2133971277677212145",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "blokadahf": {
     "since_id": null,
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "blokada_mfub": {
     "since_id": "2133879962079818178",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "blokadamatf": {
     "since_id": null,
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "blokadaraf": {
     "since_id": "2134763427989983514",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "mz_novog_sada": {
     "since_id": "2134746649931157966",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    },
    "platformazasrb": {
     "since_id": "2134724612919304297",
-    "t": 1797823314.1041262
+    "t": 1797826943.583544
    }
   },
   "posts": [
@@ -88724,7 +88727,7 @@
   "yt": "Z-Z0iSO8uLo",
   "live": "none",
   "naslov": "Konferencija za novinare narodnog poslanika Milenka Jovanova 20.12.2026.",
-  "provereno": "2026-12-21T04:08:06.226647+00:00",
+  "provereno": "2026-12-21T04:23:24.373074+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-20T16:35:16+00:00",

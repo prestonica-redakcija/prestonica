@@ -43,7 +43,7 @@
   "olujni vetar srbija"
  ],
  "published": "2026-12-20T20:16:01.929841+00:00",
- "updated": "2026-12-20T21:45:39.723536+00:00",
+ "updated": "2026-12-21T04:21:45.378913+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -62,12 +62,26 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1635949/olujni-udari-vetra-od-80-km-h-prete-srbiji",
    "title": "Olujni udari vetra od 80 km/h prete Srbiji: Evo kada će kiša zahvatiti celu zemlju",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/vremeska-prognoza-za-ponedeljak-21-decembar/",
+   "title": "Danas pretežno oblačno, kišno i toplo, do 19 stepeni",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4455222-danas-veoma-toplo-ali-i-kisovito-ocekuju-se-olujni-udari-vetra-temperatura-do-20-stepeni",
+   "title": "Danas veoma toplo, ali i kišovito: Očekuju se olujni udari vetra! Temperatura do 20 stepeni",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "OLUJNI UDARI VETRA PREKO 80 KM/H, A TEMPERATURE KAO U PROLEĆE! Srbija među najtoplijima u Evropi pred početak zime - evo kad stižu obilna kiša i zahlađenje!",
   "Nakon prolećnih 20 stepeni, temperatura pada za 15: Početak zime donosi Srbiji zahlađenje, kišu i sneg",
-  "Olujni udari vetra od 80 km/h prete Srbiji: Evo kada će kiša zahvatiti celu zemlju"
+  "Olujni udari vetra od 80 km/h prete Srbiji: Evo kada će kiša zahvatiti celu zemlju",
+  "Danas pretežno oblačno, kišno i toplo, do 19 stepeni",
+  "Danas veoma toplo, ali i kišovito: Očekuju se olujni udari vetra! Temperatura do 20 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -103,6 +117,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
