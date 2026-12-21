@@ -34,17 +34,24 @@
   "narodna banka srbije kurs"
  ],
  "published": "2026-12-21T05:07:09.019237+00:00",
- "updated": "2026-12-21T05:07:09.019237+00:00",
+ "updated": "2026-12-21T07:37:08.300228+00:00",
  "sources": [
   {
    "name": "Espreso",
    "url": "https://www.espreso.co.rs/vesti/ekonomija/1635859/kurs-evra-za-ponedeljak-21-decembar-2026",
    "title": "Evo šta će se danas desiti sa evrom: NBS objavila zvaničnu informaciju za 21. decembar",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4455332-nbs-objavila-zvanicni-srednji-kurs-dinara-za-danas-21-decembar",
+   "title": "NBS objavila zvanični srednji kurs dinara za danas: 21. decembar",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Evo šta će se danas desiti sa evrom: NBS objavila zvaničnu informaciju za 21. decembar"
+  "Evo šta će se danas desiti sa evrom: NBS objavila zvaničnu informaciju za 21. decembar",
+  "NBS objavila zvanični srednji kurs dinara za danas: 21. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,5 +86,7 @@
   "t": "2026-12-21T07:10:27.759323+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
