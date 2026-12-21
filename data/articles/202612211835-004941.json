@@ -43,7 +43,7 @@
   "barič istraga eksplozija uzrok"
  ],
  "published": "2026-12-21T17:35:53.060019+00:00",
- "updated": "2026-12-21T18:52:21.800612+00:00",
+ "updated": "2026-12-21T19:52:11.674602+00:00",
  "sources": [
   {
    "name": "N1",
@@ -62,12 +62,19 @@
    "url": "https://www.telegraf.rs/4455841-radic-o-eksploziji-u-baricu-ako-je-zaista-gru-to-uradio-srbija-bi-mogla-biti-prinudjena-na-radikalan-zaokret",
    "title": "Radić o eksploziji u Bariču: Ako je zaista GRU to uradio, Srbija bi mogla biti prinuđena na radikalan zaokret",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/295581/radic-ako-je-zaista-gru-to-uradio-srbija-bi-mogla-biti-prinudjena-na-radikalan-zaokret/vest",
+   "title": "Radić: \"Ako je zaista GRU to uradio, Srbija bi mogla biti prinuđena na radikalan zaokret\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Radić: Ako se potvrde navodi Njujork tajmsa o Bariču, Srbija bi mogla biti pred radikalnim spoljnopolitičkim zaokretom",
   "Radić: Ako se potvrde navodi Njujork tajmsa o Bariču, Srbija bi mogla biti pred radikalnim spoljnopolitičkim zaokretom",
-  "Radić o eksploziji u Bariču: Ako je zaista GRU to uradio, Srbija bi mogla biti prinuđena na radikalan zaokret"
+  "Radić o eksploziji u Bariču: Ako je zaista GRU to uradio, Srbija bi mogla biti prinuđena na radikalan zaokret",
+  "Radić: \"Ako je zaista GRU to uradio, Srbija bi mogla biti prinuđena na radikalan zaokret\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -112,6 +119,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
