@@ -20,6 +20,12 @@ jobs:
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose ps && docker compose logs --tail ${REDOVA//[^0-9]/} 2>&1 | grep -v -i 'dbus\|gpu\|fontconfig' ; ls -la /opt/prestonica/tv; docker compose exec -T tv sh -c 'ls -R /data/dnevnik | head -40; df -h /data | tail -1'" \
             | sed -E 's/(key=|xi-api-key[": ]+|live2\/)[A-Za-z0-9_-]+/\1***/g'
+      - name: Privremeno - kraj Odbora za KiM
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cd /opt/prestonica/tv/podaci && T=$(date +%Y%m%d-%H%M) && [ -f rucno.json ] && mv rucno.json rucno-$T.json && echo "arhivirano rucno-$T.json"; ls rucno* ; sleep 150; python3 -c "import json;s=json.load(open(\"stanje.json\"));print(s.get(\"stanje\"),(s.get(\"dogadjaj\") or {}).get(\"naslov\"))"; tail -5 odlozeno-postavljanje.log; cd .. && docker compose ps tv && docker compose logs --since 10m tv 2>&1 | grep -E " INFO | WARNING " | grep -iE "Skupština|Konkurencija|Raspored|Snimam|petlja" | tail -20'
       - name: Zvuk i opterećenje
         if: ${{ inputs.zvuk == 'da' }}
         env:
