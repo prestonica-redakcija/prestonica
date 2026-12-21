@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://biznis.telegraf.rs/info-biz/4452523-srednji-kurs-dinara-za-evro-u-sredu-1177860-dinara": "2026-12-16T02:11:37.161907+00:00",
   "https://www.telegraf.rs/vesti/srbija/4452525-izmene-saobracaja-do-17-decembra-zbog-radova-od-petlje-sirig-do-petlje-nsad-sever": "2026-12-16T02:41:13.066208+00:00",
   "https://www.kurir.rs/planeta/10192979/finska-menja-ustav-kako-bi-ojacala-ovlasc-enja-svojih-obavestajnih-sluzbi": "2026-12-16T03:10:53.765078+00:00",
   "https://www.telegraf.rs/vesti/svet/4452548-finska-menja-pravila-zbog-rusije-obavestajne-sluzbe-dobijaju-znatno-veca-ovlascenja": "2026-12-16T03:10:53.765078+00:00",
@@ -9209,12 +9208,6 @@
  "fokus": [],
  "runs": [
   {
-   "vreme": "2026-12-20T09:32+00:00",
-   "novih": 7,
-   "ukupno": 13721,
-   "sekundi": 410.3
-  },
-  {
    "vreme": "2026-12-20T09:48+00:00",
    "novih": 10,
    "ukupno": 13731,
@@ -9567,6 +9560,12 @@
    "novih": 0,
    "ukupno": 14085,
    "sekundi": 247.2
+  },
+  {
+   "vreme": "2026-12-21T02:27+00:00",
+   "novih": 0,
+   "ukupno": 14085,
+   "sekundi": 387.5
   }
  ],
  "licnosti_foto": {
@@ -13056,7 +13055,8 @@
    "blokadamatf": "1885645331624243200",
    "fasperublokadi": "1916949594660855808",
    "blokadaraf": "1901264823926575104",
-   "mz_novog_sada": "2014287116990087168"
+   "mz_novog_sada": "2014287116990087168",
+   "platformazasrb": "1915125230294503424"
   },
   "poslednji": {
    "miikialeksic": {
@@ -13089,23 +13089,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "bibislav": {
     "since_id": "2133890201281847461",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "savomanojlovic": {
     "since_id": "2134555874366517665",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "zdravkoponos": {
     "since_id": "2134012219872415843",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "pavlegrbovic": {
     "since_id": "2134784244086108328",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "avucic": {
     "since_id": "2134185531437130239",
@@ -13121,7 +13121,7 @@
    },
    "sns_srbija": {
     "since_id": "2134761691850399873",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "vlada_srbije": {
     "since_id": null,
@@ -13181,7 +13181,7 @@
    },
    "acasapic": {
     "since_id": null,
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "borkostef": {
     "since_id": "2134385333793964134",
@@ -13193,11 +13193,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2134754734569406642",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
@@ -13205,15 +13205,15 @@
    },
    "srdjanmil037": {
     "since_id": "2131751772674769126",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "zoranlutovac": {
     "since_id": "2134748883632746582",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "pajticbojan": {
     "since_id": "2129383295494336781",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "n_zelenovic": {
     "since_id": "2134257289611608567",
@@ -13221,35 +13221,35 @@
    },
    "boskoobradovic": {
     "since_id": "2134622346518450475",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "sasaradulovich": {
     "since_id": "2134697160796999997",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "zaklina_prva": {
     "since_id": "2134221666247139431",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "stevanoccrp": {
     "since_id": "2134631282168549391",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "igorbrakus": {
     "since_id": "2130814483782148326",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "radoholicar": {
     "since_id": "2133679411048407485",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "borakonj": {
     "since_id": "2134809275104956843",
@@ -13257,7 +13257,7 @@
    },
    "narodnipokrets": {
     "since_id": "2133976151441936448",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "direktnors": {
     "since_id": "2134749080387821892",
@@ -13325,11 +13325,11 @@
    },
    "nedeljniknin": {
     "since_id": "2134725526925492262",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "trajkovic_rada": {
     "since_id": "2133910181826171263",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "stateinl": {
     "since_id": "2130314803008745601",
@@ -13345,19 +13345,19 @@
    },
    "zatrijebacki": {
     "since_id": "2134690226228662411",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "srbininfo": {
     "since_id": "2134813114675978629",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "mfaserbia": {
     "since_id": "2134617768049737876",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "izlaz_dot_com": {
     "since_id": "2134774604455465077",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "tihinavezi": {
     "since_id": "2134781547593216288",
@@ -13365,11 +13365,11 @@
    },
    "relativizacija": {
     "since_id": "2134733985259602097",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "seanmilanovic": {
     "since_id": "2134775582278009151",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "masinars": {
     "since_id": "2134761139074425169",
@@ -13377,7 +13377,7 @@
    },
    "claudedevs": {
     "since_id": "2134051927558324657",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -13397,39 +13397,43 @@
    },
    "tahirtblo": {
     "since_id": "2134766079146594765",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "brandonbutch": {
     "since_id": "2133971277677212145",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "blokadahf": {
     "since_id": null,
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "blokada_mfub": {
     "since_id": "2133879962079818178",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "blokadamatf": {
     "since_id": null,
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "blokadaraf": {
     "since_id": "2134763427989983514",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
    },
    "mz_novog_sada": {
     "since_id": "2134746649931157966",
-    "t": 1797816104.4933898
+    "t": 1797819709.2576087
+   },
+   "platformazasrb": {
+    "since_id": "2134724612919304297",
+    "t": 1797819709.2576087
    }
   },
   "posts": [
@@ -14083,6 +14087,22 @@
     "vest": "202612201919-ddd627"
    },
    {
+    "id": "2134724612919304297",
+    "x": "PlatformaZaSRB",
+    "ime": "Платформа За Србију 🇷🇸",
+    "grupa": "",
+    "uloga": "",
+    "text": "Ко пали по Србији? https://t.co/XSBAcyXs8t https://t.co/9OP2ZYUaNn",
+    "published": "2026-12-20T18:56:23.000+00:00",
+    "lajk": 21,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2134724512553824256/img/OiWSCXpEqhoiTeA5.jpg"
+    ],
+    "prikazi": false,
+    "rubrika": "politika",
+    "tema": "Pitanje ko pali po Srbiji, bez jasnog sadržaja"
+   },
+   {
     "id": "2134724272345993387",
     "x": "izlaz_dot_com",
     "ime": "IZLAZ.com",
@@ -14462,6 +14482,22 @@
     "tema": "Kritika Vučića zbog optužbi studenata za strani uticaj"
    },
    {
+    "id": "2134683541397262694",
+    "x": "PlatformaZaSRB",
+    "ime": "Платформа За Србију 🇷🇸",
+    "grupa": "",
+    "uloga": "",
+    "text": "@vpavicevic Човече, профа ваш профа, предлаже пуно преиспитивање деловања Драгане Марковић од 2015\n3/3 https://t.co/gNgpJoexbX",
+    "published": "2026-12-20T16:13:11.000+00:00",
+    "lajk": 7,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2134683465316450304/img/TH7IySnJjjh34mzG.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Profesor predlaže preispitivanje delovanja Dragane Marković od 2015"
+   },
+   {
     "id": "2134682340328632572",
     "x": "LaziDetektor",
     "ime": "DETEKTOR LAŽI",
@@ -14731,6 +14767,22 @@
     "vest": "202612201326-af9964"
    },
    {
+    "id": "2134652418923360333",
+    "x": "PlatformaZaSRB",
+    "ime": "Платформа За Србију 🇷🇸",
+    "grupa": "",
+    "uloga": "",
+    "text": "@vpavicevic Драгана Марковић је као директорка Пореске управе за потребе Вучићеве странке, за изборе 25. октобра, сакупила 17.000 капиларних гласова\n2/3 https://t.co/Z714nOoPCO",
+    "published": "2026-12-20T14:09:31.000+00:00",
+    "lajk": 12,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2134652053687349248/img/yQ5WUurEnkqABtI2.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Tvrdnja da je Dragana Marković sakupila 17.000 kapilarnih glasova"
+   },
+   {
     "id": "2134651330627047934",
     "x": "DirektnoRS",
     "ime": "Direktno",
@@ -14742,6 +14794,22 @@
     "prikazi": true,
     "rubrika": "politika",
     "tema": "Čupić prijavio imovinu, odbačene priče o sedam stanova"
+   },
+   {
+    "id": "2134651231050367252",
+    "x": "PlatformaZaSRB",
+    "ime": "Платформа За Србију 🇷🇸",
+    "grupa": "",
+    "uloga": "",
+    "text": "Деловање директорке Пореске управе Драгане Марковић\nСледи низ 👇\n1/3 https://t.co/EKpuWN0NLF https://t.co/9OP2ZYUICV",
+    "published": "2026-12-20T14:04:48.000+00:00",
+    "lajk": 26,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2134649188323352577/img/BGjV817iEwFJ2KPL.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Delovanje direktorke Poreske uprave Dragane Marković, nit objava"
    },
    {
     "id": "2134650649648218159",
@@ -15442,6 +15510,22 @@
     "prikazi": false,
     "rubrika": "drustvo",
     "tema": "Istorijska šala o okupaciji Cetinja 1917"
+   },
+   {
+    "id": "2134583014038319197",
+    "x": "PlatformaZaSRB",
+    "ime": "Платформа За Србију 🇷🇸",
+    "grupa": "",
+    "uloga": "",
+    "text": "Ракију пијте као лек! https://t.co/N97yqJwar0 https://t.co/zhlMpvdWIL",
+    "published": "2026-12-20T09:33:43.000+00:00",
+    "lajk": 35,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2134582852201099264/img/6xNvkZsq9l0h_BRN.jpg"
+    ],
+    "prikazi": false,
+    "rubrika": "drustvo",
+    "tema": "Rakija kao lek, bez jasnog javnog značaja"
    },
    {
     "id": "2134582085675327661",
@@ -25040,78 +25124,15 @@
     "rubrika": "politika",
     "tema": "CRTA analiza troškova izborne kampanje, link ka sajtu",
     "vest": "202612171510-d720f6"
-   },
-   {
-    "id": "2133549897517285532",
-    "x": "CRTArs",
-    "ime": "CRTA",
-    "grupa": "",
-    "uloga": "",
-    "text": "Sada bi Agencija za sprečavanje korupcije morala da proveri da li su učesnici u izborima prijavili tačne podatke i da li su troškovi u skladu sa zakonom.\n\nZa kampanju 2023. ta agencija nije našla nepravilnosti u izveštajima SNS iako su i tada razlike između preliminarnog i",
-    "published": "2026-12-17T13:08:29.000+00:00",
-    "lajk": 8,
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "CRTA: Agencija za sprečavanje korupcije treba da proveri izveštaje",
-    "vest": "202612171510-d720f6"
-   },
-   {
-    "id": "2133549894954606656",
-    "x": "CRTArs",
-    "ime": "CRTA",
-    "grupa": "",
-    "uloga": "",
-    "text": "❗️Zakon kaže da je prekoračenje limita prekršaj.\n\nKazna za stranku je od 200 hiljada do 2 miliona dinara.\n\nNajviša kazna je, dakle, oko pola procenta iznosa za koji je limit prekoračen.",
-    "published": "2026-12-17T13:08:29.000+00:00",
-    "lajk": 9,
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "CRTA: prekoračenje limita je prekršaj, visine kazni",
-    "vest": "202612171510-d720f6"
-   },
-   {
-    "id": "2133549892236607943",
-    "x": "CRTArs",
-    "ime": "CRTA",
-    "grupa": "",
-    "uloga": "",
-    "text": "Preliminarni izveštaj SNS koji je Agenciji za sprečavanje korupcije  podnet nekoliko dana pre izbora, bitno se razlikuje od finalnog.\n\nU finalnom su prikazani troškovi koji su šest puta viši.\n\nStudentska lista je na koncu prijavila 2,2 puta višu potrošnju nego uoči izbora.\n\nSPS u",
-    "published": "2026-12-17T13:08:28.000+00:00",
-    "lajk": 11,
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "CRTA: preliminarni i finalni izveštaj SNS o troškovima se razlikuju",
-    "vest": "202612171510-d720f6"
-   },
-   {
-    "id": "2133549890248520095",
-    "x": "CRTArs",
-    "ime": "CRTA",
-    "grupa": "",
-    "uloga": "",
-    "text": "👉 Polovinu potrošnje SNS je pokrio budžetskim novcem za izbornu kampanju, a polovinu je prebacio sa redovnog računa stranke koji se puni uglavnom dotacijama iz budžeta.\n\n👉 I SPS je trošio isključivo sredstva iz državnog budžeta.\n\n👉 Studentskoj listi je oko 28.400 građana",
-    "published": "2026-12-17T13:08:27.000+00:00",
-    "lajk": 12,
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "CRTA: način finansiranja kampanja SNS, SPS i Studentske liste",
-    "vest": "202612171510-d720f6"
-   },
-   {
-    "id": "2133549379432628673",
-    "x": "SasaRadulovich",
-    "ime": "Saša Radulović",
-    "grupa": "opozicija",
-    "uloga": "Dosta je bilo",
-    "text": "Студентски покрет је победио на изборима и добио огромну подршку бирача зато што је окупио и национално и грађанско, и десничаре и левичаре са јасним заједничким циљем: да се сруши батинашко, кормпирано СНС зло које је уништавало све државне и националне интересе зарад својих https://t.co/3gkBKkTx1s",
-    "published": "2026-12-17T13:06:26.000+00:00",
-    "lajk": 99,
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "Radulović o Studentskom pokretu i pobedi na izborima"
    }
   ],
   "pratim": [
+   {
+    "x": "PlatformaZaSRB",
+    "ime": "Платформа За Србију 🇷🇸",
+    "grupa": "",
+    "uloga": ""
+   },
    {
     "x": "BrandonButch",
     "ime": "Brandon Butch",
@@ -25509,7 +25530,7 @@
     "uloga": ""
    }
   ],
-  "pratim_t": 1797732821.4349122,
+  "pratim_t": 1797819709.0833669,
   "profil": {
    "markodjuric": {
     "img": "https://pbs.twimg.com/profile_images/1707667706005106688/zQTpxjeE_200x200.jpg",
@@ -25930,6 +25951,11 @@
     "img": "https://pbs.twimg.com/profile_images/2098674044698828800/GAUWrD4P_200x200.jpg",
     "ime_x": "Mreža zborova Novog Sada",
     "t": 1797714936.8508854
+   },
+   "platformazasrb": {
+    "img": "https://pbs.twimg.com/profile_images/2099986458966724608/VedAOGh8_200x200.jpg",
+    "ime_x": "Платформа За Србију 🇷🇸",
+    "t": 1797819709.256486
    }
   }
  },
@@ -73893,11 +73919,101 @@
     "ostrina": 453.1,
     "razlog": ""
    }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1546593064-053d21199be1?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8c25vd3klMjBtb3VudGFpbiUyMHZpbGxhZ2UlMjB3aW50ZXIlMjBob2xpZGF5fGVufDF8MHx8fDE3OTY2MjAwNTl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797819681.4383519,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1199,
+    "ostrina": 2569.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Angel%2C_Louis_Armstrong_%282002%29%2C_Blok_45%2C_Novi_Beograd.jpg/1920px-Angel%2C_Louis_Armstrong_%282002%29%2C_Blok_45%2C_Novi_Beograd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797819681.97615,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1440,
+    "ostrina": 6062.9,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1554068865-24cecd4e34b8?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwcGxheWVyJTIwc2VydmUlMjBtYXRjaHxlbnwxfDB8fHwxNzk2NjIwMDc2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797819682.1454418,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 661.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/flagged/photo-1550413231-202a9d53a331?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBzdHJpa2VyJTIwaW5qdXJlZCUyMHN0YWRpdW18ZW58MXwwfHx8MTc5NjYyMDAxM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797819682.2488384,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 10391.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1626003573503-2e088d82c647?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGFyZW5hJTIwZ2FtZSUyMGluanVyeXxlbnwxfDB8fHwxNzk2NjE5MTI4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797819682.3800848,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 4609.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1639335875048-a14e75abc083?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8d2F0ZXIlMjBwaXBlJTIwcmVwYWlyJTIwc3RyZWV0JTIwd29ya3N8ZW58MXwwfHx8MTc5NjYxODIyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797819682.657591,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1365.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1590763022911-5a8a716cc082?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8d29tYW4lMjBtb3RvcmN5Y2xlJTIwcmlkZXIlMjBJcmFufGVufDF8MHx8fDE3OTY2MTgyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797819682.7743742,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 2878.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1546512347-b93b3f59e231?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y2hpbGRyZW4lMjBOZXclMjBZZWFyJTIwZ2lmdCUyMHBhY2thZ2VzfGVufDF8MHx8fDE3OTY2MTczNTZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797819683.2337239,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1827.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1768385592680-9c6572088ac5?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZnJvc3QlMjB3aW50ZXIlMjBtb3JuaW5nJTIwcm9hZHxlbnwxfDB8fHwxNzk2NjE3MzQzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797819683.617776,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 546.5,
+    "razlog": ""
+   }
   }
  },
  "x_objave": {
   "nalog": "Prestonicars",
-  "nalog_t": 1797732831.4747896,
+  "nalog_t": 1797819732.4949276,
   "objavljeno": [
    "202611121347-1c4e1c",
    "202611121900-700450",
@@ -88580,7 +88696,7 @@
   "yt": "Z-Z0iSO8uLo",
   "live": "none",
   "naslov": "Konferencija za novinare narodnog poslanika Milenka Jovanova 20.12.2026.",
-  "provereno": "2026-12-21T02:07:34.272302+00:00",
+  "provereno": "2026-12-21T02:22:42.599353+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-20T16:35:16+00:00",
