@@ -34,11 +34,11 @@ uvek python3 cuvar_slike.py &
 
 # slika + zvuk -> YouTube. Ključni kadar na 2 s (YouTube preporuka), 30 fps.
 # Isti kodirani signal ide i na udp://127.0.0.1:5000: odatle ga dogadjaji.py prosleđuje na prenos događaja
-# (bez ponovnog kodiranja). Ako niko ne sluša, UDP paketi se samo bacaju; 24/7 prenos to ne oseti.
+# (bez ponovnog kodiranja), a na udp://127.0.0.1:5001 za prenos na X (x_prenos.py). Ako niko ne sluša, UDP paketi se samo bacaju; 24/7 prenos to ne oseti.
 uvek ffmpeg -nostdin -loglevel warning \
   -thread_queue_size 1024 -f x11grab -draw_mouse 0 -video_size 1920x1080 -framerate 30 -i :99.0 \
   -thread_queue_size 1024 -f pulse -i tv.monitor \
   -map 0:v -map 1:a -af "alimiter=limit=0.94:level=disabled" \
   -c:v libx264 -preset veryfast -tune zerolatency -pix_fmt yuv420p -b:v "$BITRATE" -maxrate "$BITRATE" -bufsize 12000k \
   -g 60 -keyint_min 60 -sc_threshold 0 -c:a aac -b:a 160k -ar 48000 -ac 2 -flags +global_header \
-  -f tee "[f=flv:onfail=abort]$RTMP|[f=mpegts:onfail=ignore:bsfs/v=h264_mp4toannexb]udp://127.0.0.1:5000?pkt_size=1316"
+  -f tee "[f=flv:onfail=abort]$RTMP|[f=mpegts:onfail=ignore:bsfs/v=h264_mp4toannexb]udp://127.0.0.1:5000?pkt_size=1316|[f=mpegts:onfail=ignore:bsfs/v=h264_mp4toannexb]udp://127.0.0.1:5001?pkt_size=1316"
