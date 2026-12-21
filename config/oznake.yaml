@@ -6,6 +6,11 @@
 #    YouTube:    @kanal u opisu Shorta (youtube)
 #  PRAVILO: upisuje se SAMO zvaničan, proveren nalog. Nalog koji nije proveren ostaje prazan (null),
 #  i tada objava nosi samo heštag. Nikad ne pogađaj ime naloga.
+#  INSTAGRAM KOLABORACIJA (Daniel, 21.12.2026: "uvek treba da se taguje i da se pošalje kolaboracija tamo da ima
+#  smisla"): uz oznaku ide i poziv na kolaboraciju osobi, njenoj stranci i ustanovi (najviše 3, Instagram limit).
+#  stranka = ime stranke iz ovog spiska; dobija oznaku uz osobu i kad se u vesti ne pominje.
+#  vrsta: ustanova = poziv ide tek posle ljudi i stranaka. kolaboracija_kad = uži koreni za poziv od korena za oznaku.
+#  ne = fraze koje nisu ta osoba. Prezime uz tuđe lično ime (Nikola Vučević) alat sam preskače.
 #  kljucne = koreni reči bez kvačica, malim slovima; svaka reč korena hvata do 3 slova nastavka (padeži:
 #  Vučić, Vučića, Vučiću), ali ne duža imena (Vučićević nije Vučić). Koren od 3 slova ili kraći (sns, eu)
 #  mora biti cela reč.
@@ -15,73 +20,151 @@
 # =====================================================================
 oznake:
   # --- vlast ---
-  - {ime: Aleksandar Vučić, kljucne: [vucic, predsednik srbij], hes: Vučić, x: avucic, instagram: buducnostsrbijeav,
-     izvor: "IG: zvaničan profil predsednika po FPN/N1 analizama"}
-  - {ime: Ana Brnabić, kljucne: [brnabic], hes: Brnabić, x: anabrnabic, instagram: anabrnabic,
+  - {ime: Aleksandar Vučić, kljucne: [vucic], hes: Vučić, x: avucic, instagram: avucic,
+     stranka: Srpska napredna stranka, izvor: "IG: plava kvačica, 337 hilj. pratilaca, provereno 21.12.2026"}
+  - {ime: Ana Brnabić, kljucne: [brnabic], hes: Brnabić, x: anabrnabic, instagram: anabrnabic, stranka: Srpska napredna stranka,
      izvor: "IG: plava kvačica, 71 hilj. pratilaca, provereno 16.12.2026"}
-  - {ime: Miloš Vučević, kljucne: [vucevic], hes: Vučević, x: milos_vucevic}
+  - {ime: Miloš Vučević, kljucne: [vucevic], hes: Vučević, x: milos_vucevic, instagram: milosvucevic, stranka: Srpska napredna stranka,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
   - {ime: Marko Đurić, kljucne: [marko djuric], hes: Đurić, x: markodjuric}
-  - {ime: Nemanja Starović, kljucne: [starovic], hes: Starović, x: nstarovic}
-  - {ime: Milenko Jovanov, kljucne: [milenko jovanov], hes: Jovanov, x: MilenkoJovanov}
-  - {ime: Vladimir Orlić, kljucne: [orlic], hes: Orlić, x: Vladimir_Orlic}
-  - {ime: Aleksandar Šapić, kljucne: [sapic], hes: Šapić, x: AcaSapic}
-  - {ime: Siniša Mali, kljucne: [sinis mali, ministar finansij], hes: SinišaMali}
-  - {ime: Ivica Dačić, kljucne: [dacic], hes: Dačić}
-  - {ime: Dragan J. Vučićević, kljucne: [vucicevic], hes: Vučićević}
-  - {ime: Srpska napredna stranka, kljucne: [sns, srpsk naprednj, naprednjac, naprednjak], hes: SNS, x: sns_srbija}
-  - {ime: Vlada Srbije, kljucne: [vlad srbij, premijer], hes: VladaSrbije, x: Vlada_Srbije}
+  - {ime: Nemanja Starović, kljucne: [starovic], hes: Starović, x: nstarovic, instagram: starovicn, stranka: Srpska napredna stranka,
+     izvor: "IG: objave potvrđuju, provereno 21.12.2026"}
+  - {ime: Milenko Jovanov, kljucne: [milenko jovanov], ne: [milenko jovanovic], hes: Jovanov, x: MilenkoJovanov, instagram: milenko_jovanov, stranka: Srpska napredna stranka,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Vladimir Orlić, kljucne: [orlic], hes: Orlić, x: Vladimir_Orlic, instagram: vladimir_orlic, stranka: Srpska napredna stranka,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Aleksandar Šapić, kljucne: [sapic], hes: Šapić, x: AcaSapic, instagram: gradonacelnikbg, stranka: Srpska napredna stranka,
+     izvor: "IG: zvaničan nalog gradonačelnika, link sa overenog acasapic, provereno 21.12.2026"}
+  - {ime: Siniša Mali, kljucne: [sinis mali, ministar finansij], hes: SinišaMali, instagram: mali_sinisa, stranka: Srpska napredna stranka,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Ivica Dačić, kljucne: [dacic], hes: Dačić, instagram: ivica.dacic.rs,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Dragan J. Vučićević, kljucne: [vucicevic], hes: Vučićević, instagram: djvucicevic,
+     izvor: "IG: objave potvrđuju, urednik Informera, provereno 21.12.2026"}
+  - {ime: Srpska napredna stranka, kljucne: [sns, srpsk naprednj, naprednjac, naprednjak], hes: SNS, x: sns_srbija, instagram: sns_srbija,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Vlada Srbije, kljucne: [vlad srbij], hes: VladaSrbije, x: Vlada_Srbije, vrsta: ustanova}
+  - {ime: Đuro Macut, kljucne: [macut, premijer srbij], hes: Macut, instagram: premijersrbije,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Nebojša Bakarec, kljucne: [bakarec], hes: Bakarec, instagram: bakarecn, stranka: Srpska napredna stranka,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Boris Bratina, kljucne: [boris bratin], hes: Bratina, instagram: zvanicnobratina,
+     izvor: "IG: zvaničan po opisu, provereno 21.12.2026"}
+  - {ime: Bogoljub Karić, kljucne: [bogoljub karic], hes: Karić, instagram: bogoljubkaric,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Milorad Dodik, kljucne: [dodik], hes: Dodik, instagram: mdodik.official,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
   # --- opozicija ---
-  - {ime: Miroslav Aleksić, kljucne: [aleksic], hes: Aleksić, x: MiikiAleksic}
-  - {ime: Narodni pokret Srbije, kljucne: [narodn pokret srbij, nps], hes: NPS, x: NarodniPokretS}
-  - {ime: Miloš Parandilović, kljucne: [parandilovic], hes: Parandilović, x: ParandilovicNLS}
-  - {ime: Novo lice Srbije, kljucne: [nov lic srbij, nls], hes: NLS}
-  - {ime: Dragan Đilas, kljucne: [djilas], hes: Đilas, x: DraganDjilas}
-  - {ime: Marinika Tepić, kljucne: [tepic], hes: Tepić, x: MarinikaTepic}
-  - {ime: Borko Stefanović, kljucne: [bork stefanovic], hes: BorkoStefanović, x: BorkoStef}
-  - {ime: Stranka slobode i pravde, kljucne: [ssp, strank slobod i pravd], hes: SSP}
-  - {ime: Dušan Nikezić, kljucne: [nikezic], hes: Nikezić, x: dusannikezic}
-  - {ime: Radomir Lazović, kljucne: [lazovic], hes: Lazović, x: RadomirLazovic}
-  - {ime: Biljana Đorđević, kljucne: [biljan djordjevic], hes: BiljanaĐorđević, x: Bibislav}
-  - {ime: Dobrica Veselinović, kljucne: [dobric veselinovic], hes: Veselinović, x: dobrinacelnik}
-  - {ime: Zeleno-levi front, kljucne: [zeleno lev front, zlf], hes: ZLF}
-  - {ime: Savo Manojlović, kljucne: [manojlovic], hes: Manojlović, x: SavoManojlovic}
-  - {ime: Zdravko Ponoš, kljucne: [ponos], hes: Ponoš, x: ZdravkoPonos}
-  - {ime: Pavle Grbović, kljucne: [grbovic], hes: Grbović, x: PavleGrbovic}
-  - {ime: Vuk Jeremić, kljucne: [vuk jeremic], hes: Jeremić, x: jeremic_vuk}
-  - {ime: Boris Tadić, kljucne: [boris tadic], hes: Tadić, x: BorisTadic58}
-  - {ime: Srđan Milivojević, kljucne: [srdjan milivojevic], hes: Milivojević, x: srdjanmil037}
+  - {ime: Miroslav Aleksić, kljucne: [aleksic], hes: Aleksić, x: MiikiAleksic, instagram: aleksic_miki, stranka: Narodni pokret Srbije,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Narodni pokret Srbije, kljucne: [narodn pokret srbij, nps], hes: NPS, x: NarodniPokretS, instagram: narodni.pokret.srbije,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Miloš Parandilović, kljucne: [parandilovic], hes: Parandilović, x: ParandilovicNLS, instagram: milos.parandilovic, stranka: Novo lice Srbije,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Novo lice Srbije, kljucne: [nov lic srbij, nls], hes: NLS, instagram: novolicesrbije,
+     izvor: "IG: zvanična stranica, link sa overenog naloga predsednika stranke, provereno 21.12.2026"}
+  - {ime: Dragan Đilas, kljucne: [djilas], hes: Đilas, x: DraganDjilas, instagram: djilas_dragan, stranka: Stranka slobode i pravde,
+     izvor: "IG: predsednik SSP u opisu, provereno 21.12.2026"}
+  - {ime: Marinika Tepić, kljucne: [tepic], hes: Tepić, x: MarinikaTepic, instagram: marinika.tepic, stranka: Stranka slobode i pravde,
+     izvor: "IG: 47 hilj. pratilaca, provereno 21.12.2026"}
+  - {ime: Borko Stefanović, kljucne: [bork stefanovic], hes: BorkoStefanović, x: BorkoStef, instagram: stefanovicborko, stranka: Stranka slobode i pravde,
+     izvor: "IG: objave potvrđuju, provereno 21.12.2026"}
+  - {ime: Stranka slobode i pravde, kljucne: [ssp, strank slobod i pravd], hes: SSP, instagram: slobodapravda,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Dušan Nikezić, kljucne: [nikezic], hes: Nikezić, x: dusannikezic, instagram: dusan.nikezic, stranka: Stranka slobode i pravde,
+     izvor: "IG: 4,9 hilj. pratilaca, provereno 21.12.2026"}
+  - {ime: Radomir Lazović, kljucne: [lazovic], hes: Lazović, x: RadomirLazovic, instagram: radomir.lazovic, stranka: Zeleno-levi front,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Biljana Đorđević, kljucne: [biljan djordjevic], hes: BiljanaĐorđević, x: Bibislav, instagram: bibislav, stranka: Zeleno-levi front,
+     izvor: "IG: isti nalog kao na X-u, provereno 21.12.2026"}
+  - {ime: Dobrica Veselinović, kljucne: [dobric veselinovic], hes: Veselinović, x: dobrinacelnik, instagram: dobricaveselinovic, stranka: Zeleno-levi front,
+     izvor: "IG: 6,5 hilj. pratilaca, provereno 21.12.2026"}
+  - {ime: Zeleno-levi front, kljucne: [zeleno lev front, zlf], hes: ZLF, instagram: zelenolevifront,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Savo Manojlović, kljucne: [manojlovic], hes: Manojlović, x: SavoManojlovic, instagram: savo_manojlovic, stranka: Kreni-promeni,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Zdravko Ponoš, kljucne: [zdravk ponos, general ponos], hes: Ponoš, x: ZdravkoPonos, instagram: general.ponos, stranka: Srbija centar,
+     izvor: "IG: 17 hilj. pratilaca, provereno 21.12.2026"}
+  - {ime: Pavle Grbović, kljucne: [grbovic], hes: Grbović, x: PavleGrbovic, instagram: pavlegrbovicc, stranka: Pokret slobodnih građana,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Vuk Jeremić, kljucne: [vuk jeremic], hes: Jeremić, x: jeremic_vuk, instagram: jeremic_vuk,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Boris Tadić, kljucne: [boris tadic], hes: Tadić, x: BorisTadic58, instagram: boris.tadic.serbia,
+     izvor: "IG: 5,8 hilj. pratilaca, provereno 21.12.2026"}
+  - {ime: Srđan Milivojević, kljucne: [srdjan milivojevic], hes: Milivojević, x: srdjanmil037, instagram: srdjan_milivojevic, stranka: Demokratska stranka,
+     izvor: "IG: objave potvrđuju, provereno 21.12.2026"}
   - {ime: Zoran Lutovac, kljucne: [lutovac], hes: Lutovac, x: ZoranLutovac}
-  - {ime: Nebojša Zelenović, kljucne: [zelenovic], hes: Zelenović, x: n_zelenovic}
-  - {ime: Boško Obradović, kljucne: [bosk obradovic], hes: Obradović, x: BoskoObradovic}
+  - {ime: Nebojša Zelenović, kljucne: [zelenovic], hes: Zelenović, x: n_zelenovic, instagram: nebojsa.zelenovic,
+     izvor: "IG: 6,8 hilj. pratilaca, provereno 21.12.2026"}
+  - {ime: Boško Obradović, kljucne: [bosk obradovic], hes: Obradović, x: BoskoObradovic, instagram: obradovic_bosko,
+     izvor: "IG: 19 hilj. pratilaca, provereno 21.12.2026"}
   - {ime: Miloš Jovanović, kljucne: [milos jovanovic], hes: MilošJovanović}
-  - {ime: Saša Radulović, kljucne: [sas radulovic], hes: Radulović, x: SasaRadulovich}
+  - {ime: Saša Radulović, kljucne: [sas radulovic], hes: Radulović, x: SasaRadulovich, instagram: sasaradulovich,
+     izvor: "IG: zvaničan po opisu, provereno 21.12.2026"}
   - {ime: Čedomir Jovanović, kljucne: [cedomir jovanovic, ced jovanovic], hes: ČedomirJovanović, x: Ceda_Jovanovic}
   - {ime: Ilija Srdanović, kljucne: [srdanovic], hes: Srdanović}
   - {ime: Dejan Šoškić, kljucne: [soskic], hes: Šoškić}
+  - {ime: Feđa Dimović, kljucne: [fedj dimovic, dimovic], hes: Dimović, instagram: fedjadimovic,
+     izvor: "IG: 64 hilj. pratilaca, poslanik, podelio naš stori 21.12., provereno 21.12.2026"}
+  - {ime: Branko Pavlović, kljucne: [brank pavlovic], hes: Pavlović, instagram: kojimputem,
+     izvor: "IG: objave potvrđuju, provereno 21.12.2026"}
+  - {ime: Kreni-promeni, kljucne: [kreni promeni], hes: KreniPromeni, instagram: kreni.promeni,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Srbija centar, kljucne: [srbij centar, srce ponos], hes: SRCE, instagram: srbijacentarsrce,
+     izvor: "IG: stranka po opisu, link srce-org.rs, provereno 21.12.2026"}
+  - {ime: Pokret slobodnih građana, kljucne: [pokret slobodnih gradjan, psg], hes: PSG, instagram: pokretslobodnih,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Demokratska stranka, kljucne: [demokratsk strank], hes: DS, instagram: demokrate,
+     izvor: "IG: zvaničan po opisu, provereno 21.12.2026"}
   # --- studenti, univerzitet, prosveta ---
   - {ime: Studenti u blokadi, kljucne: [student, studentsk, blokader],
-     hes: StudentiUBlokadi, x: studentblokade, instagram: studenti_u_blokadi,
+     hes: StudentiUBlokadi, x: studentblokade, instagram: studenti_u_blokadi, vrsta: ustanova,
+     kolaboracija_kad: [student u blokad, studentsk list, blokader],
      izvor: "IG: centralni profil studenata u blokadi po RSE i Vremenu"}
-  - {ime: Univerzitet u Beogradu, kljucne: [univerzitet u beograd, rektor, rektorat], hes: UniverzitetUBeogradu}
+  - {ime: Univerzitet u Beogradu, kljucne: [univerzitet u beograd, rektor, rektorat], hes: UniverzitetUBeogradu, instagram: univerzitetubeogradu, vrsta: ustanova,
+     izvor: "IG: zvaničan po opisu, provereno 21.12.2026"}
   - {ime: Fakultet dramskih umetnosti, kljucne: [fdu, fakultet dramsk umetnost], hes: FDU, x: sviublokade_fdu}
   - {ime: Univerzitet u Novom Sadu, kljucne: [univerzitet u nov sad], hes: UNS}
   - {ime: Prosvetari, kljucne: [prosvetar, nastavnik, nastavnic, ucitelj], hes: Prosveta}
   # --- institucije ---
   - {ime: Narodna skupština, kljucne: [narodn skupstin, skupstin srbij, narodn poslanik, narodn poslanic, parlament srbij],
-     hes: Skupština, youtube: ParlamentSrbija, izvor: "YT: zvaničan kanal Narodne skupštine Srbije (UCghngrfQwzJ4aaPZ-UgNIZQ), ne @NarodnaskupstinaRS"}
-  - {ime: MUP, kljucne: [mup, policij, ministarstv unutrasnj poslov], hes: MUP}
+     hes: Skupština, youtube: ParlamentSrbija, instagram: skupstina.rs, vrsta: ustanova,
+     izvor: "YT: zvaničan kanal Narodne skupštine Srbije (UCghngrfQwzJ4aaPZ-UgNIZQ), ne @NarodnaskupstinaRS; IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: MUP, kljucne: [mup, policij, ministarstv unutrasnj poslov], hes: MUP, instagram: mupsrbije, vrsta: ustanova,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
   - {ime: Tužilaštvo, kljucne: [tuzilast, tuzilac, tuzioc], hes: Tužilaštvo}
-  - {ime: Grad Beograd, kljucne: [grad beograd, gradsk vlast, gradonacelnik beograd, skupstin grad beograd], hes: Beograd}
+  - {ime: Grad Beograd, kljucne: [grad beograd, gradsk vlast, gradonacelnik beograd, skupstin grad beograd], hes: Beograd, instagram: grad_beograd, vrsta: ustanova,
+     izvor: "IG: zvaničan po opisu, provereno 21.12.2026"}
+  - {ime: Opština Obrenovac, kljucne: [obrenovac, obrenovcu, obrenovca, baric], hes: Obrenovac, instagram: opstina_obrenovac, vrsta: ustanova,
+     izvor: "IG: zvaničan nalog opštine (Barič je u opštini Obrenovac), provereno 21.12.2026"}
   - {ime: Novi Sad, kljucne: [nov sad, novosadsk], hes: NoviSad}
   - {ime: Kragujevac, kljucne: [kragujev], hes: Kragujevac}
   - {ime: Evropska unija, kljucne: [evropsk unij, eu, brisel, fon der lajen], hes: EU}
   - {ime: Kosovo, kljucne: [kosov, pristin, mitrovic, kurti], hes: Kosovo}
   - {ime: EPS, kljucne: [eps, elektroprivred], hes: EPS}
   - {ime: NIS, kljucne: [naftn industrij srbij, ofac, gaspromnjeft, gazprom njeft], hes: NIS}
-  # --- sport (zvanične naloge klubova upiši tek kad se provere) ---
-  - {ime: Crvena zvezda, kljucne: [crven zvezd], hes: CrvenaZvezda}
-  - {ime: Partizan, kljucne: [partizan], hes: Partizan}
-  - {ime: Evroliga, kljucne: [evrolig, euroleague], hes: EuroLeague}
-  - {ime: ABA liga, kljucne: [aba lig], hes: ABAliga}
-  - {ime: Fudbalski savez Srbije, kljucne: [fudbalsk savez srbij, fss, orlov], hes: Orlovi}
-  - {ime: Novak Đoković, kljucne: [djokovic], hes: Đoković}
+  # --- sport (samo "Zvezda" ili "Partizan" bez kluba: bez naloga, ne zna se da li je FK ili KK) ---
+  - {ime: KK Crvena zvezda, kljucne: [kk crven zvezd, kosarkas crven zvezd, kosarkas zvezd, crven zvezd meridian], hes: KKCZ, instagram: crvenazvezdakk, vrsta: ustanova,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Crvena zvezda, kljucne: [crven zvezd], hes: CrvenaZvezda, vrsta: ustanova}
+  - {ime: FK Crvena zvezda, kljucne: [fk crven zvezd, fudbaler crven zvezd, fudbaler zvezd], hes: CrvenaZvezda, instagram: crvenazvezdafk, vrsta: ustanova,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Partizan, kljucne: [partizan], hes: Partizan, vrsta: ustanova}
+  - {ime: KK Partizan, kljucne: [kk partizan, kosarkas partizan, partizan mozzart], hes: KKPartizan, instagram: partizanbc, vrsta: ustanova,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: FK Partizan, kljucne: [fk partizan, fudbaler partizan], hes: Partizan, instagram: partizanbelgrade, vrsta: ustanova,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Evroliga, kljucne: [evrolig, euroleague], hes: EuroLeague, instagram: euroleague, vrsta: ustanova,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: ABA liga, kljucne: [aba lig], hes: ABAliga, instagram: aba.liga, vrsta: ustanova,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Fudbalski savez Srbije, kljucne: [fudbalsk savez srbij, fss, orlov], hes: Orlovi, instagram: fudbalskisavezsrbije, vrsta: ustanova,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Novak Đoković, kljucne: [djokovic], hes: Đoković, instagram: djokernole,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Bogdan Bogdanović, kljucne: [bogdan bogdanovic], hes: Bogdanović, instagram: bogdanbogdanovic,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Dušan Vlahović, kljucne: [vlahovic], hes: Vlahović, instagram: vlahovicdusan,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
+  - {ime: Dušan Alimpijević, kljucne: [alimpijevic], hes: Alimpijević, instagram: alimpijevic.dusan,
+     izvor: "IG: plava kvačica, provereno 21.12.2026"}
