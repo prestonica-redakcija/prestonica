@@ -40,7 +40,7 @@
   "dejan šoškić odbor za finansije"
  ],
  "published": "2026-12-21T14:21:10.349576+00:00",
- "updated": "2026-12-21T14:21:10.349576+00:00",
+ "updated": "2026-12-21T23:07:00.716535+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -53,11 +53,18 @@
    "url": "https://www.espreso.co.rs/vesti/ekonomija/1636078/jorgovanka-tabakovic-prvi-put-o-alta-banci",
    "title": "\"Poštanska štedionica je bila na ivici\" Jorgovanka Tabaković prvi put o Alta banci: \"Već su podnete tužbe\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Radar",
+   "url": "https://radar.nova.rs/ekonomija/postanska-stedionica-finansijer-drzave/",
+   "title": "Poštanska štedionica, od banke penzionera do glavnog finansijera države",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Jorgovanka Tabaković prvi put o Alta banci: Poštanska štedionica bila na ivici, već su podnete tužbe",
-  "\"Poštanska štedionica je bila na ivici\" Jorgovanka Tabaković prvi put o Alta banci: \"Već su podnete tužbe\""
+  "\"Poštanska štedionica je bila na ivici\" Jorgovanka Tabaković prvi put o Alta banci: \"Već su podnete tužbe\"",
+  "Poštanska štedionica, od banke penzionera do glavnog finansijera države"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,5 +96,7 @@
   "t": "2026-12-21T15:08:12.390634+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
