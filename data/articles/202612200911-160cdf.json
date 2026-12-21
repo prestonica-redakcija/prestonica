@@ -44,7 +44,7 @@
   "čukarica prijava štete"
  ],
  "published": "2026-12-20T08:11:22.147001+00:00",
- "updated": "2026-12-21T18:37:06.173930+00:00",
+ "updated": "2026-12-21T18:52:21.800612+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -303,6 +303,12 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1636114/elektrodistribucija-srbije-o-stanju-u-baricu",
    "title": "Devet trafostanica potpuno uništeno, a evo kada stiže struja! Oglasio se EDS o stanju u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4455846-rasprava-o-kim-u-skupstini-optuzbe-na-racun-srpske-liste-i-sporazuma-polemika-oko-poslovnika",
+   "title": "Rasprava o KiM u Skupštini: Optužbe na račun Srpske liste i sporazuma, polemika oko poslovnika",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -367,7 +373,8 @@
   "Oglasio se EDS o stanju u Bariču: Devet trafostanica uništeno, struja stiže za pet do sedam dana",
   "Hrvatska šalje 4 stručnjaka u Beograd zbog eksplozije u Bariču: Obučavaće srpske inženjere za procenu oštećenih objekata",
   "\"Proglasite vanredno stanje, hitno!\"",
-  "Devet trafostanica potpuno uništeno, a evo kada stiže struja! Oglasio se EDS o stanju u Bariču"
+  "Devet trafostanica potpuno uništeno, a evo kada stiže struja! Oglasio se EDS o stanju u Bariču",
+  "Rasprava o KiM u Skupštini: Optužbe na račun Srpske liste i sporazuma, polemika oko poslovnika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -398,6 +405,6 @@
  },
  "prepisano": "2026-12-21T06:52:00.619996+00:00",
  "verzija": 4,
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
