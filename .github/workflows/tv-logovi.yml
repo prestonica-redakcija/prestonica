@@ -49,21 +49,3 @@ jobs:
         if: ${{ inputs.zvuk == 'da' }}
         uses: actions/upload-artifact@v4
         with: { name: izlaz-zvuk, path: "*.wav", retention-days: 2 }
-      - name: Čuvar ručnog prenosa (privremeno, samo na grani)
-        env:
-          TV_SERVER: ${{ secrets.TV_SERVER }}
-          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
-        run: |
-          cat > cuvar_rucno.sh <<'SKRIPTA'
-          # Kad direktan HLS iz rucno.json 3 minuta zaredom ne odgovara, rucno.json se preimenuje (arhiva, ne briše se).
-          F=/opt/prestonica/tv/podaci/rucno.json; N=0
-          while [ -f "$F" ]; do
-            U=$(python3 -c 'import json;print(json.load(open("/opt/prestonica/tv/podaci/rucno.json"))["url"])' 2>/dev/null)
-            K=$(curl -s -m 15 -o /dev/null -w '%{http_code}' "$U")
-            if [ "$K" = 200 ]; then N=0; else N=$((N+1)); fi
-            if [ $N -ge 3 ]; then mv "$F" "/opt/prestonica/tv/podaci/rucno-kraj-$(date +%Y%m%d-%H%M).json"; echo "$(date '+%F %T') rucno završen ($K)"; fi
-            sleep 60
-          done
-          SKRIPTA
-          scp -i ~/.ssh/tv cuvar_rucno.sh root@"$TV_SERVER":/opt/prestonica/tv/podaci/cuvar_rucno.sh
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" "pkill -f cuvar_rucno.sh; setsid nohup bash /opt/prestonica/tv/podaci/cuvar_rucno.sh </dev/null >>/opt/prestonica/tv/podaci/cuvar-rucno.log 2>&1 & sleep 2; pgrep -fa cuvar_rucno.sh | head -2; ls /opt/prestonica/tv/podaci/ | grep rucno"
