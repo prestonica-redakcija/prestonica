@@ -42,7 +42,7 @@
   "dgsi istraga"
  ],
  "published": "2026-12-20T14:26:08.568348+00:00",
- "updated": "2026-12-20T16:04:44.482646+00:00",
+ "updated": "2026-12-21T17:35:53.060019+00:00",
  "sources": [
   {
    "name": "B92",
@@ -67,13 +67,34 @@
    "url": "https://www.tanjug.rs/svet/hronika/308035/u-francuskoj-sprecen-napad-na-politicare-i-medije-uhapsena-dvojica-tinejdzera/vest",
    "title": "U Francuskoj sprečen napad na političare i medije, uhapšena dvojica tinejdžera",
    "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258103-u-francuskoj-uhapsene-dve-osobe-koje-su-planirale-napade-politicari-medu-metama",
+   "title": "U Francuskoj uhapšene dve osobe koje su planirale napade, političari među metama",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/u-francuskoj-uhapsene-dve-osobe-koje-su-planirale-napade-politicari-medju-metama/",
+   "title": "U Francuskoj uhapšene dve osobe koje su planirale napade, političari među metama",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/francuska-uhapsene-dve-osobe-planirale-napade-politicar/",
+   "title": "U Francuskoj uhapšene dve osobe koje su planirale napade: Političari među metama",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Planiran teroristički napad u Frncuskoj – mete političari i mediji",
   "Sprečen teroristički napad u Frncuskoj, uhapšeni tinejdžeri, na meti bili političari i mediji",
   "Sprečeni teroristički napadi u Francuskoj: Uhapšena dvojica tinejdžera, potencijalne mete bili političari i mediji",
-  "U Francuskoj sprečen napad na političare i medije, uhapšena dvojica tinejdžera"
+  "U Francuskoj sprečen napad na političare i medije, uhapšena dvojica tinejdžera",
+  "U Francuskoj uhapšene dve osobe koje su planirale napade, političari među metama",
+  "U Francuskoj uhapšene dve osobe koje su planirale napade, političari među metama",
+  "U Francuskoj uhapšene dve osobe koje su planirale napade: Političari među metama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,6 +122,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
