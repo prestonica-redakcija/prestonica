@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-20T05:56:55Z",
+ "vreme": "2026-12-21T05:57:34Z",
  "stranica": 6,
  "kvar": 2,
  "upozorenje": 7,
@@ -20,7 +20,7 @@
     "button 99x30",
     "button 72x30",
     "a 113x26",
-    "a 126x12",
+    "a 120x12",
     "a 67x20"
    ],
    "novo": false,
@@ -62,16 +62,16 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/beograd-danas-struja-se-iskljucuje-na-savskom-vencu-od-10-do-12-sati.html",
+   "stranica": "vesti/srbija-bez-budzeta-za-2027-tehnicka-vlada-mora-da-usvoji-uredbu-o.html",
    "uredjaj": "telefon/light",
    "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
-    "a 68x29",
+    "a 83x29",
     "button.pa-ask 221x29",
-    "a 160x20",
+    "a 132x20",
     "a 30x40"
    ],
    "novo": false,
@@ -81,7 +81,7 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/crvena-zvezda-u-beogradu-docekuje-fmp-u-aba-ligi-trener-navaro.html",
+   "stranica": "vesti/toronto-savladao-hjuston-108-106-bogdanovic-bez-poena-u-pet-minuta.html",
    "uredjaj": "telefon/light",
    "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
@@ -109,7 +109,7 @@
     "button 99x30",
     "button 72x30",
     "a 113x26",
-    "a 126x12",
+    "a 120x12",
     "a 67x20"
    ],
    "novo": false,
@@ -119,7 +119,7 @@
    "id": "794d889bf1",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/crvena-zvezda-u-beogradu-docekuje-fmp-u-aba-ligi-trener-navaro.html",
+   "stranica": "vesti/toronto-savladao-hjuston-108-106-bogdanovic-bez-poena-u-pet-minuta.html",
    "uredjaj": "telefon/dark",
    "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
@@ -137,7 +137,7 @@
    "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/beograd-danas-struja-se-iskljucuje-na-savskom-vencu-od-10-do-12-sati.html",
+   "stranica": "vesti/srbija-bez-budzeta-za-2027-tehnicka-vlada-mora-da-usvoji-uredbu-o.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
@@ -148,7 +148,7 @@
    "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/crvena-zvezda-u-beogradu-docekuje-fmp-u-aba-ligi-trener-navaro.html",
+   "stranica": "vesti/toronto-savladao-hjuston-108-106-bogdanovic-bez-poena-u-pet-minuta.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
@@ -158,41 +158,47 @@
  ],
  "brzina": {
   "index.html": {
-   "telefon/light": 1.37,
-   "telefon/dark": 0.68,
-   "tablet/light": 1.16,
-   "tablet/dark": 0.62,
-   "racunar/light": 0.66
+   "telefon/light": 1.49,
+   "telefon/dark": 1.01,
+   "tablet/light": 0.75,
+   "tablet/dark": 1.46,
+   "racunar/light": 0.84
   },
   "najnovije.html": {
-   "telefon/light": 0.21,
+   "telefon/light": 0.18,
    "tablet/light": 0.38,
-   "racunar/light": 0.24
+   "racunar/light": 0.38
   },
   "beograd.html": {
-   "telefon/light": 0.24,
-   "tablet/light": 0.25,
-   "racunar/light": 0.18
+   "telefon/light": 0.26,
+   "tablet/light": 0.26,
+   "racunar/light": 0.35
   },
   "politika.html": {
-   "telefon/light": 0.24,
-   "tablet/light": 0.25,
-   "racunar/light": 0.15
+   "telefon/light": 0.38,
+   "tablet/light": 0.3,
+   "racunar/light": 0.44
   },
-  "vesti/beograd-danas-struja-se-iskljucuje-na-savskom-vencu-od-10-do-12-sati.html": {
-   "telefon/light": 0.43,
-   "tablet/light": 0.4,
-   "racunar/light": 0.43
+  "vesti/srbija-bez-budzeta-za-2027-tehnicka-vlada-mora-da-usvoji-uredbu-o.html": {
+   "telefon/light": 0.5,
+   "tablet/light": 0.62,
+   "racunar/light": 0.38
   },
-  "vesti/crvena-zvezda-u-beogradu-docekuje-fmp-u-aba-ligi-trener-navaro.html": {
-   "telefon/light": 0.54,
-   "telefon/dark": 0.33,
-   "tablet/light": 0.24,
-   "tablet/dark": 0.31,
-   "racunar/light": 0.24
+  "vesti/toronto-savladao-hjuston-108-106-bogdanovic-bez-poena-u-pet-minuta.html": {
+   "telefon/light": 0.3,
+   "telefon/dark": 0.32,
+   "tablet/light": 0.29,
+   "tablet/dark": 0.37,
+   "racunar/light": 0.5
   }
  },
  "istorija": [
+  {
+   "vreme": "2026-12-21T05:57:34Z",
+   "kvar": 2,
+   "upozorenje": 7,
+   "novih": 0
+  },
   {
    "vreme": "2026-12-20T05:56:55Z",
    "kvar": 2,
