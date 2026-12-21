@@ -42,7 +42,7 @@
   "pucnjava u sudu kosovo"
  ],
  "published": "2026-12-21T12:35:56.619205+00:00",
- "updated": "2026-12-21T12:35:56.619205+00:00",
+ "updated": "2026-12-21T12:50:56.917731+00:00",
  "sources": [
   {
    "name": "N1",
@@ -61,12 +61,26 @@
    "url": "https://www.kosovo-online.com/vesti/hronika/ubistvo-u-malisevu-u-pucnjavi-u-sudu-stradao-muskarac-osumnjicena-maloletnica-21-12",
    "title": "Muškarac ubijen u zgradi suda u Mališevu, uhapšena maloletna osumnjičena",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4455624-ovo-je-petrit-isufi-koji-je-ubijen-u-sudu-u-malisevu-maloletnica-17-osumnjicena-za-osvetu",
+   "title": "Ovo je Petrit Isufi koji je ubijen u sudu u Mališevu: Maloletnica (17) osumnjičena za osvetu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258086-ubistvo-u-sudu-u-malisevu-muskarac-ubijen-iz-vatrenog-oruzja-uhapsena-maloletnica",
+   "title": "Ubistvo u sudu u Mališevu: Muškarac ubijen iz vatrenog oružja, uhapšena maloletnica",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Muškarac ubijen u zgradi suda u Mališevu, uhapšena maloletnica",
   "Ubistvo u zgradi suda u Mališevu: Maloletnica osumnjičena da je upucala muškarca",
-  "Muškarac ubijen u zgradi suda u Mališevu, uhapšena maloletna osumnjičena"
+  "Muškarac ubijen u zgradi suda u Mališevu, uhapšena maloletna osumnjičena",
+  "Ovo je Petrit Isufi koji je ubijen u sudu u Mališevu: Maloletnica (17) osumnjičena za osvetu",
+  "Ubistvo u sudu u Mališevu: Muškarac ubijen iz vatrenog oružja, uhapšena maloletnica"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,5 +107,7 @@
   "t": "2026-12-21T12:39:47.554603+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
