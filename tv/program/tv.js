@@ -508,10 +508,19 @@ ${ims ? `<div class="clips enter">${(r.isecci || r.klipovi).slice(0, 3).map(c =>
     }
   }
 
+  // Raspored grafike (rezija/raspored.py): natpisi se sklanjaju sa glava ljudi u kadru
+  function raspored(r) {
+    r = r || {};
+    root.classList.toggle('r-tl-centar', r.tl === 'centar');
+    root.classList.toggle('r-tr-dole', r.tr === 'dole');
+    root.classList.toggle('r-cap-gore', r.cap === 'gore');
+    root.classList.toggle('r-l3-desno', r.l3 === 'desno');
+  }
+
   function set(n) {
     const k = DRAW[n.stanje] ? n.stanje : 'petlja';
     const ns = (n.v ?? JSON.stringify(n).length) + '|' + k;
-    S = n; traka(n.vesti);
+    S = n; traka(n.vesti); raspored(n.raspored);
     if (k !== cur) { const p = cur; cur = k; sig = ns; dnOd = n.dnevnik_od; if (k === 'vesti') iV = 0; show(k, p); prvi = false; }
     else if (k === 'dnevnik') { sig = ns; if (n.dnevnik_od !== dnOd) { dnOd = n.dnevnik_od; show(k, k); } }
     else if (ns !== sig) {
