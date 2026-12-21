@@ -38,7 +38,7 @@
   "bagerski radovi dunav"
  ],
  "published": "2026-12-21T15:50:54.034331+00:00",
- "updated": "2026-12-21T16:20:47.617515+00:00",
+ "updated": "2026-12-21T17:05:39.109881+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,12 +57,19 @@
    "url": "https://n1info.rs/vesti/dri-direkcija-za-vodne-puteve-nema-plovila-za-bagerske-radove-obezbedjenja-plovnosti-dunava/",
    "title": "DRI: Direkcija za vodne puteve nema plovila za bagerske radove obezbeđenja plovnosti Dunava",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/dri-direkcija-za-vodne-puteve-nema-odgovarajuca-plovila-za-radove-na-odrzavanju-plovnosti-dunava",
+   "title": "DRI: Direkcija za vodne puteve nema odgovarajuća plovila za radove na održavanju plovnosti Dunava",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "DRI: Plovnost na Dunavu poboljšana, ali nepovoljno stanje flote ograničava dalji razvoj",
   "DRI:Plovnost na Dunavu poboljšana,ali nepovoljno stanje flote ograničava dalji razvoj",
-  "DRI: Direkcija za vodne puteve nema plovila za bagerske radove obezbeđenja plovnosti Dunava"
+  "DRI: Direkcija za vodne puteve nema plovila za bagerske radove obezbeđenja plovnosti Dunava",
+  "DRI: Direkcija za vodne puteve nema odgovarajuća plovila za radove na održavanju plovnosti Dunava"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
