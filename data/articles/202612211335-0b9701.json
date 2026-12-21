@@ -39,7 +39,7 @@
   "cene goriva do 28. decembra"
  ],
  "published": "2026-12-21T12:35:56.619205+00:00",
- "updated": "2026-12-21T12:50:56.917731+00:00",
+ "updated": "2026-12-21T15:35:58.401966+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4455638-benzin-i-dizel-jeftiniji-od-ponoci-hrvatska-objavila-cene-goriva-za-narednih-sedam-dana",
    "title": "Benzin i dizel jeftiniji od ponoći: Hrvatska objavila cene goriva za narednih sedam dana",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/svet/hrvatska/1636076/hrvatska-objavila-cene-goriva-za-narednih-sedam-dana",
+   "title": "Hrvatska objavila cene goriva za narednih sedam dana: Evo koliko će dizel i benzin koštati od ponoći",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Od ponoći u Hrvatskoj jeftinije sve vrste goriva",
   "Od ponoći nove cene goriva kod komšija: Pojeftinjuje jedan derivat",
-  "Benzin i dizel jeftiniji od ponoći: Hrvatska objavila cene goriva za narednih sedam dana"
+  "Benzin i dizel jeftiniji od ponoći: Hrvatska objavila cene goriva za narednih sedam dana",
+  "Hrvatska objavila cene goriva za narednih sedam dana: Evo koliko će dizel i benzin koštati od ponoći"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,6 +99,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

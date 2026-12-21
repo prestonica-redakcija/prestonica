@@ -37,7 +37,7 @@
   "vlada srbije tehnički mandat eps sredstva"
  ],
  "published": "2026-12-21T14:35:51.526187+00:00",
- "updated": "2026-12-21T15:21:04.361424+00:00",
+ "updated": "2026-12-21T15:35:58.401966+00:00",
  "sources": [
   {
    "name": "Nova ekonomija",
@@ -86,6 +86,24 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/257545/eds-sest-milijardi-dinara-ide-eps-u-ne-njima/vest",
    "title": "EDS: Šest milijardi dinara iz odluke Vlade ide EPS-u, ne EDS-u i EMS-u",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/elektrodistribucija-srbije-tvrdi-da-eps-ponovo-obmanjuje-javnost/",
+   "title": "Elektrodistribucija Srbije tvrdi da EPS ponovo obmanjuje javnost",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/vesti/elektrodistribucija-srbije-eds-tvrdi-da-eps-ponovo-obmanjuje-javnost/",
+   "title": "Elektrodistribucija Srbije (EDS) tvrdi da EPS ponovo obmanjuje javnost",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/eds-tvrdi-da-eps-ponovo-obmanjuje-javnost-vladina-sredstva-od-sest-milijardi-dinara-idu-eps-u/",
+   "title": "EDS tvrdi da EPS ponovo obmanjuje javnost: Vladina sredstva od šest milijardi dinara idu EPS-u",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -96,7 +114,10 @@
   "Elektrodistribucija Srbije: EPS ponovo obmanjuje javnost polovičnim informacijama",
   "Elektrodistribucija Srbije (EDS) tvrdi da Elektroprivreda (EPS) ponovo obmanjuje javnost",
   "Elektrodistribucija Srbije tvrdi da Elektroprivreda (EPS) ponovo obmanjuje javnost",
-  "EDS: Šest milijardi dinara iz odluke Vlade ide EPS-u, ne EDS-u i EMS-u"
+  "EDS: Šest milijardi dinara iz odluke Vlade ide EPS-u, ne EDS-u i EMS-u",
+  "Elektrodistribucija Srbije tvrdi da EPS ponovo obmanjuje javnost",
+  "Elektrodistribucija Srbije (EDS) tvrdi da EPS ponovo obmanjuje javnost",
+  "EDS tvrdi da EPS ponovo obmanjuje javnost: Vladina sredstva od šest milijardi dinara idu EPS-u"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -125,6 +146,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 7,
- "boost": 1.56
+ "novo_od_pisanja": 10,
+ "boost": 1.6
 }
