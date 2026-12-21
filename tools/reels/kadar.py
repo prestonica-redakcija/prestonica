@@ -64,17 +64,13 @@ def _glavna(lc):
     return x0, y0, x1, y1, hmax
 
 def _popuna(img, w, h, s, ox, oy):
-    """Ista fotografija preko celog kadra, u istoj razmeri kao oštra slika ali veća, jako zamućena:
-    na studijskom portretu (jednobojna pozadina) prelaz se ne vidi, kadar izgleda pun."""
-    iw, ih = img.size; sf = max(w / iw, h / ih) * 1.06
-    q = 4; m = img.resize((max(1, int(iw * sf / q)), max(1, int(ih * sf / q))), Image.BILINEAR)
-    # poravnaj sa oštrom slikom: ista tačka slike (sredina oštrog dela) u istoj tački kadra
-    cxs, cys = (ox + w / 2) / s, (oy + h / 2) / s            # tačka izvora u sredini kadra
-    x = int(cxs * sf / q - w / q / 2); y = int(cys * sf / q - h / q / 2)
-    x = min(max(x, 0), m.width - w // q); y = min(max(y, 0), m.height - h // q)
-    m = m.crop((x, y, x + w // q, y + h // q)).filter(ImageFilter.GaussianBlur(6))
-    m = Image.blend(m, Image.new("RGB", m.size, (8, 14, 32)), 0.12)
-    return m.resize((w, h), Image.BILINEAR)
+    """Praznina oko oštre slike: puna tamna navy brenda, uspravni prelaz NAVY -> INK kao u vestima.
+    Bez blura (Daniel 21.12.2026: "Taj blur nije potreban ... I tako hoću za sve")."""
+    import numpy as np
+    t = (np.arange(h, dtype=np.float32) / max(1, h - 1))[:, None, None]
+    a = np.array([13, 23, 48], np.float32); b = np.array([6, 11, 26], np.float32)
+    g = (a * (1 - t) + b * t).astype(np.uint8)
+    return Image.fromarray(np.repeat(g, w, axis=1), "RGB")
 
 def uokviri(img, w, h, fokus_y=0.42, lice_h=0.24, ytop=1 / 3, max_uvecanje=3.2, fokus=None, info=None):
     """img: PIL slika; w, h: veličina kadra; fokus_y: gde (0..1 visine) stoji sredina lica;
@@ -91,13 +87,13 @@ def uokviri(img, w, h, fokus_y=0.42, lice_h=0.24, ytop=1 / 3, max_uvecanje=3.2, 
     if g:
         x0, y0, x1, y1, fh = g; fcx, fcy = (x0 + x1) / 2, (y0 + y1) / 2
         s_lice = lice_h * h / fh; s_sirina = 0.92 * w / max(1, x1 - x0)
-        if s_cov * fh > 0.30 * h:                          # tesan portret: malo umanji, ivice popuni zamućena ista slika
+        if s_cov * fh > 0.30 * h:                          # tesan portret: malo umanji, ivice popuni tamna navy
             s = max(0.27 * h / fh, 0.75 * s_cov); rezim = "lice-umanjeno"
         elif s_cov * fh < 0.2 * h:                         # sitno lice: uvećaj koliko rezolucija dozvoljava
             s = max(s_cov, min(s_lice, s_sirina, max_uvecanje, 2.4 * s_cov)); rezim = "lice-uvecano"
         else:
             rezim = "lice"
-    elif not fokus and s_cov > max_uvecanje * 1.1:          # premala slika bez lica: oštra slika na zamućenoj podlozi
+    elif not fokus and s_cov > max_uvecanje * 1.1:          # premala slika bez lica: oštra slika na navy podlozi
         s = max_uvecanje * 1.1; rezim = "mala"
     sw, sh = max(1, int(iw * s + .5)), max(1, int(ih * s + .5))
     big = img.resize((sw, sh), Image.LANCZOS)
