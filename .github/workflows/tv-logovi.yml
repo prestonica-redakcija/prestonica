@@ -49,3 +49,20 @@ jobs:
         if: ${{ inputs.zvuk == 'da' }}
         uses: actions/upload-artifact@v4
         with: { name: izlaz-zvuk, path: "*.wav", retention-days: 2 }
+      - name: Ručni prenos (privremeno, samo na grani)
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          cat > rucno.sh <<'SKRIPTA'
+          F=nsOdbor3
+          U=$(curl -s -L -m 20 -o /tmp/pl.m3u8 -w '%{http_code} %{url_effective}' "https://rrr.sz.xlcdn.com/?account=frametv&file=$F&type=live&service=wowza&protocol=https&output=playlist.m3u8")
+          echo "$U"; head -5 /tmp/pl.m3u8
+          K=${U%% *}; URL=${U#* }
+          if [ "$K" = 200 ]; then
+            printf '{"url": "%s", "naslov": "Odbor za finansije: ALTA banka, NBS i SiTAX", "izvor": "zvanični prenos Narodne skupštine"}\n' "$URL" > /data/rucno.json
+            cat /data/rucno.json | sed 's/token=[^&"]*/token=***/'
+          fi
+          SKRIPTA
+          scp -i ~/.ssh/tv rucno.sh root@"$TV_SERVER":/opt/prestonica/tv/podaci/rucno.sh
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv sh /data/rucno.sh; sleep 60; docker compose logs --tail 400 tv 2>&1 | grep -E ' INFO | WARNING ' | tail -25" | sed -E 's/(key=|live2\/)[A-Za-z0-9_-]+/\1***/g'
