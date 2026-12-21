@@ -49,6 +49,7 @@ from naslov import Naslov
 from dogadjaji import Dogadjaji
 from cuvar_zvuka import CuvarZvuka
 import skupstina_prenosi as NS
+from raspored import Raspored
 
 log = logging.getLogger("tv")
 TZ = ZoneInfo("Europe/Belgrade")
@@ -1443,6 +1444,24 @@ def osvezi_vesti():
         log.info("Vesti: %s", e)
 
 
+# ---------------------------------------------------------------- raspored grafike prema kadru
+RASPORED = os.environ.get("RASPORED", "1") != "0"
+RASPORED_IZVOR: list = [None]     # folder snimka koji je sada na programu (postavlja glavna petlja)
+
+
+def raspored_petlja():
+    """Natpisi se sklanjaju sa glava ljudi u kadru (raspored.py); radi u svojoj niti, da ne koči režiju."""
+    rs = Raspored()
+    while True:
+        try:
+            r = rs.korak(RASPORED_IZVOR[0])
+            if r is not None:
+                ST.postavi(raspored=r)
+        except Exception as e:
+            log.info("Raspored: %s", e)
+        time.sleep(3)
+
+
 # ---------------------------------------------------------------- glavna petlja
 def glavna():
     sn = Snimac()
@@ -1450,6 +1469,8 @@ def glavna():
     pr = Prepis(sn, tit)
     if TITLOVI:
         threading.Thread(target=titlovi_petlja, args=(tit,), daemon=True).start()
+    if RASPORED:
+        threading.Thread(target=raspored_petlja, daemon=True, name="raspored").start()
     prenos = None                 # poslednji viđen prenos
     kraj_t = None                 # kad je prenos nestao
     pauza_od = None
@@ -1574,6 +1595,7 @@ def glavna():
                        kasnjenje=KASNJENJE if TITLOVI else 0,
                        dnevnik=dnv.dn, dnevnik_od=iso(dnv.na_programu()) if stanje == "dnevnik" else None,
                        **({} if stanje == "uzivo" else {"govornik": None}))
+            RASPORED_IZVOR[0] = sn.dir if stanje == "uzivo" and (uz or rp) and sn.radi() else None
             # snimak ulazi u naslov tek kad se stvarno pušta; ako ne može da se otvori, naslov ostaje 24/7
             nsl.korak(stanje, dog if (prenos or naj or (rp and sn.radi())) else None, sledeci, rpz.d.get("red", []), sad())
             # za prenose sa terena se ne otvara poseban YouTube prenos događaja (samo na glavnom programu)

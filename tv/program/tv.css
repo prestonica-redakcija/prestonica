@@ -378,3 +378,12 @@
 .ptv .wx span{display:flex;align-items:center;gap:10px;padding:0 20px;height:100%;border-left:1px solid rgba(255,255,255,.12)}
 .ptv .wx b{font-weight:800;color:#fff;font-variant-numeric:tabular-nums}
 .ptv .wx .ico{font-size:28px}
+
+/* Raspored grafike prema kadru (raspored.py): natpisi nikad preko glava ljudi; pozadina sme */
+.ptv .bug,.ptv .since,.ptv .stat,.ptv .srcn{transition:left .6s cubic-bezier(.2,.8,.2,1),top .6s cubic-bezier(.2,.8,.2,1)}
+.ptv.r-tl-centar .bug,.ptv.r-tl-centar .since{left:660px}
+.ptv.r-tr-dole .stat{top:700px}
+.ptv.r-tr-dole .srcn{top:780px}
+.ptv.r-cap-gore .cap{top:250px;bottom:auto}
+.ptv.r-l3-desno .l3{left:auto;right:var(--m);align-items:flex-end}
+.ptv.r-l3-desno .l3 .nm{border-radius:14px 14px 0 14px}
