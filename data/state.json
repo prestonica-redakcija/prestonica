@@ -9208,12 +9208,6 @@
  "fokus": [],
  "runs": [
   {
-   "vreme": "2026-12-20T07:46+00:00",
-   "novih": 6,
-   "ukupno": 13675,
-   "sekundi": 332.0
-  },
-  {
    "vreme": "2026-12-20T08:04+00:00",
    "novih": 5,
    "ukupno": 13680,
@@ -9566,6 +9560,12 @@
    "novih": 1,
    "ukupno": 14083,
    "sekundi": 397.7
+  },
+  {
+   "vreme": "2026-12-21T00:40+00:00",
+   "novih": 0,
+   "ukupno": 14083,
+   "sekundi": 255.8
   }
  ],
  "licnosti_foto": {
@@ -13320,7 +13320,7 @@
    },
    "lazidetektor": {
     "since_id": "2134708236661969009",
-    "t": 1797809094.8019142
+    "t": 1797813407.8569329
    },
    "nedeljniknin": {
     "since_id": "2134725526925492262",
@@ -72094,6 +72094,256 @@
   "t:geri o nil": {
    "t": 1797812541.9990363,
    "items": []
+  },
+  "kvalitet:https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y3liZXIlMjBhdHRhY2slMjBkYXRhJTIwc2VjdXJpdHl8ZW58MXwwfHx8MTc5NjY4NTIzM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813370.1522052,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 420.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1588964895597-cfccd6e2dbf9?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8aG91c2Vob2xkJTIwYnVkZ2V0JTIwaW5mbGF0aW9uJTIwZ3JvY2VyeSUyMHNob3BwaW5nfGVufDF8MHx8fDE3OTY2ODUxNTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813370.28529,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1200,
+    "ostrina": 928.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1632169500697-44e42bfee090?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8U3dpdHplcmxhbmQlMjBqb2IlMjBtYXJrZXQlMjB1bmVtcGxveW1lbnR8ZW58MXwwfHx8MTc5NjY4NTI2OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813370.3894446,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 983,
+    "ostrina": 2962.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1731931594172-2e96a6a9acbf?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8QW5maWVsZCUyMHN0YWRpdW0lMjBtZW1vcmlhbCUyMHRyaWJ1dGV8ZW58MXwwfHx8MTc5NjY4NTI0OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813371.4398339,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 3269.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1577416412292-747c6607f055?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGFyZW5hJTIwY291cnR8ZW58MXwwfHx8MTc5NjY4NTI4MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813371.5388613,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 2683.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1781340599772-ecdefefccabb?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YnVzJTIwaWN5JTIwcm9hZCUyMGFjY2lkZW50fGVufDF8MHx8fDE3OTY2ODQzMDJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813372.379577,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 3268.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1729006427708-691ff0d43963?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8d2F0Y2hpbmclMjBtb3ZpZXMlMjBzbWFydHBob25lJTIwY2luZW1hfGVufDF8MHx8fDE3OTY2ODQ0MTJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813373.2871122,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 109.0,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1567220720374-a67f33b2a6b9?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwY291cnQlMjBlbXB0eSUyMHN0YWRpdW18ZW58MXwwfHx8MTc5NjY4NDM4M3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813373.4244003,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 900,
+    "ostrina": 2542.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1763656445564-6fef9a9a9443?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8VW5pdGVkJTIwTmF0aW9ucyUyMHBlYWNla2VlcGluZyUyMG1pbGl0YXJ5JTIwdHJhaW5pbmd8ZW58MXwwfHx8MTc5NjY4NDMxOHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813374.0648136,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1216.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1663832952954-170d73947ba7?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBzdGFkaXVtJTIwZW1wdHklMjBzZWF0c3xlbnwxfDB8fHwxNzk2Njg0MzY3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813374.2211819,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1976.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Nova_M%C3%A9dia.jpg/1920px-Nova_M%C3%A9dia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797813374.4115672,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1440,
+    "ostrina": 535.6,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Hapoel_Tel_Aviv_vs_New_Jersey_Nets_%28FL63617981%29.jpg/1920px-Hapoel_Tel_Aviv_vs_New_Jersey_Nets_%28FL63617981%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797813374.637006,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1273,
+    "ostrina": 624.5,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Dan_Kopnene_Vojske_2021_u_%C5%A0apcu_-_TTZ_53_-_%C5%A0koda_vojna_policija.jpg/1920px-Dan_Kopnene_Vojske_2021_u_%C5%A0apcu_-_TTZ_53_-_%C5%A0koda_vojna_policija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797813374.812795,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1135,
+    "ostrina": 2354.5,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1594810205183-18a8b0ce6c13?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8RXVyb3BlYW4lMjBVbmlvbiUyMGZsYWdzJTIwQnJ1c3NlbHN8ZW58MXwwfHx8MTc5NjY2ODI0N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813374.9111104,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 2289.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Secretary_Kerry_delivers_Remarks_at_a_Retirement_Ceremony_at_the_State_Department.jpg/1920px-Secretary_Kerry_delivers_Remarks_at_a_Retirement_Ceremony_at_the_State_Department.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1797813375.0669427,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1372,
+    "ostrina": 1572.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1695976425593-440cd50d79dc?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YXJ0aXN0aWMlMjBzd2ltbWluZyUyMGdpcmxzJTIwcG9vbHxlbnwxfDB8fHwxNzk2NjY0NjUwfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813375.420849,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1068,
+    "ostrina": 446.5,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1608817576203-3c27ed168bd2?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8RXVyb3BlYW4lMjBVbmlvbiUyMGZsYWclMjBCcnVzc2VscyUyMG1lZXRpbmd8ZW58MXwwfHx8MTc5NjY2Mzc2Mnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813375.516215,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 936,
+    "ostrina": 273.7,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1658530190197-29f63baaa460?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwcGxheWVyJTIwbWF0Y2glMjBjb3VydHxlbnwxfDB8fHwxNzk2NjYxOTc4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813375.634182,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 900,
+    "ostrina": 524.6,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1770291841814-0486e0799bbd?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8S29zb3ZvJTIwcG9saWNlJTIwb2ZmaWNlcnMlMjBwYXRyb2x8ZW58MXwwfHx8MTc5NjY2MTk5NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813375.747951,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 3544.8,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1682403298257-ea55e8b46c97?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8S2Vuc2luZ3RvbiUyMFBhbGFjZSUyMExvbmRvbnxlbnwxfDB8fHwxNzk2NjYyMDExfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813376.094473,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1280,
+    "ostrina": 2587.4,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1626003573503-2e088d82c647?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8TkJBJTIwYmFza2V0YmFsbCUyMGdhbWUlMjBjZW50ZXJ8ZW58MXwwfHx8MTc5NjY2MTE2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813376.1906657,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 4609.3,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1605792657660-596af9009e82?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Yml0Y29pbiUyMGNvaW4lMjB0cmFkaW5nJTIwY2hhcnR8ZW58MXwwfHx8MTc5NjY2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813376.30385,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1159,
+    "ostrina": 1438.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1504711434969-e33886168f5c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8am91cm5hbGlzdHMlMjBuZXdzcm9vbSUyMG1lZGlhJTIwbGF3fGVufDF8MHx8fDE3OTY2NjExMzF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813376.389933,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 234.6,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1504450758481-7338eba7524a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGNlbnRlciUyMGdhbWUlMjBhcmVuYXxlbnwxfDB8fHwxNzk2NjYxMTQ2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813376.499181,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1069,
+    "ostrina": 4747.1,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1767972463877-b64ba4283cd0?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y291cnRyb29tJTIwanVkZ2UlMjBnYXZlbHxlbnwxfDB8fHwxNzk2NjU5Mjk5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797813376.8630035,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 102.3,
+    "razlog": ""
+   }
   }
  },
  "x_objave": {
@@ -86781,7 +87031,7 @@
   "yt": "Z-Z0iSO8uLo",
   "live": "none",
   "naslov": "Konferencija za novinare narodnog poslanika Milenka Jovanova 20.12.2026.",
-  "provereno": "2026-12-21T00:23:36.203903+00:00",
+  "provereno": "2026-12-21T00:37:18.012372+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-20T16:35:16+00:00",
