@@ -34,7 +34,7 @@
   "narodna banka srbije kurs"
  ],
  "published": "2026-12-21T05:07:09.019237+00:00",
- "updated": "2026-12-21T08:22:03.119351+00:00",
+ "updated": "2026-12-21T16:50:42.478296+00:00",
  "sources": [
   {
    "name": "Espreso",
@@ -59,13 +59,20 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1682708/kursna-lista-21-decembar-ovo-danasnje-vrednosti-dinara-prema-evru-dolaru",
    "title": "KURSNA LISTA ZA 21. DECEMBAR: Ovo su današnje vrednosti dinara prema evru i dolaru",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258101-devizni-kurs-evro-sutra-117-79-dinara",
+   "title": "Devizni kurs: Evro sutra 117,79 dinara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Evo šta će se danas desiti sa evrom: NBS objavila zvaničnu informaciju za 21. decembar",
   "NBS objavila zvanični srednji kurs dinara za danas: 21. decembar",
   "Srednji kurs dinara za evro danas 117,7875 dinara, za dolar 110,2363",
-  "KURSNA LISTA ZA 21. DECEMBAR: Ovo su današnje vrednosti dinara prema evru i dolaru"
+  "KURSNA LISTA ZA 21. DECEMBAR: Ovo su današnje vrednosti dinara prema evru i dolaru",
+  "Devizni kurs: Evro sutra 117,79 dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,6 +108,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
