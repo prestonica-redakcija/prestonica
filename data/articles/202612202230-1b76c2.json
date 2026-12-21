@@ -39,7 +39,7 @@
   "formaldehid štetnost"
  ],
  "published": "2026-12-20T21:30:36.617431+00:00",
- "updated": "2026-12-20T21:30:36.617431+00:00",
+ "updated": "2026-12-21T07:22:09.078077+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4455244-povecana-koncentracija-formaldehida-u-mislodjinu-batut-izdao-preporuke-gradjanima",
    "title": "Povećana koncentracija formaldehida u Mislođinu: Batut izdao preporuke građanima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1635974/u-mislodjinu-je-zabelezena-povecana-koncentracija-formaldehida",
+   "title": "U Mislođinu je zabeležena povećana koncentracija formaldehida: Oglasio se Batut, evo šta to znači za građane!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Batut: U Mislođinu zabeležena povećana koncentracija formaldehida",
   "Batut: U Mislođinu zabeležena povećana koncentracija formaldehida",
-  "Povećana koncentracija formaldehida u Mislođinu: Batut izdao preporuke građanima"
+  "Povećana koncentracija formaldehida u Mislođinu: Batut izdao preporuke građanima",
+  "U Mislođinu je zabeležena povećana koncentracija formaldehida: Oglasio se Batut, evo šta to znači za građane!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,5 +98,7 @@
   "t": "2026-12-20T22:56:03.496094+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
