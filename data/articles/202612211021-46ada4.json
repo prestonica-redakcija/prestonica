@@ -40,17 +40,31 @@
   "poskupljenje grejanja"
  ],
  "published": "2026-12-21T09:21:36.446753+00:00",
- "updated": "2026-12-21T09:21:36.446753+00:00",
+ "updated": "2026-12-21T09:36:33.349025+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://biznis.telegraf.rs/info-biz/4455406-od-januara-veci-izdaci-za-porez-na-imovinu-putarine-vodu-i-komunalije-sta-nas-ceka-u-2027-godini",
    "title": "Od januara veći izdaci za porez na imovinu, putarine, vodu i komunalije? Šta nas čeka u 2027. godini",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1635991/inflacija-i-penzije-i-plate-u-2027-godini",
+   "title": "Da li će poskupljenja \"pojesti\" penzije i plate? Šta nas čeka u 2027. godini?",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1636009/od-januara-poskupljuje-porez-na-imovinu-putarine-vodu-i-komunalije",
+   "title": "Od januara poskupljuje porez na imovinu, putarine, vodu i komunalije? Evo šta nas čeka u 2027. zbog rasta inflacije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Od januara veći izdaci za porez na imovinu, putarine, vodu i komunalije? Šta nas čeka u 2027. godini"
+  "Od januara veći izdaci za porez na imovinu, putarine, vodu i komunalije? Šta nas čeka u 2027. godini",
+  "Da li će poskupljenja \"pojesti\" penzije i plate? Šta nas čeka u 2027. godini?",
+  "Od januara poskupljuje porez na imovinu, putarine, vodu i komunalije? Evo šta nas čeka u 2027. zbog rasta inflacije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,8 +89,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-21T09:25:20.892320+00:00",
-  "n": 1,
+  "t": "2026-12-21T09:40:11.515535+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
