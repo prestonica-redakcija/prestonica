@@ -19,7 +19,7 @@ spec = {
   "kraj": {"poziv": "Ceo pregled dana", "url": "prestonica.rs"},
   "izlaz": "/putanja/folder",
   "formati": ["9x16", "16x9"],             # opciono
-  "stil": "reels",                         # 9:16: reels | zamucen | teget | traka (Daniel bira 17.12.)
+  "stil": "vest",                          # 21.12. Daniel: 9:16 je UVEK "vest" (format vesti); stil se ne bira
   "bez_uvoda": false,                      # true za jednu živu izjavu (bez kartice uvoda)
   "dva_ugla": {"tema": "SNS POSLE PORAZA",  # DVA UGLA (Daniel 19.12.2026): tačno 2 isečka, ista tema, dve strane.
                "pitanje": "Ko je u pravu?",  # Umesto kartice uvoda: 2,2 s podeljen ekran (oba lica živo + tema),
@@ -29,7 +29,10 @@ spec = {
     {"video": "a.mp4", "od": 12.0, "do": 34.5,             # sekunde u fajlu
      "ime": "Aleksandar Čupić", "funkcija": "predsednik Narodne skupštine",
      "tema": "BUDŽET 2027", "izvor": "Narodna skupština / YouTube",
-     "titl": [{"a": 12.0, "b": 18.2, "t": "..."}, ...]}   # vremena u fajlu; ili "tekst": "..." (raspodela po rečima)
+     "titl": [{"a": 12.0, "b": 18.2, "t": "..."}, ...],   # vremena u fajlu; ili "tekst": "..." (raspodela po rečima)
+     "naslov": "Gde je otišlo 379 miliona?",   # 9:16 vest: kratak citat govornika kao naslov (njegove reči)
+     "kratko": "NPS",                         # 9:16 vest: stranka/funkcija kratko uz ime (inače funkcija)
+     "dno": 765, "fokus": [0.65, 0.29]}       # opciono: traka kanala od y px u izvoru; ručno lice (0..1)
   ]
 }
 """
@@ -51,16 +54,21 @@ TAMNO = 215  # alfa teget sloja preko zamućene pozadine (0..255); 17.12. bilo 1
 
 
 # ---------- raspored po formatu ----------
-STILOVI = ("reels", "zamucen", "teget", "traka")  # 17.12. Daniel bira; "traka" = prvi izgled (snimak u traci po sredini)
+STILOVI = ("vest", "reels", "zamucen", "teget", "traka")  # 21.12.: samo "vest" u upotrebi (ostali ostaju radi arhive)
+VEST_IMG_H = 1240  # visina oštrog snimka u 9:16 "vest" (isto kao IMG_H u prestonica_v4.py)  # 17.12. Daniel bira; "traka" = prvi izgled (snimak u traci po sredini)
 VID_TOP = 260  # 9:16 stilovi do vrha: oštar snimak od ove visine, iznad njega isti kadar zamućen ili teget
 
 
-def raspored(fmt, stil="traka"):
+def raspored(fmt, stil="vest"):
     if fmt == "9x16":
+        stil = "vest"  # 21.12.2026 Daniel: sve žive izjave i Video dana u 9:16 ISTI format kao vesti; stari stilovi se ne koriste
         F = B.FORMATI["reel"]
         return dict(F, kod="9x16", stil=stil, vid_dno=1240 if stil == "reels" else 1110, logo=62, vid_y=478, vid_h_max=1000, ime_y=1140, titl_y=1282,
                     titl_f=44, titl_lh=58, titl_w=F["SAFE_RIGHT"] - F["MX"], ime_f=44, fun_f=28,
-                    tema_y=F["SAFE_TOP"] + 132, kredit_y=None)
+                    tema_y=F["SAFE_TOP"] + 132, kredit_y=None) if stil != "vest" else dict(
+                    F, kod="9x16", stil="vest", vid_dno=VEST_IMG_H, logo=62, vid_y=0, vid_h_max=VEST_IMG_H, ime_y=870,
+                    titl_y=1290, titl_f=42, titl_lh=56, titl_w=F["SAFE_RIGHT"] - F["MX"], ime_f=44, fun_f=28,
+                    tema_y=F["SAFE_TOP"] + 132, kredit_y=800)
     F = B.FORMATI["siroko"]
     return dict(F, kod="16x9", stil=stil, logo=40, vid_y=0, vid_h_max=1080, ime_y=752, titl_y=884,
                 titl_f=46, titl_lh=60, titl_w=1920 - 2 * F["MX"], ime_f=40, fun_f=26,
@@ -506,7 +514,7 @@ def _kadar_sa_lica(video, t, w, h, fokus_y=0.42, lice_max=0.32):
     py = min(max(py, h - H2), int(0.25 * h)) if spusti else (max(min(py, 0), h - H2) if H2 >= h else py)
     q = 4
     return lambda i, o: (f"[{i}]split[{o}a][{o}b];[{o}a]scale={w // q}:{h // q}:force_original_aspect_ratio=increase,"
-                         f"crop={w // q}:{h // q},boxblur=10:2,scale={w}:{h},setsar=1[{o}g];"
+                         f"crop={w // q}:{h // q},scale={w}:{h},setsar=1,drawbox=x=0:y=0:w={w}:h={h}:color=0x0D1730:t=fill[{o}g];"
                          f"[{o}b]scale={W2}:{H2},setsar=1[{o}f];[{o}g][{o}f]overlay={px}:{py}[{o}]")
 
 
@@ -675,10 +683,9 @@ def kodek(dur=None):
 
 
 def bg_filter(R):
+    """21.12.2026 Daniel: blur nije potreban, nigde. Pozadina = pun teget (ranije zamućen isti snimak)."""
     W, H = R["W"], R["H"]
-    q = 4  # zamućenje na četvrtini veličine (brzo), pa nazad
-    return (f"scale={W // q}:{H // q}:force_original_aspect_ratio=increase,crop={W // q}:{H // q},"
-            f"boxblur=10:2,scale={W}:{H},setsar=1")
+    return f"scale={W}:{H},setsar=1,drawbox=x=0:y=0:w={W}:h={H}:color=0x0D1730:t=fill"
 
 
 def filtri_pozadine(R, sw, sh, fx=0.5):
@@ -705,7 +712,7 @@ def filtri_pozadine(R, sw, sh, fx=0.5):
     return bg + fg, y
 
 
-def render_isecak(R, sp, isecak, i, n, tmp, out):
+def _render_isecak_stari(R, sp, isecak, i, n, tmp, out):
     sw, sh = probe(isecak["video"])
     t0, t1 = float(isecak["od"]), float(isecak["do"])
     dur = t1 - t0
@@ -730,12 +737,215 @@ def render_isecak(R, sp, isecak, i, n, tmp, out):
     run(["ffmpeg", "-loglevel", "error", "-y"] + ulazi + ["-filter_complex", fc, "-map", "[v]", "-map", "[au]"] + kodek(dur) + [out])
 
 
+# ---------- VEST stil 9:16 (Daniel 21.12.2026): živa izjava u istom formatu kao vesti ----------
+# Snimak oštar od samog vrha do fade-a, isti prelaz i teget kao prestonica_v4.py (media_mask, base_bg, grade),
+# BEZ ikakvog zamućenja i sa najmanjim mogućim uvećanjem (kvalitet je sve).
+def vest_maska(W=1080):
+    import numpy as np
+    y = np.arange(VEST_IMG_H, dtype=np.float32)
+    a = np.clip((y - 560) / (VEST_IMG_H - 560), 0, 1) ** 1.25
+    top = np.clip(1 - y / 430, 0, 1) ** 1.6 * 0.82
+    al = 255 - (np.maximum(a, top) * 255).astype(np.uint8)
+    return Image.fromarray(np.repeat(al[:, None], W, axis=1))
+
+
+def vest_pozadina(W, H):
+    import numpy as np
+    k = (np.arange(H, dtype=np.float32) / H)[:, None, None]
+    a = np.array(B.NAVY, np.float32) * (1 - k) + np.array(B.INK, np.float32) * k
+    return Image.fromarray(np.repeat(a, W, axis=1).astype(np.uint8))
+
+
+def govornik(video, t, n=8, korak=0.25):
+    """Lice koje GOVORI: od većih lica u kadru bira ono sa najviše pokreta u donjem delu lica (usta, brada)
+    kroz ~2 s. Vraća (cx, cy) u pikselima izvora ili None. Kad je jedno lice, to je ono."""
+    import io
+    import numpy as np
+    import kadar as K
+    kadrovi = []
+    for j in range(n):
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t + j * korak:.2f}", "-i", video, "-frames:v", "1",
+                            "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True)
+        if r.stdout:
+            kadrovi.append(Image.open(io.BytesIO(r.stdout)).convert("L"))
+    if not kadrovi:
+        return None
+    lc = K.lica(kadrovi[0].convert("RGB"))
+    if not lc:
+        return None
+    hmax = lc[0][3]
+    kand = [f for f in lc if f[3] >= 0.6 * hmax][:5]
+    if len(kand) == 1 or len(kadrovi) < 3:
+        x, y, w, h = kand[0]
+        return x + w / 2, y + h / 2
+    arr = [np.asarray(k, dtype=np.int16) for k in kadrovi]
+    best, bs = None, -1.0
+    for (x, y, w, h) in kand:
+        x0, x1 = int(max(0, x + 0.15 * w)), int(x + 0.85 * w)
+        y0, y1 = int(y + 0.55 * h), int(min(arr[0].shape[0], y + 1.05 * h))
+        sc = float(np.mean([np.abs(arr[i + 1][y0:y1, x0:x1] - arr[i][y0:y1, x0:x1]).mean() for i in range(len(arr) - 1)]))
+        if sc > bs:
+            best, bs = (x + w / 2, y + h / 2), sc
+    return best
+
+
+def vest_kadar(isecak, sw, sh, W=1080):
+    """Isečak iz originala za 1080 x VEST_IMG_H: lice govornika na ~sredini, bez dopune i bez blura.
+    isecak: "fokus": [x, y] (0..1) ručno; "dno": px u izvoru gde počinje traka kanala (npr. Grad Beograd 765 na 1080)
+    pa ona ne ulazi u kadar. Vraća (x, y, w, h, uvecanje, polozaj_lica)."""
+    import io
+    import kadar as K
+    t = float(isecak["od"]) + float(isecak.get("kadar_t", 1.0))
+    cx = cy = None
+    if isecak.get("fokus"):
+        cx, cy = isecak["fokus"][0] * sw, isecak["fokus"][1] * sh
+    else:
+        g = govornik(isecak["video"], t)
+        if g:
+            cx, cy = g
+    dno = int(isecak.get("dno") or sh)
+    win_h = min(dno, sw * VEST_IMG_H / W)
+    if cy is None:
+        cx, cy = float(isecak.get("fx", 0.5)) * sw, 0.42 * win_h
+    top = min(max(cy - 0.5 * win_h, 0), dno - win_h)
+    if (cy - top) / win_h > 0.58:  # govornik nisko u kadru: uže, najviše 1,9x, da lice ne bude ispod naslova
+        win_h = max(VEST_IMG_H / 1.9, (dno - cy) / 0.42)
+        top = min(max(cy - 0.5 * win_h, 0), dno - win_h)
+    h = int(win_h) // 2 * 2
+    w = int(round(h * W / VEST_IMG_H)) // 2 * 2
+    x = int(min(max(cx - w / 2, 0), sw - w))
+    return x, int(top), w, h, VEST_IMG_H / h, (cy - top) / h
+
+
+def vest_fg(isecak, sw, sh, W=1080):
+    x, y, w, h, s, poz = vest_kadar(isecak, sw, sh, W)
+    print(f"  kadar {isecak['ime']}: isečak {w}x{h} od ({x},{y}), uvećanje {s:.2f}, lice na {poz:.2f}", flush=True)
+    ostro = ",unsharp=5:5:0.45:5:5:0" if s > 1.15 else ""
+    # boja kao grade() u prestonica_v4: manje zasićeno, malo kontrasta, senke ka tegetu
+    return (f"[b]crop={w}:{h}:{x}:{y},scale={W}:{VEST_IMG_H}:flags=lanczos{ostro},setsar=1,"
+            f"eq=saturation=0.78:contrast=1.08,colorlevels=romin=0.008:gomin=0.014:bomin=0.03,format=rgba[fgc];"
+            f"[fgc][mask]alphamerge[fg];")
+
+
+def _fit(d, text, maker, size, maxw, maxlines, minsize):
+    f = maker(size)
+    ls = B.wrap(d, text, f, maxw)
+    while len(ls) > maxlines and size > minsize:
+        size -= 4
+        f = maker(size)
+        ls = B.wrap(d, text, f, maxw)
+    return f, ls[:maxlines]
+
+
+def sloj_ui_vest(R, sp, isecak, i, n):
+    """Zaglavlje, oznaka, tema, kredit, ime, citat i podnožje tačno po rasporedu vesti (prestonica_v4 hero).
+    Vraća (PNG, y za živi titl)."""
+    W, H, MX, SR = R["W"], R["H"], R["MX"], R["SAFE_RIGHT"]
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    y0 = R["SAFE_TOP"]
+    B.logotip(d, MX, y0, 62)
+    B.tracked(d, (MX + 26, y0 + 76), sp["datum"], B.SEMI(24), B.STEEL, 1.6)
+    rub = (sp.get("rubrika") or "ŽIVA IZJAVA").upper() + (f"  {i}/{n}" if n > 1 else "")
+    f = B.SEMI(26)
+    lw = B.tracked_w(d, rub, f, 2.4)
+    x1 = W - MX
+    x0 = x1 - lw - 36
+    d.rounded_rectangle([x0, y0 + 74, x1, y0 + 114], 6, fill=B.RED)
+    B.tracked(d, (x0 + 18, y0 + 80), rub, f, B.WHITE, 2.4)
+    tema = (isecak.get("tema") or "").upper()
+    if tema:
+        tw2 = B.tracked_w(d, tema, f, 2.0)
+        d.rounded_rectangle([MX, y0 + 132, MX + tw2 + 32, y0 + 174], 6, fill=(8, 14, 32))
+        d.rectangle([MX, y0 + 132, MX + 5, y0 + 174], fill=B.RED)
+        B.tracked(d, (MX + 18, y0 + 139), tema, f, B.WHITE, 2.0)
+    if isecak.get("izvor"):  # kredit snimka desno iznad imena, kao "FOTO: ..." kod vesti
+        s = ("SNIMAK: " + isecak["izvor"]).upper()
+        size = 22
+        while size > 17 and B.tracked_w(d, s, B.MED(size), 1.2) > SR - MX:
+            size -= 1
+        fk = B.MED(size)
+        B.tracked(d, (max(MX, SR - B.tracked_w(d, s, fk, 1.2)), 800), s, fk, B.KREDIT, 1.2)
+    y = 870
+    ime = isecak["ime"].upper()
+    kr = (isecak.get("kratko") or isecak.get("funkcija") or "").upper()
+    size = 30
+    while size > 22 and B.tracked_w(d, ime + " · " + kr, B.SEMI(size), 2.8) + 14 > SR - MX:
+        size -= 1
+    fi = B.SEMI(size)
+    x = B.tracked(d, (MX, y), ime, fi, B.RED, 2.8)
+    if kr:
+        if B.tracked_w(d, ime + " · " + kr, fi, 2.8) + 14 <= SR - MX:
+            B.tracked(d, (x + 14, y), "· " + kr, fi, B.STEEL, 2.8)
+    d.rectangle([MX, y + 46, MX + 80, y + 50], fill=B.RED)
+    y += 74
+    nas = (isecak.get("naslov") or "").strip()
+    if nas:
+        if not nas.startswith("„"):
+            nas = "„" + nas.strip("\"“”„") + "“"
+        fn, ls = _fit(d, nas, B.DISP, 86, SR - MX, 3, 60)
+        for ln in ls:
+            d.text((MX, y), ln, font=fn, fill=B.WHITE)
+            y += int(fn.size * 1.08)
+    titl_y = y + 50
+    yb = R["SAFE_BOT"]
+    d.line([(MX, yb), (W - MX, yb)], fill=B.LINE, width=3)
+    d.rectangle([MX, yb - 1, MX + int((W - 2 * MX) * i / max(1, n)), yb + 2], fill=B.WHITE)
+    s = "Izvor: " + (isecak.get("izvor") or "prestonica.rs")
+    fz = B.MED(28)
+    while d.textlength(s, font=fz) > SR - MX and fz.size > 20:
+        fz = B.MED(fz.size - 1)
+    d.text((MX, yb + 20), s, font=fz, fill=B.STEEL)
+    return img, titl_y
+
+
+def render_isecak_vest(R, sp, isecak, i, n, tmp, out):
+    sw, sh = probe(isecak["video"])
+    t0, t1 = float(isecak["od"]), float(isecak["do"])
+    dur = t1 - t0
+    W, H = R["W"], R["H"]
+    pz = os.path.join(tmp, "vest_pozadina.png")
+    if not os.path.exists(pz):
+        vest_pozadina(W, H).save(pz)
+        vest_maska(W).save(os.path.join(tmp, "vest_maska.png"))
+    ui_img, titl_y = sloj_ui_vest(R, sp, isecak, i, n)
+    ui = os.path.join(tmp, f"ui_vest_{i}.png"); ui_img.save(ui)
+    delovi = delovi_titla(R, isecak)
+    seq, pad = sekvenca_titla(R, delovi, dur, os.path.join(tmp, f"titl_vest_{i}"))
+    ulazi = ["-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", isecak["video"],
+             "-loop", "1", "-t", f"{dur:.3f}", "-i", pz, "-loop", "1", "-t", f"{dur:.3f}", "-i", os.path.join(tmp, "vest_maska.png"),
+             "-i", ui, "-framerate", str(FPS), "-i", seq]
+    fc = (f"[0:v]fps={FPS}[b];" + vest_fg(isecak, sw, sh, W).replace("[mask]", "[2:v]")
+          + f"[1:v]fps={FPS},format=rgba[bg];[bg][fg]overlay=0:0[s1];[s1][3:v]overlay=0:0[s2];"
+          + f"[s2][4:v]overlay=0:{titl_y - pad}:eof_action=pass[u0]")
+    nb = "0x0d1730"
+    fc += f";[u0]fade=t=in:st=0:d=0.25:color={nb},fade=t=out:st={max(0, dur - 0.25):.2f}:d=0.25:color={nb},format=yuv420p[v]"
+    fc += f";[0:a]aresample=48000,afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.3):.2f}:d=0.3,loudnorm=I=-16:TP=-2:LRA=9[au]"
+    run(["ffmpeg", "-loglevel", "error", "-y"] + ulazi + ["-filter_complex", fc, "-map", "[v]", "-map", "[au]"] + kodek(dur) + [out])
+
+
+def render_isecak(R, sp, isecak, i, n, tmp, out):
+    if R.get("stil") == "vest":
+        return render_isecak_vest(R, sp, isecak, i, n, tmp, out)
+    return _render_isecak_stari(R, sp, isecak, i, n, tmp, out)
+
+
 def render_kartica(R, png_karta, izvor, t, dur, tmp, out, zvuk="whoosh"):
     """Kartica preko zamućenog kadra iz izvora (isti izgled kao isečci)."""
     ti = os.path.join(tmp, f"tint_kartica_{R['kod']}.png")  # kartice uvek teget preko zamućenja, u svakom stilu
     if not os.path.exists(ti):
         sloj_tint(dict(R, stil="traka")).save(ti)
-    fc = (f"[0:v]fps={FPS},{bg_filter(R)}[bg];[bg][1:v]overlay=0:0[s1];[s1][2:v]overlay=0:0,"
+    if R.get("stil") == "vest":  # 9:16 vest: ista teget pozadina kao vesti (NAVY -> INK), bez snimka ispod
+        pz = os.path.join(tmp, "vest_pozadina.png")
+        if not os.path.exists(pz):
+            vest_pozadina(R["W"], R["H"]).save(pz)
+        izvor, t = pz, 0.0
+        ti = os.path.join(tmp, "prazan_tint.png")
+        Image.new("RGBA", (R["W"], R["H"]), (0, 0, 0, 0)).save(ti)
+        ulaz = ["-loop", "1", "-t", f"{dur:.3f}", "-i", izvor]
+    else:
+        ulaz = ["-ss", f"{t:.3f}", "-t", f"{dur:.3f}", "-i", izvor]
+    fc = (f"[0:v]fps={FPS},{bg_filter(R) if R.get('stil') != 'vest' else 'format=rgba'}[bg];[bg][1:v]overlay=0:0[s1];[s1][2:v]overlay=0:0,"
           f"fade=t=in:st=0:d=0.3:color=0x0d1730,fade=t=out:st={dur - 0.3:.2f}:d=0.3:color=0x0d1730,format=yuv420p[v]")
     # zvuk: kratak "whoosh" (filtriran šum) pa tišina; bez muzike (autorska prava)
     if zvuk == "whoosh":
@@ -743,7 +953,7 @@ def render_kartica(R, png_karta, izvor, t, dur, tmp, out, zvuk="whoosh"):
               f"afade=t=in:d=0.25,afade=t=out:st=0.35:d=0.5,volume=0.5,aformat=channel_layouts=stereo[au]")
     else:
         fa = f"anullsrc=r=48000:cl=stereo,atrim=0:{dur:.2f}[au]"
-    run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.3f}", "-t", f"{dur:.3f}", "-i", izvor, "-i", ti, "-i", png_karta,
+    run(["ffmpeg", "-loglevel", "error", "-y"] + ulaz + ["-i", ti, "-i", png_karta,
          "-filter_complex", fc + ";" + fa, "-map", "[v]", "-map", "[au]"] + kodek(dur) + [out])
 
 
