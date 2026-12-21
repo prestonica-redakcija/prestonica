@@ -43,7 +43,7 @@
   "olujni vetar srbija"
  ],
  "published": "2026-12-20T20:16:01.929841+00:00",
- "updated": "2026-12-21T14:05:42.867621+00:00",
+ "updated": "2026-12-21T23:52:22.068023+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -134,6 +134,18 @@
    "url": "https://www.ozonpress.net/hronika/stigli-oblaci-i-zahladjenje/",
    "title": "Stigli oblaci i zahlađenje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-danas-oblacno-temperatura-i-do-17-stepeni/",
+   "title": "U Srbiji danas oblačno: Temperatura i do 17 stepeni",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-do-17-stepeni/",
+   "title": "Vreme danas oblačno i do 17 stepeni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -151,7 +163,9 @@
   "Nova godina donosi totalni preokret vremena: Početak zime donosi pad temperature, evo za koliko",
   "Vremenska prognoza za utorak, 22. decembar: Sutra oblačno, temperatura do 17 stepeni",
   "Stili oblaci i zahlađenje",
-  "Stigli oblaci i zahlađenje"
+  "Stigli oblaci i zahlađenje",
+  "U Srbiji danas oblačno: Temperatura i do 17 stepeni",
+  "Vreme danas oblačno i do 17 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -187,7 +201,7 @@
    }
   }
  },
- "novo_od_pisanja": 2,
+ "novo_od_pisanja": 4,
  "boost": 1.6,
  "prepisano": "2026-12-21T11:51:07.770692+00:00",
  "verzija": 3
