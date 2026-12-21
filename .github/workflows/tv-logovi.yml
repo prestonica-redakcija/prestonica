@@ -49,9 +49,22 @@ jobs:
         if: ${{ inputs.zvuk == 'da' }}
         uses: actions/upload-artifact@v4
         with: { name: izlaz-zvuk, path: "*.wav", retention-days: 2 }
-      - name: Provera videonet (privremeno, samo na grani)
+      - name: Ručni prenos (privremeno, samo na grani)
         env:
           TV_SERVER: ${{ secrets.TV_SERVER }}
           TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
         run: |
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" "curl -s -m 15 -o /tmp/svi.htm -w 'host %{http_code} %{time_total}\n' https://www.videonet.co.rs/nsrsSvi.htm; grep -o 'styleO[0-9]*\">[^<]*' /tmp/svi.htm | head; cd /opt/prestonica/tv && docker compose exec -T tv sh -c 'curl -s -m 15 -o /dev/null -w \"kontejner %{http_code}\n\" https://www.videonet.co.rs/nsrsSvi.htm'; docker compose logs --since 10m tv 2>&1 | grep -E ' INFO | WARNING ' | grep -v Fokus | tail -15" | sed -E 's/(key=|live2\/)[A-Za-z0-9_-]+/\1***/g; s/token=[^& ]*/token=***/g'
+          cat > rucno.sh <<'SKRIPTA'
+          F=nsOdbor2
+          U=$(curl -s -L -m 20 -o /tmp/pl.m3u8 -w '%{http_code} %{url_effective}' "https://rrr.sz.xlcdn.com/?account=frametv&file=$F&type=live&service=wowza&protocol=https&output=playlist.m3u8")
+          K=${U%% *}; URL=${U#* }; echo "kod $K"
+          [ -f /data/rucno.json ] && cp /data/rucno.json /data/rucno-$(date +%Y%m%d-%H%M).json
+          if [ "$K" = 200 ]; then
+            printf '{"url": "%s", "naslov": "Odbor za Kosovo i Metohiju: institucije i prava Srba", "izvor": "zvanični prenos Narodne skupštine"}\n' "$URL" > /data/rucno.json
+          else
+            mv /data/rucno.json /data/rucno-kraj-$(date +%Y%m%d-%H%M).json
+          fi
+          sed 's/token=[^&"]*/token=***/' /data/rucno.json 2>/dev/null
+          SKRIPTA
+          scp -i ~/.ssh/tv rucno.sh root@"$TV_SERVER":/opt/prestonica/tv/podaci/rucno.sh
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv sh /data/rucno.sh; sleep 75; docker compose logs --since 3m tv 2>&1 | grep -E ' INFO | WARNING ' | grep -v Fokus | tail -15" | sed -E 's/(key=|live2\/)[A-Za-z0-9_-]+/\1***/g; s/token=[^& ]*/token=***/g'
