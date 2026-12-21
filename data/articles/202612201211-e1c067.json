@@ -39,7 +39,7 @@
   "napad na odbornicu sns sevojno"
  ],
  "published": "2026-12-20T11:11:19.429329+00:00",
- "updated": "2026-12-21T07:51:52.367811+00:00",
+ "updated": "2026-12-21T08:06:50.590256+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -250,6 +250,36 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4455340-ko-je-milos-vucevic-bio-je-gradonacelnik-ministar-i-premijer-srbije-a-sada-je-u-fokusu-istrage-tuzilastva",
    "title": "Ko je Miloš Vučević? Bio je gradonačelnik, ministar i premijer Srbije, a sada je u fokusu istrage tužilaštva",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1635980/detalji-hapsenja-milosa-vucevica",
+   "title": "Detalji hapšenja Miloša Vučevića: Evo za šta se sumnjiči bivši gradonačelnik Novog Sada",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1180404/hapsenje-milos-vucevic-informer-jutjub",
+   "title": "Istinu ne mogu da ugase! Sve o hapšenju Miloša Vučevića i političkom progonu na Informerovom Jutjub kanalu!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257461/ko-je-milos-vucevic-bivsi-premijer-i-gradonacelnik/vest",
+   "title": "Ko je Miloš Vučević: Bivši premijer, gradonačelnik i predsednik Srpske napredne stranke",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1635981/biografija-milosa-vucevica",
+   "title": "Ko je uhapšeni Miloš Vučević? Bio i gradonačelnik i ministar i premijer Srbije, ovo je njegova biografija",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/milos-vucevic-hapsenje/",
+   "title": "Poslednja zvanična izjava Miloša Vučevića pre hapšenja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -287,7 +317,12 @@
   "Progon se nastavlja: Uhapšen Miloš Vučević",
   "Uhapšen Miloš Vučević",
   "Uhapšen Miloš Vučević",
-  "Ko je Miloš Vučević? Bio je gradonačelnik, ministar i premijer Srbije, a sada je u fokusu istrage tužilaštva"
+  "Ko je Miloš Vučević? Bio je gradonačelnik, ministar i premijer Srbije, a sada je u fokusu istrage tužilaštva",
+  "Detalji hapšenja Miloša Vučevića: Evo za šta se sumnjiči bivši gradonačelnik Novog Sada",
+  "Istinu ne mogu da ugase! Sve o hapšenju Miloša Vučevića i političkom progonu na Informerovom Jutjub kanalu!",
+  "Ko je Miloš Vučević: Bivši premijer, gradonačelnik i predsednik Srpske napredne stranke",
+  "Ko je uhapšeni Miloš Vučević? Bio i gradonačelnik i ministar i premijer Srbije, ovo je njegova biografija",
+  "Poslednja zvanična izjava Miloša Vučevića pre hapšenja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -338,7 +373,7 @@
    }
   }
  },
- "novo_od_pisanja": 4,
+ "novo_od_pisanja": 9,
  "boost": 1.6,
  "prepisano": "2026-12-21T07:37:08.300228+00:00",
  "verzija": 6
