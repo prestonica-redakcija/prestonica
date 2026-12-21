@@ -38,7 +38,7 @@
   "naplatne stanice zadržavanje danas"
  ],
  "published": "2026-12-21T06:22:07.919401+00:00",
- "updated": "2026-12-21T06:22:07.919401+00:00",
+ "updated": "2026-12-21T06:52:00.619996+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,11 +51,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4455279-amss-javlja-granice-su-trenutno-prohodne-ali-uskoro-nas-ocekuje-pojacan-saobracaj",
    "title": "AMSS javlja: Granice su trenutno prohodne, ali uskoro nas očekuje pojačan saobraćaj",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ocekuje-se-pojacan-saobracaj-zbog-praznika/",
+   "title": "AMSS: Očekuje se pojačan saobraćaj zbog predstojećih praznika",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Bez zadržavanja na putničkim i teretnim terminalima, očekuje se pojačan saobraćaj",
-  "AMSS javlja: Granice su trenutno prohodne, ali uskoro nas očekuje pojačan saobraćaj"
+  "AMSS javlja: Granice su trenutno prohodne, ali uskoro nas očekuje pojačan saobraćaj",
+  "AMSS: Očekuje se pojačan saobraćaj zbog predstojećih praznika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,5 +90,7 @@
   "t": "2026-12-21T06:24:17.564999+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

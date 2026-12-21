@@ -43,7 +43,7 @@
   "olujni vetar srbija"
  ],
  "published": "2026-12-20T20:16:01.929841+00:00",
- "updated": "2026-12-21T06:22:07.919401+00:00",
+ "updated": "2026-12-21T06:52:00.619996+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -80,6 +80,12 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/308118/u-srbiji-danas-pretezno-oblacno-mestimicno-s-kisom-ponegde-i-do-19-stepeni/vest",
    "title": "U Srbiji danas pretežno oblačno, mestimično s kišom, ponegde i do 19 stepeni",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/vreme-danas-pretezno-oblacno-kisno-i-toplo-temperatura-do-19-stepeni",
+   "title": "Vreme danas pretežno oblačno, kišno i toplo, temperatura do 19 stepeni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -88,7 +94,8 @@
   "Olujni udari vetra od 80 km/h prete Srbiji: Evo kada će kiša zahvatiti celu zemlju",
   "Danas pretežno oblačno, kišno i toplo, do 19 stepeni",
   "Danas veoma toplo, ali i kišovito: Očekuju se olujni udari vetra! Temperatura do 20 stepeni",
-  "U Srbiji danas pretežno oblačno, mestimično s kišom, ponegde i do 19 stepeni"
+  "U Srbiji danas pretežno oblačno, mestimično s kišom, ponegde i do 19 stepeni",
+  "Vreme danas pretežno oblačno, kišno i toplo, temperatura do 19 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -124,8 +131,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-21T06:22:07.919401+00:00",
  "verzija": 2
 }

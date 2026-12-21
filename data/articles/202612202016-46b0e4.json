@@ -37,7 +37,7 @@
   "lančani sudar auto-put beograd"
  ],
  "published": "2026-12-20T19:16:10.754960+00:00",
- "updated": "2026-12-20T20:01:07.050082+00:00",
+ "updated": "2026-12-21T06:52:00.619996+00:00",
  "sources": [
   {
    "name": "B92",
@@ -86,6 +86,24 @@
    "url": "https://www.kurir.rs/crna-hronika/10197818/slike-lancanog-sudara-na-auto-putu-beograd-nis",
    "title": "(FOTO) PRVE SLIKE UŽASA NA AUTO-PUTU! Lančani sudar kod Bubanj potoka napravio karambol, Hitna pomoć jurila na lice mesta, POVREĐENA JEDNA OSOBA",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/295306/hitna-pomoc-mladic-lakse-povredjen-u-udesu-na-zrenjaninskom-putu/vest",
+   "title": "Hitna pomoć: Mladić lakše povređen u udesu na Zrenjaninskom putu",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/mladic-lakse-povredjen-u-saobracajnoj-nezgodi-na-zrenjaninskom-putu/",
+   "title": "Hitna pomoć: Mladić lakše povređen u saobraćajnoj nezgodi na Zrenjaninskom putu u Beogradu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/mladic-lakse-povredjen-u-saobracajnoj-nezgodi-na-zrenjaninskom-putu-u-beogradu/",
+   "title": "Mladić lakše povređen u saobraćajnoj nezgodi na Zrenjaninskom putu u Beogradu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -96,7 +114,10 @@
   "Lančani sudar kod Ikee: Potpuni kolaps, kolona duga nekoliko kilometara",
   "Opšti kolaps na auto-putu: Lančani sudar u Beogradu; Kolona duga nekoliko kilometara FOTO",
   "Lančani sudar na auto-putu kod Ikee, saobraćaj normalizovan, jedna osoba povređena",
-  "(FOTO) PRVE SLIKE UŽASA NA AUTO-PUTU! Lančani sudar kod Bubanj potoka napravio karambol, Hitna pomoć jurila na lice mesta, POVREĐENA JEDNA OSOBA"
+  "(FOTO) PRVE SLIKE UŽASA NA AUTO-PUTU! Lančani sudar kod Bubanj potoka napravio karambol, Hitna pomoć jurila na lice mesta, POVREĐENA JEDNA OSOBA",
+  "Hitna pomoć: Mladić lakše povređen u udesu na Zrenjaninskom putu",
+  "Hitna pomoć: Mladić lakše povređen u saobraćajnoj nezgodi na Zrenjaninskom putu u Beogradu",
+  "Mladić lakše povređen u saobraćajnoj nezgodi na Zrenjaninskom putu u Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -124,6 +145,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 8,
+ "boost": 1.6
 }
