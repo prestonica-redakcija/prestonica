@@ -47,6 +47,7 @@ import requests
 import dnevnik as DN
 from naslov import Naslov
 from dogadjaji import Dogadjaji
+from x_prenos import XPrenos
 from cuvar_zvuka import CuvarZvuka
 import skupstina_prenosi as NS
 from raspored import Raspored
@@ -1483,6 +1484,7 @@ def glavna():
     rpz = Reprize()
     rp = None                     # repriza koja je sada na programu
     nsl = Naslov(claude)          # naslov i opis prenosa na YouTube-u prate temu
+    xp = XPrenos()   # isti prenos i na X (@Prestonicars), samo Skupština i Grad
     dg = Dogadjaji(nsl, claude)   # poseban zakazani prenos za svaki događaj, pored 24/7 kanala
     cz = CuvarZvuka()             # meri izlazni zvuk; ako pregledač pusti salu oktavu niže, restartuje ga
     nsl.iskljuci = dg.ids
@@ -1595,6 +1597,10 @@ def glavna():
                        kasnjenje=KASNJENJE if TITLOVI else 0,
                        dnevnik=dnv.dn, dnevnik_od=iso(dnv.na_programu()) if stanje == "dnevnik" else None,
                        **({} if stanje == "uzivo" else {"govornik": None}))
+            try:
+                xp.korak(uz if stanje == "uzivo" else None)
+            except Exception as e:
+                log.info("X prenos: %s", e)
             RASPORED_IZVOR[0] = sn.dir if stanje == "uzivo" and (uz or rp) and sn.radi() else None
             # snimak ulazi u naslov tek kad se stvarno pušta; ako ne može da se otvori, naslov ostaje 24/7
             nsl.korak(stanje, dog if (prenos or naj or (rp and sn.radi())) else None, sledeci, rpz.d.get("red", []), sad())
