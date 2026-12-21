@@ -49,22 +49,21 @@ jobs:
         if: ${{ inputs.zvuk == 'da' }}
         uses: actions/upload-artifact@v4
         with: { name: izlaz-zvuk, path: "*.wav", retention-days: 2 }
-      - name: Ručni prenos (privremeno, samo na grani)
+      - name: Čuvar ručnog prenosa (privremeno, samo na grani)
         env:
           TV_SERVER: ${{ secrets.TV_SERVER }}
           TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
         run: |
-          cat > rucno.sh <<'SKRIPTA'
-          F=nsOdbor2
-          U=$(curl -s -L -m 20 -o /tmp/pl.m3u8 -w '%{http_code} %{url_effective}' "https://rrr.sz.xlcdn.com/?account=frametv&file=$F&type=live&service=wowza&protocol=https&output=playlist.m3u8")
-          K=${U%% *}; URL=${U#* }; echo "kod $K"
-          [ -f /data/rucno.json ] && cp /data/rucno.json /data/rucno-$(date +%Y%m%d-%H%M).json
-          if [ "$K" = 200 ]; then
-            printf '{"url": "%s", "naslov": "Odbor za Kosovo i Metohiju: institucije i prava Srba", "izvor": "zvanični prenos Narodne skupštine"}\n' "$URL" > /data/rucno.json
-          else
-            mv /data/rucno.json /data/rucno-kraj-$(date +%Y%m%d-%H%M).json
-          fi
-          sed 's/token=[^&"]*/token=***/' /data/rucno.json 2>/dev/null
+          cat > cuvar_rucno.sh <<'SKRIPTA'
+          # Kad direktan HLS iz rucno.json 3 minuta zaredom ne odgovara, rucno.json se preimenuje (arhiva, ne briše se).
+          F=/opt/prestonica/tv/podaci/rucno.json; N=0
+          while [ -f "$F" ]; do
+            U=$(python3 -c 'import json;print(json.load(open("/opt/prestonica/tv/podaci/rucno.json"))["url"])' 2>/dev/null)
+            K=$(curl -s -m 15 -o /dev/null -w '%{http_code}' "$U")
+            if [ "$K" = 200 ]; then N=0; else N=$((N+1)); fi
+            if [ $N -ge 3 ]; then mv "$F" "/opt/prestonica/tv/podaci/rucno-kraj-$(date +%Y%m%d-%H%M).json"; echo "$(date '+%F %T') rucno završen ($K)"; fi
+            sleep 60
+          done
           SKRIPTA
-          scp -i ~/.ssh/tv rucno.sh root@"$TV_SERVER":/opt/prestonica/tv/podaci/rucno.sh
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv sh /data/rucno.sh; sleep 75; docker compose logs --since 3m tv 2>&1 | grep -E ' INFO | WARNING ' | grep -v Fokus | tail -15" | sed -E 's/(key=|live2\/)[A-Za-z0-9_-]+/\1***/g; s/token=[^& ]*/token=***/g'
+          scp -i ~/.ssh/tv cuvar_rucno.sh root@"$TV_SERVER":/opt/prestonica/tv/podaci/cuvar_rucno.sh
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "pkill -f cuvar_rucno.sh; setsid nohup bash /opt/prestonica/tv/podaci/cuvar_rucno.sh </dev/null >>/opt/prestonica/tv/podaci/cuvar-rucno.log 2>&1 & sleep 2; pgrep -fa cuvar_rucno.sh | head -2; ls /opt/prestonica/tv/podaci/ | grep rucno"
