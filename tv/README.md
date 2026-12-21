@@ -21,7 +21,7 @@ prenosa, najnovije vesti sa prestonica.rs.
 - **Posle**: 45 min posle kraja: odlučeno, ključni trenuci, šta sledi, isečci.
 - **Najava**: prenos zakazan na zvaničnom kanalu u narednih 60 min: odbrojavanje i dnevni red iz opisa.
 - **Petlja 24/7**: sve ostalo vreme.
-- **Ručni prenos** za događaj koji nije na zvaničnom kanalu: `podaci/rucno.json` sa `{"url": "...", "naslov": "...", "izvor": "..."}`; prenos traje dok fajl postoji.
+- **Ručni prenos** za događaj koji nije na zvaničnom kanalu: `podaci/rucno.json` sa `{"url": "...", "naslov": "...", "izvor": "..."}`; prenos traje dok fajl postoji; direktan `.m3u8` koji 3 minuta ne odgovara sam se završi (fajl se preimenuje, ne briše).
 
 Rezime pravi Claude isključivo iz prepisa, bez ocena i bez brojeva koji nisu izgovoreni.
 
@@ -48,6 +48,8 @@ Lokalna proba bez strima: `PROBA=1 PODACI=/tmp/tv python3 rezija.py`, pa stanje 
 ## Izvori, titlovi i naš glas (15.12.2026.)
 
 - **Izvori** (po prednosti, `KANALI_PODRAZUMEVANO` u `rezija.py`): Narodna skupština, Grad Beograd (sednice Skupštine grada), Narodni pokret Srbije, Miloš Parandilović, Aleksandar Vučić, Evropski parlament. Samo kanali koji sami proizvode snimak; tuđe televizije (RTS, N1, Nova, Pink...) nikad, zbog autorskih prava i rizika da YouTube ugasi kanal. Drugačiji spisak: promenljiva `KANALI` (`id:potpis:kratko`, zarezom).
+- **Sajt Skupštine** (`skupstina_prenosi.py`, od 21.12.2026): odbore, javna slušanja, predsednika, konferencije i ostalo Skupština ne pušta na YouTube, nego samo na parlament.gov.rs/преноси (videonet.co.rs → Jet-Stream `rrr.sz.xlcdn.com`, nalog `frametv`, fajlovi `nsOdbor1..9`, `nsSlus`, `nsPreds`, `nsKonf`, `nsOstalo..6`). Režija ih proverava svakih 60 s u pozadini; naslov sednice iz `videonet.co.rs/nsrsSvi.htm`. Prednost: plenarna na @ParlamentSrbija, pa sajt Skupštine, pa ostali kanali. `SKUPSTINA_SAJT=0` isključuje.
+- **Nadzor konkurencije** (`KONKURENCIJA`, podrazumevano Glas Srbije i Politički Globus Srbije, na 5 min): kad su oni uživo a mi nemamo prenos, odmah ponovo proveri sajt Skupštine, pa zvanični YouTube prenos naveden u njihovom opisu (nikad njihov signal ni TV kuće). Šta nismo uhvatili ide u dnevnik („Konkurencija uživo, a mi nemamo izvor“) i u `podaci/konkurencija.json`.
 - **Titlovi uživo**: svakih ~12 s snimka ide na ElevenLabs Scribe sa prepoznavanjem jezika; strani govor Claude (brzi model) prevodi na srpski. Program pušta salu `KASNJENJE` (30) sekundi iza uživo, pa titl stiže na vreme. Isti prepis koristi i rezime (nema dvostrukog troška). Isključivanje: `TITLOVI=0`.
 - **Naš glas**: ElevenLabs glas „Prestonica anker 1” (`GLAS_VOICE`), model `GLAS_MODEL` (eleven_v4). Čita najavu, ulaz u prenos, vesti u pauzi, rezime i odjavu; isti tekst se pravi jednom (`/data/glas`). Dok govori, sala i muzika se stišaju.
 - **Zvuk kanala**: `program/zvuk/` (napravljeno sa `alati/zvuk.py`, čista sinteza, bez tuđih prava).

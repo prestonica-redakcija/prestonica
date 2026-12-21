@@ -48,6 +48,7 @@ import dnevnik as DN
 from naslov import Naslov
 from dogadjaji import Dogadjaji
 from cuvar_zvuka import CuvarZvuka
+import skupstina_prenosi as NS
 
 log = logging.getLogger("tv")
 TZ = ZoneInfo("Europe/Belgrade")
@@ -76,6 +77,13 @@ TEREN_FAJL = Path(os.environ.get("TEREN", "/config/teren.yaml"))
 TEREN_PERIOD = int(os.environ.get("TEREN_PERIOD", "1200"))
 TEREN_PO_KRUGU = 8
 TITLOVI = os.environ.get("TITLOVI", "1") != "0"
+# Prenosi sa sajta Skupštine mimo YouTube-a (skupstina_prenosi.py); SKUPSTINA_SAJT=0 isključuje.
+SKUPSTINA_SAJT = os.environ.get("SKUPSTINA_SAJT", "1") != "0"
+# Kanali koji prenose skupštinu i druge događaje (Daniel 21.12.): kad su oni uživo a mi nismo, tražimo isti
+# zvanični izvor. Njihov signal nikad ne preuzimamo (tuđ kanal, Content ID), samo zvanični izvor koji navode.
+KONKURENCIJA = [x.split(":", 1) for x in (os.environ.get("KONKURENCIJA") or
+                "UChfdtWKFi2o5XHBpDK7QjjQ:Glas Srbije,UCfKejnj__kfdW089Yp7rywA:Politički Globus Srbije").split(",") if x.strip()]
+KONKURENCIJA_PERIOD = int(os.environ.get("KONKURENCIJA_PERIOD", "300"))
 SEDNICA = re.compile(r"седниц|sednic|заседањ|zasedanj|одбор|odbor|javno slušanje|јавно слушање", re.I)
 KASNJENJE = int(os.environ.get("KASNJENJE", "30"))     # sekundi koliko program kasni za salom (titlovi)
 # 15.12.: "Prestonica anker B": stariji i ozbiljniji, izabrao Daniel (stari: anker 1 Y7RCPt1vjS46FIfcW4BF)
@@ -222,12 +230,34 @@ def ytdlp_uzivo(cid: str) -> dict | None:
     return None
 
 
+_RUCNO: dict = {"t": 0.0, "lose": 0}
+
+
+def _rucno_ziv(url: str) -> bool:
+    """Direktan HLS ručnog prenosa: posle 3 uzastopne neuspele provere (po minut) prenos je gotov."""
+    if not re.search(r"\.m3u8(\?|$)", url) or time.time() - _RUCNO["t"] < 60:
+        return True
+    _RUCNO["t"] = time.time()
+    try:
+        r = requests.get(url, headers=UA, timeout=12)
+        ok = r.status_code == 200 and "#EXTM3U" in r.text
+    except Exception:
+        ok = False
+    _RUCNO["lose"] = 0 if ok else _RUCNO["lose"] + 1
+    return _RUCNO["lose"] < 3
+
+
 def rucno() -> dict | None:
     """Ručni prenos za veliki događaj koji nije na zvaničnom YouTube kanalu (konferencija, protest, sednica
     sa drugog izvora): /data/rucno.json {"url": "...m3u8 ili bilo koja stranica koju yt-dlp čita",
-    "naslov": "...", "izvor": "..."}. Važi dok fajl postoji; obriši ga kad je kraj."""
+    "naslov": "...", "izvor": "..."}. Važi dok fajl postoji; direktan .m3u8 koji prestane da radi
+    se sam završi (fajl se preimenuje u rucno-<vreme>.json, ne briše se)."""
     try:
         d = json.loads((PODACI / "rucno.json").read_text())
+        if d.get("url") and not _rucno_ziv(d["url"]):
+            (PODACI / "rucno.json").rename(PODACI / f"rucno-{sad():%Y%m%d-%H%M}.json")
+            log.info("Ručni prenos više ne radi, završen: %s", d.get("naslov", ""))
+            return None
         if d.get("url"):
             pocetak = datetime.fromtimestamp((PODACI / "rucno.json").stat().st_mtime, timezone.utc)
             return {"id": "rucno-" + re.sub(r"\W+", "", d["url"])[-24:], "url": d["url"], "naslov": d.get("naslov", "Uživo"),
@@ -276,10 +306,90 @@ def pogledaj_kanale() -> tuple[dict | None, dict | None]:
                 if timedelta(0) < n["pocetak"] - sad() < timedelta(minutes=60) and (not najava or n["pocetak"] < najava["pocetak"]):
                     najava = n
     SVE_NAJAVE[:] = sorted(sve, key=lambda n: n["pocetak"])
+    # Zvanični prenosi sa sajta Skupštine (odbori, javna slušanja, predsednik, konferencije): idu odmah
+    # posle plenarne sa @ParlamentSrbija, ispred ostalih kanala. Ako sajt ugrađuje YouTube prenos plenarne
+    # sa drugog kanala, i on se gleda.
+    if SKUPSTINA_SAJT and not (uzivo and (str(uzivo["id"]).startswith("rucno-") or uzivo.get("kratko") == "Narodna skupština")):
+        ns = None
+        try:
+            yt = NS.plenarna_youtube()
+            if yt:
+                it = yt_api([yt])
+                if it and it[0]["snippet"].get("liveBroadcastContent") == "live":
+                    ns = {"id": yt, "naslov": it[0]["snippet"].get("title", ""), "opis": it[0]["snippet"].get("description", ""),
+                          "status": "live", "pocetak": None, "izvor": NS.IZVOR, "kratko": "Narodna skupština"}
+            ns = ns or NS.izaberi()
+        except Exception as e:
+            log.info("Skupština (sajt): %s", e)
+        if ns:
+            uzivo = ns
     t = teren_uzivo()
     if not uzivo and t:
         uzivo = t
+    k = konkurencija(uzivo)
+    if k:
+        uzivo = k
     return uzivo, najava
+
+
+_KONK: dict = {"t": 0.0, "uzivo": [], "javljeno": set()}
+
+
+def konkurencija(nas_uzivo: dict | None) -> dict | None:
+    """Glas Srbije, Politički Globus Srbije: ako su uživo, a mi nemamo prenos, (1) odmah ponovo proveri sajt
+    Skupštine, (2) pokuša zvanični YouTube prenos koji navode u opisu (ne njihov kanal, ne televizije).
+    Svaki takav slučaj ide u dnevnik i u /data/konkurencija.json, da se vidi šta nismo uhvatili."""
+    if not KONKURENCIJA or not os.environ.get("YOUTUBE_API_KEY"):
+        return None
+    if time.time() - _KONK["t"] >= KONKURENCIJA_PERIOD:
+        _KONK["t"] = time.time()
+        nadjeni = []
+        for cid, ime in KONKURENCIJA:
+            try:
+                for it in yt_api(rss(cid)):
+                    if it["snippet"].get("liveBroadcastContent") == "live":
+                        nadjeni.append({"kanal": ime, "id": it["id"], "naslov": it["snippet"].get("title", ""),
+                                        "opis": it["snippet"].get("description", "")})
+            except Exception as e:
+                log.info("Konkurencija %s: %s", ime, e)
+        _KONK["uzivo"] = nadjeni
+    if nas_uzivo or not _KONK["uzivo"]:
+        return None
+    # 1) skoro uvek je to Skupština: nova provera sajta bez čekanja
+    if SKUPSTINA_SAJT:
+        try:
+            ns = NS.izaberi(odmah=True)
+            if ns:
+                return ns
+        except Exception as e:
+            log.info("Skupština (sajt): %s", e)
+    # 2) zvanični YouTube prenos naveden u njihovom opisu
+    for k in _KONK["uzivo"]:
+        ids = [i for i in dict.fromkeys(re.findall(r"(?:youtu\.be/|watch\?v=|/live/|embed/)([A-Za-z0-9_-]{11})", k["opis"]))
+               if i != k["id"]]
+        try:
+            for it in yt_api(ids):
+                kanal = it["snippet"].get("channelTitle", "")
+                if it["snippet"].get("liveBroadcastContent") == "live" and it["snippet"].get("channelId") not in dict(KONKURENCIJA) \
+                        and not DN.TV_KUCE.search(kanal):
+                    log.info("Konkurencija %s uživo: zvanični izvor iz opisa %s (%s)", k["kanal"], it["id"], kanal)
+                    return {"id": it["id"], "naslov": it["snippet"].get("title", ""), "opis": it["snippet"].get("description", ""),
+                            "status": "live", "pocetak": None, "izvor": f"kanal: {kanal}", "kratko": kanal}
+        except Exception as e:
+            log.info("Konkurencija izvor: %s", e)
+    novo = [k for k in _KONK["uzivo"] if k["id"] not in _KONK["javljeno"]]
+    for k in novo:
+        _KONK["javljeno"].add(k["id"])
+        log.warning("Konkurencija uživo, a mi nemamo izvor: %s „%s“ (%s)", k["kanal"], k["naslov"][:120], k["id"])
+    if novo:
+        try:
+            f = PODACI / "konkurencija.json"
+            stari = json.loads(f.read_text()) if f.exists() else []
+            stari = (stari + [{"vreme": iso(sad()), "kanal": k["kanal"], "id": k["id"], "naslov": k["naslov"]} for k in novo])[-200:]
+            f.write_text(json.dumps(stari, ensure_ascii=False, indent=1))
+        except Exception as e:
+            log.info("konkurencija.json: %s", e)
+    return None
 
 
 _TEREN: list[tuple[str, str, str]] | None = None
