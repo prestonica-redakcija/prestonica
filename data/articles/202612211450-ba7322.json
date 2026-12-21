@@ -32,7 +32,7 @@
  "meta_desc": "EUobserver, pozivajući se na Njujork tajms, piše o navodnoj ruskoj umešanosti u eksploziju u fabrici Prva iskra u Bariču, u kojoj je poginulo 16 ljudi.",
  "searches": [],
  "published": "2026-12-21T13:50:40.622275+00:00",
- "updated": "2026-12-21T13:50:40.622275+00:00",
+ "updated": "2026-12-21T20:52:12.275256+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -45,11 +45,18 @@
    "url": "https://n1info.rs/vesti/euobserver-navodna-umesanost-rusije-u-baricu-poslednje-upozorenje-eu-da-se-zastiti/",
    "title": "EUobserver: Navodna umešanost Rusije u Bariču poslednje upozorenje EU da se zaštiti",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4455886-ruski-ministar-resetnjikov-za-rts-o-eksploziji-u-baricu-navodi-o-umesanosti-rusije-lice-na-isplaniranu-akciju",
+   "title": "Ruski ministar Rešetnjikov za RTS o eksploziji u Bariču: Navodi o umešanosti Rusije liče na isplaniranu akciju",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "EUobserver: Navodna umešanost Rusije u Bariču poslednje upozorenje EU da se zaštiti",
-  "EUobserver: Navodna umešanost Rusije u Bariču poslednje upozorenje EU da se zaštiti"
+  "EUobserver: Navodna umešanost Rusije u Bariču poslednje upozorenje EU da se zaštiti",
+  "Ruski ministar Rešetnjikov za RTS o eksploziji u Bariču: Navodi o umešanosti Rusije liče na isplaniranu akciju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,5 +99,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
