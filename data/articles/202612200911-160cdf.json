@@ -44,7 +44,7 @@
   "čukarica prijava štete"
  ],
  "published": "2026-12-20T08:11:22.147001+00:00",
- "updated": "2026-12-21T18:05:52.205306+00:00",
+ "updated": "2026-12-21T18:37:06.173930+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -285,6 +285,24 @@
    "url": "https://insajder.net/teme/baric-posle-eksplozije-pocela-procena-stete-deo-naselja-i-dalje-nedostupan-gradanima-video",
    "title": "Barič posle eksplozije: Počela procena štete, deo naselja i dalje nedostupan građanima (VIDEO)",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10198785/hrvatski-strucnjaci-obuka-inzenjera-baric",
+   "title": "Hrvatska šalje 4 stručnjaka u Beograd zbog eksplozije u Bariču: Obučavaće srpske inženjere za procenu oštećenih objekata",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/295559/abas-pozvao-izrael-da-proglasi-vanredno-stanje-zbog-podsticanja-mrznje-prema-arapima/vest",
+   "title": "\"Proglasite vanredno stanje, hitno!\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636114/elektrodistribucija-srbije-o-stanju-u-baricu",
+   "title": "Devet trafostanica potpuno uništeno, a evo kada stiže struja! Oglasio se EDS o stanju u Bariču",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -346,7 +364,10 @@
   "Peskov: Rusija je otvorena za nastavak trilaterarnih pregovora",
   "Španija: Narodna partija i Voks postigli prvi parlamentarni sporazum",
   "Zašto stotinu javnih ličnosti ne želi zapadno uključenje u istragu o Bariču",
-  "Oglasio se EDS o stanju u Bariču: Devet trafostanica uništeno, struja stiže za pet do sedam dana"
+  "Oglasio se EDS o stanju u Bariču: Devet trafostanica uništeno, struja stiže za pet do sedam dana",
+  "Hrvatska šalje 4 stručnjaka u Beograd zbog eksplozije u Bariču: Obučavaće srpske inženjere za procenu oštećenih objekata",
+  "\"Proglasite vanredno stanje, hitno!\"",
+  "Devet trafostanica potpuno uništeno, a evo kada stiže struja! Oglasio se EDS o stanju u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -376,5 +397,7 @@
   "info": {}
  },
  "prepisano": "2026-12-21T06:52:00.619996+00:00",
- "verzija": 4
+ "verzija": 4,
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
