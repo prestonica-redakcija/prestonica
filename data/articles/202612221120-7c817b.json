@@ -42,7 +42,7 @@
   "sns vučević politički progon"
  ],
  "published": "2026-12-22T10:20:52.220314+00:00",
- "updated": "2026-12-22T10:50:45.101157+00:00",
+ "updated": "2026-12-22T11:21:01.088110+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -61,12 +61,26 @@
    "url": "https://www.novosti.rs/vesti/politika/1683120/zavrseno-saslusanje-milosa-vucevica-politicari-analiticari-ocenjuju-ovo-politicki-progon",
    "title": "ZAVRŠENO SASLUŠANjE MILOŠA VUČEVIĆA Političari i analitičari ocenjuju: Ovo je politički progon",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/zavrseno-saslusanje-milosa-vucevica-u-vjt-u-novom-sadu",
+   "title": "Završeno saslušanje Miloša Vučevića u VJT u Novom Sadu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636207/zavrseno-saslusanje-milosa-vucevica",
+   "title": "Završeno saslušanje Miloša Vučevića: Oglasio se njegov branilac",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "\"PLENUMI PRAVE SPISKOVE ZA HAPŠENjE!\" Pantić Pilja nakon razgovora sa Vučevićem: Vedar je i nasmejan, ali ovo je skandal pravosuđa",
   "\"Ovo je čist politički obračun!\" Pantić Pilja nakon razgovora sa Vučevićem otkrila detalje za Informer TV (VIDEO)",
-  "ZAVRŠENO SASLUŠANjE MILOŠA VUČEVIĆA Političari i analitičari ocenjuju: Ovo je politički progon"
+  "ZAVRŠENO SASLUŠANjE MILOŠA VUČEVIĆA Političari i analitičari ocenjuju: Ovo je politički progon",
+  "Završeno saslušanje Miloša Vučevića u VJT u Novom Sadu",
+  "Završeno saslušanje Miloša Vučevića: Oglasio se njegov branilac"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +118,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

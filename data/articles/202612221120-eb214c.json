@@ -41,7 +41,7 @@
   "beograd skupština danas"
  ],
  "published": "2026-12-22T10:20:52.220314+00:00",
- "updated": "2026-12-22T10:20:52.220314+00:00",
+ "updated": "2026-12-22T11:21:01.088110+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,12 +60,19 @@
    "url": "https://www.telegraf.rs/4456134-odbor-doneo-resenja-o-postavljenju-dva-vd-pomocnika-generalnog-sekretara-skupstine",
    "title": "Odbor doneo rešenja o postavljenju dva v.d. pomoćnika generalnog sekretara Skupštine",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257652/skupstina-srbije-imenovala-nove-vd-pomocnike-sekretara/vest",
+   "title": "Izglasana nova imenovanja u Skupštini Srbije: Ko će biti v.d. pomoćnici generalnog sekretara parlamenta",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Odbor doneo rešenja o postavljenju dva v.d. pomoćnika generalnog sekretara Skupštine",
   "Odbor doneo rešenja o postavljenju dva v.d. pomoćnika generalnog sekretara Skupštine",
-  "Odbor doneo rešenja o postavljenju dva v.d. pomoćnika generalnog sekretara Skupštine"
+  "Odbor doneo rešenja o postavljenju dva v.d. pomoćnika generalnog sekretara Skupštine",
+  "Izglasana nova imenovanja u Skupštini Srbije: Ko će biti v.d. pomoćnici generalnog sekretara parlamenta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -111,5 +118,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
