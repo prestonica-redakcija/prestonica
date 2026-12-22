@@ -44,7 +44,7 @@
   "u koliko sati igra zvezda"
  ],
  "published": "2026-12-22T12:20:46.702246+00:00",
- "updated": "2026-12-22T12:35:39.152292+00:00",
+ "updated": "2026-12-22T12:50:38.757691+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -69,13 +69,34 @@
    "url": "https://www.novosti.rs/sport/kosarka/1683168/ibon-navaro-pred-mec-crvena-zvezda-baskonija-otkrio-kakvo-stanje-odzelejem-nvorom",
    "title": "Ibon Navaro pred meč Crvena zvezda - Baskonija otkrio kakvo je stanje sa Odželejem i Nvorom!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10199372/ibon-navaro-pred-vaznu-evroligasku-utakmicu-pricao-o-stanju-u-zvezdi",
+   "title": "\"NAŠI NAVIJAČI SU DOVOLJNO PAMETNI...\" Ibon Navaro pred važnu evroligašku utakmicu pričao o stanju u Zvezdi, otkrio dobru i lošu vest",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4456268-navaro-govorio-o-statusu-nvore-i-odzejela-pred-baskoniju-vesti-nisu-najbolje",
+   "title": "Navaro govorio o statusu Nvore i Odžejela pred Baskoniju, vesti nisu najbolje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/crvena-zvezda-baskonija-evroliga-ibon-navaro/",
+   "title": "Navaro pred Baskoniju pričao o zdravstvenom statusu Odželeja i Nvore",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Navaro saopštio status Odželeja i Nvore pred Baskoniju",
   "Navaro: \"Vraća se Odželej – Nvora se povredio\"",
   "Navaro: Odželej se vraća, Nvora se povredio! Naši navijači znaju…",
-  "Ibon Navaro pred meč Crvena zvezda - Baskonija otkrio kakvo je stanje sa Odželejem i Nvorom!"
+  "Ibon Navaro pred meč Crvena zvezda - Baskonija otkrio kakvo je stanje sa Odželejem i Nvorom!",
+  "\"NAŠI NAVIJAČI SU DOVOLJNO PAMETNI...\" Ibon Navaro pred važnu evroligašku utakmicu pričao o stanju u Zvezdi, otkrio dobru i lošu vest",
+  "Navaro govorio o statusu Nvore i Odžejela pred Baskoniju, vesti nisu najbolje",
+  "Navaro pred Baskoniju pričao o zdravstvenom statusu Odželeja i Nvore"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -103,6 +124,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }

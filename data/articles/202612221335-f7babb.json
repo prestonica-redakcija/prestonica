@@ -46,7 +46,7 @@
   "beograd danas gradonačelnik"
  ],
  "published": "2026-12-22T12:35:39.152292+00:00",
- "updated": "2026-12-22T12:35:39.152292+00:00",
+ "updated": "2026-12-22T12:50:38.757691+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -65,12 +65,40 @@
    "url": "https://nova.rs/vesti/politika/neophodna-hitna-smena-sapica-jer-se-beogradom-ne-upravlja-iz-zatvora/",
    "title": "\"Neophodna hitna smena Šapića, jer se Beogradom ne upravlja iz zatvora\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258138-ekoloski-ustanak-trazi-hitne-izbore-u-beogradu-nakon-hapsenja-gradonacelnika",
+   "title": "Ekološki ustanak traži hitne izbore u Beogradu nakon hapšenja gradonačelnika",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/reakcije-nps-i-ekoloskog-ustanka-na-hapsenje-sapica/",
+   "title": "Reakcije NPS i Ekološkog ustanka na hapšenje Šapića",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/reakcije-politickih-stranaka-na-hapsenje-sapica/",
+   "title": "Reakcije političkih stranaka na hapšenje Šapića: Beogradu neophodni vanredni izbori",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/pavlovic-nps-hapsenje-sapica-nije-politicka-osveta-beogradu-neophodni-vanredni-izbori/",
+   "title": "Pavlović (NPS): Hapšenje Šapića nije politička osveta, Beogradu neophodni vanredni izbori",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Gođevac (SSP): Neophodno hitno smeniti uhapšenog gradonačelnika Šapića",
   "Ko će upravljati Beogradom nakon hapšenja Šapića?",
-  "\"Neophodna hitna smena Šapića, jer se Beogradom ne upravlja iz zatvora\""
+  "\"Neophodna hitna smena Šapića, jer se Beogradom ne upravlja iz zatvora\"",
+  "Ekološki ustanak traži hitne izbore u Beogradu nakon hapšenja gradonačelnika",
+  "Reakcije NPS i Ekološkog ustanka na hapšenje Šapića",
+  "Reakcije političkih stranaka na hapšenje Šapića: Beogradu neophodni vanredni izbori",
+  "Pavlović (NPS): Hapšenje Šapića nije politička osveta, Beogradu neophodni vanredni izbori"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -127,5 +155,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
