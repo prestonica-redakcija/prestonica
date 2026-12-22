@@ -29,7 +29,7 @@ jobs:
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           scp -i ~/.ssh/tv .github/dijag/yt.py root@"$TV_SERVER":/opt/prestonica/tv/podaci/yt-dijag.py
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv python3 /data/yt-dijag.py GMFBOuqo-ho:live; sleep 20; python3 /data/yt-dijag.py | head -3; rm -f podaci/yt-dijag.py"
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv python3 /data/yt-dijag.py GMFBOuqo-ho:testing | grep TRANS; sleep 25; python3 /data/yt-dijag.py GMFBOuqo-ho:live | grep TRANS; sleep 10; python3 /data/yt-dijag.py | head -3; rm -f podaci/yt-dijag.py"
       - name: Zvuk i opterećenje
         if: ${{ inputs.zvuk == 'da' }}
         env:
