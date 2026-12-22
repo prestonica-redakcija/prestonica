@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/sport/fudbal/4452958-timber-potpisao-novi-ugovor-sa-arsenalom-ostaje-medju-tobdzijama-sve-do-2031-godine": "2026-12-17T01:31:03.773785+00:00",
   "https://www.telegraf.rs/4453047-cupic-se-sastao-sa-ambasadorom-argentine-produbljivanje-odnosa-sa-drzavama-juzne-amerike-deo-programa-sl": "2026-12-17T02:16:00.834671+00:00",
   "https://www.tanjug.rs/srbija/drustvo/307097/odrzan-bozicni-bazar-etno-mreze-organizovana-aukcija-za-podrsku-gradanima-barica/vest": "2026-12-17T02:45:36.944701+00:00",
   "https://www.telegraf.rs/vesti/srbija/4453066-odrzan-bozicni-bazar-etno-mreze-organizovana-aukcija-za-podrsku-gradjanima-barica": "2026-12-17T02:45:36.944701+00:00",
@@ -9264,12 +9263,6 @@
  "fokus": [],
  "runs": [
   {
-   "vreme": "2026-12-21T10:29+00:00",
-   "novih": 6,
-   "ukupno": 14216,
-   "sekundi": 497.1
-  },
-  {
    "vreme": "2026-12-21T10:44+00:00",
    "novih": 9,
    "ukupno": 14225,
@@ -9622,6 +9615,12 @@
    "novih": 0,
    "ukupno": 14592,
    "sekundi": 261.5
+  },
+  {
+   "vreme": "2026-12-22T01:43+00:00",
+   "novih": 0,
+   "ukupno": 14592,
+   "sekundi": 383.6
   }
  ],
  "licnosti_foto": {
@@ -13343,8 +13342,8 @@
     "t": 1797153340.1194906
    },
    "lazidetektor": {
-    "since_id": "2135104570707890203",
-    "t": 1797898972.4977448
+    "since_id": "2135179001379385603",
+    "t": 1797903445.2713163
    },
    "nedeljniknin": {
     "since_id": "2135148315537035662",
@@ -13352,7 +13351,7 @@
    },
    "trajkovic_rada": {
     "since_id": "2133910181826171263",
-    "t": 1797898972.4977448
+    "t": 1797903445.2713163
    },
    "stateinl": {
     "since_id": "2135109188041007541",
@@ -13486,6 +13485,86 @@
     "prikazi": false,
     "rubrika": "politika",
     "tema": "Napad na poslanike zbog Odbora za ljudska prava, uvredljiv ton"
+   },
+   {
+    "id": "2135179001379385603",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "ALEKSANDAR VUČIĆ OTKRIVA: \"Postoji podela unutar Studentske liste i tu postoji bar četiri struje!\"\n\n\"Suština je u tome da oni nemaju snage da se izvuku iz tog pritiska, iz tih klešta, iz aranžmana... E sad, da li svako ima svoje ljude u plenumima? Svako ima svoje. Pa vi imate tu https://t.co/xJCdN3QowS",
+    "published": "2026-12-22T01:01:58.000+00:00",
+    "lajk": 0,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2135178925047263232/img/L_03y2RIm31WC8hO.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Vučić o podelama unutar Studentske liste i plenumima"
+   },
+   {
+    "id": "2135173797573459995",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "ALEKSANDAR VUČIĆ OTKRIO SKANDALOZNE INFORMACIJE:\n\n\"Danas vam se ni tužioci ne ponašaju u skladu sa zakonom, već se ponašaju u skladu sa željama plenuma posle tajnih sastanaka koje su imali 28. oktobra u stanu jedne od tužiteljki. Mislim baš kod ove iz Eurojust-a!\" https://t.co/BiPW35f8XR",
+    "published": "2026-12-22T00:41:17.000+00:00",
+    "lajk": 9,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2135173767684857856/img/KyC2MUcfXs9iHpF7.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Vučić tvrdi da se tužioci ponašaju po željama plenuma"
+   },
+   {
+    "id": "2135172106669166665",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "ALEKSANDAR VUČIĆ: \"Ti momci i devojke iz plenuma su u jednoj stvari u pravu - oni su dobili poverenje naroda. Nije poverenje naroda dobio ni Šoškić, ni Bakić, niti bilo ko drugi!\" https://t.co/FYif4fcaqy",
+    "published": "2026-12-22T00:34:34.000+00:00",
+    "lajk": 6,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2135172051694428160/img/5IDRDsoTNkFxPfbb.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Vučić o poverenju naroda i plenumima, Šoškić i Bakić"
+   },
+   {
+    "id": "2135170809748508796",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "ALEKSANDAR VUČIĆ: \"Nema sumnje da strane obaveštajne službe preko plenuma imaju uticaja na dešavanja u Srbiji!\" https://t.co/OLDdNzaj4z",
+    "published": "2026-12-22T00:29:25.000+00:00",
+    "lajk": 6,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2135170772150689792/img/Nm7NDrfIneucZ_Uv.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Vučić o uticaju stranih službi preko plenuma"
+   },
+   {
+    "id": "2135169274721247453",
+    "x": "LaziDetektor",
+    "ime": "DETEKTOR LAŽI",
+    "grupa": "",
+    "uloga": "",
+    "text": "ALEKSANDAR VUČIĆ PORUČIO MIŠI BAČULOVU I MIRANU POGAČARU: \"Sviraće oni klavir mnogo godina!\" https://t.co/mxU8eL0a7j",
+    "published": "2026-12-22T00:23:19.000+00:00",
+    "lajk": 8,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2135169215405400064/img/KfX8ltXfgXbYGHyi.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Vučićeva poruka Miši Bačulovu i Miranu Pogačaru"
    },
    {
     "id": "2135156323700326717",
@@ -25097,76 +25176,6 @@
     "prikazi": true,
     "rubrika": "politika",
     "tema": "Kneževićeva čestitka Vučiću na izboru za predsednika SNS"
-   },
-   {
-    "id": "2133929029942083911",
-    "x": "izlaz_dot_com",
-    "ime": "IZLAZ.com",
-    "grupa": "",
-    "uloga": "",
-    "text": "Dugovi toplana dostigli 14 milijardi dinara, pet gradova ima blokirane račune\n\nhttps://t.co/yXSGBXb5tU",
-    "published": "2026-12-18T14:15:01.000+00:00",
-    "lajk": 2,
-    "prikazi": true,
-    "rubrika": "ekonomija",
-    "tema": "Dugovi toplana 14 milijardi dinara, blokirani računi",
-    "vest": "202612181509-85f0bb"
-   },
-   {
-    "id": "2133925720296468660",
-    "x": "MasinaRS",
-    "ime": "Mašina",
-    "grupa": "",
-    "uloga": "",
-    "text": "Ovogodišnji Međunarodni dan migranata u Srbiji dočekujemo u senci tragedije u Bariču, koja je ogolila ono na šta godinama upozoravamo – sistem u kojem su ljudi poželjni dok su ekonomski korisni, nevidljivi dok su eksploatisani i nepoželjni kada im je potrebna zaštita, saopštio je",
-    "published": "2026-12-18T14:01:52.000+00:00",
-    "lajk": 9,
-    "prikazi": true,
-    "rubrika": "drustvo",
-    "tema": "Dan migranata i tragedija u Bariču, položaj radnika migranata"
-   },
-   {
-    "id": "2133925488141754589",
-    "x": "Bcenzure",
-    "ime": "Bez Cenzure",
-    "grupa": "",
-    "uloga": "",
-    "text": "Kosta Čavoški - Rusija i Kina su za nas jako bitne! https://t.co/gRoMBiV46l",
-    "published": "2026-12-18T14:00:57.000+00:00",
-    "lajk": 2,
-    "slike": [
-     "https://pbs.twimg.com/ext_tw_video_thumb/2133925438904729600/pu/img/3HHCz037UKICpauK.jpg"
-    ],
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "Kosta Čavoški o značaju Rusije i Kine za Srbiju"
-   },
-   {
-    "id": "2133925310521630801",
-    "x": "Zatrijebacki",
-    "ime": "Bobi",
-    "grupa": "",
-    "uloga": "",
-    "text": "У децембру 2008. године, Влада Црне Горе (на чијем је челу био Мило Ђукановић) усмјерила је 44 милиона евра државног новца у Прву банку у виду краткорочног кредита за очување ликвидности. Директор банке Радоје Жугић навео је да им недостаје 40 милиона за текућe обавезe.\nСтудио!👇 https://t.co/1c0Dy47FXJ",
-    "published": "2026-12-18T14:00:15.000+00:00",
-    "lajk": 6,
-    "prikazi": true,
-    "rubrika": "ekonomija",
-    "tema": "Državni kredit Prvoj banci Crne Gore 2008"
-   },
-   {
-    "id": "2133925255513313502",
-    "x": "NedeljnikNIN",
-    "ime": "NIN",
-    "grupa": "",
-    "uloga": "",
-    "text": "SPC: Zvanični sajt Srpske pravoslavne crkve pod stalnim hakerskim napadima\nhttps://t.co/DwPC8vsZDP",
-    "published": "2026-12-18T14:00:01.000+00:00",
-    "lajk": 0,
-    "prikazi": true,
-    "rubrika": "drustvo",
-    "tema": "SPC: sajt pod stalnim hakerskim napadima",
-    "vest": "202612181539-95e57d"
    }
   ],
   "pratim": [
@@ -25908,7 +25917,7 @@
    "tihinavezi": {
     "img": "https://pbs.twimg.com/profile_images/2133700102921375744/Qqct1vsL_200x200.jpg",
     "ime_x": "Tihi na vezi",
-    "t": 1797643853.601138
+    "t": 1797903445.2703655
    },
    "relativizacija": {
     "img": "https://pbs.twimg.com/profile_images/2040031273226240000/64INmqHM_200x200.jpg",
@@ -25948,7 +25957,7 @@
    "denbvk": {
     "img": "https://pbs.twimg.com/profile_images/1359618953098776590/ZB_bZgaz_200x200.jpg",
     "ime_x": "Denis B.",
-    "t": 1797643853.601132
+    "t": 1797903445.2703602
    },
    "tahirtblo": {
     "img": "https://pbs.twimg.com/profile_images/2119059991663427584/5YVn6wXM_200x200.jpg",
@@ -93668,7 +93677,7 @@
   "yt": "guvGfz44ocU",
   "live": "none",
   "naslov": "Druga sednica Odbora za Kosovo i Metohiju 21.12.2026.",
-  "provereno": "2026-12-22T01:23:14.270064+00:00",
+  "provereno": "2026-12-22T01:38:15.785907+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-21T21:24:39+00:00",
