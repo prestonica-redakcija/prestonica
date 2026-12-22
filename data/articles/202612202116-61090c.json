@@ -43,7 +43,7 @@
   "olujni vetar srbija"
  ],
  "published": "2026-12-20T20:16:01.929841+00:00",
- "updated": "2026-12-21T23:52:22.068023+00:00",
+ "updated": "2026-12-22T04:21:40.114324+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -146,6 +146,12 @@
    "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-do-17-stepeni/",
    "title": "Vreme danas oblačno i do 17 stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4455858-danas-oblacno-ali-relativno-toplo-najvisa-temperatura-danas-do-17-stepeni",
+   "title": "Danas oblačno, ali relativno toplo: Najviša temperatura danas do 17 stepeni",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -165,7 +171,8 @@
   "Stili oblaci i zahlađenje",
   "Stigli oblaci i zahlađenje",
   "U Srbiji danas oblačno: Temperatura i do 17 stepeni",
-  "Vreme danas oblačno i do 17 stepeni"
+  "Vreme danas oblačno i do 17 stepeni",
+  "Danas oblačno, ali relativno toplo: Najviša temperatura danas do 17 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -201,7 +208,7 @@
    }
   }
  },
- "novo_od_pisanja": 4,
+ "novo_od_pisanja": 5,
  "boost": 1.6,
  "prepisano": "2026-12-21T11:51:07.770692+00:00",
  "verzija": 3

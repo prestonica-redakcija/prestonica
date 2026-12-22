@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/biznis/biznis-vesti/256878/srednji-kurs-evra-11778-dinara-za-17-decembar/vest": "2026-12-17T04:14:45.274930+00:00",
-  "https://www.kurir.rs/vesti/srbija/10193837/sarajevski-most-u-grdelickoj-klisuri": "2026-12-17T04:14:45.274930+00:00",
   "https://www.telegraf.rs/vesti/srbija/4453141-pretezno-suncan-dan-pred-nama-ujutru-i-uvece-magla-po-kotlinama-i-dolinama-reka-temperatura-do-14-stepeni": "2026-12-17T04:29:37.859699+00:00",
   "https://www.kurir.rs/vesti/srbija/10193724/dom-zdravlja-u-kanjizi-dobija-novi-rendgen": "2026-12-17T04:29:37.859699+00:00",
   "https://www.espreso.co.rs/vesti/beograd/1635232/iskljucenje-struje-za-17-decembar-2026": "2026-12-17T04:44:36.247646+00:00",
@@ -9257,7 +9255,9 @@
   "https://www.telegraf.rs/vesti/svet/4455927-sirene-za-vazdusnu-opasnost-oglasile-se-sirom-kuvajta-zbog-raketne-pretnje": "2026-12-22T03:06:49.164811+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/257603/zvanicni-kurs-dinara-danas-1177912-za-evro/vest": "2026-12-22T04:06:48.928314+00:00",
   "https://www.telegraf.rs/vesti/srbija/4455789-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-22T04:06:48.928314+00:00",
-  "https://www.kurir.rs/vesti/beograd/10198757/lokacije-za-davanje-krvi-u-beogradu-i-valjevu": "2026-12-22T04:06:48.928314+00:00"
+  "https://www.kurir.rs/vesti/beograd/10198757/lokacije-za-davanje-krvi-u-beogradu-i-valjevu": "2026-12-22T04:06:48.928314+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4455858-danas-oblacno-ali-relativno-toplo-najvisa-temperatura-danas-do-17-stepeni": "2026-12-22T04:21:40.114324+00:00",
+  "https://www.kurir.rs/vesti/srbija/10198285/mobilna-ambulanta-dz-nis-nastavlja-preglede": "2026-12-22T04:21:40.114324+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9266,12 +9266,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-21T13:15+00:00",
-   "novih": 5,
-   "ukupno": 14297,
-   "sekundi": 571.2
-  },
   {
    "vreme": "2026-12-21T13:31+00:00",
    "novih": 7,
@@ -9625,6 +9619,12 @@
    "novih": 2,
    "ukupno": 14596,
    "sekundi": 436.9
+  },
+  {
+   "vreme": "2026-12-22T04:27+00:00",
+   "novih": 0,
+   "ukupno": 14596,
+   "sekundi": 337.2
   }
  ],
  "licnosti_foto": {
@@ -10556,27 +10556,6 @@
    "skip": false,
    "viewers": null,
    "slug": "simic-iza-radnika-beograd-puta-ostalo-je-cetvoro-dece-iahinri18p4"
-  },
-  {
-   "id": "5QA3za2Q_38",
-   "title": "Pavlović vs Nikodijević: \"Ne možete da mi kažete da sam primitivan\" | Skupština grada",
-   "naslov": "Pavlović vs Nikodijević: \"Ne možete da mi kažete da sam primitivan\" | Skupština grada",
-   "kanal": "Prestonica",
-   "published": "2026-12-20T16:12:03+00:00",
-   "thumb": "https://i.ytimg.com/vi/5QA3za2Q_38/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Sednica Skupštine grada Beograda, nedelja 20. decembar 2026.",
-   "tekst": [
-    "Sednica Skupštine grada Beograda, nedelja 20. decembar 2026.",
-    "Odbornik Miloš Pavlović (NPS) predložio je jednokratnu pomoć od 600 miliona dinara za stradale u Bariču. Predsednik Skupštine grada Nikola Nikodijević (SNS) kaže da je to \"politikanstvo\" i da je trebalo podneti amandman na budžet. Pavlović odgovara da odluka po statutu može da se donese i bez amandmana i da je \"sramota\" što grad sa budžetom od 216 milijardi dinara ne može da izdvoji 5 miliona evra.",
-    "Izvor: Grad Beograd, zvaničan YouTube kanal (prenos sednice)"
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "pavlovic-vs-nikodijevic-ne-mozete-da-mi-kazete-da-sam-5qa3za2q-38"
   },
   {
    "id": "OC8dCID29aA",
@@ -12491,6 +12470,27 @@
    "slug": "hadzi-nenad-maricic-napustio-sednicu-skupstine-jc7i-grav7a"
   },
   {
+   "id": "5QA3za2Q_38",
+   "title": "Pavlović vs Nikodijević: \"Ne možete da mi kažete da sam primitivan\" | Skupština grada",
+   "naslov": "Pavlović vs Nikodijević: \"Ne možete da mi kažete da sam primitivan\" | Skupština grada",
+   "kanal": "Prestonica",
+   "published": "2026-12-20T16:12:03+00:00",
+   "thumb": "https://i.ytimg.com/vi/5QA3za2Q_38/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Sednica Skupštine grada Beograda, nedelja 20. decembar 2026.",
+   "tekst": [
+    "Sednica Skupštine grada Beograda, nedelja 20. decembar 2026.",
+    "Odbornik Miloš Pavlović (NPS) predložio je jednokratnu pomoć od 600 miliona dinara za stradale u Bariču. Predsednik Skupštine grada Nikola Nikodijević (SNS) kaže da je to \"politikanstvo\" i da je trebalo podneti amandman na budžet. Pavlović odgovara da odluka po statutu može da se donese i bez amandmana i da je \"sramota\" što grad sa budžetom od 216 milijardi dinara ne može da izdvoji 5 miliona evra.",
+    "Izvor: Grad Beograd, zvaničan YouTube kanal (prenos sednice)"
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "pavlovic-vs-nikodijevic-ne-mozete-da-mi-kazete-da-sam-5qa3za2q-38"
+  },
+  {
    "id": "X4o8uuCrqsA",
    "title": "Predstavke građana upućene Odboru za… | Treća sednica Odbora za zdravlje i porodicu, 17. 12. 2026.",
    "naslov": "Predstavke građana upućene Odboru za… | Treća sednica Odbora za zdravlje i porodicu, 17. 12. 2026.",
@@ -12990,7 +12990,7 @@
    "slug": "snimak-konferencija-poodbora-za-energetiku-clanovi-gv1ckoy0f5i"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -26018,10 +26018,6 @@
   }
  },
  "foto_cache": {
-  "t:juznobacki okrug": {
-   "t": 1797307611.290086,
-   "items": []
-  },
   "t:svoj na svome": {
    "t": 1797314734.7479653,
    "items": []
@@ -93748,7 +93744,7 @@
   "yt": "guvGfz44ocU",
   "live": "none",
   "naslov": "Druga sednica Odbora za Kosovo i Metohiju 21.12.2026.",
-  "provereno": "2026-12-22T04:09:00.925514+00:00",
+  "provereno": "2026-12-22T04:23:11.212297+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-21T21:24:39+00:00",
