@@ -35,7 +35,7 @@
   "najviša plata u hrvatskoj"
  ],
  "published": "2026-12-21T11:36:27.780192+00:00",
- "updated": "2026-12-21T21:37:23.345214+00:00",
+ "updated": "2026-12-22T00:07:09.016679+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -54,12 +54,19 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/257600/argentina-u-oktobru-privreda-stagnira-pad-18-odsto/vest",
    "title": "Privreda Argentine stagnirala u oktobru, porasla nezaposlenost",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4455653-stopa-registrovane-nezaposlenosti-u-hrvatskoj-porasla-na-najvisi-nivo-od-marta",
+   "title": "Stopa registrovane nezaposlenosti u Hrvatskoj porasla na najviši nivo od marta",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Prosečna neto plata u Hrvatskoj u oktobru porasla na 1.555 evra",
   "Stopa nezaposlenosti u Hrvatskoj porasla na 3,9 odsto u novembru",
-  "Privreda Argentine stagnirala u oktobru, porasla nezaposlenost"
+  "Privreda Argentine stagnirala u oktobru, porasla nezaposlenost",
+  "Stopa registrovane nezaposlenosti u Hrvatskoj porasla na najviši nivo od marta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +94,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
