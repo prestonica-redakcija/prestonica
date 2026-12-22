@@ -43,7 +43,7 @@
   "partizan hapoel koliko je sati"
  ],
  "published": "2026-12-21T09:21:36.446753+00:00",
- "updated": "2026-12-22T18:20:02.140437+00:00",
+ "updated": "2026-12-22T18:34:59.659364+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -326,6 +326,24 @@
    "url": "https://nova.rs/sport/evroliga/uzivo-hapoel-partizan-prenos-livestream-danas/",
    "title": "Partizan želi da pokvari debi Skariolu, Penjaroja odlučio ko ne igra protiv Micića i Hapoela",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10199647/hapoel-tel-aviv-partizan-evroliga-uzivo-prenos-livestream",
+   "title": "HAPOEL - PARTIZAN: Crno-beli žele da prekinu seriju poraza, Hapoel sa novim trenerom u Sofiji dočekuje Parni valjak!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1683248/uzivo-hapoel-tel-aviv-partizan-prenos-livestream-evroliga-najnovije-kosarkaske-vesti-crno-beli-sofiji-djoan-penjaroja-grobari",
+   "title": "UŽIVO, HAPOEL - PARTIZAN: Crno-beli u komšiluku prekidaju seriju poraza!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/gledajte-uzivo-dnevnik-tv-nova-22-12-2026/",
+   "title": "Gledajte uživo Dnevnik TV Nova",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -375,7 +393,10 @@
   "Partizan bez važnog igrača protiv Hapoela, Penjaroja vraća Rivsa u tim",
   "Poznato na koga Penjaroja ne računa protiv Hapoela",
   "Partizan u Bugarskoj testira Skariola",
-  "Partizan želi da pokvari debi Skariolu, Penjaroja odlučio ko ne igra protiv Micića i Hapoela"
+  "Partizan želi da pokvari debi Skariolu, Penjaroja odlučio ko ne igra protiv Micića i Hapoela",
+  "HAPOEL - PARTIZAN: Crno-beli žele da prekinu seriju poraza, Hapoel sa novim trenerom u Sofiji dočekuje Parni valjak!",
+  "UŽIVO, HAPOEL - PARTIZAN: Crno-beli u komšiluku prekidaju seriju poraza!",
+  "Gledajte uživo Dnevnik TV Nova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -408,6 +429,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 43,
+ "novo_od_pisanja": 47,
  "boost": 1.6
 }
