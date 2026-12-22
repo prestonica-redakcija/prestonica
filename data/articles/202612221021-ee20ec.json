@@ -49,7 +49,7 @@
   "beljak povratak u sabor"
  ],
  "published": "2026-12-22T09:21:10.181882+00:00",
- "updated": "2026-12-22T12:50:38.757691+00:00",
+ "updated": "2026-12-22T14:05:29.771437+00:00",
  "sources": [
   {
    "name": "Al Jazeera Balkans",
@@ -68,12 +68,19 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4456284-plenkovic-obezbedio-novu-vecinu-u-saboru-oglasili-se",
    "title": "Plenković obezbedio novu većinu u Saboru, oglasili se",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/22/plenkovic-ima-novu-vecinu-koju-cini-77-zastupnika?traffic_source=rss",
+   "title": "Plenković ima novu većinu koju čini 77 zastupnika",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Plenković danas okuplja koalicijske partnere kako bi predstavio novu parlamentarnu većinu",
   "Plenković danas predstavlja novu većinu",
-  "Plenković obezbedio novu većinu u Saboru, oglasili se"
+  "Plenković obezbedio novu većinu u Saboru, oglasili se",
+  "Plenković ima novu većinu koju čini 77 zastupnika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -113,6 +120,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
