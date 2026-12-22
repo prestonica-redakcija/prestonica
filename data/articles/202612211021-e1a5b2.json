@@ -39,7 +39,7 @@
   "poverenje potrošača evrozona"
  ],
  "published": "2026-12-21T09:21:36.446753+00:00",
- "updated": "2026-12-22T09:06:04.862634+00:00",
+ "updated": "2026-12-22T09:21:10.181882+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://www.tanjug.rs/ekonomija/svet/308457/evropske-berze-u-plusu-nafta-brent-90-dolara-dogovor-eu-i-britanije-o-ev-podstakao-rast/vest",
    "title": "Evropske berze u plusu, nafta Brent 90 dolara, dogovor EU i Britanije o EV podstakao rast",
    "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/257638/evropske-berze-rastu-nafta-brent-iznad-90-dolara/vest",
+   "title": "Evropske berze u plusu, nafta Brent 90 dolara, dogovor EU i Britanije o električnim vozilima podstakao rast",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Evropski indeksi u blagom porastu, nafta Brent 90 dolara, oprezan početak praznične nedelje",
   "Evropske berze u plusu, nafta Brent oko 90 dolara po barelu",
-  "Evropske berze u plusu, nafta Brent 90 dolara, dogovor EU i Britanije o EV podstakao rast"
+  "Evropske berze u plusu, nafta Brent 90 dolara, dogovor EU i Britanije o EV podstakao rast",
+  "Evropske berze u plusu, nafta Brent 90 dolara, dogovor EU i Britanije o električnim vozilima podstakao rast"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
