@@ -9253,7 +9253,8 @@
   "https://www.telegraf.rs/vesti/svet/4455919-ketrin-polard-izabrana-za-privremenu-seficu-ujedinjenih-nacija": "2026-12-22T00:37:07.987513+00:00",
   "https://biznis.telegraf.rs/info-biz/4455694-list-ekonomist-proglasio-sloveniju-za-najuspesniju-svetsku-privredu-gde-su-nemacka-francuska-i-sad": "2026-12-22T01:07:00.732435+00:00",
   "https://www.kurir.rs/sport/fudbal/10198919/celsi-aston-vila-premijer-liga": "2026-12-22T01:07:00.732435+00:00",
-  "https://nova.rs/sport/fudbal/aston-vila-srusila-celsi-u-londonu-sve-je-bilo-gotovo-u-prvom-poluvremenu/": "2026-12-22T01:07:00.732435+00:00"
+  "https://nova.rs/sport/fudbal/aston-vila-srusila-celsi-u-londonu-sve-je-bilo-gotovo-u-prvom-poluvremenu/": "2026-12-22T01:07:00.732435+00:00",
+  "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4455831-kostas-papanikolau-propusta-mec-protiv-bajerna": "2026-12-22T01:21:50.571343+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9262,12 +9263,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-21T10:13+00:00",
-   "novih": 4,
-   "ukupno": 14210,
-   "sekundi": 454.0
-  },
   {
    "vreme": "2026-12-21T10:29+00:00",
    "novih": 6,
@@ -9621,6 +9616,12 @@
    "novih": 1,
    "ukupno": 14592,
    "sekundi": 391.0
+  },
+  {
+   "vreme": "2026-12-22T01:26+00:00",
+   "novih": 0,
+   "ukupno": 14592,
+   "sekundi": 261.5
   }
  ],
  "licnosti_foto": {
@@ -9774,6 +9775,26 @@
   }
  },
  "videos": [
+  {
+   "id": "XIbTH408eGE",
+   "title": "Alta banka: Narodna banka Srbije pred odborom | Četvrta sednica Odbora za finansije, 21. 12. 2026.",
+   "naslov": "Alta banka: Narodna banka Srbije pred odborom | Četvrta sednica Odbora za finansije, 21. 12. 2026.",
+   "kanal": "Prestonica",
+   "published": "2026-12-22T01:14:27+00:00",
+   "thumb": "https://i.ytimg.com/vi/XIbTH408eGE/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Alta banka: Narodna banka Srbije pred odborom. Četvrta sednica Odbora za finansije, 21. 12. 2026.",
+   "tekst": [
+    "Alta banka: Narodna banka Srbije pred odborom. Četvrta sednica Odbora za finansije, 21. 12. 2026.",
+    "Na četvrtoj sednici Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava, održanoj 21. decembra 2026, utvrđen je dnevni red sa sedam tačaka. Prve dve tačke odnosile su se na izveštaje Izvršnog odbora i Saveta guvernera Narodne banke Srbije o Alta banci. Predsedavajući je izneo da su viceguverneri dopisom obavestili odbor da neće prisustvovati sednici. Članovi odbora postavljali su pitanja o nadzoru nad Alta bankom i o davanju saglasnosti za sticanje vlasništva u Ljubmez banci, a odgovarali su guvernerka Jorgovanka Tabaković i predsednik Saveta guvernera Ivan Nikolić. Odbor je zatim formirao radne grupe za praćenje finansijske stabilnosti bankarskog sektora i za praćenje poslovanja Telekoma Srbija, usvojio izveštaj radne grupe za predstavke i razmotrio informaciju Poreske uprave o softveru SITAKS."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "alta-banka-narodna-banka-srbije-pred-odborom-cetvrta-xibth408ege"
+  },
   {
    "id": "An8LQbtyFso",
    "title": "Vučić posle hapšenja Vučevića: državom vlada „kriminalna banda“",
@@ -12959,28 +12980,6 @@
    "skip": false,
    "viewers": null,
    "slug": "baric-evrodzast-u-ponedeljak-salje-3-tuzioca-i-2-eksperta-u-bnh6-cqol3a"
-  },
-  {
-   "id": "WZmvspQJwhY",
-   "title": "Sutra u Beogradu, nedelja 20. decembar: budžet, Barič, do 20 stepeni",
-   "naslov": "Sutra u Beogradu, nedelja 20. decembar: budžet, Barič, do 20 stepeni",
-   "kanal": "Prestonica",
-   "published": "2026-12-19T21:55:11+00:00",
-   "thumb": "https://i.ytimg.com/vi/WZmvspQJwhY/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Sutra u Beogradu: budžet, Barič i 20 stepeni",
-   "tekst": [
-    "Sutra u Beogradu: budžet, Barič i 20 stepeni",
-    "Sutra ističe zakonski rok za budžet za 2027, pa država u januar ulazi u privremeno finansiranje; isplate plata, penzija i socijalnih davanja nisu ugrožene. U Bariču je kod fabrike Prva iskra strogo zabranjen boravak, cisterne sa vodom rade celu noć, a voda iz obrenovačkog vodovoda je ispravna. Za vikend do 20 stepeni uz jaku košavu, u nedelju uveče na severu kiša.",
-    "Izvori: Tanjug, Telegraf, B92 (budžet); Beta, Nova (Barič); Espreso, Telegraf, RHMZ (vreme)",
-    "Foto: Jorge Franganillo, CC BY 4.0; Aleksa Lukic, CC BY-SA 3.0 (Wikimedia Commons). Snimak: MUP Srbije, zvaničan YouTube kanal."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "sutra-u-beogradu-nedelja-20-decembar-budzet-baric-do-20-wzmvspqjwhy"
   }
  ],
  "_novi_snimci": false,
@@ -13113,23 +13112,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "bibislav": {
     "since_id": "2133890201281847461",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "savomanojlovic": {
     "since_id": "2134555874366517665",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "zdravkoponos": {
     "since_id": "2134972393378484514",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "pavlegrbovic": {
     "since_id": "2135076285575840069",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "avucic": {
     "since_id": "2135128261088706632",
@@ -13145,7 +13144,7 @@
    },
    "sns_srbija": {
     "since_id": "2135111526109601945",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "vlada_srbije": {
     "since_id": null,
@@ -13205,7 +13204,7 @@
    },
    "acasapic": {
     "since_id": null,
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "borkostef": {
     "since_id": "2134977795071611273",
@@ -13217,11 +13216,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2135113979999469773",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
@@ -13229,15 +13228,15 @@
    },
    "srdjanmil037": {
     "since_id": "2135112028792479772",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "zoranlutovac": {
     "since_id": "2135007385940869497",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "pajticbojan": {
     "since_id": "2135031117182894304",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "n_zelenovic": {
     "since_id": "2135051100709429383",
@@ -13245,35 +13244,35 @@
    },
    "boskoobradovic": {
     "since_id": "2134622346518450475",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "sasaradulovich": {
     "since_id": "2134973596736844202",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "zaklina_prva": {
     "since_id": "2135078894629982231",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "stevanoccrp": {
     "since_id": "2135081676732580032",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "igorbrakus": {
     "since_id": "2130814483782148326",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "radoholicar": {
     "since_id": "2135026714614878483",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "borakonj": {
     "since_id": "2135156323700326717",
@@ -13281,7 +13280,7 @@
    },
    "narodnipokrets": {
     "since_id": "2135048896338624557",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "direktnors": {
     "since_id": "2135115414921420874",
@@ -13337,7 +13336,7 @@
    },
    "bcenzure": {
     "since_id": "2135118558245880192",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "bezstraha26279": {
     "since_id": "2132032212749226213",
@@ -13349,7 +13348,7 @@
    },
    "nedeljniknin": {
     "since_id": "2135148315537035662",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "trajkovic_rada": {
     "since_id": "2133910181826171263",
@@ -13369,19 +13368,19 @@
    },
    "zatrijebacki": {
     "since_id": "2135144941097464008",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "srbininfo": {
-    "since_id": "2135118972475658275",
-    "t": 1797898104.8753858
+    "since_id": "2135183128402465277",
+    "t": 1797902545.2363727
    },
    "mfaserbia": {
     "since_id": "2134971818708509150",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "izlaz_dot_com": {
     "since_id": "2135140764887748782",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "tihinavezi": {
     "since_id": "2135075178061197525",
@@ -13389,11 +13388,11 @@
    },
    "relativizacija": {
     "since_id": "2135088902059028820",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "seanmilanovic": {
     "since_id": "2135115129398481276",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "masinars": {
     "since_id": "2135110069326905409",
@@ -13401,7 +13400,7 @@
    },
    "claudedevs": {
     "since_id": "2135133028045173113",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -13421,46 +13420,73 @@
    },
    "tahirtblo": {
     "since_id": "2135119134606192805",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "brandonbutch": {
     "since_id": "2135140047988957422",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "blokadahf": {
     "since_id": null,
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "blokada_mfub": {
     "since_id": "2133879962079818178",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "blokadamatf": {
     "since_id": null,
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "blokadaraf": {
     "since_id": "2135130840632111546",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "mz_novog_sada": {
     "since_id": "2135060556138881053",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    },
    "platformazasrb": {
     "since_id": "2135016966079361414",
-    "t": 1797898104.8753858
+    "t": 1797902545.2363727
    }
   },
   "posts": [
+   {
+    "id": "2135183128402465277",
+    "x": "srbininfo",
+    "ime": "СРБИН инфо",
+    "grupa": "",
+    "uloga": "",
+    "text": "Koliko se narodnih poslanika pojavilo da pomogne narodu u Bariču, pošto kontrolišu sve institucije i službe u zemlji? Dozvolili su da Crveni krst zadrži donacije, narodu ni vodu ne dopremaju.\n\nVrhovni komandant je rekao da je Dačićev Luka Čaušić heroj, prepusti mu sve i usvojio https://t.co/QB4WFA5I0c",
+    "published": "2026-12-22T01:18:22.000+00:00",
+    "lajk": 1,
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Kritika vlasti zbog pomoći stanovnicima Bariča posle eksplozije",
+    "vest": "202612212237-bd51cb"
+   },
+   {
+    "id": "2135180827772252215",
+    "x": "srbininfo",
+    "ime": "СРБИН инфо",
+    "grupa": "",
+    "uloga": "",
+    "text": "Zašto su poslanici SL glasali da im Odbor za ljudska prava vidi ovaj Vučićev kršitelja Ustava?\n\nTamo sedi (poslanici u Odborima dobijaju dodatnu ašamažu) i ona kvir agendašica. Svi su sramote, u sred Bariča oni glasaju za kvir, a narodu ne dopremaju doniranu vodu, hranu, ništa, a https://t.co/sSSF6qOIrQ",
+    "published": "2026-12-22T01:09:13.000+00:00",
+    "lajk": 0,
+    "prikazi": false,
+    "rubrika": "politika",
+    "tema": "Napad na poslanike zbog Odbora za ljudska prava, uvredljiv ton"
+   },
    {
     "id": "2135156323700326717",
     "x": "BoraKonj",
@@ -25141,38 +25167,6 @@
     "rubrika": "drustvo",
     "tema": "SPC: sajt pod stalnim hakerskim napadima",
     "vest": "202612181539-95e57d"
-   },
-   {
-    "id": "2133924143842173396",
-    "x": "NaStraniNaroda",
-    "ime": "Vukša Dragović",
-    "grupa": "",
-    "uloga": "",
-    "text": "NVO kadija te tuži, NVO kadija ti sudi… https://t.co/MAjuN5txC1",
-    "published": "2026-12-18T13:55:36.000+00:00",
-    "lajk": 64,
-    "slike": [
-     "https://pbs.twimg.com/amplify_video_thumb/2133923782725091329/img/i5MWbydrTK2DdKcB.jpg"
-    ],
-    "prikazi": false,
-    "rubrika": "politika",
-    "tema": "Opaska o NVO bez jasnog konteksta"
-   },
-   {
-    "id": "2133923816057245752",
-    "x": "BlokadaRaf",
-    "ime": "RAF u blokadi",
-    "grupa": "studenti",
-    "uloga": "",
-    "text": "Mi znamo ko. https://t.co/3A1YglUOWI",
-    "published": "2026-12-18T13:54:18.000+00:00",
-    "lajk": 30,
-    "slike": [
-     "https://pbs.twimg.com/media/HZ04ZXeW8AAjX_R.jpg"
-    ],
-    "prikazi": false,
-    "rubrika": "",
-    "tema": ""
    }
   ],
   "pratim": [
@@ -93674,36 +93668,13 @@
   "yt": "guvGfz44ocU",
   "live": "none",
   "naslov": "Druga sednica Odbora za Kosovo i Metohiju 21.12.2026.",
-  "provereno": "2026-12-22T01:08:48.924323+00:00",
+  "provereno": "2026-12-22T01:23:14.270064+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-21T21:24:39+00:00",
   "vrsta": "snimak"
  },
  "video_arhiva": {
-  "ZO8F3QKGNAs": {
-   "id": "ZO8F3QKGNAs",
-   "title": "Trka za Andrićev venac | Euronews jutro",
-   "kanal": "Euronews Srbija",
-   "published": "2026-11-28T09:45:26+00:00",
-   "naslov": "Trka za Andrićev venac: ko će sve biti kandidat na predsedničkim izborima",
-   "opis": "U emisiji Euronews jutro razgovara se o najavama kandidatura nakon raspisivanja predsedničkih izbora za 27. decembar. Gosti su član Predsedništva SPS-a Ibro Ibrahimović i politički analitičar Stefan Srbljanović.",
-   "tekst": [
-    "U Temi jutra na Euronews Srbija otvara se pitanje ko će, osim Studentske liste, učestvovati u trci za predsednika Srbije, nakon što su izbori raspisani za 27. decembar.",
-    "Među temama su i to da li bi dosadašnji koalicioni partneri SNS-a trebalo da imaju sopstvene kandidate ako naprednjaci odluče da ne učestvuju na izborima, kao i da li će SPS kandidovati Ivicu Dačića.",
-    "Razgovara se i o tome da li je strankama koje nisu prošle cenzus na izborima za Skupštinu Srbije korisno da sada pokušaju da pridobiju glasače."
-   ],
-   "rubrika": "politika",
-   "oznake": [
-    "predsednički izbori",
-    "Studentska lista",
-    "SPS",
-    "Ibro Ibrahimović",
-    "Stefan Srbljanović"
-   ],
-   "slug": "trka-za-andricev-venac-ko-ce-sve-biti-kandidat-na-zo8f3qkgnas",
-   "spektar": "centar"
-  },
   "WK6cUa5QMPM": {
    "id": "WK6cUa5QMPM",
    "title": "Vučiću, ako Bog sve vidi, ti si nejbao! Srđan JOVANOVIĆ",
@@ -155789,6 +155760,21 @@
    ],
    "rubrika": "politika",
    "slug": "vucic-posle-hapsenja-vucevica-drzavom-vlada-kriminalna-banda-an8lqbtyfso",
+   "spektar": "centar"
+  },
+  "XIbTH408eGE": {
+   "id": "XIbTH408eGE",
+   "title": "Alta banka: Narodna banka Srbije pred odborom | Četvrta sednica Odbora za finansije, 21. 12. 2026.",
+   "kanal": "Prestonica",
+   "published": "2026-12-22T01:14:27+00:00",
+   "naslov": "Alta banka: Narodna banka Srbije pred odborom | Četvrta sednica Odbora za finansije, 21. 12. 2026.",
+   "opis": "Alta banka: Narodna banka Srbije pred odborom. Četvrta sednica Odbora za finansije, 21. 12. 2026.",
+   "tekst": [
+    "Alta banka: Narodna banka Srbije pred odborom. Četvrta sednica Odbora za finansije, 21. 12. 2026.",
+    "Na četvrtoj sednici Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava, održanoj 21. decembra 2026, utvrđen je dnevni red sa sedam tačaka. Prve dve tačke odnosile su se na izveštaje Izvršnog odbora i Saveta guvernera Narodne banke Srbije o Alta banci. Predsedavajući je izneo da su viceguverneri dopisom obavestili odbor da neće prisustvovati sednici. Članovi odbora postavljali su pitanja o nadzoru nad Alta bankom i o davanju saglasnosti za sticanje vlasništva u Ljubmez banci, a odgovarali su guvernerka Jorgovanka Tabaković i predsednik Saveta guvernera Ivan Nikolić. Odbor je zatim formirao radne grupe za praćenje finansijske stabilnosti bankarskog sektora i za praćenje poslovanja Telekoma Srbija, usvojio izveštaj radne grupe za predstavke i razmotrio informaciju Poreske uprave o softveru SITAKS."
+   ],
+   "rubrika": "politika",
+   "slug": "alta-banka-narodna-banka-srbije-pred-odborom-cetvrta-xibth408ege",
    "spektar": "centar"
   }
  },
