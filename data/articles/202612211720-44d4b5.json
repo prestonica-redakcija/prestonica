@@ -40,7 +40,7 @@
   "studentska lista mandatar glasanje plenuma"
  ],
  "published": "2026-12-21T16:20:47.617515+00:00",
- "updated": "2026-12-22T07:21:15.078033+00:00",
+ "updated": "2026-12-22T07:36:07.339972+00:00",
  "sources": [
   {
    "name": "B92",
@@ -77,6 +77,12 @@
    "url": "https://n1info.rs/vesti/do-veceras-glasanje-o-kandidatu-za-mandatara-ime-se-ocekuje-u-sredu/",
    "title": "Do večeras glasanje o kandidatu za mandatara, ime se očekuje u sredu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/glasnje-mandatar/",
+   "title": "Do danas u 23:59 traje galasanje za mandatara, sutra ime",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -85,7 +91,8 @@
   "Preokret oko izbora mandatara: Pao sporni amandman, dva fakulteta povukla svoj glas - evo kada će se znati ime!",
   "PAO SPORNI AMANDMAN, PLENUMI POVUKLI SVOJ GLAS! Evo kada ćemo dobiti ime novog mandatara",
   "Šta se ovo dešava?! Pao sporni amandman - Dva plenuma povukla glas, jedan otkrio šok istinu - Kada dobijamo mandatara?!",
-  "Do večeras glasanje o kandidatu za mandatara, ime se očekuje u sredu"
+  "Do večeras glasanje o kandidatu za mandatara, ime se očekuje u sredu",
+  "Do danas u 23:59 traje galasanje za mandatara, sutra ime"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -126,8 +133,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-22T07:21:15.078033+00:00",
  "verzija": 2
 }

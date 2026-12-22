@@ -36,7 +36,7 @@
   "naplatne stanice gužva danas"
  ],
  "published": "2026-12-22T06:21:23.187043+00:00",
- "updated": "2026-12-22T06:21:23.187043+00:00",
+ "updated": "2026-12-22T07:36:07.339972+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -49,11 +49,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4455945-amss-o-trenutnom-stanju-na-putevima-teretna-vozila-na-izlazu-iz-srbije-zadzavaju-se-do-60-minuta",
    "title": "AMSS o trenutnom stanju na putevima: Teretna vozila na izlazu iz Srbije zadžavaju se do 60 minuta",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/magla-i-odroni-na-brojnim-putevima-kamioni-cekaju-na-izlazu-iz-srbije-do-sat-vremena",
+   "title": "Magla i odroni na brojnim putevima, kamioni čekaju na izlazu iz Srbije do sat vremena",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Teretna vozila na izlazu iz Srbije zadržavaju se do 60 minuta",
-  "AMSS o trenutnom stanju na putevima: Teretna vozila na izlazu iz Srbije zadžavaju se do 60 minuta"
+  "AMSS o trenutnom stanju na putevima: Teretna vozila na izlazu iz Srbije zadžavaju se do 60 minuta",
+  "Magla i odroni na brojnim putevima, kamioni čekaju na izlazu iz Srbije do sat vremena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +87,7 @@
   "t": "2026-12-22T07:25:06.682414+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

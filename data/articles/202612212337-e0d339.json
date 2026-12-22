@@ -43,17 +43,24 @@
   "pbf energy delek rafinerije"
  ],
  "published": "2026-12-21T22:37:18.948083+00:00",
- "updated": "2026-12-21T22:37:18.948083+00:00",
+ "updated": "2026-12-22T07:36:07.339972+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/svet/308406/sad-ulazu-26-miliona-dolara-u-povecanje-kapaciteta-rafinerija-za-40000-barela-dnevno/vest",
    "title": "SAD ulažu 26 miliona dolara u povećanje kapaciteta rafinerija za 40.000 barela dnevno",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4455998-trampova-administracija-usmerila-26-miliona-dolara-u-sedam-rafinerija-cilj-je-40000-barela-dnevno-vise",
+   "title": "Trampova administracija usmerila 26 miliona dolara u sedam rafinerija, cilj je 40.000 barela dnevno više",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "SAD ulažu 26 miliona dolara u povećanje kapaciteta rafinerija za 40.000 barela dnevno"
+  "SAD ulažu 26 miliona dolara u povećanje kapaciteta rafinerija za 40.000 barela dnevno",
+  "Trampova administracija usmerila 26 miliona dolara u sedam rafinerija, cilj je 40.000 barela dnevno više"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +87,7 @@
   "t": "2026-12-22T05:37:59.531048+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
