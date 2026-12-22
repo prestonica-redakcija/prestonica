@@ -42,7 +42,7 @@
   "barič osiguranje isplata"
  ],
  "published": "2026-12-21T08:22:03.119351+00:00",
- "updated": "2026-12-22T09:50:52.526338+00:00",
+ "updated": "2026-12-22T10:05:55.396493+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -67,13 +67,20 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/308469/u-baricu-i-danas-veliki-broj-mestana-i-volontera-popravlja-ostecene-domove/vest",
    "title": "U Bariču i danas veliki broj meštana i volontera popravlja oštećene domove",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4456129-veliko-srce-obicnih-ljudi-u-baricu-i-danas-veliki-broj-mestana-i-volontera-popravlja-ostecene-domove",
+   "title": "Veliko srce \"običnih\" ljudi: U Bariču i danas veliki broj meštana i volontera popravlja oštećene domove",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "U Bariču mirno, počeli da dolaze meštani i volonteri",
   "Danas počinje popis štete u Bariču: Meštani dolaze u svoje kuće, na licu mesta veliki broj nadležnih službi",
   "Gađani se vraćaju u Barič, popravljaju kuće",
-  "U Bariču i danas veliki broj meštana i volontera popravlja oštećene domove"
+  "U Bariču i danas veliki broj meštana i volontera popravlja oštećene domove",
+  "Veliko srce \"običnih\" ljudi: U Bariču i danas veliki broj meštana i volontera popravlja oštećene domove"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -117,6 +124,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
