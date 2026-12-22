@@ -62,14 +62,50 @@
   "ilustracija": true,
   "local": true,
   "alt": "VJT u Novom Sadu uhapsilo devet osumnjičenih, među njima i Miloš Vučević",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 1441.3,
+   "razlog": ""
+  }
  },
  "mediji": {
-  "glavni": "",
+  "glavni": "IUOug6-l0Sc",
   "ceo": "",
-  "dodatno": [],
-  "t": "2026-12-22T20:25:46.066994+00:00",
-  "n": 1,
-  "info": {}
+  "dodatno": [
+   "XznkMAY3ZYI",
+   "ID3KyrWsjiQ",
+   "7nALdOBRvC0"
+  ],
+  "t": "2026-12-22T20:40:01.003719+00:00",
+  "n": 2,
+  "info": {
+   "IUOug6-l0Sc": {
+    "naslov": "Advokat Delibašić o tome šta se Milošu Vučeviću stavlja na teret",
+    "kanal": "Euronews Srbija",
+    "published": "2026-12-22T15:05:39+00:00",
+    "zvanicno": false
+   },
+   "XznkMAY3ZYI": {
+    "naslov": "Hapšenje Miloša Vučevića: korupcionaški predmet ili novo žarište",
+    "kanal": "Kurir",
+    "published": "2026-12-22T20:00:07+00:00",
+    "zvanicno": false
+   },
+   "ID3KyrWsjiQ": {
+    "naslov": "Jovanov: obrazloženje tužilaštva za traženje pritvora Vučeviću je besmisleno",
+    "kanal": "Srpska napredna stranka",
+    "published": "2026-12-22T13:23:02+00:00",
+    "zvanicno": false
+   },
+   "7nALdOBRvC0": {
+    "naslov": "Kolegijum: Milošu Vučeviću određen pritvor od 30 dana",
+    "kanal": "Informer",
+    "published": "2026-12-22T19:24:59+00:00",
+    "zvanicno": false
+   }
+  }
  }
 }
