@@ -44,7 +44,7 @@
   "pregled štampe danas"
  ],
  "published": "2026-12-21T07:51:52.367811+00:00",
- "updated": "2026-12-22T19:06:55.093492+00:00",
+ "updated": "2026-12-22T19:37:04.958776+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -57,11 +57,25 @@
    "url": "https://n1info.rs/video/dnevnik/dnevnik-u-19-21122026/",
    "title": "Dnevnik u 19 (21.12.2026)",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4456498-naslovne-strane-sutrasnjih-novina-prelistavanje-stampe-za-sredu-23-decembar-2026-godine",
+   "title": "NASLOVNE STRANE SUTRAŠNJIH NOVINA: Prelistavanje štampe za sredu, 23. decembar 2026. godine",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257753/naslovne-strane-dnevne-stampe-za-sredu-23-decembar/vest",
+   "title": "Naslovne strane dnevne štampe za sredu, 23. decembar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Naslovne strane za ponedeljak, 21. decembar 2026. godine",
-  "Dnevnik u 19 (21.12.2026)"
+  "Dnevnik u 19 (21.12.2026)",
+  "NASLOVNE STRANE SUTRAŠNJIH NOVINA: Prelistavanje štampe za sredu, 23. decembar 2026. godine",
+  "Naslovne strane dnevne štampe za sredu, 23. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +104,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

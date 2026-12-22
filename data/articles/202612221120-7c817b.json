@@ -42,7 +42,7 @@
   "sns vučević politički progon"
  ],
  "published": "2026-12-22T10:20:52.220314+00:00",
- "updated": "2026-12-22T18:50:34.656844+00:00",
+ "updated": "2026-12-22T19:37:04.958776+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -79,6 +79,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4456510-vjt-u-novom-sadu-objavilo-nove-detalje-u-slucaju-milosa-vucevica-svi-osumnjiceni-saslusani-najavljene-zalbe",
    "title": "VJT u Novom Sadu objavilo nove detalje u slučaju Miloša Vučevića: Svi osumnjičeni saslušani, najavljene žalbe",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/295888/vjt-novi-sad-pritvor-odredjen-za-jos-5-osoba-pored-vucevica-zbog-neodredjivanja-pritvora-slede-zalbe/vest",
+   "title": "VJT Novi Sad: Pritvor određen za još 5 osoba pored Vučevića; Zbog neodređivanja pritvora slede žalbe",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1683304/vjt-novom-sadu-donelo-naredbu-sprovodjenju-istrage-protiv-vucevica-jos-osam-osoba",
+   "title": "VJT u Novom Sadu donelo naredbu o sprovođenju istrage protiv Vučevića i još osam osoba",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -87,7 +99,9 @@
   "ZAVRŠENO SASLUŠANjE MILOŠA VUČEVIĆA Političari i analitičari ocenjuju: Ovo je politički progon",
   "Završeno saslušanje Miloša Vučevića u VJT u Novom Sadu",
   "Završeno saslušanje Miloša Vučevića: Oglasio se njegov branilac",
-  "VJT u Novom Sadu objavilo nove detalje u slučaju Miloša Vučevića: Svi osumnjičeni saslušani, najavljene žalbe"
+  "VJT u Novom Sadu objavilo nove detalje u slučaju Miloša Vučevića: Svi osumnjičeni saslušani, najavljene žalbe",
+  "VJT Novi Sad: Pritvor određen za još 5 osoba pored Vučevića; Zbog neodređivanja pritvora slede žalbe",
+  "VJT u Novom Sadu donelo naredbu o sprovođenju istrage protiv Vučevića i još osam osoba"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -125,8 +139,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2026-12-22T18:50:34.656844+00:00",
  "verzija": 2
 }
