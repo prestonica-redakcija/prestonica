@@ -34,7 +34,7 @@
   "poštanska štedionica isplata nsz"
  ],
  "published": "2026-12-21T14:50:39.826739+00:00",
- "updated": "2026-12-21T15:05:38.115063+00:00",
+ "updated": "2026-12-22T05:21:26.112161+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -47,11 +47,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4455708-novac-stize-na-racune-sutra-pocinje-isplata-redovne-novcane-naknade-gradjanima",
    "title": "Novac stiže na račune: Sutra počinje isplata redovne novčane naknade građanima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4455944-danas-isplata-redovnih-novcanih-naknada-nezaposlenima",
+   "title": "Danas isplata redovnih novčanih naknada nezaposlenima",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Sutra isplata redovnih novčanih naknada nezaposlenima",
-  "Novac stiže na račune: Sutra počinje isplata redovne novčane naknade građanima"
+  "Novac stiže na račune: Sutra počinje isplata redovne novčane naknade građanima",
+  "Danas isplata redovnih novčanih naknada nezaposlenima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

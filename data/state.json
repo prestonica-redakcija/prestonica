@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/4453200-fon-der-lajen-i-marta-kos-danas-u-beogradu-sastace-se-sa-cupicem-i-posetiti-evakuisane-iz-barica": "2026-12-17T05:14:19.576076+00:00",
-  "https://n1info.rs/vesti/na-danasnji-dan-17-decembar-2026-godine/": "2026-12-17T05:14:19.576076+00:00",
   "https://www.espreso.co.rs/vesti/drustvo/1635297/danas-je-pred-nama-lep-i-suncan-dan-temperatura-u-srbiji-ide-do-14-stepeni-i-to-nije-sve": "2026-12-17T05:29:06.951370+00:00",
   "https://www.telegraf.rs/vesti/beograd/4453201-novi-izvestaj-gradskog-zavoda-za-javno-zdravlje-o-zagadjenju-posle-eksplozije-u-baricu-pojacan-nadzor": "2026-12-17T05:29:06.951370+00:00",
   "https://www.telegraf.rs/vesti/srbija/4453202-najnovije-informacija-na-granicnim-prelazima-u-srbiji-kakvo-je-stanje-ovog-jutra-teretnjaci-cekaju-3-sata": "2026-12-17T05:29:06.951370+00:00",
@@ -9261,7 +9259,9 @@
   "https://www.espreso.co.rs/vesti/beograd/1635987/iskljucenje-struje-za-22-decembar-2026": "2026-12-22T05:06:31.557042+00:00",
   "https://n1info.rs/vesti/na-danasnji-dan-22-decembar-causesku-pobegao-iz-bukuresta-srbija-predala-kandidaturu-za-clanstvo-u-eu/": "2026-12-22T05:06:31.557042+00:00",
   "https://www.kurir.rs/vesti/srbija/10198471/arheolosko-otkrice-u-lipolistu-u-macvi-iz-praistorije": "2026-12-22T05:06:31.557042+00:00",
-  "https://aero.telegraf.rs/generalna-avijacija/4455926-vlada-crne-gore-formirala-koordinaciono-telo-za-razdvajanje-od-smatsa-slede-pregovori-sa-srbijom": "2026-12-22T05:06:31.557042+00:00"
+  "https://aero.telegraf.rs/generalna-avijacija/4455926-vlada-crne-gore-formirala-koordinaciono-telo-za-razdvajanje-od-smatsa-slede-pregovori-sa-srbijom": "2026-12-22T05:06:31.557042+00:00",
+  "https://biznis.telegraf.rs/info-biz/4455944-danas-isplata-redovnih-novcanih-naknada-nezaposlenima": "2026-12-22T05:21:26.112161+00:00",
+  "https://www.kurir.rs/stars/10198164/nenad-manojlovic-zivi-novogodisnju-idilu": "2026-12-22T05:21:26.112161+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9270,12 +9270,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-21T14:14+00:00",
-   "novih": 4,
-   "ukupno": 14326,
-   "sekundi": 532.5
-  },
   {
    "vreme": "2026-12-21T14:28+00:00",
    "novih": 8,
@@ -9629,6 +9623,12 @@
    "novih": 2,
    "ukupno": 14600,
    "sekundi": 423.4
+  },
+  {
+   "vreme": "2026-12-22T05:26+00:00",
+   "novih": 0,
+   "ukupno": 14600,
+   "sekundi": 326.6
   }
  ],
  "licnosti_foto": {
@@ -13356,7 +13356,7 @@
    },
    "lazidetektor": {
     "since_id": "2135179001379385603",
-    "t": 1797912489.1411598
+    "t": 1797916914.5588353
    },
    "nedeljniknin": {
     "since_id": "2135148315537035662",
@@ -13364,7 +13364,7 @@
    },
    "trajkovic_rada": {
     "since_id": "2133910181826171263",
-    "t": 1797912489.1411598
+    "t": 1797916914.5588353
    },
    "stateinl": {
     "since_id": "2135109188041007541",
@@ -79549,7 +79549,8 @@
    "video:u-Qczvc6HnU",
    "202612212022-7d3f9e",
    "202612212007-0fbae0",
-   "202612212007-6e2c01"
+   "202612212007-6e2c01",
+   "202612220037-860de7"
   ],
   "istorija": [
    {
@@ -80263,6 +80264,14 @@
     "link": true,
     "stil": "B",
     "odgovor": "2135161826195505641"
+   },
+   {
+    "t": 1797916936.4871237,
+    "id": "202612220037-860de7",
+    "x": "2135244497218867698",
+    "link": true,
+    "stil": "B",
+    "odgovor": "2135244508199522633"
    }
   ],
   "ankete": {
@@ -93799,7 +93808,7 @@
   "yt": "guvGfz44ocU",
   "live": "none",
   "naslov": "Druga sednica Odbora za Kosovo i Metohiju 21.12.2026.",
-  "provereno": "2026-12-22T05:08:32.280703+00:00",
+  "provereno": "2026-12-22T05:22:53.628352+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-21T21:24:39+00:00",
