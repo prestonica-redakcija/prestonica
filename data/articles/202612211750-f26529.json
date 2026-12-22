@@ -36,7 +36,7 @@
   "mup novi sad nis uviđaj"
  ],
  "published": "2026-12-21T16:50:42.478296+00:00",
- "updated": "2026-12-21T17:05:39.109881+00:00",
+ "updated": "2026-12-22T10:20:52.220314+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -55,12 +55,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4455774-policija-i-forenzika-od-juce-u-rafineriji-novi-sad-ulaz-ogradjen-trakom-cekaju-se-odgovori-mup-a-i-nis-a",
    "title": "Policija i forenzika od juče u Rafineriji Novi Sad: Ulaz ograđen trakom, čekaju se odgovori MUP-a i NIS-a",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/nis-kod-rafinerije-u-novom-sadu-pronadjene-naprave-nalik-na-rucne-bombe-policija-ih-uklonila",
+   "title": "NIS: Kod rafinerije u Novom Sadu pronađene naprave nalik na ručne bombe, policija ih uklonila",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Dve “sumnjive naprave” pronađene ispred novosadske Rafinerije, MUP ispituje motive i traga za počiniocima",
   "Policija i forenzika u Rafineriji Novi Sad: Pronađene dve sumnjive naprave",
-  "Policija i forenzika od juče u Rafineriji Novi Sad: Ulaz ograđen trakom, čekaju se odgovori MUP-a i NIS-a"
+  "Policija i forenzika od juče u Rafineriji Novi Sad: Ulaz ograđen trakom, čekaju se odgovori MUP-a i NIS-a",
+  "NIS: Kod rafinerije u Novom Sadu pronađene naprave nalik na ručne bombe, policija ih uklonila"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +96,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

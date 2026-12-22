@@ -44,7 +44,7 @@
   "trgovinske tenzije sad kina eu"
  ],
  "published": "2026-12-22T08:20:59.320601+00:00",
- "updated": "2026-12-22T10:05:55.396493+00:00",
+ "updated": "2026-12-22T10:20:52.220314+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -69,13 +69,20 @@
    "url": "https://www.tanjug.rs/ekonomija/svet/308472/akcije-asml-pale-za-tri-odsto-zbog-americkog-zakona-o-kontroli-izvoza-cipova/vest",
    "title": "Akcije ASML pale za tri odsto zbog američkog zakona o kontroli izvoza čipova",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/tech-biz/4456149-akcije-proizvodjaca-cipova-pale-zbog-americkog-zakona-o-kontroli-izvoza-u-kinu",
+   "title": "Akcije proizvođača čipova pale zbog američkog zakona o kontroli izvoza u Kinu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Kina zapretila kontramerama zbog američkog zakona o kontroli izvoza čipova",
   "\"BIO POTREBAN SKANDAL DA SE AMERIČKI NAROD PROBUDI!\" ŠAMAR KINI I EU IZ KONGRESA! Tramp ne može ništa protiv ovog zakona, oglasila se Ursula, Peking sprema mere",
   "Kina zapretila Americi odmazdom zbog čipova: Peking upozorava Vašington na ozbiljne posledice novog zakona",
-  "Akcije ASML pale za tri odsto zbog američkog zakona o kontroli izvoza čipova"
+  "Akcije ASML pale za tri odsto zbog američkog zakona o kontroli izvoza čipova",
+  "Akcije proizvođača čipova pale zbog američkog zakona o kontroli izvoza u Kinu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +111,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
