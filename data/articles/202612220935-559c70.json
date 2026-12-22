@@ -38,17 +38,38 @@
   "sastanak hotel metropol studenti"
  ],
  "published": "2026-12-22T08:35:56.118029+00:00",
- "updated": "2026-12-22T08:35:56.118029+00:00",
+ "updated": "2026-12-22T08:51:17.676352+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/politika/baucal-izbor-mandatara/",
    "title": "Baucal o izboru mandatara: I sam bih voleo da imam nešto manje razloga za brigu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4456043-poslanik-baucal-sa-studentske-liste-oglasio-se-o-izboru-mandatara",
+   "title": "Poslanik Baucal sa Studentske liste oglasio se o izboru mandatara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/baucal-studentska-lista-i-pokret-da-se-zapitaju-koliko-su-svojim-odlukama-doprineli-zabrinutosti-gradjana/",
+   "title": "Baucal: Studentska lista i pokret da se zapitaju koliko su svojim odlukama doprineli zabrinutosti građana",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10199026/aleksandar-baucal-o-izboru-mandatara-i-sam-bih-voleo-da-imam-nesto-manje-razloga-za-brigu",
+   "title": "\"KOLIKO SMO MI IZ STUDENTSKOG POKRETA DOPRINELI ZABRINUTOSTI GRAĐANA?\" Baucal: Koliko smo se svi uznemirili zbog mogućnosti da se dodatno odloži izbor mandatara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Baucal o izboru mandatara: I sam bih voleo da imam nešto manje razloga za brigu"
+  "Baucal o izboru mandatara: I sam bih voleo da imam nešto manje razloga za brigu",
+  "Poslanik Baucal sa Studentske liste oglasio se o izboru mandatara",
+  "Baucal: Studentska lista i pokret da se zapitaju koliko su svojim odlukama doprineli zabrinutosti građana",
+  "\"KOLIKO SMO MI IZ STUDENTSKOG POKRETA DOPRINELI ZABRINUTOSTI GRAĐANA?\" Baucal: Koliko smo se svi uznemirili zbog mogućnosti da se dodatno odloži izbor mandatara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,5 +100,7 @@
   "t": "2026-12-22T08:40:03.183040+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

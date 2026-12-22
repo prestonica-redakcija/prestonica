@@ -41,7 +41,7 @@
   "obrenovac danas eksplozija"
  ],
  "published": "2026-12-22T08:20:59.320601+00:00",
- "updated": "2026-12-22T08:20:59.320601+00:00",
+ "updated": "2026-12-22T08:51:17.676352+00:00",
  "sources": [
   {
    "name": "N1",
@@ -60,12 +60,26 @@
    "url": "https://www.espreso.co.rs/vesti/hronika/1636155/bacena-eksplozivna-naprava-u-dvoriste-porodicne-kuce-miroslava-nikolica-vlasnika-srboeksporta-strele-i-laste",
    "title": "Bačena eksplozivna naprava u dvorište porodične kuće Miroslava Nikolića, vlasnika Srboeksporta, Strele i Laste",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/308450/bacena-eksplozivna-naprava-na-kucu-u-obrenovcu/vest",
+   "title": "Bačena eksplozivna naprava na kuću u Obrenovcu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4456050-dve-bombe-bacene-na-kucu-vlasnika-strele-u-skeli-kod-obrenovca-jaka-detonacija-probudila-mestane",
+   "title": "Ko je Miroslav Nikolić, vlasnik Srboeksporta, Strele i Laste na čiju su kuću bačene dve bombe u Skeli",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Nova.rs: Bačena eksplozivna naprava u dvorište kuće vlasnika \"Strele\" kod Obrenovca",
   "Bačena eksplozivna naprava u dvorište porodične kuće Miroslava Nikolića, vlasnika Srboeksporta, Strele i Laste: Detonacija odjeknula Obrenovcem rano jutros",
-  "Bačena eksplozivna naprava u dvorište porodične kuće Miroslava Nikolića, vlasnika Srboeksporta, Strele i Laste"
+  "Bačena eksplozivna naprava u dvorište porodične kuće Miroslava Nikolića, vlasnika Srboeksporta, Strele i Laste",
+  "Bačena eksplozivna naprava na kuću u Obrenovcu",
+  "Ko je Miroslav Nikolić, vlasnik Srboeksporta, Strele i Laste na čiju su kuću bačene dve bombe u Skeli"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,5 +107,7 @@
   "t": "2026-12-22T08:40:03.183040+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
