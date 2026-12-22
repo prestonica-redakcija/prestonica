@@ -43,13 +43,18 @@ def cluster_items(items: list[dict], threshold: float = 0.34) -> list[dict]:
     return clusters
 
 
-def match_existing(cluster: dict, articles: list[dict], hours: float = 36) -> dict | None:
+def match_existing(cluster: dict, articles: list[dict], hours: float = 36,
+                   najvise_izvora: int = 0) -> dict | None:
     """Da li već imamo vest o ovome? Ako da, vraća je (dodaju se novi izvori)."""
     best, best_s = None, 0.0
     for a in articles:
         if a.get("kind") != "vest" or a.get("hidden") or age_hours(a["published"]) > hours:
             continue
-        s, inter = _sim(cluster["stems"], stems(a["headline"] + " " + " ".join(a.get("source_titles", []))))
+        # Vest na granici izvora poredi se samo po svom naslovu i uvodu: naslovi 60 izvora pokrivaju toliko reči
+        # da bi joj ličila svaka druga vest, pa bi gutala i one koje nisu o istoj temi (21.12.2026)
+        puna = bool(najvise_izvora) and len(a.get("sources") or []) >= najvise_izvora
+        opis = a.get("lead", "") if puna else " ".join(a.get("source_titles", []))
+        s, inter = _sim(cluster["stems"], stems(a["headline"] + " " + opis))
         if inter >= 2 and s >= 0.45 and s > best_s:
             best, best_s = a, s
     return best

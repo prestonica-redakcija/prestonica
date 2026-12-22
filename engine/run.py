@@ -16,7 +16,7 @@ import time
 from datetime import timedelta
 from zoneinfo import ZoneInfo
 
-from . import build, cluster, config, fetch, pravila, provera, rank, store, prati
+from . import build, cluster, config, fetch, kopije, pravila, provera, rank, store, prati
 from .images import Images
 from .telegram import Telegram, handle_commands
 from .util import age_hours, broken_body, fold, now_utc, paragraphs, parse_iso, quotes, sentence_case_caps, slugify
@@ -64,6 +64,10 @@ def make_article(out: dict, kind: str, cfg, articles: list[dict], sources: list[
         "hidden": False,
     }
 
+
+
+def _izvor(it: dict) -> dict:
+    return {"name": it["source_name"], "url": it["link"], "title": it["title"], "spektar": it["spektar"]}
 
 
 def _kratak_opis(redovi: list[str], granica: int = 230) -> str:
@@ -242,6 +246,13 @@ def main() -> None:
         tg = Telegram(cfg)
         posts = handle_commands(tg, tg.poll(state), articles, state, store.save_article)
 
+        # 1b. Glavnu vest koju je urednik zakačio motor više ne prepisuje; nijedna vest nema više izvora od granice (P7)
+        naj_izvora = kopije.max_izvora(cfg)
+        kopije.zakljucaj_glavne(state, articles, store.save_article)
+        for a in articles:
+            if kopije.skrati_izvore(a, naj_izvora):
+                store.save_article(a)
+
         # 2. Inbox (autorski tekstovi kao .md fajlovi)
         inbox = cfg.root / "inbox"
         for p in sorted(inbox.glob("*.md")):
@@ -363,13 +374,11 @@ def main() -> None:
         razvoj: dict[str, tuple[dict, list]] = {}  # postojeće vesti koje su dobile nove izvore
         for c in clusters:
             score = rank.cluster_score(c, cfg, fokus)
-            existing = cluster.match_existing(c, articles)
+            existing = cluster.match_existing(c, articles, najvise_izvora=naj_izvora)
             if existing:  # već imamo vest: samo dodaj nove izvore
                 have = {s["url"] for s in existing["sources"]}
                 added = [it for it in c["items"] if it["link"] not in have]
-                for it in added:
-                    existing["sources"].append({"name": it["source_name"], "url": it["link"], "title": it["title"], "spektar": it["spektar"]})
-                    existing["source_titles"].append(it["title"])
+                kopije.dodaj_izvore(existing, [_izvor(it) for it in added], naj_izvora)
                 if added:
                     existing["novo_od_pisanja"] = existing.get("novo_od_pisanja", 0) + len(added)
                     if existing.get("kind") == "vest" and not existing.get("hidden"):
@@ -390,7 +399,8 @@ def main() -> None:
         izjave.sort(key=lambda x: -x[0])
         todo = todo[: max(0, int(cfg.limiti["max_novih_po_osvezavanju"]) - int(cfg.limiti.get("izjava_po_osvezavanju", 2)))] + izjave[: int(cfg.limiti.get("izjava_po_osvezavanju", 2))] + todo[max(0, int(cfg.limiti["max_novih_po_osvezavanju"]) - int(cfg.limiti.get("izjava_po_osvezavanju", 2))):]
 
-        today = [a for a in articles if age_hours(a["published"]) < 24 and not a.get("hidden")]
+        # vest koju je motor spojio je već plaćena, pa se i dalje broji u dnevni plafon (trošak ostaje isti)
+        today = [a for a in articles if age_hours(a["published"]) < 24 and (not a.get("hidden") or a.get("spojeno_t"))]
         last_h = [a for a in today if age_hours(a["published"]) < 1]
         budget = min(args.max or int(cfg.limiti["max_novih_po_osvezavanju"]),
                      int(cfg.limiti["max_novih_dnevno"]) - len(today),
@@ -421,10 +431,10 @@ def main() -> None:
                 continue
             srcs, names = [], set()
             for it in sorted(c["items"], key=lambda i: -i["poverenje"]):
-                srcs.append({"name": it["source_name"], "url": it["link"], "title": it["title"], "spektar": it["spektar"]})
+                srcs.append(_izvor(it))
                 names.add(it["source_name"])
             pub = now.isoformat() if live else c["latest"]
-            a = make_article(out, "vest", cfg, articles, srcs, pub)
+            a = make_article(out, "vest", cfg, articles, srcs[:naj_izvora], pub)
             if pravila.blokira(a):
                 continue
             a["score_at_pub"] = score
@@ -444,7 +454,7 @@ def main() -> None:
         if live:
             min_novih = int(cfg.limiti.get("azuriranje_min_novih_izvora", 3))
             kandidati = [(e, add) for e, add in razvoj.values()
-                         if e.get("novo_od_pisanja", 0) >= min_novih and 1.0 <= age_hours(e["published"]) <= 24]
+                         if not e.get("zakljucano") and e.get("novo_od_pisanja", 0) >= min_novih and 1.0 <= age_hours(e["published"]) <= 24]
             kandidati.sort(key=lambda x: -x[0].get("novo_od_pisanja", 0))
             for e, add in kandidati[: int(cfg.limiti.get("azuriranja_po_osvezavanju", 3))]:
                 prev = {"source_name": "Prestonica (dosadašnja verzija vesti)", "spektar": "centar", "poverenje": 1.0, "tip": "vest",
@@ -467,6 +477,7 @@ def main() -> None:
                 e["prepisano"] = now.isoformat()
                 e["verzija"] = e.get("verzija", 1) + 1
                 e["novo_od_pisanja"] = 0
+                kopije.upisi_koriscene(e, [_izvor(it) for it in add[:5]], naj_izvora)
                 store.save_article(e)
                 log.info("Ažurirana vest (priča se razvija): %s", e["slug"])
 
@@ -492,6 +503,15 @@ def main() -> None:
                 e["popravljeno"] = now.isoformat()
                 store.save_article(e)
                 log.info("Popravljen tekst vesti: %s", e["slug"])
+
+        # 5c2. Duple vesti: motor ih sam spaja, a link na sakrivenu kopiju vodi na pravu vest (P5)
+        try:
+            spojeno = kopije.spoji(articles, state, cfg, store.save_article)
+            povezano = kopije.povezi_sakrivene(articles, store.save_article)
+            if spojeno or povezano:
+                log.info("Duple vesti: spojeno %d, sakrivenim kopijama nađena prava vest: %d", spojeno, povezano)
+        except Exception as e:
+            log.warning("Spajanje duplih vesti: %s", e)
 
         # 5d. Praćeni tekstovi: autorski i istraživački dobijaju dodatak kad izađe
         # nova vest o istoj temi. Obične vesti ovo ne koriste, njih već dopunjuje

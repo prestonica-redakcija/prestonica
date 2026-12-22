@@ -51,6 +51,7 @@ limiti:
   max_novih_po_satu: 30           # ravnomerno kroz dan: bez jutarnjih naleta koji potroše dnevni plafon
   azuriranja_po_osvezavanju: 2    # postojeće vesti koje dobiju nove izvore se dopunjuju (priča se razvija)
   azuriranje_min_novih_izvora: 4
+  max_izvora_po_vesti: 60         # Daniel 21.12.2026 (P7): vest ne skuplja izvore bez kraja; višak ide u data/izvori_visak/
   max_starost_izvora_sati: 10     # starije vesti iz izvora se ignorišu (svežina)
   min_skor_za_objavu: 1.6         # ispod ovoga se vest ne obrađuje
   poluzivot_sati: 6               # koliko brzo vest "pada" sa naslovne
@@ -58,6 +59,13 @@ limiti:
   dana_na_naslovnoj: 2            # naslovna prikazuje vesti iz poslednja 2 dana
   izjava_po_osvezavanju: 2        # koliko tekstova iz YouTube kanala i stranaka po osvežavanju
   min_skor_izjava: 0.8
+
+# Duple vesti (Daniel 21.12.2026, P5): motor ih sam spaja, a link na kopiju vodi na pravu vest.
+# prag: koliko vesti moraju da se poklapaju (0.42 = izmereno; veći broj = ređe spajanje)
+spajanje:
+  ukljuceno: true
+  prag: 0.42
+  sati: 24
 
 # Rubrike: težina = prioritet (1.0 najviši). Redosled ovde = redosled na naslovnoj.
 rubrike:

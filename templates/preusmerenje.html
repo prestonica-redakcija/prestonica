@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>{{ a.headline }} · {{ portal.ime }}</title>
+<meta http-equiv="refresh" content="0; url={{ cilj }}">
+{% if domain %}<link rel="canonical" href="https://{{ domain }}/{{ a._url }}">
+<meta property="og:url" content="https://{{ domain }}/{{ a._url }}">{% endif %}
+<meta property="og:title" content="{{ a.headline }}">
+<meta property="og:description" content="{{ a.lead }}">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+{% if domain %}<meta property="og:image" content="https://{{ domain }}/{{ a._og or 'og/prestonica.jpg' }}">{% endif %}
+<script>try{sessionStorage.setItem("pr_izvor",document.referrer)}catch(e){}location.replace({{ cilj|tojson }}+location.search+location.hash)</script>
+</head>
+<body><p>Vest je ovde: <a href="{{ cilj }}">{{ a.headline }}</a></p></body>
+</html>
