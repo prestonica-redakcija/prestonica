@@ -45,7 +45,7 @@
   "sns unutarstranački izbori"
  ],
  "published": "2026-12-22T16:35:40.305841+00:00",
- "updated": "2026-12-22T16:50:27.964861+00:00",
+ "updated": "2026-12-22T17:05:16.442568+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -64,12 +64,19 @@
    "url": "https://www.kurir.rs/vesti/politika/10199737/aleksandar-vucic-u-melencima-prica-sa-gradjanima",
    "title": "VUČIĆ U MELENCIMA O HAPŠENJU VUČEVIĆA I ŠAPIĆA: \"Ovo je prvi slučaj u istoriji zemlje! Ja sam sledeći, pa šta s tim?!\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/vucic-o-hapsenjima-ja-sam-sledeci/",
+   "title": "Vučić o hapšenjima: „Ja sam sledeći“",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vučić o hapšenju Šapića: \"Ovo je prvi takav slučaj u istoriji Srbije!\"",
   "\"Evo, ja sam sledeći, pa šta s tim?\" Vučić o hapšenju Šapića i Vučevića - \"Prvi takav slučaj u istoriji Srbije\"",
-  "VUČIĆ U MELENCIMA O HAPŠENJU VUČEVIĆA I ŠAPIĆA: \"Ovo je prvi slučaj u istoriji zemlje! Ja sam sledeći, pa šta s tim?!\""
+  "VUČIĆ U MELENCIMA O HAPŠENJU VUČEVIĆA I ŠAPIĆA: \"Ovo je prvi slučaj u istoriji zemlje! Ja sam sledeći, pa šta s tim?!\"",
+  "Vučić o hapšenjima: „Ja sam sledeći“"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,13 +101,20 @@
   ]
  },
  "mediji": {
-  "glavni": "",
+  "glavni": "4wLMnAZOPtU",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-22T16:40:31.464164+00:00",
-  "n": 1,
-  "info": {}
+  "t": "2026-12-22T17:08:24.885132+00:00",
+  "n": 2,
+  "info": {
+   "4wLMnAZOPtU": {
+    "naslov": "Vučić u Melencima o političkoj situaciji, sopstvenim greškama i promenama u SNS-u",
+    "kanal": "Informer",
+    "published": "2026-12-22T16:50:45+00:00",
+    "zvanicno": false
+   }
+  }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

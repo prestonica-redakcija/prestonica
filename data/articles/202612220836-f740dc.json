@@ -41,7 +41,7 @@
   "tramp potpis zakon klađenje"
  ],
  "published": "2026-12-22T07:36:07.339972+00:00",
- "updated": "2026-12-22T09:06:04.862634+00:00",
+ "updated": "2026-12-22T17:05:16.442568+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -78,6 +78,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4456032-novi-zakon-u-sad-zabranjeno-kladjenje-na-ratove-terorizam-i-smrt",
    "title": "Novi zakon u SAD: Zabranjeno klađenje na ratove, terorizam i smrt",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/295623/kongres-zabranio-kladjenje-na-ratove-terorizam-i-smrt-pojedinaca/vest",
+   "title": "Kongres zabranio klađenje na ratove, terorizam i smrt pojedinaca",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -86,7 +92,8 @@
   "Sjedinjene Države na putu da uvedu zabranu klađenja na ratove",
   "SAD zabranjuju opklade na ratove i atentate: Novi zakon ide Trampu na potpis",
   "Kongres SAD zabranio klađenje na ratove, terorizam i smrt pojedinaca",
-  "Novi zakon u SAD: Zabranjeno klađenje na ratove, terorizam i smrt"
+  "Novi zakon u SAD: Zabranjeno klađenje na ratove, terorizam i smrt",
+  "Kongres zabranio klađenje na ratove, terorizam i smrt pojedinaca"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -115,6 +122,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
