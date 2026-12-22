@@ -45,7 +45,7 @@
   "barič evakuisani meštani"
  ],
  "published": "2026-12-22T09:36:11.483121+00:00",
- "updated": "2026-12-22T14:50:25.383889+00:00",
+ "updated": "2026-12-22T15:05:57.672074+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -100,6 +100,12 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4456391-stab-za-vanredne-situacije-obrenovac-pregledano-467-objekata-angazovano-80-timova",
    "title": "Štab za vanredne situacije Obrenovac: Pregledano 467 objekata, angažovano 80 timova",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/308456/glavas-strucni-timovi-obisli-370-objekata-u-baricu-narednih-dana-vise-ekipa-na-terenu/vest",
+   "title": "Glavaš: Stručni timovi obišli 370 objekata u Bariču, narednih dana više ekipa na terenu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -111,7 +117,8 @@
   "Osnovana Radna grupa za utvrđivanje kriterija procjene štete u Obrenovcu i Čukarici",
   "Osnovana Radna grupa za utvrđivanje kriterijuma procene štete u Obrenovcu i Čukarici",
   "Štab za vanredne situacije Obrenovac: Pregledano 467 objekata, angažovano 80 timova",
-  "Štab za vanredne situacije Obrenovac: Pregledano 467 objekata, angažovano 80 timova"
+  "Štab za vanredne situacije Obrenovac: Pregledano 467 objekata, angažovano 80 timova",
+  "Glavaš: Stručni timovi obišli 370 objekata u Bariču, narednih dana više ekipa na terenu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -152,8 +159,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.48,
+ "novo_od_pisanja": 1,
+ "boost": 1.56,
  "prepisano": "2026-12-22T14:50:25.383889+00:00",
  "verzija": 2
 }
