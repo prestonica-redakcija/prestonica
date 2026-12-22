@@ -58,7 +58,15 @@
   "src": "foto/studio-mikrofon.jpg",
   "credit": "Pexels",
   "ilustracija": true,
-  "local": true
+  "local": true,
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 931,
+   "ostrina": 835.2,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -71,8 +79,8 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-22T22:25:21.767311+00:00",
-  "n": 1,
+  "t": "2026-12-22T22:39:55.395240+00:00",
+  "n": 2,
   "info": {}
  }
 }
