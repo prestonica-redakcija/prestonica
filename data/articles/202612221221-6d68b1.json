@@ -36,7 +36,7 @@
   "zabrana poseta bolnica beograd"
  ],
  "published": "2026-12-22T11:21:01.088110+00:00",
- "updated": "2026-12-22T12:35:39.152292+00:00",
+ "updated": "2026-12-22T13:05:34.788073+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,11 +61,25 @@
    "url": "https://n1info.rs/vesti/zabranjene-posete-na-vma-zbog-respiratornih-infekcija/",
    "title": "Zabranjene posete na VMA zbog respiratornih infekcija",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10199400/vma-zabranila-posete-pacijentima-zbog-infekcija",
+   "title": "VMA zabranila posete pacijentima! Hitno doneta odluka",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/zabranjene-posete-na-vma-zbog-respiratornih-infekcija/",
+   "title": "Zabranjene posete na VMA zbog respiratornih infekcija",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Zabranjene posete na VMA u cilju sprečavanja širenja respiratornih infekcija",
   "Zabranjene posete na VMA u cilju sprečavanja širenja respiratornih infekcija",
+  "VMA zabranila posete pacijentima! Hitno doneta odluka",
+  "Zabranjene posete na VMA zbog respiratornih infekcija",
   "VMA zabranila posete pacijentima! Hitno doneta odluka",
   "Zabranjene posete na VMA zbog respiratornih infekcija"
  ],
@@ -96,6 +110,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

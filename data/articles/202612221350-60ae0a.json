@@ -49,17 +49,31 @@
   "vučićević pritvor"
  ],
  "published": "2026-12-22T12:50:38.757691+00:00",
- "updated": "2026-12-22T12:50:38.757691+00:00",
+ "updated": "2026-12-22T13:05:34.788073+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/politika/milenko-jovanov-hapsenje-sapica-sns-izbori/",
    "title": "Milenko Jovanov (SNS): Šapić uhapšen zato što se Studentska lista priprema za izbore u aprilu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/jovanov-o-hapsenju-sapica-niko-nikad-nije-zadrzan-jer-nije-prijavio-imovinu-ovo-je-zato-sto-se-studentska-lista-priprema-za-izbore-u-aprilu/",
+   "title": "Jovanov o hapšenju Šapića: Niko nikad nije zadržan jer nije prijavio imovinu, ovo je zato što se Studentska lista priprema za izbore u aprilu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/jovanov-o-hapsenju-sapica-cist-politicki-progon-niko-nikad-nije-zadrzan-jer-nije-prijavio-imovinu/",
+   "title": "Jovanov o hapšenju Šapića: Čist politički progon, niko nikad nije zadržan jer nije prijavio imovinu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Milenko Jovanov (SNS): Šapić uhapšen zato što se Studentska lista priprema za izbore u aprilu"
+  "Milenko Jovanov (SNS): Šapić uhapšen zato što se Studentska lista priprema za izbore u aprilu",
+  "Jovanov o hapšenju Šapića: Niko nikad nije zadržan jer nije prijavio imovinu, ovo je zato što se Studentska lista priprema za izbore u aprilu",
+  "Jovanov o hapšenju Šapića: Čist politički progon, niko nikad nije zadržan jer nije prijavio imovinu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,16 +84,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Jovanov o zadržavanju Šapića: cilj je preuzimanje Beograda pred izbore u aprilu",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2139.8,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "7r_Z26z-l0g",
   "ceo": "rX_LcfIj3WM",
   "dodatno": [
-   "52dyGpAWm4Q"
+   "aS6u_UczwMU"
   ],
-  "t": "2026-12-22T12:54:34.559135+00:00",
-  "n": 1,
+  "t": "2026-12-22T13:07:05.672892+00:00",
+  "n": 2,
   "info": {
    "7r_Z26z-l0g": {
     "naslov": "Jovanov o Šapiću: hoćete milion ljudi da privodite? | Skupština",
@@ -93,12 +114,14 @@
     "published": "2026-12-22T12:33:15+00:00",
     "zvanicno": false
    },
-   "52dyGpAWm4Q": {
-    "naslov": "Zašto je uhapšen Šapić: vila u Trstu i 820.000 evra",
-    "kanal": "Prestonica",
-    "published": "2026-12-22T11:20:32+00:00",
+   "aS6u_UczwMU": {
+    "naslov": "Jovanov tvrdi da se hapšenjima pokušava prikriti nesposobnost",
+    "kanal": "Informer",
+    "published": "2026-12-22T13:02:34+00:00",
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
