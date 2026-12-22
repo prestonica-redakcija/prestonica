@@ -37,7 +37,7 @@
   "staro ognjište novi beograd"
  ],
  "published": "2026-12-22T12:20:46.702246+00:00",
- "updated": "2026-12-22T12:20:46.702246+00:00",
+ "updated": "2026-12-22T13:24:25.045803+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,38 +56,76 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4456272-prvi-snimci-sa-mesta-pozara-na-novom-beogradu-gust-dim-se-nadvio-nad-blokovima-izgoreo-cuveni-restoran",
    "title": "Prvi snimci sa mesta požara na Novom Beogradu: Gust dim se nadvio nad blokovima, izgoreo čuveni restoran",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/pozar-na-novom-beogradu-gori-zatvoreni-restroran/",
+   "title": "Požar na Novom Beogradu, gori zatvoreni restoran",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258140-n1-pozar-na-novom-beogradu-gori-zatvoreni-restroran",
+   "title": "Požar na Novom Beogradu: Zapalio se zatvoreni restoran Staro ognjište",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/308515/pozar-u-napustenom-objektu-na-novom-beogradu-vatrogasci-na-terenu/vest",
+   "title": "Požar u napuštenom objektu na Novom Beogradu, vatrogasci na terenu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/bukti-pozar-na-novom-beogradu-ceo-objekat-u-plamenu-video/",
+   "title": "Bukti požar na Novom Beogradu, ceo objekat u plamenu VIDEO",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1636217/pozar-u-restoranu-staro-ognjiste-na-novom-beogradu",
+   "title": "Požar u restoranu \"Staro ognjište\" na Novom Beogradu! Plamen visok 10 metara, vatrogasci na terenu (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Požar na Novom Beogradu, gori zatvoreni restoran",
   "PRVI SNIMCI, VELIKI POŽAR U BLOKOVIMA U NOVOM BEOGRADU: Gori nekadašnji restoran \"Staro ognjište\" (FOTO/VIDEO)",
-  "Prvi snimci sa mesta požara na Novom Beogradu: Gust dim se nadvio nad blokovima, izgoreo čuveni restoran"
+  "Prvi snimci sa mesta požara na Novom Beogradu: Gust dim se nadvio nad blokovima, izgoreo čuveni restoran",
+  "Požar na Novom Beogradu, gori zatvoreni restoran",
+  "Požar na Novom Beogradu: Zapalio se zatvoreni restoran Staro ognjište",
+  "Požar u napuštenom objektu na Novom Beogradu, vatrogasci na terenu",
+  "Bukti požar na Novom Beogradu, ceo objekat u plamenu VIDEO",
+  "Požar u restoranu \"Staro ognjište\" na Novom Beogradu! Plamen visok 10 metara, vatrogasci na terenu (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 5.241,
  "image": {
-  "src": "https://images.unsplash.com/photo-1736472073980-094e333ef417?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YnVpbGRpbmclMjBmaXJlJTIwZmlyZWZpZ2h0ZXJzJTIwc21va2UlMjBjaXR5fGVufDF8MHx8fDE3OTc5NDIxMjF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
-  "credit": "Unsplash / Jessica Christian",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sektor_za_vanredne_situacije_MUP_Srbije_Mercedes_Atego_1325.jpg/1920px-Sektor_za_vanredne_situacije_MUP_Srbije_Mercedes_Atego_1325.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": false,
-  "alt": "A city with a lot of smoke coming out of it",
-  "link": "https://unsplash.com/@lovesquish",
+  "alt": "Požar na Novom Beogradu: gorio zatvoreni restoran Staro ognjište u blokovima",
+  "fokus": [
+   0.929,
+   0.447
+  ],
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1067,
-   "ostrina": 1425.4,
+   "w": 1920,
+   "h": 1229,
+   "ostrina": 3629.0,
    "razlog": ""
-  },
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-22T12:25:38.584751+00:00",
-  "n": 1,
+  "t": "2026-12-22T13:24:49.929666+00:00",
+  "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

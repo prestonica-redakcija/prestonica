@@ -38,7 +38,7 @@
   "više javno tužilaštvo kraljevo korupcija"
  ],
  "published": "2026-12-21T10:51:24.354548+00:00",
- "updated": "2026-12-21T13:21:00.244929+00:00",
+ "updated": "2026-12-22T14:35:27.189324+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -87,6 +87,24 @@
    "url": "https://www.ozonpress.net/hronika/uhapsen-pod-sumnjom-da-je-ostetio-drzavnu-agenciju-za-237-milion-dinara/",
    "title": "Uhapšen pod sumnjom da je oštetio državnu agenciju za 23,7 milion dinara",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/308575/mup-uhapseni-jer-se-sumnja-da-su-putevima-srbije-naneli-stetu/vest",
+   "title": "MUP: Uhapšeni jer se sumnja da su \"Putevima Srbije\" naneli štetu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/mup-uhapsene-dve-osobe-sumnja-da-su-ostetili-puteve-srbije/",
+   "title": "MUP: Uhapšene dve osobe, sumnja da su oštetili Puteve Srbije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/mup-uhapsene-dve-osobe-zbog-zloupotrebe-u-privredi-osumnjiceni-da-su-naneli-stetu-putevima-srbije/",
+   "title": "MUP: Uhapšene dve osobe zbog zloupotrebe u privredi, osumnjičeni da su naneli štetu Putevima Srbije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -97,7 +115,10 @@
   "Uhapšen zbog sumnje da je falsifikovanom dokumentacijom oštetio državnu agenciju za 23,7 miliona dinara",
   "MUP: Uhapšen muškarac iz Sremske Mitrovice zbog sumnje da je falsifikovanom dokumentacijom prisvojio 23,7 miliona dinara",
   "Da li država može da ponudi svoj AI svima?",
-  "Uhapšen pod sumnjom da je oštetio državnu agenciju za 23,7 milion dinara"
+  "Uhapšen pod sumnjom da je oštetio državnu agenciju za 23,7 milion dinara",
+  "MUP: Uhapšeni jer se sumnja da su \"Putevima Srbije\" naneli štetu",
+  "MUP: Uhapšene dve osobe, sumnja da su oštetili Puteve Srbije",
+  "MUP: Uhapšene dve osobe zbog zloupotrebe u privredi, osumnjičeni da su naneli štetu Putevima Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -132,6 +153,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 7,
- "boost": 1.56
+ "novo_od_pisanja": 10,
+ "boost": 1.6
 }

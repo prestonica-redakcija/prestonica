@@ -36,7 +36,7 @@
   "zastava oružje kriza"
  ],
  "published": "2026-12-21T10:51:24.354548+00:00",
- "updated": "2026-12-22T12:20:46.702246+00:00",
+ "updated": "2026-12-22T15:05:57.672074+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -73,6 +73,48 @@
    "url": "https://n1info.rs/vesti/u-toku-strajk-upozorenja-u-kragujevackom-preduzecu-zastava-oruzje/",
    "title": "U toku štrajk upozorenja u kragujevačkom preduzeću \"Zastava oružje\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/odrzan-strajk-upozorenja-u-zastavi-oruzje-zarade-jos-nisu-isplacene-a-najavljen-protest-i-za-sutra/",
+   "title": "Održan štrajk upozorenja u Zastavi oružje, zarade još nisu isplaćene, a najavljen protest i za sutra",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258142-strajk-upozorenja-u-fabrici-zastava-oruzje-zbog-neisplacene-zarade",
+   "title": "Štrajk upozorenja u fabrici Zastava oružje zbog neisplaćene zarade",
+   "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/strajk-upozorenja-u-fabrici-zastava-oruzje-zbog-neisplacenih-zarada/",
+   "title": "Štrajk upozorenja u fabrici Zastava oružje zbog neisplaćenih zarada",
+   "spektar": "centar"
+  },
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/vesti/strajk-upozorenja-u-zastava-oruzju-asns-najavljuje-totalnu-obustavu-rada-od-ponedeljka-ako-se-ne-ispune-zahtevi/",
+   "title": "Štrajk upozorenja u Zastava oružju, ASNS najavljuje totalnu obustavu rada od ponedeljka ako se ne ispune zahtevi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/vise-od-2000-radnika-u-firmi-zastava-oruzje-preti-strajkom-traze-smene-i-hitnu-isplatu-zarada/",
+   "title": "Više od 2.000 radnika u firmi Zastava oružje preti štrajkom: Traže smene i hitnu isplatu zarada",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/asns-totalna-obustava-rada-u-zastava-oruzju-od-ponedeljka-ako-ne-budu-ispunjeni-zahtevi-radnika",
+   "title": "ASNS: Totalna obustava rada u Zastava oružju od ponedeljka ako ne budu ispunjeni zahtevi radnika",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/asns-totalna-obustava-rada-u-zastava-oruzju-od-ponedeljka-ako-ne-budu-ispunjeni-zahtevi-radnika",
+   "title": "ASNS: Totalna obustava rada u Zastava oružju od ponedeljka ako ne budu ispunjeni zahtevi radnika",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -81,7 +123,14 @@
   "Radnici Zastava oružja predali zahteve rukovodstvu: Traže smenu Izvršnog odbora i isplatu novembarske zarade",
   "Radnici Zastava oružja predali zahteve rukovodstvu fabrike",
   "Radnici fabrike Zastava oružje iz Kragujevca traže hitnu isplatu zarada: Bez plata nema nastavka rada",
-  "U toku štrajk upozorenja u kragujevačkom preduzeću \"Zastava oružje\""
+  "U toku štrajk upozorenja u kragujevačkom preduzeću \"Zastava oružje\"",
+  "Održan štrajk upozorenja u Zastavi oružje, zarade još nisu isplaćene, a najavljen protest i za sutra",
+  "Štrajk upozorenja u fabrici Zastava oružje zbog neisplaćene zarade",
+  "Štrajk upozorenja u fabrici Zastava oružje zbog neisplaćenih zarada",
+  "Štrajk upozorenja u Zastava oružju, ASNS najavljuje totalnu obustavu rada od ponedeljka ako se ne ispune zahtevi",
+  "Više od 2.000 radnika u firmi Zastava oružje preti štrajkom: Traže smene i hitnu isplatu zarada",
+  "ASNS: Totalna obustava rada u Zastava oružju od ponedeljka ako ne budu ispunjeni zahtevi radnika",
+  "ASNS: Totalna obustava rada u Zastava oružju od ponedeljka ako ne budu ispunjeni zahtevi radnika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -109,6 +158,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 12,
+ "boost": 1.6
 }

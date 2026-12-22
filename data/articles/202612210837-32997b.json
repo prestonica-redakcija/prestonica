@@ -41,7 +41,7 @@
   "javni prevoz beograd tramvaji kvarovi"
  ],
  "published": "2026-12-21T07:37:08.300228+00:00",
- "updated": "2026-12-22T11:21:01.088110+00:00",
+ "updated": "2026-12-22T15:50:28.594881+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -72,6 +72,18 @@
    "url": "https://n1info.rs/svet/ek-isplatila-ukrajini-gotovo-10-milijardi-evra-iz-zajma-od-90-milijardi-evra/",
    "title": "EK isplatila Ukrajini gotovo 10 milijardi evra iz zajma od 90 milijardi evra",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/308553/fon-der-lajen-danas-evropska-unija-isplacuje-ukrajini-skoro-10-milijardi-evra/vest",
+   "title": "Fon der Lajen: Danas Evropska unija isplaćuje Ukrajini skoro 10 milijardi evra",
+   "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/ukrajini-isplaceno-gotovo-deset-milijardi-evra-zajma-od-ek/",
+   "title": "Ukrajini isplaćeno gotovo deset milijardi evra zajma od EK",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -79,7 +91,9 @@
   "\"Kreditno zaduženje GSP-a gotovo 25 milijardi dinara, za nabavku turskih tramvaja Beograd dao oko milion evra više po jednom tramvaju od Temišvara\"",
   "Jovanović (CLS): Kreditno zaduženje GSP-a dostiglo gotovo 25 milijardi dinara",
   "Kreditno zaduženje GSP-a dostiglo gotovo 25 milijardi dinara",
-  "EK isplatila Ukrajini gotovo 10 milijardi evra iz zajma od 90 milijardi evra"
+  "EK isplatila Ukrajini gotovo 10 milijardi evra iz zajma od 90 milijardi evra",
+  "Fon der Lajen: Danas Evropska unija isplaćuje Ukrajini skoro 10 milijardi evra",
+  "Ukrajini isplaćeno gotovo deset milijardi evra zajma od EK"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -135,6 +149,6 @@
    }
   }
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
