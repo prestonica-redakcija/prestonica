@@ -16,7 +16,7 @@ import time
 from datetime import timedelta
 from zoneinfo import ZoneInfo
 
-from . import build, cluster, config, fetch, kopije, pravila, provera, rank, store, prati
+from . import build, cluster, config, fetch, kopije, medijske, pravila, provera, rank, store, prati
 from .images import Images
 from .telegram import Telegram, handle_commands
 from .util import age_hours, broken_body, fold, now_utc, paragraphs, parse_iso, quotes, sentence_case_caps, slugify
@@ -168,6 +168,8 @@ def main() -> None:
     if not args.build_only:
         writer = get_writer(cfg, args.mock or bool(args.fixtures))
         images = Images(cfg, live=live)
+        if live and hasattr(writer, "client"):
+            images.medijske.oko = medijske.oko(writer.client, cfg.portal["model"])
         fc = state.setdefault("foto_cache", {})
         for k in [k for k, v in fc.items() if time.time() - v.get("t", 0) > 7 * 86400]:
             del fc[k]
@@ -234,6 +236,21 @@ def main() -> None:
                 store.save_article(a)
             if _q or _z:
                 log.info("Kvalitet slika: izmereno %d, zamenjeno %d", _q, _z)
+            # Prava slika događaja (Daniel 22.12.2026): današnje domaće vesti koje nose ilustraciju dobijaju fotografiju
+            # sa samog događaja čim je objavi neki od njihovih izvora. Glavnu vest koju je urednik zaključao ne diramo.
+            _d = 0
+            for a in sorted(articles, key=lambda x: x.get("published", ""), reverse=True):
+                if images.medijske.pogleda <= 5 or images.medijske.vreme <= 40 or age_hours(a["published"]) > 12:
+                    break                     # deo pogleda i vremena ostaje za nove vesti u ovom osvežavanju
+                if a.get("hidden") or a.get("zakljucano") or not (a.get("image") or {}).get("ilustracija"):
+                    continue
+                nova = images.slika_dogadjaja(a)
+                if nova:
+                    a["image"] = nova
+                    store.save_article(a)
+                    _d += 1
+            if _d:
+                log.info("Fotografija događaja umesto ilustracije: %d vesti", _d)
         now = now_utc()
         imena_30 = provera.imena_30_dana(articles, age_hours) if provera.rezim() != "iskljuceno" else {}
 

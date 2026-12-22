@@ -1,6 +1,6 @@
 """Fotografije: tvoja arhiva -> Wikimedia Commons (prave fotografije osoba) -> Unsplash -> Pexels -> rezerva.
 Domaće vesti (P9, 22.12.2026): bez Unsplash-a i Pexels-a, pravila su u config/slike.yaml i engine/domace.py.
-Nikad ne preuzima fotografije drugih medija (autorska prava)."""
+Fotografije drugih medija: samo sa tog događaja, uz potpis i bez agencija (engine/medijske.py, 22.12.2026)."""
 from __future__ import annotations
 
 import logging
@@ -13,6 +13,7 @@ from .config import Config
 from . import fokus as _fokus
 from . import kvalitet as _kv
 from .domace import PravilaSlika
+from .medijske import Medijske
 from .subjekat import glavna_osoba, ime_u_nazivu, slika_odgovara, strano_pismo, tema_u_naslovu, osetljiv_naziv
 from .util import age_hours, fold
 
@@ -28,6 +29,7 @@ class Images:
         self.lib = cfg.foto.get("fotografije", []) or []
         self.fallback = cfg.foto.get("rezerva", {}) or {}
         self.pravila = PravilaSlika(getattr(cfg, "slike", None))
+        self.medijske = Medijske(getattr(cfg, "slike", None))   # run.py dodaje model koji gleda (medijske.oko)
         self.used: dict[str, int] = {}
         self.recent: list[dict] = []
         self.cache: dict = {}          # run.py ovde stavlja state["foto_cache"] (rezultati pretrage, 7 dana)
@@ -413,6 +415,7 @@ class Images:
     # potvrdjeno lice, ma koliko bolje izgledao.
     P_X = 9.5         # fotografija iz današnje objave samog aktera: živa slika događaja ima prednost (Zakon 3)
     X_SATI = 24       # "skoro uživo": samo objave od poslednja 24 sata
+    P_MEDIJ = 9.2     # fotografija samog događaja sa portala, proverena i potpisana
     P_OSOBA = 9.0     # potvrdjen identitet: Wikidata zapis ili unos redakcije
     P_TEMA = 5.0      # Commons pretraga po pojmu iz teksta
     P_STOK = 3.0      # Unsplash ili Pexels: ilustracija, nikad dokaz
@@ -483,6 +486,8 @@ class Images:
             dodaj(lib, min(7.0, 2.0 + 0.6 * lib_s) - kazna)
         if self.live:
             dodaj(self._x_photo(a, avoid), self.P_X)
+            if najbolji() < self.P_MEDIJ and self.pravila.domaca(a):
+                dodaj(self.medijske.nadji(a, avoid, self.cache), self.P_MEDIJ)
             # samo glavna osoba naslova; osoba pomenuta usput nikad ne daje lice vesti
             glavna = glavna_osoba(a)
             if glavna:
@@ -519,6 +524,20 @@ class Images:
         # Zakon 2: gde su lica, da ih nijedan format (naslovna, kartica, sličica) ne preseče
         if self.live and "fokus" not in img:
             img["fokus"] = _fokus.izmeri(img, self.cfg.root, self.cache)
+        self.used[img["src"]] = self.used.get(img["src"], 0) + 1
+        return img
+
+    def slika_dogadjaja(self, a: dict) -> dict | None:
+        """Za već objavljenu vest sa ilustracijom: prava fotografija događaja, ako ju je u međuvremenu objavio neki izvor."""
+        if not (self.live and self.pravila.domaca(a)):
+            return None
+        img = self.medijske.nadji(a, self._siblings_used(a), self.cache)
+        if not img or self.pravila.zabranjena(img):
+            return None
+        q = _kv.proceni(img, self.cfg.root, self.cache)
+        if not q or not q["ok"]:
+            return None
+        img.update({"kvalitet": q, "alt": a["headline"], "fokus": _fokus.izmeri(img, self.cfg.root, self.cache)})
         self.used[img["src"]] = self.used.get(img["src"], 0) + 1
         return img
 
