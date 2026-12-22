@@ -9250,7 +9250,10 @@
   "https://www.kurir.rs/planeta/10198591/otkrivena-grobnica-sina-ramzesa-ii-egipat": "2026-12-22T00:07:09.016679+00:00",
   "https://nova.rs/sport/evroliga/hezonja-se-vraca-u-evroligu-situacija-u-nba-sve-teza/": "2026-12-22T00:22:11.896206+00:00",
   "https://www.novosti.rs/vesti/politika/1683036/cetiri-kandidata-usla-uzi-krug-ovo-bilans-sastanka-hotelu-metropol-odluka-izboru-mandatara-sutra-ponoc": "2026-12-22T00:37:07.987513+00:00",
-  "https://www.telegraf.rs/vesti/svet/4455919-ketrin-polard-izabrana-za-privremenu-seficu-ujedinjenih-nacija": "2026-12-22T00:37:07.987513+00:00"
+  "https://www.telegraf.rs/vesti/svet/4455919-ketrin-polard-izabrana-za-privremenu-seficu-ujedinjenih-nacija": "2026-12-22T00:37:07.987513+00:00",
+  "https://biznis.telegraf.rs/info-biz/4455694-list-ekonomist-proglasio-sloveniju-za-najuspesniju-svetsku-privredu-gde-su-nemacka-francuska-i-sad": "2026-12-22T01:07:00.732435+00:00",
+  "https://www.kurir.rs/sport/fudbal/10198919/celsi-aston-vila-premijer-liga": "2026-12-22T01:07:00.732435+00:00",
+  "https://nova.rs/sport/fudbal/aston-vila-srusila-celsi-u-londonu-sve-je-bilo-gotovo-u-prvom-poluvremenu/": "2026-12-22T01:07:00.732435+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9259,12 +9262,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-21T10:00+00:00",
-   "novih": 9,
-   "ukupno": 14206,
-   "sekundi": 540.3
-  },
   {
    "vreme": "2026-12-21T10:13+00:00",
    "novih": 4,
@@ -9618,6 +9615,12 @@
    "novih": 0,
    "ukupno": 14591,
    "sekundi": 333.0
+  },
+  {
+   "vreme": "2026-12-22T01:13+00:00",
+   "novih": 1,
+   "ukupno": 14592,
+   "sekundi": 391.0
   }
  ],
  "licnosti_foto": {
@@ -10710,28 +10713,6 @@
    "skip": false,
    "viewers": null,
    "slug": "vucevic-spletke-u-studentskoj-listi-koce-rast-plata-i-4qkicapps8o"
-  },
-  {
-   "id": "fxDM1dcHEVI",
-   "title": "Koliko košta kvadrat na Novom Beogradu? Od 2.450 do 4.968 €",
-   "naslov": "Koliko košta kvadrat na Novom Beogradu? Od 2.450 do 4.968 €",
-   "kanal": "Prestonica",
-   "published": "2026-12-20T13:07:12+00:00",
-   "thumb": "https://i.ytimg.com/vi/fxDM1dcHEVI/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "3.269 € za kvadrat na Novom Beogradu, a razlika među blokovima je i duplo",
-   "tekst": [
-    "3.269 € za kvadrat na Novom Beogradu, a razlika među blokovima je i duplo",
-    "Prosečna oglašena cena kvadrata stana na Novom Beogradu je 3.269 evra. Najskuplji je Blok 65 sa 4.968 evra, a najjeftinije su Ledine, oko 2.450 evra. Za stan od 50 kvadrata to je razlika od 125.900 evra. Reč je o oglašenim, a ne prodajnim cenama.",
-    "Izvor: Euronews Srbija (podaci portala 4zida); računica Prestonice",
-    "#prestonica #srbija #brojdana #beograd #novibeograd #nekretnine #stanovi #Shorts"
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "koliko-kosta-kvadrat-na-novom-beogradu-od-2-450-do-4-968-fxdm1dchevi"
   },
   {
    "id": "KsJoQthsPzQ",
@@ -12671,6 +12652,28 @@
    "slug": "upotreba-petardi-godinama-unazad-dovodi-do-povredjivanja-woav-1vujqa"
   },
   {
+   "id": "fxDM1dcHEVI",
+   "title": "Koliko košta kvadrat na Novom Beogradu? Od 2.450 do 4.968 €",
+   "naslov": "Koliko košta kvadrat na Novom Beogradu? Od 2.450 do 4.968 €",
+   "kanal": "Prestonica",
+   "published": "2026-12-20T13:07:12+00:00",
+   "thumb": "https://i.ytimg.com/vi/fxDM1dcHEVI/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "3.269 € za kvadrat na Novom Beogradu, a razlika među blokovima je i duplo",
+   "tekst": [
+    "3.269 € za kvadrat na Novom Beogradu, a razlika među blokovima je i duplo",
+    "Prosečna oglašena cena kvadrata stana na Novom Beogradu je 3.269 evra. Najskuplji je Blok 65 sa 4.968 evra, a najjeftinije su Ledine, oko 2.450 evra. Za stan od 50 kvadrata to je razlika od 125.900 evra. Reč je o oglašenim, a ne prodajnim cenama.",
+    "Izvor: Euronews Srbija (podaci portala 4zida); računica Prestonice",
+    "#prestonica #srbija #brojdana #beograd #novibeograd #nekretnine #stanovi #Shorts"
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "koliko-kosta-kvadrat-na-novom-beogradu-od-2-450-do-4-968-fxdm1dchevi"
+  },
+  {
    "id": "HSm6W_xW9As",
    "title": "SNIMAK – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
    "naslov": "SNIMAK – PODODBOR ZA ENERGETIKU 2026: Prva sednica Pododbora za… | Narodna skupština, 18. 12. 2026.",
@@ -13082,15 +13085,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2134916691943452768",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "parandilovicnls": {
     "since_id": "2135125456848371945",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -13098,15 +13101,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2133142336096141411",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "dragandjilas": {
     "since_id": "2135067599188685058",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "marinikatepic": {
     "since_id": "2134930465974854023",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "radomirlazovic": {
     "since_id": null,
@@ -13130,15 +13133,15 @@
    },
    "avucic": {
     "since_id": "2135128261088706632",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "anabrnabic": {
     "since_id": "2134988761276567595",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "milos_vucevic": {
     "since_id": "2134704519498129441",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "sns_srbija": {
     "since_id": "2135111526109601945",
@@ -13146,11 +13149,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "studentblokade": {
     "since_id": "2134752396064809271",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -13186,19 +13189,19 @@
    },
    "markodjuric": {
     "since_id": "2134964821346889856",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "nstarovic": {
     "since_id": "2134966663208370458",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "milenkojovanov": {
     "since_id": "2135016258248540301",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "vladimir_orlic": {
     "since_id": null,
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "acasapic": {
     "since_id": null,
@@ -13206,11 +13209,11 @@
    },
    "borkostef": {
     "since_id": "2134977795071611273",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "dobrinacelnik": {
     "since_id": "2135113979999469773",
@@ -13222,7 +13225,7 @@
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "srdjanmil037": {
     "since_id": "2135112028792479772",
@@ -13238,7 +13241,7 @@
    },
    "n_zelenovic": {
     "since_id": "2135051100709429383",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "boskoobradovic": {
     "since_id": "2134622346518450475",
@@ -13274,7 +13277,7 @@
    },
    "borakonj": {
     "since_id": "2135156323700326717",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "narodnipokrets": {
     "since_id": "2135048896338624557",
@@ -13282,55 +13285,55 @@
    },
    "direktnors": {
     "since_id": "2135115414921420874",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "crtars": {
     "since_id": "2135046787241001310",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "veceivan": {
     "since_id": "2133934459481452576",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "repjoewilson": {
     "since_id": "2134655760311206048",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "jugoslavcosic": {
     "since_id": "2135007292739277092",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "tvnova_s": {
     "since_id": "2135117971697610818",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "srdjan_nogo": {
     "since_id": "2135148418645282932",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "agrifblokira": {
     "since_id": "2134782918081823167",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "etfblokada": {
     "since_id": "2135061314170925366",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "nastraninaroda": {
     "since_id": "2135128951274242096",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "bcenzure": {
     "since_id": "2135118558245880192",
@@ -13354,15 +13357,15 @@
    },
    "stateinl": {
     "since_id": "2135109188041007541",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "tvbalkaninfo": {
     "since_id": "2134606580243140928",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "1152justice": {
     "since_id": "2130670531410043134",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "zatrijebacki": {
     "since_id": "2135144941097464008",
@@ -13382,7 +13385,7 @@
    },
    "tihinavezi": {
     "since_id": "2135075178061197525",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "relativizacija": {
     "since_id": "2135088902059028820",
@@ -13394,7 +13397,7 @@
    },
    "masinars": {
     "since_id": "2135110069326905409",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "claudedevs": {
     "since_id": "2135133028045173113",
@@ -13410,11 +13413,11 @@
    },
    "pavewayiv": {
     "since_id": null,
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "denbvk": {
     "since_id": "2131781167368278118",
-    "t": 1797897196.7922714
+    "t": 1797901682.0403616
    },
    "tahirtblo": {
     "since_id": "2135119134606192805",
@@ -78541,6 +78544,20 @@
     0.754,
     0.772
    ]
+  },
+  "kvalitet:https://images.unsplash.com/photo-1581008697088-01a4e6b743aa?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBtYXRjaCUyMFN0YW1mb3JkJTIwQnJpZGdlJTIwc3RhZGl1bXxlbnwxfDB8fHwxNzk3OTAxNjczfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797901673.5566711,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1123,
+    "ostrina": 672.9,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1581008697088-01a4e6b743aa?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBtYXRjaCUyMFN0YW1mb3JkJTIwQnJpZGdlJTIwc3RhZGl1bXxlbnwxfDB8fHwxNzk3OTAxNjczfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1797901673.6869533,
+   "f": null
   }
  },
  "x_objave": {
@@ -93657,7 +93674,7 @@
   "yt": "guvGfz44ocU",
   "live": "none",
   "naslov": "Druga sednica Odbora za Kosovo i Metohiju 21.12.2026.",
-  "provereno": "2026-12-22T00:53:20.067269+00:00",
+  "provereno": "2026-12-22T01:08:48.924323+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-21T21:24:39+00:00",
