@@ -46,7 +46,7 @@ import requests
 
 import dnevnik as DN
 from naslov import Naslov
-from dogadjaji import Dogadjaji
+from dogadjaji import Dogadjaji, REPRIZE as DG_REPRIZE
 from x_prenos import XPrenos
 from paralelni import Paralelni
 from cuvar_zvuka import CuvarZvuka
@@ -1611,7 +1611,7 @@ def glavna():
             rp_dog = ({"id": rp["id"], "naslov": rp["naslov"], "kratko": rp["kratko"], "izvor": rp["izvor"],
                        "opis": rp.get("opis", ""), "snimak": True, "kad": rp.get("kad")}
                       if rp and not uz and sn.id == rp["id"] and sn.radi() and SEDNICA.search(rp["naslov"]) else None)
-            dg.korak(SVE_NAJAVE, None if (uz or {}).get("teren") else (uz or rp_dog), dnevni_red,
+            dg.korak(SVE_NAJAVE, None if (uz or {}).get("teren") else (uz or (rp_dog if DG_REPRIZE else None)), dnevni_red,
                      gotovi=set(rpz.d.get("gotovo", [])))
             try:
                 par.korak(uz if uz and not uz.get("teren") else None)

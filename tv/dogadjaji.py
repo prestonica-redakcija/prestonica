@@ -41,6 +41,7 @@ UNAPRED = timedelta(hours=24)       # zakazujemo događaje koji počinju u nared
 RANIJE = timedelta(minutes=10)      # prenos događaja kreće toliko pre početka (naša najava)
 KASNI = timedelta(minutes=45)       # izvor nije krenuo toliko posle zakazanog početka -> odustajemo
 POSLE_SNIMAK = 20 * 60               # za snimak sednice: Dnevnik ili kratka vest između delova
+REPRIZE = (os.environ.get("DOGADJAJI_REPRIZE") or "ne").lower() in ("da", "1", "true")  # reprize bez sopstvenog prenosa
 POSLE = 180                         # sekundi čekanja posle kraja izvora pre zatvaranja (kratak prekid signala)
 PRIVATNOST = {"javno": "public", "neizlistano": "unlisted", "privatno": "private"}
 
@@ -67,6 +68,7 @@ class Dogadjaji:
         except Exception:
             self.d = {}
         self.d.setdefault("dog", {})
+        self.d.setdefault("zatvori", {})              # bid -> vreme: prenosi koje YouTube još nije zatvorio
         self.relej: subprocess.Popen | None = None
         self.relej_za: str | None = None
         self.bez_izvora: float | None = None
@@ -253,6 +255,8 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
                                                               "streamId": self.d["strim"]["id"]})
             x["vezan"] = True
         self._zaustavi_relej()
+        if self._zatvori_ostale(x["bid"]):
+            time.sleep(15)   # ključ mora kratko da ostane bez signala da bi YouTube sam pokrenuo novi prenos
         self.relej = subprocess.Popen(
             ["ffmpeg", "-nostdin", "-loglevel", "error", "-fflags", "+genpts",
              "-i", f"{UDP}?fifo_size=5000000&buffer_size=8388608&overrun_nonfatal=1&timeout=30000000",
@@ -265,6 +269,54 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
         self.relej_za = x["src"]
         x.setdefault("relej_od", datetime.now(timezone.utc).isoformat())
         log.info("Događaji: šaljem program na prenos %s", x["bid"])
+
+    def _zatvori_ostale(self, osim: str) -> bool:
+        """Prenos koji je ostao uživo na istom ključu zadržava signal, pa novi nikad ne krene: zatvori ga."""
+        sid = (self.d.get("strim") or {}).get("id")
+        if not sid:
+            return False
+        zatvoren = False
+        j = self._api("GET", "liveBroadcasts", params={"part": "status,contentDetails", "mine": "true",
+                                                       "maxResults": 25})
+        for b in j.get("items", []):
+            if b["id"] != osim and b["contentDetails"].get("boundStreamId") == sid and \
+                    b["status"]["lifeCycleStatus"] in ("live", "liveStarting", "testing", "testStarting"):
+                try:
+                    self._api("POST", "liveBroadcasts/transition", params={"id": b["id"], "broadcastStatus": "complete",
+                                                                            "part": "status"})
+                    log.info("Događaji: zatvoren zaostali prenos %s", b["id"])
+                except Exception as e:
+                    log.info("Događaji: zaostali prenos %s: %s", b["id"], e)
+                    self.d["zatvori"][b["id"]] = time.time()
+                zatvoren = True
+        return zatvoren
+
+    def _dovrsi_zatvaranje(self):
+        """Ponovo zatvara prenose koje YouTube nije zatvorio. Prenos koji nikad nije bio uživo nema snimak,
+        pa ga brišemo (inače ostaje prazan „zakazan” video). Odustajemo posle 2 h."""
+        if not self.d["zatvori"]:
+            return
+        j = self._api("GET", "liveBroadcasts", params={"part": "status", "id": ",".join(list(self.d["zatvori"])[:50])})
+        st = {b["id"]: b["status"]["lifeCycleStatus"] for b in j.get("items", [])}
+        for bid, t in list(self.d["zatvori"].items()):
+            s = st.get(bid)
+            try:
+                if s in (None, "complete", "revoked"):
+                    pass
+                elif s in ("live", "liveStarting"):
+                    self._api("POST", "liveBroadcasts/transition", params={"id": bid, "broadcastStatus": "complete",
+                                                                            "part": "status"})
+                    log.info("Događaji: naknadno zatvoren prenos %s", bid)
+                elif bid not in {x["bid"] for x in self.d["dog"].values() if not x.get("kraj")}:
+                    self._api("DELETE", "liveBroadcasts", params={"id": bid})
+                    log.info("Događaji: obrisan prazan prenos %s (%s, nikad nije bio uživo)", bid, s)
+                else:
+                    continue
+                del self.d["zatvori"][bid]
+            except Exception as e:
+                log.info("Događaji zatvaranje %s: %s", bid, e)
+                if time.time() - t > 7200:
+                    del self.d["zatvori"][bid]
 
     def _zaustavi_relej(self):
         if self.relej and self.relej.poll() is None:
@@ -281,7 +333,8 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
             self._api("POST", "liveBroadcasts/transition", params={"id": x["bid"], "broadcastStatus": "complete",
                                                                     "part": "status"})
         except Exception as e:
-            log.info("Događaji kraj (verovatno već zatvoren): %s", e)
+            log.info("Događaji kraj (pokušavam ponovo): %s", e)
+            self.d["zatvori"][x["bid"]] = time.time()
         x["kraj"] = datetime.now(timezone.utc).isoformat()
         trajalo = (datetime.now(timezone.utc) - _dt(x.get("relej_od") or x["pocetak"])).total_seconds()
         try:
@@ -385,6 +438,12 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
                 if time.time() - self.bez_izvora > pauza:
                     self._zavrsi_ili_obrisi(self.d["dog"][self.relej_za])
                     self.bez_izvora = None
+
+            # 2b) prenosi koje YouTube nije zatvorio iz prvog pokušaja
+            try:
+                self._dovrsi_zatvaranje()
+            except Exception as e:
+                log.info("Događaji zatvaranje: %s", e)
 
             # 3) otkazani događaji: zakazan, nikad nije krenuo, prošlo 2 h od početka -> obriši
             for k, x in list(self.d["dog"].items()):
