@@ -64,6 +64,12 @@ class Domace(unittest.TestCase):
         img = self.im.choose(vest("Eksplozija u Bariču: broj žrtava u fabrici Prva iskra porastao na 20", "hronika", ["Barič"]), {})
         self.assertEqual(img["src"], "foto/vatrogasci-srbija.jpg")
 
+    def test_skupstina_nije_skup(self):
+        img = self.im.choose(vest("Skupštinski odbor formirao tri pododbora", "politika", ["Beograd"]), {})
+        self.assertEqual(img["src"], "foto/skupstina.jpg")
+        img = self.im.choose(vest("Protestni skup u Nišu", "politika", ["Niš"]), {})
+        self.assertIn(img["src"], ("foto/policija-kordon.jpg", "foto/protest-beograd.jpg", "foto/protest-beograd-2.jpg"))
+
     def test_strana_vest_radi_kao_ranije(self):
         img = self.im.choose(vest("Nešto sasvim deseto", "svet", ["Madrid"]), {"foto_upit_en": "madrid"})
         self.assertEqual(img["src"], STOK["src"])
