@@ -42,7 +42,7 @@
   "barič osiguranje isplata"
  ],
  "published": "2026-12-21T08:22:03.119351+00:00",
- "updated": "2026-12-21T10:51:24.354548+00:00",
+ "updated": "2026-12-22T09:50:52.526338+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,19 @@
    "url": "https://beta.rs/content/258075-gadani-se-vracaju-u-baric-popravljaju-kuce",
    "title": "Gađani se vraćaju u Barič, popravljaju kuće",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/308469/u-baricu-i-danas-veliki-broj-mestana-i-volontera-popravlja-ostecene-domove/vest",
+   "title": "U Bariču i danas veliki broj meštana i volontera popravlja oštećene domove",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U Bariču mirno, počeli da dolaze meštani i volonteri",
   "Danas počinje popis štete u Bariču: Meštani dolaze u svoje kuće, na licu mesta veliki broj nadležnih službi",
-  "Gađani se vraćaju u Barič, popravljaju kuće"
+  "Gađani se vraćaju u Barič, popravljaju kuće",
+  "U Bariču i danas veliki broj meštana i volontera popravlja oštećene domove"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -110,6 +117,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
