@@ -44,7 +44,7 @@
   "vučić politika klackanja"
  ],
  "published": "2026-12-21T10:36:36.100100+00:00",
- "updated": "2026-12-21T10:51:24.354548+00:00",
+ "updated": "2026-12-22T19:21:58.777674+00:00",
  "sources": [
   {
    "name": "N1",
@@ -57,11 +57,18 @@
    "url": "https://nova.rs/vesti/politika/taz-nova-vlast-u-srbiji-morace-da-bira-izmedju-moskve-i-evropske-unije/",
    "title": "TAZ: Nova vlast u Srbiji moraće da bira između Moskve i Evropske unije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/dijalog/licni-stavovi/poruke-nove-vlasti/",
+   "title": "Poruke nove vlasti",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "TAZ: Nova vlast u Srbiji moraće da bira između Moskve i Evropske unije",
-  "TAZ: Nova vlast u Srbiji moraće da bira između Moskve i Evropske unije"
+  "TAZ: Nova vlast u Srbiji moraće da bira između Moskve i Evropske unije",
+  "Poruke nove vlasti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +97,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

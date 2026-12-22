@@ -45,7 +45,7 @@
   "sns unutarstranački izbori"
  ],
  "published": "2026-12-22T16:35:40.305841+00:00",
- "updated": "2026-12-22T17:35:14.498511+00:00",
+ "updated": "2026-12-22T19:21:58.777674+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -82,6 +82,12 @@
    "url": "https://www.danas.rs/vesti/drustvo/vucic-o-hapsenjima-ja-sam-sledeci/",
    "title": "Vučić o hapšenjima: „Ja sam sledeći“",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/vucic-kada-uhapse-vucevica-i-sapica-kazu-e-za-ovo-smo-glasali-ja-sam-sledeci",
+   "title": "Vučić: Kada uhapse Vučevića i Šapića kažu 'e za ovo smo glasali', ja sam sledeći",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -90,7 +96,8 @@
   "VUČIĆ U MELENCIMA O HAPŠENJU VUČEVIĆA I ŠAPIĆA: \"Ovo je prvi slučaj u istoriji zemlje! Ja sam sledeći, pa šta s tim?!\"",
   "Vučić o hapšenjima: „Ja sam sledeći“",
   "Vučić o hapšenjima: „Ja sam sledeći“",
-  "Vučić o hapšenjima: „Ja sam sledeći“"
+  "Vučić o hapšenjima: „Ja sam sledeći“",
+  "Vučić: Kada uhapse Vučevića i Šapića kažu 'e za ovo smo glasali', ja sam sledeći"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -125,8 +132,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-22T17:35:14.498511+00:00",
  "verzija": 2
 }
