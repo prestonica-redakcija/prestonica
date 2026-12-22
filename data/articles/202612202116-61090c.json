@@ -43,7 +43,7 @@
   "olujni vetar srbija"
  ],
  "published": "2026-12-20T20:16:01.929841+00:00",
- "updated": "2026-12-22T06:06:28.218344+00:00",
+ "updated": "2026-12-22T06:21:23.187043+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -164,6 +164,18 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10198322/vremenska-prognoza-rhmz-hladnoca-i-sneg-stizu-u-srbiju",
    "title": "RHMZ objavio novu vremensku prognozu: Stiže ozbiljno zahlađenje - sa 15 stepeni idemo pravo u hladnoću, a u ovim mestima će pasti SNEG",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/oblacno-moguca-kratkotrajna-kisa-temperatura-17-stepeni/",
+   "title": "Danas oblačno, povremeno moguća kratkotrajna kiša - temperatura do 17 stepeni",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636142/narednih-dana-osetno-zahladjenje-u-srbiji",
+   "title": "Iz prolećnih 15 stepeni idemo u pravu zimu: RHMZ je za ove delove Srbije najavio i sneg!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -186,7 +198,9 @@
   "Vreme danas oblačno i do 17 stepeni",
   "Danas oblačno, ali relativno toplo: Najviša temperatura danas do 17 stepeni",
   "U Srbiji danas umereno do potpuno oblačno, temperature do 17 stepeni",
-  "RHMZ objavio novu vremensku prognozu: Stiže ozbiljno zahlađenje - sa 15 stepeni idemo pravo u hladnoću, a u ovim mestima će pasti SNEG"
+  "RHMZ objavio novu vremensku prognozu: Stiže ozbiljno zahlađenje - sa 15 stepeni idemo pravo u hladnoću, a u ovim mestima će pasti SNEG",
+  "Danas oblačno, povremeno moguća kratkotrajna kiša - temperatura do 17 stepeni",
+  "Iz prolećnih 15 stepeni idemo u pravu zimu: RHMZ je za ove delove Srbije najavio i sneg!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -222,7 +236,7 @@
    }
   }
  },
- "novo_od_pisanja": 7,
+ "novo_od_pisanja": 9,
  "boost": 1.6,
  "prepisano": "2026-12-21T11:51:07.770692+00:00",
  "verzija": 3
