@@ -36,17 +36,31 @@
   "napadi na novinare 2026"
  ],
  "published": "2026-12-22T15:35:33.101521+00:00",
- "updated": "2026-12-22T15:35:33.101521+00:00",
+ "updated": "2026-12-22T15:50:28.594881+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/anem-redakciji-radara-upucena-zastrasujuca-pretnja/",
    "title": "ANEM: Redakciji Radara upućena zastrašujuća pretnja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/anem-alarm-redakciji-radara-upucena-pretnja-da-su-osudjeni-za-izdaju-i-veleizdaju/",
+   "title": "ANEM alarm: Redakciji Radara upućena pretnja da su \"osuđeni za izdaju i veleizdaju\"",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Radar",
+   "url": "https://radar.nova.rs/global/redakciji-radara-upucena-zastrasujuca-pretnja/",
+   "title": "Redakciji Radara upućena zastrašujuća pretnja da su “osuđeni za izdaju i veleizdaju”",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "ANEM: Redakciji Radara upućena zastrašujuća pretnja"
+  "ANEM: Redakciji Radara upućena zastrašujuća pretnja",
+  "ANEM alarm: Redakciji Radara upućena pretnja da su \"osuđeni za izdaju i veleizdaju\"",
+  "Redakciji Radara upućena zastrašujuća pretnja da su “osuđeni za izdaju i veleizdaju”"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +88,7 @@
   "t": "2026-12-22T15:39:56.290230+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
