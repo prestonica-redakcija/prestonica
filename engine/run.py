@@ -52,7 +52,7 @@ def make_article(out: dict, kind: str, cfg, articles: list[dict], sources: list[
         "tags": [t.strip() for t in out.get("oznake", []) if t.strip()][:6],
         "people": out.get("osobe", []) or [],
         "places": out.get("mesta", []) or [],
-        "importance": max(1, min(10, int(out.get("vaznost", 5)))),
+        "importance": max(1, min(10, int((re.findall(r"\d+", str(out.get("vaznost", 5))) or [5])[0]))),
         "seo_title": re.sub(r"\s+", " ", str(out.get("seo_naslov") or "")).strip().rstrip(".")[:70],
         "meta_desc": re.sub(r"\s+", " ", str(out.get("meta_opis") or "")).strip()[:170],
         "searches": [str(t).strip().lower() for t in (out.get("pretrage") or []) if str(t).strip()][:8],
