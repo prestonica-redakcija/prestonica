@@ -1488,8 +1488,8 @@ def glavna():
     xp = XPrenos()   # isti prenos i na X (@Prestonicars), samo Skupština i Grad
     dg = Dogadjaji(nsl, claude)   # poseban zakazani prenos za svaki događaj, pored 24/7 kanala
     cz = CuvarZvuka()             # meri izlazni zvuk; ako pregledač pusti salu oktavu niže, restartuje ga
-    pr = Paralelni(dg)            # do 3 istovremena prenosa odbora (kao Glas Srbije)
-    nsl.iskljuci = lambda: dg.ids() | pr.ids()
+    par = Paralelni(dg)           # do 3 istovremena prenosa odbora (kao Glas Srbije)
+    nsl.iskljuci = lambda: dg.ids() | par.ids()
 
     while True:
         try:
@@ -1614,7 +1614,7 @@ def glavna():
             dg.korak(SVE_NAJAVE, None if (uz or {}).get("teren") else (uz or rp_dog), dnevni_red,
                      gotovi=set(rpz.d.get("gotovo", [])))
             try:
-                pr.korak(uz if uz and not uz.get("teren") else None)
+                par.korak(uz if uz and not uz.get("teren") else None)
             except Exception as e:
                 log.info("Paralelni: %s", e)
             cz.korak(sn.dir if (uz or rp) and sn.radi() and sn.dir else None)
