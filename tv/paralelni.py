@@ -46,7 +46,7 @@ class Paralelni:
             self.d = {}
         self.d.setdefault("strim", {})         # mesto -> trajni YouTube strim
         self.d.setdefault("aktivni", {})       # mesto -> prenos koji sada ide
-        self.proc: dict[str, subprocess.Popen] = {}
+        self.proc: dict[str, dict[str, subprocess.Popen]] = {}
         self.greska_t = 0.0
 
     def _sacuvaj(self):
@@ -102,29 +102,39 @@ class Paralelni:
             "Titl na srpskom pravimo uživo, reč po reč. Strani govornici imaju srpski prevod.\n\n", "")
 
     def _pusti(self, m: str, url: str):
+        """Pokreće (ili ponovo pokreće) samo izlaze koji ne rade: YouTube i X svaki svojim ffmpeg-om.
+        Tee sa HLS ulazom ne može u FLV (oznaka kodeka iz MPEG-TS), a i pad X-a ne sme da obori YouTube."""
         s = self.d["strim"][m]
-        izlazi = [f"[f=flv:onfail=abort]{s['adresa']}/{s['ime']}"]
+        ciljevi = {"yt": f"{s['adresa']}/{s['ime']}"}
         if x_kljuc(int(m)):
-            izlazi.append(f"[f=flv:onfail=ignore]{X_ADRESA}/{x_kljuc(int(m))}")
+            ciljevi["x"] = f"{X_ADRESA}/{x_kljuc(int(m))}"
             x = self.d["aktivni"].get(m) or {}
             if not x.get("obavesten"):
                 x["obavesten"] = True
                 obavesti(f"Uživo na X ({m}): pritisni Go Live", f"{x.get('naslov', 'Odbor')}: signal je na izvoru "
                          f"„Prestonica prenos {m}”. Otvori Live Studio, New Livestream, izvor {m}, Go Live.")
-        self.proc[m] = subprocess.Popen(
-            ["ffmpeg", "-nostdin", "-loglevel", "error", "-reconnect", "1", "-reconnect_streamed", "1",
-             "-reconnect_delay_max", "10", "-i", url, "-map", "0:v:0", "-map", "0:a:0", "-c", "copy",
-             "-flags", "+global_header", "-f", "tee", "|".join(izlazi)],
-            stdout=subprocess.DEVNULL, stderr=open(PODACI / f"paralelni-{m}.log", "ab"))
+        radi = self.proc.setdefault(m, {})
+        for ime, cilj in ciljevi.items():
+            p = radi.get(ime)
+            if p and p.poll() is None:
+                continue
+            radi[ime] = subprocess.Popen(
+                ["ffmpeg", "-nostdin", "-loglevel", "error", "-reconnect", "1", "-reconnect_streamed", "1",
+                 "-reconnect_delay_max", "10", "-i", url, "-map", "0:v:0", "-map", "0:a:0", "-c", "copy",
+                 "-f", "flv", cilj],
+                stdout=subprocess.DEVNULL, stderr=open(PODACI / f"paralelni-{m}-{ime}.log", "ab"))
+
+    def _radi(self, m: str) -> bool:
+        return all(p.poll() is None for p in (self.proc.get(m) or {}).values()) and bool(self.proc.get(m))
 
     def _zatvori(self, m: str):
-        p = self.proc.pop(m, None)
-        if p and p.poll() is None:
-            p.terminate()
-            try:
-                p.wait(10)
-            except Exception:
-                p.kill()
+        for p in (self.proc.pop(m, None) or {}).values():
+            if p.poll() is None:
+                p.terminate()
+                try:
+                    p.wait(10)
+                except Exception:
+                    p.kill()
         x = self.d["aktivni"].pop(m, None)
         self._sacuvaj()
         if not x:
@@ -160,8 +170,7 @@ class Paralelni:
             n = po_fajlu.pop(x["fajl"], None)
             if n:
                 x["vidjen"] = sad
-                p = self.proc.get(m)
-                if not p or p.poll() is not None:
+                if not self._radi(m):
                     self._pusti(m, n["url"])      # (ponovo) sa svežom adresom sa sajta
             elif sad - x.get("vidjen", sad) > POSLE or (glavni and x["fajl"] == glavni):
                 self._zatvori(m)
