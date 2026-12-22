@@ -20,6 +20,14 @@ jobs:
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose ps && docker compose logs --tail ${REDOVA//[^0-9]/} 2>&1 | grep -v -i 'dbus\|gpu\|fontconfig' ; ls -la /opt/prestonica/tv; docker compose exec -T tv sh -c 'ls -R /data/dnevnik | head -40; df -h /data | tail -1'" \
             | sed -E 's/(key=|xi-api-key[": ]+|live2\/)[A-Za-z0-9_-]+/\1***/g'
+      - name: Program odmah (Daniel 22.12.)
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
+          ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && (pkill -f 'postavi_program.sh --cekaj' || true) && docker compose up -d tv && sleep 150 && docker compose exec -T tv sh -c 'ls -la /data/paralelni-*; ps -eo args | grep -c [f]fmpeg'; docker compose logs --since 3m tv 2>&1 | grep -E 'Paralel|X:|Greška|Skupština' | tail -20" 2>&1 | sed -E 's#(live\.x\.com/x/)[^ |:"]*#\1***#g; s#(live2/)[A-Za-z0-9_-]+#\1***#g'
       - name: Zvuk i opterećenje
         if: ${{ inputs.zvuk == 'da' }}
         env:
