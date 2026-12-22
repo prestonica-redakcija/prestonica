@@ -14,5 +14,11 @@ for i in b.get("items", []):
 s = g("liveStreams", part="snippet,status", mine="true", maxResults=10)
 for i in s.get("items", []):
     print("STRIM", i["id"][-6:], i["status"]["streamStatus"], i["status"].get("healthStatus",{}).get("status"), i["snippet"]["title"])
+import time
 for bid, st in [a.split(":") for a in sys.argv[1:]]:
-    print("TRANSITION", bid, st, post("liveBroadcasts/transition", id=bid, broadcastStatus=st, part="status"))
+    if st == "unbind":
+        print("UNBIND", bid, post("liveBroadcasts/bind", id=bid, part="id,contentDetails"))
+    elif st == "wait":
+        time.sleep(int(bid))
+    else:
+        print("TRANSITION", bid, st, post("liveBroadcasts/transition", id=bid, broadcastStatus=st, part="status"))
