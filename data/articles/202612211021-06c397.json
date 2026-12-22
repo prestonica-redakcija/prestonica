@@ -43,7 +43,7 @@
   "partizan hapoel koliko je sati"
  ],
  "published": "2026-12-21T09:21:36.446753+00:00",
- "updated": "2026-12-22T18:34:59.659364+00:00",
+ "updated": "2026-12-22T19:06:55.093492+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -344,6 +344,24 @@
    "url": "https://nova.rs/vesti/drustvo/gledajte-uzivo-dnevnik-tv-nova-22-12-2026/",
    "title": "Gledajte uživo Dnevnik TV Nova",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/euroleague/295880/fenerbahce-pobedio-besiktas/vest",
+   "title": "Novi težak udarac za Alimpijevića",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4456519-pukla-nova-bruka-dusana-alimpijevica-sedmi-uzastopni-poraz-u-evroligi-fener-ga-demolirao-na-domacem-terenu",
+   "title": "Pukla nova bruka Dušana Alimpijevića: Sedmi uzastopni poraz u Evroligi, Fener ga demolirao na domaćem terenu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/video/kosarka-video/video-dusan-vlahovic-vodi-navijanje/",
+   "title": "(VIDEO) Jedan Dušan vodi tim, drugi vodi navijanje u Bešiktašu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -396,7 +414,10 @@
   "Partizan želi da pokvari debi Skariolu, Penjaroja odlučio ko ne igra protiv Micića i Hapoela",
   "HAPOEL - PARTIZAN: Crno-beli žele da prekinu seriju poraza, Hapoel sa novim trenerom u Sofiji dočekuje Parni valjak!",
   "UŽIVO, HAPOEL - PARTIZAN: Crno-beli u komšiluku prekidaju seriju poraza!",
-  "Gledajte uživo Dnevnik TV Nova"
+  "Gledajte uživo Dnevnik TV Nova",
+  "Novi težak udarac za Alimpijevića",
+  "Pukla nova bruka Dušana Alimpijevića: Sedmi uzastopni poraz u Evroligi, Fener ga demolirao na domaćem terenu",
+  "(VIDEO) Jedan Dušan vodi tim, drugi vodi navijanje u Bešiktašu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -429,6 +450,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 47,
+ "novo_od_pisanja": 50,
  "boost": 1.6
 }
