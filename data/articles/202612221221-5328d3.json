@@ -41,7 +41,7 @@
   "vremenska prognoza 7 dana"
  ],
  "published": "2026-12-22T11:21:01.088110+00:00",
- "updated": "2026-12-22T11:21:01.088110+00:00",
+ "updated": "2026-12-22T23:52:18.189426+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -54,11 +54,25 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4456215-stizu-hladniji-dani-rhmz-objavio-prognozu-za-sutra-i-izglede-vremena-za-narednih-7-dana",
    "title": "Stižu hladniji dani! RHMZ objavio prognozu za sutra i izglede vremena za narednih 7 dana",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-danas-oblacno-i-hladnije2312/",
+   "title": "U Srbiji danas oblačno i hladnije",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-hladnije/",
+   "title": "Vreme danas oblačno i hladnije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vremenska prognoza za sredu, 23. decembar: Sutra oblačno i hladnije",
-  "Stižu hladniji dani! RHMZ objavio prognozu za sutra i izglede vremena za narednih 7 dana"
+  "Stižu hladniji dani! RHMZ objavio prognozu za sutra i izglede vremena za narednih 7 dana",
+  "U Srbiji danas oblačno i hladnije",
+  "Vreme danas oblačno i hladnije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,5 +99,7 @@
   "t": "2026-12-22T13:07:05.672892+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
