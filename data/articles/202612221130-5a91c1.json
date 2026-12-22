@@ -39,7 +39,7 @@
   "gradonačelnik beograda uhapšen"
  ],
  "published": "2026-12-22T10:22:57.061685+00:00",
- "updated": "2026-12-22T10:22:57.061685+00:00",
+ "updated": "2026-12-22T10:35:39.708276+00:00",
  "sources": [
   {
    "name": "Radar",
@@ -82,6 +82,66 @@
    "url": "https://www.blic.rs/vesti/hronika/uhapsen-aleksandar-sapic/71rl3f3",
    "title": "Uhapšen Aleksandar Šapić",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10199175/uhapsen-aleksandar-sapic",
+   "title": "UHAPŠEN ALEKSANDAR ŠAPIĆ: Gradonačelniku Beograda određeno zadržavanje zbog nelegalne gradnje i neprijavljene imovine",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4456160-uhapsen-gradonacelnik-beograda-aleksandar-sapic",
+   "title": "Uhapšen gradonačelnik Beograda Aleksandar Šapić",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1683112/uhapsen-aleksandar-sapic-gradonacelniku-beograda-odredjeno-zadrzavanje",
+   "title": "UHAPŠEN ALEKSANDAR ŠAPIĆ: Gradonačelniku Beograda određeno zadržavanje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/poznato-zbog-cega-je-uhapsen-aleksandar-sapic-novi-detalji-privodjenja-gradonacelnika-beograda/",
+   "title": "Poznato zbog čega je uhapšen Aleksandar Šapić: Novi detalji privođenja gradonačelnika Beograda",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1180758/aleksandar-sapic-hapsenje",
+   "title": "Najnovija vest: Uhapšen Aleksandar Šapić",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636196/uhapsen-aleksandar-sapic",
+   "title": "Uhapšen Aleksandar Šapić",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/radar-uhapsen-aleksandar-sapic",
+   "title": "Radar: Uhapšen Aleksandar Šapić",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636200/evo-zasto-je-uhapsen-aleksandar-sapic",
+   "title": "Evo zašto je uhapšen Aleksandar Šapić!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/politika/uhapsen-i-aleksandar-sapic/",
+   "title": "Uhapšen i Aleksandar Šapić",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/vaterpolo/uhapsen-aleksandar-sapic-gradonacelnik-beograda/",
+   "title": "Uhapšen Aleksandar Šapić",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -91,18 +151,51 @@
   "Uhapšen Aleksandar Šapić",
   "Tužilaštvo podnelo optužni predlog protiv Šapića zbog teške telesne povrede, traži najmanje tri godine zatvora",
   "Šapić priveden zbog nelegalne gradnje i neprijavljivanja imovine: Šta je dosad poznato",
+  "Uhapšen Aleksandar Šapić",
+  "UHAPŠEN ALEKSANDAR ŠAPIĆ: Gradonačelniku Beograda određeno zadržavanje zbog nelegalne gradnje i neprijavljene imovine",
+  "Uhapšen gradonačelnik Beograda Aleksandar Šapić",
+  "UHAPŠEN ALEKSANDAR ŠAPIĆ: Gradonačelniku Beograda određeno zadržavanje",
+  "Poznato zbog čega je uhapšen Aleksandar Šapić: Novi detalji privođenja gradonačelnika Beograda",
+  "Najnovija vest: Uhapšen Aleksandar Šapić",
+  "Uhapšen Aleksandar Šapić",
+  "Radar: Uhapšen Aleksandar Šapić",
+  "Evo zašto je uhapšen Aleksandar Šapić!",
+  "Uhapšen i Aleksandar Šapić",
   "Uhapšen Aleksandar Šapić"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 10,
  "image": {
-  "src": "foto/sapic-avala-2026-12-21.jpg",
-  "credit": "Beoinfo / Grad Beograd, 21. decembar 2026.",
-  "ilustracija": false,
+  "src": "foto/policija-srbija.jpg",
+  "credit": "Wikimedia Commons / Dickelbers / CC BY-SA 4.0",
+  "ilustracija": true,
   "local": true,
-  "osoba": "Aleksandar Šapić",
-  "alt": "Aleksandar Šapić na Avali, 21. decembar 2026.",
-  "link": "https://www.beograd.rs/lat/beoinfo-vesti/a116996/"
+  "alt": "Uhapšen Aleksandar Šapić, saznaje Radar: posle saslušanja određeno zadržavanje",
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 933,
+   "ostrina": 2647.9,
+   "razlog": ""
+  }
+ },
+ "novo_od_pisanja": 10,
+ "boost": 1.6,
+ "mediji": {
+  "glavni": "rtV-KcmmiOo",
+  "ceo": "",
+  "dodatno": [],
+  "t": "2026-12-22T10:39:24.808820+00:00",
+  "n": 1,
+  "info": {
+   "rtV-KcmmiOo": {
+    "naslov": "Uhapšen Aleksandar Šapić, saznaje Radar",
+    "kanal": "Prestonica",
+    "published": "2026-12-22T10:33:23+00:00",
+    "zvanicno": false
+   }
+  }
  }
 }
