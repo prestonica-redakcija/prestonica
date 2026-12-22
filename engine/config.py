@@ -23,6 +23,7 @@ class Config:
     politika: str
     foto: dict
     licnosti: list = field(default_factory=list)
+    slike: dict = field(default_factory=dict)
     root: Path = ROOT
     secrets: dict = field(default_factory=dict)
 
@@ -48,6 +49,7 @@ def load() -> Config:
         politika=(ROOT / "config" / "urednicka-politika.md").read_text(encoding="utf-8"),
         foto=foto or {},
         licnosti=(_yaml("licnosti.yaml").get("licnosti", []) if (ROOT / "config" / "licnosti.yaml").exists() else []),
+        slike=(_yaml("slike.yaml") if (ROOT / "config" / "slike.yaml").exists() else {}),
         secrets={
             "anthropic": os.environ.get("ANTHROPIC_API_KEY", ""),
             "pexels": os.environ.get("PEXELS_API_KEY", ""),

@@ -1,4 +1,5 @@
 """Fotografije: tvoja arhiva -> Wikimedia Commons (prave fotografije osoba) -> Unsplash -> Pexels -> rezerva.
+Domaće vesti (P9, 22.12.2026): bez Unsplash-a i Pexels-a, pravila su u config/slike.yaml i engine/domace.py.
 Nikad ne preuzima fotografije drugih medija (autorska prava)."""
 from __future__ import annotations
 
@@ -11,6 +12,7 @@ import requests
 from .config import Config
 from . import fokus as _fokus
 from . import kvalitet as _kv
+from .domace import PravilaSlika
 from .subjekat import glavna_osoba, ime_u_nazivu, slika_odgovara, strano_pismo, tema_u_naslovu, osetljiv_naziv
 from .util import age_hours, fold
 
@@ -25,6 +27,7 @@ class Images:
         self.live = live
         self.lib = cfg.foto.get("fotografije", []) or []
         self.fallback = cfg.foto.get("rezerva", {}) or {}
+        self.pravila = PravilaSlika(getattr(cfg, "slike", None))
         self.used: dict[str, int] = {}
         self.recent: list[dict] = []
         self.cache: dict = {}          # run.py ovde stavlja state["foto_cache"] (rezultati pretrage, 7 dana)
@@ -102,7 +105,7 @@ class Images:
         now_y = time.gmtime().tm_year
         best, best_s = None, -1e9
         for it in items:
-            if it["src"] in avoid:
+            if it["src"] in avoid or self.pravila.zabranjena(it):
                 continue
             s = 0.0
             s += max(0, 6 - (now_y - it["god"])) if it["god"] else 0      # novije je bolje
@@ -264,7 +267,7 @@ class Images:
         return not img.get("osoba") and not img.get("local") and (strano_pismo(img) or bool(osetljiv_naziv(img, a)))
 
     # --- 1. tvoja arhiva ---
-    def _library(self, text: str, naslov: str = "", kazna: bool = True) -> tuple[dict | None, float]:
+    def _library(self, text: str, naslov: str = "", kazna: bool = True, domaca: bool = False) -> tuple[dict | None, float]:
         """Fotografija iz arhive po ključnim rečima.
 
         Pogodak u naslovu vredi dvostruko: naslov kaže o čemu je tekst, dok se u
@@ -276,6 +279,11 @@ class Images:
         words, hwords = t.split(), h.split()
         best, best_s = None, 0.0
         for f in self.lib:
+            # strani stok iz banke ne ide uz domaću vest, a slika iz Srbije označena samo_domace ne ide uz stranu
+            if (f["fajl"] in self.pravila.strane_u_banci) if domaca else f.get("samo_domace"):
+                continue
+            if self.pravila.zabranjena({"src": "foto/" + f["fajl"]}):
+                continue
             s = 0.0
             for k in f.get("kljucne", []):
                 k = fold(k)
@@ -309,8 +317,21 @@ class Images:
             return None, 0
         return {"src": "foto/" + best["fajl"], "credit": best.get("autor", "Arhiva"), "ilustracija": best.get("ilustracija", True), "local": True}, best_s
 
-    def _fallback(self, section: str) -> dict:
-        f = self.fallback.get(section) or self.fallback.get("politika") or self.lib[0]["fajl"]
+    def _rezerva_domaca(self, a: dict, avoid: set[str]) -> str:
+        """Slika rubrike za domaću vest: najređe korišćena, i ako može ne ona koju već ima srodna vest."""
+        r = self.pravila.rezerva
+        spisak = (r.get("analiza") if a.get("kind") == "analiza" else None) or r.get(a.get("section", "")) or r.get("politika") or []
+        u_banci = {x["fajl"] for x in self.lib}
+        spisak = [f for f in spisak if f in u_banci and not self.pravila.zabranjena({"src": "foto/" + f})]
+        return min(spisak, key=lambda f: ("foto/" + f in avoid, self.used.get("foto/" + f, 0)), default="")
+
+    def rezerva(self, a: dict, avoid: set[str] = frozenset()) -> dict:
+        """Slika rubrike kad nijedan kandidat ne odgovara."""
+        rubrika = "analiza" if a.get("kind") == "analiza" else a.get("section", "")
+        return self._fallback(rubrika, self._rezerva_domaca(a, avoid) if self.pravila.samo_nase(a) else "")
+
+    def _fallback(self, section: str, fajl: str = "") -> dict:
+        f = fajl or self.fallback.get(section) or self.fallback.get("politika") or self.lib[0]["fajl"]
         meta = next((x for x in self.lib if x["fajl"] == f), {})
         return {"src": "foto/" + f, "credit": meta.get("autor", "Arhiva"), "ilustracija": True, "local": True}
 
@@ -356,7 +377,7 @@ class Images:
                              headers={"Authorization": f"Client-ID {key}", "Accept-Version": "v1"}, timeout=12)
             for ph in r.json().get("results", []):
                 src = ph["urls"]["raw"] + "&w=1600&q=80&fm=jpg&fit=max"
-                if self.used.get(src):
+                if self.used.get(src) or self.pravila.zabranjena({"src": src}):
                     continue
                 try:  # Unsplash pravila: prijavi korišćenje fotografije
                     requests.get(ph["links"]["download_location"], headers={"Authorization": f"Client-ID {key}"}, timeout=8)
@@ -379,7 +400,7 @@ class Images:
                              headers={"Authorization": key}, timeout=12)
             for ph in r.json().get("photos", []):
                 src = ph["src"]["large2x"]
-                if self.used.get(src):
+                if self.used.get(src) or self.pravila.zabranjena({"src": src}):
                     continue
                 return {"src": src, "credit": f"Pexels / {ph.get('photographer', '')}", "ilustracija": True, "local": False,
                         "alt": ph.get("alt", "")}
@@ -428,10 +449,11 @@ class Images:
         toga bi Unsplash demo kvota od 50 zahteva na sat pukla u dva ciklusa."""
         text = " ".join([a["headline"], a["lead"], " ".join(a.get("tags", [])), " ".join(a.get("people", []))])
         avoid = self._siblings_used(a)
+        samo_nase = self.pravila.samo_nase(a)     # P9: domaća vest, bez stranog stoka
         kandidati: list[tuple[float, int, dict]] = []
 
         def dodaj(img: dict | None, bod: float) -> None:
-            if not img or not img.get("src") or img["src"] in avoid:
+            if not img or not img.get("src") or img["src"] in avoid or self.pravila.zabranjena(img):
                 return
             # Zakon 1 (Daniel 19.12.2026): lice na slici mora biti glavna osoba naslova, 100%
             if img.get("osoba") and not slika_odgovara(img["osoba"], a):
@@ -453,7 +475,7 @@ class Images:
         # inace cesto koriscena a tacna fotografija ispadne iz igre, pa tekst o
         # izborima dobije nasumicnu stok sliku stranog parlamenta. Kazna se posle
         # oduzima od ocene, da bira izmedju arhivskih, ali ne moze da izbaci arhivu.
-        lib, lib_s = self._library(text, a.get("headline", ""), kazna=False)
+        lib, lib_s = self._library(text, a.get("headline", ""), kazna=False, domaca=samo_nase)
         if lib and lib["src"] in avoid:
             lib, lib_s = None, 0.0
         if lib and lib_s >= 2:
@@ -478,7 +500,7 @@ class Images:
             # ne ulazi ni kao slab kandidat; tekst tada dobija stok ilustraciju bez lica ili tipografsku karticu
             if tema and not self._sumnjiv_commons(tema, a):
                 dodaj(tema, self.P_TEMA)
-        if self.live and najbolji() < self.PRAG_STOK:
+        if self.live and not samo_nase and najbolji() < self.PRAG_STOK:
             dodaj(self._unsplash(hint.get("foto_upit_en", "")) or self._pexels(hint.get("foto_upit_en", "")), self.P_STOK)
 
         # Zakon 4 (Daniel 19.12.2026): nijedna mutna, mala ili amaterska slika. Kandidati redom po oceni,
@@ -492,7 +514,7 @@ class Images:
                 img = kand
                 break
         if img is None:
-            img = (lib if not kandidati else None) or self._fallback("analiza" if a["kind"] == "analiza" else a["section"])
+            img = (lib if not kandidati else None) or self.rezerva(a, avoid)
         img.setdefault("alt", a["headline"])
         # Zakon 2: gde su lica, da ih nijedan format (naslovna, kartica, sličica) ne preseče
         if self.live and "fokus" not in img:

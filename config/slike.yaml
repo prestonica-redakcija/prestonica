@@ -1,0 +1,63 @@
+# Odakle motor uzima slike za DOMAĆE vesti (Daniel, 22.12.2026, odluka P9 "Naša banka i zvanični izvori").
+#
+# Domaća vest: banka (uploads/), nalog glavne osobe ili institucije iz naslova na X-u, potvrđena fotografija
+# ličnosti i Wikimedia Commons. Unsplash i Pexels se za domaće vesti ne pitaju. Strane vesti rade kao i ranije.
+
+samo_nase_na_domacim: true      # false = staro ponašanje, stok i na domaćim vestima
+
+# Zabranjene slike: nikad više, ni na domaćoj ni na stranoj vesti. Dovoljan je deo adrese ili naziva fajla.
+# Vesti iz poslednjih 30 dana koje nose zabranjenu sliku dobijaju drugu pri sledećem osvežavanju.
+zabranjene:
+  - photo-1662372597168         # Nju Orleans posle uragana Katrina, stajala uz vest o Bariču (N68, 22.12.2026)
+  - photo-1607343163940         # nepoznati mladi sa flašama, stajala uz vest o kandidatima za mandatara (22.12.2026)
+
+# Slike iz naše banke koje su i same strani stok (nepoznati ljudi, dolari, strani gradovi): samo uz strane vesti.
+strane_u_banci:
+  - izjava-mediji.jpg
+  - novinari-kamere.jpg
+  - finansije-tim.jpg
+  - berza-grafikoni.jpg
+  - novac-racun.jpg
+  - banka-ulica.jpg
+  - rafinerija.jpg
+  - rafinerija-2.jpg
+  - kremlj.jpg
+  - kremlj-dan.jpg
+  - pariz.jpg
+  - penzioner.jpg
+  - penzioneri-setnja.jpg
+
+# Kad ništa u banci ne odgovara temi, domaća vest dobija sliku rubrike: uvek onu koja je najređe korišćena u 72 sata.
+rezerva_domace:
+  politika: [skupstina.jpg, vlada-srbije.jpg, palata-srbija.jpg, zastava.jpg]
+  ekonomija: [narodna-banka.jpg, ministarstvo-finansija.jpg, beograd-neboderi.jpg, beograd-dunav.jpg]
+  drustvo: [beograd-fasada.jpg, beograd-zgrada.jpg, tramvaj-beograd.jpg, beograd-reka.jpg, beograd-hram.jpg]
+  hronika: [policija-srbija.jpg, policija-vozila.jpg]
+  mediji: [tv-ekrani.jpg, studio-mikrofon.jpg]
+  kultura: [beograd-tvrdjava.jpg, filmska-traka.jpg, biblioteka.jpg]
+  sport: [beogradska-arena.jpg, hala-cair-nis.jpg]
+  svet: [zastave-zgrada.jpg, palata-srbija.jpg]
+  analiza: [pisaca-masina.jpg, pisaca-masina-2.jpg]
+
+# Kako motor zna da je vest domaća (engine/domace.py):
+#   politika, društvo, hronika i mediji: uvek domaća
+#   ekonomija: domaća, osim kad su sva navedena mesta u inostranstvu
+#   sport i kultura: domaća kad je mesto u Srbiji ili je u naslovu ili oznakama domaći pojam
+#   svet: domaća samo kad je mesto u Srbiji
+uvek_domace: [politika, drustvo, hronika, mediji]
+domace_bez_mesta: [ekonomija]
+domaci_pojmovi: [crvena zvezda, crvene zvezde, partizan, partizana, vojvodina, vojvodine, superliga srbije,
+                 kss, fss, oks, kup radivoja koraća]
+domaca_mesta: [Srbija, Beograd, Novi Beograd, Zemun, Vračar, Savski venac, Stari grad, Palilula, Voždovac, Čukarica, Rakovica,
+               Zvezdara, Surčin, Grocka, Barajevo, Mladenovac, Lazarevac, Sopot, Obrenovac, Barič, Senjak, Dorćol, Dedinje, Banovo brdo,
+               Železnik, Humska, Marakana, Beogradska arena, Beogradski sajam, Sava centar, Ada Ciganlija, Avala, Batajnica, Borča, Vrčin,
+               Vojvodina, Šumadija, Novi Sad, Petrovaradin, Niš, Kragujevac, Subotica, Zrenjanin, Pančevo, Čačak, Kraljevo,
+               Novi Pazar, Leskovac, Užice, Vranje, Valjevo, Šabac, Smederevo, Smederevska Palanka, Sombor, Požarevac, Pirot, Zaječar,
+               Kikinda, Sremska Mitrovica, Jagodina, Vršac, Bor, Prokuplje, Loznica, Kruševac, Ruma, Inđija, Stara Pazova, Šid, Vrbas,
+               Bačka Palanka, Bačka Topola, Mali Iđoš, Senta, Ada, Kanjiža, Bečej, Temerin, Žabalj, Titel, Apatin, Kula, Odžaci, Kovin,
+               Bela Crkva, Alibunar, Aranđelovac, Topola, Gornji Milanovac, Velika Plana, Paraćin, Ćuprija, Despotovac, Negotin, Kladovo,
+               Majdanpek, Knjaževac, Sokobanja, Aleksinac, Vlasotince, Surdulica, Bujanovac, Preševo, Vladičin Han, Bajina Bašta,
+               Požega, Arilje, Ivanjica, Prijepolje, Priboj, Nova Varoš, Sjenica, Tutin, Raška, Kopaonik, Zlatibor, Tara, Vrnjačka Banja,
+               Trstenik, Aleksandrovac, Brus, Kuršumlija, Bogatić, Krupanj, Ljubovija, Mali Zvornik, Osečina, Ub, Lajkovac, Ljig,
+               Kostolac, Petrovac na Mlavi, Golubac, Veliko Gradište, Kosovo, Kosovo i Metohija, Kosovska Mitrovica, Severna Mitrovica,
+               Priština, Gračanica, Zvečan, Zubin Potok, Leposavić, Štrpce]

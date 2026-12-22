@@ -99,6 +99,6 @@ python -m engine.run                                                # pravi rad 
 ## Pravna pravila ugrađena u sistem
 - Tekstovi se pišu svojim rečima, uz navođenje i link ka svakom izvoru. Doslovni citati su kratki.
 - `robots.txt` svakog medija se poštuje (zato Politika, Vreme i RSE nisu u izvorima).
-- Fotografije drugih medija se nikad ne preuzimaju; koriste se tvoja arhiva, Wikimedia Commons (slobodne licence) i Unsplash, uz potpis autora i oznaku "Ilustracija".
+- Fotografije drugih medija se nikad ne preuzimaju; koriste se tvoja arhiva, Wikimedia Commons (slobodne licence) i Unsplash, uz potpis autora i oznaku "Ilustracija". Domaće vesti ne koriste Unsplash i Pexels; pravila i spisak zabranjenih slika su u `config/slike.yaml`.
 - Stranica "O nama" javno objašnjava da tekstove priprema automatizovani sistem.
 - Pre lansiranja: popuni impresum u `config/portal.yaml` i proveri sa advokatom upis u Registar medija (APR).
