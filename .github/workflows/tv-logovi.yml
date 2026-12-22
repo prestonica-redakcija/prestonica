@@ -20,6 +20,14 @@ jobs:
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose ps && docker compose logs --tail ${REDOVA//[^0-9]/} 2>&1 | grep -v -i 'dbus\|gpu\|fontconfig' ; ls -la /opt/prestonica/tv; docker compose exec -T tv sh -c 'ls -R /data/dnevnik | head -40; df -h /data | tail -1'" \
             | sed -E 's/(key=|xi-api-key[": ]+|live2\/)[A-Za-z0-9_-]+/\1***/g'
+      - name: Dijagnoza X paralelni
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
+          ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv sh -c 'for k in X_STREAM_KEY X_STREAM_KEY_2 X_STREAM_KEY_3; do eval v=\\$\$k; echo \$k duzina \${#v}; done; ls -la /data/paralelni*; tail -c 3000 /data/paralelni-2.log; echo ----; tail -c 3000 /data/paralelni-3.log; echo ----; ps aux | grep -c [f]fmpeg; ps -eo args | grep [f]fmpeg | grep -o \"tee.*\" | cut -c1-60'" 2>&1 | sed -E 's#(live\.x\.com/x/)[^ |:"]*#\1***#g; s#(live2/)[A-Za-z0-9_-]+#\1***#g; s#(key=)[A-Za-z0-9_-]+#\1***#g'
       - name: Zvuk i opterećenje
         if: ${{ inputs.zvuk == 'da' }}
         env:
