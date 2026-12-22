@@ -39,7 +39,7 @@
   "nafta wti cena"
  ],
  "published": "2026-12-21T20:52:12.275256+00:00",
- "updated": "2026-12-22T08:51:17.676352+00:00",
+ "updated": "2026-12-22T20:07:36.819609+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -58,12 +58,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4456067-cena-nafte-presla-90-dolara",
    "title": "Cena nafte prešla 90 dolara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/308696/cena-nafte-brent-premasila-93-dolara-zbog-eskalacije-tenzija-na-bliskom-istoku/vest",
+   "title": "Cena nafte Brent premašila 93 dolara zbog eskalacije tenzija na Bliskom istoku",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "ENERGETSKI ALARM ZBOG BLISKOG ISTOKA: Napadi na luke pogurali cenu nafte na 90 dolara",
   "Cena nafte Brent oko 90 dolara zbog tenzija na Bliskom istoku",
-  "Cena nafte prešla 90 dolara"
+  "Cena nafte prešla 90 dolara",
+  "Cena nafte Brent premašila 93 dolara zbog eskalacije tenzija na Bliskom istoku"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,6 +99,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

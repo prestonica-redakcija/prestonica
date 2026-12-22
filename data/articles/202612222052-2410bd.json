@@ -47,7 +47,7 @@
   "aleksandar čupić barič"
  ],
  "published": "2026-12-22T19:52:53.878748+00:00",
- "updated": "2026-12-22T19:52:53.878748+00:00",
+ "updated": "2026-12-22T20:07:36.819609+00:00",
  "sources": [
   {
    "name": "B92",
@@ -66,12 +66,33 @@
    "url": "https://www.kurir.rs/vesti/politika/10199903/njujork-tajms-naoruzani-dronovi-po-nalogu-moskve-navodno-gadjali-fabriku-u-baricu",
    "title": "Njujork tajms: Naoružani dronovi, za koje se sumnja da su delovali po naređenju Moskve, navodno su gađali fabriku u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4456545-the-new-york-times-dronovi-pogodili-fabriku-u-baricu-po-nalogu-rusije",
+   "title": "The New York Times: Dronovi pogodili fabriku u Bariču po nalogu Rusije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/257757/njujork-tajms-gru-mozda-stoji-iza-eksplozija-u-baricu/vest",
+   "title": "New York Times: Zapadne obaveštajne službe sumnjaju da je Rusija stajala iza napada u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1636288/the-new-york-times-dronovi-pogodili-fabriku-u-baricu-po-nalogu-rusije",
+   "title": "The New York Times: Dronovi pogodili fabriku u Bariču po nalogu Rusije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Njujork tajms: \"Dronovi napali fabriku u Bariču po nalogu Rusije\"",
   "Novo saznanje Njujork tajmsa: Naoružani dronovi po nalogu Moskve gađali Barič",
-  "Njujork tajms: Naoružani dronovi, za koje se sumnja da su delovali po naređenju Moskve, navodno su gađali fabriku u Bariču"
+  "Njujork tajms: Naoružani dronovi, za koje se sumnja da su delovali po naređenju Moskve, navodno su gađali fabriku u Bariču",
+  "The New York Times: Dronovi pogodili fabriku u Bariču po nalogu Rusije",
+  "New York Times: Zapadne obaveštajne službe sumnjaju da je Rusija stajala iza napada u Bariču",
+  "The New York Times: Dronovi pogodili fabriku u Bariču po nalogu Rusije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,14 +103,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Barič: Njujork tajms navodi da je iza napada dronova ruska GRU, Kremlj to negira",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 898.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-22T19:56:57.043955+00:00",
-  "n": 1,
+  "t": "2026-12-22T20:10:35.011065+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
