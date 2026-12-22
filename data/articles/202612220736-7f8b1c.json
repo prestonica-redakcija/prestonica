@@ -47,7 +47,7 @@
   "turska vesti danas"
  ],
  "published": "2026-12-22T06:36:12.057250+00:00",
- "updated": "2026-12-22T06:36:12.057250+00:00",
+ "updated": "2026-12-22T06:51:19.486902+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,11 +60,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4455958-urusila-se-zgrada-u-turskoj-ima-mrtvih-u-toku-akcija-spasavanja-angazovano-836-ljudi",
    "title": "Urušila se zgrada u Turskoj: Ima mrtvih, u toku akcija spasavanja, angažovano 836 ljudi",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/295613/urusila-se-zgrada-u-provinciji-konja-u-turskoj/vest",
+   "title": "Srušila se zgrada u Turskoj: Ima mrtvih, tela su ispod ruševina; Velika akcija spasavanja u toku VIDEO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Jedna osoba je poginula u urušavanju zgrade u Turskoj",
-  "Urušila se zgrada u Turskoj: Ima mrtvih, u toku akcija spasavanja, angažovano 836 ljudi"
+  "Urušila se zgrada u Turskoj: Ima mrtvih, u toku akcija spasavanja, angažovano 836 ljudi",
+  "Srušila se zgrada u Turskoj: Ima mrtvih, tela su ispod ruševina; Velika akcija spasavanja u toku VIDEO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,5 +99,7 @@
   "t": "2026-12-22T06:39:05.579152+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
