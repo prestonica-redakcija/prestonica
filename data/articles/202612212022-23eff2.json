@@ -38,7 +38,7 @@
   "milhauzen tiringija"
  ],
  "published": "2026-12-21T19:22:07.795468+00:00",
- "updated": "2026-12-22T19:37:04.958776+00:00",
+ "updated": "2026-12-22T21:52:26.238726+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -87,6 +87,18 @@
    "url": "https://www.tanjug.rs/svet/politika/308681/najmanje-tri-osobe-povredene-u-ruskom-napadu-na-kijev/vest",
    "title": "Najmanje tri osobe povređene u ruskom napadu na Kijev",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/308713/najmanje-sest-osoba-poginulo-devet-povredeno-u-ruskom-napadu-na-zaporozje/vest",
+   "title": "Najmanje šest osoba poginulo, devet povređeno u ruskom napadu na Zaporožje",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/sest-ljudi-stradalo-u-ruskim-napadima-na-zaporozje/",
+   "title": "Šest ljudi stradalo u ruskim napadima na Zaporožje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -97,7 +109,9 @@
   "Otac sprečio veću tragediju u školi u Nemačkoj: Dečak (17) nožem napao učenike, povređene tri osobe",
   "Očevi dvojice učenika potukli se u školi, jedan zadobio povrede: Nasilje u osnovnoj školi u Vogošći",
   "OČEVI DVOJICE UČENIKA SE POTUKLI U OSNOVNOJ ŠKOLI! Incident u Vogošći, jedan zadobio povrede",
-  "Najmanje tri osobe povređene u ruskom napadu na Kijev"
+  "Najmanje tri osobe povređene u ruskom napadu na Kijev",
+  "Najmanje šest osoba poginulo, devet povređeno u ruskom napadu na Zaporožje",
+  "Šest ljudi stradalo u ruskim napadima na Zaporožje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -125,6 +139,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 6,
- "boost": 1.48
+ "novo_od_pisanja": 8,
+ "boost": 1.6
 }

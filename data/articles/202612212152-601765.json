@@ -39,7 +39,7 @@
   "nafta wti cena"
  ],
  "published": "2026-12-21T20:52:12.275256+00:00",
- "updated": "2026-12-22T20:07:36.819609+00:00",
+ "updated": "2026-12-22T21:52:26.238726+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -64,12 +64,19 @@
    "url": "https://www.tanjug.rs/ekonomija/svet/308696/cena-nafte-brent-premasila-93-dolara-zbog-eskalacije-tenzija-na-bliskom-istoku/vest",
    "title": "Cena nafte Brent premašila 93 dolara zbog eskalacije tenzija na Bliskom istoku",
    "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/257758/cene-nafte-rastu-peti-dan-zbog-tenzija-na-bliskom-istoku/vest",
+   "title": "Cena nafte Brent premašila 93 dolara zbog eskalacije tenzija na Bliskom istoku",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "ENERGETSKI ALARM ZBOG BLISKOG ISTOKA: Napadi na luke pogurali cenu nafte na 90 dolara",
   "Cena nafte Brent oko 90 dolara zbog tenzija na Bliskom istoku",
   "Cena nafte prešla 90 dolara",
+  "Cena nafte Brent premašila 93 dolara zbog eskalacije tenzija na Bliskom istoku",
   "Cena nafte Brent premašila 93 dolara zbog eskalacije tenzija na Bliskom istoku"
  ],
  "author": "Redakcija Prestonice",
@@ -99,6 +106,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
