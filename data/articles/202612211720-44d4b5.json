@@ -8,6 +8,7 @@
  "body": [
   "Prema navodima N1, koji prenosi FoNet, o imenu koje će zvanično biti predloženo za mandatara odlučuje se glasanjem do 23.59 u utorak. Tako su rekli pojedini učesnici sinoćnjeg sastanka kandidata za poslanike Studentske liste i predstavnika studenata.",
   "Na sastanku su se predstavila četiri kandidata: profesor Ekonomskog fakulteta Dejan Šoškić, profesor Medicinskog fakulteta u Kosovskoj Mitrovici Jugoslav Gašić, profesorka Mašinskog fakulteta Vesna Spasojević Brkić i nekadašnji dekan Fakulteta dramskih umetnosti Miloš Pavlović. Učesnici, navodi N1, utiske opisuju kao pozitivne, a susret u hotelu „Metropol“ rečima „konstruktivno“ i „viteški“.",
+  "Prema Kuriru, Šoškića je nominovalo 21 plenum i 85 poslanika, Gašića 17 plenuma i 26 kandidata Studentske liste, Pavlovića 16 plenuma i 15 poslanika, a Spasojević Brkić 7 plenuma i 39 kandidata liste. Ti brojevi nisu zvanično potvrđeni.",
   "U sredu se očekuju i konsultacije predsednika Skupštine Srbije, koji vrši i dužnost predsednika države, sa svim parlamentarnim strankama.",
   "Pre toga je pao sporni amandman koji je komplikovao izbor mandatara. Prema navodima Blica, koje su preneli Večernje novosti i B92, plenumi Fakulteta za fiziku i Pravnog fakulteta povukli su svoje glasove, a glas plenuma Fakulteta savremene umetnosti, kako se tvrdi, unet je bez njihovog znanja. Plenum Pravnog fakulteta naveo je da se o pitanju „uopšte nije izjasnio, niti je glasao“, i zatražio da se njegovi glasovi ne uzimaju u obzir.",
   "Spor je počeo u noći između nedelje i ponedeljka, kada je izglasan amandman koji je, kako se navodi, rušio ranije dogovore Studentskog pokreta i Studentske liste. Novosti pišu da je povlačenje glasova proces vratilo u dogovorene okvire, a pravo glasa imaju i plenumi i kandidati Studentske liste.",
@@ -40,7 +41,7 @@
   "studentska lista mandatar glasanje plenuma"
  ],
  "published": "2026-12-21T16:20:47.617515+00:00",
- "updated": "2026-12-22T08:20:59.320601+00:00",
+ "updated": "2026-12-22T09:25:49.870523+00:00",
  "sources": [
   {
    "name": "B92",
@@ -101,6 +102,30 @@
    "url": "https://www.telegraf.rs/4456035-do-2359-traje-glasanje-sutra-se-ocekuje-ime-kandidata-za-mandatara",
    "title": "Do 23.59 traje glasanje: Sutra se očekuje ime kandidata za mandatara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10198964/studenti-ftn-u-novom-sadu-objavili-sliku-posle-sastanka-studentske-liste",
+   "title": "\"MIRNO SPAVAJTE, SVE JE OK\" Studenti FTN u Novom Sadu usred noći objavili ovu sliku s porukom, da li je među četvorkom i novi mandatar?",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/serbias-prime-minister-designate-nominee-expected-wednesday/",
+   "title": "Serbia’s prime minister-designate nominee expected Wednesday",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636146/zajednicka-fotografija-kandidata-za-mandatara-foto",
+   "title": "Isplivala zajednička fotografija kandidata za mandatara sa sastanka: Jedan detalj svima privukao pažnju (FOTO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/295626/posle-sastanka-u-metropolu-objavljena-zajednicka-fotografija-kandidata-za-mandatara-oglasili-se-studenti-foto/vest",
+   "title": "Posle sastanka u Metropolu objavljena zajednička fotografija kandidata za mandatara; Oglasili se studenti FOTO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -113,29 +138,21 @@
   "Do danas u 23:59 traje galasanje za mandatara, sutra ime",
   "Da li ćemo sutra konačno znati ime mandatara? Glasanje traje do 23:59",
   "Do ponoći traje glasanje za mandatara nove vlade, sutra objavljivanje imena koje će zvanično biti predloženo",
-  "Do 23.59 traje glasanje: Sutra se očekuje ime kandidata za mandatara"
+  "Do 23.59 traje glasanje: Sutra se očekuje ime kandidata za mandatara",
+  "\"MIRNO SPAVAJTE, SVE JE OK\" Studenti FTN u Novom Sadu usred noći objavili ovu sliku s porukom, da li je među četvorkom i novi mandatar?",
+  "Serbia’s prime minister-designate nominee expected Wednesday",
+  "Isplivala zajednička fotografija kandidata za mandatara sa sastanka: Jedan detalj svima privukao pažnju (FOTO)",
+  "Posle sastanka u Metropolu objavljena zajednička fotografija kandidata za mandatara; Oglasili se studenti FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 5.162,
  "image": {
-  "src": "https://images.unsplash.com/photo-1786455640207-5c66067a3e50?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8c3R1ZGVudHMlMjB2b3RpbmclMjBhc3NlbWJseSUyMFNlcmJpYXxlbnwxfDB8fHwxNzk3ODcwMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
-  "credit": "Unsplash / Anita Jankovic",
+  "src": "foto/skupstina.jpg",
+  "credit": "Pexels / Esma Nur Büyükgüçlü",
   "ilustracija": true,
-  "local": false,
-  "alt": "A group of people in black clothing performing on a stage",
-  "link": "https://unsplash.com/@dslr_newb",
-  "kvalitet": {
-   "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 280.5,
-   "razlog": ""
-  },
-  "fokus": [
-   0.511,
-   0.22
-  ]
+  "local": true,
+  "alt": "Dom Narodne skupštine Srbije, arhivska fotografija"
  },
  "mediji": {
   "glavni": "",
