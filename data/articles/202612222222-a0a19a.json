@@ -40,7 +40,7 @@
   "partizan tabela evroliga"
  ],
  "published": "2026-12-22T21:22:26.147466+00:00",
- "updated": "2026-12-22T21:25:49.294173+00:00",
+ "updated": "2026-12-22T21:40:20.908131+00:00",
  "sources": [
   {
    "name": "B92",
@@ -71,6 +71,36 @@
    "url": "https://www.espreso.co.rs/sport/kosarka/1636293/hapoel-tel-aviv-partizan-evroliga-2026-27",
    "title": "Karlik ne može sam: Partizan pao u Sofiji, Hapoel bolji od crno-belih!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4456582-prve-reci-penjaroje-posle-poraza-od-hapoela-tesko-je-dobiti-na-strani-u-ovakvim-uslovima",
+   "title": "Prve reči Penjaroje posle poraza od Hapoela: \"Teško je dobiti na strani u ovakvim uslovima\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10199949/djoan-penjaroja-prve-reci-hapoel-partizan",
+   "title": "PRVE REČI PENJAROJE NAKON STOTKE U SOFIJI! Trener Partizana otvorio dušu posle trećeg vezanog poraza!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258168-partizan-izgubio-od-hapoela-za-treci-uzastopni-poraz-u-evroligi",
+   "title": "Partizan izgubio od Hapoela za treći uzastopni poraz u Evroligi",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/euroleague/295913/serdjo-skariolo-izjava-posle-partizana/vest",
+   "title": "Skariolo posle pobede nad Partizanom: \"Uspeli smo da zaustavimo Karlika\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10199962/skariolo-posle-pobede-nad-partizanom",
+   "title": "SKARIOLO PREZADOVOLJAN POSLE TRIJUMFA NAD PARTIZANOM: Pobedili smo tim koji je iznad nas na tabeli",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -78,25 +108,45 @@
   "Penjarojin prvi utisak: \"Mnogo je kada primite 101 poen\"",
   "Penjaroja nezadovoljan odbranom: Kada primite 101 poena teško je pobediti na strani",
   "Poraz Partizana u Bugarskoj: Hapoel Bolji od crno-belih",
-  "Karlik ne može sam: Partizan pao u Sofiji, Hapoel bolji od crno-belih!"
+  "Karlik ne može sam: Partizan pao u Sofiji, Hapoel bolji od crno-belih!",
+  "Prve reči Penjaroje posle poraza od Hapoela: \"Teško je dobiti na strani u ovakvim uslovima\"",
+  "PRVE REČI PENJAROJE NAKON STOTKE U SOFIJI! Trener Partizana otvorio dušu posle trećeg vezanog poraza!",
+  "Partizan izgubio od Hapoela za treći uzastopni poraz u Evroligi",
+  "Skariolo posle pobede nad Partizanom: \"Uspeli smo da zaustavimo Karlika\"",
+  "SKARIOLO PREZADOVOLJAN POSLE TRIJUMFA NAD PARTIZANOM: Pobedili smo tim koji je iznad nas na tabeli"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 3.073,
  "image": {
-  "src": "foto/hala-cair-nis.jpg",
-  "credit": "Wikimedia Commons / Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://www.espreso.co.rs/data/images/2026/12/22/21/1629982_hapoel-partizan-evroliga_share.jpg",
+  "credit": "Foto: KK Partizan / Espreso",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://www.espreso.co.rs/sport/kosarka/1636293/hapoel-tel-aviv-partizan-evroliga-2026-27",
+  "medij": "Espreso",
+  "osoba": "",
+  "kvalitet": {
+   "ok": true,
+   "w": 1200,
+   "h": 800,
+   "ostrina": 3043.9,
+   "razlog": ""
+  },
   "alt": "Partizan izgubio od Hapoela 101:90, Penjaroja kritikuje odbranu",
-  "fokus": null
+  "fokus": [
+   0.654,
+   0.382
+  ]
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-22T21:25:58.770861+00:00",
-  "n": 1,
+  "t": "2026-12-22T21:40:34.926481+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
