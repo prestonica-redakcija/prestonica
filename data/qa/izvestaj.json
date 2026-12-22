@@ -1,18 +1,15 @@
 {
- "vreme": "2026-12-09T05:57:09Z",
+ "vreme": "2026-12-22T05:57:13Z",
  "stranica": 6,
- "kvar": 2,
- "upozorenje": 5,
- "novih": 7,
+ "kvar": 3,
+ "upozorenje": 7,
+ "novih": 8,
  "reseno": [
-  "271255b1c7",
-  "f24dc74eca",
-  "21beef36b6",
-  "bd75cfa135",
-  "0b76ac42c7",
-  "f59e6bc7b0",
-  "f3867b0d75",
-  "1413cd20ef"
+  "d8f9ad0339",
+  "2b0d0dae54",
+  "0f42879056",
+  "2c159c1821",
+  "b27bbda52c"
  ],
  "nalazi": [
   {
@@ -21,55 +18,89 @@
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/light",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "8 premalih dugmadi/linkova za prst",
    "detalji": [
+    "button.tb-tema 26x26",
     "button.on 71x30",
-    "button 114x30",
+    "button 98x30",
     "button 99x30",
     "button 72x30",
     "a 113x26",
     "a 67x20",
     "a 30x40"
    ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-09T05:57:09Z"
   },
   {
-   "id": "d8f9ad0339",
+   "id": "e351e2b698",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/francuska-trgovinski-deficit-u-oktobru-porastao-na-7-7-milijardi-evra.html",
+   "stranica": "beograd.html",
    "uredjaj": "telefon/light",
-   "opis": "6 premalih dugmadi/linkova za prst",
+   "opis": "4 premalih dugmadi/linkova za prst",
    "detalji": [
-    "a 113x26",
-    "a 77x29",
-    "a 83x29",
-    "button.pa-ask 221x29",
-    "a 119x17",
+    "button.tb-tema 26x26",
+    "a.rh-bc 82x26",
+    "button.on 26x38",
     "a 30x40"
    ],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-22T05:57:13Z"
   },
   {
-   "id": "2b0d0dae54",
+   "id": "e43453d20b",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html",
+   "stranica": "politika.html",
+   "uredjaj": "telefon/light",
+   "opis": "4 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.tb-tema 26x26",
+    "a.rh-bc 82x26",
+    "button.on 26x38",
+    "a 30x40"
+   ],
+   "novo": true,
+   "prvi_put": "2026-12-22T05:57:13Z"
+  },
+  {
+   "id": "26432b5bd5",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "vesti/novak-djokovic-prijavio-turnir-u-dohi-treci-u-prva-dva-meseca-2027.html",
    "uredjaj": "telefon/light",
    "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
+    "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
     "a 53x29",
     "button.pa-ask 221x29",
-    "a 157x20",
-    "a 119x17",
+    "a 88x20",
     "a 30x40"
    ],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-22T05:57:13Z"
+  },
+  {
+   "id": "26432b5bd5",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "vesti/resetnjikov-u-beogradu-moskva-ocekuje-poziv-u-istragu-eksplozije-u.html",
+   "uredjaj": "telefon/light",
+   "opis": "7 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.tb-tema 26x26",
+    "a 113x26",
+    "a 77x29",
+    "a 64x29",
+    "button.pa-ask 221x29",
+    "a 125x20",
+    "a 30x40"
+   ],
+   "novo": true,
+   "prvi_put": "2026-12-22T05:57:13Z"
   },
   {
    "id": "f1d1a22de2",
@@ -77,98 +108,118 @@
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/dark",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "8 premalih dugmadi/linkova za prst",
    "detalji": [
+    "button.tb-tema 26x26",
     "button.on 71x30",
-    "button 114x30",
+    "button 98x30",
     "button 99x30",
     "button 72x30",
     "a 113x26",
     "a 67x20",
     "a 30x40"
    ],
-   "novo": true,
+   "novo": false,
    "prvi_put": "2026-12-09T05:57:09Z"
   },
   {
-   "id": "0f42879056",
+   "id": "794d889bf1",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html",
+   "stranica": "vesti/resetnjikov-u-beogradu-moskva-ocekuje-poziv-u-istragu-eksplozije-u.html",
    "uredjaj": "telefon/dark",
    "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
+    "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
-    "a 53x29",
+    "a 64x29",
     "button.pa-ask 221x29",
-    "a 157x20",
-    "a 119x17",
+    "a 125x20",
     "a 30x40"
    ],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-22T05:57:13Z"
   },
   {
-   "id": "2c159c1821",
+   "id": "ea0edaa722",
+   "tezina": "kvar",
+   "vrsta": "slike",
+   "stranica": "index.html",
+   "uredjaj": "racunar/light",
+   "opis": "1 slika se ne učitava",
+   "detalji": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kralji%C4%8Dina_pla%C5%BEa_%28Milo%C4%8Der%2C_Crna_Gora%29_07.jpg/1920px-Kralji%C4%"
+   ],
+   "novo": true,
+   "prvi_put": "2026-12-22T05:57:13Z"
+  },
+  {
+   "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/francuska-trgovinski-deficit-u-oktobru-porastao-na-7-7-milijardi-evra.html",
+   "stranica": "vesti/novak-djokovic-prijavio-turnir-u-dohi-treci-u-prva-dva-meseca-2027.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-22T05:57:13Z"
   },
   {
-   "id": "b27bbda52c",
+   "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html",
+   "stranica": "vesti/resetnjikov-u-beogradu-moskva-ocekuje-poziv-u-istragu-eksplozije-u.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
    "novo": true,
-   "prvi_put": "2026-12-09T05:57:09Z"
+   "prvi_put": "2026-12-22T05:57:13Z"
   }
  ],
  "brzina": {
   "index.html": {
-   "telefon/light": 1.66,
-   "telefon/dark": 1.1,
-   "tablet/light": 0.84,
-   "tablet/dark": 1.29,
-   "racunar/light": 0.94
+   "telefon/light": 1.64,
+   "telefon/dark": 1.05,
+   "tablet/light": 1.31,
+   "tablet/dark": 1.0,
+   "racunar/light": 1.13
   },
   "najnovije.html": {
-   "telefon/light": 0.33,
-   "tablet/light": 0.6,
-   "racunar/light": 0.39
+   "telefon/light": 0.36,
+   "tablet/light": 0.4,
+   "racunar/light": 0.31
   },
   "beograd.html": {
-   "telefon/light": 0.35,
-   "tablet/light": 0.31,
-   "racunar/light": 1.53
+   "telefon/light": 0.32,
+   "tablet/light": 0.58,
+   "racunar/light": 0.34
   },
   "politika.html": {
-   "telefon/light": 0.37,
-   "tablet/light": 0.3,
-   "racunar/light": 0.43
+   "telefon/light": 0.47,
+   "tablet/light": 0.32,
+   "racunar/light": 0.3
   },
-  "vesti/francuska-trgovinski-deficit-u-oktobru-porastao-na-7-7-milijardi-evra.html": {
-   "telefon/light": 0.83,
-   "tablet/light": 1.04,
-   "racunar/light": 0.93
+  "vesti/novak-djokovic-prijavio-turnir-u-dohi-treci-u-prva-dva-meseca-2027.html": {
+   "telefon/light": 0.51,
+   "tablet/light": 0.6,
+   "racunar/light": 0.54
   },
-  "vesti/nadal-djokovic-nece-osvojiti-25-grend-slem-imao-je-srecu-s-povredama.html": {
-   "telefon/light": 0.36,
-   "telefon/dark": 0.32,
+  "vesti/resetnjikov-u-beogradu-moskva-ocekuje-poziv-u-istragu-eksplozije-u.html": {
+   "telefon/light": 0.29,
+   "telefon/dark": 0.29,
    "tablet/light": 0.29,
-   "tablet/dark": 0.42,
-   "racunar/light": 0.28
+   "tablet/dark": 0.34,
+   "racunar/light": 0.24
   }
  },
  "istorija": [
+  {
+   "vreme": "2026-12-22T05:57:13Z",
+   "kvar": 3,
+   "upozorenje": 7,
+   "novih": 8
+  },
   {
    "vreme": "2026-12-09T05:57:09Z",
    "kvar": 2,
