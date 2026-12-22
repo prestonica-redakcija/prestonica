@@ -34,7 +34,7 @@
   "narodna banka srbije kurs"
  ],
  "published": "2026-12-21T05:07:09.019237+00:00",
- "updated": "2026-12-22T07:51:02.364250+00:00",
+ "updated": "2026-12-22T12:20:46.702246+00:00",
  "sources": [
   {
    "name": "Espreso",
@@ -89,6 +89,12 @@
    "url": "https://biznis.telegraf.rs/info-biz/4456008-nbs-objavila-brojke-srednji-kurs-dinara-za-danas-22-decembar",
    "title": "NBS objavila brojke: Srednji kurs dinara za danas, 22. decembar",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/corax/corax-za-22-decembar-2026-iz-arhive-danasa/",
+   "title": "Corax za 22. decembar 2026. /Iz arhive Danasa/",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -100,7 +106,8 @@
   "Na današnji dan, 22. decembar",
   "Na današnji dan 22. decembar",
   "Srednji kurs dinara za evro danas 117,7912 dinara, za dolar 110,2191",
-  "NBS objavila brojke: Srednji kurs dinara za danas, 22. decembar"
+  "NBS objavila brojke: Srednji kurs dinara za danas, 22. decembar",
+  "Corax za 22. decembar 2026. /Iz arhive Danasa/"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -136,6 +143,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 8,
+ "novo_od_pisanja": 9,
  "boost": 1.6
 }

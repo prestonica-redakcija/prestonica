@@ -3,22 +3,23 @@
  "slug": "ecb-klijenti-banaka-treba-da-drze-nesto-gotovine-kod-kuce-zbog-sajber",
  "kind": "vest",
  "section": "ekonomija",
- "headline": "ECB: klijenti banaka treba da drže nešto gotovine kod kuće zbog sajber napada",
- "lead": "Klijenti banaka treba da iz predostrožnosti drže nešto gotovine kod kuće za slučaj da sajber napadi prekinu elektronsko plaćanje, preporučila je zvaničnica Evropske centralne banke (ECB). Broj sajber incidenata koje su banke prijavile ECB u 2026. udvostručio se u odnosu na prošlu godinu.",
+ "headline": "ECB savetuje gotovinu kod kuće, napad na francusku banku Kredi Mutuel Arkea među najtežim",
+ "lead": "Članica Nadzornog odbora ECB Aneli Tuominen preporučila je klijentima banaka da drže nešto gotovine kod kuće za slučaj da sajber napadi prekinu elektronsko plaćanje, a broj prijavljenih incidenata udvostručen je na 90. U intervjuu za Handelsblatt ocenila je i da je napad na francusku banku Kredi Mutuel Arkea bio jedan od najtežih u poslednje vreme.",
  "body": [
-  "Preporuku je u ponedeljak dala supervizorka ECB za bankarsko poslovanje Aneli Tuominen, članica Nadzornog odbora ECB, u razgovoru za nemački dnevnik Handelsblatt, prenosi DPA, a prenosi je portal Biznis.rs.",
-  "Prema njenim rečima, banke su ECB ove godine prijavile 90 sajber incidenata, dok ih je prošle godine bilo 45. Tuominen navodi da su se napadi posebno pojačali u drugoj polovini godine i da se situacija znatno pogoršala od aprila.",
-  "Tuominen je poručila da klijenti ne treba da strahuju da će im novac nestati. Ipak, upozorila je da moraju biti spremni na veća kašnjenja i padove sistema. „Očekujem da ubuduće usluge banaka češće neće biti raspoložive, sve dok finansijske institucije ne testiraju nove bezbednosne sisteme i ne zatvore bezbednosno ranjive tačke“, rekla je.",
-  "Ona je istakla i da u Evropi postoje razlike u načinima plaćanja: u Nemačkoj je gotovina i dalje u širokoj upotrebi, dok u njenoj Finskoj većina ljudi sada plaća elektronski. Banke, dodala je, bolje obaveštavaju korisnike o prekidima sistema, pa klijenti treba da prate relevantna saopštenja.",
-  "Biznis.rs podseća da se pogoršanje poklapa s periodom kada je američka kompanija Anthropic na tržište izbacila model veštačke inteligencije Claude, koji, kako se navodi, vrlo brzo može da pronađe bezbednosno slabe tačke nekog sistema."
+  "Tuominen je u razgovoru za nemački Handelsblatt rekla da su banke ove godine prijavile ECB 90 sajber incidenata, dok ih je prošle godine bilo 45. Značajan rast, kako navodi, zabeležen je u drugoj polovini godine, a prema Biznis.rs situacija se znatno pogoršala od aprila. Izjavu prenose DPA, Tanjug i Beta, koja se poziva na sajt bankingsupervision.europa.eu.",
+  "Na pitanje o navodima da je Kredi Mutuel Arkea u sajber napadu izgubila 188 miliona evra, zvaničnica ECB rekla je da je napad na tu francusku banku bio jedan od najtežih u poslednje vreme. Navedeni iznos u izveštajima je predstavljen kao navod; Tuominen ga, prema Beti, nije potvrdila.",
+  "Prema njenim rečima, poslednji napadi kombinuju sajber stručnost, veštačku inteligenciju i kripto-imovinu. Kada kriminalci ukradeni novac prebace kroz različite banke i pretvore ga u kripto-imovinu, kako je objasnila, praćenje tih tokova postaje nemoguće.",
+  "Tuominen je poručila da klijenti ne treba da strahuju da će im novac nestati, ali da moraju biti spremni na veća kašnjenja i padove sistema. Očekuje da će privremena nedostupnost usluga biti češća, sve dok banke ne testiraju bezbednosna ažuriranja i ne otklone ranjivosti. Ukazala je i na razlike u Evropi: u Nemačkoj je gotovina i dalje u širokoj upotrebi, a u Finskoj većina ljudi sada plaća elektronski. Banke, dodala je, bolje obaveštavaju korisnike o prekidima, pa klijenti treba da prate relevantna saopštenja.",
+  "Govoreći o zavisnosti evropskih banaka od američkih pružalaca usluga u oblaku, poput Gugla, Majkrosofta i Amazona, Tuominen je rekla da je važno da institucije rade sa više provajdera kako bi u slučaju prekida mogle da pređu sa jednog na drugog. Bolje bi bilo kada bi se banke mogle osloniti na evropsku infrastrukturu u oblaku, ali, kako je rekla, to trenutno nije opcija.",
+  "Biznis.rs podseća da se pogoršanje poklapa s periodom kada je kompanija Anthropic izbacila na tržište model veštačke inteligencije Claude, za koji se navodi da vrlo brzo može da pronađe bezbednosno slabe tačke sistema."
  ],
  "tags": [
   "ECB",
   "sajber napadi",
   "banke",
   "gotovina",
-  "elektronsko plaćanje",
-  "Aneli Tuominen"
+  "Aneli Tuominen",
+  "Kredi Mutuel Arkea"
  ],
  "people": [
   "Aneli Tuominen"
@@ -41,7 +42,7 @@
   "ecb gotovina preporuka"
  ],
  "published": "2026-12-22T09:36:11.483121+00:00",
- "updated": "2026-12-22T11:05:40.752989+00:00",
+ "updated": "2026-12-22T12:20:46.702246+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
@@ -54,11 +55,39 @@
    "url": "https://biznis.telegraf.rs/info-biz/4456170-cuvajte-gotovinu-kod-kuce-zvanicnica-ecb-upozorila-gradjane-evrozone-na-ucestale-sajber-napade",
    "title": "Čuvajte gotovinu kod kuće: Zvaničnica ECB upozorila građane evrozone na učestale sajber napade",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/308513/zvanicnica-ecb-preporucuje-gradanima-da-drze-deo-gotovine-kod-kuce-zbog-sajber-napada/vest",
+   "title": "Zvaničnica ECB preporučuje građanima da drže deo gotovine kod kuće zbog sajber napada",
+   "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258136-iz-ecb-savetuju-evropljanima-da-kod-kuce-cuvaju-nesto-gotovine",
+   "title": "Iz ECB savetuju Evropljanima da kod kuće čuvaju nešto gotovine",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/iz-ecb-savetuju-evropljanima-da-kod-kuce-cuvaju-nesto-gotovine/",
+   "title": "Iz ECB savetuju Evropljanima da kod kuće čuvaju nešto gotovine",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/evropske-centralne-banke-savetuju-evropljanima-da-cuvaju-gotovinu/",
+   "title": "Iz Evropske centralne banke savetuju Evropljanima da kod kuće čuvaju nešto gotovine",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "ECB savetuje da se zbog sajber napada novac čuva i kod kuće",
-  "Čuvajte gotovinu kod kuće: Zvaničnica ECB upozorila građane evrozone na učestale sajber napade"
+  "Čuvajte gotovinu kod kuće: Zvaničnica ECB upozorila građane evrozone na učestale sajber napade",
+  "Zvaničnica ECB preporučuje građanima da drže deo gotovine kod kuće zbog sajber napada",
+  "Iz ECB savetuju Evropljanima da kod kuće čuvaju nešto gotovine",
+  "Iz ECB savetuju Evropljanima da kod kuće čuvaju nešto gotovine",
+  "Iz Evropske centralne banke savetuju Evropljanima da kod kuće čuvaju nešto gotovine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +116,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 0,
+ "boost": 1.4,
+ "prepisano": "2026-12-22T12:20:46.702246+00:00",
+ "verzija": 2
 }
