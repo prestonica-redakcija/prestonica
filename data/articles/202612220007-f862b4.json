@@ -44,17 +44,24 @@
   "kbc zemun povređeni barič"
  ],
  "published": "2026-12-21T23:07:00.716535+00:00",
- "updated": "2026-12-21T23:07:00.716535+00:00",
+ "updated": "2026-12-22T17:20:17.284193+00:00",
  "sources": [
   {
    "name": "B92",
    "url": "https://www.b92.net/info/politika/295609/vucic-ono-sto-se-desilo-u-baricu-nije-moglo-da-se-desi-tek-tako/vest",
    "title": "Vučić: \"Ono što se desilo u Bariču nije moglo da se desi tek tako\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/tenis/1683272/grigor-dimitrov-australijan-open-kvalifikacije-najava-najnovije-vesti",
+   "title": "Grigoru Dimitrovu se ovo nije desilo 16 godina",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Vučić: \"Ono što se desilo u Bariču nije moglo da se desi tek tako\""
+  "Vučić: \"Ono što se desilo u Bariču nije moglo da se desi tek tako\"",
+  "Grigoru Dimitrovu se ovo nije desilo 16 godina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,5 +102,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
