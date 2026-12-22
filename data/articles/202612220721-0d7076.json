@@ -36,7 +36,7 @@
   "naplatne stanice gužva danas"
  ],
  "published": "2026-12-22T06:21:23.187043+00:00",
- "updated": "2026-12-22T07:36:07.339972+00:00",
+ "updated": "2026-12-22T18:05:01.010299+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,12 +55,19 @@
    "url": "https://insajder.net/prenosimo/magla-i-odroni-na-brojnim-putevima-kamioni-cekaju-na-izlazu-iz-srbije-do-sat-vremena",
    "title": "Magla i odroni na brojnim putevima, kamioni čekaju na izlazu iz Srbije do sat vremena",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/308666/amss-kamioni-na-izlazu-iz-srbije-preko-sremske-race-cekaju-sat-vremena/vest",
+   "title": "AMSS: Kamioni na izlazu iz Srbije preko Sremske Rače čekaju sat vremena",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Teretna vozila na izlazu iz Srbije zadržavaju se do 60 minuta",
   "AMSS o trenutnom stanju na putevima: Teretna vozila na izlazu iz Srbije zadžavaju se do 60 minuta",
-  "Magla i odroni na brojnim putevima, kamioni čekaju na izlazu iz Srbije do sat vremena"
+  "Magla i odroni na brojnim putevima, kamioni čekaju na izlazu iz Srbije do sat vremena",
+  "AMSS: Kamioni na izlazu iz Srbije preko Sremske Rače čekaju sat vremena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +95,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
