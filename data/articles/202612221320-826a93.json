@@ -39,7 +39,7 @@
   "brza pruga beograd novi sad"
  ],
  "published": "2026-12-22T12:20:46.702246+00:00",
- "updated": "2026-12-22T13:05:34.788073+00:00",
+ "updated": "2026-12-22T13:35:36.044266+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/257682/kliziste-ne-ugrozava-prugu-beograd-novi-sad/vest",
    "title": "Infrastrukture železnice: Klizište u Pućkarošu ne remeti saobraćaj vozova između BG-NS",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/infrastruktura-zeleznice-kliziste-na-puckarosu-za-sada-ne-ugrozava-prugu-beograd-novi-sad/",
+   "title": "Infrastruktura železnice: Klizište na Puckarošu za sada ne ugrožava prugu Beograd - Novi Sad",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Infrastrukture železnice: Klizište u Pućkarošu ne remeti saobraćaj vozova između Beograda i Novog Sada",
   "Infrastrukture železnice: Klizište u Pućkarošu ne remeti saobraćaj vozova između Beograda i Novog Sada",
-  "Infrastrukture železnice: Klizište u Pućkarošu ne remeti saobraćaj vozova između BG-NS"
+  "Infrastrukture železnice: Klizište u Pućkarošu ne remeti saobraćaj vozova između BG-NS",
+  "Infrastruktura železnice: Klizište na Puckarošu za sada ne ugrožava prugu Beograd - Novi Sad"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,6 +99,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
