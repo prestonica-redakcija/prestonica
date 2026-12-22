@@ -197,7 +197,7 @@ def main() -> None:
                 continue
             img = a.get("image") or {}
             if ((img.get("local") and img.get("src") not in _lib) or images.wrong_person(a) or images.pogresna_tema(a)
-                    or images.pogresna_osoba(a) or images.pogresna_tema_pismo(a)):
+                    or images.pogresna_osoba(a) or images.pogresna_tema_pismo(a) or images.pravila.zabranjena(img)):
                 a["image"] = images.choose(a, {})
                 store.save_article(a)
                 _fixed += 1
@@ -445,7 +445,7 @@ def main() -> None:
                     a["provera"] = nalazi
                     log.warning("Provera pre objave, %s: %s", a["slug"], "; ".join(x["opis"] for x in nalazi))
                     if provera.rezim() == "zameni" and any(x["tip"] == "slika" for x in nalazi):
-                        a["image"] = images._fallback(a["section"])
+                        a["image"] = images.rezerva(a)
             store.save_article(a)
             articles.append(a)
             new_count += 1
