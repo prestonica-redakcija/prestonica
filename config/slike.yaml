@@ -1,9 +1,26 @@
 # Odakle motor uzima slike za DOMAĆE vesti (Daniel, 22.12.2026, odluka P9 "Naša banka i zvanični izvori").
 #
 # Domaća vest: banka (uploads/), nalog glavne osobe ili institucije iz naslova na X-u, potvrđena fotografija
-# ličnosti i Wikimedia Commons. Unsplash i Pexels se za domaće vesti ne pitaju. Strane vesti rade kao i ranije.
+# ličnosti, Wikimedia Commons i proverena fotografija događaja sa portala (medijske, niže). Unsplash i Pexels se za domaće vesti ne pitaju. Strane vesti rade kao i ranije.
 
 samo_nase_na_domacim: true      # false = staro ponašanje, stok i na domaćim vestima
+
+# Fotografije drugih portala (Daniel, 22.12.2026: "I medijske, samo sa tog događaja"). Samo domaće vesti, samo
+# fotografija snimljena na tom događaju i uvek uz potpis autora i portala. Provere su u engine/medijske.py.
+medijske:
+  ukljuceno: true               # false = bez fotografija drugih medija
+  najvise_dana: 2               # fotografija ne sme biti starija od ovoga u odnosu na vest
+  pogleda_po_osvezavanju: 15    # koliko fotografija model pogleda po osvežavanju (trošak)
+  sekundi_po_osvezavanju: 120   # najviše vremena za traženje ovih fotografija
+  izvori_ne: [Tanjug, Beta, FoNet, Reuters, Anadolija]     # agencije: njihova fotografija se kupuje
+  # reč u potpisu zbog koje se slika ne uzima: agencije, stok, TV kadar, snimak ekrana, arhiva, veštačka slika
+  potpis_ne: [tanjug, beta, betaphoto, fonet, ata, ataimages, reuters, ap, ap photo, afp, epa, efe, ansa, anadol, getty, profimedia,
+              guliver, imago, xinhua, tass, sputnik, starsport, mn press, mnpress, xmnxpressx, shutterstock, istock, depositphotos,
+              unsplash, pexels, pixabay, piqsels, freepik, magnific, adobe stock, wikimedia, vikipedija, printscreen, print screen,
+              printskrin, prinskrin, screenshot, skrinsot, snimak ekrana, youtube, instagram, facebook, fejsbuk, tiktok, tviter, twitter,
+              rts, pink, prva, happy, tv, televizija, arhiv, ilustracij, ai generated, vestacka, kolaz, collage, google]
+  adresa_ne: [tanjug, tan20, beta-, fonet, ataimages, reuters, getty, shutterstock, unsplash, screenshot, printscreen, collage,
+              kolaz, kombo, logo, watermark]
 
 # Zabranjene slike: nikad više, ni na domaćoj ni na stranoj vesti. Dovoljan je deo adrese ili naziva fajla.
 # Vesti iz poslednjih 30 dana koje nose zabranjenu sliku dobijaju drugu pri sledećem osvežavanju.
