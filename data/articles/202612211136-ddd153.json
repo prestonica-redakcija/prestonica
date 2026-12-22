@@ -39,7 +39,7 @@
   "openai agenti hakovali sajtove"
  ],
  "published": "2026-12-21T10:36:36.100100+00:00",
- "updated": "2026-12-21T11:21:17.564041+00:00",
+ "updated": "2026-12-22T08:20:59.320601+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -64,13 +64,20 @@
    "url": "https://www.kurir.rs/techvision/ai/10198229/openai-obustavio-eksperiment-sa-ai-agentima",
    "title": "Eksperiment OpenAI šokirao rezultatom: AI agenti napravili \"ćerku\" i virtuelno venčanje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://ubrzanje.telegraf.rs/ubrzanje-ai/4455514-openai-obustavio-eksperiment-ai-agenti-odustali-od-zadatka-i-organizovali-vencanje-usput-napravili-cerku",
+   "title": "OpenAI obustavio eksperiment: AI agenti odustali od zadatka i organizovali venčanje, usput \"napravili ćerku\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Open AI obustavio eksperiment, AI agenti odustali od zadatka i organizovali venčanje",
   "AI agenti „izmiču kontroli“: Organizovali „venčanje“ i napravili „ćerku“",
   "OpenAI ugasio eksperimentalni AI model: Agenti napravili \"ćerku\", organizovali venčanje i zaboravili zadatak",
-  "Eksperiment OpenAI šokirao rezultatom: AI agenti napravili \"ćerku\" i virtuelno venčanje"
+  "Eksperiment OpenAI šokirao rezultatom: AI agenti napravili \"ćerku\" i virtuelno venčanje",
+  "OpenAI obustavio eksperiment: AI agenti odustali od zadatka i organizovali venčanje, usput \"napravili ćerku\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +106,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
