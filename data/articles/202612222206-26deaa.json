@@ -43,7 +43,7 @@
   "barič eksplozija beograd"
  ],
  "published": "2026-12-22T21:06:57.407556+00:00",
- "updated": "2026-12-22T21:52:26.238726+00:00",
+ "updated": "2026-12-23T11:06:22.832246+00:00",
  "sources": [
   {
    "name": "B92",
@@ -74,12 +74,26 @@
    "url": "https://biznis.telegraf.rs/info-biz/4456611-paket-od-8-hitnih-mera-stize-za-baric",
    "title": "Paket od 8 hitnih mera stiže za Barič",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258191-pks-predlozila-hitne-mere-za-privredu-pogodenu-eksplozijom-u-baricu",
+   "title": "PKS predložila hitne mere za privredu pogođenu eksplozijom u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/pks-predlozila-hitne-mere-za-privredu-pogodjenu-eksplozijom-u-prvoj-iskri-u-baricu",
+   "title": "PKS predložila hitne mere za privredu pogođenu eksplozijom u Prvoj iskri u Bariču",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Italija besna na SAD: Traže od EU da preduzmu hitne mere",
   "PKS predlaže osam hitnih mera zbog nesreće u Bariču: Traže se poreske olakšice i pomoć države",
-  "Paket od 8 hitnih mera stiže za Barič"
+  "Paket od 8 hitnih mera stiže za Barič",
+  "PKS predložila hitne mere za privredu pogođenu eksplozijom u Bariču",
+  "PKS predložila hitne mere za privredu pogođenu eksplozijom u Prvoj iskri u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -107,6 +121,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
