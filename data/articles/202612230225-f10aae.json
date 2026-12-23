@@ -54,7 +54,7 @@
   "studentska lista mandatar"
  ],
  "published": "2026-12-23T01:25:34.968489+00:00",
- "updated": "2026-12-23T06:37:26.206725+00:00",
+ "updated": "2026-12-23T07:37:10.305639+00:00",
  "sources": [
   {
    "name": "N1",
@@ -157,6 +157,24 @@
    "url": "https://www.danas.rs/vesti/politika/dejan-soskic-mandatar-biografija/",
    "title": "Od profesora bez političkih ambicija do premijera: Ko je Dejan Šoškić, mandatar za sastav nove Vlade Srbije?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/308745/soskic-predlozen-za-mandatara-za-sastav-nove-vlade-srbije/vest",
+   "title": "Šoškić predložen za mandatara za sastav nove Vlade Srbije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/dejan-soskic-izabran-za-mandatara-nove-vlade-srbije/",
+   "title": "Dejan Šoškić izabran za mandatara nove Vlade Srbije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/dejan-soskic-mandatar-za-sastav-vlade-srbije-mediji/",
+   "title": "Dejan Šoškić mandatar za sastav Vlade Srbije: mediji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -173,7 +191,10 @@
   "Dejan Šoškić izabran za mandatara nove Vlade Srbije",
   "Studentski pokret i Studentska lista izabrali Dejana Šoškića za mandatara nove Vlade Srbije",
   "Dejan Šoškić izabran za mandatara u prvom krugu glasanja",
-  "Od profesora bez političkih ambicija do premijera: Ko je Dejan Šoškić, mandatar za sastav nove Vlade Srbije?"
+  "Od profesora bez političkih ambicija do premijera: Ko je Dejan Šoškić, mandatar za sastav nove Vlade Srbije?",
+  "Šoškić predložen za mandatara za sastav nove Vlade Srbije",
+  "Dejan Šoškić izabran za mandatara nove Vlade Srbije",
+  "Dejan Šoškić mandatar za sastav Vlade Srbije: mediji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -215,6 +236,6 @@
    }
   }
  },
- "novo_od_pisanja": 7,
- "boost": 1.56
+ "novo_od_pisanja": 10,
+ "boost": 1.6
 }
