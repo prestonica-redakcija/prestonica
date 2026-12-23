@@ -35,7 +35,7 @@
   "prijava za glasanje van biračkog mesta"
  ],
  "published": "2026-12-22T14:50:25.383889+00:00",
- "updated": "2026-12-23T10:51:32.292158+00:00",
+ "updated": "2026-12-23T20:24:32.432613+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -48,11 +48,25 @@
    "url": "https://www.juznevesti.com/politika/pocinje-prijavljivanje-za-glasanje-van-birackog-mesta/",
    "title": "Počinje prijavljivanje za glasanje van biračkog mesta",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/308980/rik-usvojeno-uputstvo-za-glasanje-van-birackih-mesta/vest",
+   "title": "RIK: Usvojeno uputstvo za glasanje van biračkih mesta",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1683641/rik-usvojeno-uputstvo-glasanje-van-birackih-mesta",
+   "title": "RIK: Usvojeno uputstvo za glasanje van biračkih mesta",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "GIK Novi Sad: Telefon za birače koji na izborima glasaju van biračkog mesta",
-  "Počinje prijavljivanje za glasanje van biračkog mesta"
+  "Počinje prijavljivanje za glasanje van biračkog mesta",
+  "RIK: Usvojeno uputstvo za glasanje van biračkih mesta",
+  "RIK: Usvojeno uputstvo za glasanje van biračkih mesta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,6 +93,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
