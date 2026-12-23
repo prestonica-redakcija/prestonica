@@ -38,17 +38,31 @@
   "svm konsultacije predsedništvo"
  ],
  "published": "2026-12-23T17:21:58.145327+00:00",
- "updated": "2026-12-23T17:21:58.145327+00:00",
+ "updated": "2026-12-23T17:36:45.429431+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/politika/308925/pastor-mandatar-vrlo-brzo-i-zvanicno-nemamo-a-priori-negativan-stav-o-vladi/vest",
    "title": "Pastor: Mandatar vrlo brzo i zvanično, nemamo a priori negativan stav o vladi",
    "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257916/pastor-ne-trazimo-funkcije-bitni-prioriteti-madara/vest",
+   "title": "Pastor: Mandatar vrlo brzo i zvanično, nemamo a priori negativan stav o vladi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1683602/pastor-mandatar-vrlo-brzo-zvanicno-nemamo-priori-negativan-stav-vladi",
+   "title": "PASTOR: Mandatar vrlo brzo i zvanično, nemamo a priori negativan stav o vladi",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Pastor: Mandatar vrlo brzo i zvanično, nemamo a priori negativan stav o vladi"
+  "Pastor: Mandatar vrlo brzo i zvanično, nemamo a priori negativan stav o vladi",
+  "Pastor: Mandatar vrlo brzo i zvanično, nemamo a priori negativan stav o vladi",
+  "PASTOR: Mandatar vrlo brzo i zvanično, nemamo a priori negativan stav o vladi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,7 +73,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Balint Pastor posle konsultacija u Beogradu: mandatar za novu vladu biće vrlo brzo i zvanično određen",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1088,
+   "ostrina": 4469.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -67,8 +88,8 @@
   "dodatno": [
    "lBGyvwuypz0"
   ],
-  "t": "2026-12-23T17:26:28.414911+00:00",
-  "n": 1,
+  "t": "2026-12-23T17:40:56.257518+00:00",
+  "n": 2,
   "info": {
    "lBGyvwuypz0": {
     "naslov": "Završene konsultacije o izboru mandatara u Predsedništvu, došli i predstavnici SNS-a",
@@ -77,5 +98,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
