@@ -41,7 +41,7 @@
   "vremenska prognoza 7 dana"
  ],
  "published": "2026-12-22T11:21:01.088110+00:00",
- "updated": "2026-12-23T13:52:26.340102+00:00",
+ "updated": "2026-12-23T23:09:35.764945+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -96,6 +96,12 @@
    "url": "https://n1info.rs/najave-emisija/novi-dan-sta-srbiju-ceka-posle-27-decembra/",
    "title": "Novi dan: Šta Srbiju čeka posle 27. decembra?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/razno/296247/na-danasnji-dan-24-decembar/vest",
+   "title": "Na današnji dan, 24. decembar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -107,7 +113,8 @@
   "U Srbiji danas umereno do potpuno oblačno i hladnije",
   "Danas oblačno i hladnije, ponegde kiša i magla",
   "Vremenska prognoza za sredu, 23. decembar: Danas oblačno i hladnije",
-  "Novi dan: Šta Srbiju čeka posle 27. decembra?"
+  "Novi dan: Šta Srbiju čeka posle 27. decembra?",
+  "Na današnji dan, 24. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -135,6 +142,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 7,
- "boost": 1.56
+ "novo_od_pisanja": 8,
+ "boost": 1.6
 }

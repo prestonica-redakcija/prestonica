@@ -43,7 +43,7 @@
   "šapić zabrana komunikacije sa svedocima"
  ],
  "published": "2026-12-23T21:39:48.994847+00:00",
- "updated": "2026-12-23T22:54:44.273756+00:00",
+ "updated": "2026-12-23T23:09:35.764945+00:00",
  "sources": [
   {
    "name": "B92",
@@ -98,6 +98,12 @@
    "url": "https://www.telegraf.rs/jetset/vesti-jetset/4457327-oglasila-se-sapiceva-zena-nakon-sto-je-pusten-da-se-brani-sa-slobode-pruzila-mu-podrsku-i-objavila-sliku",
    "title": "Oglasila se Šapićeva žena nakon što je pušten da se brani sa slobode: Pružila mu podršku i objavila sliku",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636513/sapiceva-supruga-se-oglasila-nakon-njegovog-pustanja",
+   "title": "Šapićeva supruga se oglasila nakon njegovog puštanja na slobodu: Evo šta mu je Milica javno poručila!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -109,7 +115,8 @@
   "Nema zatvora: Aleksandar Šapić braniće se sa slobode!",
   "Sud odbio predlog tužilaštva za pritvor Šapića, brani se sa slobode",
   "SUPRUGA MILICA SE OGLASILA ODMAH PO PUŠTANJU ŠAPIĆA NA SLOBODU: Objavila njihovu fotografiju, pa mu javno poručila ove reči!",
-  "Oglasila se Šapićeva žena nakon što je pušten da se brani sa slobode: Pružila mu podršku i objavila sliku"
+  "Oglasila se Šapićeva žena nakon što je pušten da se brani sa slobode: Pružila mu podršku i objavila sliku",
+  "Šapićeva supruga se oglasila nakon njegovog puštanja na slobodu: Evo šta mu je Milica javno poručila!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -159,8 +166,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-23T22:54:44.273756+00:00",
  "verzija": 2
 }
