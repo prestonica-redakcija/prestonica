@@ -9134,7 +9134,11 @@
   "https://www.youtube.com/watch?v=SbErf08p6R8": "2026-12-23T01:37:43.010337+00:00",
   "https://beta.rs/content/258172-studentski-pokret-i-studentska-lista-izabrali-soskica-za-mandatara-nove-vlade-srbije": "2026-12-23T01:37:43.010337+00:00",
   "https://www.youtube.com/watch?v=dV663hQJAO8": "2026-12-23T01:37:43.010337+00:00",
-  "https://www.youtube.com/watch?v=JEJRD66VNX0": "2026-12-23T01:37:43.010337+00:00"
+  "https://www.youtube.com/watch?v=JEJRD66VNX0": "2026-12-23T01:37:43.010337+00:00",
+  "https://www.telegraf.rs/4456526-n1-dejan-soskic-izabran-za-mandatara": "2026-12-23T01:52:31.167050+00:00",
+  "https://www.novosti.rs/vesti/politika/1683336/dejan-soskic-izabran-mandatara": "2026-12-23T01:52:31.167050+00:00",
+  "https://www.telegraf.rs/4456403-ko-je-dejan-soskic-mandatar-za-sastav-vlade-srbije": "2026-12-23T01:52:31.167050+00:00",
+  "https://radar.nova.rs/politika/dejan-soskic-za-mandatara/": "2026-12-23T01:52:31.167050+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9145,12 +9149,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-22T10:31+00:00",
-   "novih": 10,
-   "ukupno": 14730,
-   "sekundi": 663.1
-  },
   {
    "vreme": "2026-12-22T10:43+00:00",
    "novih": 10,
@@ -9504,6 +9502,12 @@
    "novih": 0,
    "ukupno": 15102,
    "sekundi": 312.5
+  },
+  {
+   "vreme": "2026-12-23T01:58+00:00",
+   "novih": 0,
+   "ukupno": 15102,
+   "sekundi": 357.4
   }
  ],
  "licnosti_foto": {
@@ -9657,6 +9661,25 @@
   }
  },
  "videos": [
+  {
+   "id": "eRpY0BFjx_g",
+   "title": "Dejan Šoškić izabran za mandatara, saznaju N1 i Vreme",
+   "naslov": "Dejan Šoškić izabran za mandatara, saznaju N1 i Vreme",
+   "kanal": "Prestonica",
+   "published": "2026-12-23T01:38:33+00:00",
+   "thumb": "https://i.ytimg.com/vi/eRpY0BFjx_g/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Bivši guverner Narodne banke Srbije Dejan Šoškić izabran je za mandatara nove Vlade Srbije, saznaju N1 i Vreme. Prema N1, dobio je 144 poena od studentskih plenuma i 133 od kandidata Studentske liste.",
+   "tekst": [
+    "Bivši guverner Narodne banke Srbije Dejan Šoškić izabran je za mandatara nove Vlade Srbije, saznaju N1 i Vreme. Prema N1, dobio je 144 poena od studentskih plenuma i 133 od kandidata Studentske liste. Zvanične potvrde imena još nema. Za izbor Vlade potrebno je 126 glasova."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "dejan-soskic-izabran-za-mandatara-saznaju-n1-i-vreme-erpy0bfjx-g"
+  },
   {
    "id": "jShkvi85vTs",
    "title": "Ostaješ li sutra bez struje? Vračar, Zvezdara, Dobanovci (23.12.)",
@@ -12864,31 +12887,9 @@
    "skip": false,
    "viewers": null,
    "slug": "koliko-je-zrtava-u-baricu-potvrdjeno-16-za-jos-4-ceka-se-vpvlncrahai"
-  },
-  {
-   "id": "vDk2cVWgpCc",
-   "title": "PRESTONICA TV UŽIVO: vesti dana 20. 12. 2026. – Skupština, Beograd, Srbija",
-   "naslov": "PRESTONICA TV UŽIVO: vesti dana 20. 12. 2026. – Skupština, Beograd, Srbija",
-   "kanal": "Prestonica",
-   "published": "2026-12-20T20:50:51+00:00",
-   "thumb": "https://i.ytimg.com/vi/vDk2cVWgpCc/maxresdefault.jpg",
-   "live": "upcoming",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "🔴 Prestonica TV 24/7: vesti dana 20. 12. 2026., Dnevnik Prestonice i snimci sednica. Kad Skupština zaseda, prenos uživo sa titlovima.",
-   "tekst": [
-    "🔴 Prestonica TV 24/7: vesti dana 20. 12. 2026., Dnevnik Prestonice i snimci sednica. Kad Skupština zaseda, prenos uživo sa titlovima.",
-    "• snimak: Narodna skupština, Prva sednica Pododbora za energetiku i rudarstvo (petak, 18. decembar)",
-    "• snimak: Narodna skupština, konferencija za novinare članova Pododbora za energetiku i rudarstvo (petak, 18. decembar)",
-    "• snimak: Narodna skupština, Druga sednica Odbora za spoljne poslove (petak, 18. decembar)"
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "prestonica-tv-uzivo-vesti-dana-20-12-2026-skupstina-beograd-vdk2cvwgpcc"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -25920,7 +25921,7 @@
    "pavewayiv": {
     "img": "https://pbs.twimg.com/profile_images/1518396224587669504/m859Qr9v_200x200.jpg",
     "ime_x": "Paveway IV",
-    "t": 1797731013.3150802
+    "t": 1797990786.2547593
    },
    "denbvk": {
     "img": "https://pbs.twimg.com/profile_images/1359618953098776590/ZB_bZgaz_200x200.jpg",
@@ -100304,7 +100305,7 @@
   "yt": "4kTLps2hzu8",
   "live": "none",
   "naslov": "Konferencija za novinare članova Odbora za zaštitu životne sredine 22.12.2026.",
-  "provereno": "2026-12-23T01:39:19.093727+00:00",
+  "provereno": "2026-12-23T01:54:03.581316+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-22T19:05:54+00:00",
@@ -100361,28 +100362,6 @@
     "Nova S"
    ],
    "slug": "gost-nove-ratko-femic-zamenik-glavnog-i-odgovornog-urednika-z105dpj5ej0",
-   "spektar": "opozicija"
-  },
-  "iKax4P6rwSc": {
-   "id": "iKax4P6rwSc",
-   "title": "EXPO i Beograd na vodi: Nastavak projekta ili revizija? - Slobodan Maldini i Božo Drašković",
-   "kanal": "Nova",
-   "published": "2026-11-30T09:52:15+00:00",
-   "naslov": "Expo i Beograd na vodi: nastavak projekta ili revizija, govore Maldini i Drašković",
-   "opis": "Slobodan Maldini i Božo Drašković gostuju na Novoj S i razgovaraju o projektima Expo i Beograd na vodi. Naslov postavlja pitanje da li će projekti biti nastavljeni ili revidirani.",
-   "tekst": [
-    "Na televiziji Nova S Slobodan Maldini i Božo Drašković govore o budućnosti projekata Expo i Beograd na vodi.",
-    "Naslov otvara pitanje da li sledi nastavak projekata ili njihova revizija."
-   ],
-   "rubrika": "politika",
-   "oznake": [
-    "Slobodan Maldini",
-    "Božo Drašković",
-    "Expo",
-    "Beograd na vodi",
-    "Nova S"
-   ],
-   "slug": "expo-i-beograd-na-vodi-nastavak-projekta-ili-revizija-ikax4p6rwsc",
    "spektar": "opozicija"
   },
   "PT4rWtXT_Ws": {
@@ -162330,6 +162309,20 @@
    ],
    "slug": "dacic-moji-preci-ratovali-su-sa-turcima-ne-sa-samurajima-dv663hqjao8",
    "spektar": "stranka"
+  },
+  "eRpY0BFjx_g": {
+   "id": "eRpY0BFjx_g",
+   "title": "Dejan Šoškić izabran za mandatara, saznaju N1 i Vreme",
+   "kanal": "Prestonica",
+   "published": "2026-12-23T01:38:33+00:00",
+   "naslov": "Dejan Šoškić izabran za mandatara, saznaju N1 i Vreme",
+   "opis": "Bivši guverner Narodne banke Srbije Dejan Šoškić izabran je za mandatara nove Vlade Srbije, saznaju N1 i Vreme. Prema N1, dobio je 144 poena od studentskih plenuma i 133 od kandidata Studentske liste.",
+   "tekst": [
+    "Bivši guverner Narodne banke Srbije Dejan Šoškić izabran je za mandatara nove Vlade Srbije, saznaju N1 i Vreme. Prema N1, dobio je 144 poena od studentskih plenuma i 133 od kandidata Studentske liste. Zvanične potvrde imena još nema. Za izbor Vlade potrebno je 126 glasova."
+   ],
+   "rubrika": "politika",
+   "slug": "dejan-soskic-izabran-za-mandatara-saznaju-n1-i-vreme-erpy0bfjx-g",
+   "spektar": "centar"
   }
  },
  "skupstina_snimci": [
