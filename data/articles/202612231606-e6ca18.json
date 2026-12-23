@@ -11,7 +11,8 @@
   "U saopštenju se posebno ukazuje na odgovornost zaposlenih u NBS, uključujući viceguvernere. Navodi se da su organizacija i ovlašćenja jasno uređeni pisanim aktima i da su oni u okviru svojih poslova bili dužni da prate rizike, razmenjuju informacije i o nepravilnostima bez odlaganja obaveste nadležne. Iz NBS poručuju da nadležni organi utvrđuju ko je imao pristup informacijama i da li je blagovremeno ukazao na probleme. U dostupnim delovima izvora ne navodi se na koga se tačno odnose pomenuti javni istupi.",
   "Iz NBS ističu i da su za zakonito poslovanje i tačno izveštavanje poslovne banke odgovorni organi uprave te banke. Odgovarajući na ocene da Alta banka nije ni trebalo da dobije saglasnost na sticanje, a da se istovremeno osporava oduzimanje dozvole, navode da zakon upravo zato predviđa postupak oduzimanja dozvole. Kako je navedeno, dozvola nije trajna garancija da će banka stalno ispunjavati zakonske uslove.",
   "Centralna banka dodaje da njena odgovornost nije svedena na jednu banku ili jednu grupu deponenata. Kada banka sa približno tri odsto tržišnog učešća prestane da ispunjava uslove, zadatak NBS je da zaštiti njene deponente, ali i da spreči prenošenje rizika na preostalih 97 odsto tržišta. Tekst saopštenja u dostupnim izvorima je prekinut, pa njegov završetak nije poznat.",
-  "Saopštenje je usledilo posle rasprave guvernerke Jorgovanke Tabaković i predsednika Odbora za finansije Dejana Šoškića u Skupštini. Viceguverneri su, prema Novoj ekonomiji, tvrdili da do poslednjeg trenutka nisu imali informacije o pravom stanju u banci i pozvali su tužilaštvo da ispita i odgovornost ljudi u NBS."
+  "Saopštenje je usledilo posle rasprave guvernerke Jorgovanke Tabaković i predsednika Odbora za finansije Dejana Šoškića u Skupštini. Viceguverneri su, prema Novoj ekonomiji, tvrdili da do poslednjeg trenutka nisu imali informacije o pravom stanju u banci i pozvali su tužilaštvo da ispita i odgovornost ljudi u NBS.",
+  "Saopštenje je stiglo dan pošto je predsednik skupštinskog Odbora za finansije Dejan Šoškić ocenio da su odgovori NBS o Alta banci „jako loši“ (N1). NBS u saopštenju ne navodi na koje izjave odgovara. Banci je dozvola oduzeta 30. oktobra, a stečaj je pokrenut 3. novembra."
  ],
  "tags": [
   "NBS",
@@ -38,7 +39,7 @@
   "alta banka danas"
  ],
  "published": "2026-12-23T15:06:57.486628+00:00",
- "updated": "2026-12-23T16:21:56.369520+00:00",
+ "updated": "2026-12-23T18:29:51.778877+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -75,6 +76,18 @@
    "url": "https://www.b92.net/biz/srbija/vesti/296150/nbs-o-slucaju-alta-banke-podnete-krivicne-prijave-nadleznima-dostavljeni-i-tonski-zapisi-svih-sastanaka/vest",
    "title": "NBS o slučaju Alta banke: Podnete krivične prijave, nadležnima dostavljeni i tonski zapisi svih sastanaka",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/nbs-o-alta-banci-svi-zaposleni-time-i-viceguverneri-imali-obavezu-da-prate-rad-oblasti-kojima-rukovode-i-o-nepravilnostima-bez-odlaganja-obaveste-nadlezne/",
+   "title": "NBS o Alta banci: Svi zaposleni, time i viceguverneri, imali obavezu da prate rad oblasti kojima rukovode i o nepravilnostima bez odlaganja obaveste nadležne",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/vesti/nbs-odluke-u-vezi-sa-alta-bankom-donete-na-osnovu-cinjenica-i-dokumentacije/",
+   "title": "NBS: Svi zaposleni imali obavezu da prate rad oblasti kojima rukovode i da o nepravilnostima odmah obaveste nadležne",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -88,17 +101,17 @@
  "hidden": false,
  "score_at_pub": 5.108,
  "image": {
-  "src": "foto/ministarstvo-finansija.jpg",
+  "src": "foto/narodna-banka.jpg",
   "credit": "Wikimedia Commons / Fred Romero from Paris, France / CC BY 2.0",
   "ilustracija": true,
   "local": true,
-  "alt": "NBS o Alta banci: odluka o oduzimanju dozvole zasnovana na činjenicama, krivične prijave podnete",
+  "alt": "Zgrada Narodne banke Srbije",
   "fokus": null,
   "kvalitet": {
    "ok": true,
    "w": 1600,
    "h": 1067,
-   "ostrina": 4227.6,
+   "ostrina": 9255.8,
    "razlog": ""
   }
  },
@@ -111,5 +124,6 @@
   "info": {}
  },
  "novo_od_pisanja": 3,
- "boost": 1.24
+ "boost": 1.24,
+ "zakljucano": true
 }
