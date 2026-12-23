@@ -18,7 +18,7 @@ from markupsafe import Markup
 from PIL import Image
 
 from .fokus import stil as _fokus_stil
-from . import kopije, pravila, rank, widgets
+from . import kopije, pravila, rank, tisina, widgets
 from .config import Config
 from .cluster import COMMON as _COMMON
 from .util import age_hours, fold, now_utc, broken_body, paragraphs, parse_iso, quotes, slugify, sr_date, stems
@@ -61,7 +61,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         a["_time"] = f"{dt.day}. {SR_MON_SHORT[dt.month - 1]} {dt:%H:%M}"
         a["_date_long"] = sr_date(dt) + f" u {dt:%H:%M}"
         a["_minutes"] = max(1, round(sum(len(p.split()) for p in [a["lead"]] + a["body"]) / 200))
-    tiho = [a for a in visible if pravila.blokira(a)]
+    # izborna tišina: stranica već objavljene vesti ostaje na svom linku, ali je nema u listama, pretrazi i feedovima
+    tiho = [a for a in visible if pravila.blokira(a) or tisina.skloni_sa_naslovne(a)]
     if tiho:
         _t = {id(a) for a in tiho}
         visible = [a for a in visible if id(a) not in _t]
@@ -113,7 +114,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
 
     w = {"kurs": widgets.kurs() if live_widgets else [], "vreme": widgets.vreme() if live_widgets else None, "gorivo": widgets.gorivo() if live_widgets else None,
          "trzista": widgets.trzista() if live_widgets else [], "fudbal": widgets.fudbal() if live_widgets else []}
-    videos = [dict(v) for v in (state.get("videos") or []) if not v.get("skip") and v.get("live") != "upcoming" and not pravila.blokira(v)]
+    videos = [dict(v) for v in (state.get("videos") or []) if not v.get("skip") and v.get("live") != "upcoming" and not pravila.blokira(v)
+              and not tisina.snimak_zabranjen(v)]
     if any("naslov" in v for v in videos):
         videos = [v for v in videos if "naslov" in v]
     today_d = now.date()
@@ -173,7 +175,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     from .xposts import excluded as _x_excluded
     _xskip = _x_excluded()
     _xprof = (state.get("x") or {}).get("profil", {})
-    xposts = [dict(p) for p in (state.get("x") or {}).get("posts", []) if p.get("prikazi") and p["x"].lower() not in _xskip and not pravila.blokira(p)]
+    xposts = [dict(p) for p in (state.get("x") or {}).get("posts", []) if p.get("prikazi") and p["x"].lower() not in _xskip and not pravila.blokira(p)
+              and not tisina.objava_zabranjena(p)]
     xposts.sort(key=lambda p: p["published"], reverse=True)
     for p in xposts:
         p["img"] = (_xprof.get(p["x"].lower()) or {}).get("img", "")
@@ -234,6 +237,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
             tot = sum(p["rezultat"]) or 1
             p["_pct"] = [round(100 * n / tot) for n in p["rezultat"]]
             p["_ukupno"] = sum(p["rezultat"])
+    if tisina.aktivna():     # ni otvorene ankete ni njihovi rezultati u izbornoj tišini
+        polls = []
     poll_now = next((p for p in polls if p["_otvorena"]), None) if api else None
     base_ctx["anketa"] = poll_now
     base_ctx["ankete_api"] = api
@@ -413,7 +418,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         render("article.html", a["_url"], a=a, related=rel, active=a["section"], title=a.get("seo_title") or a["headline"], vid=a.get("_video"))
     for a in tiho:
         a["_people"], a["_x"], a["_video"], a["_mediji"] = [], [], None, None
-        render("article.html", a["_url"], a=a, related=[], active=a["section"], title=a["headline"], vid=None, noindex=True)
+        render("article.html", a["_url"], a=a, related=[], active=a["section"], title=a["headline"], vid=None, noindex=pravila.blokira(a))
 
     # Sakrivene kopije: stari link (Instagram, X, Google) vodi na pravu vest umesto na stranicu 404
     _svi, _javni = {a["id"]: a for a in articles}, {id(a) for a in visible}

@@ -16,7 +16,7 @@ import time
 from datetime import timedelta
 from zoneinfo import ZoneInfo
 
-from . import build, cluster, config, fetch, kopije, medijske, pravila, provera, rank, store, prati
+from . import build, cluster, config, fetch, kopije, medijske, pravila, provera, rank, store, prati, tisina
 from .images import Images
 from .telegram import Telegram, handle_commands
 from .util import age_hours, broken_body, fold, now_utc, paragraphs, parse_iso, quotes, sentence_case_caps, slugify
@@ -276,6 +276,17 @@ def main() -> None:
             if p.name.lower() == "readme.md":
                 continue
             posts.append({"text": p.read_text(encoding="utf-8"), "photo": None, "file": p})
+        # autorski tekst o izborima stigao u tišini ne propada: čeka zatvaranje biračkih mesta
+        if tisina.aktivna():
+            ceka = [p for p in posts if tisina.razlog("", "", p["text"])
+                    or tisina.razlog(p["text"].strip().split("\n")[0], p["text"][:400])]
+            posts = [p for p in posts if p not in ceka]
+            for p in ceka:
+                if not p.get("file"):         # fajl iz inbox-a ostaje na svom mestu
+                    state.setdefault("tisina_red", []).append({"text": p["text"], "photo": p.get("photo")})
+                    tg.reply("Izborna tišina: tekst je sačuvan i izlazi po zatvaranju biračkih mesta.")
+        else:
+            posts += state.pop("tisina_red", None) or []
         for post in posts:
             out = writer.owner(post["text"])
             if not out:
@@ -383,7 +394,7 @@ def main() -> None:
         cutoff = (now - timedelta(days=5)).isoformat()
         for k in [k for k, v in seen.items() if v < cutoff]:
             del seen[k]
-        fresh = [it for it in items if it["link"] not in seen and not pravila.blokira(it)]
+        fresh = [it for it in items if it["link"] not in seen and not pravila.blokira(it) and not tisina.izvor_zabranjen(it)]
 
         # 4. Grupisanje i rangiranje
         clusters = cluster.cluster_items(fresh)
@@ -452,7 +463,7 @@ def main() -> None:
                 names.add(it["source_name"])
             pub = now.isoformat() if live else c["latest"]
             a = make_article(out, "vest", cfg, articles, srcs[:naj_izvora], pub)
-            if pravila.blokira(a):
+            if pravila.blokira(a) or tisina.zabranjeno(a):
                 continue
             a["score_at_pub"] = score
             a["image"] = images.choose(a, out)
@@ -483,7 +494,7 @@ def main() -> None:
                         texts[it["link"]] = fetch.fulltext(it["link"])
                 pc = {"items": [prev] + add[:5], "sources": e["sources"]}
                 out = writer.news(pc, texts)
-                if not out or out.get("preskoci") or not out.get("pasusi") or pravila.blokira(out):
+                if not out or out.get("preskoci") or not out.get("pasusi") or pravila.blokira(out) or tisina.zabranjeno(out):
                     continue
                 e["headline"] = (out.get("naslov") or e["headline"]).strip()
                 e["headline"] = e["headline"][:1].upper() + e["headline"][1:]
@@ -533,7 +544,7 @@ def main() -> None:
         # 5d. Praćeni tekstovi: autorski i istraživački dobijaju dodatak kad izađe
         # nova vest o istoj temi. Obične vesti ovo ne koriste, njih već dopunjuje
         # korak 5b. Autorski nacrt ne ide uživo, nego u red za odobrenje.
-        if live:
+        if live and not tisina.aktivna():
             try:
                 dnevnik_prati = prati.prodji(cfg, w, articles, items, store.save_article)
                 if dnevnik_prati:
@@ -554,7 +565,7 @@ def main() -> None:
                 base = cands[0]
                 rel = [x for x in cands[1:] if set(fold(" ".join(x["tags"])).split()) & set(fold(" ".join(base["tags"])).split())]
                 out = writer.analysis(base, rel)
-                if out and not out.get("preskoci"):
+                if out and not out.get("preskoci") and not tisina.zabranjeno(out):
                     a = make_article(out, "analiza", cfg, articles, base["sources"][:4], now.isoformat())
                     a["analysis_of"] = base["id"]
                     a["image"] = images.choose(a, out)
@@ -572,7 +583,7 @@ def main() -> None:
             cands.sort(key=lambda a: -len(a["sources"]))
             if cands:
                 out = writer.media(cands[0])
-                if out and not out.get("preskoci"):
+                if out and not out.get("preskoci") and not tisina.zabranjeno(out):
                     out["rubrika"] = "mediji" if "mediji" in cfg.rubrike else out.get("rubrika")
                     m = make_article(out, "analiza", cfg, articles, cands[0]["sources"][:12], now.isoformat())
                     m["media_of"] = cands[0]["id"]
@@ -597,7 +608,7 @@ def main() -> None:
             cands.sort(key=lambda a: -(usluzna(a) + rank.article_score(a, cfg, {})))
             if cands:
                 out = writer.objasnjenje(cands[0])
-                if out and not out.get("preskoci"):
+                if out and not out.get("preskoci") and not tisina.zabranjeno(out):
                     e = make_article(out, "vest", cfg, articles, cands[0]["sources"][:6], now.isoformat())
                     e["explainer_of"] = cands[0]["id"]
                     e["format"] = "objasnjenje"

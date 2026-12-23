@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+from . import tisina
 from .util import age_hours, now_utc, parse_iso
 
 log = logging.getLogger("prestonica")
@@ -52,8 +53,11 @@ def run(cfg, state: dict, articles: list[dict], writer, live: bool) -> None:
     days = float(ac.get("trajanje_dana", 3))
     have = {p["id"] for p in polls}
 
+    # u izbornoj tišini nema novih anketa; ankete redakcije čekaju u redu do zatvaranja biračkih mesta
+    tiho = tisina.aktivna()
+
     # 1. ankete redakcije (Telegram), uvek imaju prednost
-    for q in state.pop("ankete_red", []) or []:
+    for q in ([] if tiho else state.pop("ankete_red", []) or []):
         p = _new(q["pitanje"], q["opcije"], q.get("dana", days), "redakcija")
         while p["id"] in have:
             p["id"] += "x"
@@ -65,7 +69,7 @@ def run(cfg, state: dict, articles: list[dict], writer, live: bool) -> None:
     last = max((parse_iso(p["start"]) for p in polls), default=None)
     hour = now_utc().astimezone(ZoneInfo("Europe/Belgrade")).hour
     due = last is None or (now_utc() - last).total_seconds() > float(ac.get("nova_svakih_sati", 24)) * 3600
-    if live and due and hour >= int(ac.get("od_sata", 7)) and hasattr(writer, "poll"):
+    if live and due and not tiho and hour >= int(ac.get("od_sata", 7)) and hasattr(writer, "poll"):
         arts = [a for a in articles if a["kind"] == "vest" and not a.get("hidden") and age_hours(a["published"]) < 24]
         arts.sort(key=lambda a: (-int(a.get("importance") or 0), a["published"]))
         recent_q = [p["pitanje"] for p in polls[-10:]]
@@ -79,7 +83,7 @@ def run(cfg, state: dict, articles: list[dict], writer, live: bool) -> None:
     # 2b. ista anketa i na X-u (nalog @Prestonicars), jednom po anketi
     try:
         from . import objave_x
-        for p in polls[-3:]:
+        for p in ([] if tiho else polls[-3:]):
             if live and parse_iso(p["kraj"]) > now_utc():
                 objave_x.post_poll(cfg, state, p)
     except Exception as e:

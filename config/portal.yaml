@@ -149,6 +149,18 @@ ankete:
   nova_svakih_sati: 24         # novo pitanje dana jednom dnevno
   od_sata: 7
 
+# Izborna tišina (Daniel, 23.12.2026): portal, X i TV kanal bez stranačkih izjava, poziva na glasanje i procena rezultata
+# (engine/tisina.py, tv/tisina.py). Vreme je po Beogradu. Posle "do" sve se samo vraća; za sledeće izbore promeni datume i kandidate.
+izborna_tisina:
+  od: "2026-12-25T00:00"
+  do: "2026-12-27T20:00"
+  priprema_minuta: 40          # portal počinje toliko ranije: osvežavanje je na 15 minuta i ume da kasni
+  kandidati: [Bogoljub Karić, Ivica Dačić, Radomir Saičić]     # ne pominju se ni u vestima koje nisu o izborima
+  stranke: [SNS, SPS, SSP, NPS, NLS, DS, PSG, ZLF, DSS, SRS, naprednjaci, naprednjaka, naprednjacima, socijalisti, radikali, srpska napredna stranka,
+            srpske napredne stranke, socijalistička partija, socijalističke partije, narodni pokret srbije, narodnog pokreta srbije,
+            novo lice srbije, stranka slobode i pravde, stranke slobode i pravde, kreni-promeni, zeleno-levi front, dveri, demokratska stranka,
+            demokratske stranke, srpska radikalna stranka, studentska lista, studentske liste, studentsku listu, opozicija, vladajuća stranka]
+
 # Komentari (Hyvor Talk, uz odobrenje redakcije). Prazno = komentari isključeni.
 komentari:
   hyvor_website_id: "16803"

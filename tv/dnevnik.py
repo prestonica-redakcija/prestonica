@@ -26,6 +26,8 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+import tisina as IT
+
 from fokus import fokus
 
 # Prijava na YouTube (kolačići posebnog naloga), jer YouTube blokira servere iz data centara kao „robote”
@@ -534,7 +536,7 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
                      for i, v in enumerate(V))
     st = "\n".join(f"{s['id']} | {s['kanal']} | {s['naslov']}" for s in S) or "(nema)"
     izg = ", ".join(f"{k} -> {v}" for k, v in IZGOVOR.items() if k.isupper())
-    pr = PRAVILA.format(izgovor=izg)
+    pr = PRAVILA.format(izgovor=izg) + (IT.PRAVILO if IT.aktivna() else "")
     sc = _pitaj(claude, ZADATAK.format(datum=datum_tekst(sad), datum_govor=datum_tekst(sad), pravila=pr, vesti=vt, snimci=st,
                                vreme_govor=_sledeci_govor(vreme)), model, 16000)
     if not sc or not sc.get("price"):

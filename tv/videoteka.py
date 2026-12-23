@@ -43,6 +43,7 @@ import requests
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import tisina as IT  # noqa: E402
 import dnevnik as DN  # noqa: E402  ytdlp() i ff_proxy() sa proxy-jem
 from naslov import Naslov  # noqa: E402  Google dozvola (/data/yt-oauth.json)
 
@@ -1402,6 +1403,9 @@ def petlja():
             pronadjeno = time.time()
             pronadji(st, k)
             sacuvaj(st)
+        if IT.aktivna():             # izborna tišina: snimci događaja čekaju zatvaranje biračkih mesta
+            time.sleep(600)
+            continue
         dan = sad().astimezone(TZ).date().isoformat()
         st["dan"] = {d: v for d, v in st["dan"].items() if d >= (sad() - timedelta(days=7)).astimezone(TZ).date().isoformat()}
         x = sledeci(st, k)
