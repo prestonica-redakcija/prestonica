@@ -41,7 +41,7 @@
   "barič šteta privreda"
  ],
  "published": "2026-12-23T14:07:01.879035+00:00",
- "updated": "2026-12-23T14:07:01.879035+00:00",
+ "updated": "2026-12-23T14:22:05.341349+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -54,11 +54,18 @@
    "url": "https://beta.rs/content/258210-privredna-komora-srbije-ponudila-prostor-na-terazijama-privrednicima-iz-barica",
    "title": "Privredna komora Srbije ponudila prostor na Terazijama privrednicima iz Bariča",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4457018-pks-otvara-vrata-privrednicima-iz-barica-poslovni-prostor-na-terazijama-za-firme-pogodjene-eksplozijom",
+   "title": "PKS otvara vrata privrednicima iz Bariča: Poslovni prostor na Terazijama za firme pogođene eksplozijom",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Privredna komora Srbije ponudila poslovni prostor na Terazijama privrednicima Bariča",
-  "Privredna komora Srbije ponudila prostor na Terazijama privrednicima iz Bariča"
+  "Privredna komora Srbije ponudila prostor na Terazijama privrednicima iz Bariča",
+  "PKS otvara vrata privrednicima iz Bariča: Poslovni prostor na Terazijama za firme pogođene eksplozijom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,7 +76,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "PKS nudi poslovni prostor u Beogradu privrednicima iz Bariča pogođenim eksplozijom",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 788,
+   "ostrina": 3267.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -78,5 +92,7 @@
   "t": "2026-12-23T14:10:06.338040+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

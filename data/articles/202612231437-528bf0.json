@@ -36,7 +36,7 @@
   "esdnevnik krivična prijava"
  ],
  "published": "2026-12-23T13:37:18.026401+00:00",
- "updated": "2026-12-23T14:07:01.879035+00:00",
+ "updated": "2026-12-23T14:22:05.341349+00:00",
  "sources": [
   {
    "name": "N1",
@@ -55,12 +55,19 @@
    "url": "https://nova.rs/vesti/hronika/policija-identifikovala-maloletnika-osumnjicenog-za-upad-u-naloge-na-platformi-ednevnik/",
    "title": "Policija identifikovala maloletnika osumnjičenog za upad u naloge na platformi eDnevnik",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/308860/mup-identifikovan-maloletnik-osumnjicen-za-neovlascen-pristup-ednevniku/vest",
+   "title": "MUP: Identifikovan maloletnik osumnjičen za neovlašćen pristup eDnevniku",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Maloletnik hakovao esDnevnik",
   "MUP: Rasvetljen slučaj upada u EsDnevnik, krivična prijava protiv maloletnika",
-  "Policija identifikovala maloletnika osumnjičenog za upad u naloge na platformi eDnevnik"
+  "Policija identifikovala maloletnika osumnjičenog za upad u naloge na platformi eDnevnik",
+  "MUP: Identifikovan maloletnik osumnjičen za neovlašćen pristup eDnevniku"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +95,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
