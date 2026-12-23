@@ -21,6 +21,7 @@ import os
 import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
@@ -128,16 +129,37 @@ def prepis(vid: str):
             "pocetak": (d / "pocetak.txt").read_text().strip() if (d / "pocetak.txt").exists() else ""}
 
 
+def kasnjenje(f: Path) -> float:
+    """Koliko slika u delu počinje posle početka fajla. Kod snimaka sa sajta Skupštine zvuk u istom delu ide ~6 s ranije."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=start_time:stream=codec_type,start_time",
+                        "-of", "json", str(f)], capture_output=True, text=True, timeout=60)
+    try:
+        d = json.loads(r.stdout)
+        v = next(float(x["start_time"]) for x in d["streams"] if x.get("codec_type") == "video")
+        return max(0.0, v - float(d["format"]["start_time"]))
+    except Exception:
+        return 0.0
+
+
 def lokalno(vid: str, od: float, do: float, izlaz: Path, zvuk: bool) -> bool:
-    dl = [(t, f) for t, dur, f in delovi(vid) if t + dur >= od and t <= do]
-    if not dl:
+    # 12 s rezerve sa obe strane: zvuk i slika istog trenutka mogu biti u susednim delovima
+    dl = [(t, dur, f) for t, dur, f in delovi(vid) if t + dur >= od - 12 and t <= do + 12]
+    if not any(t + dur >= od and t <= do for t, dur, _ in dl):
         return False
+    # Trajanje mora da piše uz svaki deo. Bez njega ffmpeg uzme zbir slike i zvuka (~16 s umesto 10), pa isečak
+    # na svakom delu zapne i izgubi zvuk (23.12, konferencija Studentske liste). Razlika kašnjenja drži sliku na
+    # vremenskoj osi spiska i kad se kašnjenje promeni (početak snimanja, nastavak posle prekida).
+    with ThreadPoolExecutor(4) as ex:
+        ka = list(ex.map(kasnjenje, [f for _, _, f in dl]))
+    sledece = ka[1:] + ka[-1:]
     lista = IZLAZ / "lista.txt"
-    lista.write_text("".join(f"file '{f}'\n" for _, f in dl))
+    lista.write_text("ffconcat version 1.0\n" + "".join(
+        f"file '{f}'\nduration {dur + k0 - k1:.6f}\n" for (_, dur, f), k0, k1 in zip(dl, ka, sledece)))
+    pocetak = max(0.0, od - dl[0][0] + ka[0])
     k = ["-vn", "-ac", "1", "-ar", "16000", "-c:a", "aac", "-b:a", "64k"] if zvuk else \
         ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart"]
     r = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista),
-                        "-ss", f"{max(0.0, od - dl[0][0]):.2f}", "-t", f"{do - od:.2f}", *k, str(izlaz)],
+                        "-ss", f"{pocetak:.2f}", "-t", f"{do - od:.2f}", *k, str(izlaz)],
                        capture_output=True, text=True, timeout=1800)
     lista.unlink(missing_ok=True)
     if r.returncode:
