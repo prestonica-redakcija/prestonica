@@ -68,7 +68,15 @@
   "src": "foto/beograd-fasada.jpg",
   "credit": "Pexels / Zehra Aynacı",
   "ilustracija": true,
-  "local": true
+  "local": true,
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 1308.5,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -81,8 +89,8 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-23T17:10:43.808347+00:00",
-  "n": 1,
+  "t": "2026-12-23T17:26:28.414911+00:00",
+  "n": 2,
   "info": {}
  }
 }
