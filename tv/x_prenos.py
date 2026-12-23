@@ -7,6 +7,9 @@ X izvor "Prestonica TV server" (X Media Studio). X sam ne pušta prenos: kad sig
 
 Tajna: X_STREAM_KEY (ključ izvora; ne loguje se). Bez nje ćuti. X_PRENOSI = regex za izvore (podrazumevano
 Skupština i Grad Beograd), X_PRENOSI=0 isključuje.
+
+X_UVEK=da (podrazumevano, Daniel 23.12.2026): ceo program ide na X 24/7, pa jedan "Go Live" u Live Studiju
+važi trajno i svaki odbor je na X-u bez ičijeg klika. X_UVEK=ne vraća slanje samo za vreme događaja.
 """
 from __future__ import annotations
 
@@ -25,6 +28,7 @@ ADRESA = os.environ.get("X_RTMP_URL", "rtmps://a.live.x.com/x").rstrip("/")
 UDP = os.environ.get("X_UDP", "udp://127.0.0.1:5001")
 FILTER = os.environ.get("X_PRENOSI", r"skup[sš]tin|grad beograd|^rucno-|^skupstina-")
 POSLE = int(os.environ.get("X_POSLE", "600"))
+UVEK = (os.environ.get("X_UVEK") or "da").lower() in ("da", "1", "true")
 NTFY = os.environ.get("NTFY_TEMA", "prestonica-uzivo-c213e4ef")   # obaveštenje na telefon (aplikacija ntfy); "0" isključuje   # kratka pauza u sednici ne prekida X prenos
 
 
@@ -65,6 +69,9 @@ class XPrenos:
              "-f", "flv", f"{ADRESA}/{KLJUC}"],
             stdout=subprocess.DEVNULL, stderr=open(PODACI / "x-prenos.log", "ab"))
         self.za = izvor.get("id")
+        if UVEK:
+            log.info("X: šaljem ceo program na X (stalni prenos)")
+            return
         log.info("X: šaljem prenos %s na X (u Live Studio pritisnuti Go Live)", self.za)
         obavesti("Uživo na X: pritisni Go Live", f"{izvor.get('naslov') or izvor.get('kratko') or 'Prenos'}: "
                  "signal je na izvoru „Prestonica TV server”. Otvori Live Studio, New Livestream, Go Live.")
@@ -82,6 +89,12 @@ class XPrenos:
     def korak(self, uzivo: dict | None):
         """Poziva režija u svakom krugu sa trenutnim izvorom uživo (ili None)."""
         sad = time.time()
+        if UVEK and KLJUC and FILTER != "0":
+            if not self.radi():
+                if self.p is not None:
+                    log.info("X: ffmpeg stao (kod %s), ponovo", self.p.returncode)
+                self._pokreni(uzivo or {"id": "program"})
+            return
         if ide_na_x(uzivo):
             self.poslednji = sad
             if not self.radi():
