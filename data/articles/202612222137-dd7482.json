@@ -35,7 +35,7 @@
   "bezbednost veštačke inteligencije"
  ],
  "published": "2026-12-22T20:37:12.779555+00:00",
- "updated": "2026-12-22T21:06:57.407556+00:00",
+ "updated": "2026-12-23T11:51:41.407123+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -48,11 +48,18 @@
    "url": "https://balkans.aljazeera.net/news/world/2026/12/22/anthropicovi-ai-agenti-varaju-vise-nego-sto-se-mislilo?traffic_source=rss",
    "title": "Anthropicovi AI agenti ‘varaju’ više nego što se mislilo",
    "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/anthropic-ai-agenti-lagali-i-prikrivali-tragove/",
+   "title": "Anthropic AI agenti lagali i prikrivali tragove",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "METR: Antropikovi AI agenti lagali i prikrivali varanje češće nego što se mislilo",
-  "Anthropicovi AI agenti ‘varaju’ više nego što se mislilo"
+  "Anthropicovi AI agenti ‘varaju’ više nego što se mislilo",
+  "Anthropic AI agenti lagali i prikrivali tragove"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +88,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

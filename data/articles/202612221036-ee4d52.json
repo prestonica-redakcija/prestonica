@@ -46,7 +46,7 @@
   "barič evakuisani meštani"
  ],
  "published": "2026-12-22T09:36:11.483121+00:00",
- "updated": "2026-12-23T10:06:45.366957+00:00",
+ "updated": "2026-12-23T11:51:41.407123+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -179,6 +179,24 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4456819-strucni-timovi-na-terenu-procena-upotrebljivosti-objekata-u-baricu-maloj-mostanici-i-mislodjinu",
    "title": "Stručni timovi na terenu: Procena upotrebljivosti objekata u Bariču, Maloj Moštanici i Mislođinu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/308800/tim-za-procenu-upotrebljivosti-objekata-nastavio-obilazak-barica-i-okolnih-mesta/vest",
+   "title": "Tim za procenu upotrebljivosti objekata nastavio obilazak Bariča i okolnih mesta",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/308802/u-baricu-nastavljena-popravka-ostecenih-kuca-pomazu-volonteri-ck-i-dobroboljci/vest",
+   "title": "U Bariču nastavljena popravka oštećenih kuća, pomažu volonteri CK i dobroboljci",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636387/nastavlja-se-popravka-ostecenih-objekata-u-baricu",
+   "title": "Pomažu volonteri Crvenog krsta i dobrovoljci: Nastavlja se popravka oštećenih objekata u Bariču",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -202,7 +220,10 @@
   "Glavaš: Podneto 686 prijava štete posle eksplozije u Bariču,pregledano 914 objekata",
   "GLAVAŠ: Podneto 686 prijava štete posle eksplozije u Bariču, pregledano 914 objekata",
   "Glavaš: Podneto 686 prijava štete posle eksplozije u Bariču, pregledano 914 objekata",
-  "Stručni timovi na terenu: Procena upotrebljivosti objekata u Bariču, Maloj Moštanici i Mislođinu"
+  "Stručni timovi na terenu: Procena upotrebljivosti objekata u Bariču, Maloj Moštanici i Mislođinu",
+  "Tim za procenu upotrebljivosti objekata nastavio obilazak Bariča i okolnih mesta",
+  "U Bariču nastavljena popravka oštećenih kuća, pomažu volonteri CK i dobroboljci",
+  "Pomažu volonteri Crvenog krsta i dobrovoljci: Nastavlja se popravka oštećenih objekata u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -243,7 +264,7 @@
    }
   }
  },
- "novo_od_pisanja": 5,
+ "novo_od_pisanja": 8,
  "boost": 1.6,
  "prepisano": "2026-12-22T15:50:28.594881+00:00",
  "verzija": 3
