@@ -43,17 +43,24 @@
   "italijanski mediji o šoškiću"
  ],
  "published": "2026-12-23T20:24:32.432613+00:00",
- "updated": "2026-12-23T20:24:32.432613+00:00",
+ "updated": "2026-12-23T20:40:18.530280+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/italijanski-mediji-o-soskicu/",
    "title": "Italijanski mediji: Izabrani srpski premijer Šoškić znalac kako iznutra rade javne ustanove",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/italijanski-listovi-izabrani-srpski-premijer-soskic-znalac-kako-iznutra-rade-javne-ustanove/",
+   "title": "Italijanski listovi: Izabrani srpski premijer Šoškić znalac kako iznutra rade javne ustanove",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Italijanski mediji: Izabrani srpski premijer Šoškić znalac kako iznutra rade javne ustanove"
+  "Italijanski mediji: Izabrani srpski premijer Šoškić znalac kako iznutra rade javne ustanove",
+  "Italijanski listovi: Izabrani srpski premijer Šoškić znalac kako iznutra rade javne ustanove"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,7 +71,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Dejan Šoškić mandatar nove vlade Srbije: italijanski mediji ga vide kao znalca javnih ustanova",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1088,
+   "ostrina": 4469.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "tZJ0h0B_EPo",
@@ -72,8 +86,8 @@
   "dodatno": [
    "BGqnJ4DmPVk"
   ],
-  "t": "2026-12-23T20:28:57.053143+00:00",
-  "n": 1,
+  "t": "2026-12-23T20:43:58.960778+00:00",
+  "n": 2,
   "info": {
    "tZJ0h0B_EPo": {
     "naslov": "Čupić poverio mandat Šoškiću, poručuje da je potreban finansijski stručnjak na čelu Vlade",
@@ -94,5 +108,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
