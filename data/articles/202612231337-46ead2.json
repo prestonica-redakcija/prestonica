@@ -45,7 +45,7 @@
   "nitro-hem bidgošć"
  ],
  "published": "2026-12-23T12:37:29.446163+00:00",
- "updated": "2026-12-23T13:37:18.026401+00:00",
+ "updated": "2026-12-23T16:36:42.797388+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -82,6 +82,24 @@
    "url": "https://www.telegraf.rs/vesti/svet/4457005-donald-tusk-povodom-eksplozije-u-baricu-nisam-naivan-nema-nigde-na-svetu-100-odsto-zastite-od-diverzija",
    "title": "Donald Tusk povodom eksplozije u Bariču: Nisam naivan, nema nigde na svetu 100 odsto zaštite od diverzija",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/308876/tusk-ne-postoji-zastita-od-napada-dronovima/vest",
+   "title": "Tusk: Ne postoji zaštita od napada dronovima",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10200824/donald-tusk-o-zastiti-od-dronova-posle-eksplozije-u-srbiji",
+   "title": "\"NISAM NAIVAN, SVI VIDIMO ŠTA SE DEŠAVA U SVETU!\" Donald Tusk o eksploziji u Srbiji i napadima dronovima: Ovo je sada pod posebnim nadzorom!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/296139/tusk-objasnio-da-nema-apsolutne-zastite-od-dronova/vest",
+   "title": "Poljska strahuje od dronova; \"Niko više nije naivan\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -90,7 +108,10 @@
   "Tusk povodom Bariča: Nisam naivan, nema nigde na svetu 100 odsto zaštite od diverzija",
   "Tusk o eksploziji u Srbiji i pretnjama Poljskoj: „Nisam naivan, svi vidimo šta se dešava u svetu“",
   "\"Nisam naivan, svi vidimo šta se dešava u svetu\": Tusk se oglasio o eksploziji u Bariču, evo šta je rekao",
-  "Donald Tusk povodom eksplozije u Bariču: Nisam naivan, nema nigde na svetu 100 odsto zaštite od diverzija"
+  "Donald Tusk povodom eksplozije u Bariču: Nisam naivan, nema nigde na svetu 100 odsto zaštite od diverzija",
+  "Tusk: Ne postoji zaštita od napada dronovima",
+  "\"NISAM NAIVAN, SVI VIDIMO ŠTA SE DEŠAVA U SVETU!\" Donald Tusk o eksploziji u Srbiji i napadima dronovima: Ovo je sada pod posebnim nadzorom!",
+  "Poljska strahuje od dronova; \"Niko više nije naivan\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -123,6 +144,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
