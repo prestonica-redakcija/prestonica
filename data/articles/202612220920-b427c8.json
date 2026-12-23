@@ -35,7 +35,7 @@
   "subvencije za navodnjavanje"
  ],
  "published": "2026-12-22T08:20:59.320601+00:00",
- "updated": "2026-12-23T07:07:14.836567+00:00",
+ "updated": "2026-12-23T08:07:13.217515+00:00",
  "sources": [
   {
    "name": "Južne vesti",
@@ -60,13 +60,20 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1683357/kurs-dinara-evro-dolar-nbs-najnovije-vesti",
    "title": "KURS DINARA ZA 23. DECEMBAR: Ovo su današnje vrednosti",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4456709-nbs-objavila-srednji-kurs-dinara-za-danas-23-decembar",
+   "title": "NBS objavila srednji kurs dinara za danas: 23. decembar",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Kuršumlija počela isplatu subvencija poljoprivrednicima, 365 gazdinstava dobilo podršku",
   "Počela isplata subvencija poljoprivrednicima u Kuršumliji, uslove ispunilo 365 zahteva",
   "Kuršumlija deli 24 miliona dinara poljoprivrednicima: Novac za 365 domaćinstava leže do 25. decembra",
-  "KURS DINARA ZA 23. DECEMBAR: Ovo su današnje vrednosti"
+  "KURS DINARA ZA 23. DECEMBAR: Ovo su današnje vrednosti",
+  "NBS objavila srednji kurs dinara za danas: 23. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +101,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
