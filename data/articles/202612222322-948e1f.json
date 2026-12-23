@@ -45,7 +45,7 @@
   "mmf ukrajina zajam"
  ],
  "published": "2026-12-22T22:22:18.022061+00:00",
- "updated": "2026-12-23T03:07:45.326888+00:00",
+ "updated": "2026-12-23T07:22:27.077054+00:00",
  "sources": [
   {
    "name": "B92",
@@ -64,12 +64,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4456590-najmanje-tri-osobe-povredjene-u-ruskom-napadu-na-kijev",
    "title": "Rusija opet udarila na Kijev: Povređene 3 osobe",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/308739/u-ruskom-raketnom-napadu-na-kijev-poginule-dve-osobe-20-povredeno/vest",
+   "title": "U ruskom raketnom napadu na Kijev poginule dve osobe, 20 povređeno",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Ukrajina pod žestokim udarima: Šestoro poginulih u Zaporožju; Rusija ne odustajeFOTO/VIDEO",
   "BRUTALNI RUSKI UDARI NA ZAPOROŽJE: Šest osoba poginulo, devet ranjeno! Grad granatiran gotovo tri sata!",
-  "Rusija opet udarila na Kijev: Povređene 3 osobe"
+  "Rusija opet udarila na Kijev: Povređene 3 osobe",
+  "U ruskom raketnom napadu na Kijev poginule dve osobe, 20 povređeno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +103,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
