@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4453790-ujutru-mraz-i-magla-a-onda-obrt-tokom-dana-pretezno-suncano-temperatura-i-do-15-stepeni": "2026-12-18T04:25:00.777032+00:00",
-  "https://www.kurir.rs/vesti/srbija/10194689/dz-nis-organizuje-besplatne-oftalmoloske-preglede": "2026-12-18T04:25:00.777032+00:00",
-  "https://www.kurir.rs/vesti/srbija/10193869/krstenje-odraslih-prirodni-put-u-pravoslavlje": "2026-12-18T04:25:00.777032+00:00",
   "https://www.telegraf.rs/sport/kosarka/4453890-nikola-jokic-imao-tripl-dabl-sa-izgubljenim-loptama-za-novi-poraz-denvera-posle-17": "2026-12-18T04:39:52.135789+00:00",
   "https://www.espreso.co.rs/vesti/beograd/1635412/iskljucenje-struje-za-18-decembar-2026": "2026-12-18T04:39:52.135789+00:00",
   "https://www.politico.eu/podcast/berlin-playbook-podcast/bundesrat-vs-afd-kommt-jetzt-das-verbotsverfahren/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": "2026-12-18T04:39:52.135789+00:00",
@@ -9144,7 +9141,9 @@
   "https://www.ozonpress.net/politika/predsednik-opstine-gornji-milanovac-lazov/": "2026-12-23T04:07:24.330772+00:00",
   "https://www.kurir.rs/vesti/srbija/10199370/loznica-usvojila-lokalni-akcioni-plan-za-upravljanje-migracijama": "2026-12-23T04:07:24.330772+00:00",
   "https://www.kurir.rs/vesti/beograd/10199312/savski-venac-organizuje-ng-carolije-i-dodelu-paketica-deci": "2026-12-23T04:22:23.221825+00:00",
-  "https://www.kurir.rs/vesti/srbija/10199306/buvljak-u-vranju-povoljna-kupovina-nedeljom": "2026-12-23T04:22:23.221825+00:00"
+  "https://www.kurir.rs/vesti/srbija/10199306/buvljak-u-vranju-povoljna-kupovina-nedeljom": "2026-12-23T04:22:23.221825+00:00",
+  "https://www.kurir.rs/vesti/beograd/10199323/bez-vode-danas-u-beogradu-vozdovac": "2026-12-23T04:37:17.221188+00:00",
+  "https://www.espreso.co.rs/vesti/beograd/1636158/iskljucenje-struje-za-23-decembar-2026": "2026-12-23T04:37:17.221188+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9155,12 +9154,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-22T13:46+00:00",
-   "novih": 10,
-   "ukupno": 14821,
-   "sekundi": 667.9
-  },
   {
    "vreme": "2026-12-22T14:00+00:00",
    "novih": 8,
@@ -9514,6 +9507,12 @@
    "novih": 1,
    "ukupno": 15106,
    "sekundi": 297.9
+  },
+  {
+   "vreme": "2026-12-23T04:42+00:00",
+   "novih": 0,
+   "ukupno": 15106,
+   "sekundi": 335.8
   }
  ],
  "licnosti_foto": {
@@ -10347,27 +10346,6 @@
    "skip": false,
    "viewers": null,
    "slug": "dimovic-petkovicu-sto-tako-niste-pricali-ranije-skupstina--izidwexlma"
-  },
-  {
-   "id": "rxRnOyrZ2Wg",
-   "title": "Petković: uhapšeno 68 ljudi iz srpskih institucija | Skupština",
-   "naslov": "Petković: uhapšeno 68 ljudi iz srpskih institucija | Skupština",
-   "kanal": "Prestonica",
-   "published": "2026-12-21T16:27:25+00:00",
-   "thumb": "https://i.ytimg.com/vi/rxRnOyrZ2Wg/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Prestonica | Petković: uhapšeno 68 ljudi iz srpskih institucija",
-   "tekst": [
-    "Prestonica | Petković: uhapšeno 68 ljudi iz srpskih institucija",
-    "Na sednici Odbora za Kosovo i Metohiju direktor Kancelarije za KiM Petar Petković rekao je da su na Kosovu i Metohiji uhapšena 68 lica koja rade u srpskim institucijama i da su zatvorena 132 objekta tih institucija.",
-    "Izvor: prenos Narodne skupštine Republike Srbije, 21. decembar 2026."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "petkovic-uhapseno-68-ljudi-iz-srpskih-institucija-skupstina-rxrnoyrz2wg"
   },
   {
    "id": "tcPuAmQJsU8",
@@ -12388,6 +12366,27 @@
     "izbori"
    ],
    "slug": "radomir-saicic-sest-dana-do-ponovne-pobede-poruka-studenata-w0trrpanqtg"
+  },
+  {
+   "id": "rxRnOyrZ2Wg",
+   "title": "Petković: uhapšeno 68 ljudi iz srpskih institucija | Skupština",
+   "naslov": "Petković: uhapšeno 68 ljudi iz srpskih institucija | Skupština",
+   "kanal": "Prestonica",
+   "published": "2026-12-21T16:27:25+00:00",
+   "thumb": "https://i.ytimg.com/vi/rxRnOyrZ2Wg/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Prestonica | Petković: uhapšeno 68 ljudi iz srpskih institucija",
+   "tekst": [
+    "Prestonica | Petković: uhapšeno 68 ljudi iz srpskih institucija",
+    "Na sednici Odbora za Kosovo i Metohiju direktor Kancelarije za KiM Petar Petković rekao je da su na Kosovu i Metohiji uhapšena 68 lica koja rade u srpskim institucijama i da su zatvorena 132 objekta tih institucija.",
+    "Izvor: prenos Narodne skupštine Republike Srbije, 21. decembar 2026."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "petkovic-uhapseno-68-ljudi-iz-srpskih-institucija-skupstina-rxrnoyrz2wg"
   },
   {
    "id": "7maslOKHAFY",
@@ -100388,7 +100387,7 @@
   "yt": "4kTLps2hzu8",
   "live": "none",
   "naslov": "Konferencija za novinare članova Odbora za zaštitu životne sredine 22.12.2026.",
-  "provereno": "2026-12-23T04:23:43.476103+00:00",
+  "provereno": "2026-12-23T04:38:39.386823+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-22T19:05:54+00:00",

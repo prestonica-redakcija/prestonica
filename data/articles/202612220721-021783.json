@@ -43,17 +43,24 @@
   "lajkovac bez struje"
  ],
  "published": "2026-12-22T06:21:23.187043+00:00",
- "updated": "2026-12-22T06:21:23.187043+00:00",
+ "updated": "2026-12-23T04:37:17.221188+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/vesti/beograd/4455872-danas-bez-struje-vise-delova-beograda-proverite-da-li-je-vasa-ulica-na-listi-iskljucenja",
    "title": "Danas bez struje više delova Beograda: Proverite da li je vaša ulica na listi isključenja",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/beograd/1636158/iskljucenje-struje-za-23-decembar-2026",
+   "title": "Vračar, Zvezdara, Surčin i Lazarevac: Koji delovi Beograda će danas biti bez struje?",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Danas bez struje više delova Beograda: Proverite da li je vaša ulica na listi isključenja"
+  "Danas bez struje više delova Beograda: Proverite da li je vaša ulica na listi isključenja",
+  "Vračar, Zvezdara, Surčin i Lazarevac: Koji delovi Beograda će danas biti bez struje?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,5 +91,7 @@
   "t": "2026-12-22T08:54:22.157405+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
