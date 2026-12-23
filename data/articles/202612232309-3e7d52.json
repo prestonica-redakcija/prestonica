@@ -42,7 +42,7 @@
   "pariz crvena zvezda evroliga"
  ],
  "published": "2026-12-23T22:09:42.087221+00:00",
- "updated": "2026-12-23T22:24:46.862969+00:00",
+ "updated": "2026-12-23T22:39:32.870392+00:00",
  "sources": [
   {
    "name": "Sportske.net",
@@ -73,6 +73,18 @@
    "url": "https://www.tanjug.rs/sport/kosarka/309008/kosarkasi-makabija-pobedili-efes-olimpija-savladala-pariz-u-evroligi/vest",
    "title": "Košarkaši Makabija pobedili Efes, Olimpija savladala Pariz u Evroligi",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10201064/leandro-bolmaro-jeziv-pad-na-glavu-doziveo-potres-mozga",
+   "title": "STRAŠNE SCENE U EVROLIGI: Bolmaro posle pada nepomično ležao na terenu - Olimpija se hitno oglasila",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1683669/molite-leandra-olimpija-oglasila-nakon-jezive-povrede-igraca",
+   "title": "\"Molite se za Leandra\": Olimpija se oglasila nakon jezive povrede igrača",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -80,7 +92,9 @@
   "OLIMPIJA NASTAVLJA DA MELJE: Pariz ispraćen stotkom - meč u senci jezive povrede Bolmara",
   "OLIMPIJA NASTAVLJA DA MELJE: Pariz ispraćen stotkom - meč u senci jezive povrede Bolmara",
   "Strašne scene u Evroligi: Bolmarova povreda bacila senku na pobedu Olimpije",
-  "Košarkaši Makabija pobedili Efes, Olimpija savladala Pariz u Evroligi"
+  "Košarkaši Makabija pobedili Efes, Olimpija savladala Pariz u Evroligi",
+  "STRAŠNE SCENE U EVROLIGI: Bolmaro posle pada nepomično ležao na terenu - Olimpija se hitno oglasila",
+  "\"Molite se za Leandra\": Olimpija se oglasila nakon jezive povrede igrača"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -109,6 +123,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
