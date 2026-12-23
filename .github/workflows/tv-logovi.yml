@@ -16,10 +16,4 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
-          ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cd /opt/prestonica/tv && docker compose logs --since 2026-12-23T16:30:00Z --timestamps tv 2>&1 | grep -E "Skupština|Konkurencija|uživo|Uživo|X:|događaj|Događaj|program|Program|ERROR|Traceback|WARNING" | grep -v -i "dbus\|gpu\|fontconfig" | tail -400
-            echo ===== konkurencija; docker compose exec -T tv sh -c "cat /data/konkurencija.json 2>/dev/null | head -c 3000"
-            echo; echo ===== snimci; docker compose exec -T tv sh -c "ls -ltd /data/snimak/*/ | head -15"
-            echo ===== video; docker compose exec -T tv sh -c "curl -s \"https://www.googleapis.com/youtube/v3/videos?part=snippet,liveStreamingDetails,contentDetails&id=vqRWQyqPaBA&key=\$YOUTUBE_API_KEY\" | head -c 2500"
-            echo; echo ===== nsrsSvi; docker compose exec -T tv sh -c "curl -s -m 20 https://videonet.co.rs/nsrsSvi.htm | sed -e \"s/<[^>]*>/ /g\" | tr -s \" \\n\" | tail -c 2500"
-            for f in nsPreds nsPreds2 nsKonf nsOstalo nsZasedanje; do printf "%s " $f; curl -s -o /dev/null -L -w "%{http_code} %{url_effective}\n" -m 20 "https://rrr.sz.xlcdn.com/?account=frametv&file=$f&type=live&service=wowza&protocol=https&output=playlist.m3u8"; done' \
-            | sed -E 's/(key=|xi-api-key[": ]+|live2\/|live\.x\.com\/x\/)[A-Za-z0-9_-]+/\1***/g'
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" 'cd /opt/prestonica/tv && docker compose exec -T tv sh -c "curl -s \"https://www.googleapis.com/youtube/v3/videos?part=liveStreamingDetails,contentDetails,status&id=vqRWQyqPaBA&key=\$YOUTUBE_API_KEY\""; docker compose logs --since 2026-12-23T14:00:00Z tv 2>&1 | grep -E "Skupština \(sajt\)" | tail -20' | sed -E 's/(key=)[A-Za-z0-9_-]+/\1***/g'
