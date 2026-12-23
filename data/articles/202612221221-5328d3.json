@@ -41,7 +41,7 @@
   "vremenska prognoza 7 dana"
  ],
  "published": "2026-12-22T11:21:01.088110+00:00",
- "updated": "2026-12-23T06:07:31.040710+00:00",
+ "updated": "2026-12-23T06:37:26.206725+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -78,6 +78,12 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/308724/u-srbiji-danas-umereno-do-potpuno-oblacno-i-hladnije/vest",
    "title": "U Srbiji danas umereno do potpuno oblačno i hladnije",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/danas-oblacno-i-hladnije-ponegde-kisa-i-magla/",
+   "title": "Danas oblačno i hladnije, ponegde kiša i magla",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -86,7 +92,8 @@
   "U Srbiji danas oblačno i hladnije",
   "Vreme danas oblačno i hladnije",
   "OD DANAS NAS ČEKA NAGLO ZAHLAĐENJE U SRBIJI! RHMZ objavio prognozu i izglede vremena za narednih 7 dana",
-  "U Srbiji danas umereno do potpuno oblačno i hladnije"
+  "U Srbiji danas umereno do potpuno oblačno i hladnije",
+  "Danas oblačno i hladnije, ponegde kiša i magla"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -114,6 +121,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }

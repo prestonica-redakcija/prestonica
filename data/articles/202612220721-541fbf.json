@@ -42,17 +42,24 @@
   "da li je sneg na putevima"
  ],
  "published": "2026-12-22T06:21:23.187043+00:00",
- "updated": "2026-12-22T06:21:23.187043+00:00",
+ "updated": "2026-12-23T06:37:26.206725+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/drustvo/308415/vozacima-se-savetuje-oprezna-voznja-zbog-moguce-magle-i-poledice/vest",
    "title": "Vozačima se savetuje oprezna vožnja zbog moguće magle i poledice",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4456665-srbija-se-probudila-u-magli-moguca-je-i-poledica",
+   "title": "Srbija se probudila u magli: Moguća je i poledica",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Vozačima se savetuje oprezna vožnja zbog moguće magle i poledice"
+  "Vozačima se savetuje oprezna vožnja zbog moguće magle i poledice",
+  "Srbija se probudila u magli: Moguća je i poledica"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,5 +86,7 @@
   "t": "2026-12-22T08:54:22.157405+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
