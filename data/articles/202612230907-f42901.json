@@ -44,7 +44,7 @@
   "barič eksplozija istraga"
  ],
  "published": "2026-12-23T08:07:13.217515+00:00",
- "updated": "2026-12-23T08:10:35.261252+00:00",
+ "updated": "2026-12-23T08:22:12.646832+00:00",
  "sources": [
   {
    "name": "B92",
@@ -69,13 +69,20 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4456710-u-urgentnom-centru-18-pacijenata-iz-barica-devetoro-sa-teskim-povredama",
    "title": "U Urgentnom centru 18 pacijenata iz Bariča, devetoro sa teškim povredama",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/308750/vasiljev-u-urgentnom-centru-18-pacijenata-iz-barica-devetoro-sa-teskim-povredama/vest",
+   "title": "Vasiljev: U Urgentnom centru 18 pacijenata iz Bariča, devetoro sa teškim povredama",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Najnovije informacije iz Urgentnog centra: Ovo je stanje povređenih u Bariču",
   "Najnovije informacije Narodne banke Srbije: Ovo je stanje sa kursnom listom",
   "Najnovije informacije o povređenima u eksploziji u Bariču: 18 osoba u Urgentnom, devetoro u teškom stanju",
-  "U Urgentnom centru 18 pacijenata iz Bariča, devetoro sa teškim povredama"
+  "U Urgentnom centru 18 pacijenata iz Bariča, devetoro sa teškim povredama",
+  "Vasiljev: U Urgentnom centru 18 pacijenata iz Bariča, devetoro sa teškim povredama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -86,14 +93,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Eksplozija u Bariču: u Urgentnom centru 18 povređenih, devetoro teško",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 6035.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-23T08:10:48.011668+00:00",
-  "n": 1,
+  "t": "2026-12-23T08:25:17.112167+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
