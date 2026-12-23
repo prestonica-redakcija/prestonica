@@ -72,7 +72,7 @@
   "studentska lista mandatar"
  ],
  "published": "2026-12-23T01:25:34.968489+00:00",
- "updated": "2026-12-23T15:27:29.982634+00:00",
+ "updated": "2026-12-23T15:51:54.052602+00:00",
  "sources": [
   {
    "name": "N1",
@@ -409,6 +409,30 @@
    "url": "https://www.telegraf.rs/4457028-oglasio-se-vucic-o-izboru-soskica-za-mandatara",
    "title": "Oglasio se Vučić o izboru Šoškića za mandatara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/308898/soskic-nova-vlada-bice-izabrana-neposredno-nakon-praznika/vest",
+   "title": "Šoškić: Nova vlada biće izabrana neposredno nakon praznika",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257903/soskic-ocekuje-vladu-neposredno-posle-praznika/vest",
+   "title": "Šoškić: Nova vlada Srbije biće formirana neposredno nakon praznika",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/296157/dejan-soskic-o-formiranju-vlade-srbije/vest",
+   "title": "Oglasio se Šoškić; Evo kada će biti formirana nova Vlada",
+   "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258220-soskic-nova-vlada-srbije-bice-izabrana-odmah-posle-praznika",
+   "title": "Šoškić: Nova Vlada Srbije biće izabrana odmah posle praznika",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -434,7 +458,11 @@
   "Ovako je Šoškić izabran za mandatara! Evo kako su glasali plenumi i kandidati Studentske liste u oba kruga",
   "Šoškić izabran za mandatara; Sutra novi sastanak Studentske liste i studenata – ovo je tema",
   "„Pred velikim izazovima“: Gardijan o Dejanu Šoškiću, koga je Studentski pokret predložio za mandatara",
-  "Rojters: Pred Šoškićem veliki izazovi, jedan od malobrojnih koji ima i podršku studenata i političko iskustvo"
+  "Rojters: Pred Šoškićem veliki izazovi, jedan od malobrojnih koji ima i podršku studenata i političko iskustvo",
+  "Šoškić: Nova vlada biće izabrana neposredno nakon praznika",
+  "Šoškić: Nova vlada Srbije biće formirana neposredno nakon praznika",
+  "Oglasio se Šoškić; Evo kada će biti formirana nova Vlada",
+  "Šoškić: Nova Vlada Srbije biće izabrana odmah posle praznika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -476,6 +504,6 @@
    }
   }
  },
- "novo_od_pisanja": 16,
+ "novo_od_pisanja": 21,
  "boost": 1.6
 }
