@@ -39,17 +39,31 @@
   "ko je dejan šoškić"
  ],
  "published": "2026-12-23T16:51:43.102949+00:00",
- "updated": "2026-12-23T16:51:43.102949+00:00",
+ "updated": "2026-12-23T17:06:58.303675+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/politika/soskic-zakon-o-lustraciji-u-prvoj-polovini-naredne-godine/",
    "title": "Šoškić: Zakon o lustraciji u prvoj polovini naredne godine",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/soskic-zakon-lustracija/",
+   "title": "Šoškić: Zakon o lustraciji u prvoj polovini naredne godine",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4457135-soskic-nova-vlada-posle-praznika-zakon-o-lustraciji-u-prvoj-polovini-godine",
+   "title": "Šoškić: Nova vlada posle praznika, zakon o lustraciji u prvoj polovini godine",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Šoškić: Zakon o lustraciji u prvoj polovini naredne godine"
+  "Šoškić: Zakon o lustraciji u prvoj polovini naredne godine",
+  "Šoškić: Zakon o lustraciji u prvoj polovini naredne godine",
+  "Šoškić: Nova vlada posle praznika, zakon o lustraciji u prvoj polovini godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,7 +74,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Šoškić očekuje da zakon o lustraciji bude usvojen u prvoj polovini naredne godine",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1088,
+   "ostrina": 4469.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -68,8 +89,8 @@
   "dodatno": [
    "DOFCFXxk5Rw"
   ],
-  "t": "2026-12-23T16:55:50.145706+00:00",
-  "n": 1,
+  "t": "2026-12-23T17:10:43.808347+00:00",
+  "n": 2,
   "info": {
    "DOFCFXxk5Rw": {
     "naslov": "Šoškić za Insajder o izboru ministara i formiranju nove vlade posle praznika",
@@ -78,5 +99,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

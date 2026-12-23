@@ -35,17 +35,24 @@
   "narodna banka srbije kurs"
  ],
  "published": "2026-12-23T08:22:12.646832+00:00",
- "updated": "2026-12-23T08:22:12.646832+00:00",
+ "updated": "2026-12-23T17:06:58.303675+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/308749/srednji-kurs-dinara-za-evro-danas-1178007-dinara-za-dolar-1103209/vest",
    "title": "Srednji kurs dinara za evro danas 117,8007 dinara, za dolar 110,3209",
    "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258226-devizni-kurs-evro-sutra-117-80-dinara",
+   "title": "Devizni kurs: Evro sutra 117,80 dinara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Srednji kurs dinara za evro danas 117,8007 dinara, za dolar 110,3209"
+  "Srednji kurs dinara za evro danas 117,8007 dinara, za dolar 110,3209",
+  "Devizni kurs: Evro sutra 117,80 dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,5 +79,7 @@
   "t": "2026-12-23T09:10:51.036371+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
