@@ -41,7 +41,7 @@
   "rusija novinar zatvor danas"
  ],
  "published": "2026-12-23T11:06:22.832246+00:00",
- "updated": "2026-12-23T11:21:18.689849+00:00",
+ "updated": "2026-12-23T12:37:29.446163+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -60,12 +60,19 @@
    "url": "https://n1info.rs/svet/osudjen-bivsi-novinar-radija-slobodna-evropa-na-13-godina-zatvora/",
    "title": "U Rusiji osuđen bivši novinar Radija Slobodna Evropa na 13 godina zatvora",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/slobodan-kascelan-osudjen-na-9-godina-i-tri-meseca-zatvora-u-crnoj-gori/",
+   "title": "Slobodan Kašćelan osuđen na 9 godina i tri meseca zatvora u Crnoj Gori: Najbliži saradnik Radoja Zvicera na robiji zbog Skaj poruka",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Rusiji na 13 godina zatvora osuđen bivši novinar Radija Slobodna Evropa",
   "Slobodan Kašćelan osuđen na devet godina i tri meseca zatvora: Sud uvažio Skaj poruke kao dokaz",
-  "U Rusiji osuđen bivši novinar Radija Slobodna Evropa na 13 godina zatvora"
+  "U Rusiji osuđen bivši novinar Radija Slobodna Evropa na 13 godina zatvora",
+  "Slobodan Kašćelan osuđen na 9 godina i tri meseca zatvora u Crnoj Gori: Najbliži saradnik Radoja Zvicera na robiji zbog Skaj poruka"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,7 +83,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Rusija: bivši saradnik Radija Slobodna Evropa osuđen na 13 godina zatvora zbog izdaje",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 1754,
+   "ostrina": 1049.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -86,6 +100,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

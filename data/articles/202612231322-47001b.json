@@ -40,7 +40,7 @@
   "mup uhapšeni prevara privrednici jug srbije"
  ],
  "published": "2026-12-23T12:22:01.569141+00:00",
- "updated": "2026-12-23T12:22:01.569141+00:00",
+ "updated": "2026-12-23T12:37:29.446163+00:00",
  "sources": [
   {
    "name": "Južne vesti",
@@ -53,11 +53,25 @@
    "url": "https://nova.rs/vesti/hronika/uhapsene-tri-osobe-zbog-prevare-teske-vise-od-21-milion-dinara/",
    "title": "Uhapšene tri osobe zbog prevare, oštetili privredno društvo za 21,7 miliona dinara",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/policija-u-krusevcu-uhapsila-tri-osobe/",
+   "title": "Uhapšene tri osobe u Kruševcu, prevarile više firmi i oštetile ih za 21,7 miliona dinara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10200502/uhapsena-trojka-zbog-prevare-steta-veca-od-21-milion-dinara",
+   "title": "UHAPŠENA TROJKA ZBOG MILIONSKE PREVARE! Lažno se predstavljali, uzimali robu i oštetili firmu i preduzetnike za 21,7 miliona dinara (video)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Uhapšene tri osobe – oštetili privrednike na jugu Srbije za preko 20 miliona dinara",
-  "Uhapšene tri osobe zbog prevare, oštetili privredno društvo za 21,7 miliona dinara"
+  "Uhapšene tri osobe zbog prevare, oštetili privredno društvo za 21,7 miliona dinara",
+  "Uhapšene tri osobe u Kruševcu, prevarile više firmi i oštetile ih za 21,7 miliona dinara",
+  "UHAPŠENA TROJKA ZBOG MILIONSKE PREVARE! Lažno se predstavljali, uzimali robu i oštetili firmu i preduzetnike za 21,7 miliona dinara (video)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,7 +82,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Uhapšene tri osobe zbog prevare u poslovanju, oštećeni za 21,7 miliona dinara",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 732,
+   "ostrina": 3815.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -77,5 +98,7 @@
   "t": "2026-12-23T12:25:35.720882+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
