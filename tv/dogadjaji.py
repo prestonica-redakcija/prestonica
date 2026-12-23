@@ -293,7 +293,7 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
 
     def _dovrsi_zatvaranje(self):
         """Ponovo zatvara prenose koje YouTube nije zatvorio. Prenos koji nikad nije bio uživo nema snimak,
-        pa ga brišemo (inače ostaje prazan „zakazan” video). Odustajemo posle 2 h."""
+        pa ga prebacujemo u privatne (inače ostaje prazan „zakazan” video). Odustajemo posle 2 h."""
         if not self.d["zatvori"]:
             return
         j = self._api("GET", "liveBroadcasts", params={"part": "status", "id": ",".join(list(self.d["zatvori"])[:50])})
@@ -308,8 +308,10 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
                                                                             "part": "status"})
                     log.info("Događaji: naknadno zatvoren prenos %s", bid)
                 elif bid not in {x["bid"] for x in self.d["dog"].values() if not x.get("kraj")}:
-                    self._api("DELETE", "liveBroadcasts", params={"id": bid})
-                    log.info("Događaji: obrisan prazan prenos %s (%s, nikad nije bio uživo)", bid, s)
+                    # sklanjamo ga sa kanala bez brisanja (pravilo: ništa se ne briše bez arhive)
+                    self._api("PUT", "videos", params={"part": "status"}, json={"id": bid, "status": {
+                        "privacyStatus": "private", "selfDeclaredMadeForKids": False}})
+                    log.info("Događaji: prazan prenos %s (%s, nikad nije bio uživo) prebačen u privatne", bid, s)
                 else:
                     continue
                 del self.d["zatvori"][bid]
