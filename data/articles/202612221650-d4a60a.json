@@ -42,7 +42,7 @@
   "ugrinovci policija tužilaštvo"
  ],
  "published": "2026-12-22T15:50:28.594881+00:00",
- "updated": "2026-12-23T08:07:13.217515+00:00",
+ "updated": "2026-12-23T09:51:54.174734+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -97,6 +97,12 @@
    "url": "https://nova.rs/vesti/hronika/snazna-eksplozija-u-ugrinovcima-napadaci-zoljom-pogodili-pogresnu-kucu/",
    "title": "Snažna eksplozija u Ugrinovcima: Napadači \"zoljom\" pogodili pogrešnu kuću",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4456803-raketni-napad-u-ugrinovcima-zolja-razornija-nego-sto-se-misli",
+   "title": "Raketni napad u Ugrinovcima: Zolja mnogo razornija nego što se misli, vlasnici pogođene kuće čudom preživeli",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -106,7 +112,8 @@
   "Ispaljen projektil na porodičnu kuću u Ugrinovcima",
   "SAZNAJEMO: Pogođena pogrešna kuća u Ugrinovcima, napadači „zoljom“ ciljali čoveka pod policijskom zaštitom",
   "Napadači „zoljom“ ciljali čoveka pod policijskom zaštitom! Pogođena pogrešna kuća u Ugrinovcima, policija na nogama",
-  "Snažna eksplozija u Ugrinovcima: Napadači \"zoljom\" pogodili pogrešnu kuću"
+  "Snažna eksplozija u Ugrinovcima: Napadači \"zoljom\" pogodili pogrešnu kuću",
+  "Raketni napad u Ugrinovcima: Zolja mnogo razornija nego što se misli, vlasnici pogođene kuće čudom preživeli"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -134,7 +141,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
- "boost": 1.32,
+ "novo_od_pisanja": 5,
+ "boost": 1.4,
  "zakljucano": true
 }
