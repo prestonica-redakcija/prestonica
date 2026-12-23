@@ -37,17 +37,31 @@
   "esdnevnik januar 2027"
  ],
  "published": "2026-12-23T13:37:18.026401+00:00",
- "updated": "2026-12-23T13:37:18.026401+00:00",
+ "updated": "2026-12-23T13:55:51.817999+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/ministarstvo-najkasnije-do-kraja-januara-svi-nastavnici-imace-pristup-elektronskom-dnevniku/",
    "title": "Ministarstvo: Najkasnije do kraja januara svi nastavnici imaće pristup elektronskom dnevniku",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/ministarstvo-prosvete-se-oglasilo-o-esdnevniku/",
+   "title": "Oglasilo se Ministarstvo prosvete o esDnevniku: Pristup prvo direktorima škola, nastavnicima do kraja januara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/ministarstvo-prosvete-zavrsene-tehnicke-pripreme-za-ponovni-rad-esdnevnika-sistem-bezbedan",
+   "title": "Ministarstvo prosvete: Završene tehničke pripreme za ponovni rad esDnevnika, sistem bezbedan",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Ministarstvo: Najkasnije do kraja januara svi nastavnici imaće pristup elektronskom dnevniku"
+  "Ministarstvo: Najkasnije do kraja januara svi nastavnici imaće pristup elektronskom dnevniku",
+  "Oglasilo se Ministarstvo prosvete o esDnevniku: Pristup prvo direktorima škola, nastavnicima do kraja januara",
+  "Ministarstvo prosvete: Završene tehničke pripreme za ponovni rad esDnevnika, sistem bezbedan"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,7 +72,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Ministarstvo prosvete: svi nastavnici imaće pristup esDnevniku najkasnije do kraja januara",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1030,
+   "ostrina": 2288.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -67,5 +88,7 @@
   "t": "2026-12-23T13:40:45.780292+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

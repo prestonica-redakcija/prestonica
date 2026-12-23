@@ -47,7 +47,7 @@
   "turska vesti danas"
  ],
  "published": "2026-12-22T06:36:12.057250+00:00",
- "updated": "2026-12-22T10:35:39.708276+00:00",
+ "updated": "2026-12-23T13:52:26.340102+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -72,13 +72,20 @@
    "url": "https://balkans.aljazeera.net/video/2026/12/22/u-konyi-se-srusila-sestospratnica-jedna-osoba-poginula?traffic_source=rss",
    "title": "U Konyi se srušila šestospratnica, jedna osoba poginula",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/296108/spanija-srusio-se-helikopter-za-sprecavanje-lavina-troje-mrtvih/vest",
+   "title": "Srušio se helikopter; Svi su poginuli",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Jedna osoba je poginula u urušavanju zgrade u Turskoj",
   "Urušila se zgrada u Turskoj: Ima mrtvih, u toku akcija spasavanja, angažovano 836 ljudi",
   "Srušila se zgrada u Turskoj: Ima mrtvih, tela su ispod ruševina; Velika akcija spasavanja u toku VIDEO",
-  "U Konyi se srušila šestospratnica, jedna osoba poginula"
+  "U Konyi se srušila šestospratnica, jedna osoba poginula",
+  "Srušio se helikopter; Svi su poginuli"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -107,6 +114,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

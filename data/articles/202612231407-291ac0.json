@@ -37,7 +37,7 @@
   "finska nato dron danas"
  ],
  "published": "2026-12-23T13:07:22.115186+00:00",
- "updated": "2026-12-23T13:37:18.026401+00:00",
+ "updated": "2026-12-23T13:52:26.340102+00:00",
  "sources": [
   {
    "name": "N1",
@@ -68,6 +68,18 @@
    "url": "https://www.tanjug.rs/svet/drustvo/308846/finsko-vazduhoplovstvo-oborilo-sumnjivu-bespilotnu-letelicu/vest",
    "title": "Finsko vazduhoplovstvo oborilo sumnjivu bespilotnu letelicu",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/296092/finska-digla-avione-sumnjiv-objekat-uleteo-u-vazduisni-prostor/vest",
+   "title": "Drama na istočnom krilu NATO-a; Dignuti borbeni avioni",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4457019-sumnjivi-dron-upao-u-finski-vazdusni-prostor-odmah-je-oboren",
+   "title": "Sumnjivi dron upao u finski vazdušni prostor: Odmah je oboren",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -75,7 +87,9 @@
   "Borbeni avioni oborili dron u vazdušnom prostoru Finske",
   "Drama na nebu iznad Finske: Oborena letelica za koju se sumnja da je dron",
   "UZBUNA NA ISTOČNOM KRILU NATO! Finski borbeni avioni oborili misterioznu letelicu, građanima izdato upozorenje",
-  "Finsko vazduhoplovstvo oborilo sumnjivu bespilotnu letelicu"
+  "Finsko vazduhoplovstvo oborilo sumnjivu bespilotnu letelicu",
+  "Drama na istočnom krilu NATO-a; Dignuti borbeni avioni",
+  "Sumnjivi dron upao u finski vazdušni prostor: Odmah je oboren"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +118,6 @@
   "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
