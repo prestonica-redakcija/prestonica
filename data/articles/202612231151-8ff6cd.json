@@ -34,7 +34,7 @@
   "da li je vazduh zagađen u beogradu"
  ],
  "published": "2026-12-23T10:51:32.292158+00:00",
- "updated": "2026-12-23T10:51:32.292158+00:00",
+ "updated": "2026-12-23T11:36:23.124726+00:00",
  "sources": [
   {
    "name": "N1",
@@ -47,11 +47,25 @@
    "url": "https://www.danas.rs/vesti/drustvo/zagadjen-vazduh-na-teritoriji-beograda/",
    "title": "Zagađen vazduh na teritoriji Beograda",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258196-zagaden-vazduh-na-teritoriji-beograda-prema-podacima-sajta-beoeko",
+   "title": "Zagađen vazduh na teritoriji Beograda prema podacima sajta Beoeko",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/296055/zagadjen-vazduh-u-beogradu-los-kvalitet-na-18-od-30-mernih-stanica/vest",
+   "title": "Zagađen vazduh, ponovo",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Zagađen vazduh na teritoriji Beograda",
-  "Zagađen vazduh na teritoriji Beograda"
+  "Zagađen vazduh na teritoriji Beograda",
+  "Zagađen vazduh na teritoriji Beograda prema podacima sajta Beoeko",
+  "Zagađen vazduh, ponovo"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,8 +89,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-23T11:24:50.572633+00:00",
-  "n": 3,
+  "t": "2026-12-23T11:40:15.356890+00:00",
+  "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
