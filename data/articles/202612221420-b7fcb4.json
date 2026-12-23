@@ -43,7 +43,7 @@
   "zakon o ministarstvima"
  ],
  "published": "2026-12-22T13:20:30.368011+00:00",
- "updated": "2026-12-22T16:35:40.305841+00:00",
+ "updated": "2026-12-23T09:36:57.461350+00:00",
  "sources": [
   {
    "name": "N1",
@@ -62,12 +62,26 @@
    "url": "https://www.espreso.co.rs/vesti/politika/1636254/dejan-soskic-o-mandataru-novoj-vladi-i-ostavci-djajica",
    "title": "\"Moj utisak je...\" Šoškić o izboru mandatara i pričama da ga sabotiraju - evo šta kaže o promeni načina glasanja!",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/295999/sta-kaze-ustav-kako-se-bira-nova-vlada/vest",
+   "title": "Ovo je procedura koja sledi prilikom izbora premijera i nove Vlade Srbije",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/jovanovic-soskic-mandatar-izbor/",
+   "title": "Jovanović o izboru Šoškića za mandatara: Veći deo javnosti to priželjkivao, prošao najdemokratskiju proceduru",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Šoškić: Pozitivan tok rasprave o mandataru, to je najdemokratskiji proces koji smo imali u istoriji naše zemlje",
   "\"MOJ UTISAK JE OPTIMISTIČAN\" Šoškić o izboru mandatara i pričama da ga sabotiraju: Evo šta kaže o promeni načina glasanja! - spomenuo i ostavku Đajića!",
-  "\"Moj utisak je...\" Šoškić o izboru mandatara i pričama da ga sabotiraju - evo šta kaže o promeni načina glasanja!"
+  "\"Moj utisak je...\" Šoškić o izboru mandatara i pričama da ga sabotiraju - evo šta kaže o promeni načina glasanja!",
+  "Ovo je procedura koja sledi prilikom izbora premijera i nove Vlade Srbije",
+  "Jovanović o izboru Šoškića za mandatara: Veći deo javnosti to priželjkivao, prošao najdemokratskiju proceduru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +108,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
