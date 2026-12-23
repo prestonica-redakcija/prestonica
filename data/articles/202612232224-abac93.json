@@ -57,7 +57,15 @@
   "src": "foto/beograd-dunav.jpg",
   "credit": "Pexels / Kelly",
   "ilustracija": true,
-  "local": true
+  "local": true,
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 788,
+   "ostrina": 3267.0,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -70,8 +78,8 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-23T21:28:13.776752+00:00",
-  "n": 1,
+  "t": "2026-12-23T21:43:36.258903+00:00",
+  "n": 2,
   "info": {}
  }
 }
