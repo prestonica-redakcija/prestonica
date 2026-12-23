@@ -40,17 +40,24 @@
   "akcija davanja krvi 23. decembar"
  ],
  "published": "2026-12-23T00:07:14.759474+00:00",
- "updated": "2026-12-23T00:07:14.759474+00:00",
+ "updated": "2026-12-23T04:07:24.330772+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10199679/dobrovoljno-davanje-krvi-danas-spisak-lokacija-u-srbiji",
    "title": "OVDE DANAS MOŽETE DATI KRV I NEKOME SPASITI ŽIVOT! Pogledajte spisak svih lokacija u Beogradu i Srbiji i radno vreme",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4456556-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv",
+   "title": "Vaše malo nekome znači mnogo: Evo gde danas možete dati krv",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "OVDE DANAS MOŽETE DATI KRV I NEKOME SPASITI ŽIVOT! Pogledajte spisak svih lokacija u Beogradu i Srbiji i radno vreme"
+  "OVDE DANAS MOŽETE DATI KRV I NEKOME SPASITI ŽIVOT! Pogledajte spisak svih lokacija u Beogradu i Srbiji i radno vreme",
+  "Vaše malo nekome znači mnogo: Evo gde danas možete dati krv"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,5 +91,7 @@
   "t": "2026-12-23T01:38:37.413399+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
