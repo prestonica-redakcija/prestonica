@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://biznis.telegraf.rs/info-biz/4453788-srednji-kurs-dinara-za-evro-u-petak-1177860-dinara": "2026-12-18T02:10:18.030577+00:00",
-  "https://www.kurir.rs/vesti/srbija/10194596/kako-je-vladimir-osvojio-nagradu-i-vratio-se-na-selo": "2026-12-18T02:10:18.030577+00:00",
   "https://www.telegraf.rs/vesti/srbija/4453778-uspesno-zavrsena-obuka-za-recne-diverzante-u-72-brigadi-za-specijalne-operacije": "2026-12-18T02:40:22.265784+00:00",
   "https://www.kurir.rs/vesti/srbija/10194610/grad-vranje-raspisao-konkurs-za-dodelu-nagrade-sveti-sava-za-2026-godinu": "2026-12-18T03:10:09.515412+00:00",
   "https://www.espreso.co.rs/svet/planeta/1635464/sistem-grejanja-u-danskoj": "2026-12-18T03:10:09.515412+00:00",
@@ -9141,7 +9139,9 @@
   "https://radar.nova.rs/politika/dejan-soskic-za-mandatara/": "2026-12-23T01:52:31.167050+00:00",
   "https://www.euronews.rs/svet/fokus/257639/sakara-otkrivena-grobnica-sina-ramzesa-ii/vest": "2026-12-23T02:07:24.390477+00:00",
   "https://www.telegraf.rs/4456555-cupic-primio-akreditivna-pisma-novoimenovanih-ambasadora-madjarske-i-grcke": "2026-12-23T02:07:24.390477+00:00",
-  "https://www.kurir.rs/vesti/srbija/10199379/zavrsen-likovni-konkurs-u-loznici": "2026-12-23T02:07:24.390477+00:00"
+  "https://www.kurir.rs/vesti/srbija/10199379/zavrsen-likovni-konkurs-u-loznici": "2026-12-23T02:07:24.390477+00:00",
+  "https://n1info.rs/biznis/ko-je-dejan-soskic-biografija/": "2026-12-23T02:22:42.581875+00:00",
+  "https://www.youtube.com/watch?v=BxvlNwSIvJU": "2026-12-23T02:22:42.581875+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9152,12 +9152,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-22T11:00+00:00",
-   "novih": 7,
-   "ukupno": 14748,
-   "sekundi": 579.0
-  },
   {
    "vreme": "2026-12-22T11:15+00:00",
    "novih": 3,
@@ -9511,6 +9505,12 @@
    "novih": 0,
    "ukupno": 15102,
    "sekundi": 449.8
+  },
+  {
+   "vreme": "2026-12-23T02:27+00:00",
+   "novih": 1,
+   "ukupno": 15103,
+   "sekundi": 334.2
   }
  ],
  "licnosti_foto": {
@@ -9664,6 +9664,25 @@
   }
  },
  "videos": [
+  {
+   "id": "qZvL7EmZ3wg",
+   "title": "NARODNA SKUPŠTINA UŽIVO: Odbor za zaštitu životne sredine, treća sednica… | 22. 12. 2026.",
+   "naslov": "NARODNA SKUPŠTINA UŽIVO: Odbor za zaštitu životne sredine, treća sednica… | 22. 12. 2026.",
+   "kanal": "Prestonica",
+   "published": "2026-12-23T02:16:36+00:00",
+   "thumb": "https://i.ytimg.com/vi/qZvL7EmZ3wg/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Uživo: Narodna skupština, 22. 12. 2026. u 11:58. Sednica Odbora za rad, socijalna pitanja, socijalnu uključenost i smanjenje siromaštva.",
+   "tekst": [
+    "Uživo: Narodna skupština, 22. 12. 2026. u 11:58. Sednica Odbora za rad, socijalna pitanja, socijalnu uključenost i smanjenje siromaštva."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "uzivo-treca-sednica-odbora-za-rad-sednica-odbora-za-rad-qzvl7emz3wg"
+  },
   {
    "id": "eRpY0BFjx_g",
    "title": "Dejan Šoškić izabran za mandatara, saznaju N1 i Vreme",
@@ -9999,25 +10018,6 @@
    "skip": false,
    "viewers": null,
    "slug": "krizmanic-pitao-ministarku-za-izvestaj-bez-datuma-skupstina-kt0jnimdav0"
-  },
-  {
-   "id": "qZvL7EmZ3wg",
-   "title": "NARODNA SKUPŠTINA UŽIVO: Odbor za zaštitu životne sredine, treća sednica… | 22. 12. 2026.",
-   "naslov": "NARODNA SKUPŠTINA UŽIVO: Odbor za zaštitu životne sredine, treća sednica… | 22. 12. 2026.",
-   "kanal": "Prestonica",
-   "published": "2026-12-22T10:58:06+00:00",
-   "thumb": "https://i.ytimg.com/vi/qZvL7EmZ3wg/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Uživo: Narodna skupština, 22. 12. 2026. u 11:58. Sednica Odbora za rad, socijalna pitanja, socijalnu uključenost i smanjenje siromaštva.",
-   "tekst": [
-    "Uživo: Narodna skupština, 22. 12. 2026. u 11:58. Sednica Odbora za rad, socijalna pitanja, socijalnu uključenost i smanjenje siromaštva."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "uzivo-treca-sednica-odbora-za-rad-sednica-odbora-za-rad-qzvl7emz3wg"
   },
   {
    "id": "TRGV85N8OF4",
@@ -10427,6 +10427,31 @@
    "skip": false,
    "viewers": null,
    "slug": "petrovic-banjska-je-pristini-dala-snazan-argument-skupstina-xkkg8slh-zm"
+  },
+  {
+   "id": "BxvlNwSIvJU",
+   "title": "Uživo: Izabran novi premijer Srbije - dobio je 277 glasova od 490",
+   "kanal": "Srbin.info",
+   "published": "2026-12-23T02:15:32+00:00",
+   "thumb": "https://i.ytimg.com/vi/BxvlNwSIvJU/hqdefault.jpg?v=6b2b2d28",
+   "live": "live",
+   "desc": "Ukoliko imate želju da podržite rad produkcije \"SRBIN.info\",  i „Centar”, donacije možete da uplatite i na sledeći način:\nU DINARIMA\n200-40751866-23 Banka Poštanska štedionica\n200-2623780101018-40 Banka Poštanska štedionica\n\nili putem PayPal ili Internet ili Kreditne karice:\nhttps://doniraj.srbin.info/ - UKOLIKO STE IZ SRBIJE\n\nU DEVIZAMA:\nIBAN: RS35200262378010100385, \nSWIFT: SBPORSBG,\n\nili putem PayPal ili Internet ili Kreditne karice:\nhttps://shop.srbin.info/en-eur - UKOLIKO STE IZ INOSTRANSTVA\n\nJednokratno ili mesečnom pretplatom:\nhttps://bit.ly/srbininfo-coffee\nKorisnik: Nibrs d.o.o\nSvrha uplate: Donacija za Srbin.info; \n\nMesečnom pretplatom, kliknite na linkove \n------------------------",
+   "spektar": "desnica",
+   "viewers": "180",
+   "naslov": "Izabran novi premijer Srbije, dobio 277 glasova od 490",
+   "opis": "Snimak prenosi uživo izbor novog premijera Srbije. Prema naslovu snimka, kandidat je dobio 277 glasova od ukupno 490.",
+   "tekst": [
+    "Snimak kanala Srbin.info prenosi uživo izbor novog premijera Srbije. Prema naslovu, za izbor je glasalo 277 od 490 glasova.",
+    "Opis snimka ne sadrži dodatne podatke o imenu izabranog premijera, sastavu vlade ni toku sednice."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "premijer Srbije",
+    "izbor premijera",
+    "glasanje",
+    "Srbin.info"
+   ],
+   "slug": "izabran-novi-premijer-srbije-dobio-277-glasova-od-490-bxvlnwsivju"
   },
   {
    "id": "SbErf08p6R8",
@@ -12870,29 +12895,9 @@
    "skip": false,
    "viewers": null,
    "slug": "kada-pocinje-popis-stete-u-baricu-od-ponedeljka-21-decembra-veipck7oqmy"
-  },
-  {
-   "id": "vpVLncRahaI",
-   "title": "Koliko je žrtava u Bariču? Potvrđeno 16, za još 4 čeka se obdukcija",
-   "naslov": "Koliko je žrtava u Bariču? Potvrđeno 16, za još 4 čeka se obdukcija",
-   "kanal": "Prestonica",
-   "published": "2026-12-20T21:55:12+00:00",
-   "thumb": "https://i.ytimg.com/vi/vpVLncRahaI/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić rekao je da je posle eksplozija u fabrici \"Prva iskra\" u Bariču potvrđeno 16 žrtava.",
-   "tekst": [
-    "Ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić rekao je da je posle eksplozija u fabrici \"Prva iskra\" u Bariču potvrđeno 16 žrtava. Za još četiri osobe koje su preminule, neke u bolnici i na drugim lokacijama, čeka se obdukcija da se utvrdi da li su žrtve tog događaja. Strani eksperti mogu da prisustvuju istrazi, ali je vode domaća tužilaštva; u mestu je svakog dana oko 150 policajaca. Predsednik opštine Obrenovac Miloš Peković poziva građane da ne ulaze u crvenu zonu dok ne stignu rezultati analiza vode, vazduha i zemljišta.",
-    "Izvor: N1, prema saopštenju MUP (jedan izvor). Foto: MUP Srbije, zvaničan YouTube kanal."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "koliko-je-zrtava-u-baricu-potvrdjeno-16-za-jos-4-ceka-se-vpvlncrahai"
   }
  ],
- "_novi_snimci": false,
+ "_novi_snimci": true,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -12994,15 +12999,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2135323973135282679",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "parandilovicnls": {
     "since_id": "2135472523999682846",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -13010,15 +13015,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2133142336096141411",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "dragandjilas": {
     "since_id": "2135287308756697253",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "marinikatepic": {
     "since_id": "2135433093955952964",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "radomirlazovic": {
     "since_id": null,
@@ -13042,15 +13047,15 @@
    },
    "avucic": {
     "since_id": "2135490027886895242",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "anabrnabic": {
     "since_id": "2135374880900071883",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "milos_vucevic": {
     "since_id": "2134704519498129441",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "sns_srbija": {
     "since_id": "2135496481469567215",
@@ -13058,11 +13063,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "studentblokade": {
     "since_id": "2135427972740071584",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -13098,19 +13103,19 @@
    },
    "markodjuric": {
     "since_id": "2134964821346889856",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "nstarovic": {
     "since_id": "2134966663208370458",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "milenkojovanov": {
     "since_id": "2135016258248540301",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "vladimir_orlic": {
     "since_id": null,
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "acasapic": {
     "since_id": null,
@@ -13118,11 +13123,11 @@
    },
    "borkostef": {
     "since_id": "2134977795071611273",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "dobrinacelnik": {
     "since_id": "2135325966943801601",
@@ -13134,7 +13139,7 @@
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "srdjanmil037": {
     "since_id": "2135425224061440166",
@@ -13150,7 +13155,7 @@
    },
    "n_zelenovic": {
     "since_id": "2135523358028558590",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "boskoobradovic": {
     "since_id": "2135370036378284523",
@@ -13186,7 +13191,7 @@
    },
    "borakonj": {
     "since_id": "2135480453444358178",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "narodnipokrets": {
     "since_id": "2135451887227007301",
@@ -13194,43 +13199,43 @@
    },
    "direktnors": {
     "since_id": "2135464318384898273",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "crtars": {
     "since_id": "2135461352760332786",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "veceivan": {
     "since_id": "2133934459481452576",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "repjoewilson": {
     "since_id": "2135504210850701487",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "jugoslavcosic": {
     "since_id": "2135450300735750318",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "tvnova_s": {
     "since_id": "2135464982338732176",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "srdjan_nogo": {
     "since_id": "2135148418645282932",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "agrifblokira": {
     "since_id": "2134782918081823167",
@@ -13245,8 +13250,8 @@
     "t": 1797989917.43362
    },
    "bcenzure": {
-    "since_id": "2135476834158473451",
-    "t": 1797988120.4745748
+    "since_id": "2135548975784607876",
+    "t": 1797992626.2284496
    },
    "bezstraha26279": {
     "since_id": "2132032212749226213",
@@ -13257,24 +13262,24 @@
     "t": 1797989016.9738793
    },
    "nedeljniknin": {
-    "since_id": "2135540903150325866",
-    "t": 1797988120.4745748
+    "since_id": "2135555996592320895",
+    "t": 1797992626.2284496
    },
    "trajkovic_rada": {
     "since_id": "2135312091707768922",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "stateinl": {
     "since_id": "2135424289104908370",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "tvbalkaninfo": {
     "since_id": "2134606580243140928",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "1152justice": {
     "since_id": "2130670531410043134",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "zatrijebacki": {
     "since_id": "2135408711040696505",
@@ -13294,7 +13299,7 @@
    },
    "tihinavezi": {
     "since_id": "2135516887580819647",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "relativizacija": {
     "since_id": "2135450301180125395",
@@ -13306,7 +13311,7 @@
    },
    "masinars": {
     "since_id": "2135479762424299611",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "claudedevs": {
     "since_id": "2135510706996854821",
@@ -13322,11 +13327,11 @@
    },
    "pavewayiv": {
     "since_id": null,
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "denbvk": {
     "since_id": "2131781167368278118",
-    "t": 1797988120.4745748
+    "t": 1797992626.2284496
    },
    "tahirtblo": {
     "since_id": "2135119134606192805",
@@ -13370,6 +13375,36 @@
    }
   },
   "posts": [
+   {
+    "id": "2135555996592320895",
+    "x": "NedeljnikNIN",
+    "ime": "NIN",
+    "grupa": "",
+    "uloga": "",
+    "text": "Poslodavcima preporučeno da zaposlenima omoguće neradni Badnji dan\nhttps://t.co/Lo7b1lWHP5",
+    "published": "2026-12-23T02:00:00.000+00:00",
+    "lajk": 0,
+    "prikazi": true,
+    "rubrika": "drustvo",
+    "tema": "Preporuka poslodavcima da zaposlenima omoguće neradni Badnji dan"
+   },
+   {
+    "id": "2135548975784607876",
+    "x": "Bcenzure",
+    "ime": "Bez Cenzure",
+    "grupa": "",
+    "uloga": "",
+    "text": "🔴 Dejan Šoškić kandidat za mandatara nove Vlade Srbije\n\nKako saznaje N1, profesor Ekonomskog fakulteta i bivši guverner Narodne banke Srbije Dejan Šoškić izabran je za kandidata za mandatara nove vlade, osvojivši 144 poena studentskih plenuma i 133 poena kandidata Studentske https://t.co/tLLLjLDuye",
+    "published": "2026-12-23T01:32:07.000+00:00",
+    "lajk": 27,
+    "slike": [
+     "https://pbs.twimg.com/media/HaL-egQXQAEgaWP.jpg"
+    ],
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Dejan Šoškić kandidat za mandatara nove Vlade Srbije",
+    "vest": "202612230225-f10aae"
+   },
    {
     "id": "2135545555849707885",
     "x": "LaziDetektor",
@@ -25115,39 +25150,6 @@
     "prikazi": true,
     "rubrika": "politika",
     "tema": "Govornica na studentskim protestima o ekonomskom napretku za vreme Vučića"
-   },
-   {
-    "id": "2134374499466252537",
-    "x": "Bcenzure",
-    "ime": "Bez Cenzure",
-    "grupa": "",
-    "uloga": "",
-    "text": "Boško Jakšić, novinar | 4 slajda. Једна прича. https://t.co/0IpoQSXsXD",
-    "published": "2026-12-19T19:45:10.000+00:00",
-    "lajk": 1,
-    "slike": [
-     "https://pbs.twimg.com/media/HZ7SS_BWQAAD6Ci.jpg",
-     "https://pbs.twimg.com/media/HZ7STARWcAADM_Y.jpg",
-     "https://pbs.twimg.com/media/HZ7SS_FWQAASwK2.jpg",
-     "https://pbs.twimg.com/media/HZ7SS_EWEAAOTT6.jpg"
-    ],
-    "prikazi": false,
-    "rubrika": "mediji",
-    "tema": "Bez Cenzure: 4 slajda, jedna prica, bez jasnog sadrzaja"
-   },
-   {
-    "id": "2134372074454139127",
-    "x": "srbininfo",
-    "ime": "СРБИН инфо",
-    "grupa": "",
-    "uloga": "",
-    "text": "У правно уређеним земљама припадници војске ПО СЛУЖБЕНОЈ ДУЖНОСТИ у оваквим ситуацијама иду од куће до куће и помажу народу у невољи током ванредног стања. Буквално им је то једини посао када земља није у рату, да помажу грађанима (и животињама) у СВИМ ванредним ситуацијама. https://t.co/rPCX9LakEE",
-    "published": "2026-12-19T19:35:31.000+00:00",
-    "lajk": 5,
-    "prikazi": true,
-    "rubrika": "drustvo",
-    "tema": "Uloga vojske u pomoći građanima u vanrednim situacijama",
-    "vest": "202612191913-03258e"
    }
   ],
   "pratim": [
@@ -25554,7 +25556,7 @@
     "uloga": ""
    }
   ],
-  "pratim_t": 1797906158.206121,
+  "pratim_t": 1797992626.2105165,
   "profil": {
    "markodjuric": {
     "img": "https://pbs.twimg.com/profile_images/1707667706005106688/zQTpxjeE_200x200.jpg",
@@ -84729,11 +84731,19 @@
   "medij:https://www.novosti.rs/sport/kosarka/1683300/kristijan-koloko-crvena-zvezda-makabi-tel-aviv-evroliga-kosarkaski-transferi-najnovije-vesti": {
    "t": 1797988938.7201953,
    "k": null
+  },
+  "medij:https://n1info.rs/biznis/ko-je-dejan-soskic-biografija/": {
+   "t": 1797992608.8408887,
+   "k": {
+    "src": "https://n1info.rs/media/images/2026/11/8/1794168589_DSC_0736.width-1200.webp",
+    "autor": "N1/Ivan Dinić",
+    "opis": "Dejan Šoškić N1/Ivan Dinić"
+   }
   }
  },
  "x_objave": {
   "nalog": "Prestonicars",
-  "nalog_t": 1797906176.4016974,
+  "nalog_t": 1797992645.1049104,
   "objavljeno": [
    "202611121347-1c4e1c",
    "202611121900-700450",
@@ -100308,7 +100318,7 @@
   "yt": "4kTLps2hzu8",
   "live": "none",
   "naslov": "Konferencija za novinare članova Odbora za zaštitu životne sredine 22.12.2026.",
-  "provereno": "2026-12-23T02:08:54.439783+00:00",
+  "provereno": "2026-12-23T02:24:33.741476+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-22T19:05:54+00:00",
@@ -100329,23 +100339,6 @@
    ],
    "rubrika": "politika",
    "slug": "djerdap-3-samo-konzorcijum-behtel-enka-prosao-javni-poziv-lls97ao-bh8",
-   "spektar": "centar"
-  },
-  "tED3MkN0O0I": {
-   "id": "tED3MkN0O0I",
-   "title": "Skoro pet milijardi dinara iz budžetske rezerve preusmereno na 74 grada i opštine",
-   "kanal": "Prestonica",
-   "published": "2026-11-30T09:55:09+00:00",
-   "naslov": "Skoro pet milijardi dinara iz budžetske rezerve preusmereno na 74 grada i opštine",
-   "opis": "Skoro pet milijardi dinara iz budžetske rezerve preusmereno na 74 grada i opštine",
-   "tekst": [
-    "Skoro pet milijardi dinara iz budžetske rezerve preusmereno na 74 grada i opštine",
-    "Ministarstvo finansija preusmerilo je gotovo pet milijardi dinara iz budžetske rezerve, najviše za lokalne samouprave. Najviše dobija Beograd, gotovo 260 miliona, Niš 250, Vranje i Pirot po 200 miliona. Elektromreža Srbije i Elektrodistribucija dobijaju 1,32 milijarde za gubitke u prenosnom sistemu, a Prirodnjački muzej ostaje bez nešto više od dve milijarde.",
-    "Izvor: Telegraf, pozivajući se na RTS. Za sada jedini izvor.",
-    "#prestonica #srbija #vesti #beograd #budzet #ekonomija #Shorts"
-   ],
-   "rubrika": "politika",
-   "slug": "skoro-pet-milijardi-dinara-iz-budzetske-rezerve-preusmereno-ted3mkn0o0i",
    "spektar": "centar"
   },
   "Z105dPJ5eJ0": {
@@ -159198,7 +159191,7 @@
    "id": "qZvL7EmZ3wg",
    "title": "NARODNA SKUPŠTINA UŽIVO: Odbor za zaštitu životne sredine, treća sednica… | 22. 12. 2026.",
    "kanal": "Prestonica",
-   "published": "2026-12-22T10:58:06+00:00",
+   "published": "2026-12-23T02:16:36+00:00",
    "naslov": "NARODNA SKUPŠTINA UŽIVO: Odbor za zaštitu životne sredine, treća sednica… | 22. 12. 2026.",
    "opis": "Uživo: Narodna skupština, 22. 12. 2026. u 11:58. Sednica Odbora za rad, socijalna pitanja, socijalnu uključenost i smanjenje siromaštva.",
    "tekst": [
@@ -162326,6 +162319,27 @@
    "rubrika": "politika",
    "slug": "dejan-soskic-izabran-za-mandatara-saznaju-n1-i-vreme-erpy0bfjx-g",
    "spektar": "centar"
+  },
+  "BxvlNwSIvJU": {
+   "id": "BxvlNwSIvJU",
+   "title": "Uživo: Izabran novi premijer Srbije - dobio je 277 glasova od 490",
+   "kanal": "Srbin.info",
+   "published": "2026-12-23T02:15:32+00:00",
+   "naslov": "Izabran novi premijer Srbije, dobio 277 glasova od 490",
+   "opis": "Snimak prenosi uživo izbor novog premijera Srbije. Prema naslovu snimka, kandidat je dobio 277 glasova od ukupno 490.",
+   "tekst": [
+    "Snimak kanala Srbin.info prenosi uživo izbor novog premijera Srbije. Prema naslovu, za izbor je glasalo 277 od 490 glasova.",
+    "Opis snimka ne sadrži dodatne podatke o imenu izabranog premijera, sastavu vlade ni toku sednice."
+   ],
+   "rubrika": "politika",
+   "oznake": [
+    "premijer Srbije",
+    "izbor premijera",
+    "glasanje",
+    "Srbin.info"
+   ],
+   "slug": "izabran-novi-premijer-srbije-dobio-277-glasova-od-490-bxvlnwsivju",
+   "spektar": "desnica"
   }
  },
  "skupstina_snimci": [
