@@ -49,7 +49,7 @@
   "studentska lista mandatar"
  ],
  "published": "2026-12-23T01:25:34.968489+00:00",
- "updated": "2026-12-23T05:06:26.708976+00:00",
+ "updated": "2026-12-23T06:07:31.040710+00:00",
  "sources": [
   {
    "name": "N1",
@@ -98,6 +98,30 @@
    "url": "https://beta.rs/content/258172-studentski-pokret-i-studentska-lista-izabrali-soskica-za-mandatara-nove-vlade-srbije",
    "title": "Studentski pokret i Studentska lista izabrali Šoškića za mandatara nove Vlade Srbije",
    "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636300/dejan-soskic-izabran-za-mandatara",
+   "title": "Dejan Šoškić izabran za mandatara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/295926/dejan-soskic-izabran-za-mandatara/vest",
+   "title": "Dejan Šoškić izabran za mandatara",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257777/dejan-soskic-izabran-za-mandatara-nove-vlade-srbije/vest",
+   "title": "Mediji: Dejan Šoškić izabran za mandatara za sastav nove Vlade Srbije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/dejan-soskic-izabran-za-mandatara-nove-vlade-srbije/",
+   "title": "Dejan Šoškić izabran za mandatara nove Vlade Srbije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -107,7 +131,11 @@
   "KURIR SAZNAJE! DEJAN ŠOŠKIĆ JE MANDATAR!",
   "\"Imamo mandatara!\" Oglasili se Studenti ETF, evo šta su poručili",
   "Dejan Šoškić izabran za mandatara nove Vlade Srbije",
-  "Kako FoNet javlja - Dejan Šoškić izabran za mandatara"
+  "Kako FoNet javlja - Dejan Šoškić izabran za mandatara",
+  "Dejan Šoškić izabran za mandatara",
+  "Dejan Šoškić izabran za mandatara",
+  "Mediji: Dejan Šoškić izabran za mandatara za sastav nove Vlade Srbije",
+  "Dejan Šoškić izabran za mandatara nove Vlade Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -148,5 +176,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
