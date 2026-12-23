@@ -9138,7 +9138,10 @@
   "https://www.telegraf.rs/4456526-n1-dejan-soskic-izabran-za-mandatara": "2026-12-23T01:52:31.167050+00:00",
   "https://www.novosti.rs/vesti/politika/1683336/dejan-soskic-izabran-mandatara": "2026-12-23T01:52:31.167050+00:00",
   "https://www.telegraf.rs/4456403-ko-je-dejan-soskic-mandatar-za-sastav-vlade-srbije": "2026-12-23T01:52:31.167050+00:00",
-  "https://radar.nova.rs/politika/dejan-soskic-za-mandatara/": "2026-12-23T01:52:31.167050+00:00"
+  "https://radar.nova.rs/politika/dejan-soskic-za-mandatara/": "2026-12-23T01:52:31.167050+00:00",
+  "https://www.euronews.rs/svet/fokus/257639/sakara-otkrivena-grobnica-sina-ramzesa-ii/vest": "2026-12-23T02:07:24.390477+00:00",
+  "https://www.telegraf.rs/4456555-cupic-primio-akreditivna-pisma-novoimenovanih-ambasadora-madjarske-i-grcke": "2026-12-23T02:07:24.390477+00:00",
+  "https://www.kurir.rs/vesti/srbija/10199379/zavrsen-likovni-konkurs-u-loznici": "2026-12-23T02:07:24.390477+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9149,12 +9152,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-22T10:43+00:00",
-   "novih": 10,
-   "ukupno": 14741,
-   "sekundi": 458.1
-  },
   {
    "vreme": "2026-12-22T11:00+00:00",
    "novih": 7,
@@ -9508,6 +9505,12 @@
    "novih": 0,
    "ukupno": 15102,
    "sekundi": 357.4
+  },
+  {
+   "vreme": "2026-12-23T02:14+00:00",
+   "novih": 0,
+   "ukupno": 15102,
+   "sekundi": 449.8
   }
  ],
  "licnosti_foto": {
@@ -10424,28 +10427,6 @@
    "skip": false,
    "viewers": null,
    "slug": "petrovic-banjska-je-pristini-dala-snazan-argument-skupstina-xkkg8slh-zm"
-  },
-  {
-   "id": "u-Qczvc6HnU",
-   "title": "Parandilović o hapšenju Vučevića: „Klupko je krenulo da se odmotava“",
-   "naslov": "Parandilović o hapšenju Vučevića: „Klupko je krenulo da se odmotava“",
-   "kanal": "Prestonica",
-   "published": "2026-12-21T14:00:10+00:00",
-   "thumb": "https://i.ytimg.com/vi/u-Qczvc6HnU/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Parandilović o Vučeviću: „Klupko je krenulo da se odmotava“",
-   "tekst": [
-    "Parandilović o Vučeviću: „Klupko je krenulo da se odmotava“",
-    "Miloš Parandilović (Novo lice Srbije) u snimku na X-u ocenjuje jutrošnje hapšenje Miloša Vučevića u Novom Sadu: „Tužilaštvo je konačno krenulo da radi svoj posao.“ To je njegova ocena. Iz SNS-a hapšenje nazivaju političkim progonom, a Aleksandar Vučić tvrdi da je politički motivisano. Tužilaštvo Vučevića sumnjiči za zloupotrebe pri eksproprijaciji u Novom Sadu; izjave samog Vučevića još nema, a za sve osumnjičene važi pretpostavka nevinosti.",
-    "Izvori: Euronews Srbija, Telegraf, Espreso, Tanjug, Insajder",
-    "Izvor: Miloš Parandilović, zvaničan nalog na X"
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "parandilovic-o-hapsenju-vucevica-klupko-je-krenulo-da-se-u-qczvc6hnu"
   },
   {
    "id": "SbErf08p6R8",
@@ -12438,6 +12419,28 @@
     "Srbin.info"
    ],
    "slug": "desetine-hiljada-gradjana-i-studenata-kod-zeleznicke-i2nh9-12a5i"
+  },
+  {
+   "id": "u-Qczvc6HnU",
+   "title": "Parandilović o hapšenju Vučevića: „Klupko je krenulo da se odmotava“",
+   "naslov": "Parandilović o hapšenju Vučevića: „Klupko je krenulo da se odmotava“",
+   "kanal": "Prestonica",
+   "published": "2026-12-21T14:00:10+00:00",
+   "thumb": "https://i.ytimg.com/vi/u-Qczvc6HnU/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Parandilović o Vučeviću: „Klupko je krenulo da se odmotava“",
+   "tekst": [
+    "Parandilović o Vučeviću: „Klupko je krenulo da se odmotava“",
+    "Miloš Parandilović (Novo lice Srbije) u snimku na X-u ocenjuje jutrošnje hapšenje Miloša Vučevića u Novom Sadu: „Tužilaštvo je konačno krenulo da radi svoj posao.“ To je njegova ocena. Iz SNS-a hapšenje nazivaju političkim progonom, a Aleksandar Vučić tvrdi da je politički motivisano. Tužilaštvo Vučevića sumnjiči za zloupotrebe pri eksproprijaciji u Novom Sadu; izjave samog Vučevića još nema, a za sve osumnjičene važi pretpostavka nevinosti.",
+    "Izvori: Euronews Srbija, Telegraf, Espreso, Tanjug, Insajder",
+    "Izvor: Miloš Parandilović, zvaničan nalog na X"
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "parandilovic-o-hapsenju-vucevica-klupko-je-krenulo-da-se-u-qczvc6hnu"
   },
   {
    "id": "voKC9_yW7ZY",
@@ -25936,7 +25939,7 @@
    "brandonbutch": {
     "img": "https://pbs.twimg.com/profile_images/1682124958946738176/3UQwS5gO_200x200.jpg",
     "ime_x": "Brandon Butch",
-    "t": 1797731919.1237648
+    "t": 1797991686.7693
    },
    "gefublokadi": {
     "img": "https://pbs.twimg.com/profile_images/2098342742313095168/i2yVZn89_200x200.jpg",
@@ -100305,7 +100308,7 @@
   "yt": "4kTLps2hzu8",
   "live": "none",
   "naslov": "Konferencija za novinare članova Odbora za zaštitu životne sredine 22.12.2026.",
-  "provereno": "2026-12-23T01:54:03.581316+00:00",
+  "provereno": "2026-12-23T02:08:54.439783+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-22T19:05:54+00:00",
