@@ -40,7 +40,7 @@
   "ko je rade basta"
  ],
  "published": "2026-12-23T12:07:09.353321+00:00",
- "updated": "2026-12-23T12:07:09.353321+00:00",
+ "updated": "2026-12-23T12:22:01.569141+00:00",
  "sources": [
   {
    "name": "B92",
@@ -65,13 +65,27 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4456940-rade-basta-na-slobodi-polozio-jemstvo-i-izasao-iz-pritvora-ali-pod-strogim-uslovima",
    "title": "Rade Basta na slobodi! Položio jemstvo i izašao iz pritvora, ali pod strogim uslovima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/bivsem-ministru-radetu-basti-ukinut-pritvor-zabranjeno-mu-da-napusta-srbiju/",
+   "title": "Bivšem ministru Radetu Basti ukinut pritvor, zabranjeno mu da napušta Srbiju",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/rade-basta-na-slobodi-ukinut-mu-pritvor/",
+   "title": "Rade Basta na slobodi, ukinut mu pritvor",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Rade Basta pušten iz pritvora",
   "RADE BASTA PUŠTEN IZ PRITVORA: Nekadašnji ministar položio jemstvo, zabranjeno mu da napusti teritoriju Srbije",
   "Rade Basta pušten iz pritvora! Ne sme da napusti Srbiju",
-  "Rade Basta na slobodi! Položio jemstvo i izašao iz pritvora, ali pod strogim uslovima"
+  "Rade Basta na slobodi! Položio jemstvo i izašao iz pritvora, ali pod strogim uslovima",
+  "Bivšem ministru Radetu Basti ukinut pritvor, zabranjeno mu da napušta Srbiju",
+  "Rade Basta na slobodi, ukinut mu pritvor"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,14 +96,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Rade Basta pušten iz pritvora nakon položenog jemstva, ne sme da napusti Srbiju",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 732,
+   "ostrina": 3815.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-23T12:10:13.763722+00:00",
-  "n": 1,
+  "t": "2026-12-23T12:25:35.720882+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
