@@ -47,7 +47,7 @@
   "građenje bez građevinske dozvole 219a"
  ],
  "published": "2026-12-23T20:40:18.530280+00:00",
- "updated": "2026-12-23T21:39:48.994847+00:00",
+ "updated": "2026-12-23T21:54:34.699359+00:00",
  "sources": [
   {
    "name": "N1",
@@ -114,6 +114,18 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4457306-oglasio-se-milenijum-tim-bosnjak-i-vujko-ponovo-pozvani-u-policiju-nema-osnova-za-hapsenje",
    "title": "Oglasio se Milenijum tim: Bošnjak i Vujko ponovo pozvani u policiju, nema osnova za hapšenje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10201048/milenijum-tim-o-hapsenju-vujka-bosnjak-nije-u-bekstvu",
+   "title": "OGLASILI SE IZ \"MILENIJUM TIMA\" NAKON HAPŠENJA VLASNIKA: \"Nema zakonskog osnova za zadržavanje, Bošnjak nije u bekstvu - ovo je otvoreni progon!\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/milenijum-tim-nema-zakonskog-osnova-za-hapsenje-bosnjaka-i-vujka-bosnjak-je-na-sluzbenom-putu/",
+   "title": "Milenijum tim: Nema zakonskog osnova za hapšenje Bošnjaka i Vujka, Bošnjak je na službenom putu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -126,7 +138,9 @@
   "Uhapšeni vlasnici Milenijum tima i Denjub riversajda",
   "Uhapšen Stojan Vujko",
   "Treće OJT: Određeno zadržavanje odgovornim licima Milenijum tima i Danube Riversidea, jedno lice nedostupno tužilaštvu i policiji",
-  "Oglasio se Milenijum tim: Bošnjak i Vujko ponovo pozvani u policiju, nema osnova za hapšenje"
+  "Oglasio se Milenijum tim: Bošnjak i Vujko ponovo pozvani u policiju, nema osnova za hapšenje",
+  "OGLASILI SE IZ \"MILENIJUM TIMA\" NAKON HAPŠENJA VLASNIKA: \"Nema zakonskog osnova za zadržavanje, Bošnjak nije u bekstvu - ovo je otvoreni progon!\"",
+  "Milenijum tim: Nema zakonskog osnova za hapšenje Bošnjaka i Vujka, Bošnjak je na službenom putu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -154,7 +168,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 6,
- "boost": 1.48,
+ "novo_od_pisanja": 8,
+ "boost": 1.6,
  "zakljucano": true
 }
