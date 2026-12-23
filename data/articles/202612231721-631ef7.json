@@ -36,7 +36,7 @@
   "šoškić insajder intervju"
  ],
  "published": "2026-12-23T16:21:56.369520+00:00",
- "updated": "2026-12-23T16:36:42.797388+00:00",
+ "updated": "2026-12-23T16:51:43.102949+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -49,11 +49,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1636462/soskic-o-sudbini-ekspa",
    "title": "Šoškić o sudbini Ekspa: Odluka o eventualnom otkazivanju mora da bude doneta što pre",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/296174/soskic-o-expo-2027-odluka-o-eventualnom-otkazivanju-trebalo-bi-da-se-donese-sto-pre/vest",
+   "title": "Šoškić o EXPO 2027: \"Odluka o eventualnom otkazivanju trebalo bi da se donese što pre\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Šoškić: Odluka o eventualnom otkazivanju Ekspa trebalo bi da se donese što pre",
-  "Šoškić o sudbini Ekspa: Odluka o eventualnom otkazivanju mora da bude doneta što pre"
+  "Šoškić o sudbini Ekspa: Odluka o eventualnom otkazivanju mora da bude doneta što pre",
+  "Šoškić o EXPO 2027: \"Odluka o eventualnom otkazivanju trebalo bi da se donese što pre\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +95,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
