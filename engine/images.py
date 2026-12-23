@@ -124,12 +124,21 @@ class Images:
         """Objave sa X-a iz ovog ciklusa, kao izvor fotografija."""
         self.xposts = posts or []
 
+    @staticmethod
+    def _iz_videa(src: str) -> bool:
+        """Sličica video snimka sa X-a (amplify_video_thumb, ext_tw_video_thumb, tweet_video_thumb), a ne fotografija."""
+        return "video_thumb" in src
+
     def _x_photo(self, a: dict, avoid: set[str]) -> dict | None:
         """Fotografija iz objave samog aktera na X-u.
 
         Uzima se samo sa naloga osobe ili institucije koja se u tekstu pominje, pa
         slika ne može da pripada drugom čoveku istog prezimena. Uz sliku uvek ide
-        potpis čiji je nalog."""
+        potpis čiji je nalog.
+
+        Sličica videa nije dokaz ko je na njoj (P12, Daniel 23.12.2026): 11 od 41 u decembru nije prikazivalo
+        osobu čije je ime nosilo. Uz naslov sa osobom zato ne ide sama na vest, nego čeka urednika u polju
+        slika_predlog. Urednik je pogleda i, ako je na njoj ta osoba, prepiše je u image i doda "osoba"."""
         if not getattr(self, "xposts", None):
             return None
         # Daniel 19.12.2026: slika sa X-a samo sa naloga GLAVNE osobe naslova, ili institucije/stranke
@@ -153,10 +162,15 @@ class Images:
             for src in p["slike"]:
                 if src in avoid:
                     continue
-                return {"src": src, "credit": f"Foto: @{p.get('x', '')} / X", "ilustracija": False,
-                        "local": False, "link": f"https://x.com/{p.get('x', '')}/status/{p.get('id', '')}",
-                        "osoba": glavna if glavna and slika_odgovara(str(p.get("ime", "")), a) else "", "izvor_x": True,
-                        "objavljeno": p.get("published", "")}
+                img = {"src": src, "credit": f"Foto: @{p.get('x', '')} / X", "ilustracija": False,
+                       "local": False, "link": f"https://x.com/{p.get('x', '')}/status/{p.get('id', '')}",
+                       "osoba": glavna if glavna and slika_odgovara(str(p.get("ime", "")), a) else "", "izvor_x": True,
+                       "objavljeno": p.get("published", "")}
+                if glavna and self._iz_videa(src):
+                    if "slika_predlog" not in a and not self.pravila.zabranjena(img):
+                        a["slika_predlog"] = {**img, "osoba": ""}
+                    continue
+                return img
         return None
 
     def _person_photo(self, name: str, avoid: set[str]) -> dict | None:
