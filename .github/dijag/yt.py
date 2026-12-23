@@ -8,7 +8,7 @@ def g(p, **q):
     r = requests.get(f"{A}/{p}", headers=H, params=q, timeout=30); return r.json()
 def post(p, **q):
     r = requests.post(f"{A}/{p}", headers=H, params=q, timeout=30); return r.status_code, r.text[:400]
-b = g("liveBroadcasts", part="snippet,status,contentDetails", mine="true", maxResults=12)
+b = g("liveBroadcasts", part="snippet,status,contentDetails", mine="true", maxResults=25)
 for i in b.get("items", []):
     print(i["id"], i["status"]["lifeCycleStatus"], i["status"]["privacyStatus"], i["contentDetails"].get("boundStreamId","-")[-6:], i["contentDetails"].get("enableAutoStart"), i["snippet"]["title"][:60])
 s = g("liveStreams", part="snippet,status", mine="true", maxResults=10)
