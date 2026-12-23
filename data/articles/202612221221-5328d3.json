@@ -41,7 +41,7 @@
   "vremenska prognoza 7 dana"
  ],
  "published": "2026-12-22T11:21:01.088110+00:00",
- "updated": "2026-12-22T23:52:18.189426+00:00",
+ "updated": "2026-12-23T05:22:18.582298+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -66,13 +66,20 @@
    "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-hladnije/",
    "title": "Vreme danas oblačno i hladnije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636221/od-danas-nas-ceka-naglo-zahladjenje-u-srbiji-rhmz-objavio-prognozu-i-izglede-vremena-za-narednih-7-dana",
+   "title": "OD DANAS NAS ČEKA NAGLO ZAHLAĐENJE U SRBIJI! RHMZ objavio prognozu i izglede vremena za narednih 7 dana",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Vremenska prognoza za sredu, 23. decembar: Sutra oblačno i hladnije",
   "Stižu hladniji dani! RHMZ objavio prognozu za sutra i izglede vremena za narednih 7 dana",
   "U Srbiji danas oblačno i hladnije",
-  "Vreme danas oblačno i hladnije"
+  "Vreme danas oblačno i hladnije",
+  "OD DANAS NAS ČEKA NAGLO ZAHLAĐENJE U SRBIJI! RHMZ objavio prognozu i izglede vremena za narednih 7 dana"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,6 +107,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

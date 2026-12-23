@@ -35,7 +35,7 @@
   "nestanak vode beograd danas"
  ],
  "published": "2026-12-22T21:37:43.775604+00:00",
- "updated": "2026-12-23T04:37:17.221188+00:00",
+ "updated": "2026-12-23T05:22:18.582298+00:00",
  "sources": [
   {
    "name": "N1",
@@ -60,13 +60,20 @@
    "url": "https://www.kurir.rs/vesti/beograd/10199323/bez-vode-danas-u-beogradu-vozdovac",
    "title": "DANAS JE BEZ VODE OVAJ DEO VOŽDOVCA: Natočite zalihe, radovi će trajati skoro 10 sati",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4456652-deo-vozdovca-danas-bez-vode",
+   "title": "Deo Voždovca danas bez vode",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Delovi Voždovca u sredu bez vode zbog radova",
   "Deo Voždovca sutra bez vode",
   "Delovi Voždovca sutra bez vode zbog radova",
-  "DANAS JE BEZ VODE OVAJ DEO VOŽDOVCA: Natočite zalihe, radovi će trajati skoro 10 sati"
+  "DANAS JE BEZ VODE OVAJ DEO VOŽDOVCA: Natočite zalihe, radovi će trajati skoro 10 sati",
+  "Deo Voždovca danas bez vode"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +102,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
