@@ -42,7 +42,7 @@
   "pljevlja danas vesti"
  ],
  "published": "2026-12-23T09:51:54.174734+00:00",
- "updated": "2026-12-23T09:51:54.174734+00:00",
+ "updated": "2026-12-23T10:06:45.366957+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -61,12 +61,54 @@
    "url": "https://www.kurir.rs/region/crna-gora/10200204/pretres-zgrade-opstine-pljevlja-borba-protiv-korupcije",
    "title": "SPECIJALCI UPALI U ZGRADU OPŠTINE PLJEVLJA, U TOKU PRETRES DOKUMENTACIJE: Nastavlja se akcija borbe protiv korupcije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4456813-uhapsen-dario-vranes",
+   "title": "Uhapšen Dario Vraneš",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/region/crna-gora/10200231/uhapsen-predsednik-opstine-pljevlja-dario-vranes",
+   "title": "UHAPŠEN PREDSEDNIK OPŠTINE PLJEVLJA! Dario Vraneš priveden po nalogu SDT-a u predmetu visoke korupcije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/dario-vranes-hapsenje/",
+   "title": "Crna Gora: Uhapšen Dario Vraneš, predsednik Opštine Pljevlja",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/svet/crna-gora/1636361/uhapsen-dario-vranes",
+   "title": "Uhapšen Dario Vraneš",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/region/296002/vanredno-u-crnoj-gori-pretresi-u-vise-opstina-uhapsen-predsednik-opstine-pljevlja/vest",
+   "title": "Vanredno u Crnoj Gori: Pretresi u više opština; Uhapšen predsednik Opštine Pljevlja",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/uhapsen-predsednik-opstine-pljevlja/",
+   "title": "Uhapšen predsednik Opštine Pljevlja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Akcija SPO u više opština: U toku pregled dokumentacije u Opštini Pljevlja",
   "Vanredno u Crnoj Gori; Pretresi u više opština; Opština Pljevlja blokirana",
-  "SPECIJALCI UPALI U ZGRADU OPŠTINE PLJEVLJA, U TOKU PRETRES DOKUMENTACIJE: Nastavlja se akcija borbe protiv korupcije"
+  "SPECIJALCI UPALI U ZGRADU OPŠTINE PLJEVLJA, U TOKU PRETRES DOKUMENTACIJE: Nastavlja se akcija borbe protiv korupcije",
+  "Uhapšen Dario Vraneš",
+  "UHAPŠEN PREDSEDNIK OPŠTINE PLJEVLJA! Dario Vraneš priveden po nalogu SDT-a u predmetu visoke korupcije",
+  "Crna Gora: Uhapšen Dario Vraneš, predsednik Opštine Pljevlja",
+  "Uhapšen Dario Vraneš",
+  "Vanredno u Crnoj Gori: Pretresi u više opština; Uhapšen predsednik Opštine Pljevlja",
+  "Uhapšen predsednik Opštine Pljevlja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,5 +136,7 @@
   "t": "2026-12-23T09:55:19.454305+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
