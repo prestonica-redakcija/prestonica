@@ -6,6 +6,11 @@
  "headline": "Barič: zapadni zvaničnici sumnjaju na dronove i Rusiju, piše Njujork tajms; Kremlj negira",
  "lead": "Njujork tajms piše da zapadni zvaničnici sumnjaju da su fabriku „Prva iskra“ napali naoružani dronovi po nalogu Rusije, uz napomenu da su dokazi preliminarni. Kremlj to negira, a uzrok eksplozija zvanično nije utvrđen. Poginulo je 20 ljudi.",
  "body": [
+  "Dopuna u 16.27, sreda 23. decembar:",
+  "Francuski ministar spoljnih poslova Žan-Noel Baro najavio je da će francuski istražitelji narednih dana doći u Srbiju. Kaže da treba sačekati rezultate istrage (Telegraf).",
+  "Zamenik ruskog ministra spoljnih poslova Sergej Rjabkov odbacuje navode o umešanosti Rusije i tvrdi da je cilj da se Moskva posvađa „sa novom srpskom vladom“ (N1, B92).",
+  "Privredna komora Srbije ponudila je firmama iz Bariča poslovni prostor na Terazijama (Beta, Insajder).",
+  "Uzrok eksplozija zvanično nije utvrđen.",
   "Dopuna u 13.35, sreda 23. decembar:",
   "Svetska zdravstvena organizacija upozorava da prašina iz ruševina može biti štetna i da voda u Bariču još nije bezbedna. Ko čisti kuću treba da nosi masku FFP2 ili N95, a deca i trudnice ne treba da učestvuju u čišćenju (Danas).",
   "Za piće treba koristiti flaširanu vodu ili vodu iz cisterni dok se mreža ne popravi i ispita (SZO, Danas).",
@@ -58,7 +63,7 @@
   "aleksandar čupić barič"
  ],
  "published": "2026-12-22T19:52:53.878748+00:00",
- "updated": "2026-12-23T14:07:01.879035+00:00",
+ "updated": "2026-12-23T15:27:29.982634+00:00",
  "sources": [
   {
    "name": "B92",
@@ -148,6 +153,30 @@
    "name": "B92",
    "url": "https://www.b92.net/info/svet/296110/peter-madjar-o-eksploziji-u-baricu/vest",
    "title": "Mađar se oglasio o Bariču; Ne veruje da iza svega stoji Rusija, ali....",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4456942-baro-francuska-ce-u-srbiju-poslati-istrazitelje-povodom-eksplozije-u-baricu",
+   "title": "Baro: Francuska će u Srbiju poslati istražitelje povodom eksplozije u Bariču",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/rjabkov-odbacuje-navode-o-umeanosti-rusije-u-eksplozijama-u-bariu/",
+   "title": "Rjabkov odbacuje navode o umešanosti Rusije u eksplozijama u Bariču",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/296122/rjabkov-o-optuzbama-zapada-zbog-barica-zele-da-posvadjaju-rusiju-i-novu-vlast-u-srbiji/vest",
+   "title": "Rjabkov o optužbama Zapada zbog Bariča",
+   "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258210-privredna-komora-srbije-ponudila-prostor-na-terazijama-privrednicima-iz-barica",
+   "title": "Privredna komora Srbije ponudila prostor na Terazijama privrednicima iz Bariča",
    "spektar": "centar"
   }
  ],

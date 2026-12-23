@@ -36,7 +36,7 @@
   "monitoring životne sredine barič"
  ],
  "published": "2026-12-23T12:22:01.569141+00:00",
- "updated": "2026-12-23T12:22:01.569141+00:00",
+ "updated": "2026-12-23T15:27:29.982634+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -55,6 +55,18 @@
    "url": "https://biznis.rs/vesti/srbija/koordinaciono-telo-inzenjerske-komore-srbije-donelo-niz-mera-za-sanaciju-podrucja-barica/",
    "title": "Koordinaciono telo Inženjerske komore Srbije donelo niz mera za sanaciju područja Bariča",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/308765/iks-usvojeni-zakljucci-za-saniranje-posledica-i-obnovu-podrucja-barica/vest",
+   "title": "IKS: Usvojeni zaključci za saniranje posledica i obnovu područja Bariča",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/inzenjerska-komora-nudi-pomoc-nadleznima-u-obnovi-barica/",
+   "title": "Inženjerska komora nudi pomoć nadležnima u obnovi Bariča",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -66,17 +78,17 @@
  "hidden": false,
  "score_at_pub": 4.314,
  "image": {
-  "src": "foto/tramvaj-beograd.jpg",
-  "credit": "Wikimedia Commons / Sharon Hahn Darlin / CC BY 2.0",
-  "ilustracija": true,
+  "src": "foto/baric-eksplozija-cuckovic.jpg",
+  "credit": "Foto: Miroslav Čučković (@Cuckovicm) na X",
+  "ilustracija": false,
   "local": true,
-  "alt": "Inženjerska komora Srbije nudi 500 stručnjaka za sanaciju Bariča posle eksplozije u fabrici Prva iskra",
+  "alt": "Eksplozija u Bariču, 12. decembar",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1205,
-   "ostrina": 3446.7,
+   "w": 1200,
+   "h": 1600,
+   "ostrina": 1000.0,
    "razlog": ""
   }
  },
