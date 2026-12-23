@@ -33,6 +33,8 @@ IZLAZ = PODACI / "isecci" / "izlaz" / re.sub(r"[^A-Za-z0-9_-]", "", os.environ.g
 MAX_ISECAK = 600
 MAX_ZVUK = 4 * 3600
 YT_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
+# id snimka na serveru: YouTube id ili "skupstina-nsOdbor2-20261222-1215", "rucno-..." (bez kose crte, bez linka)
+SNIMAK_ID = re.compile(r"^[A-Za-z0-9_-]+$")
 
 
 def maskiraj(s: str) -> str:
@@ -194,7 +196,7 @@ def iseci(izvor: str, od: str | None, do: str | None, zvuk: bool):
             f"-{int(o or 0)}-{int(d) if d is not None else 'kraj'}.{'m4a' if zvuk else 'mp4'}"
     izlaz = IZLAZ / naziv
     info, nacin = {}, ""
-    if YT_ID.match(izvor) and delovi(izvor):
+    if SNIMAK_ID.match(izvor) and delovi(izvor):
         kraj = delovi(izvor)[-1]
         if lokalno(izvor, o or 0.0, d if d is not None else min(kraj[0] + kraj[1], (o or 0) + gr), izlaz, zvuk):
             nacin = "lokalni snimak servera (vreme od početka snimanja, kao u prepisu)"
