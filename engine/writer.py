@@ -6,6 +6,7 @@ import logging
 import re
 from datetime import datetime
 
+from . import tisina
 from .config import Config
 from .util import fold, sentence_case_caps, sr_date
 
@@ -64,7 +65,7 @@ class ClaudeWriter:
 
         self.cfg = cfg
         self.client = anthropic.Anthropic(api_key=cfg.secrets["anthropic"])
-        self.system = cfg.politika + "\n\n" + RULES.format(rubrike=", ".join(cfg.rubrike))
+        self.system = cfg.politika + "\n\n" + RULES.format(rubrike=", ".join(cfg.rubrike)) + (tisina.pravilo() if tisina.aktivna() else "")
 
     def _call(self, prompt: str, model: str | None = None) -> dict | None:
         try:
@@ -331,7 +332,9 @@ class ClaudeWriter:
                   "Pravila: pitanje traži mišljenje čitaoca o javnoj temi ili politici (npr. odluka, predlog, mera, događaj), neutralno i bez sugestije; "
                   "odgovori pokrivaju ceo raspon stavova i ne vrede nijednu stranu; jedan odgovor može biti 'Nemam stav' ili 'Ne znam'. "
                   "Zabranjeno: pitanja o krivici ili nevinosti konkretnih osoba, o istragama i suđenjima u toku, o privatnim licima, o zdravlju, "
-                  "veri ili nacionalnosti, i pitanja koja vređaju. Ne ponavljaj nedavna pitanja.\n\n"
+                  "veri ili nacionalnosti, i pitanja koja vređaju. Ne ponavljaj nedavna pitanja. "
+                  + ("Anketa traje i u izbornoj tišini: zabranjena su pitanja o izborima, kandidatima, strankama, vlasti, opoziciji i političarima; "
+                     "pitaj o ceni, usluzi, gradu, saobraćaju ili svakodnevici." if tisina.pocinje_za(3) else "") + "\n\n"
                   "NEDAVNA PITANJA:\n" + ("\n".join(recent) or "-") + "\n\nVESTI (id | važnost | naslov | uvod):\n" + al)
         try:
             msg = self.client.messages.create(model=self.cfg.portal["model"], max_tokens=800, tools=[tool], tool_choice={"type": "auto"},

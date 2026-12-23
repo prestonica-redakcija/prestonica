@@ -51,6 +51,7 @@ from x_prenos import XPrenos
 from paralelni import Paralelni
 from cuvar_zvuka import CuvarZvuka
 import skupstina_prenosi as NS
+import tisina as IT
 from raspored import Raspored
 
 log = logging.getLogger("tv")
@@ -281,6 +282,8 @@ def pogledaj_kanale() -> tuple[dict | None, dict | None]:
     najava = None
     sve = []
     for cid, izvor, kratko in KANALI:
+        if IT.aktivna() and kratko not in IT.DOZVOLJENI:
+            continue                     # izborna tišina: bez stranačkih kanala
         nadjeni = []
         stavke = []
         ids = rss(cid)
@@ -326,7 +329,7 @@ def pogledaj_kanale() -> tuple[dict | None, dict | None]:
             log.info("Skupština (sajt): %s", e)
         if ns:
             uzivo = ns
-    t = teren_uzivo()
+    t = None if IT.aktivna() else teren_uzivo()
     if not uzivo and t:
         uzivo = t
     k = konkurencija(uzivo)
@@ -366,6 +369,8 @@ def konkurencija(nas_uzivo: dict | None) -> dict | None:
                 return ns
         except Exception as e:
             log.info("Skupština (sajt): %s", e)
+    if IT.aktivna():
+        return None
     # 2) zvanični YouTube prenos naveden u njihovom opisu
     for k in _KONK["uzivo"]:
         ids = [i for i in dict.fromkeys(re.findall(r"(?:youtu\.be/|watch\?v=|/live/|embed/)([A-Za-z0-9_-]{11})", k["opis"]))
@@ -1233,7 +1238,8 @@ class Dnevnik:
             sled = [(h, m) for h, m in DNEVNIK_TERMINI if (h, m) > (termin.hour, termin.minute)]
             sledeci = "%d:%02d" % sled[0] if sled else "sutra %d:%02d" % DNEVNIK_TERMINI[0]
             log.info("Dnevnik %s: pravim izdanje (%s)", termin.strftime("%H:%M"), MODEL)
-            dn = DN.napravi(claude, glas, KANALI, VESTI_URL, MODEL, izlaz, sledeci)
+            kanali = [k for k in KANALI if not IT.aktivna() or k[2] in IT.DOZVOLJENI]
+            dn = DN.napravi(claude, glas, kanali, VESTI_URL, MODEL, izlaz, sledeci)
             if dn:
                 dn["glas"] = GLAS_VOICE
                 dn["izdanje"] = termin.strftime("%H:%M")
@@ -1251,7 +1257,7 @@ class Dnevnik:
     def na_programu(self) -> datetime | None:
         """Početak tekućeg emitovanja, ako je dnevnik sada na programu."""
         n = self.napravljen()
-        if not n or not self.traje:
+        if not n or not self.traje or IT.pre_tisine(n):
             return None
         s = sad().astimezone(TZ)
         # samo današnje izdanje (a večernje još do 04:00): nikad stari datum na ekranu
@@ -1372,6 +1378,10 @@ class Reprize:
 
     def korak(self, sn: "Snimac") -> dict | None:
         """Pokreće/nastavlja tekuću reprizu; vraća je dok traje."""
+        if IT.aktivna():                 # izborna tišina: snimci sednica čekaju, prekinuti se nastavlja od iste sekunde
+            if sn.id and sn.id == self.tekuci and sn.radi():
+                sn.zaustavi()
+            return None
         if not REPRIZE:
             return None
         try:
@@ -1512,6 +1522,9 @@ def glavna():
                 kraj_t = sad()
                 sn.zaustavi()
                 log.info("Prenos %s više nije uživo", prenos["id"])
+
+            if IT.aktivna() and not uz and prenos:      # rezime prenosa završenog pre tišine se više ne pušta
+                prenos, kraj_t, rez = None, None, None
 
             # prepis: koliko god je spremno, ali ne duže od jednog kruga
             for _ in range(3):

@@ -23,6 +23,8 @@ from datetime import datetime, timezone
 
 import requests
 
+import tisina as IT
+
 log = logging.getLogger("tv")
 
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) PrestonicaTV/1.0"}
@@ -112,6 +114,8 @@ def uzivo(odmah: bool = False) -> list[dict]:
     sada = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M")
     out = []
     for (f, klasa, opste, prednost), url in zip(FAJLOVI, adrese):
+        if url and prednost > 1 and IT.aktivna():
+            url = None               # izborna tišina: bez konferencija poslanika i aktivnosti funkcionera, samo sednice
         if not url:
             _ids.pop(f, None)
             continue

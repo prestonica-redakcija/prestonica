@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+from . import tisina
 from .util import age_hours
 
 log = logging.getLogger("prestonica")
@@ -290,7 +291,7 @@ def post_video(cfg, state: dict, videos: list[dict]) -> int:
     for v in videos:
         if vdan + n >= int(oc.get("video_dnevno", 3)):
             break
-        if not v.get("nas") or not v.get("slug"):
+        if not v.get("nas") or not v.get("slug") or tisina.snimak_zabranjen(v):
             continue
         kljuc = "video:" + v["id"]
         if kljuc in done or age_hours(v["published"]) > 24:
@@ -382,7 +383,7 @@ def run(cfg, state: dict, articles: list[dict], run_start: float) -> int:
     domain = cfg.portal.get("domen") or cfg.portal.get("domain") or "prestonica.rs"
     cands = []
     for a in articles:
-        if a.get("hidden") or a["id"] in done or age_hours(a["published"]) > max_h:
+        if a.get("hidden") or a["id"] in done or tisina.zabranjeno(a) or age_hours(a["published"]) > max_h:
             continue
         # samo tekstovi iz ranijih osvežavanja: stranica je već objavljena na sajtu
         if age_hours(a["published"]) * 3600 < (time.time() - run_start) + 20 * 60:
