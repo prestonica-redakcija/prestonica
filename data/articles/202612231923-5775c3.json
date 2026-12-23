@@ -44,7 +44,7 @@
   "fk bazel tabela"
  ],
  "published": "2026-12-23T18:23:06.995774+00:00",
- "updated": "2026-12-23T19:08:29.577079+00:00",
+ "updated": "2026-12-23T19:23:19.973772+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -69,13 +69,34 @@
    "url": "https://www.espreso.co.rs/sport/fudbal/1636485/jokanovic-dobio-otkaz-kraj-katastrofalne-epizode-u-bazelu",
    "title": "Jokanović dobio otkaz, kraj katastrofalne epizode u Bazelu!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/slavisi-jokanovicu-otkaz-posle-tri-meseca-glave-mu-dosao-saciri-591039",
+   "title": "Slaviši Jokanoviću otkaz posle tri meseca, glave mu došao Šaćiri?",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/fudbal/308966/slavisa-jokanovic-nije-vise-trener-fudbalera-bazela/vest",
+   "title": "Slaviša Jokanović nije više trener fudbalera Bazela",
+   "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/fudbal/jokanovic-postao-bivsi-u-bazelu-posle-tri-meseca/",
+   "title": "Jokanović postao bivši u Bazelu posle tri meseca",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Bez pobede za tri meseca: Otkaz za Slavišu Jokanovića",
   "Jokanović dobio otkaz u Bazelu! FOTO",
   "Slaviša Jokanović dobio otkaz u Bazelu: Otišao bez ijedne pobede u prvenstvu",
-  "Jokanović dobio otkaz, kraj katastrofalne epizode u Bazelu!"
+  "Jokanović dobio otkaz, kraj katastrofalne epizode u Bazelu!",
+  "Slaviši Jokanoviću otkaz posle tri meseca, glave mu došao Šaćiri?",
+  "Slaviša Jokanović nije više trener fudbalera Bazela",
+  "Jokanović postao bivši u Bazelu posle tri meseca"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -103,6 +124,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
