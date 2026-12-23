@@ -49,7 +49,7 @@
   "beograd danas barič"
  ],
  "published": "2026-12-22T08:35:56.118029+00:00",
- "updated": "2026-12-23T08:36:55.451149+00:00",
+ "updated": "2026-12-23T08:52:10.165016+00:00",
  "sources": [
   {
    "name": "N1",
@@ -98,6 +98,30 @@
    "url": "https://www.b92.net/info/hronika/295945/eksplozija-u-baricu-23-decembar/vest",
    "title": "Svi ekavusani meštani napustili Sajam; Barič i dalje pod vanrednim merama; Zabranjen ulazak u \"crvenu zonu\"",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/308761/glavas-svi-evakuisani-sa-beogradskog-sajma-preseljeni-na-avalu-i-u-arandelovac/vest",
+   "title": "Glavaš: Svi evakuisani sa Beogradskog sajma preseljeni na Avalu i u Aranđelovac",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636325/glavas-izneo-presek-najnovijeg-stanja-nakon-eksplozije-u-baricu",
+   "title": "\"VELIKI BROJ PREGLEDANIH OBJEKATA U BARIČU NIJE UPOTREBLJIV\": Oglasio se Glavaš!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/glavas-baric-sajam/",
+   "title": "Darko Glavaš: U hali 2 na Sajmu 283 stranih državljana, i dalje zabranjen ulazak u crvenu zonu u Bariču",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/u-hali-2-na-sajmu-283-stranih-drzavljana-i-dalje-zabranjen-ulazak-u-crvenu-zonu-u-baricu/",
+   "title": "U hali 2 na Sajmu 283 stranih državljana: I dalje zabranjen ulazak u crvenu zonu u Bariču",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -108,7 +132,11 @@
   "GLAVAŠ UŽIVO SA SAJMA: Vanredna situacija još na snazi, ulazak u crvenu zonu ZABRANJEN! Hala 3 je prazna, svi su upućeni u odmarališta na Avali i Aranđelovcu",
   "Glavaš: Svi evakuisani sa Beogradskog sajma preseljeni na Avalu i u Aranđelovac",
   "Barič: U hali Beogradskog sajma 283 stranih državljana, ulazak u crvenu zonu i dalje zabranjen",
-  "Svi ekavusani meštani napustili Sajam; Barič i dalje pod vanrednim merama; Zabranjen ulazak u \"crvenu zonu\""
+  "Svi ekavusani meštani napustili Sajam; Barič i dalje pod vanrednim merama; Zabranjen ulazak u \"crvenu zonu\"",
+  "Glavaš: Svi evakuisani sa Beogradskog sajma preseljeni na Avalu i u Aranđelovac",
+  "\"VELIKI BROJ PREGLEDANIH OBJEKATA U BARIČU NIJE UPOTREBLJIV\": Oglasio se Glavaš!",
+  "Darko Glavaš: U hali 2 na Sajmu 283 stranih državljana, i dalje zabranjen ulazak u crvenu zonu u Bariču",
+  "U hali 2 na Sajmu 283 stranih državljana: I dalje zabranjen ulazak u crvenu zonu u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -152,6 +180,6 @@
    }
   }
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 9,
+ "boost": 1.6
 }
