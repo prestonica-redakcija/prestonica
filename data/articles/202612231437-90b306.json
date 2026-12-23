@@ -3,22 +3,23 @@
  "slug": "ministarstvo-prosvete-svi-nastavnici-imace-pristup-esdnevniku",
  "kind": "vest",
  "section": "drustvo",
- "headline": "Ministarstvo prosvete: svi nastavnici imaće pristup esDnevniku najkasnije do kraja januara",
- "lead": "Ministarstvo prosvete saopštilo je da su tehničke pripreme za ponovno uspostavljanje rada elektronskog dnevnika esDnevnik završene i da će svi nastavnici dobiti pristup najkasnije do kraja januara 2027. Pristup će se uvoditi postepeno, a prvi na redu su direktori škola.",
+ "headline": "EsDnevnik: direktori pristup dobijaju do kraja nedelje, nastavnici najkasnije do kraja januara",
+ "lead": "Ministarstvo prosvete saopštilo je da je esDnevnik tehnički spreman za ponovni rad i da je školama poslalo obaveštenje o nastavku korišćenja i ocenjivanju. Direktori bi pristup trebalo da preuzmu do kraja ove sedmice, a svi nastavnici najkasnije do kraja januara 2027.",
  "body": [
-  "Prema saopštenju ministarstva, koje prenosi N1, sistem je bezbedan i spreman za primenu. Pristup će se uspostavljati redom: prvo direktori škola, zatim školski koordinatori za esDnevnik, potom nastavnici.",
-  "Direktori će pristup dobiti kroz kontrolisan postupak resetovanja lozinki i aktiviranja dvofaktorske autentifikacije. Ministarstvo navodi da bi do kraja ove sedmice svi direktori trebalo da preuzmu pristupe i uputstva za nastavak rada.",
-  "Posle nastavnika sledi aktiviranje naloga roditelja i drugih zakonskih zastupnika, kao i ponovno pokretanje portala „Moj esDnevnik“. U prvoj fazi koristiće se postojeći mehanizam dvofaktorske autentifikacije, koji je do sada bio opcionalan, a ubuduće će biti obavezan.",
+  "Prema saopštenju ministarstva, koje prenose N1, Telegraf i Kosovo Online, tehničke pripreme za ponovno uspostavljanje sistema su završene, a sistem je bezbedan i spreman za primenu. Pristup će se uspostavljati postepeno: prvo direktori škola, zatim školski koordinatori za esDnevnik, a potom nastavnici.",
+  "Direktori će pristup dobiti kroz kontrolisani postupak resetovanja lozinki i aktiviranja dvofaktorske autentifikacije. Do kraja ove sedmice trebalo bi da preuzmu pristupe i uputstva za nastavak rada. U prvoj fazi koristi se postojeći mehanizam dvofaktorske autentifikacije, koji je do sada bio opcionalan, a ubuduće će biti obavezan.",
   "Ministarstvo očekuje da do početka drugog polugodišta školske 2026/2027. godine, a u izuzetnim situacijama najkasnije do kraja januara 2027, svi nastavnici unesu ocene i podatke o napredovanju učenika. To je, kako se navodi, osnova za zaključivanje ocena na kraju prvog polugodišta.",
-  "Prema povratnim informacijama iz škola, na koje se poziva ministarstvo, nastavnici su pedagošku dokumentaciju i evidenciju vodili u štampanoj formi ili na drugi način, pa su potrebne ocene sa usmenog i pisanog ispitivanja zabeležene. Zbog toga, kako stoji u saopštenju, „ne postoje razlozi za promenu Kalendara obrazovno-vaspitnog rada u školama“."
+  "Po završetku aktiviranja naloga nastavnika sledi resetovanje lozinki i aktiviranje naloga roditelja i drugih zakonskih zastupnika, kao i ponovno pokretanje portala „Moj esDnevnik“. Posle administrativnih procedura biće omogućena i prijava preko nacionalnog sistema za elektronsku identifikaciju (eID), uz aplikaciju ConsentID ili kvalifikovani elektronski sertifikat. Korisnici koji su ih već aktivirali moći će da koriste taj način prijave kada ponovo bude aktivan.",
+  "Elektronski dnevnik, kako navodi Telegraf prenoseći saopštenje, u decembru 2026. nije bio funkcionalan. Prema povratnim informacijama iz škola, na koje se poziva ministarstvo, nastavnici su zato vodili pedagošku dokumentaciju i evidenciju u štampanoj formi ili na drugi način, a potrebne ocene sa usmenog i pisanog ispitivanja su zabeležene.",
+  "Zbog toga, navodi ministarstvo, „ne postoje razlozi za promenu Kalendara obrazovno-vaspitnog rada u školama“. Učenici su, kako se tvrdi, tokom učenja i provera znanja dobili povratne informacije o rezultatima u prvom polugodištu, a one će naknadno biti dokumentovane zaključnim ocenama."
  ],
  "tags": [
   "esDnevnik",
   "Ministarstvo prosvete",
-  "elektronski dnevnik",
-  "nastavnici",
   "škole",
-  "dvofaktorska autentifikacija"
+  "ocene",
+  "dvofaktorska autentifikacija",
+  "prvo polugodište"
  ],
  "people": [],
  "places": [
@@ -37,7 +38,7 @@
   "esdnevnik januar 2027"
  ],
  "published": "2026-12-23T13:37:18.026401+00:00",
- "updated": "2026-12-23T14:07:01.879035+00:00",
+ "updated": "2026-12-23T14:51:59.662252+00:00",
  "sources": [
   {
    "name": "N1",
@@ -74,6 +75,18 @@
    "url": "https://www.b92.net/info/drustvo/296097/esdnevnik-ponovo-dostupan/vest",
    "title": "Ministarstvo prosvete najavilo: Ponovo se uspostavlja rad EsDnevnika; Identifikovan osumnjičeni",
    "spektar": "centar"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/drustvo/ministarstvo-prosvete-esdnevnik-spreman-za-ponovni-rad-pristup-ce-biti-postepen-23-12",
+   "title": "Ministarstvo prosvete Srbije: EsDnevnik spreman za ponovni rad, pristup će biti postepen",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4457066-poznato-do-kada-ce-moci-da-se-zakljuce-ocene-djacima-u-srbiji-ministarstvo-objavilo-faze-rade-esdnevnika",
+   "title": "Poznato do kada će moći da se zaključe ocene đacima u Srbiji: Ministarstvo objavilo faze rade esDnevnika",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -82,7 +95,9 @@
   "Ministarstvo prosvete: Završene tehničke pripreme za ponovni rad esDnevnika, sistem bezbedan",
   "Konačno proradio esDnevnik: Oglasilo se Ministarstvo prosvete - evo ko prvi dobija pristup i do kog datuma se zaključuju ocene",
   "EsDnevnik ponovo spreman za rad: Pristup sistemu biće uspostavljen postepeno, prvo za direktore, a potom za nastavnike i roditelje",
-  "Ministarstvo prosvete najavilo: Ponovo se uspostavlja rad EsDnevnika; Identifikovan osumnjičeni"
+  "Ministarstvo prosvete najavilo: Ponovo se uspostavlja rad EsDnevnika; Identifikovan osumnjičeni",
+  "Ministarstvo prosvete Srbije: EsDnevnik spreman za ponovni rad, pristup će biti postepen",
+  "Poznato do kada će moći da se zaključe ocene đacima u Srbiji: Ministarstvo objavilo faze rade esDnevnika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -106,10 +121,12 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-23T14:40:20.308347+00:00",
-  "n": 3,
+  "t": "2026-12-23T14:55:53.936003+00:00",
+  "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 0,
+ "boost": 1.48,
+ "prepisano": "2026-12-23T14:51:59.662252+00:00",
+ "verzija": 2
 }
