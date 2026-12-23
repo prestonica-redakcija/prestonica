@@ -36,7 +36,7 @@
   "naplatne stanice gužva danas"
  ],
  "published": "2026-12-22T06:21:23.187043+00:00",
- "updated": "2026-12-23T06:07:31.040710+00:00",
+ "updated": "2026-12-23T06:52:12.122641+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -67,6 +67,18 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/308725/amss-zadrzavanje-za-teretnjake-na-sremskoj-raci-dva-sata/vest",
    "title": "AMSS: Zadržavanje za teretnjake na Sremskoj Rači dva sata",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/295932/amss-zadrzavanje-za-teretnjake-na-sremskoj-raci-dva-sata/vest",
+   "title": "AMSS: Zadržavanje za teretnjake na Sremskoj Rači dva sata",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/amss-automobili-na-granici-u-horgosu-cekaju-dva-sata/",
+   "title": "AMSS: Automobili na granici u Horgošu čekaju dva sata",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -74,7 +86,9 @@
   "AMSS o trenutnom stanju na putevima: Teretna vozila na izlazu iz Srbije zadžavaju se do 60 minuta",
   "Magla i odroni na brojnim putevima, kamioni čekaju na izlazu iz Srbije do sat vremena",
   "AMSS: Kamioni na izlazu iz Srbije preko Sremske Rače čekaju sat vremena",
-  "AMSS: Zadržavanje za teretnjake na Sremskoj Rači dva sata"
+  "AMSS: Zadržavanje za teretnjake na Sremskoj Rači dva sata",
+  "AMSS: Zadržavanje za teretnjake na Sremskoj Rači dva sata",
+  "AMSS: Automobili na granici u Horgošu čekaju dva sata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,6 +116,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }

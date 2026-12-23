@@ -35,7 +35,7 @@
   "pao sa električnog bicikla poginuo"
  ],
  "published": "2026-12-23T06:22:18.009641+00:00",
- "updated": "2026-12-23T06:37:26.206725+00:00",
+ "updated": "2026-12-23T06:52:12.122641+00:00",
  "sources": [
   {
    "name": "B92",
@@ -66,6 +66,18 @@
    "url": "https://n1info.rs/vesti/muskarac-pao-s-elektricnog-bicikla-i-poginuo/",
    "title": "Muškarac pao s električnog bicikla i poginuo",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/hitna-pomoc-muskarac-poginuo-prilikom-pada-sa-elektricnog-bicikla",
+   "title": "Hitna pomoć: Muškarac poginuo prilikom pada sa električnog bicikla",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/muskarac-poginuo-kad-je-pao-s-elektricnog-bicikla-i-udario-u-ogradu/",
+   "title": "Muškarac poginuo kad je pao s električnog bicikla i udario u ogradu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -73,7 +85,9 @@
   "TEŠKA NESREĆA U BATAJNICI: Muškarac poginuo na električnom biciklu",
   "Muškarac pao sa električnog bicikla u Batajnici i poginuo",
   "Stravična nesreća u Batajnici! Ima mrtvih",
-  "Muškarac pao s električnog bicikla i poginuo"
+  "Muškarac pao s električnog bicikla i poginuo",
+  "Hitna pomoć: Muškarac poginuo prilikom pada sa električnog bicikla",
+  "Muškarac poginuo kad je pao s električnog bicikla i udario u ogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,6 +115,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
