@@ -42,17 +42,38 @@
   "barič danas vesti"
  ],
  "published": "2026-12-23T07:37:10.305639+00:00",
- "updated": "2026-12-23T07:37:10.305639+00:00",
+ "updated": "2026-12-23T07:52:01.202774+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/tok-pojedini-gradjani-ulaze-u-svoje-kuce-u-crvenoj-zoni-u-baricu/",
    "title": "TOK: Pojedini građani ulaze u svoje kuće u crvenoj zoni u Bariču, razmatra se krivično gonjenje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/tok-pojedinci-ulaze-u-svoje-kuce-u-crvenoj-zoni-u-baricu-razmatra-se-krivicno-gonjenje/",
+   "title": "TOK: Pojedinci ulaze u svoje kuće u crvenoj zoni u Bariču, razmatra se krivično gonjenje",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/295965/tok-razmatra-se-krivicno-gonjenje-gradjani-ulaze-u-svoje-kuce-u-crvenoj-zoni-u-baricu/vest",
+   "title": "Tužilaštvo razmatra krivično gonjenje građana koji ulaze u crvenu zonu u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/blog-najnovije-vesti-baric-tok-najavljuje-krivino-gonjenje-dvanaesti-dan/",
+   "title": "Dvanaesti dan od eksplozije u Bariču: Broj žrtava 20, TOK najavljuje krivično gonjenje za ulazak u crvenu zonu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "TOK: Pojedini građani ulaze u svoje kuće u crvenoj zoni u Bariču, razmatra se krivično gonjenje"
+  "TOK: Pojedini građani ulaze u svoje kuće u crvenoj zoni u Bariču, razmatra se krivično gonjenje",
+  "TOK: Pojedinci ulaze u svoje kuće u crvenoj zoni u Bariču, razmatra se krivično gonjenje",
+  "Tužilaštvo razmatra krivično gonjenje građana koji ulaze u crvenu zonu u Bariču",
+  "Dvanaesti dan od eksplozije u Bariču: Broj žrtava 20, TOK najavljuje krivično gonjenje za ulazak u crvenu zonu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,5 +103,7 @@
   "t": "2026-12-23T07:39:24.611253+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
