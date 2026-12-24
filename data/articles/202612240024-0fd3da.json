@@ -63,19 +63,23 @@
  "hidden": false,
  "score_at_pub": 2.109,
  "image": {
-  "src": "foto/protest-beograd.jpg",
-  "credit": "Wikimedia Commons / Emilija Knežević / CC BY 4.0",
+  "src": "https://images.unsplash.com/photo-1533577116850-9cc66cad8a9b?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8U291dGglMjBLb3JlYSUyMGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2UlMjBzbWFydHBob25lfGVufDF8MHx8fDE3OTc5NTkyNTd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Ciaran O'Brien",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "alt": "Ulica u Južnoj Koreji, ilustracija",
+  "link": "https://unsplash.com/@icidius",
   "kvalitet": {
    "ok": true,
    "w": 1600,
-   "h": 1195,
-   "ostrina": 1998.9,
+   "h": 1067,
+   "ostrina": 1031.5,
    "razlog": ""
   },
-  "alt": "Hiljade studenata u Seulu protestuju zbog opoziva predsednika Vrhovnog suda Južne Koreje",
-  "fokus": null
+  "fokus": [
+   0.138,
+   0.101
+  ]
  },
  "mediji": {
   "glavni": "",

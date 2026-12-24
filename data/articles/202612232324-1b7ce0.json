@@ -41,7 +41,7 @@
   "rebeka grinspan"
  ],
  "published": "2026-12-23T22:24:46.862969+00:00",
- "updated": "2026-12-23T22:24:46.862969+00:00",
+ "updated": "2026-12-24T00:24:43.421197+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -54,6 +54,66 @@
    "url": "https://www.kurir.rs/planeta/10201042/diplomata-iz-gvajane-privremeno-na-celu-un",
    "title": "DIPLOMATA IZ GVAJANE PRIVREMENO NA ČELU UN: Članice SB nisu uspele da se saglase o nasledniku Antonija Gutereša",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/308399/savet-bezbednosti-un-imenovao-ketrin-polard-za-privremenu-generalnu-sekretarku/vest",
+   "title": "Savet bezbednosti UN imenovao Ketrin Polard za privremenu generalnu sekretarku",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/savet-bezbednosti-un-imenovao-ketrin-polard-za-privremenu-generalnu-sekretarku",
+   "title": "Savet bezbednosti UN imenovao Ketrin Polard za privremenu generalnu sekretarku",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/svet/savet-bezbednosti-preporucuje-ketrin-polard-za-vrsioca-duznosti-generalnog-sekretara-un",
+   "title": "Savet bezbednosti preporučuje Ketrin Polard za vršioca dužnosti generalnog sekretara UN",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/257605/sb-un-izabrao-ketrin-polard-za-privremenu-seficu/vest",
+   "title": "Savet bezbednosti UN imenovao Ketrin Polard za privremenu generalnu sekretarku",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4455919-ketrin-polard-izabrana-za-privremenu-seficu-ujedinjenih-nacija",
+   "title": "Savet bezbednosti UN imenovao Ketrin Polard iz za privremenu generalnu sekretarku",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/savet-bezbednosti-un-predlozio-vrsioca-duznosti-generalnog-sekretara-un/",
+   "title": "Savet bezbednosti UN predložio vršioca dužnosti generalnog sekretara UN",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/un-izbor-generalnog-sekretara/",
+   "title": "Savet bezbednosti UN predložio v.d. generalnog sekretara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/308446/kina-najavila-podrsku-ketrin-polard-kao-vd-generalnog-sekretara-un/vest",
+   "title": "Kina najavila podršku Ketrin Polard kao v.d. generalnog sekretara UN",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/britanija-blokirala-kandidatkinju-uae-za-generalnu-sekretarku-un/",
+   "title": "Britanija blokirala kandidatkinju UAE za generalnu sekretarku UN, imenovana privremena naslednica",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/clanice-sb-un-generalni-sekretar-ketrin-polard/",
+   "title": "Zašto članice SB UN nisu izabrale novog generalnog sekretara i ko je Ketrin Polard, vršiteljka dužnosti?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -64,19 +124,23 @@
  "hidden": false,
  "score_at_pub": 4.059,
  "image": {
-  "src": "foto/skupstina.jpg",
-  "credit": "Pexels / Esma Nur Büyükgüçlü",
+  "src": "https://images.unsplash.com/photo-1607037183811-2a54d746cd35?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8VW5pdGVkJTIwTmF0aW9ucyUyMFNlY3VyaXR5JTIwQ291bmNpbCUyMGNoYW1iZXJ8ZW58MXwwfHx8MTc5NzYzNjcyN3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Matthew TenBruggencate",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "alt": "Sednica u sedištu Ujedinjenih nacija",
+  "link": "https://unsplash.com/@mtenbruggencate",
+  "fokus": [
+   0.492,
+   0.685
+  ],
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2139.8,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 3149.6,
    "razlog": ""
-  },
-  "alt": "Ketrin Polard privremeno na čelu UN, Savet bezbednosti nije izabrao Guterešovog naslednika",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",

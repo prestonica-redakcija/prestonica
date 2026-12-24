@@ -40,7 +40,7 @@
   "košarka beograd evroliga danas"
  ],
  "published": "2026-12-23T22:39:32.870392+00:00",
- "updated": "2026-12-23T22:54:44.273756+00:00",
+ "updated": "2026-12-24T00:24:43.421197+00:00",
  "sources": [
   {
    "name": "Sportske.net",
@@ -53,6 +53,48 @@
    "url": "https://nova.rs/sport/evroliga/perasovic-posle-poraza-ako-zvezda-nastavi-ovako-moze-do-fajnal-fora/",
    "title": "Perasović posle poraza: “Ako Zvezda nastavi ovako, može do Fajnal-fora”",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/kosarka/euroleague/velimir-perasovic-ne-mozemo-da-kupujemo-kao-kk-crvena-zvezda/",
+   "title": "Perasović: Hteli smo Zvezdinog igrača, nismo bili ni blizu!",
+   "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/perasovic-zvezda-za-fajnal-for/",
+   "title": "Perasović: Zvezda će se boriti za Fajnal-for! Želeli smo jednog njihovog igrača – nismo bili ni blizu!",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4456423-perasovic-pred-dolazak-u-beograd-zvezda-je-ekonomski-mocna-hteli-smo-da-dovedemo-jednog-igraca-od-njih",
+   "title": "Perasović pred dolazak u Beograd: \"Zvezda je ekonomski moćna, hteli smo da dovedemo jednog igrača od njih\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/velimir-perasovic-baskonija-crvena-zvezda-evroliga/",
+   "title": "Velimir Perasović upozorio na kvalitete Crvene zvezde: Oni su tim sa odličnim igračima, veoma dubokim timom i veoma visokim nivoom igre",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1683221/velimir-perasovic-baskonija-crvena-zvezda-evroliga-izjava-najnovije-vesti",
+   "title": "Perasović upozorava pred Zvezda: Poslednje tri utakmice crveno-beli su odigrali na izvanrednom nivou",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/euroleague/296232/velimir-perasovic-konferencija-posle-crvena-zvezda-baskonija/vest",
+   "title": "Perasović: \"Hteli smo igrača Zvezde, ali nemamo tu finansijsku moć\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10201044/perasovic-o-zvezdi-hteli-smo-igraca-ali-nemamo-novca",
+   "title": "PERASOVIĆ ŠOKIRAO PRIZNANJEM: Hteli smo igrača Zvezde, ali nemamo novca za njega!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -63,19 +105,24 @@
  "hidden": false,
  "score_at_pub": 1.88,
  "image": {
-  "src": "foto/hala-cair-nis.jpg",
-  "credit": "Wikimedia Commons / Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Perasović posle poraza u Beogradu: Crvena zvezda ima kapacitet za Fajnal-for",
-  "fokus": null,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Velimir_Perasovi%C4%87_Anadolu_Efes_Euroleague_20171012_%281%29.jpg/1280px-Velimir_Perasovi%C4%87_Anadolu_Efes_Euroleague_20171012_%281%29.jpg",
+  "credit": "Wikimedia Commons / Sakhalinio / CC BY-SA 4.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Velimir_Perasovi%C4%87_Anadolu_Efes_Euroleague_20171012_(1).jpg",
+  "osoba": "Velimir Perasović",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 1710.4,
+   "w": 1280,
+   "h": 1821,
+   "ostrina": 489.3,
    "razlog": ""
-  }
+  },
+  "alt": "Velimir Perasović, arhivska fotografija iz 2017.",
+  "fokus": [
+   0.356,
+   0.214
+  ]
  },
  "mediji": {
   "glavni": "",

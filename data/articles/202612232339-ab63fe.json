@@ -40,13 +40,25 @@
   "gsp novi sad autobusi sa klimom"
  ],
  "published": "2026-12-23T22:39:32.870392+00:00",
- "updated": "2026-12-23T22:39:32.870392+00:00",
+ "updated": "2026-12-24T00:24:43.421197+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/srbija/10201025/budzet-novog-sada-2027-16-000-dinara-za-vrtice-i-novi-autobusi",
    "title": "SJAJNE VESTI ZA NOVOSAĐANE! Sva deca dobijaju po 16.000 dinara za privatne vrtiće, stižu novi autobusi sa klimom i udžbenici!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/308992/micin-kupicemo-autobuse-za-gsp-u-novom-sadu-subvencije-za-svu-decu-u-vrticima-po-16000-dinara/vest",
+   "title": "Mićin: Kupićemo autobuse za GSP u Novom Sadu, subvencije za svu decu u vrtićima po 16.000 dinara",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/308992/zarko-micin-kupicemo-autobuse-za-gsp-u-novom-sadu-subvencije-za-svu-decu-u-vrticima-po-16000-dinara/vest",
+   "title": "Žarko Mićin: Kupićemo autobuse za GSP u Novom Sadu, subvencije za svu decu u vrtićima po 16.000 dinara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -56,20 +68,19 @@
  "hidden": false,
  "score_at_pub": 1.895,
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Beach_in_Novi_Sad_-_%C5%A0trand_01.jpg/1920px-Beach_in_Novi_Sad_-_%C5%A0trand_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "credit": "Wikimedia Commons / Milica Buha / CC BY-SA 4.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Beach_in_Novi_Sad_-_%C5%A0trand_01.jpg",
+  "src": "foto/novi-sad.jpg",
+  "credit": "Wikimedia Commons / Skelanard (Aleksandr Petukhov) / CC BY-SA 4.0",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Dunavska ulica u Novom Sadu",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1920,
-   "h": 1440,
-   "ostrina": 3215.8,
+   "w": 1600,
+   "h": 900,
+   "ostrina": 1000.0,
    "razlog": ""
-  },
-  "alt": "Novi Sad: budžet za 2027. predviđa subvenciju od 16.000 dinara za sve u privatnim vrtićima",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
