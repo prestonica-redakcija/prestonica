@@ -38,7 +38,7 @@
   "oks saopštenje danas"
  ],
  "published": "2026-12-24T14:53:58.240231+00:00",
- "updated": "2026-12-24T15:09:12.615873+00:00",
+ "updated": "2026-12-24T15:39:05.800550+00:00",
  "sources": [
   {
    "name": "B92",
@@ -63,13 +63,27 @@
    "url": "https://www.telegraf.rs/sport/ostali-sportovi/4457782-novi-potres-u-olimpijskom-komitetu-srbije-dejan-bojovic-podneo-ostavku",
    "title": "Novi potres u Olimpijskom komitetu Srbije: Dejan Bojović podneo ostavku",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/dejan-bojovic-podneo-ostavku-na-funkciju-generalnog-sekretara-oks",
+   "title": "Dejan Bojović podneo ostavku na funkciju generalnog sekretara OKS",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/sport-ostalo/oks-ostavka-dejan-bojovic-generalni-sekretar/",
+   "title": "Nova ostavka u OKS, povukao se generalni sekretar",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Dejan Bojović podneo ostavku na funkciju generalnog sekretara OKS",
   "VELIKA PROMENA U SRPSKOM SPORTU: Generalni sekretar Olimpijskog komiteta Srbije podneo ostavku",
   "VELIKA PROMENA U SRPSKOM SPORTU: Generalni sekretar Olimpijskog komiteta Srbije podneo ostavku",
-  "Novi potres u Olimpijskom komitetu Srbije: Dejan Bojović podneo ostavku"
+  "Novi potres u Olimpijskom komitetu Srbije: Dejan Bojović podneo ostavku",
+  "Dejan Bojović podneo ostavku na funkciju generalnog sekretara OKS",
+  "Nova ostavka u OKS, povukao se generalni sekretar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,16 +94,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Dejan Bojović podneo ostavku na mesto generalnog sekretara Olimpijskog komiteta Srbije",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1200,
+   "ostrina": 4010.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-24T15:13:04.265164+00:00",
-  "n": 2,
+  "t": "2026-12-24T15:42:39.789411+00:00",
+  "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

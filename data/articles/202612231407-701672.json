@@ -41,7 +41,7 @@
   "dejan šoškić vlada srbije"
  ],
  "published": "2026-12-23T13:07:22.115186+00:00",
- "updated": "2026-12-24T15:24:06.469504+00:00",
+ "updated": "2026-12-24T15:39:05.800550+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -60,12 +60,19 @@
    "url": "https://www.telegraf.rs/4457787-oglasio-se-jugoslav-gasic-o-izboru-dejana-soskica-za-mandatara",
    "title": "Oglasio se Jugoslav Gašić o izboru Dejana Šoškića za mandatara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10201772/jugoslav-gasic-se-oglasio-nakon-sto-nije-izabran-za-mandatara-vlade-srbije",
+   "title": "JUGOSLAV GAŠIĆ BIO ISPRED ŠOŠKIĆA U PRVOM KRUGU GLASANJA ZA MANDATARA Otkrio šta se desilo nakon toga, pa se oglasio nakon što nije izabran",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "\"Vidim da govorimo o tajnim željama\": Šoškić otkrio dosad nepoznate detalje, jednog čoveka poštuje kao nikog i žali što ga nije sreo ranije",
   "Oglasio se Jugoslav Gašić nakon što je Dejan Šoškić izabran za kandidata za mandatara",
-  "Oglasio se Jugoslav Gašić o izboru Dejana Šoškića za mandatara"
+  "Oglasio se Jugoslav Gašić o izboru Dejana Šoškića za mandatara",
+  "JUGOSLAV GAŠIĆ BIO ISPRED ŠOŠKIĆA U PRVOM KRUGU GLASANJA ZA MANDATARA Otkrio šta se desilo nakon toga, pa se oglasio nakon što nije izabran"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -115,6 +122,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
