@@ -48,7 +48,7 @@
   "rem beograd sednica saveta"
  ],
  "published": "2026-12-24T12:39:11.578320+00:00",
- "updated": "2026-12-24T12:39:11.578320+00:00",
+ "updated": "2026-12-24T12:54:02.819985+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -67,12 +67,47 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4457665-savet-rem-a-ponistio-javni-konkurs-za-izbor-direktora-rem-a",
    "title": "Savet REM-a poništio javni konkurs za izbor direktora REM-a",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258269-ponisten-konkurs-za-direktora-rem-a-zbog-spornih-odredbi",
+   "title": "Poništen konkurs za direktora REM-a zbog spornih odredbi",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ponisten-konkurs-za-direktora-rem/",
+   "title": "Poništen konkurs za direktora REM-a zbog spornih odredbi",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/ponisten-konkurs-za-direktora-rem-a-zbog-spornih-odredbi/",
+   "title": "Poništen konkurs za direktora REM-a zbog spornih odredbi, biće raspisan novi",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/296403/pocela-sednica-saveta-rem-a-ponisten-javni-konkurs-za-izbor-direktora-rem/vest",
+   "title": "Počela sednica Saveta REM-a; Poništen javni konkurs za izbor direktora REM",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636604/savet-rem-a-ponistio-javni-konkurs-za-izbor-direktora",
+   "title": "Savet REM-a poništio javni konkurs za izbor direktora",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Savet REM-a poništio javni konkurs za izbor direktora REM-a",
   "Poništen postojeći javni konkurs za izbor predsednika REM-a",
-  "Savet REM-a poništio javni konkurs za izbor direktora REM-a"
+  "Savet REM-a poništio javni konkurs za izbor direktora REM-a",
+  "Poništen konkurs za direktora REM-a zbog spornih odredbi",
+  "Poništen konkurs za direktora REM-a zbog spornih odredbi",
+  "Poništen konkurs za direktora REM-a zbog spornih odredbi, biće raspisan novi",
+  "Počela sednica Saveta REM-a; Poništen javni konkurs za izbor direktora REM",
+  "Savet REM-a poništio javni konkurs za izbor direktora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,14 +118,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Savet REM-a poništio konkurs za direktora, novi će biti raspisan uz izmenjene uslove",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 788,
+   "ostrina": 4617.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-24T12:43:11.729333+00:00",
-  "n": 1,
+  "t": "2026-12-24T12:57:29.542946+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
