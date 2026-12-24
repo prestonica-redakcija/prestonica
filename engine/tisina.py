@@ -144,6 +144,13 @@ def snimak_zabranjen(v: dict) -> bool:
     return any(razlog(x, v.get("opis", ""), v.get("tekst") or "") for x in (v.get("naslov"), v.get("title")) if x)
 
 
+def skupstina_prikaz(sk: dict) -> dict:
+    """Glavni plejer Skupštine: u tišini ostaje samo sednica koja je uživo, bez starih snimaka i konferencija poslanika."""
+    if not aktivna() or (sk.get("live") == "live" and "konferencij" not in _spoj(sk.get("naslov"))):
+        return sk
+    return dict(sk, yt="", naslov="", live="none", objavljen="", uzivo_t="")
+
+
 def objava_zabranjena(p: dict) -> bool:
     """Tuđe objave sa X-a: u tišini ostaju samo novinari i mediji, i to bez izbora i stranaka."""
     return aktivna() and (p.get("grupa") not in ("mediji", "novinari") or bool(razlog(p.get("text", ""))))

@@ -227,8 +227,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         "newsletter": (cfg.portal.get("newsletter") or {}).get("akcija_url", ""),
         "ticker": [a for a in by_date if a["kind"] == "vest"][:6], "domain": cfg.portal.get("domen", ""),
         "has_people": bool(people), "live_now": live_now, "has_videos": bool(videos), "has_x": bool(xposts),
-        "sk_live": (state.get("skupstina") or {}).get("live") == "live"
-                   and not (state.get("skupstina") or {}).get("nedostupan"),
+        "sk_live": tisina.skupstina_prikaz(state.get("skupstina") or {}).get("live") == "live"
+                   and not tisina.skupstina_prikaz(state.get("skupstina") or {}).get("nedostupan"),
     }
 
     # --- ankete čitalaca ---
@@ -260,7 +260,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     # Skupština: izbor vesti, objava i snimaka; na dan sednice ide i na vrh naslovne
     from . import skupstina as _sk
     _ski = _sk.izbor(by_date, xposts, videos)
-    _sks = state.get("skupstina") or {}
+    _sks = tisina.skupstina_prikaz(state.get("skupstina") or {})
     _sk_dan = (bool(_sks.get("yt")) and not _sks.get("nedostupan")
                and (_sks.get("live") == "live"
                     or (bool(_sks.get("uzivo_t")) and age_hours(_sks["uzivo_t"]) < 12)))
@@ -352,7 +352,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         except Exception:
             _skd = ""
     render("skupstina.html", "skupstina.html", sk=_sks, sk_datum=_skd, sk_vesti=_ski["vesti"][:40], sk_objave=_ski["objave"][:30],
-           sk_nasi=_ski["nasi"][:9], sk_nas=_sk_nas, sk_vteka=_vtk[:6], sk_vteka_n=len(_vtk),
+           sk_nasi=_ski["nasi"][:9], sk_nas=_sk_nas, sk_vteka=[] if tisina.aktivna() else _vtk[:6],   # u tišini videoteka ostaje samo na svom linku
+           sk_vteka_n=len(_vtk),
            sk_snimci=_ski["snimci"][:12], active="skupstina", title="Skupština uživo", kom=cfg.portal.get("komentari") or {})
     if _vtk:
         render("skupstina-videoteka.html", "skupstina-videoteka.html", vt=_vt.strana(_vtk), active="skupstina", title="Videoteka Skupštine")
@@ -480,7 +481,7 @@ def uzivo_podaci(arts: list[dict], rubrike: dict, state: dict, tz, n: int = 30) 
     """Podaci za stranicu Prestonica UŽIVO (uzivo.html i uzivo.json): najnovije vesti sa naslovom,
     uvodom, rubrikom, izvorima i fotografijom sa potpisom, plus stanje prenosa Skupštine.
     Ništa se ne prepisuje i ne skraćuje: naslov i uvod idu od reči do reči."""
-    sk = state.get("skupstina") or {}
+    sk = tisina.skupstina_prikaz(state.get("skupstina") or {})
     items = []
     for a in sorted(arts, key=lambda x: x["published"], reverse=True):
         if a.get("hidden") or not a.get("headline"):
@@ -597,7 +598,7 @@ def _sada_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict], 
                    "d": datetime.fromtimestamp(o["t"], ZoneInfo("UTC")).isoformat(), "src": []})
 
     # 4. Skupština uživo ide na prvo mesto
-    sk = state.get("skupstina") or {}
+    sk = tisina.skupstina_prikaz(state.get("skupstina") or {})
     if sk.get("live") == "live" and not sk.get("nedostupan"):
         st.insert(0, {"k": "skupstina", "u": "skupstina.html", "t": sk.get("naslov") or "Sednica Skupštine Srbije, prenos uživo",
                       "l": "Prenos i rasprava na jednom mestu.", "i": f"https://i.ytimg.com/vi/{sk.get('yt','')}/hqdefault.jpg" if sk.get("yt") else "",
