@@ -39,7 +39,7 @@
   "stanje na putevima srbija danas"
  ],
  "published": "2026-12-24T06:24:02.344428+00:00",
- "updated": "2026-12-24T06:24:02.344428+00:00",
+ "updated": "2026-12-24T17:24:06.384349+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -64,13 +64,20 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4457348-putnicka-vozila-na-granicnim-prelazima-cekaju-sat-vremena-teretnjaci-do-cetiri-sata",
    "title": "Putnička vozila na graničnim prelazima čekaju sat vremena, teretnjaci do četiri sata",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309229/amss-teretnjaci-cekaju-tri-sata-na-izlazu-iz-zemlje-na-granicnom-prelazu-sremska-raca/vest",
+   "title": "AMSS: Teretnjaci čekaju tri sata na izlazu iz zemlje na graničnom prelazu Sremska Rača",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Putnička vozila na graničnim prelazima čekaju sat vremena, teretnjaci do četiri sata",
   "Putnička vozila na graničnim prelazima čekaju sat vremena; Teretnjaci do četiri sata",
   "Kolone teretnjaka na granici: Na ovom graničnom prelazu čeka se pet sati!",
-  "Putnička vozila na graničnim prelazima čekaju sat vremena, teretnjaci do četiri sata"
+  "Putnička vozila na graničnim prelazima čekaju sat vremena, teretnjaci do četiri sata",
+  "AMSS: Teretnjaci čekaju tri sata na izlazu iz zemlje na graničnom prelazu Sremska Rača"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,5 +104,7 @@
   "t": "2026-12-24T10:12:15.722833+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

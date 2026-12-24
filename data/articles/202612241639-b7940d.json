@@ -41,7 +41,7 @@
   "elektroprivreda republike srpske konsolidacija"
  ],
  "published": "2026-12-24T15:39:05.800550+00:00",
- "updated": "2026-12-24T16:54:14.888387+00:00",
+ "updated": "2026-12-24T17:24:06.384349+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -60,12 +60,19 @@
    "url": "https://insajder.net/prenosimo/igor-dodik-ukinucemo-putnicki-zeleznicki-saobracaj-nema-ekonomskog-opravdanja",
    "title": "Igor Dodik: Ukinućemo putnički železnički saobraćaj, nema ekonomskog opravdanja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/dodik-najavio-ukidanje-putnickog-zeleznickog-saobracaja-u-republici-srpskoj-vise-od-300-radnika-ostaje-bez-posla/",
+   "title": "Dodik najavio ukidanje putničkog železničkog saobraćaja u Republici Srpskoj, više od 300 radnika ostaje bez posla",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Igor Dodik: Ukidamo putničke vozove",
   "Dodik najavio ukidanje putničkog željezničkog saobraćaja u RS-u",
-  "Igor Dodik: Ukinućemo putnički železnički saobraćaj, nema ekonomskog opravdanja"
+  "Igor Dodik: Ukinućemo putnički železnički saobraćaj, nema ekonomskog opravdanja",
+  "Dodik najavio ukidanje putničkog železničkog saobraćaja u Republici Srpskoj, više od 300 radnika ostaje bez posla"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,6 +100,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
