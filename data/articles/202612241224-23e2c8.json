@@ -39,7 +39,7 @@
   "studentska lista ministri"
  ],
  "published": "2026-12-24T11:24:00.104060+00:00",
- "updated": "2026-12-24T11:24:00.104060+00:00",
+ "updated": "2026-12-24T11:38:55.824756+00:00",
  "sources": [
   {
    "name": "N1",
@@ -52,11 +52,18 @@
    "url": "https://www.danas.rs/vesti/politika/sanja-fric-ocekuje-da-studenti-i-poslanici-izaberu-ministre-bez-preglasavanja/",
    "title": "Sanja Fric očekuje da studenti i poslanici izaberu ministre bez preglasavanja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/sanja-fric-nova-vlada-sredinom-januara-studentska-lista-i-predstavnici-studenata-o-njenom-sastavu-odlucivace-zajednicki/",
+   "title": "Sanja Fric: Nova Vlada sredinom januara, Studentska lista i predstavnici studenata o njenom sastavu odlučivaće zajednički",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Fric: Očekujem da SL i predstavnici studenata o sastavu Vlade odlučuju zajednički i bez preglasavanja",
-  "Sanja Fric očekuje da studenti i poslanici izaberu ministre bez preglasavanja"
+  "Sanja Fric očekuje da studenti i poslanici izaberu ministre bez preglasavanja",
+  "Sanja Fric: Nova Vlada sredinom januara, Studentska lista i predstavnici studenata o njenom sastavu odlučivaće zajednički"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,7 +74,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Sanja Fric: Vlada Srbije sredinom januara, o ministrima zajednički i bez preglasavanja",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 898.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -76,5 +90,7 @@
   "t": "2026-12-24T11:26:33.758804+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
