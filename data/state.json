@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/sport/ostali-sportovi/4454308-srebro-za-maricu-perisic-u-dusanbeu": "2026-12-19T01:30:24.765290+00:00",
   "https://www.telegraf.rs/predsednicki-izbori-2026/4454342-dacic-srbiji-u-teskim-momentima-potrebni-stabilnost-iskustvo-i-znanje": "2026-12-19T02:15:32.772321+00:00",
   "https://www.kurir.rs/planeta/10195643/japan-jaca-vojni-polozaj-novi-bezbednosni-plan": "2026-12-19T02:15:32.772321+00:00",
   "https://www.kurir.rs/vesti/drustvo/10196268/polaganje-vojnicke-zakletve-u-valjevu": "2026-12-19T02:45:26.943037+00:00",
@@ -9203,7 +9202,8 @@
   "https://sportske.net/vest/kosarka/rebec-treci-put-u-zelezniku-591034": "2026-12-24T01:09:32.728692+00:00",
   "https://www.kurir.rs/vesti/srbija/10200211/koncert-zajedno-za-baric-u-aleksandrovcu": "2026-12-24T01:09:32.728692+00:00",
   "https://www.euronews.rs/svet/fokus/257889/sef-nasa-astronauti-u-svemiru-vise-nisu-bezbedni/vest": "2026-12-24T01:09:32.728692+00:00",
-  "https://www.kurir.rs/sport/kosarka/10200873/matic-rebec-se-vraca-u-fmp-po-treci-put": "2026-12-24T01:24:42.951953+00:00"
+  "https://www.kurir.rs/sport/kosarka/10200873/matic-rebec-se-vraca-u-fmp-po-treci-put": "2026-12-24T01:24:42.951953+00:00",
+  "https://www.telegraf.rs/sport/fudbal/4457155-arteta-otkrio-kada-se-saka-vraca-na-teren-arsenal-nece-da-rizikuje-novu-povredu-svoje-najvece-zvezde": "2026-12-24T01:39:21.931432+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9215,12 +9215,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-23T10:46+00:00",
-   "novih": 9,
-   "ukupno": 15247,
-   "sekundi": 642.8
-  },
   {
    "vreme": "2026-12-23T10:58+00:00",
    "novih": 6,
@@ -9574,6 +9568,12 @@
    "novih": 0,
    "ukupno": 15632,
    "sekundi": 327.7
+  },
+  {
+   "vreme": "2026-12-24T01:45+00:00",
+   "novih": 0,
+   "ukupno": 15632,
+   "sekundi": 389.9
   }
  ],
  "licnosti_foto": {
@@ -12963,7 +12963,7 @@
    "slug": "hoce-li-tabakovic-biti-razresena-zbog-alta-banke-savet-nema-a-e8vejzffs"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -91292,6 +91292,10 @@
   "medij-oko:202612232154-fe06b2:https://sportske.net/images/Rebec.jfif?s=0f6a2fa63b6ab3331f454377c5511b7b&w=1200&h=800": {
    "t": 1798075471.866465,
    "o": null
+  },
+  "medij:https://www.kurir.rs/sport/kosarka/10200873/matic-rebec-se-vraca-u-fmp-po-treci-put": {
+   "t": 1798076350.7932868,
+   "k": null
   }
  },
  "x_objave": {
@@ -107226,7 +107230,7 @@
   "yt": "vqRWQyqPaBA",
   "live": "none",
   "naslov": "Obraćanje predsednika Narodne skupštine, koji zamenjuje predsednika Republike Aleksandara Čupića",
-  "provereno": "2026-12-24T01:26:19.680302+00:00",
+  "provereno": "2026-12-24T01:40:40.476157+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-23T19:27:53+00:00",
