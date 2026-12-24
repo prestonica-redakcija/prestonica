@@ -36,17 +36,24 @@
   "vučić tv informer večeras"
  ],
  "published": "2026-12-24T10:09:07.655564+00:00",
- "updated": "2026-12-24T10:09:07.655564+00:00",
+ "updated": "2026-12-24T12:39:11.578320+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/vesti/politika/1683749/ono-sto-oni-mogu-razumeju-nikako-vucic-casnim-ljudima-strasno-zive-bez-obraza-casti-ponosa-video",
    "title": "\"TO JE ONO ŠTO ONI NE MOGU DA RAZUMEJU NIKAKO\" Vučić: Časnim ljudima je strašno da žive bez obraza, časti i ponosa (VIDEO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1683749/vucic-casnim-ljudima-strasno-zive-bez-obraza-casti-ponosa-video",
+   "title": "VUČIĆ: Časnim ljudima je strašno da žive bez obraza, časti i ponosa (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "\"TO JE ONO ŠTO ONI NE MOGU DA RAZUMEJU NIKAKO\" Vučić: Časnim ljudima je strašno da žive bez obraza, časti i ponosa (VIDEO)"
+  "\"TO JE ONO ŠTO ONI NE MOGU DA RAZUMEJU NIKAKO\" Vučić: Časnim ljudima je strašno da žive bez obraza, časti i ponosa (VIDEO)",
+  "VUČIĆ: Časnim ljudima je strašno da žive bez obraza, časti i ponosa (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,5 +103,7 @@
    }
   }
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
