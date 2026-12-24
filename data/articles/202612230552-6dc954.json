@@ -44,7 +44,7 @@
   "isključenja struje 23. decembar"
  ],
  "published": "2026-12-23T04:52:07.082009+00:00",
- "updated": "2026-12-24T04:39:25.078967+00:00",
+ "updated": "2026-12-24T04:54:11.086272+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -57,11 +57,18 @@
    "url": "https://www.espreso.co.rs/vesti/beograd/1636317/iskljucenje-struje-za-24-decembar-2026",
    "title": "Na spisku su četiri opštine: Ovi delovi Beograda će danas biti bez struje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10200448/bez-struje-danas-u-beogradu",
+   "title": "KRUNSKA, BULEVAR, MOLEROVA Centar Beograda i danas bez struje, kao i delovi ove tri opštine",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "BEZ STRUJE DANAS CENTAR BEOGRADA: I delovi još tri opštine, isključenja počinju od 8 sati",
-  "Na spisku su četiri opštine: Ovi delovi Beograda će danas biti bez struje"
+  "Na spisku su četiri opštine: Ovi delovi Beograda će danas biti bez struje",
+  "KRUNSKA, BULEVAR, MOLEROVA Centar Beograda i danas bez struje, kao i delovi ove tri opštine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +111,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

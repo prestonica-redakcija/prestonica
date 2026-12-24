@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/svet/fokus/257140/kcna-japan-jaca-kapacitete-za-preventivne-udare/vest": "2026-12-19T04:45:28.191163+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/257136/nabavka-softverskih-resenja-za-ekspo-u-skladu-sa-zakonom/vest": "2026-12-19T05:00:14.858163+00:00",
   "https://www.kurir.rs/vesti/srbija/10196465/unistene-neeksplodirane-bombe-u-kragujevcu": "2026-12-19T05:00:14.858163+00:00",
   "https://www.kurir.rs/zabava/zena/10194655/posna-reforma-torta": "2026-12-19T05:00:14.858163+00:00",
@@ -9213,7 +9212,8 @@
   "https://www.espreso.co.rs/vesti/beograd/1636317/iskljucenje-struje-za-24-decembar-2026": "2026-12-24T04:39:25.078967+00:00",
   "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-pre-podne-suncano-u-ostatku-dana-oblacno-temperatura-do-11-stepeni/": "2026-12-24T04:39:25.078967+00:00",
   "https://www.telegraf.rs/vesti/srbija/4457232-pre-podne-sunce-posle-podne-kisa-temperatura-od-0-do-11-c": "2026-12-24T04:39:25.078967+00:00",
-  "https://www.kurir.rs/zabava/zena/10200651/italijani-ne-dobijaju-kilograme-ni-tokom-praznika": "2026-12-24T04:39:25.078967+00:00"
+  "https://www.kurir.rs/zabava/zena/10200651/italijani-ne-dobijaju-kilograme-ni-tokom-praznika": "2026-12-24T04:39:25.078967+00:00",
+  "https://www.kurir.rs/vesti/beograd/10200448/bez-struje-danas-u-beogradu": "2026-12-24T04:54:11.086272+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9226,12 +9226,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-23T14:02+00:00",
-   "novih": 9,
-   "ukupno": 15344,
-   "sekundi": 635.3
-  },
   {
    "vreme": "2026-12-23T14:15+00:00",
    "novih": 6,
@@ -9585,6 +9579,12 @@
    "novih": 1,
    "ukupno": 15637,
    "sekundi": 314.8
+  },
+  {
+   "vreme": "2026-12-24T05:00+00:00",
+   "novih": 0,
+   "ukupno": 15637,
+   "sekundi": 393.5
   }
  ],
  "licnosti_foto": {
@@ -13321,7 +13321,7 @@
    },
    "agrifblokira": {
     "since_id": "2134782918081823167",
-    "t": 1798083596.9340606
+    "t": 1798088073.4708157
    },
    "etfblokada": {
     "since_id": "2135843572800786895",
@@ -13341,7 +13341,7 @@
    },
    "lazidetektor": {
     "since_id": "2135907426679263354",
-    "t": 1798083596.9340606
+    "t": 1798088073.4708157
    },
    "nedeljniknin": {
     "since_id": "2135948583778365470",
@@ -26167,10 +26167,6 @@
  "foto_cache": {
   "t:sava centar": {
    "t": 1798043972.3882504,
-   "items": []
-  },
-  "t:amazon prajm video": {
-   "t": 1797482713.8495598,
    "items": []
   },
   "t:nba trejd": {
@@ -107552,7 +107548,7 @@
   "yt": "vqRWQyqPaBA",
   "live": "none",
   "naslov": "Obraćanje predsednika Narodne skupštine, koji zamenjuje predsednika Republike Aleksandara Čupića",
-  "provereno": "2026-12-24T04:40:57.538948+00:00",
+  "provereno": "2026-12-24T04:55:20.244053+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-23T19:27:53+00:00",
