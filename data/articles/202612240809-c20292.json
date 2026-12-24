@@ -40,7 +40,7 @@
   "badnje veče katolici običaji"
  ],
  "published": "2026-12-24T07:09:10.337661+00:00",
- "updated": "2026-12-24T15:53:58.842471+00:00",
+ "updated": "2026-12-24T16:09:02.229657+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -77,6 +77,24 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4457803-bozic-po-gregorijanskom-kalendaru-obelezava-se-sutra",
    "title": "Božić po gregorijanskom kalendaru obeležava se sutra",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309202/gojkovic-i-juhas-cestitali-bozic-vernicima-koji-slave-po-gregorijanskom-kalendaru/vest",
+   "title": "Gojković i Juhas čestitali Božić vernicima koji slave po gregorijanskom kalendaru",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309203/aleksandar-cupic-cestitao-bozic-po-gregorijanskom-kalendaru/vest",
+   "title": "Aleksandar Čupić čestitao Božić po gregorijanskom kalendaru",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4457809-cupic-cestitao-bozic-po-gregorijanskom-kalendaru",
+   "title": "Čupić čestitao Božić po gregorijanskom kalendaru",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -85,7 +103,10 @@
   "Badnji dan po gregorijanskom kalendaru: Porodice na okupu u iščekivanju praznika Hristovog rođenja",
   "Danas je Badnji dan, praznuje se u krugu porodice",
   "Dačić poželeo vernicima koji Božić slave po gregorijanskom kalendaru mir i porodičnu radost",
-  "Božić po gregorijanskom kalendaru obeležava se sutra"
+  "Božić po gregorijanskom kalendaru obeležava se sutra",
+  "Gojković i Juhas čestitali Božić vernicima koji slave po gregorijanskom kalendaru",
+  "Aleksandar Čupić čestitao Božić po gregorijanskom kalendaru",
+  "Čupić čestitao Božić po gregorijanskom kalendaru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -113,8 +134,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-24T15:53:58.842471+00:00",
  "verzija": 2
 }

@@ -43,7 +43,7 @@
   "avganistan danas vesti"
  ],
  "published": "2026-12-23T07:07:14.836567+00:00",
- "updated": "2026-12-24T00:39:22.930255+00:00",
+ "updated": "2026-12-24T16:09:02.229657+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -86,6 +86,18 @@
    "url": "https://www.telegraf.rs/vesti/svet/4457315-avganistan-tvrdi-da-je-izveo-vazdusne-napade-na-objekat-u-pakistanu-odgovor-za-napad-na-paktiku",
    "title": "Avganistan tvrdi da je izveo vazdušne napade na objekat u Pakistanu: Odgovor za napad na Paktiku",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/309199/najmanje-12-poginulih-u-napadu-dronom-u-sudanu/vest",
+   "title": "Najmanje 12 poginulih u napadu dronom u Sudanu",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/296475/najmanje-12-poginulih-u-napadu-dronom-u-sudanu/vest",
+   "title": "Napad dronom: Ima mrtvih",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -95,7 +107,9 @@
   "Avganistan tvrdi da je izveo vazdušne napade na objekat u Pakistanu",
   "Avganistan izveo vazdušne napade na Pakistan",
   "AVGANISTAN IZVEO VAZDUŠNE NAPADE NA PAKISTAN: Napadnut objekat koji su koristili pripadnici obaveštajnih službi i militanti islamske države",
-  "Avganistan tvrdi da je izveo vazdušne napade na objekat u Pakistanu: Odgovor za napad na Paktiku"
+  "Avganistan tvrdi da je izveo vazdušne napade na objekat u Pakistanu: Odgovor za napad na Paktiku",
+  "Najmanje 12 poginulih u napadu dronom u Sudanu",
+  "Napad dronom: Ima mrtvih"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -124,8 +138,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 2,
+ "boost": 1.56,
  "prepisano": "2026-12-24T00:39:22.930255+00:00",
  "verzija": 2
 }
