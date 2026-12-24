@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/predsednicki-izbori-2026/4454342-dacic-srbiji-u-teskim-momentima-potrebni-stabilnost-iskustvo-i-znanje": "2026-12-19T02:15:32.772321+00:00",
-  "https://www.kurir.rs/planeta/10195643/japan-jaca-vojni-polozaj-novi-bezbednosni-plan": "2026-12-19T02:15:32.772321+00:00",
   "https://www.kurir.rs/vesti/drustvo/10196268/polaganje-vojnicke-zakletve-u-valjevu": "2026-12-19T02:45:26.943037+00:00",
   "https://www.telegraf.rs/vesti/srbija/4454334-u-kasarni-vojvoda-zivojin-misic-u-valjevu-decembarci-polozili-vojnicku-zakletvu": "2026-12-19T02:45:26.943037+00:00",
   "https://www.espreso.co.rs/vesti/ekonomija/1635615/ova-vrsta-grejanja-radi-savrseno-i-na-minus-25-stepeni-iz-evrope-je-stiglo-u-srbiju-usteda-je-ogromna": "2026-12-19T03:30:39.156325+00:00",
@@ -9204,7 +9202,8 @@
   "https://www.euronews.rs/svet/fokus/257889/sef-nasa-astronauti-u-svemiru-vise-nisu-bezbedni/vest": "2026-12-24T01:09:32.728692+00:00",
   "https://www.kurir.rs/sport/kosarka/10200873/matic-rebec-se-vraca-u-fmp-po-treci-put": "2026-12-24T01:24:42.951953+00:00",
   "https://www.telegraf.rs/sport/fudbal/4457155-arteta-otkrio-kada-se-saka-vraca-na-teren-arsenal-nece-da-rizikuje-novu-povredu-svoje-najvece-zvezde": "2026-12-24T01:39:21.931432+00:00",
-  "https://www.telegraf.rs/4457228-zukorlic-izrazavamo-spremnost-da-podrzimo-vladu-ali-zavisice-od-stava-mandatara": "2026-12-24T02:09:29.923032+00:00"
+  "https://www.telegraf.rs/4457228-zukorlic-izrazavamo-spremnost-da-podrzimo-vladu-ali-zavisice-od-stava-mandatara": "2026-12-24T02:09:29.923032+00:00",
+  "https://www.kurir.rs/vesti/srbija/10200307/nova-kapija-od-sige-u-banji-koviljaci": "2026-12-24T02:24:12.773351+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9216,12 +9215,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-23T11:30+00:00",
-   "novih": 7,
-   "ukupno": 15268,
-   "sekundi": 548.3
-  },
   {
    "vreme": "2026-12-23T11:44+00:00",
    "novih": 10,
@@ -9575,6 +9568,12 @@
    "novih": 0,
    "ukupno": 15632,
    "sekundi": 446.5
+  },
+  {
+   "vreme": "2026-12-24T02:29+00:00",
+   "novih": 1,
+   "ukupno": 15633,
+   "sekundi": 348.3
   }
  ],
  "licnosti_foto": {
@@ -25724,7 +25723,7 @@
     "uloga": ""
    }
   ],
-  "pratim_t": 1797992626.2105165,
+  "pratim_t": 1798079098.4067566,
   "profil": {
    "markodjuric": {
     "img": "https://pbs.twimg.com/profile_images/1707667706005106688/zQTpxjeE_200x200.jpg",
@@ -26149,7 +26148,7 @@
    "platformazasrb": {
     "img": "https://pbs.twimg.com/profile_images/2099986458966724608/VedAOGh8_200x200.jpg",
     "ime_x": "Платформа За Србију 🇷🇸",
-    "t": 1797819709.256486
+    "t": 1798079098.5599597
    }
   }
  },
@@ -91295,11 +91294,214 @@
   "medij:https://www.kurir.rs/sport/kosarka/10200873/matic-rebec-se-vraca-u-fmp-po-treci-put": {
    "t": 1798076350.7932868,
    "k": null
+  },
+  "medij:https://www.kurir.rs/vesti/srbija/10200307/nova-kapija-od-sige-u-banji-koviljaci": {
+   "t": 1798079086.281611,
+   "k": null
+  },
+  "t:banja koviljaca": {
+   "t": 1798079086.9141433,
+   "items": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Park_Banja_Koviljaca.JPG/1920px-Park_Banja_Koviljaca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3872,
+     "h": 2592,
+     "god": 2009,
+     "credit": "Wikimedia Commons / Rasevic / CC BY 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Park_Banja_Koviljaca.JPG",
+     "naslov": "Park Banja Koviljaca.JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Banja_Kovilja%C4%8Da_01.jpg/1920px-Banja_Kovilja%C4%8Da_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3648,
+     "h": 2736,
+     "god": 2014,
+     "credit": "Wikimedia Commons / Dekanski / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_01.jpg",
+     "naslov": "Banja Koviljača 01.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Banja_Kovilja%C4%8Da_06.jpg/1920px-Banja_Kovilja%C4%8Da_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3648,
+     "h": 2736,
+     "god": 2014,
+     "credit": "Wikimedia Commons / Dekanski / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_06.jpg",
+     "naslov": "Banja Koviljača 06.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Banja_Kovilja%C4%8Da_07.jpg/1920px-Banja_Kovilja%C4%8Da_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3594,
+     "h": 2694,
+     "god": 2014,
+     "credit": "Wikimedia Commons / Dekanski / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_07.jpg",
+     "naslov": "Banja Koviljača 07.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Banja_Kovilja%C4%8Da_02.jpg/1920px-Banja_Kovilja%C4%8Da_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3424,
+     "h": 1512,
+     "god": 2014,
+     "credit": "Wikimedia Commons / Dekanski / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_02.jpg",
+     "naslov": "Banja Koviljača 02.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Banja_Kovilja%C4%8Da_05.jpg/1920px-Banja_Kovilja%C4%8Da_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3648,
+     "h": 2736,
+     "god": 2014,
+     "credit": "Wikimedia Commons / Dekanski / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_05.jpg",
+     "naslov": "Banja Koviljača 05.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Banja_Kovilja%C4%8Da_04.jpg/1920px-Banja_Kovilja%C4%8Da_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 4886,
+     "h": 983,
+     "god": 2014,
+     "credit": "Wikimedia Commons / Dekanski / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_04.jpg",
+     "naslov": "Banja Koviljača 04.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Banja_Kovilja%C4%8Da_03.jpg/1920px-Banja_Kovilja%C4%8Da_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3326,
+     "h": 1653,
+     "god": 2014,
+     "credit": "Wikimedia Commons / Dekanski / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_03.jpg",
+     "naslov": "Banja Koviljača 03.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Fountain_in_Banja_Koviljaca.JPG/1920px-Fountain_in_Banja_Koviljaca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3872,
+     "h": 2592,
+     "god": 2009,
+     "credit": "Wikimedia Commons / Rasevic / CC BY 3.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Fountain_in_Banja_Koviljaca.JPG",
+     "naslov": "Fountain in Banja Koviljaca.JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Banja_Kovilja%C4%8Da.jpg/1920px-Banja_Kovilja%C4%8Da.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 2048,
+     "h": 1536,
+     "god": 2024,
+     "credit": "Wikimedia Commons / TinaKris97 / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da.jpg",
+     "naslov": "Banja Koviljača.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Banja_Kovilja%C4%8Da_097.jpg/1920px-Banja_Kovilja%C4%8Da_097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3456,
+     "h": 2304,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_097.jpg",
+     "naslov": "Banja Koviljača 097.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Banja_Kovilja%C4%8Da_105.jpg/1920px-Banja_Kovilja%C4%8Da_105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3456,
+     "h": 2304,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_105.jpg",
+     "naslov": "Banja Koviljača 105.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Banja_Kovilja%C4%8Da_0442.jpg/1920px-Banja_Kovilja%C4%8Da_0442.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 2304,
+     "h": 3456,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_0442.jpg",
+     "naslov": "Banja Koviljača 0442.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Banja_Kovilja%C4%8Da_001.jpg/1920px-Banja_Kovilja%C4%8Da_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3456,
+     "h": 2304,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_001.jpg",
+     "naslov": "Banja Koviljača 001.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Banja_Kovilja%C4%8Da_108.jpg/1920px-Banja_Kovilja%C4%8Da_108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3456,
+     "h": 2304,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_108.jpg",
+     "naslov": "Banja Koviljača 108.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Banja_Kovilja%C4%8Da_101.jpg/1920px-Banja_Kovilja%C4%8Da_101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3456,
+     "h": 2304,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_101.jpg",
+     "naslov": "Banja Koviljača 101.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Banja_Kovilja%C4%8Da_094.jpg/1920px-Banja_Kovilja%C4%8Da_094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3456,
+     "h": 2304,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_094.jpg",
+     "naslov": "Banja Koviljača 094.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Banja_Kovilja%C4%8Da_088.jpg/1920px-Banja_Kovilja%C4%8Da_088.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3456,
+     "h": 2304,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_088.jpg",
+     "naslov": "Banja Koviljača 088.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Banja_Kovilja%C4%8Da_083.jpg/1920px-Banja_Kovilja%C4%8Da_083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3456,
+     "h": 2304,
+     "god": 2016,
+     "credit": "Wikimedia Commons / Ванилица / CC BY-SA 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Banja_Kovilja%C4%8Da_083.jpg",
+     "naslov": "Banja Koviljača 083.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Vila_Koviljaca%2C_Banja_Koviljaca.jpg/1920px-Vila_Koviljaca%2C_Banja_Koviljaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 4032,
+     "h": 3024,
+     "god": 2024,
+     "credit": "Wikimedia Commons / Vacant0 / CC BY 4.0",
+     "link": "https://commons.wikimedia.org/wiki/File:Vila_Koviljaca,_Banja_Koviljaca.jpg",
+     "naslov": "Vila Koviljaca, Banja Koviljaca.jpg"
+    }
+   ]
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Banja_Kovilja%C4%8Da.jpg/1920px-Banja_Kovilja%C4%8Da.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1798079087.1907365,
+   "q": {
+    "ok": true,
+    "w": 1920,
+    "h": 1440,
+    "ostrina": 1341.6,
+    "razlog": ""
+   }
+  },
+  "fokus:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Banja_Kovilja%C4%8Da.jpg/1920px-Banja_Kovilja%C4%8Da.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1798079087.3748796,
+   "f": null
   }
  },
  "x_objave": {
   "nalog": "Prestonicars",
-  "nalog_t": 1797992645.1049104,
+  "nalog_t": 1798079109.7086625,
   "objavljeno": [
    "202611121347-1c4e1c",
    "202611121900-700450",
@@ -107229,7 +107431,7 @@
   "yt": "vqRWQyqPaBA",
   "live": "none",
   "naslov": "Obraćanje predsednika Narodne skupštine, koji zamenjuje predsednika Republike Aleksandara Čupića",
-  "provereno": "2026-12-24T02:11:11.831882+00:00",
+  "provereno": "2026-12-24T02:25:33.117272+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-23T19:27:53+00:00",
