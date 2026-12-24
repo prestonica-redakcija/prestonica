@@ -41,7 +41,7 @@
   "međunarodna istraga barič"
  ],
  "published": "2026-12-23T15:36:49.227872+00:00",
- "updated": "2026-12-23T15:36:49.227872+00:00",
+ "updated": "2026-12-24T10:54:01.888378+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,12 +60,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4456942-baro-francuska-ce-u-srbiju-poslati-istrazitelje-povodom-eksplozije-u-baricu",
    "title": "Baro: Francuska će u Srbiju poslati istražitelje povodom eksplozije u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309088/radulovic-posledice-eksplozije-u-baricu-prevazilaze-okvire-fabrike/vest",
+   "title": "Radulović: Posledice eksplozije u Bariču prevazilaze okvire fabrike",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Baro: Francuska će poslati istražitelje u Srbiji povodom eksplozije u fabrici oružja",
   "Srbija: Štrajk u fabrici Zastava oružje u Kragujevcu",
-  "Baro: Francuska će u Srbiju poslati istražitelje povodom eksplozije u Bariču"
+  "Baro: Francuska će u Srbiju poslati istražitelje povodom eksplozije u Bariču",
+  "Radulović: Posledice eksplozije u Bariču prevazilaze okvire fabrike"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,5 +99,7 @@
   "t": "2026-12-23T16:26:01.831393+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

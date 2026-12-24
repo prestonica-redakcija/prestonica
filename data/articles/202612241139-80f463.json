@@ -46,17 +46,24 @@
   "funkcionerska kampanja"
  ],
  "published": "2026-12-24T10:39:14.141724+00:00",
- "updated": "2026-12-24T10:39:14.141724+00:00",
+ "updated": "2026-12-24T10:54:01.888378+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/ts-na-kampanju-za-predsednicke-izbore-utroseno-10-odsto-od-opredeljenih-126-miliona-evra-iz-budzeta/",
    "title": "TS: Na kampanju za predsedničke izbore utrošeno 10 odsto od opredeljenih 12,6 miliona evra iz budžeta",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/predsednicki-kandidati-u-kampanji-potrosili-samo-oko-10-odsto-opredeljenih-budzetskih-sredstava/",
+   "title": "Predsednički kandidati u kampanji potrošili samo oko 10 odsto opredeljenih budžetskih sredstava",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "TS: Na kampanju za predsedničke izbore utrošeno 10 odsto od opredeljenih 12,6 miliona evra iz budžeta"
+  "TS: Na kampanju za predsedničke izbore utrošeno 10 odsto od opredeljenih 12,6 miliona evra iz budžeta",
+  "Predsednički kandidati u kampanji potrošili samo oko 10 odsto opredeljenih budžetskih sredstava"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,7 +74,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Transparentnost Srbija: na kampanju za predsedničke izbore potrošeno oko 10 odsto budžetskih sredstava",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 1441.3,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -76,5 +90,7 @@
   "t": "2026-12-24T10:42:51.086157+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
