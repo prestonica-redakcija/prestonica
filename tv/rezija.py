@@ -47,7 +47,8 @@ import requests
 import dnevnik as DN
 from naslov import Naslov
 from dogadjaji import Dogadjaji, REPRIZE as DG_REPRIZE
-from x_prenos import XPrenos
+from x_prenos import XPrenos, obavesti as na_telefon
+from x_uzivo import XUzivo
 from paralelni import Paralelni
 from cuvar_zvuka import CuvarZvuka
 import skupstina_prenosi as NS
@@ -1495,10 +1496,11 @@ def glavna():
     rpz = Reprize()
     rp = None                     # repriza koja je sada na programu
     nsl = Naslov(claude)          # naslov i opis prenosa na YouTube-u prate temu
-    xp = XPrenos()   # isti prenos i na X (@Prestonicars), samo Skupština i Grad
+    xu = XUzivo(na_telefon).pokreni_nit()   # X prenosi kreću, menjaju naziv i završavaju se sami
+    xp = XPrenos(xu)   # isti prenos i na X (@Prestonicars), samo Skupština i Grad
     dg = Dogadjaji(nsl, claude)   # poseban zakazani prenos za svaki događaj, pored 24/7 kanala
     cz = CuvarZvuka()             # meri izlazni zvuk; ako pregledač pusti salu oktavu niže, restartuje ga
-    par = Paralelni(dg)           # do 3 istovremena prenosa odbora (kao Glas Srbije)
+    par = Paralelni(dg, xu)           # do 3 istovremena prenosa odbora (kao Glas Srbije)
     nsl.iskljuci = lambda: dg.ids() | par.ids()
 
     while True:
@@ -1613,7 +1615,8 @@ def glavna():
                        dnevnik=dnv.dn, dnevnik_od=iso(dnv.na_programu()) if stanje == "dnevnik" else None,
                        **({} if stanje == "uzivo" else {"govornik": None}))
             try:
-                xp.korak(uz if stanje == "uzivo" else None)
+                # i u pauzi sednice signal ide dalje, da se X prenos ne prekine
+                xp.korak({**uz, "naslov": naslov or uz.get("naslov"), "kratko": kratko or uz.get("kratko")} if uz else None)
             except Exception as e:
                 log.info("X prenos: %s", e)
             RASPORED_IZVOR[0] = sn.dir if stanje == "uzivo" and (uz or rp) and sn.radi() else None

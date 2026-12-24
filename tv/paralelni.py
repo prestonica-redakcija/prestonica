@@ -22,6 +22,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import skupstina_prenosi as NS
+import x_uzivo
 from x_prenos import obavesti
 
 log = logging.getLogger("rezija")
@@ -38,7 +39,8 @@ def x_kljuc(mesto: int) -> str:
 
 
 class Paralelni:
-    def __init__(self, dg):
+    def __init__(self, dg, xu=None):
+        self.xu = xu                           # x_uzivo.XUzivo: pokreće prenose na X-u bez klika
         self.dg = dg                           # dogadjaji.Dogadjaji: API, naslov, opis, sličica
         try:
             self.d = json.loads(STANJE.read_text())
@@ -109,9 +111,9 @@ class Paralelni:
         if x_kljuc(int(m)):
             ciljevi["x"] = f"{X_ADRESA}/{x_kljuc(int(m))}"
             x = self.d["aktivni"].get(m) or {}
-            if not x.get("obavesten"):
+            if x_uzivo.NACIN == "rucno" and not x.get("obavesten"):
                 x["obavesten"] = True
-                obavesti(f"Uživo na X ({m}): pritisni Go Live", f"{x.get('naslov', 'Odbor')}: signal je na izvoru "
+                obavesti(f"Uživo na X ({m}): pritisni Go Live", f"{x_uzivo.naziv(x)}: signal je na izvoru "
                          f"„Prestonica prenos {m}”. Otvori Live Studio, New Livestream, izvor {m}, Go Live.")
         radi = self.proc.setdefault(m, {})
         for ime, cilj in ciljevi.items():
@@ -157,6 +159,22 @@ class Paralelni:
         return {x["bid"] for x in self.d["aktivni"].values() if x.get("bid")}
 
     def korak(self, na_programu: dict | None):
+        try:
+            self._korak(na_programu)
+        finally:
+            self._uskladi_x()
+
+    def _uskladi_x(self):
+        if not self.xu:
+            return
+        for k in range(2, 2 + MESTA):
+            x = self.d["aktivni"].get(str(k))
+            if x and x_kljuc(k):
+                self.xu.postavi(k, x["fajl"], x_uzivo.naziv(x))
+            else:
+                self.xu.skloni(k)
+
+    def _korak(self, na_programu: dict | None):
         if not MESTA or not self.dg.aktivan():
             for m in list(self.d["aktivni"]):
                 self._zatvori(m)
