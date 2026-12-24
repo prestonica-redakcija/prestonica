@@ -41,7 +41,7 @@
   "beograd hotel jugoslavija tužilaštvo"
  ],
  "published": "2026-12-24T08:09:01.787951+00:00",
- "updated": "2026-12-24T08:09:01.787951+00:00",
+ "updated": "2026-12-24T08:24:03.557847+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -54,11 +54,46 @@
    "url": "https://www.espreso.co.rs/vesti/politika/1636530/ivan-bosnjak-se-vratio-u-zemlju-na-pasoskoj-kontroli-se-javio-nadleznima",
    "title": "Ivan Bošnjak se vratio u zemlju, na pasoškoj kontroli se javio nadležnima",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/296284/bosnjak-se-vratio-u-zemlju/vest",
+   "title": "Mediji: Jedan od suvlasnika \"Milenijum tima\" vratio se u zemlju; Odmah priveden",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/ivan-bosnjak-se-vratio-u-zemlju-na-pasoskoj-kontroli-se-javio-nadleznima-odmah-priveden/",
+   "title": "Ivan Bošnjak se vratio u zemlju: Na pasoškoj kontroli se javio nadležnima, odmah priveden",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1683706/oglasio-millennium-team-ivan-bosnjak-vratio-sluzbenog-puta-uredno-javio-nadleznim-organima",
+   "title": "OGLASIO SE MILLENNIUM TEAM: Ivan Bošnjak se vratio sa službenog puta i uredno javio nadležnim organima",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4457413-millennium-team-ivan-bosnjak-se-vratio-sa-sluzbenog-puta-i-uredno-javio-nadleznim-organima",
+   "title": "Millennium Team: Ivan Bošnjak se vratio sa službenog puta i uredno javio nadležnim organima",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/milenijum-tim-ivan-bosnjak-se-vratio-sa-sluzbenog-puta-i-uredno-javio-nadleznim-organima/",
+   "title": "Milenijum tim: Ivan Bošnjak se vratio sa službenog puta i uredno javio nadležnim organima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "SUVLASNIK MILENIJUM TIMA IVAN BOŠNJAK SE VRATIO U SRBIJU Policiji se odmah javio na pasoškoj kontroli",
-  "Ivan Bošnjak se vratio u zemlju, na pasoškoj kontroli se javio nadležnima"
+  "Ivan Bošnjak se vratio u zemlju, na pasoškoj kontroli se javio nadležnima",
+  "Mediji: Jedan od suvlasnika \"Milenijum tima\" vratio se u zemlju; Odmah priveden",
+  "Ivan Bošnjak se vratio u zemlju: Na pasoškoj kontroli se javio nadležnima, odmah priveden",
+  "OGLASIO SE MILLENNIUM TEAM: Ivan Bošnjak se vratio sa službenog puta i uredno javio nadležnim organima",
+  "Millennium Team: Ivan Bošnjak se vratio sa službenog puta i uredno javio nadležnim organima",
+  "Milenijum tim: Ivan Bošnjak se vratio sa službenog puta i uredno javio nadležnim organima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,7 +104,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Ivan Bošnjak iz Milenijum tima vratio se u Srbiju i javio se nadležnima na pasoškoj kontroli",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 732,
+   "ostrina": 3815.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -78,5 +120,7 @@
   "t": "2026-12-24T08:11:37.775923+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
