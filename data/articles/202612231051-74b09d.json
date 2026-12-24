@@ -43,7 +43,7 @@
   "šta poneti na glasanje"
  ],
  "published": "2026-12-23T09:51:54.174734+00:00",
- "updated": "2026-12-24T05:24:25.242108+00:00",
+ "updated": "2026-12-24T06:24:02.344428+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -110,6 +110,18 @@
    "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4457334-izborna-tisina-uoci-predsednickih-izbora-pocinje-u-ponoc-traje-do-nedelje-u-20h",
    "title": "Izborna tišina uoči predsedničkih izbora počinje u ponoć, traje do nedelje u 20h",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/308790/izborna-tisina-uoci-predsednickih-izbora-pocinje-u-ponoc-traje-do-nedelje-u-20-casova/vest",
+   "title": "Izborna tišina uoči predsedničkih izbora počinje u ponoć, traje do nedelje u 20 časova",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257957/izborna-tisina-pocinje-u-ponoc/vest",
+   "title": "Izborna tišina počinje u ponoć: Šta je zabranjeno i kolike su kazne za kršenje pravila?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -123,7 +135,9 @@
   "RIK doneo uputstvo za glasanje van biračkog mesta",
   "GIK Novi Sad: Telefon za birače",
   "Počinje prijavljivanje za glasanje van biračkog mesta",
-  "Izborna tišina uoči predsedničkih izbora počinje u ponoć, traje do nedelje u 20h"
+  "Izborna tišina uoči predsedničkih izbora počinje u ponoć, traje do nedelje u 20h",
+  "Izborna tišina uoči predsedničkih izbora počinje u ponoć, traje do nedelje u 20 časova",
+  "Izborna tišina počinje u ponoć: Šta je zabranjeno i kolike su kazne za kršenje pravila?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -151,8 +165,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 5,
- "boost": 1.0,
+ "novo_od_pisanja": 7,
+ "boost": 1.16,
  "zakljucano": true,
  "prepisano": "2026-12-24T03:26:28+00:00"
 }
