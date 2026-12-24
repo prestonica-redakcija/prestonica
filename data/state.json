@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/biznis/novac/257171/kurs-evra-u-ponedeljak-ce-iznositi-1177875-dinara/vest": "2026-12-19T04:15:25.642436+00:00",
   "https://www.euronews.rs/svet/fokus/257140/kcna-japan-jaca-kapacitete-za-preventivne-udare/vest": "2026-12-19T04:45:28.191163+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/257136/nabavka-softverskih-resenja-za-ekspo-u-skladu-sa-zakonom/vest": "2026-12-19T05:00:14.858163+00:00",
   "https://www.kurir.rs/vesti/srbija/10196465/unistene-neeksplodirane-bombe-u-kragujevcu": "2026-12-19T05:00:14.858163+00:00",
@@ -9209,7 +9208,8 @@
   "https://mondo.rs/Sport/Kosarka/a2330935/sasa-obradovic-sa-hapoelom-lider-evrokupa-sa-skorom-11-0.html": "2026-12-24T03:54:15.328101+00:00",
   "https://www.telegraf.rs/vesti/srbija/4457203-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-24T04:09:22.413696+00:00",
   "https://www.kurir.rs/planeta/10200427/kenija-proglasila-kraj-epidemije-ebole": "2026-12-24T04:09:22.413696+00:00",
-  "https://www.euronews.rs/biznis/biznis-vesti/257914/kurs-evra-danas-kursna-lista-nbs-za-24-decembar/vest": "2026-12-24T04:09:22.413696+00:00"
+  "https://www.euronews.rs/biznis/biznis-vesti/257914/kurs-evra-danas-kursna-lista-nbs-za-24-decembar/vest": "2026-12-24T04:09:22.413696+00:00",
+  "https://www.kurir.rs/vesti/beograd/10200622/novogodisnji-program-u-sumicama": "2026-12-24T04:24:12.101183+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9222,12 +9222,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-23T13:32+00:00",
-   "novih": 7,
-   "ukupno": 15328,
-   "sekundi": 640.3
-  },
   {
    "vreme": "2026-12-23T13:46+00:00",
    "novih": 7,
@@ -9581,6 +9575,12 @@
    "novih": 1,
    "ukupno": 15636,
    "sekundi": 528.1
+  },
+  {
+   "vreme": "2026-12-24T04:31+00:00",
+   "novih": 0,
+   "ukupno": 15636,
+   "sekundi": 461.6
   }
  ],
  "licnosti_foto": {
@@ -12975,7 +12975,7 @@
    "slug": "zavrsen-sastanak-studenata-i-poslanika-studentske-liste-u-exjhjgiehnw"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -13077,15 +13077,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2135323973135282679",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "parandilovicnls": {
     "since_id": "2135846809792917862",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -13093,15 +13093,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2133142336096141411",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "dragandjilas": {
     "since_id": "2135287308756697253",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "marinikatepic": {
     "since_id": "2135844220954947767",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "radomirlazovic": {
     "since_id": null,
@@ -13125,15 +13125,15 @@
    },
    "avucic": {
     "since_id": "2135856683297460257",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "anabrnabic": {
     "since_id": "2135810686257447060",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "milos_vucevic": {
     "since_id": "2134704519498129441",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "sns_srbija": {
     "since_id": "2135846487896527105",
@@ -13141,11 +13141,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "studentblokade": {
     "since_id": "2135819943153221847",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -13181,19 +13181,19 @@
    },
    "markodjuric": {
     "since_id": "2134964821346889856",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "nstarovic": {
     "since_id": "2134966663208370458",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "milenkojovanov": {
     "since_id": "2135730227951116420",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "vladimir_orlic": {
     "since_id": null,
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "acasapic": {
     "since_id": null,
@@ -13201,11 +13201,11 @@
    },
    "borkostef": {
     "since_id": "2134977795071611273",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "dobrinacelnik": {
     "since_id": "2135848461022945648",
@@ -13217,7 +13217,7 @@
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "srdjanmil037": {
     "since_id": "2135765610160062938",
@@ -13233,7 +13233,7 @@
    },
    "n_zelenovic": {
     "since_id": "2135810749456928947",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "boskoobradovic": {
     "since_id": "2135793612998799388",
@@ -13269,7 +13269,7 @@
    },
    "borakonj": {
     "since_id": "2135844160238493921",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "narodnipokrets": {
     "since_id": "2135708988981547023",
@@ -13277,39 +13277,39 @@
    },
    "direktnors": {
     "since_id": "2135802223221227644",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "crtars": {
     "since_id": "2135818844249997480",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "veceivan": {
     "since_id": "2133934459481452576",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "repjoewilson": {
     "since_id": "2135928508492959901",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "jugoslavcosic": {
     "since_id": "2135778113749500332",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "tvnova_s": {
     "since_id": "2135841579738779682",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "srdjan_nogo": {
     "since_id": "2135793514675900759",
@@ -13321,11 +13321,11 @@
    },
    "etfblokada": {
     "since_id": "2135843572800786895",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "nastraninaroda": {
     "since_id": "2135880051447173537",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "bcenzure": {
     "since_id": "2135843091881832837",
@@ -13340,24 +13340,24 @@
     "t": 1798083596.9340606
    },
    "nedeljniknin": {
-    "since_id": "2135918391164559769",
-    "t": 1798081854.693776
+    "since_id": "2135948583778365470",
+    "t": 1798086291.5480921
    },
    "trajkovic_rada": {
     "since_id": "2135312091707768922",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "stateinl": {
     "since_id": "2135424289104908370",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "tvbalkaninfo": {
     "since_id": "2134606580243140928",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "1152justice": {
     "since_id": "2130670531410043134",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "zatrijebacki": {
     "since_id": "2135835569598943604",
@@ -13377,7 +13377,7 @@
    },
    "tihinavezi": {
     "since_id": "2135516887580819647",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "relativizacija": {
     "since_id": "2135450301180125395",
@@ -13389,7 +13389,7 @@
    },
    "masinars": {
     "since_id": "2135796839093768350",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
@@ -13405,11 +13405,11 @@
    },
    "pavewayiv": {
     "since_id": null,
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "denbvk": {
     "since_id": "2131781167368278118",
-    "t": 1798081854.693776
+    "t": 1798086291.5480921
    },
    "tahirtblo": {
     "since_id": "2135119134606192805",
@@ -13453,6 +13453,19 @@
    }
   },
   "posts": [
+   {
+    "id": "2135948583778365470",
+    "x": "NedeljnikNIN",
+    "ime": "NIN",
+    "grupa": "",
+    "uloga": "",
+    "text": "“Manja izlaznost i gotovo izvestan pobednik“: Kampanja za predsednika u senci tragedije u Bariču i izbora mandatara\nhttps://t.co/QSry3BB64Z",
+    "published": "2026-12-24T04:00:01.000+00:00",
+    "lajk": 0,
+    "prikazi": true,
+    "rubrika": "politika",
+    "tema": "Predsednička kampanja, manja izlaznost, tragedija u Bariču i mandatar"
+   },
    {
     "id": "2135928508492959901",
     "x": "RepJoeWilson",
@@ -25312,19 +25325,6 @@
     "rubrika": "politika",
     "tema": "Skupštinski odbori o Ekspu: dokumentacija o bezbednosti i radovima",
     "vest": "202612211221-baeaff"
-   },
-   {
-    "id": "2134998153917014180",
-    "x": "srbininfo",
-    "ime": "СРБИН инфо",
-    "grupa": "",
-    "uloga": "",
-    "text": "Ako uopšte ne smeta poslanicima koji po zakonu nadziru rad svih institucija i službi, ne traže smene ni hapšenja (kao u drugim zemljama), što nama da smeta krađa donacija i narod koji u Bariču drže bez vode i hrane. \n\nDa je to neki kvir narod onda bi Odbor za ljudska prava u https://t.co/JC6gFthP8n",
-    "published": "2026-12-21T13:03:20.000+00:00",
-    "lajk": 0,
-    "prikazi": false,
-    "rubrika": "politika",
-    "tema": "Komentar o Bariču i poslanicima, uvredljiv ton"
    }
   ],
   "pratim": [
@@ -107536,7 +107536,7 @@
   "yt": "vqRWQyqPaBA",
   "live": "none",
   "naslov": "Obraćanje predsednika Narodne skupštine, koji zamenjuje predsednika Republike Aleksandara Čupića",
-  "provereno": "2026-12-24T04:11:20.316120+00:00",
+  "provereno": "2026-12-24T04:25:56.426116+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-23T19:27:53+00:00",
