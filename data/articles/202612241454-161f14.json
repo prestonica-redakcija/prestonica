@@ -42,7 +42,7 @@
   "suđenje nadstrešnica novi sad"
  ],
  "published": "2026-12-24T13:54:11.476966+00:00",
- "updated": "2026-12-24T14:09:12.014640+00:00",
+ "updated": "2026-12-24T14:24:15.955161+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -79,6 +79,18 @@
    "url": "https://nova.rs/vesti/hronika/vrhovni-sud-odbio-zahteve-gorana-vesica-i-anite-dimovski-u-slucaju-nadstresnica/",
    "title": "Vrhovni sud odbio zahteve za zaštitu zakonitosti branilaca Gorana Vesića i Anite Dimovski u slučaju „Nadstrešnica“",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/vrhovni-sud-odbacio-zahteve-za-zastitu-zakonitosti-vesica-dimoski-i-tanaskovic-optuzenih-u-predmetu-nadstresnica",
+   "title": "Vrhovni sud odbacio zahteve za zaštitu zakonitosti Vesića, Dimoski i Tanasković optuženih u predmetu \"nadstrešnica\"",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258276-nadstresnica-vrhovni-sud-srbije-odbio-i-odbacio-zahteve-advokata",
+   "title": "Nadstrešnica: Vrhovni sud Srbije odbio i odbacio zahteve advokata",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -87,7 +99,9 @@
   "Oglasio se Vrhovni sud; Odbijeni zahtevi Vesića i Dimovski u slučaju pada nadstrešnice",
   "Vrhovni sud odbio zahteve branilaca Vesića i Dimovski u slučaju \"Nadstrešnica\"",
   "Objavljene vežne vesti! Tiču se Gorana Vesića",
-  "Vrhovni sud odbio zahteve za zaštitu zakonitosti branilaca Gorana Vesića i Anite Dimovski u slučaju „Nadstrešnica“"
+  "Vrhovni sud odbio zahteve za zaštitu zakonitosti branilaca Gorana Vesića i Anite Dimovski u slučaju „Nadstrešnica“",
+  "Vrhovni sud odbacio zahteve za zaštitu zakonitosti Vesića, Dimoski i Tanasković optuženih u predmetu \"nadstrešnica\"",
+  "Nadstrešnica: Vrhovni sud Srbije odbio i odbacio zahteve advokata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -121,6 +135,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
