@@ -34,7 +34,7 @@
   "alta banka deponenti"
  ],
  "published": "2026-12-24T09:23:49.924717+00:00",
- "updated": "2026-12-24T09:53:48.749009+00:00",
+ "updated": "2026-12-24T10:24:00.434508+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,12 +53,19 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/257989/alta-banka-isplaceno-31462-miliona-evra-depozita/vest",
    "title": "Nastavlja se isplata osiguranih depozita Alta banke: Do sada isplaćeno 92,57 odsto raspoloživih sredstava",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1683739/postanska-stedionica-objavila-nove-podatke-40-dana-isplatila-314-62-miliona-evra-deponentima-alta-banke",
+   "title": "POŠTANSKA ŠTEDIONICA OBJAVILA NOVE PODATKE: Za 40 dana isplatila 314,62 miliona evra deponentima Alta banke",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Banka Poštanska štedionica: Za 40 dana isplaćeno 314,6 miliona evra - 92,57 odsto osiguranih depozita Alta banke",
   "Poštanska štedionica za 40 dana isplatila 314,62 miliona evra deponentima Alta banke",
-  "Nastavlja se isplata osiguranih depozita Alta banke: Do sada isplaćeno 92,57 odsto raspoloživih sredstava"
+  "Nastavlja se isplata osiguranih depozita Alta banke: Do sada isplaćeno 92,57 odsto raspoloživih sredstava",
+  "POŠTANSKA ŠTEDIONICA OBJAVILA NOVE PODATKE: Za 40 dana isplatila 314,62 miliona evra deponentima Alta banke"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -86,6 +93,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

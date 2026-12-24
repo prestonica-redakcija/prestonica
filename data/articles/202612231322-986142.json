@@ -39,7 +39,7 @@
   "beograd izbori 2027"
  ],
  "published": "2026-12-23T12:22:01.569141+00:00",
- "updated": "2026-12-23T13:07:22.115186+00:00",
+ "updated": "2026-12-24T10:24:00.434508+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -58,12 +58,26 @@
    "url": "https://n1info.rs/vesti/pavlovic-beogradu-su-potrebni-vanredni-izbori-grad-je-opljackan/",
    "title": "Pavlović: Beogradu su potrebni vanredni izbori, grad je opljačkan",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10200792/slucaj-sapic-da-li-je-vreme-za-ostavku-gradonacelnika-i-vanredne-beogradske-izbore",
+   "title": "SLUČAJ ALEKSANDAR ŠAPIĆ: (Da li je) Vreme za ostavku gradonačelnika Beograda i vanredne izbore?",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/oglasio-se-aleksandar-sapic/",
+   "title": "Oglasio se Aleksandar Šapić",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Miloš Pavlović (NPS): Privođenje Šapića zahteva vanredne izbore u Beogradu",
   "Miloš Pavlović - Beogradu su neophodni vanredni izbori!",
-  "Pavlović: Beogradu su potrebni vanredni izbori, grad je opljačkan"
+  "Pavlović: Beogradu su potrebni vanredni izbori, grad je opljačkan",
+  "SLUČAJ ALEKSANDAR ŠAPIĆ: (Da li je) Vreme za ostavku gradonačelnika Beograda i vanredne izbore?",
+  "Oglasio se Aleksandar Šapić"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -106,6 +120,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

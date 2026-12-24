@@ -39,7 +39,7 @@
   "proširena odgovornost proizvođača srbija"
  ],
  "published": "2026-12-23T12:22:01.569141+00:00",
- "updated": "2026-12-23T13:07:22.115186+00:00",
+ "updated": "2026-12-24T10:24:00.434508+00:00",
  "sources": [
   {
    "name": "N1",
@@ -52,11 +52,25 @@
    "url": "https://www.danas.rs/vesti/ekonomija/recikleri-demantovali-ministarku-pavkov/",
    "title": "Pavkov tvrdi da je donet najbolji propis o podsticajima za reciklažu, recikleri je demantovali",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258256-nacionalna-asocijacija-operatera-demantovala-pavkov-o-kvalitetu-podsticaja-za-reciklazu",
+   "title": "Nacionalna asocijacija operatera demantovala Pavkov o kvalitetu podsticaja za reciklažu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/nacionalna-asocijacija-operatera-za-upravljanje-otpadom-demantovala-ministarku-pavkov-o-kvalitetu-podsticaja-za-reciklazu/",
+   "title": "Nacionalna asocijacija operatera za upravljanje otpadom demantovala ministarku Pavkov o kvalitetu podsticaja za reciklažu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Recikleri demantuju ministarku Pavkov: Nismo bili u radnoj grupi za izmenu zakon jer ste nas ignorisali, a na podsticaje nemamo pravo",
-  "Pavkov tvrdi da je donet najbolji propis o podsticajima za reciklažu, recikleri je demantovali"
+  "Pavkov tvrdi da je donet najbolji propis o podsticajima za reciklažu, recikleri je demantovali",
+  "Nacionalna asocijacija operatera demantovala Pavkov o kvalitetu podsticaja za reciklažu",
+  "Nacionalna asocijacija operatera za upravljanje otpadom demantovala ministarku Pavkov o kvalitetu podsticaja za reciklažu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,6 +98,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

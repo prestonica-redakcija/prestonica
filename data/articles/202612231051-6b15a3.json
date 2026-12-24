@@ -42,7 +42,7 @@
   "pljevlja danas vesti"
  ],
  "published": "2026-12-23T09:51:54.174734+00:00",
- "updated": "2026-12-24T10:09:07.655564+00:00",
+ "updated": "2026-12-24T10:24:00.434508+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -283,6 +283,18 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4457485-rados-zecevic-priveden-na-saslusanje",
    "title": "Radoš Zečević priveden na saslušanje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/309075/u-dimitrovgradu-uhapseno-28-osoba-medu-njima-i-predsednik-opstinskog-veca/vest",
+   "title": "U Dimitrovgradu uhapšeno 28 osoba, među njima i predsednik Opštinskog veća",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10201340/detalji-hapsenja-gradonacelnika-u-dimitrovgradu",
+   "title": "DETALJI POLICIJSKE AKCIJE I HAPŠENJA U DIMITROVGRADU: Među 28 privedenih i predsednik opštine i svi članovi veća",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -325,7 +337,9 @@
   "Uhapšen predsednik opštine Dimitrovgrad i celo opštinsko veće",
   "Ministar saobraćaja Crne Gore odveden na saslušanje",
   "Uhapšen predsednik Opštine Dimitrovgrad i još 17 osoba – sumnja se na malverzacije sa zdravstvenim osiguranjem",
-  "Radoš Zečević priveden na saslušanje"
+  "Radoš Zečević priveden na saslušanje",
+  "U Dimitrovgradu uhapšeno 28 osoba, među njima i predsednik Opštinskog veća",
+  "DETALJI POLICIJSKE AKCIJE I HAPŠENJA U DIMITROVGRADU: Među 28 privedenih i predsednik opštine i svi članovi veća"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -354,7 +368,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 8,
+ "novo_od_pisanja": 10,
  "boost": 1.6,
  "prepisano": "2026-12-23T15:21:54.905030+00:00",
  "verzija": 5
