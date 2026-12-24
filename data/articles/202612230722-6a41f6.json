@@ -42,7 +42,7 @@
   "stanje na putevima 23. decembar"
  ],
  "published": "2026-12-23T06:22:18.009641+00:00",
- "updated": "2026-12-23T06:52:12.122641+00:00",
+ "updated": "2026-12-24T06:53:58.904102+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,11 +55,18 @@
    "url": "https://insajder.net/prenosimo/magla-na-vise-putnih-pravaca-moguca-poledica-zabrane-za-slepere-na-devet-deonica",
    "title": "Magla na više putnih pravaca, moguća poledica, zabrane za šlepere na devet deonica",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309029/putevi-u-srbiji-prohodni-oprez-na-pojedinim-deonicama-zbog-magle-poledice-i-odrona/vest",
+   "title": "Putevi u Srbiji prohodni, oprez na pojedinim deonicama zbog magle, poledice i odrona",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Magla na više putnih pravaca, moguća poledica, zabrane za šlepere na devet deonica",
-  "Magla na više putnih pravaca, moguća poledica, zabrane za šlepere na devet deonica"
+  "Magla na više putnih pravaca, moguća poledica, zabrane za šlepere na devet deonica",
+  "Putevi u Srbiji prohodni, oprez na pojedinim deonicama zbog magle, poledice i odrona"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +94,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
