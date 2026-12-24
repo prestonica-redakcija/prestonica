@@ -36,17 +36,24 @@
  "meta_desc": "Dejan Šoškić dobio je mandat za sastav nove Vlade Srbije. Večernje novosti podsećaju na njegovu karijeru, od Saveta NBS do guvernera, i na kretanje kursa evra.",
  "searches": [],
  "published": "2026-12-24T13:54:11.476966+00:00",
- "updated": "2026-12-24T13:54:11.476966+00:00",
+ "updated": "2026-12-24T15:09:12.615873+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/vesti/politika/1683858/dos-vratio",
    "title": "DOS SE VRATIO",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1683858/dos-vratio-vuciceva-ocena-nakon-vesti-soskic-mandatar",
+   "title": "”DOS SE VRATIO”: Vučićeva ocena nakon vesti da je Šoškić mandatar",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "DOS SE VRATIO"
+  "DOS SE VRATIO",
+  "”DOS SE VRATIO”: Vučićeva ocena nakon vesti da je Šoškić mandatar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -106,5 +113,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -40,7 +40,7 @@
   "upravna inspekcija birački spisak"
  ],
  "published": "2026-12-24T12:54:02.819985+00:00",
- "updated": "2026-12-24T12:54:02.819985+00:00",
+ "updated": "2026-12-24T15:09:12.615873+00:00",
  "sources": [
   {
    "name": "N1",
@@ -53,11 +53,18 @@
    "url": "https://nova.rs/vesti/politika/el-sarag-pitala-o-nepravilnostima-u-birackom-spisku-ministarka-paunovic-ukazala-na-zastareli-softver/",
    "title": "El Sarag pitala o nepravilnostima u biračkom spisku, ministarka Paunović ukazala na zastareli softver",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/izbori26/ministarka-paunovic-o-birackom-spisku-kriv-je-softver-iz-2011-godine/",
+   "title": "Ministarka Paunović o biračkom spisku: Kriv je softver iz 2011. godine",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "El Sarag pitala ministarku o nepravilnostima u biračkom spisku, Paunović ukazala na zastareli softver",
-  "El Sarag pitala o nepravilnostima u biračkom spisku, ministarka Paunović ukazala na zastareli softver"
+  "El Sarag pitala o nepravilnostima u biračkom spisku, ministarka Paunović ukazala na zastareli softver",
+  "Ministarka Paunović o biračkom spisku: Kriv je softver iz 2011. godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -117,5 +124,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
