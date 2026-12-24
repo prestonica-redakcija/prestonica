@@ -3,20 +3,21 @@
  "slug": "vreme-u-srbiji-i-beogradu-24-decembra-pre-podne-sunce-uvece-kisa-do",
  "kind": "vest",
  "section": "drustvo",
- "headline": "Vreme u Srbiji i Beogradu 24. decembra: pre podne sunce, uveče kiša, do 11 stepeni",
- "lead": "Vreme u Srbiji danas, 24. decembra, biće pre podne sunčano, a posle podne sledi naoblačenje sa kišom, prema prognozi Republičkog hidrometeorološkog zavoda. U Beogradu se uveče i tokom noći očekuje slaba kiša, uz najvišu temperaturu oko devet stepeni.",
+ "headline": "Vreme u Srbiji i Beogradu 25. decembra: oblačno i hladno, mestimično slaba kiša, do sedam stepeni",
+ "lead": "Vreme u Srbiji 25. decembra biće oblačno i hladno, mestimično sa slabom kišom, saopštio je Republički hidrometeorološki zavod. U Beogradu se povremeno očekuje slaba kiša, uz najvišu dnevnu temperaturu oko sedam stepeni.",
  "body": [
-  "Kako navodi Nova pozivajući se na Betu, a prenosi i Telegraf, pre podne će u Srbiji biti pretežno sunčano, a u ostatku dana oblačno. Na krajnjem jugu ponegde se očekuje slaba kiša, a na visokim planinama slab sneg. Telegraf dodaje da će ujutru ponegde biti kratkotrajne magle ili niske oblačnosti.",
-  "Prema opisu koji prenosi Telegraf, pre podne će na severu i zapadu zemlje biti pretežno sunčano, a u ostalim krajevima umereno do potpuno oblačno. Posle podne novo naoblačenje sa kišom prvo će zahvatiti sever, a do kraja dana i tokom noći proširiće se i na ostale krajeve.",
-  "Duvaće slab i umeren zapadni i severozapadni vetar, na istoku povremeno i jak. Najniža temperatura biće od 0 do 5, a najviša od 6 do 11 stepeni.",
-  "U Beogradu će, prema prognozi RHMZ-a koju prenosi Nova, biti oblačno sa sunčanim intervalima. Kasno posle podne stiže naoblačenje koje će uveče i tokom noći doneti slabu kišu. Najniža temperatura biće od dva do četiri, a najviša dnevna oko devet stepeni."
+  "Prema prognozi RHMZ-a, koju prenose Nova (agencijska vest Bete) i Danas, u planinskim predelima jugozapadne, južne i jugoistočne Srbije očekuje se slab sneg.",
+  "Vetar će biti slab i umeren, severni i severozapadni. Najniža temperatura kretaće se od nula do pet stepeni, a najviša od četiri do sedam stepeni.",
+  "U Beogradu će biti oblačno i hladno, povremeno sa slabom kišom. Najniža temperatura biće oko pet, a najviša dnevna oko sedam stepeni, uz slab i umeren severni i severozapadni vetar.",
+  "Prethodna prognoza za 24. decembar najavljivala je pre podne sunčano vreme, a posle podne naoblačenje sa kišom, koja se na sever Srbije spuštala prvo, pa se tokom noći širila na ostale krajeve. Tog dana najviša temperatura bila je najavljena od 6 do 11 stepeni, što znači da se na Božić očekuje osetno hladnije."
  ],
  "tags": [
+  "vreme",
   "vremenska prognoza",
   "RHMZ",
   "Beograd",
   "kiša",
-  "temperatura"
+  "sneg"
  ],
  "people": [],
  "places": [
@@ -35,7 +36,7 @@
   "temperatura u srbiji danas"
  ],
  "published": "2026-12-24T04:39:25.078967+00:00",
- "updated": "2026-12-24T23:23:59.064356+00:00",
+ "updated": "2026-12-24T23:53:42.808703+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -66,6 +67,18 @@
    "url": "https://beta.rs/content/258302-vremenska-prognoza-za-petak-25-decembar-2026-oblacno-i-hladno",
    "title": "Vremenska prognoza za petak, 25. decembar 2026: Oblačno i hladno",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-danas-oblacno-i-hladno-mestimicno-sa-slabom-kisom/",
+   "title": "U Srbiji danas oblačno i hladno, mestimično sa slabom kišom",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-hladno-2/",
+   "title": "Vreme danas oblačno i hladno",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -73,7 +86,9 @@
   "Pre podne sunce, posle podne kiša: Temperatura od 0 do 11 °C",
   "DANAS U SRBIJI OBLAČNO VREME, TEMPERATURA IDE DO 11 STEPENI: Zbog jedne vremenske pojave ćemo se smrzavati!",
   "Vremenska prognoza za četvrtak, 24. decembar: Oblačno, temperatura do 11 stepeni",
-  "Vremenska prognoza za petak, 25. decembar 2026: Oblačno i hladno"
+  "Vremenska prognoza za petak, 25. decembar 2026: Oblačno i hladno",
+  "U Srbiji danas oblačno i hladno, mestimično sa slabom kišom",
+  "Vreme danas oblačno i hladno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,6 +116,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 0,
+ "boost": 1.4,
+ "prepisano": "2026-12-24T23:53:42.808703+00:00",
+ "verzija": 2
 }
