@@ -2,6 +2,7 @@
 # Postavljanje nove verzije na server (poziva ga tv.yml). Pravilo: prenos uživo se NE prekida.
 # Ako je na programu pravi prenos uživo (ili pauza usred njega), odmah se zamenjuju samo objave i videoteka,
 # a program (tv) se zamenjuje sam čim se prenos završi (najduže 12 h čekanja, posle toga svakako).
+# (prenosi sa sajta Skupštine nemaju "pocetak_prenosa", zato se gleda samo da li je na programu događaj koji nije snimak)
 set -uo pipefail
 cd /opt/prestonica/tv
 uzivo() {
@@ -12,7 +13,7 @@ try:
 except Exception:
     sys.exit(1)
 d = s.get("dogadjaj") or {}
-sys.exit(0 if s.get("stanje") in ("uzivo", "vesti", "rezime") and d.get("pocetak_prenosa") and not d.get("snimak") else 1)'
+sys.exit(0 if s.get("stanje") in ("uzivo", "vesti", "rezime") and d and not d.get("snimak") else 1)'
 }
 if [ "${1:-}" = "--cekaj" ]; then
   for _ in $(seq 720); do uzivo || break; sleep 60; done
