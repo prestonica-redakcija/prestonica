@@ -35,7 +35,7 @@
   "krađa pazara prodavnica"
  ],
  "published": "2026-12-24T12:54:02.819985+00:00",
- "updated": "2026-12-24T12:54:02.819985+00:00",
+ "updated": "2026-12-24T16:27:54.066487+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -48,11 +48,39 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4457649-razbili-stakla-prodavnice-pa-ukrali-pazar-uhapsena-dvojica-u-prokuplju",
    "title": "Razbili stakla prodavnice, pa ukrali pazar: Uhapšena dvojica u Prokuplju",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/policija-uhapsena-dvojica-iz-prokuplja-zbog-sumnje-da-su-opljackali-prodavnicu/",
+   "title": "Policija: Uhapšena dvojica iz Prokuplja zbog sumnje da su opljačkali prodavnicu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/uhasena-dvojica-iz-prokuplja-zbog-sumnje-da-su-opljackali-prodavnicu/",
+   "title": "Uhašena dvojica iz Prokuplja zbog sumnje da su opljačkali prodavnicu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Južne vesti",
+   "url": "https://www.juznevesti.com/hronika/uhapsena-dvojica-prokupcana-zbog-teske-kradje-pronadjeno-oko-144-000-dinara/",
+   "title": "Uhapšena dvojica Prokupčana zbog teške krađe, pronađeno oko 144.000 dinara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10201718/hapsenje-u-prokuplju-teska-kradja-u-prodavnici",
+   "title": "HAPŠENJE U PROKUPLJU ZBOG TEŠKE KRAĐE: Obili prodavnicu i oteli 144.000 dinara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "MUP: Uhapšeni zbog sumnje da su ukrali novac iz prodavnice u Prokuplju",
-  "Razbili stakla prodavnice, pa ukrali pazar: Uhapšena dvojica u Prokuplju"
+  "Razbili stakla prodavnice, pa ukrali pazar: Uhapšena dvojica u Prokuplju",
+  "Policija: Uhapšena dvojica iz Prokuplja zbog sumnje da su opljačkali prodavnicu",
+  "Uhašena dvojica iz Prokuplja zbog sumnje da su opljačkali prodavnicu",
+  "Uhapšena dvojica Prokupčana zbog teške krađe, pronađeno oko 144.000 dinara",
+  "HAPŠENJE U PROKUPLJU ZBOG TEŠKE KRAĐE: Obili prodavnicu i oteli 144.000 dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,5 +107,7 @@
   "t": "2026-12-24T13:42:24.969238+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
