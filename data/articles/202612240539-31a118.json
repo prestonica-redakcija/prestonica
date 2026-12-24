@@ -35,7 +35,7 @@
   "temperatura u srbiji danas"
  ],
  "published": "2026-12-24T04:39:25.078967+00:00",
- "updated": "2026-12-24T07:54:00.023845+00:00",
+ "updated": "2026-12-24T23:23:59.064356+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -60,13 +60,20 @@
    "url": "https://beta.rs/content/258240-vremenska-prognoza-za-cetvrtak-24-decembar-oblacno-temperatura-do-11-stepeni",
    "title": "Vremenska prognoza za četvrtak, 24. decembar: Oblačno, temperatura do 11 stepeni",
    "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258302-vremenska-prognoza-za-petak-25-decembar-2026-oblacno-i-hladno",
+   "title": "Vremenska prognoza za petak, 25. decembar 2026: Oblačno i hladno",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U Srbiji pre podne sunčano, u ostatku dana oblačno, temperatura do 11 stepeni",
   "Pre podne sunce, posle podne kiša: Temperatura od 0 do 11 °C",
   "DANAS U SRBIJI OBLAČNO VREME, TEMPERATURA IDE DO 11 STEPENI: Zbog jedne vremenske pojave ćemo se smrzavati!",
-  "Vremenska prognoza za četvrtak, 24. decembar: Oblačno, temperatura do 11 stepeni"
+  "Vremenska prognoza za četvrtak, 24. decembar: Oblačno, temperatura do 11 stepeni",
+  "Vremenska prognoza za petak, 25. decembar 2026: Oblačno i hladno"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +101,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
