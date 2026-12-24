@@ -42,7 +42,7 @@
   "avganistan danas vesti"
  ],
  "published": "2026-12-23T07:07:14.836567+00:00",
- "updated": "2026-12-23T08:22:12.646832+00:00",
+ "updated": "2026-12-23T21:24:50.212765+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,33 @@
    "url": "https://nova.rs/vesti/svet/najmanje-12-mrtvih-u-pakistanskim-napadima-na-civilne-kuce-u-avganistanu/",
    "title": "Najmanje 12 mrtvih u pakistanskim napadima na civilne kuće u Avganistanu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/308984/avganistan-tvrdi-da-je-izveo-vazdusne-napade-na-objekat-u-pakistanu/vest",
+   "title": "Avganistan tvrdi da je izveo vazdušne napade na objekat u Pakistanu",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/296228/avganistan-izveo-vazdusne-napade-na-pakistan/vest",
+   "title": "Avganistan izveo vazdušne napade na Pakistan",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10201032/avganistan-izveo-vazdusne-napade-na-pakistan",
+   "title": "AVGANISTAN IZVEO VAZDUŠNE NAPADE NA PAKISTAN: Napadnut objekat koji su koristili pripadnici obaveštajnih službi i militanti islamske države",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Avganistan: U pakistanskim vazdušnim napadima poginulo 12 civila, uglavnom žena i dece",
   "Tragedija u Avganistanu: U pakistanskim napadima poginulo 12 civila, među njima žene i deca",
-  "Najmanje 12 mrtvih u pakistanskim napadima na civilne kuće u Avganistanu"
+  "Najmanje 12 mrtvih u pakistanskim napadima na civilne kuće u Avganistanu",
+  "Avganistan tvrdi da je izveo vazdušne napade na objekat u Pakistanu",
+  "Avganistan izveo vazdušne napade na Pakistan",
+  "AVGANISTAN IZVEO VAZDUŠNE NAPADE NA PAKISTAN: Napadnut objekat koji su koristili pripadnici obaveštajnih službi i militanti islamske države"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +116,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

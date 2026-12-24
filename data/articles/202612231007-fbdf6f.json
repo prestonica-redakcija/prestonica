@@ -42,7 +42,7 @@
   "ko upravlja beogradom šapić"
  ],
  "published": "2026-12-23T09:07:11.753312+00:00",
- "updated": "2026-12-23T11:48:18.545364+00:00",
+ "updated": "2026-12-23T21:10:21.595744+00:00",
  "sources": [
   {
    "name": "B92",
@@ -79,6 +79,30 @@
    "url": "https://informer.rs/politika/vesti/1181022/aleksandar-sapic-doveden-u-tuzilastvo",
    "title": "Aleksandar Šapić doveden sa lisicama na rukama u tužilaštvo! Počelo saslušanje gradonačelnika Beograda",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10201022/trece-osnovno-javno-tuzilastvo-trazi-pritvor-za-sapica",
+   "title": "TUŽILAŠTVO TRAŽI PRITVOR ZA ŠAPIĆA: Gradonačelnik negirao krivično delo",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/sapic-saslusan-u-tuzilastvu-negirao-krivicu-predlozen-mu-pritvor/",
+   "title": "Šapić saslušan u Tužilaštvu: Negirao krivicu, predložen mu pritvor",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/saslusan-aleksandar-sapic-tuzilastvo-zatrazilo-pritvor/",
+   "title": "Saslušan Aleksandar Šapić, tužilaštvo zatražilo pritvor",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4457285-saslusan-aleksandar-sapic",
+   "title": "Saslušan Aleksandar Šapić: Tužilaštvo tražilo pritvor, čeka se odluka suda",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -87,10 +111,14 @@
   "POČELO SASLUŠANJE ALEKSANDRA ŠAPIĆA: S lisicama i flašom vode u rukama doveden u tužilaštvo",
   "Aleksandar Šapić sa lisicama na rukama: Doveden na saslušanje (FOTO)",
   "Aleksandar Šapić sa lisicama na rukama doveden u tužilaštvo: U ruci držao flašicu vode",
-  "Aleksandar Šapić doveden sa lisicama na rukama u tužilaštvo! Počelo saslušanje gradonačelnika Beograda"
+  "Aleksandar Šapić doveden sa lisicama na rukama u tužilaštvo! Počelo saslušanje gradonačelnika Beograda",
+  "TUŽILAŠTVO TRAŽI PRITVOR ZA ŠAPIĆA: Gradonačelnik negirao krivično delo",
+  "Šapić saslušan u Tužilaštvu: Negirao krivicu, predložen mu pritvor",
+  "Saslušan Aleksandar Šapić, tužilaštvo zatražilo pritvor",
+  "Saslušan Aleksandar Šapić: Tužilaštvo tražilo pritvor, čeka se odluka suda"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 3.556,
  "image": {
   "src": "foto/policija-vozila.jpg",
@@ -144,6 +172,7 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 5,
+ "boost": 1.4,
+ "spojeno_u": "202612221130-5a91c1"
 }

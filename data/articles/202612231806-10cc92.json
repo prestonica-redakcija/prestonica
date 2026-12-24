@@ -9,8 +9,9 @@
   "Izbor direktora biće na dnevnom redu sutrašnje sednice Saveta REM-a, saopštio je UNS pozivajući se na nezvanična saznanja iz tog regulatornog tela, prenosi Beta. Isti tekst objavila je i Nova.",
   "Pored Brankice Janković, kandidati su troje zaposlenih u REM-u: Milan Todorović, bivši generalni sekretar i sadašnji v.d. direktora, Mario Brudar, zamenik načelnika Službe za nadzor i analizu, i Svetlana Trajković, analitičarka u istoj službi.",
   "Konkurs je raspisan 4. novembra, dva dana kasnije objavljen je u Službenom glasniku, a poslednji dan za prijave bio je 7. decembar.",
-  "Na sajtu REM-a najavljena je sutrašnja sednica, ali nije navedeno o čemu će članovi Saveta odlučivati. UNS navodi da će na dnevnom redu biti i odluka o raspisivanju konkursa za članove upravnih odbora Radio-televizije Srbije i Radio-televizije Vojvodine.",
-  "Nova u tekstu upućuje i na ranije vesti o sporu unutar Saveta REM-a: četvoro članova Saveta demantovalo je da je doneta odluka protiv Nove i N1, dok je u drugom tekstu navedeno da Savet pokreće postupak za oduzimanje dozvole televizijama vlasnika Zorana Veličkovića Zuje. Te navode Nova prenosi kao naslove svojih ranijih tekstova, a u ovim izvorima nisu dodatno objašnjeni."
+  "Na konkurs je, prema FoNetu, stiglo šest prijava, a Rastko Stefanović je kandidaturu povukao. REM je bez direktora dva meseca, otkako je u penziju otišla Rajka Galin Čertić (N1, Nova).",
+  "Studentski pokret je na Instagramu demantovao da pojedini kandidati imaju njegovu podršku i tražio da se imena svih prijavljenih objave pre sednice (N1, Nova).",
+  "Na sajtu REM-a najavljena je sutrašnja sednica, ali nije navedeno o čemu će članovi Saveta odlučivati. UNS navodi da će na dnevnom redu biti i odluka o raspisivanju konkursa za članove upravnih odbora Radio-televizije Srbije i Radio-televizije Vojvodine."
  ],
  "tags": [
   "REM",
@@ -43,7 +44,7 @@
   "rem upravni odbor rts rtv"
  ],
  "published": "2026-12-23T17:06:58.303675+00:00",
- "updated": "2026-12-23T17:21:58.145327+00:00",
+ "updated": "2026-12-23T18:53:35.751334+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -62,12 +63,31 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4457151-uns-saznaje-cetiri-kandidata-za-direktora-rem-a",
    "title": "UNS saznaje: Četiri kandidata za direktora REM-a",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/rem-konkurs-za-direktora-sest-kandidata-jedan-se-povukao/",
+   "title": "FoNet: Šest kandidata za direktora REM, jedan odustao od trke",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/sest-prijava-stiglo-na-konkurs-za-direktora-rem-a-jedan-kandidat-odustao-od-trke/",
+   "title": "Šest prijava stiglo na konkurs za direktora REM-a, jedan kandidat odustao od trke",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636482/sutra-se-bira-novi-direktor-rem-a",
+   "title": "UNS: REM sutra bira direktora, u trci ova četiri kandidata",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "UNS: Brankica Janković među kandidatima za direktora REM-a",
   "Četiri kandidata za direktora REM-a: Na spisku Brankica Janković i troje zaposlenih u regulatornom telu",
-  "UNS saznaje: Četiri kandidata za direktora REM-a"
+  "UNS saznaje: Četiri kandidata za direktora REM-a",
+  "UNS: REM sutra bira direktora, u trci ova četiri kandidata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +115,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16,
+ "zakljucano": true
 }

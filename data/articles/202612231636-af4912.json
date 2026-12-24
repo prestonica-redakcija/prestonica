@@ -45,36 +45,6 @@
    "spektar": "vlast"
   },
   {
-   "name": "Danas",
-   "url": "https://www.danas.rs/vesti/drustvo/bratislav-gasic-sef-kabineta-tok-baric/",
-   "title": "Šef Gašićevog kabineta na informativnom razgovoru u TOK-u zbog Bariča",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Nova",
-   "url": "https://nova.rs/vesti/hronika/sef-kabineta-ministra-odbrane-nikola-matovic-saslusan-u-jtok-zbog-eksplozije-u-fabrici-prva-iskra-u-baricu/",
-   "title": "Šef kabineta ministra odbrane Nikola Matović saslušan u JTOK zbog eksplozije u fabrici \"Prva iskra\" u Bariču",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/crna-hronika/10200814/nikola-matovic-pozvan-na-informativni-razgovor-zbog-eksplozije-u-baricu",
-   "title": "ŠEF KABINETA MINISTRA ODBRANE POZVAN NA INFORMATIVNI RAZGOVOR: Brigadni general Nikola Matović dao iskaz u JTOK o eksploziji u Bariču!",
-   "spektar": "vlast"
-  },
-  {
-   "name": "B92",
-   "url": "https://www.b92.net/info/hronika/296165/general-vojske-srbije-na-informativnom-razgovoru-po-nalogu-jtok/vest",
-   "title": "Šef kabineta ministra odbrane pozvan na informativni razgovor zbog eksplozije u Bariču",
-   "spektar": "centar"
-  },
-  {
-   "name": "Espreso",
-   "url": "https://www.espreso.co.rs/vesti/politika/1636461/saslusan-sef-kabineta-ministra-odbrane-brigadni-general-nikola-matovic-dao-iskaz-u-jtok-o-eksploziji-u-baricu",
-   "title": "Saslušan šef kabineta ministra odbrane: Brigadni general Nikola Matović dao iskaz u JTOK o eksploziji u Bariču",
-   "spektar": "vlast"
-  },
-  {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/4457181-evrodzast-odrzan-sastanak-sa-srpskim-vlastima-o-mogucim-buducim-pravnim-zahtevima",
    "title": "Evrodžast: Održan sastanak sa srpskim vlastima o mogućim budućim pravnim zahtevima",
@@ -91,7 +61,7 @@
   "Evrodžast: Održan sastanak sa srpskim vlastima o mogućim budućim pravnim zahtevima"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 3.221,
  "image": {
   "src": "foto/tramvaj-beograd.jpg",
@@ -119,5 +89,6 @@
  "novo_od_pisanja": 0,
  "boost": 1.48,
  "prepisano": "2026-12-23T18:08:08.625805+00:00",
- "verzija": 2
+ "verzija": 2,
+ "spojeno_u": "202612231507-338c01"
 }
