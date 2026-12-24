@@ -36,7 +36,7 @@
   "subotica vesti hronika"
  ],
  "published": "2026-12-23T10:21:32.673494+00:00",
- "updated": "2026-12-23T11:06:22.832246+00:00",
+ "updated": "2026-12-24T10:09:07.655564+00:00",
  "sources": [
   {
    "name": "N1",
@@ -55,12 +55,26 @@
    "url": "https://www.tanjug.rs/srbija/hronika/308810/u-subotici-uhapsen-osumnjiceni-za-razbojnistvo/vest",
    "title": "U Subotici uhapšen osumnjičeni za razbojništvo",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10201250/hapsenje-mladica-zbog-razbojnistva-u-subotici",
+   "title": "NAPALI MALOLETNIKA (17) NA ULICI, POVREDILI GA I UKRALI MU TELEFON: Mladić zbrinut u bolnici, uhapšen Subotičanin (18), a krivična za troje maloletnih pomagača",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4457515-oglasio-se-mup-u-subotici-uhapsen-mladic-18-zbog-napada-na-tinejdzera-17-medju-napadacima-i-maloletnici",
+   "title": "U Subotici uhapšen mladić (18) zbog napada na tinejdžera (17): Među napadačima i maloletnici",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Uhapšen osamnaestogodišnjak zbog razbojništva u Subotici",
   "Uhapšen tinejdžer zbog razbojništva u Subotici: Sa još troje napao sedamnaestogodišnjaka i oteo mu telefon",
-  "U Subotici uhapšen osumnjičeni za razbojništvo"
+  "U Subotici uhapšen osumnjičeni za razbojništvo",
+  "NAPALI MALOLETNIKA (17) NA ULICI, POVREDILI GA I UKRALI MU TELEFON: Mladić zbrinut u bolnici, uhapšen Subotičanin (18), a krivična za troje maloletnih pomagača",
+  "U Subotici uhapšen mladić (18) zbog napada na tinejdžera (17): Među napadačima i maloletnici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +102,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
