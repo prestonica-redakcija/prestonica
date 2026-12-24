@@ -57,19 +57,23 @@
  "hidden": false,
  "score_at_pub": 1.718,
  "image": {
-  "src": "foto/zastave-zgrada.jpg",
-  "credit": "Pexels / Zehra Aynacı",
+  "src": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8eW91bmclMjBmb290YmFsbCUyMHN0cmlrZXIlMjBzdGFkaXVtfGVufDF8MHx8fDE3OTgwNjAzNTF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Vienna Reyes",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "alt": "Fudbalski stadion, ilustracija",
+  "link": "https://unsplash.com/@viennachanges",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 1667.4,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 9080.1,
    "razlog": ""
   },
-  "alt": "FIFA drugi put zabranila transfere OFK Beogradu zbog duga finskom klubu VPS",
-  "fokus": null
+  "fokus": [
+   0.528,
+   0.979
+  ]
  },
  "mediji": {
   "glavni": "",

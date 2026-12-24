@@ -43,7 +43,7 @@
   "denver nagetsi tabela zapad"
  ],
  "published": "2026-12-24T05:54:03.119636+00:00",
- "updated": "2026-12-24T09:08:55.946562+00:00",
+ "updated": "2026-12-24T09:31:16.750069+00:00",
  "sources": [
   {
    "name": "Meridian sport",
@@ -158,6 +158,24 @@
    "url": "https://www.telegraf.rs/sport/kosarka/4457436-luka-doncic-zabrinuo-nikolu-jokica-poznato-stanje-slovenackog-kosarkasa",
    "title": "Luka Dončić zabrinuo Nikolu Jokića, poznato stanje slovenačkog košarkaša",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/nba/296251/dabl-dabl-jokica-39-poena-mareja-nagetsi-razbili-lejkerse-video/vest",
+   "title": "Dabl-dabl Jokića, šuterska rapsodija Mareja – zgromili Lejkerse VIDEO",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Kosarka/a2331041/luka-doncic-povredio-koleno-na-mecu-denver-lejkersi.html",
+   "title": "Dončićev vrisak se čuo do Triglava: Pao kao pokošen pred Jokićem, morao u svlačionicu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/sport/kosarka/1636526/luka-doncic-pao-navijaci-skocili-teska-scena-protiv-denvera-sada-je-i-nastup-na-bozic-pod-znakom-pitanja-video",
+   "title": "LUKA DONČIĆ PAO, NAVIJAČI SKOČILI! Pao kao pokošen pred Jokićem, sada je nastup na Božić pod znakom pitanja (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -185,19 +203,24 @@
  "hidden": false,
  "score_at_pub": 2.663,
  "image": {
-  "src": "foto/beograd-tvrdjava.jpg",
-  "credit": "Pexels / Boris Hamer",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Dončić prošao sa nagnječenjem kvadricepsa, Jokić predvodio Denver do 132:110 protiv Lejkersa",
-  "fokus": null,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Luka_Doncic_%2851914951721%29_%28cropped1%29.jpg/1280px-Luka_Doncic_%2851914951721%29_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Erik Drost / CC BY 2.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Luka_Doncic_(51914951721)_(cropped1).jpg",
+  "osoba": "Luka Dončić",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2505.8,
+   "w": 1280,
+   "h": 1696,
+   "ostrina": 1678.8,
    "razlog": ""
-  }
+  },
+  "alt": "Dončić prošao sa nagnječenjem kvadricepsa, Jokić predvodio Denver do 132:110 protiv Lejkersa",
+  "fokus": [
+   0.585,
+   0.204
+  ]
  },
  "mediji": {
   "glavni": "",
