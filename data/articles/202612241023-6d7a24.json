@@ -35,7 +35,7 @@
   "dow jones danas"
  ],
  "published": "2026-12-24T09:23:49.924717+00:00",
- "updated": "2026-12-24T09:23:49.924717+00:00",
+ "updated": "2026-12-24T09:38:47.985695+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -48,11 +48,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4457464-nafta-pojeftinila-pred-praznike-brent-na-90-dolara",
    "title": "Nafta pojeftinila pred praznike: Brent na 90 dolara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1683735/evropske-akcije-rastu-sesti-dan-zaredom-ovo-cene-nafte-danas-najnovije-vesti-trzista",
+   "title": "EVROPSKE AKCIJE RASTU ŠESTI DAN ZAREDOM: Ovo su cene nafte danas - najnovije vesti sa tržišta",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Evropske akcije rastu šesti dan zaredom, Brent 90 dolara, praznični sentiment na berzama",
-  "Nafta pojeftinila pred praznike: Brent na 90 dolara"
+  "Nafta pojeftinila pred praznike: Brent na 90 dolara",
+  "EVROPSKE AKCIJE RASTU ŠESTI DAN ZAREDOM: Ovo su cene nafte danas - najnovije vesti sa tržišta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -63,14 +70,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Evropske berze rastu šesti dan zaredom, nafta Brent pala na 90 dolara po barelu",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 896.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-24T09:25:57.891719+00:00",
-  "n": 1,
+  "t": "2026-12-24T09:41:51.966568+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
