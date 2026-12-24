@@ -40,6 +40,11 @@ def _x_home(xposts: list[dict], n: int = 3) -> list[dict]:
     return out
 
 
+def za_naslovnu(vesti: list[dict], pins: dict, sati: float) -> list[dict]:
+    """Vesti iz prozora naslovne. Zakačena vest ostaje dok traje kačenje, i kad je starija (P12, Daniel 23.12.2026)."""
+    return [a for a in vesti if a["id"] in pins or age_hours(a["published"]) <= sati] or vesti
+
+
 def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = True) -> Path:
     root = cfg.root
     out = root / "site"
@@ -82,7 +87,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     by_score = sorted(visible, key=lambda a: -a["_score"])
     by_date = sorted(visible, key=lambda a: a["published"], reverse=True)
     window = float(cfg.limiti.get("dana_na_naslovnoj", 2)) * 24
-    recent = [a for a in by_score if age_hours(a["published"]) <= window] or by_score
+    recent = za_naslovnu(by_score, pins, window)
 
     # --- naslovna ---
     used: set[str] = set()

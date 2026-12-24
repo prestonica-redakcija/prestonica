@@ -34,6 +34,7 @@ fotografije:
   - diplomat
   - konzul
   autor: Pexels / Zehra Aynacı
+  samo_domace: true
 - fajl: beograd-sv-marko.jpg
   kljucne:
   - beograd
@@ -108,20 +109,7 @@ fotografije:
   - stanovanje
   autor: Pexels / Zehra Aynacı
 - fajl: izjava-mediji.jpg
-  kljucne:
-  - izjava
-  - novinari
-  - konferencija
-  - saopstenje
-  - lider
-  - predsednik
-  - gostujuci
-  - rekao
-  - intervju
-  - obracanje
-  - brifing
-  - pitanja novinara
-  - demanti
+  kljucne: []      # nepoznata žena: ne bira se automatski (P10, Daniel 23.12.2026), slika ostaje u banci
   autor: Pexels
 - fajl: novinari-kamere.jpg
   kljucne:
@@ -780,11 +768,16 @@ fotografije:
 - fajl: baric-eksplozija-cuckovic.jpg
   kljucne: []
   autor: "Foto: Miroslav Čučković (@Cuckovicm) na X"
+- fajl: svet-planeta.jpg
+  kljucne: []
+  autor: "NASA / EPIC"
+  ilustracija: true
+  izvor: "https://epic.gsfc.nasa.gov/archive/natural/2022/07/01/png/epic_1b_20220701101617.png"
 rezerva:
   politika: skupstina.jpg
   ekonomija: finansije-tim.jpg
   drustvo: beograd-fasada.jpg
-  svet: zastave-zgrada.jpg
+  svet: svet-planeta.jpg
   hronika: policija-srbija.jpg
   kultura: beograd-tvrdjava.jpg
   sport: beograd-ada.jpg
