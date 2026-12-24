@@ -42,7 +42,7 @@
   "suđenje nadstrešnica novi sad"
  ],
  "published": "2026-12-24T13:54:11.476966+00:00",
- "updated": "2026-12-24T13:54:11.476966+00:00",
+ "updated": "2026-12-24T14:09:12.014640+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -67,13 +67,27 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4457723-vrhovni-sud-odbio-zahteve-branilaca-vesica-i-dimovski-u-slucaju-nadstresnica",
    "title": "Vrhovni sud odbio zahteve branilaca Vesića i Dimovski u slučaju \"Nadstrešnica\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636621/objavljene-vezne-vesti-ticu-se-gorana-vesica",
+   "title": "Objavljene vežne vesti! Tiču se Gorana Vesića",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/vrhovni-sud-odbio-zahteve-gorana-vesica-i-anite-dimovski-u-slucaju-nadstresnica/",
+   "title": "Vrhovni sud odbio zahteve za zaštitu zakonitosti branilaca Gorana Vesića i Anite Dimovski u slučaju „Nadstrešnica“",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vrhovni sud odbio zahteve branilaca Vesića i Dimovski u slučaju \"Nadstrešnica\"",
   "Vrhovni sud odbio zahteve Gorana Vesića u slučaju „Nadstrešnica“",
   "Oglasio se Vrhovni sud; Odbijeni zahtevi Vesića i Dimovski u slučaju pada nadstrešnice",
-  "Vrhovni sud odbio zahteve branilaca Vesića i Dimovski u slučaju \"Nadstrešnica\""
+  "Vrhovni sud odbio zahteve branilaca Vesića i Dimovski u slučaju \"Nadstrešnica\"",
+  "Objavljene vežne vesti! Tiču se Gorana Vesića",
+  "Vrhovni sud odbio zahteve za zaštitu zakonitosti branilaca Gorana Vesića i Anite Dimovski u slučaju „Nadstrešnica“"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,7 +96,15 @@
   "src": "foto/policija-vozila.jpg",
   "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": true
+  "local": true,
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 732,
+   "ostrina": 3815.2,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -95,8 +117,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-24T13:57:12.831080+00:00",
-  "n": 1,
+  "t": "2026-12-24T14:13:11.042157+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
