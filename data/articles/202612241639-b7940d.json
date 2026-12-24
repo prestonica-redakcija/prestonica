@@ -41,17 +41,31 @@
   "elektroprivreda republike srpske konsolidacija"
  ],
  "published": "2026-12-24T15:39:05.800550+00:00",
- "updated": "2026-12-24T15:39:05.800550+00:00",
+ "updated": "2026-12-24T16:54:14.888387+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/vesti/jugosfera/4457792-igor-dodik-ukidamo-putnicke-vozove",
    "title": "Igor Dodik: Ukidamo putničke vozove",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/24/dodik-najavio-ukidanje-putnickog-zeljeznickog-saobracaja-u-rs-u?traffic_source=rss",
+   "title": "Dodik najavio ukidanje putničkog željezničkog saobraćaja u RS-u",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/igor-dodik-ukinucemo-putnicki-zeleznicki-saobracaj-nema-ekonomskog-opravdanja",
+   "title": "Igor Dodik: Ukinućemo putnički železnički saobraćaj, nema ekonomskog opravdanja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Igor Dodik: Ukidamo putničke vozove"
+  "Igor Dodik: Ukidamo putničke vozove",
+  "Dodik najavio ukidanje putničkog željezničkog saobraćaja u RS-u",
+  "Igor Dodik: Ukinućemo putnički železnički saobraćaj, nema ekonomskog opravdanja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,5 +92,7 @@
   "t": "2026-12-24T16:28:12.225648+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
