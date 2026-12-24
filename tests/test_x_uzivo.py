@@ -149,7 +149,7 @@ class Prenosi(unittest.TestCase):
         for n in ("Трећа седница Одбора за правосуђе, државну управу и локалну самоуправу у четвртак, 24. децембра 2026.",
                   "Prva vanredna sednica Odbora za pravosuđe, državnu upravu i lokalnu samoupravu, 24.12.2026. u 12:30 časova"):
             self.assertEqual(X.naziv({**ODBOR, "naslov": n}), X.naziv(ODBOR))
-        self.assertEqual(X.naziv({**ODBOR, "naslov": "Konferencija za medije, Aleksandra Ilić"}),
+        self.assertEqual(X.naziv({**ODBOR, "naslov": "конференција за медије, Aleksandra Ilić"}),
                          "UŽIVO: Konferencija za medije, Aleksandra Ilić | Skupština Srbije")
         self.assertEqual(X.naziv({**ODBOR, "naslov": "Џ и Љубав за Њ"}), "UŽIVO: Dž i Ljubav za Nj | Skupština Srbije")
         self.assertLessEqual(len(X.naziv({**ODBOR, "naslov": "Odbor za " + "veoma dug naziv " * 12})), 100)

@@ -65,6 +65,7 @@ def naziv(src: dict) -> str:
     """Tačan naziv prenosa, npr. "UŽIVO: Odbor za finansije | Skupština Srbije" (najviše 100 znakova)."""
     n = " ".join(str(src.get("naslov") or src.get("kratko") or "Prenos").translate(CIR).split())
     n = (TERMIN.sub("", SEDNICA.sub("Odbor ", n)) or n).rstrip(" .,")
+    n = n[:1].upper() + n[1:]
     kuca = str(src.get("kratko") or "").translate(CIR).strip()
     kuca = "Skupština Srbije" if kuca in ("", "Narodna skupština") else kuca
     rep = "" if kuca.lower() == n.lower() else f" | {kuca}"
