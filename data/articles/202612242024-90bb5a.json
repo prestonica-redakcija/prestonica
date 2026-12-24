@@ -9,7 +9,7 @@
   "Neeksplodirano ubojno sredstvo pronađeno je 21. decembra u kragujevačkoj Ulici Save Kovačevića, na broju 31, prenosi N1 pozivajući se na informaciju grada Kragujevca.",
   "Za preuzimanje, transport i uništavanje mine zadužen je Specijalistički tim za zaštitu od neeksplodiranih ubojnih sredstava Uprave za vanredne situacije u Kragujevcu.",
   "Prema navodima grada, akcija je planirana za petak, u periodu od 9 do 14 časova.",
-  "Mina će biti uništena u kamenolomu preduzeća „Kormanput“ d.o.o. Korman, na lokaciji „Stražervica“, u selu Gradac kod Batočine."
+  "Mina će biti uništena u kamenolomu preduzeća „Kormanput“ d.o.o. Korman, na lokaciji „Straževica“, u selu Gradac kod Batočine."
  ],
  "tags": [
   "Kragujevac",
@@ -53,17 +53,18 @@
  "hidden": false,
  "score_at_pub": 2.5,
  "image": {
-  "src": "foto/vatrogasci-srbija.jpg",
-  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Kragujevac_001.jpg/1280px-Kragujevac_001.jpg",
+  "credit": "Wikimedia Commons / BrankaVV / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Minobacačka mina pronađena u centru Kragujevca biće uništena u petak",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Kragujevac_001.jpg",
+  "alt": "Kragujevac, zgrada u centru grada, arhivska fotografija",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1035,
-   "ostrina": 3724.1,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 0,
    "razlog": ""
   }
  },
