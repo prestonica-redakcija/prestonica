@@ -1447,7 +1447,9 @@ def osvezi_vesti():
                              if i.startswith("slike/") else "https://prestonica.rs/" + i.lstrip("/"))
                 if f:
                     a.update(f)
-        for a in v[:8]:                   # vesti koje se čitaju u pauzi
+        # Vesti se čitaju samo u stanju "vesti" (pauza sednice). Van pauze ih niko ne čuje, a glas se plaća
+        # po znaku (24.12.2026: oko 500 snimaka dnevno koji nisu išli u program), pa se tada ne prave.
+        for a in v[:8] if ST.d["stanje"] == "vesti" else []:
             g = glas(f"{a['t']}. {prva_recenica(a['l'])}")
             if g:
                 a["g"] = g
@@ -1489,6 +1491,7 @@ def glavna():
     pauza_od = None
     rezime_t = 0.0
     vesti_t = ugao_t = 0.0
+    vesti_glas = False            # da li je glas za vesti u ovoj pauzi već tražen
     gov_t = 0.0
     rez = ST.d.get("rezime")
     status = "traje"
@@ -1505,9 +1508,11 @@ def glavna():
 
     while True:
         try:
-            if time.time() - vesti_t > 300:
+            u_pauzi = ST.d["stanje"] == "vesti"
+            if time.time() - vesti_t > 300 or (u_pauzi and not vesti_glas):   # ulazak u pauzu: odmah napravi glas
                 osvezi_vesti()
                 vesti_t = time.time()
+            vesti_glas = u_pauzi
             if time.time() - ugao_t > 1800:
                 osvezi_ugao()
                 ugao_t = time.time()
