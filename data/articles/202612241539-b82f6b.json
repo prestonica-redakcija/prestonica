@@ -37,7 +37,7 @@
   "kosovska policija zvečan"
  ],
  "published": "2026-12-24T14:39:01.206523+00:00",
- "updated": "2026-12-24T15:09:12.615873+00:00",
+ "updated": "2026-12-24T15:53:58.842471+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
@@ -50,11 +50,25 @@
    "url": "https://www.kosovo-online.com/multimedija/video/video-milovic-policija-trazi-da-uklonimo-znak-volim-zvecan-necemo-uciniti-24-12",
    "title": "(Video) Milović: Policija traži da uklonimo znak „Volim Zvečan“, nećemo to učiniti",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/309190/dragisa-milovic-policija-trazi-da-uklonimo-znak-volim-zvecan-necemo-to-uciniti/vest",
+   "title": "Dragiša Milović: Policija traži da uklonimo znak „Volim Zvečan“, nećemo to učiniti",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1683925/smeta-cirilica-uoci-praznika-tzv-kosovska-policija-trazi-skidanje-cirilicnog-znaka-volim-zvecan-milovic-ostro-odgovorio",
+   "title": "SMETA IM ĆIRILICA UOČI PRAZNIKA: Tzv. Kosovska policija traži skidanje ćiriličnog znaka „Volim Zvečan“, Milović oštro odgovorio",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Milović: Policija traži da uklonimo znak „Volim Zvečan“, nećemo to učiniti",
-  "(Video) Milović: Policija traži da uklonimo znak „Volim Zvečan“, nećemo to učiniti"
+  "(Video) Milović: Policija traži da uklonimo znak „Volim Zvečan“, nećemo to učiniti",
+  "Dragiša Milović: Policija traži da uklonimo znak „Volim Zvečan“, nećemo to učiniti",
+  "SMETA IM ĆIRILICA UOČI PRAZNIKA: Tzv. Kosovska policija traži skidanje ćiriličnog znaka „Volim Zvečan“, Milović oštro odgovorio"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,6 +96,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
