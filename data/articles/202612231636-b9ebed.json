@@ -40,7 +40,7 @@
   "izbor ministara srbija"
  ],
  "published": "2026-12-23T15:36:49.227872+00:00",
- "updated": "2026-12-24T17:24:06.384349+00:00",
+ "updated": "2026-12-24T17:39:00.322208+00:00",
  "sources": [
   {
    "name": "N1",
@@ -137,6 +137,24 @@
    "url": "https://www.telegraf.rs/4457845-poslanici-studentske-liste-i-studenti-veceras-odlucuju-o-broju-ministarstava-i-modalitetu-biranja-ministara",
    "title": "Poslanici Studentske liste i studenti večeras odlučuju o broju ministarstava i modalitetu biranja ministara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10201896/studentska-lista-sastanak-sava-centar-broj-ministarstava",
+   "title": "DONOSI SE ODLUKA O BROJU MINISTARSTAVA I MODALITETU BIRANJA MINISTARA! Poslanici Studentske liste i studenti stižu u Sava centar, večeras novi sastanak",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636646/studentska-lista-u-sava-centru",
+   "title": "Odlučuje se o broju ministarstava i modalitetu biranja ministara: Važan sastanak u Sava centru",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/pocinje-sastanak-studentskog-pokreta-i-studentske-liste-o-modalitetu-izbora-ministara/",
+   "title": "Počinje sastanak Studentskog pokreta i Studentske liste o modalitetu izbora ministara",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -153,7 +171,10 @@
   "U toku sastanak Studentskog pokreta i Studentske liste o modalitetu izbora ministara",
   "VEČERAS NOVI SASTANAK! POSLANICI STUDENTSKE LISTE I STUDENTI STIŽU U SAVA CENTAR: Odlučuje se o broju ministarstava i modalitetu biranja ministara (FOTO)",
   "Poslanici Studentske liste i studenti stižu u Sava Centar; Evo o čemu će raspravljati",
-  "Poslanici Studentske liste i studenti večeras odlučuju o broju ministarstava i modalitetu biranja ministara"
+  "Poslanici Studentske liste i studenti večeras odlučuju o broju ministarstava i modalitetu biranja ministara",
+  "DONOSI SE ODLUKA O BROJU MINISTARSTAVA I MODALITETU BIRANJA MINISTARA! Poslanici Studentske liste i studenti stižu u Sava centar, večeras novi sastanak",
+  "Odlučuje se o broju ministarstava i modalitetu biranja ministara: Važan sastanak u Sava centru",
+  "Počinje sastanak Studentskog pokreta i Studentske liste o modalitetu izbora ministara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -196,7 +217,7 @@
    }
   }
  },
- "novo_od_pisanja": 7,
+ "novo_od_pisanja": 10,
  "boost": 1.6,
  "prepisano": "2026-12-24T07:24:16.882881+00:00",
  "verzija": 2
