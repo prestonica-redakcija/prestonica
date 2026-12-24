@@ -40,7 +40,7 @@
   "skupština srbije danas"
  ],
  "published": "2026-12-24T17:54:03.675084+00:00",
- "updated": "2026-12-24T18:24:16.643263+00:00",
+ "updated": "2026-12-24T19:09:15.745036+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -65,13 +65,34 @@
    "url": "https://www.kurir.rs/vesti/politika/10201954/cupic-obustavio-postupak-izbora-poverenika-za-informacije-od-javnog-znacaja",
    "title": "OBUSTAVLJEN IZBOR POVERENIKA: Čupić doneo odluku iz OVA dva razloga",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/309268/cupic-odlukom-obustavio-postupak-izbora-poverenika-za-informacije-od-javnog-znacaja/vest",
+   "title": "Čupić odlukom obustavio postupak izbora poverenika za informacije od javnog značaja",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636661/cupic-obustavio-postupak-izbora-poverenika-za-informacije-od-javnog-znacaja",
+   "title": "Biće raspisan novi konkurs: Čupić obustavio postupak izbora Poverenika za informacije od javnog značaja",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4457910-cupic-odlukom-obustavio-postupak-izbora-poverenika-za-informacije-od-javnog-znacaja",
+   "title": "Čupić odlukom obustavio postupak izbora poverenika za informacije od javnog značaja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Obustavljen postupak izbora Poverenika za informacije od javnog značaja",
   "Obustavljen postupak izbora Poverenika za informacije od javnog značaja i zaštitu podataka o ličnosti",
   "Čupić obustavio postupak izbora Poverenika za informacije od javnog značaja, biće raspisan novi konkurs",
-  "OBUSTAVLJEN IZBOR POVERENIKA: Čupić doneo odluku iz OVA dva razloga"
+  "OBUSTAVLJEN IZBOR POVERENIKA: Čupić doneo odluku iz OVA dva razloga",
+  "Čupić odlukom obustavio postupak izbora poverenika za informacije od javnog značaja",
+  "Biće raspisan novi konkurs: Čupić obustavio postupak izbora Poverenika za informacije od javnog značaja",
+  "Čupić odlukom obustavio postupak izbora poverenika za informacije od javnog značaja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +120,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
