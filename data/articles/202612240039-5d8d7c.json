@@ -58,12 +58,25 @@
  "hidden": false,
  "score_at_pub": 1.78,
  "image": {
-  "src": "foto/palata-srbija.jpg",
-  "credit": "Wikimedia Commons / Michael Angelkovich / CC BY-SA 3.0",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://informer.rs/data/images/2026-12-24/1491389_ivsc1085_f.JPG",
+  "credit": "Foto: Nemanja IvšIć / Informer",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://informer.rs/politika/vesti/1181223/informer-tv-ana-brnabic",
+  "medij": "Informer",
+  "osoba": "",
+  "kvalitet": {
+   "ok": true,
+   "w": 1200,
+   "h": 600,
+   "ostrina": 262.2,
+   "razlog": ""
+  },
   "alt": "Ana Brnabić na Informer TV-u: plenumi više ne postoje, ugasila ih je studentska lista",
-  "fokus": null
+  "fokus": [
+   0.581,
+   0.261
+  ]
  },
  "mediji": {
   "glavni": "",
