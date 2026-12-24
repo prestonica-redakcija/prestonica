@@ -71,7 +71,7 @@
   "Poruke nove vlasti"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 3.768,
  "image": {
   "src": "https://images.unsplash.com/photo-1717569551762-4723fe6cc8b4?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8QmVsZ3JhZGUlMjBnb3Zlcm5tZW50JTIwYnVpbGRpbmclMjBmbGFnc3xlbnwxfDB8fHwxNzk3ODQ5NDY1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
@@ -98,5 +98,7 @@
   "info": {}
  },
  "novo_od_pisanja": 2,
- "boost": 1.16
+ "boost": 1.16,
+ "tisina": true,
+ "spojeno_trazeno": true
 }

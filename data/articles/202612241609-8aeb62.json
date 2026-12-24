@@ -89,7 +89,7 @@
   "Javno slušanje o \"Ćacilendu\" u Skupštini: Da li je postojao pravni osnov za kamp u Pionirskom parku"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 8.934,
  "image": {
   "src": "foto/skupstina.jpg",
@@ -130,5 +130,7 @@
   }
  },
  "novo_od_pisanja": 3,
- "boost": 1.24
+ "boost": 1.24,
+ "tisina": true,
+ "spojeno_trazeno": true
 }
