@@ -9209,7 +9209,11 @@
   "https://www.telegraf.rs/vesti/srbija/4457203-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-24T04:09:22.413696+00:00",
   "https://www.kurir.rs/planeta/10200427/kenija-proglasila-kraj-epidemije-ebole": "2026-12-24T04:09:22.413696+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/257914/kurs-evra-danas-kursna-lista-nbs-za-24-decembar/vest": "2026-12-24T04:09:22.413696+00:00",
-  "https://www.kurir.rs/vesti/beograd/10200622/novogodisnji-program-u-sumicama": "2026-12-24T04:24:12.101183+00:00"
+  "https://www.kurir.rs/vesti/beograd/10200622/novogodisnji-program-u-sumicama": "2026-12-24T04:24:12.101183+00:00",
+  "https://www.espreso.co.rs/vesti/beograd/1636317/iskljucenje-struje-za-24-decembar-2026": "2026-12-24T04:39:25.078967+00:00",
+  "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-pre-podne-suncano-u-ostatku-dana-oblacno-temperatura-do-11-stepeni/": "2026-12-24T04:39:25.078967+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4457232-pre-podne-sunce-posle-podne-kisa-temperatura-od-0-do-11-c": "2026-12-24T04:39:25.078967+00:00",
+  "https://www.kurir.rs/zabava/zena/10200651/italijani-ne-dobijaju-kilograme-ni-tokom-praznika": "2026-12-24T04:39:25.078967+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9222,12 +9226,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-23T13:46+00:00",
-   "novih": 7,
-   "ukupno": 15335,
-   "sekundi": 576.0
-  },
   {
    "vreme": "2026-12-23T14:02+00:00",
    "novih": 9,
@@ -9581,6 +9579,12 @@
    "novih": 0,
    "ukupno": 15636,
    "sekundi": 461.6
+  },
+  {
+   "vreme": "2026-12-24T04:44+00:00",
+   "novih": 1,
+   "ukupno": 15637,
+   "sekundi": 314.8
   }
  ],
  "licnosti_foto": {
@@ -13105,23 +13109,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "bibislav": {
     "since_id": "2135508670427578514",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "savomanojlovic": {
     "since_id": "2135643052119044166",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "zdravkoponos": {
     "since_id": "2134972393378484514",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "pavlegrbovic": {
     "since_id": "2135845946881704014",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "avucic": {
     "since_id": "2135856683297460257",
@@ -13137,7 +13141,7 @@
    },
    "sns_srbija": {
     "since_id": "2135846487896527105",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "vlada_srbije": {
     "since_id": null,
@@ -13197,7 +13201,7 @@
    },
    "acasapic": {
     "since_id": null,
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "borkostef": {
     "since_id": "2134977795071611273",
@@ -13209,11 +13213,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2135848461022945648",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
@@ -13221,15 +13225,15 @@
    },
    "srdjanmil037": {
     "since_id": "2135765610160062938",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "zoranlutovac": {
     "since_id": "2135703122031038501",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "pajticbojan": {
     "since_id": "2135031117182894304",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "n_zelenovic": {
     "since_id": "2135810749456928947",
@@ -13237,35 +13241,35 @@
    },
    "boskoobradovic": {
     "since_id": "2135793612998799388",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "sasaradulovich": {
     "since_id": "2135656078176100676",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "zaklina_prva": {
     "since_id": "2135078894629982231",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "stevanoccrp": {
     "since_id": "2135724913881235503",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "igorbrakus": {
     "since_id": "2130814483782148326",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "radoholicar": {
     "since_id": "2135533529337344339",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "borakonj": {
     "since_id": "2135844160238493921",
@@ -13273,7 +13277,7 @@
    },
    "narodnipokrets": {
     "since_id": "2135708988981547023",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "direktnors": {
     "since_id": "2135802223221227644",
@@ -13313,7 +13317,7 @@
    },
    "srdjan_nogo": {
     "since_id": "2135793514675900759",
-    "t": 1798082699.2689788
+    "t": 1798087212.173968
    },
    "agrifblokira": {
     "since_id": "2134782918081823167",
@@ -13329,7 +13333,7 @@
    },
    "bcenzure": {
     "since_id": "2135843091881832837",
-    "t": 1798082699.2689788
+    "t": 1798087212.173968
    },
    "bezstraha26279": {
     "since_id": "2132032212749226213",
@@ -13361,19 +13365,19 @@
    },
    "zatrijebacki": {
     "since_id": "2135835569598943604",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "srbininfo": {
     "since_id": "2135861827275723112",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "mfaserbia": {
     "since_id": "2134971818708509150",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "izlaz_dot_com": {
     "since_id": "2135867614819754312",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "tihinavezi": {
     "since_id": "2135516887580819647",
@@ -13381,11 +13385,11 @@
    },
    "relativizacija": {
     "since_id": "2135450301180125395",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "seanmilanovic": {
     "since_id": "2135882512601870745",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "masinars": {
     "since_id": "2135796839093768350",
@@ -13393,7 +13397,7 @@
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -13413,43 +13417,43 @@
    },
    "tahirtblo": {
     "since_id": "2135119134606192805",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "brandonbutch": {
     "since_id": "2135562399868489860",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "blokadahf": {
     "since_id": null,
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "blokada_mfub": {
     "since_id": "2133879962079818178",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "blokadamatf": {
     "since_id": null,
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "blokadaraf": {
     "since_id": "2135807376053678580",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "mz_novog_sada": {
     "since_id": "2135829364117737587",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    },
    "platformazasrb": {
     "since_id": "2135749584018190803",
-    "t": 1798083596.9340606
+    "t": 1798087212.173968
    }
   },
   "posts": [
@@ -91602,6 +91606,18 @@
   "medij:https://www.euronews.rs/biznis/biznis-vesti/257914/kurs-evra-danas-kursna-lista-nbs-za-24-decembar/vest": {
    "t": 1798085409.4425657,
    "k": null
+  },
+  "medij:https://nova.rs/magazin/vremenska-prognoza/u-srbiji-pre-podne-suncano-u-ostatku-dana-oblacno-temperatura-do-11-stepeni/": {
+   "t": 1798087198.5295594,
+   "k": {
+    "src": "https://nova.rs/media/images/2025/12/1764190635_1620824644-VEC_6360.width-1200.webp",
+    "autor": "Vesna Lalić/Nova.rs",
+    "opis": "Beograd 12. maj 2021. Vreme vetar pogorsanje vremena oblaci oblacno vreme zastava Srbije Foto:Vesna Lalić/Nova.rs Vreme Foto:Vesna Lalić/Nova.rs"
+   }
+  },
+  "medij:https://www.telegraf.rs/vesti/srbija/4457232-pre-podne-sunce-posle-podne-kisa-temperatura-od-0-do-11-c": {
+   "t": 1798087198.9961083,
+   "k": null
   }
  },
  "x_objave": {
@@ -107536,7 +107552,7 @@
   "yt": "vqRWQyqPaBA",
   "live": "none",
   "naslov": "Obraćanje predsednika Narodne skupštine, koji zamenjuje predsednika Republike Aleksandara Čupića",
-  "provereno": "2026-12-24T04:25:56.426116+00:00",
+  "provereno": "2026-12-24T04:40:57.538948+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-23T19:27:53+00:00",
