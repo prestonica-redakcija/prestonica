@@ -37,7 +37,7 @@
   "amss upozorenje vozači"
  ],
  "published": "2026-12-23T20:08:35.955411+00:00",
- "updated": "2026-12-24T06:39:17.498449+00:00",
+ "updated": "2026-12-24T07:24:16.882881+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,12 +56,19 @@
    "url": "https://nova.rs/vesti/drustvo/magla-na-putevima-pored-reka-i-u-kotlinama/",
    "title": "Magla na putevima pored reka i u kotlinama",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/amss-magla-na-putevima-pored-reka-i-u-kotlinama-2/",
+   "title": "AMSS: Magla na putevima pored reka i u kotlinama",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "AMSS upozorio vozače na maglu",
   "AMSS: Magla na putevima pored reka i u kotlinama",
-  "Magla na putevima pored reka i u kotlinama"
+  "Magla na putevima pored reka i u kotlinama",
+  "AMSS: Magla na putevima pored reka i u kotlinama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +96,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
