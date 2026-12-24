@@ -35,7 +35,7 @@
  "meta_desc": "Gradonačelnik Beograda Aleksandar Šapić pušten je posle saslušanja u tužilaštvu. Sud je odbio pritvor, a određena je zabrana komunikacije sa svedocima.",
  "searches": [],
  "published": "2026-12-24T06:53:58.904102+00:00",
- "updated": "2026-12-24T06:53:58.904102+00:00",
+ "updated": "2026-12-24T07:09:10.337661+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -54,12 +54,33 @@
    "url": "https://www.telegraf.rs/4457362-oglasio-se-sapic-nakon-sto-je-pusten-da-se-brani-sa-slobode",
    "title": "Oglasio se Šapić nakon što je pušten da se brani sa slobode",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/24/sud-u-beogradu-odbio-odrediti-pritvor-aleksandru-sapicu-branit-ce-se-sa-slobode?traffic_source=rss",
+   "title": "Sud u Beogradu odbio odrediti pritvor Aleksandru Šapiću, branit će se sa slobode",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/aleksandar-sapic-gradonacelnik-beograda-branice-se-sa-slobode/",
+   "title": "Aleksandar Šapić, gradonačelnik Beograda, braniće se sa slobode",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/257964/sapic-se-oglasio-nakon-pustanja-iz-pritvora/vest",
+   "title": "Šapić se oglasio nakon puštanja iz pritvora: Evo šta je poručio",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Prvo oglašavanje Aleksandra Šapića nakon što je pušten da se brani sa slobode! Evo šta je gradonačelnik Beograda poručio (FOTO)",
   "\"JEDINI MOJ, VOLJENI MOJ\": Oglasila se žena Aleksandra Šapića nakon što je pušten da se brani sa slobode! (FOTO)",
-  "Oglasio se Šapić nakon što je pušten da se brani sa slobode"
+  "Oglasio se Šapić nakon što je pušten da se brani sa slobode",
+  "Sud u Beogradu odbio odrediti pritvor Aleksandru Šapiću, branit će se sa slobode",
+  "Aleksandar Šapić, gradonačelnik Beograda, braniće se sa slobode",
+  "Šapić se oglasio nakon puštanja iz pritvora: Evo šta je poručio"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,16 +91,24 @@
   "ilustracija": true,
   "local": true,
   "alt": "Gradonačelnik Beograda Šapić pušten da se brani sa slobode, pritvor odbijen",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 898.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "eQkenacKyPM",
   "ceo": "",
   "dodatno": [
-   "bcqNVJSMF2E"
+   "bcqNVJSMF2E",
+   "Ejwe4l7IiXY"
   ],
-  "t": "2026-12-24T06:56:58.975947+00:00",
-  "n": 1,
+  "t": "2026-12-24T07:12:07.819478+00:00",
+  "n": 2,
   "info": {
    "eQkenacKyPM": {
     "naslov": "Šapić saslušan u tužilaštvu, poreklo imovine nije predmet postupka",
@@ -92,7 +121,15 @@
     "kanal": "Euronews Srbija",
     "published": "2026-12-23T15:00:23+00:00",
     "zvanicno": false
+   },
+   "Ejwe4l7IiXY": {
+    "naslov": "Previranja u pravosuđu: da li su hapšenja Šapića i Vučevića izolovani slučajevi",
+    "kanal": "Kurir",
+    "published": "2026-12-23T20:00:18+00:00",
+    "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
