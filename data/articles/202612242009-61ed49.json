@@ -43,7 +43,7 @@
   "bih ujedinjeni arapski emirati 10. januar"
  ],
  "published": "2026-12-24T19:09:15.745036+00:00",
- "updated": "2026-12-24T19:09:15.745036+00:00",
+ "updated": "2026-12-24T19:24:11.479558+00:00",
  "sources": [
   {
    "name": "Sportske.net",
@@ -56,11 +56,18 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4457901-ahmed-hadzimujovic-izabrao-bosnu-i-hercegovinu",
    "title": "Ahmed Hadžimujović izabrao Bosnu i Hercegovinu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/reprezentacija-fudbal/hadzimujovic-bosna-i-hercegovina-pazarac-otpisao-srbiju/",
+   "title": "Hadžimujović izabrao BiH pre Srbije, oglasili se Pazarci",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Zvanično, Ahmed Hadžimujović i Borčevo čudo od deteta uskoro debituju za BiH!",
-  "Ahmed Hadžimujović izabrao Bosnu i Hercegovinu"
+  "Ahmed Hadžimujović izabrao Bosnu i Hercegovinu",
+  "Hadžimujović izabrao BiH pre Srbije, oglasili se Pazarci"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,7 +78,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Ahmed Hadžimujović iz Novog Pazara pozvan u reprezentaciju BiH, ranije igrao za omladince Srbije",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1200,
+   "ostrina": 1710.4,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -80,5 +94,7 @@
   "t": "2026-12-24T19:14:11.722261+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
