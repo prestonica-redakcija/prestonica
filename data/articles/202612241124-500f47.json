@@ -41,7 +41,7 @@
   "sopstveni biznis srbija anketa"
  ],
  "published": "2026-12-24T10:24:00.434508+00:00",
- "updated": "2026-12-24T10:24:00.434508+00:00",
+ "updated": "2026-12-24T10:39:14.141724+00:00",
  "sources": [
   {
    "name": "N1",
@@ -54,11 +54,18 @@
    "url": "https://nova.rs/vesti/biznis/istrazivanje-u-regionu-samo-cetvrtina-zaposlenih-u-srbiji-ne-planira-da-menja-radno-mesto-kod-srba-naizrazeniji-strah-od-gubitka-posla/",
    "title": "Istraživanje u regionu: Samo četvrtina zaposlenih u Srbiji ne planira da menja radno mesto, kod Srba naizraženiji strah od gubitka posla",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/309078/u-srbiji-385-odsto-zaposlenih-planira-promenu-posla-u-narednih-godinu-dana/vest",
+   "title": "U Srbiji 38,5 odsto zaposlenih planira promenu posla u narednih godinu dana",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Istraživanje: Promenu posla u Srbiji planira za trećinu manje zaposlenih nego 2025.",
-  "Istraživanje u regionu: Samo četvrtina zaposlenih u Srbiji ne planira da menja radno mesto, kod Srba naizraženiji strah od gubitka posla"
+  "Istraživanje u regionu: Samo četvrtina zaposlenih u Srbiji ne planira da menja radno mesto, kod Srba naizraženiji strah od gubitka posla",
+  "U Srbiji 38,5 odsto zaposlenih planira promenu posla u narednih godinu dana"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -69,7 +76,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Promenu posla u Srbiji planira 38,5 odsto zaposlenih, znatno manje nego 2025",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 9255.8,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -82,8 +96,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-24T10:26:52.334921+00:00",
-  "n": 1,
+  "t": "2026-12-24T10:42:51.086157+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

@@ -41,7 +41,7 @@
   "predsednički izbori srbija 2027"
  ],
  "published": "2026-12-24T09:23:49.924717+00:00",
- "updated": "2026-12-24T10:24:00.434508+00:00",
+ "updated": "2026-12-24T10:42:33.594697+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -72,6 +72,24 @@
    "url": "https://www.espreso.co.rs/vesti/politika/1636570/saicic-o-formiranju-nove-vlade",
    "title": "Saičić o formiranju nove vlade: Očekujem oduzimanje nezakonito stečene imovine i povratak nelegalno iznetog novca",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4457543-saicic-nova-vlada-u-prvoj-polovini-januara-sledi-oduzimanje-nelegalne-imovine-i-vracanje-iznetog-novca",
+   "title": "Saičić: Nova vlada u prvoj polovini januara, sledi oduzimanje nelegalne imovine i vraćanje iznetog novca",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/privrednici-prioriteti-nove-vlade-eps-borba-protiv-korupcije-podrska-domacoj-privredi/",
+   "title": "Privrednici: Prioriteti nove vlade EPS, borba protiv korupcije, podrška domaćoj privredi",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/saicic-svima-koji-su-pretrpeli-stetu-zbog-suprostavljanja-bivsem-rezimu-ta-steta-ce-biti-nadoknadjena/",
+   "title": "Saičić: Svima koji su pretrpeli štetu zbog suprostavljanja bivšem režimu ta šteta će biti nadoknađena",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -79,7 +97,10 @@
   "Saičić: Prioritet borba protiv korupcije i vraćanje nelegalno iznete imovine",
   "„Stabilizacija EPS-a, borba protiv korupcije i podrška domaćoj privredi“: Privrednici za Danas o očekivanjima od nove vlade",
   "Saičić: Očekujem oduzimanje nezakonito stečene imovine i povratak nelegalno iznetog novca",
-  "Saičić o formiranju nove vlade: Očekujem oduzimanje nezakonito stečene imovine i povratak nelegalno iznetog novca"
+  "Saičić o formiranju nove vlade: Očekujem oduzimanje nezakonito stečene imovine i povratak nelegalno iznetog novca",
+  "Saičić: Nova vlada u prvoj polovini januara, sledi oduzimanje nelegalne imovine i vraćanje iznetog novca",
+  "Privrednici: Prioriteti nove vlade EPS, borba protiv korupcije, podrška domaćoj privredi",
+  "Saičić: Svima koji su pretrpeli štetu zbog suprostavljanja bivšem režimu ta šteta će biti nadoknađena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -107,6 +128,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
