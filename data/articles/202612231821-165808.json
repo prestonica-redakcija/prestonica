@@ -67,7 +67,7 @@
   "Kamberi: Nadam se da ćemo uskoro imati sastanak sa mandatarom"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 5.49,
  "image": {
   "src": "foto/zastava.jpg",
@@ -102,5 +102,7 @@
   }
  },
  "novo_od_pisanja": 2,
- "boost": 1.16
+ "boost": 1.16,
+ "tisina": true,
+ "spojeno_trazeno": true
 }

@@ -66,7 +66,7 @@
   "Hadži Nenad Maričić napustio sednicu skupštine"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 4.235,
  "image": {
   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Publikum_kalendar_Skupstina_grada_Beograda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -105,5 +105,7 @@
   }
  },
  "novo_od_pisanja": 2,
- "boost": 1.16
+ "boost": 1.16,
+ "tisina": true,
+ "spojeno_trazeno": true
 }

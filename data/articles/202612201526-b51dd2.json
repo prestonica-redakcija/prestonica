@@ -67,7 +67,7 @@
   "Nikodijević zabranio Čučkoviću da govori o Bariču, on odustao od izlaganja: On odustao od izlaganja"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 3.622,
  "image": {
   "src": "https://images.unsplash.com/photo-1780396269429-e20eaa1a1cd2?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y2l0eSUyMGNvdW5jaWwlMjBzZXNzaW9uJTIwZGViYXRlfGVufDF8MHx8fDE3OTc3NzY4NTF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
@@ -103,5 +103,7 @@
   }
  },
  "novo_od_pisanja": 2,
- "boost": 1.16
+ "boost": 1.16,
+ "tisina": true,
+ "spojeno_trazeno": true
 }

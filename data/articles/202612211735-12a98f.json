@@ -53,7 +53,7 @@
   "Dejan Šoškić: Visok nivo gotovine u Alta banci bio je znak za kontrolu"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 2.828,
  "image": {
   "src": "https://images.unsplash.com/photo-1564982547455-b9e810ae9223?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFuayUyMGJ1aWxkaW5nJTIwY2VudHJhbCUyMGJhbmslMjBTZXJiaWF8ZW58MXwwfHx8MTc5Nzg3MTA4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
@@ -93,5 +93,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "tisina": true,
+ "spojeno_trazeno": true
 }

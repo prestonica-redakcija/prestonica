@@ -86,7 +86,7 @@
   "Njemački dnevnik: Čeka li Vučevićeva sudbina i Vučića"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 1.881,
  "image": {
   "src": "foto/skupstina.jpg",
@@ -141,5 +141,7 @@
   }
  },
  "novo_od_pisanja": 4,
- "boost": 1.32
+ "boost": 1.32,
+ "tisina": true,
+ "spojeno_trazeno": true
 }

@@ -61,7 +61,7 @@
   "Đurđević pred Odborom za KiM: Sumnjam na organizovan sistem pranja novca na Kosovu"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 5.694,
  "image": {
   "src": "foto/skupstina.jpg",
@@ -109,5 +109,7 @@
   }
  },
  "novo_od_pisanja": 1,
- "boost": 1.08
+ "boost": 1.08,
+ "tisina": true,
+ "spojeno_trazeno": true
 }

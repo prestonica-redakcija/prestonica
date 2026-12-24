@@ -59,7 +59,7 @@
   "Organizacija Beograd u pokretu zatražila raspisivanje vanrednih izbora za Skupštinu Beograda"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 3.4,
  "image": {
   "src": "foto/beograd-sv-marko.jpg",
@@ -85,5 +85,7 @@
   "info": {}
  },
  "novo_od_pisanja": 1,
- "boost": 1.08
+ "boost": 1.08,
+ "tisina": true,
+ "spojeno_trazeno": true
 }

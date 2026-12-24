@@ -9654,7 +9654,10 @@
  },
  "telegram_offset": 0,
  "pins": {
-  "202612231051-74b09d": "2026-12-27T19:00:00+00:00"
+  "202612231051-74b09d": "2026-12-27T19:00:00+00:00",
+  "202612222052-2410bd": "2026-12-25T10:00:00+00:00",
+  "202612232140-bdab0e": "2026-12-25T10:00:00+00:00",
+  "202612240939-96796d": "2026-12-25T10:00:00+00:00"
  },
  "fokus": [],
  "runs": [
@@ -10695,7 +10698,7 @@
     "Izvor: SNS, zvaničan nalog na X, 23. decembar 2026."
    ],
    "spektar": "centar",
-   "skip": false,
+   "skip": true,
    "viewers": null,
    "slug": "djukanovic-o-soskicu-te-studente-vise-ni-za-sta-nece-pitati-e1-vl-mhs40"
   },
@@ -11046,7 +11049,8 @@
     "Snežana Paunović",
     "Gordana Čomić"
    ],
-   "slug": "nova-vlast-u-cijim-rukama-ce-biti-stvarna-politicka-moc-glhyck06m4e"
+   "slug": "nova-vlast-u-cijim-rukama-ce-biti-stvarna-politicka-moc-glhyck06m4e",
+   "skip": true
   },
   {
    "id": "XEc-k6S7leI",
@@ -11069,7 +11073,8 @@
     "Između 4 vatre",
     "TV emisija"
    ],
-   "slug": "izmedju-4-vatre-emisija-informer-televizije-od-24-decembra-xec-k6s7lei"
+   "slug": "izmedju-4-vatre-emisija-informer-televizije-od-24-decembra-xec-k6s7lei",
+   "skip": true
   },
   {
    "id": "ItKMW-ZoOWE",
@@ -11094,7 +11099,8 @@
     "ministarstva",
     "Nova"
    ],
-   "slug": "baucal-o-dilemama-oko-formiranja-novih-ministarstava-itkmw-zoowe"
+   "slug": "baucal-o-dilemama-oko-formiranja-novih-ministarstava-itkmw-zoowe",
+   "skip": true
   },
   {
    "id": "1-TBc20elIo",
@@ -11117,7 +11123,8 @@
     "Dnevnik",
     "informativna emisija"
    ],
-   "slug": "dnevnik-televizije-nova-s-cela-emisija-od-24-decembra-2026-1-tbc20elio"
+   "slug": "dnevnik-televizije-nova-s-cela-emisija-od-24-decembra-2026-1-tbc20elio",
+   "skip": true
   },
   {
    "id": "9iB6AIMpkh0",
@@ -11217,7 +11224,8 @@
     "formiranje Vlade",
     "Nova S"
    ],
-   "slug": "koliko-ce-se-cekati-od-mandatara-do-ministara-fgdlsejxcig"
+   "slug": "koliko-ce-se-cekati-od-mandatara-do-ministara-fgdlsejxcig",
+   "skip": true
   },
   {
    "id": "udCCYiQu-pg",
@@ -11330,7 +11338,8 @@
     "Kurir",
     "političke partije"
    ],
-   "slug": "andjelkovic-nastajace-nove-i-cudne-partije-kper8bfwd9u"
+   "slug": "andjelkovic-nastajace-nove-i-cudne-partije-kper8bfwd9u",
+   "skip": true
   },
   {
    "id": "F5zpLhWzENo",
@@ -11381,7 +11390,8 @@
     "Rusija",
     "Barič"
    ],
-   "slug": "otvoreni-studio-kome-je-u-interesu-da-optuzi-rusiju-za-baric-xy28sqdgmry"
+   "slug": "otvoreni-studio-kome-je-u-interesu-da-optuzi-rusiju-za-baric-xy28sqdgmry",
+   "skip": true
   },
   {
    "id": "Prn1tyb0U0k",
@@ -11407,7 +11417,8 @@
     "nova vlada",
     "mandatar"
    ],
-   "slug": "dejan-soskic-mandatar-koji-su-prvi-koraci-koji-cekaju-prn1tyb0u0k"
+   "slug": "dejan-soskic-mandatar-koji-su-prvi-koraci-koji-cekaju-prn1tyb0u0k",
+   "skip": true
   },
   {
    "id": "42lz7F2WRPU",
@@ -11430,7 +11441,8 @@
     "Marker",
     "emisija"
    ],
-   "slug": "marker-cela-emisija-za-24-decembar-2026-42lz7f2wrpu"
+   "slug": "marker-cela-emisija-za-24-decembar-2026-42lz7f2wrpu",
+   "skip": true
   },
   {
    "id": "sCHND4hk2d8",
@@ -11481,7 +11493,8 @@
     "emisija",
     "novinari"
    ],
-   "slug": "emisija-3d-nova-dimenzija-dana-od-24-decembra-2026-na-iqwvf6jenga"
+   "slug": "emisija-3d-nova-dimenzija-dana-od-24-decembra-2026-na-iqwvf6jenga",
+   "skip": true
   },
   {
    "id": "wROKf96csok",
@@ -11508,7 +11521,8 @@
     "tužilaštvo",
     "Vlada"
    ],
-   "slug": "insajder-debata-o-godini-promena-starih-problema-i-novih-wrokf96csok"
+   "slug": "insajder-debata-o-godini-promena-starih-problema-i-novih-wrokf96csok",
+   "skip": true
   },
   {
    "id": "NjNwZ4Eo4WU",
@@ -11532,7 +11546,8 @@
     "Dragan J. Vučićević",
     "pritvor"
    ],
-   "slug": "dejan-vukelic-o-upozorenju-na-moguci-produzetak-pritvora-njnwz4eo4wu"
+   "slug": "dejan-vukelic-o-upozorenju-na-moguci-produzetak-pritvora-njnwz4eo4wu",
+   "skip": true
   },
   {
    "id": "ufLNyWMrz0o",
@@ -11914,7 +11929,8 @@
     "Generalštab",
     "Savamala"
    ],
-   "slug": "uzivo-na-srbin-info-da-li-je-vucic-pred-hapsenjem-zbog-weaqzxzoi-a"
+   "slug": "uzivo-na-srbin-info-da-li-je-vucic-pred-hapsenjem-zbog-weaqzxzoi-a",
+   "skip": true
   },
   {
    "id": "dS0mHmARvDM",
@@ -11976,7 +11992,8 @@
     "Narodni pokret Srbije",
     "plenumi"
    ],
-   "slug": "ragus-i-pavlovic-raspravljali-o-sistemu-odlucivanja-kroz-bn89zy3znhk"
+   "slug": "ragus-i-pavlovic-raspravljali-o-sistemu-odlucivanja-kroz-bn89zy3znhk",
+   "skip": true
   },
   {
    "id": "BTVdv_v11Kk",
@@ -12100,7 +12117,8 @@
     "Ni 5 ni 6",
     "Kurir"
    ],
-   "slug": "prvi-koraci-u-formiranju-vlade-koje-su-obaveze-novog-bbukr52nb-e"
+   "slug": "prvi-koraci-u-formiranju-vlade-koje-su-obaveze-novog-bbukr52nb-e",
+   "skip": true
   },
   {
    "id": "Wn1w7aq6cgU",
@@ -12149,7 +12167,8 @@
     "Arsić",
     "devedesete"
    ],
-   "slug": "antonijevic-i-arsic-se-sporili-u-studiju-kurir-televizije-ynlam6jhstq"
+   "slug": "antonijevic-i-arsic-se-sporili-u-studiju-kurir-televizije-ynlam6jhstq",
+   "skip": true
   },
   {
    "id": "-VoXII9BONI",
@@ -12173,7 +12192,8 @@
     "Dejan Šoškić",
     "Srbin.info"
    ],
-   "slug": "komazec-o-nestalim-parama-iz-budzeta-srbije-i-zadatku-za--voxii9boni"
+   "slug": "komazec-o-nestalim-parama-iz-budzeta-srbije-i-zadatku-za--voxii9boni",
+   "skip": true
   },
   {
    "id": "qX2k0NelMBE",
@@ -12226,7 +12246,8 @@
     "Više javno tužilaštvo",
     "Euronews Region"
    ],
-   "slug": "gajic-vrhovno-javno-tuzilastvo-je-pozivanjem-evrodzasta-t1jhsv37ha4"
+   "slug": "gajic-vrhovno-javno-tuzilastvo-je-pozivanjem-evrodzasta-t1jhsv37ha4",
+   "skip": true
   },
   {
    "id": "LOg9aox9TvI",
@@ -12424,7 +12445,8 @@
     "Euronews Srbija",
     "digitalni marketing"
    ],
-   "slug": "izbori-i-drustvene-mreze-ko-kontrolise-volju-biraca-a-ko-wvgvhbfxnfm"
+   "slug": "izbori-i-drustvene-mreze-ko-kontrolise-volju-biraca-a-ko-wvgvhbfxnfm",
+   "skip": true
   },
   {
    "id": "8tS1n0503j0",
@@ -12450,7 +12472,8 @@
     "Stranka slobode i pravde",
     "pregled štampe"
    ],
-   "slug": "prelistavanje-stampe-sa-milanom-beslacem-i-pedjom-mitrovicem-8ts1n0503j0"
+   "slug": "prelistavanje-stampe-sa-milanom-beslacem-i-pedjom-mitrovicem-8ts1n0503j0",
+   "skip": true
   },
   {
    "id": "XUmbbdTM4hg",
@@ -12502,7 +12525,8 @@
     "Studenti u blokadi"
    ],
    "slug": "radomir-saicic-o-stanju-institucija-i-aktivnostima-xohct3ehias",
-   "viewers": null
+   "viewers": null,
+   "skip": true
   },
   {
    "id": "iuHZWBhuT6w",
@@ -13307,7 +13331,8 @@
     "Barič",
     "predsednički izbori"
    ],
-   "slug": "takovska-10-da-li-su-predsednicki-izbori-potisnuti-posle-jy1vd18zq4u"
+   "slug": "takovska-10-da-li-su-predsednicki-izbori-potisnuti-posle-jy1vd18zq4u",
+   "skip": true
   },
   {
    "id": "WvvBHEicCQ0",
@@ -13332,7 +13357,8 @@
     "humanitarna pomoć",
     "Srbin.info"
    ],
-   "slug": "crveni-krst-treba-zatvoriti-kako-pomoci-ljudima-iz-barica-wvvbheiccq0"
+   "slug": "crveni-krst-treba-zatvoriti-kako-pomoci-ljudima-iz-barica-wvvbheiccq0",
+   "skip": true
   },
   {
    "id": "ZJHx3AfvIuM",
@@ -13873,7 +13899,7 @@
     "text": "Masovno hapšenje koje se jutros dogodilo u Dimitrovgradu može da se dogodi svakoga dana u 4/5 opština u Srbiji.\n\nObim njihovih koruptivnih dela i lepočinstava na lokalu nikada do sada nije zabeležen bilo gde u Evropi. Tome ćemo uskoro svi svedočiti.",
     "published": "2026-12-24T20:39:50.000+00:00",
     "lajk": 154,
-    "prikazi": true,
+    "prikazi": false,
     "rubrika": "politika",
     "tema": "Bora Konjikić o masovnom hapšenju u Dimitrovgradu i korupciji na lokalu"
    },
@@ -14025,7 +14051,7 @@
     "text": "A npr. ljudi koji su radili za Rio tinto u najjačoj kampanji 2024. baš ne smeju “politički da prežive”, inače smo džabe krečili… https://t.co/aql6u83bmR",
     "published": "2026-12-24T20:19:46.000+00:00",
     "lajk": 98,
-    "prikazi": true,
+    "prikazi": false,
     "rubrika": "politika",
     "tema": "Politički opstanak ljudi povezanih sa kampanjom za Rio Tinto"
    },
@@ -18430,7 +18456,7 @@
     "text": "Ako još jednom čujem zvanični stav da BIA treba da se reformiše umesto da se razjebe i zaključa. https://t.co/agN9BBXFuQ",
     "published": "2026-12-23T18:33:06.000+00:00",
     "lajk": 13,
-    "prikazi": true,
+    "prikazi": false,
     "rubrika": "politika",
     "tema": "Bora o BIA: umesto reforme da se ukine"
    },
@@ -21583,7 +21609,7 @@
     "text": "Profesor Dejan Šoškić je izabran za mandatara za sastav nove vlade.\n\nČestitam i želim mu svu sreću u radu.\nOčekuje ga jako težak posao i velika odgovornost.\n\nKao neko ko je dao zakletvu ovoj Državi pre više od dve i po decenije, želim da mu poručim sledeće:\n\n- NIKO NIKADA ne sme",
     "published": "2026-12-23T03:46:50.000+00:00",
     "lajk": 168,
-    "prikazi": true,
+    "prikazi": false,
     "rubrika": "politika",
     "tema": "Reakcija na izbor Dejana Šoškića za mandatara nove vlade",
     "vest": "202612230225-f10aae"
@@ -23696,7 +23722,7 @@
     "slike": [
      "https://pbs.twimg.com/amplify_video_thumb/2135401244784988160/img/LTQ1acRlPpYDG1gA.jpg"
     ],
-    "prikazi": true,
+    "prikazi": false,
     "rubrika": "politika",
     "tema": "Participativna politička kultura i reforma zakona o lokalnoj samoupravi"
    },
@@ -25358,7 +25384,7 @@
     "text": "Uhapšen Šapić!\n\niiiiidemoooo 🔥🔥🔥🔥🔥",
     "published": "2026-12-22T10:39:06.000+00:00",
     "lajk": 510,
-    "prikazi": true,
+    "prikazi": false,
     "rubrika": "politika",
     "tema": "Reakcija na hapšenje Aleksandra Šapića",
     "vest": "202612221130-5a91c1"

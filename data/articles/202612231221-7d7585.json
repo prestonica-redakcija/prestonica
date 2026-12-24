@@ -60,7 +60,7 @@
   "Bešić o izboru Šoškića za mandatara: Sreća živa što je proces završen u prvom krugu, ne možete da menjate pravila igre u toku igre"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 5.322,
  "image": {
   "src": "foto/zastava.jpg",
@@ -95,5 +95,7 @@
   }
  },
  "novo_od_pisanja": 1,
- "boost": 1.08
+ "boost": 1.08,
+ "tisina": true,
+ "spojeno_trazeno": true
 }

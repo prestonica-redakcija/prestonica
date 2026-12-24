@@ -63,7 +63,7 @@
   "Šoškić o EXPO 2027: \"Odluka o eventualnom otkazivanju trebalo bi da se donese što pre\""
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 4.102,
  "image": {
   "src": "foto/palata-srbija.jpg",
@@ -96,5 +96,7 @@
   }
  },
  "novo_od_pisanja": 2,
- "boost": 1.16
+ "boost": 1.16,
+ "tisina": true,
+ "spojeno_trazeno": true
 }
