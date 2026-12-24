@@ -37,7 +37,7 @@
   "obaveza fiskalne kase kolporteri"
  ],
  "published": "2026-12-24T13:24:27.256726+00:00",
- "updated": "2026-12-24T13:42:10.309398+00:00",
+ "updated": "2026-12-24T13:54:11.476966+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,12 +56,26 @@
    "url": "https://nova.rs/vesti/politika/vlada-srbije-izmenila-vise-uredbi-iz-oblasti-finansija-spoljne-i-unutrasnje-trgovine/",
    "title": "Vlada Srbije izmenila više uredbi iz oblasti finansija, spoljne i unutrašnje trgovine",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/vlada-srbije-izmenila-vise-uredbi-rok-za-uvodjenje-fiskalnih-kasa-na-pijacama-31-decembar-2027-produzeno-i-ogranicenje-uvoza-celika/",
+   "title": "Vlada Srbije izmenila više uredbi: Rok za uvođenje fiskalnih kasa na pijacama 31. decembar 2027, produženo i ograničenje uvoza čelika",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/fiskalne-kase-za-pijace/",
+   "title": "Vlada Srbije: Pijačni prodavci bez fiskalnih kasa do kraja 2027.",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vlada usvojila više uredbi o finansijama, rok za uvođene fiskalnih kasa 31.12.2027.",
   "Vlada usvojila uredbe o finansijama: Rok za uvođenje fiskalnih kasa do kraja 2027.",
-  "Vlada Srbije izmenila više uredbi iz oblasti finansija, spoljne i unutrašnje trgovine"
+  "Vlada Srbije izmenila više uredbi iz oblasti finansija, spoljne i unutrašnje trgovine",
+  "Vlada Srbije izmenila više uredbi: Rok za uvođenje fiskalnih kasa na pijacama 31. decembar 2027, produženo i ograničenje uvoza čelika",
+  "Vlada Srbije: Pijačni prodavci bez fiskalnih kasa do kraja 2027."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +103,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
