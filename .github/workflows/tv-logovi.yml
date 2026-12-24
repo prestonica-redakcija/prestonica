@@ -26,25 +26,24 @@ jobs:
           TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
         run: |
           cat > potrosnja.py <<'PY'
-          import json, glob, os, time, collections
-          D = "/data"
-          dan = lambda t: time.strftime("%m-%d", time.localtime(t))
-          tit = collections.defaultdict(lambda: [0.0, 0, 0, 0.0])
-          for f in glob.glob(D + "/snimak/*/reci.jsonl"):
-              s = n = ok = 0
-              for x in open(f):
-                  try: b = json.loads(x)
-                  except Exception: continue
-                  n += 1
-                  if b.get("ok") is not False: ok += 1; s += b["do"] - b["od"]
-              r = tit[dan(os.path.getmtime(f))]
-              r[0] += s; r[1] += n; r[2] += ok
-              print("SNIMAK", os.path.basename(os.path.dirname(f)), dan(os.path.getmtime(f)), "sati %.2f" % (s/3600), "blokova", n, "ok", ok)
-          for d in sorted(tit): print("TITL", d, "sati %.2f" % (tit[d][0]/3600), "blokova", tit[d][1], "ok", tit[d][2])
-          g = collections.defaultdict(lambda: [0, 0])
-          for f in glob.glob(D + "/glas/*.mp3"):
-              r = g[dan(os.path.getmtime(f))]; r[0] += 1; r[1] += os.path.getsize(f)
-          for d in sorted(g): print("GLAS", d, "fajlova", g[d][0], "minuta %.1f" % (g[d][1]/16000/60))
+          import json, glob, os, time, collections, re
+          k = collections.defaultdict(lambda: [0, 0.0]); dani = collections.defaultdict(lambda: collections.defaultdict(float))
+          prim = collections.defaultdict(list); poc = collections.Counter(); sati = collections.Counter()
+          for f in glob.glob("/data/glas/*.mp3"):
+              t = os.path.getmtime(f); m = os.path.getsize(f) / 16000 / 60
+              try: x = " ".join(c.get("t", "") for c in json.load(open(f[:-4] + ".json"))["cues"])
+              except Exception: x = ""
+              v = "najava" if x.startswith("Uskoro") else "uzivo" if x.startswith("Uživo") else "rezime" if x.startswith(("Do sada", "Prenos je")) else "nepoznato" if not x else "vest/dnevnik"
+              d = time.strftime("%m-%d", time.localtime(t)); k[v][0] += 1; k[v][1] += m; dani[d][v] += m
+              if v == "vest/dnevnik": poc[x[:45]] += 1
+              if d == "12-23": sati[time.strftime("%H", time.localtime(t))] += 1
+              prim[v].append((t, x[:170], m))
+          for v in k: print("VRSTA", v, k[v][0], "min %.1f" % k[v][1])
+          for d in sorted(dani): print("DAN", d, {a: round(b, 1) for a, b in dani[d].items()})
+          print("SATI 23.12.", sorted(sati.items()))
+          print("ISTI POCETAK (razlicit nastavak):", sum(c - 1 for c in poc.values()), "od", sum(poc.values()), poc.most_common(6))
+          for v in prim:
+              for t, x, m in sorted(prim[v])[-14:]: print("PRIMER", v, time.strftime("%d. %H:%M", time.localtime(t)), "%.2f" % m, x)
           PY
           scp -q -i ~/.ssh/tv potrosnja.py root@"$TV_SERVER":/tmp/potrosnja.py
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv python3 - < /tmp/potrosnja.py; docker compose exec -T tv sh -c 'env | cut -d= -f1 | grep -E \"STT|TITLOVI|REPRIZE|GLAS\"'" || true
