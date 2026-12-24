@@ -21,6 +21,7 @@ import hmac
 import json
 import logging
 import os
+import re
 import secrets
 import threading
 import time
@@ -51,10 +52,21 @@ NAJVISE_POKRETANJA = 4  # po sednici, da kvar ne napravi niz objava
 OBNOVA = 20 * 3600      # stalni prenos se obnavlja pre granice od 24 h
 
 
+CIR = {**dict(zip("абвгдђежзијклмнопрстћуфхцчш", "abvgdđežzijklmnoprstćufhcčš")), "љ": "lj", "њ": "nj", "џ": "dž"}
+CIR = str.maketrans({**CIR, **{k.upper(): v.capitalize() for k, v in CIR.items()}})
+# "Treća sednica Odbora za finansije u sredu ..." -> "Odbor za finansije"
+SEDNICA = re.compile(r"^(?:[\w.]+\s+){0,3}sednica\s+odbora\s+(?=za\b|o\b)", re.I)
+TERMIN = re.compile(r"[\s,]+(?:(?:u|na)\s+(?:ponedeljak|utorak|sredu|četvrtak|petak|subotu|nedelju)\b.*"
+                    r"|\d{1,2}\.\s*(?:\d{1,2}\.|januar|februar|mart|april|maj|jun|jul|avgust|septemb|oktob|novemb|decemb).*"
+                    r"|(?:u|od|sa početkom u)\s+\d{1,2}(?:[.:]\d{2})?\s*(?:h|čas|sat).*)$", re.I)
+
+
 def naziv(src: dict) -> str:
     """Tačan naziv prenosa, npr. "UŽIVO: Odbor za finansije | Skupština Srbije" (najviše 100 znakova)."""
-    n = " ".join(str(src.get("naslov") or src.get("kratko") or "Prenos").split()).rstrip(" .")
-    kuca = str(src.get("kratko") or "").strip()
+    n = " ".join(str(src.get("naslov") or src.get("kratko") or "Prenos").translate(CIR).split())
+    n = (TERMIN.sub("", SEDNICA.sub("Odbor ", n)) or n).rstrip(" .,")
+    n = n[:1].upper() + n[1:]
+    kuca = str(src.get("kratko") or "").translate(CIR).strip()
     kuca = "Skupština Srbije" if kuca in ("", "Narodna skupština") else kuca
     rep = "" if kuca.lower() == n.lower() else f" | {kuca}"
     mesta = 100 - len("UŽIVO: ") - len(rep)
