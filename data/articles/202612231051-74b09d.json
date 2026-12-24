@@ -43,7 +43,7 @@
   "šta poneti na glasanje"
  ],
  "published": "2026-12-23T09:51:54.174734+00:00",
- "updated": "2026-12-24T07:54:00.023845+00:00",
+ "updated": "2026-12-24T08:09:01.787951+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -134,6 +134,18 @@
    "url": "https://n1info.rs/vesti/od-ponoci-izborna-tisina-zbog-predsednickih-izbora/",
    "title": "Od ponoći predizborna tišina zbog predsedničkih izbora",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/296280/u-ponoc-pocinje-izborna-tisina/vest",
+   "title": "U ponoć počinje izborna tišina",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/predizborna-tisina/",
+   "title": "Od ponoći počinje predizborna tišina",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -151,7 +163,9 @@
   "Izborna tišina uoči predsedničkih izbora počinje u ponoć, traje do nedelje u 20 časova",
   "Izborna tišina počinje u ponoć: Šta je zabranjeno i kolike su kazne za kršenje pravila?",
   "Od ponoći izborna tišina",
-  "Od ponoći predizborna tišina zbog predsedničkih izbora"
+  "Od ponoći predizborna tišina zbog predsedničkih izbora",
+  "U ponoć počinje izborna tišina",
+  "Od ponoći počinje predizborna tišina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -179,8 +193,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 9,
- "boost": 1.32,
+ "novo_od_pisanja": 11,
+ "boost": 1.48,
  "zakljucano": true,
  "prepisano": "2026-12-24T03:26:28+00:00"
 }
