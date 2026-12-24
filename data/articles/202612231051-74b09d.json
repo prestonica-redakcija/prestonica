@@ -43,7 +43,7 @@
   "šta poneti na glasanje"
  ],
  "published": "2026-12-23T09:51:54.174734+00:00",
- "updated": "2026-12-24T06:24:02.344428+00:00",
+ "updated": "2026-12-24T07:54:00.023845+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -122,6 +122,18 @@
    "url": "https://www.euronews.rs/srbija/politika/257957/izborna-tisina-pocinje-u-ponoc/vest",
    "title": "Izborna tišina počinje u ponoć: Šta je zabranjeno i kolike su kazne za kršenje pravila?",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/od-ponoci-izborna-tisina/",
+   "title": "Od ponoći izborna tišina",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/od-ponoci-izborna-tisina-zbog-predsednickih-izbora/",
+   "title": "Od ponoći predizborna tišina zbog predsedničkih izbora",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -137,7 +149,9 @@
   "Počinje prijavljivanje za glasanje van biračkog mesta",
   "Izborna tišina uoči predsedničkih izbora počinje u ponoć, traje do nedelje u 20h",
   "Izborna tišina uoči predsedničkih izbora počinje u ponoć, traje do nedelje u 20 časova",
-  "Izborna tišina počinje u ponoć: Šta je zabranjeno i kolike su kazne za kršenje pravila?"
+  "Izborna tišina počinje u ponoć: Šta je zabranjeno i kolike su kazne za kršenje pravila?",
+  "Od ponoći izborna tišina",
+  "Od ponoći predizborna tišina zbog predsedničkih izbora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -165,8 +179,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 7,
- "boost": 1.16,
+ "novo_od_pisanja": 9,
+ "boost": 1.32,
  "zakljucano": true,
  "prepisano": "2026-12-24T03:26:28+00:00"
 }
