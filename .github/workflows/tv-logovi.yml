@@ -20,6 +20,34 @@ jobs:
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose ps && docker compose logs --tail ${REDOVA//[^0-9]/} 2>&1 | grep -v -i 'dbus\|gpu\|fontconfig' ; ls -la /opt/prestonica/tv; docker compose exec -T tv sh -c 'ls -R /data/dnevnik | head -40; df -h /data | tail -1'" \
             | sed -E 's/(key=|xi-api-key[": ]+|live2\/)[A-Za-z0-9_-]+/\1***/g'
+      - name: Potrošnja glasa (samo čitanje)
+        env:
+          TV_SERVER: ${{ secrets.TV_SERVER }}
+          TV_SSH_KEY: ${{ secrets.TV_SSH_KEY }}
+        run: |
+          cat > potrosnja.py <<'PY'
+          import json, glob, os, time, collections
+          D = "/data"
+          dan = lambda t: time.strftime("%m-%d", time.localtime(t))
+          tit = collections.defaultdict(lambda: [0.0, 0, 0, 0.0])
+          for f in glob.glob(D + "/snimak/*/reci.jsonl"):
+              s = n = ok = 0
+              for x in open(f):
+                  try: b = json.loads(x)
+                  except Exception: continue
+                  n += 1
+                  if b.get("ok") is not False: ok += 1; s += b["do"] - b["od"]
+              r = tit[dan(os.path.getmtime(f))]
+              r[0] += s; r[1] += n; r[2] += ok
+              print("SNIMAK", os.path.basename(os.path.dirname(f)), dan(os.path.getmtime(f)), "sati %.2f" % (s/3600), "blokova", n, "ok", ok)
+          for d in sorted(tit): print("TITL", d, "sati %.2f" % (tit[d][0]/3600), "blokova", tit[d][1], "ok", tit[d][2])
+          g = collections.defaultdict(lambda: [0, 0])
+          for f in glob.glob(D + "/glas/*.mp3"):
+              r = g[dan(os.path.getmtime(f))]; r[0] += 1; r[1] += os.path.getsize(f)
+          for d in sorted(g): print("GLAS", d, "fajlova", g[d][0], "minuta %.1f" % (g[d][1]/16000/60))
+          PY
+          scp -q -i ~/.ssh/tv potrosnja.py root@"$TV_SERVER":/tmp/potrosnja.py
+          ssh -i ~/.ssh/tv root@"$TV_SERVER" "cd /opt/prestonica/tv && docker compose exec -T tv python3 - < /tmp/potrosnja.py; docker compose exec -T tv sh -c 'env | cut -d= -f1 | grep -E \"STT|TITLOVI|REPRIZE|GLAS\"'" || true
       - name: Zvuk i opterećenje
         if: ${{ inputs.zvuk == 'da' }}
         env:
