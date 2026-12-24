@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/pop-i-kultura/aktuelno-kultura/4454193-nikoljdan-okuplja-pola-srbije-ali-sustina-slave-nije-u-bogatoj-trpezi": "2026-12-19T03:45:28.806380+00:00",
-  "https://www.telegraf.rs/sport/fudbal/4454312-uefa-uslovno-kaznila-olimpik-iz-marselja-izbacivanjem-iz-evrope-zbog-bugara": "2026-12-19T03:45:28.806380+00:00",
   "https://www.euronews.rs/biznis/novac/257171/kurs-evra-u-ponedeljak-ce-iznositi-1177875-dinara/vest": "2026-12-19T04:15:25.642436+00:00",
   "https://www.euronews.rs/svet/fokus/257140/kcna-japan-jaca-kapacitete-za-preventivne-udare/vest": "2026-12-19T04:45:28.191163+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/257136/nabavka-softverskih-resenja-za-ekspo-u-skladu-sa-zakonom/vest": "2026-12-19T05:00:14.858163+00:00",
@@ -9205,7 +9203,10 @@
   "https://biznis.telegraf.rs/info-biz/4457230-srednji-kurs-dinara-za-evro-u-cetvrtak-1178054-dinara": "2026-12-24T02:39:13.265514+00:00",
   "https://www.tanjug.rs/svet/hronika/309013/francuska-dve-bebe-u-zivotnoj-opasnosti-nakon-sto-su-bacene-sa-treceg-sprata-zgrade/vest": "2026-12-24T03:09:51.420642+00:00",
   "https://www.kurir.rs/planeta/10201068/uzas-u-parizu-muskarac-bacio-bebe-bliznakinje-sa-treceg-sprata": "2026-12-24T03:09:51.420642+00:00",
-  "https://www.telegraf.rs/sport/fudbal/4457171-moto-gp-spanac-manuel-gonzalez-novi-vozac-trekhausa": "2026-12-24T03:24:25.646498+00:00"
+  "https://www.telegraf.rs/sport/fudbal/4457171-moto-gp-spanac-manuel-gonzalez-novi-vozac-trekhausa": "2026-12-24T03:24:25.646498+00:00",
+  "https://www.espreso.co.rs/sport/kosarka/1636487/rigas-zelji-hapoel-jerusalim-evrokup-2026-27": "2026-12-24T03:54:15.328101+00:00",
+  "https://nova.rs/sport/kosarka/video-nezaustavljiva-masinerija-sase-obradovica-gazi-i-bez-najboljeg-igraca/": "2026-12-24T03:54:15.328101+00:00",
+  "https://mondo.rs/Sport/Kosarka/a2330935/sasa-obradovic-sa-hapoelom-lider-evrokupa-sa-skorom-11-0.html": "2026-12-24T03:54:15.328101+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9218,12 +9219,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-23T13:02+00:00",
-   "novih": 9,
-   "ukupno": 15314,
-   "sekundi": 652.7
-  },
   {
    "vreme": "2026-12-23T13:15+00:00",
    "novih": 7,
@@ -9577,6 +9572,12 @@
    "novih": 0,
    "ukupno": 15634,
    "sekundi": 453.6
+  },
+  {
+   "vreme": "2026-12-24T04:00+00:00",
+   "novih": 1,
+   "ukupno": 15635,
+   "sekundi": 408.7
   }
  ],
  "licnosti_foto": {
@@ -91550,6 +91551,45 @@
     "ostrina": 941.2,
     "razlog": ""
    }
+  },
+  "medij:https://nova.rs/sport/kosarka/video-nezaustavljiva-masinerija-sase-obradovica-gazi-i-bez-najboljeg-igraca/": {
+   "t": 1798084502.1029286,
+   "k": null
+  },
+  "medij:https://mondo.rs/Sport/Kosarka/a2330935/sasa-obradovic-sa-hapoelom-lider-evrokupa-sa-skorom-11-0.html": {
+   "t": 1798084502.277084,
+   "k": null
+  },
+  "medij:https://www.espreso.co.rs/sport/kosarka/1636487/rigas-zelji-hapoel-jerusalim-evrokup-2026-27": {
+   "t": 1798084502.3265615,
+   "k": null
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Sa%C5%A1a_Obradovi%C4%87.jpg/500px-Sa%C5%A1a_Obradovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+   "t": 1798084505.4063506,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1919,
+    "ostrina": 223.5,
+    "razlog": ""
+   }
+  },
+  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Sa%C5%A1a_Obradovi%C4%87.jpg/1280px-Sa%C5%A1a_Obradovi%C4%87.jpg": {
+   "t": 1798084505.406353,
+   "q": {
+    "ok": true,
+    "w": 1280,
+    "h": 1919,
+    "ostrina": 223.5,
+    "razlog": ""
+   }
+  },
+  "fokus:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Sa%C5%A1a_Obradovi%C4%87.jpg/1280px-Sa%C5%A1a_Obradovi%C4%87.jpg": {
+   "t": 1798084505.5091543,
+   "f": [
+    0.635,
+    0.582
+   ]
   }
  },
  "x_objave": {
@@ -107484,7 +107524,7 @@
   "yt": "vqRWQyqPaBA",
   "live": "none",
   "naslov": "Obraćanje predsednika Narodne skupštine, koji zamenjuje predsednika Republike Aleksandara Čupića",
-  "provereno": "2026-12-24T03:40:59.846451+00:00",
+  "provereno": "2026-12-24T03:56:14.696038+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-23T19:27:53+00:00",
