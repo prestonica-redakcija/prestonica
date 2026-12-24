@@ -39,7 +39,7 @@
   "stanje na putevima srbija danas"
  ],
  "published": "2026-12-24T06:24:02.344428+00:00",
- "updated": "2026-12-24T17:39:00.322208+00:00",
+ "updated": "2026-12-24T22:24:09.869915+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -76,6 +76,12 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10201918/zadrzavanja-granicni-prelazi-sremska-raca",
    "title": "Kamioni čekaju 3 sata na granici: Zadržavanja i za putnička vozila na nekoliko prelaza, evo gde su najveće gužve",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636678/amss-o-stanju-na-granicama",
+   "title": "AMSS o stanju na granicama: Na ovom graničnom prelazu čeka se 3 sata!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -84,7 +90,8 @@
   "Kolone teretnjaka na granici: Na ovom graničnom prelazu čeka se pet sati!",
   "Putnička vozila na graničnim prelazima čekaju sat vremena, teretnjaci do četiri sata",
   "AMSS: Teretnjaci čekaju tri sata na izlazu iz zemlje na graničnom prelazu Sremska Rača",
-  "Kamioni čekaju 3 sata na granici: Zadržavanja i za putnička vozila na nekoliko prelaza, evo gde su najveće gužve"
+  "Kamioni čekaju 3 sata na granici: Zadržavanja i za putnička vozila na nekoliko prelaza, evo gde su najveće gužve",
+  "AMSS o stanju na granicama: Na ovom graničnom prelazu čeka se 3 sata!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -112,6 +119,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
