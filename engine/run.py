@@ -512,15 +512,15 @@ def main() -> None:
         # 5c. Popravka: vesti čiji je tekst sačuvan slovo po slovo pišu se ponovo iz istih izvora (isti link)
         if live:
             for e in [x for x in articles if broken_body(x.get("body")) and not x.get("hidden")][:4]:
-                items, texts = [], {}
+                izv, texts = [], {}      # ne "items": to su vesti iz izvora, trebaju i koraku 5d
                 for sct in e.get("sources", [])[:6]:
-                    items.append({"source_name": sct.get("name", ""), "spektar": sct.get("spektar", "centar"), "poverenje": 0.8,
+                    izv.append({"source_name": sct.get("name", ""), "spektar": sct.get("spektar", "centar"), "poverenje": 0.8,
                                   "tip": "vest", "title": sct.get("title", ""), "link": sct.get("url", ""),
                                   "published": e["published"], "summary": e.get("lead", "")})
-                for it in items[:3]:
+                for it in izv[:3]:
                     if it["link"]:
                         texts[it["link"]] = fetch.fulltext(it["link"])
-                out = writer.news({"items": items, "sources": e.get("sources", [])}, texts) if items else None
+                out = writer.news({"items": izv, "sources": e.get("sources", [])}, texts) if izv else None
                 body = paragraphs((out or {}).get("pasusi", []))
                 if not body or broken_body(body):
                     log.warning("Popravka teksta nije uspela: %s", e["slug"])
@@ -546,7 +546,8 @@ def main() -> None:
         # korak 5b. Autorski nacrt ne ide uživo, nego u red za odobrenje.
         if live and not tisina.aktivna():
             try:
-                dnevnik_prati = prati.prodji(cfg, w, articles, items, store.save_article)
+                dozvoljene = [it for it in items if not pravila.blokira(it) and not tisina.izvor_zabranjen(it)]
+                dnevnik_prati = prati.prodji(cfg, writer, articles, dozvoljene, store.save_article)
                 if dnevnik_prati:
                     log.info("praćeni tekstovi: %s", dnevnik_prati)
             except Exception as e:

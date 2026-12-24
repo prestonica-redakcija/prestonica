@@ -58,10 +58,11 @@ def kandidati(a: dict, items: list[dict]) -> list[dict]:
     if not pjmv:
         return []
     vec = {(s.get("url") or "").split("?")[0] for s in (a.get("sources") or [])}
-    vec |= set(a.get("prati_videno") or [])
+    vec |= {str(u).split("?")[0] for u in (a.get("prati_videno") or [])}
     out = []
     for it in items:
-        u = (it.get("url") or "").split("?")[0]
+        adresa = it.get("url") or it.get("link") or ""      # vesti iz izvora (fetch.py) adresu nose u polju link
+        u = adresa.split("?")[0]
         if not u or u in vec:
             continue
         try:
@@ -71,7 +72,7 @@ def kandidati(a: dict, items: list[dict]) -> list[dict]:
             continue
         s = _pogodak(pjmv, it)
         if s >= PRAG:
-            out.append(dict(it, _bod=s))
+            out.append(dict(it, url=adresa, _bod=s))
     out.sort(key=lambda x: -x["_bod"])
     return out[:4]
 
@@ -139,7 +140,11 @@ def prodji(cfg, w, articles: list[dict], items: list[dict], cuvaj) -> list[dict]
         if not nove:
             continue
         nacrt = w.azuriranje(a, nove)
-        if not nacrt or not nacrt.get("pasusi"):
+        if nacrt is None:             # greška API-ja: ista vest se pokušava u sledećem osvežavanju
+            continue
+        if not nacrt.get("pasusi"):   # ništa novo: ne pitamo model za istu vest svakih 15 minuta
+            a.setdefault("prati_videno", []).extend(it["url"] for it in nove)
+            cuvaj(a)
             continue
         izvori = []
         for it in nove:
