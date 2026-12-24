@@ -1,12 +1,10 @@
 {
- "vreme": "2026-12-23T05:57:10Z",
+ "vreme": "2026-12-24T05:57:18Z",
  "stranica": 6,
  "kvar": 2,
  "upozorenje": 7,
  "novih": 0,
- "reseno": [
-  "ea0edaa722"
- ],
+ "reseno": [],
  "nalazi": [
   {
    "id": "8f6322e6ef",
@@ -64,16 +62,15 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/intel-blizu-posla-sa-ai-cipovima-u-kini-narudzbine-bi-mogle-da-predju.html",
+   "stranica": "vesti/nikola-jokic-u-golden-stejtu-portal-nugglove-predlaze-denveru-da.html",
    "uredjaj": "telefon/light",
-   "opis": "7 premalih dugmadi/linkova za prst",
+   "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
-    "a 83x29",
+    "a 53x29",
     "button.pa-ask 221x29",
-    "a 164x20",
     "a 30x40"
    ],
    "novo": false,
@@ -83,15 +80,16 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/psiholoskinja-o-nasilju-maloletnika-u-srbiji-roditelji-su-izgubili.html",
+   "stranica": "vesti/afonso-figereido-bivsi-igrac-rena-u-vestackoj-komi-posle-srcanog.html",
    "uredjaj": "telefon/light",
-   "opis": "6 premalih dugmadi/linkova za prst",
+   "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
-    "a 68x29",
+    "a 53x29",
     "button.pa-ask 221x29",
+    "a 159x20",
     "a 30x40"
    ],
    "novo": false,
@@ -121,15 +119,16 @@
    "id": "794d889bf1",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/psiholoskinja-o-nasilju-maloletnika-u-srbiji-roditelji-su-izgubili.html",
+   "stranica": "vesti/afonso-figereido-bivsi-igrac-rena-u-vestackoj-komi-posle-srcanog.html",
    "uredjaj": "telefon/dark",
-   "opis": "6 premalih dugmadi/linkova za prst",
+   "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
-    "a 68x29",
+    "a 53x29",
     "button.pa-ask 221x29",
+    "a 159x20",
     "a 30x40"
    ],
    "novo": false,
@@ -139,7 +138,7 @@
    "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/intel-blizu-posla-sa-ai-cipovima-u-kini-narudzbine-bi-mogle-da-predju.html",
+   "stranica": "vesti/nikola-jokic-u-golden-stejtu-portal-nugglove-predlaze-denveru-da.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
@@ -150,7 +149,7 @@
    "id": "2c55020668",
    "tezina": "kvar",
    "vrsta": "komentari",
-   "stranica": "vesti/psiholoskinja-o-nasilju-maloletnika-u-srbiji-roditelji-su-izgubili.html",
+   "stranica": "vesti/afonso-figereido-bivsi-igrac-rena-u-vestackoj-komi-posle-srcanog.html",
    "uredjaj": "racunar/light",
    "opis": "Komentari ne rade: Embed temporarily disabled (license expired)",
    "detalji": [],
@@ -160,41 +159,47 @@
  ],
  "brzina": {
   "index.html": {
-   "telefon/light": 2.11,
-   "telefon/dark": 0.96,
-   "tablet/light": 1.61,
-   "tablet/dark": 0.9,
+   "telefon/light": 1.61,
+   "telefon/dark": 1.4,
+   "tablet/light": 1.59,
+   "tablet/dark": 0.97,
    "racunar/light": 1.04
   },
   "najnovije.html": {
    "telefon/light": 0.37,
+   "tablet/light": 0.44,
+   "racunar/light": 0.48
+  },
+  "beograd.html": {
+   "telefon/light": 0.33,
+   "tablet/light": 0.34,
+   "racunar/light": 0.44
+  },
+  "politika.html": {
+   "telefon/light": 0.34,
    "tablet/light": 0.39,
    "racunar/light": 0.44
   },
-  "beograd.html": {
-   "telefon/light": 0.38,
-   "tablet/light": 0.36,
-   "racunar/light": 0.35
+  "vesti/nikola-jokic-u-golden-stejtu-portal-nugglove-predlaze-denveru-da.html": {
+   "telefon/light": 0.6,
+   "tablet/light": 0.59,
+   "racunar/light": 0.51
   },
-  "politika.html": {
-   "telefon/light": 0.48,
-   "tablet/light": 0.35,
-   "racunar/light": 0.72
-  },
-  "vesti/intel-blizu-posla-sa-ai-cipovima-u-kini-narudzbine-bi-mogle-da-predju.html": {
-   "telefon/light": 0.55,
+  "vesti/afonso-figereido-bivsi-igrac-rena-u-vestackoj-komi-posle-srcanog.html": {
+   "telefon/light": 0.39,
+   "telefon/dark": 0.3,
    "tablet/light": 0.51,
-   "racunar/light": 0.57
-  },
-  "vesti/psiholoskinja-o-nasilju-maloletnika-u-srbiji-roditelji-su-izgubili.html": {
-   "telefon/light": 0.5,
-   "telefon/dark": 0.25,
-   "tablet/light": 0.34,
-   "tablet/dark": 0.33,
-   "racunar/light": 0.43
+   "tablet/dark": 0.47,
+   "racunar/light": 0.39
   }
  },
  "istorija": [
+  {
+   "vreme": "2026-12-24T05:57:18Z",
+   "kvar": 2,
+   "upozorenje": 7,
+   "novih": 0
+  },
   {
    "vreme": "2026-12-23T05:57:10Z",
    "kvar": 2,
