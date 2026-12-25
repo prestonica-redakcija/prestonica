@@ -37,7 +37,7 @@
   "alta banka deponenti"
  ],
  "published": "2026-12-24T09:23:49.924717+00:00",
- "updated": "2026-12-25T07:07:55.010181+00:00",
+ "updated": "2026-12-25T10:07:10.434870+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -80,6 +80,30 @@
    "url": "https://n1info.rs/biznis/kako-su-klijenti-intese-postali-zrtve-alta-banke/",
    "title": "Kako su klijenti Intese postali žrtve Alta banke",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/296639/banka-postanska-stedionica-isplatila-31623-miliona-evra-ili-9304-odsto-osiguranih-depozita-alta-banke/vest",
+   "title": "Oglasila se Poštanska štedionica: Isplaćeno 93,04% osiguranih depozita Alta banke",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1684094/banka-postanska-stedionica-isplata-depozita-25-12-alta-banka-najnovije-vesti",
+   "title": "BANKA POŠTANSKA ŠTEDIONICA: Isplaćeno 93,04 odsto osiguranih depozita Alta banke",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1636738/hitno-se-oglasila-postanska-stedionica",
+   "title": "Hitno se oglasila Poštanska štedionica!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/258164/postanska-stedionica-isplatila-31623-miliona-evra/vest",
+   "title": "Isplaćeno 316,23 miliona evra Alta banke u stečaju: Do sada podeljeno više od 93 odsto sredstava",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -89,7 +113,11 @@
   "POŠTANSKA ŠTEDIONICA OBJAVILA NOVE PODATKE: Za 40 dana isplatila 314,62 miliona evra deponentima Alta banke",
   "Isplaćeno više od 314 miliona evra klijentima Alta banke: Evo koliko je deponenata dobilo novac",
   "Vreme: Kako su klijenti Intese postali žrtve Alta banke",
-  "Kako su klijenti Intese postali žrtve Alta banke"
+  "Kako su klijenti Intese postali žrtve Alta banke",
+  "Oglasila se Poštanska štedionica: Isplaćeno 93,04% osiguranih depozita Alta banke",
+  "BANKA POŠTANSKA ŠTEDIONICA: Isplaćeno 93,04 odsto osiguranih depozita Alta banke",
+  "Hitno se oglasila Poštanska štedionica!",
+  "Isplaćeno 316,23 miliona evra Alta banke u stečaju: Do sada podeljeno više od 93 odsto sredstava"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -117,8 +145,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.4,
+ "novo_od_pisanja": 5,
+ "boost": 1.6,
  "prepisano": "2026-12-25T06:52:41.823705+00:00",
  "verzija": 2
 }
