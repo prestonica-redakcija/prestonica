@@ -39,7 +39,7 @@
   "koliko iznosi prosečna plata u srbiji"
  ],
  "published": "2026-12-25T11:36:47.054192+00:00",
- "updated": "2026-12-25T12:52:56.667527+00:00",
+ "updated": "2026-12-25T13:22:44.376850+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -106,6 +106,18 @@
    "url": "https://www.b92.net/biz/srbija/vesti/296682/u-srbiji-prosecna-zarada-za-oktobar-119724-dinara/vest",
    "title": "Objavljena prosečna plata u oktobru: Evo koliko se zarađuje u Srbiji",
    "spektar": "centar"
+  },
+  {
+   "name": "Južne vesti",
+   "url": "https://www.juznevesti.com/ekonomija/najvisa-prosecna-plata-na-jugu-u-medijani-najniza-u-trgovistu-za-40-hiljada-manja-od-republickog-proseka/",
+   "title": "Najviša prosečna plata na jugu u Medijani, najniža u Trgovištu – za 40 hiljada manja od republičkog proseka",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/rzs-na-jugu-srbije-najveca-prosecna-plata-130000-dinara-imaju-je-stanovnici-niske-medijane/",
+   "title": "RZS: Na jugu Srbije najveća prosečna plata 130.000 dinara, imaju je stanovnici niške Medijane",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -119,7 +131,9 @@
   "Republički zavod za statistiku: Prosečna neto zarada u oktobru u Srbiji bila 119.724 dinara",
   "Prosečna neto plata za oktobar veća 3,6 odsto realno u odnosu na isti mesec 2025.",
   "RZS: Na jugu Srbije najveća prosečna plata 130.000 dinara, imaju je stanovnici niške Medijane",
-  "Objavljena prosečna plata u oktobru: Evo koliko se zarađuje u Srbiji"
+  "Objavljena prosečna plata u oktobru: Evo koliko se zarađuje u Srbiji",
+  "Najviša prosečna plata na jugu u Medijani, najniža u Trgovištu – za 40 hiljada manja od republičkog proseka",
+  "RZS: Na jugu Srbije najveća prosečna plata 130.000 dinara, imaju je stanovnici niške Medijane"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -147,8 +161,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.56,
+ "novo_od_pisanja": 3,
+ "boost": 1.6,
  "prepisano": "2026-12-25T12:37:48.658731+00:00",
  "verzija": 2
 }
