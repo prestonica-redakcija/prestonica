@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.kurir.rs/vesti/beograd/10196926/lokacije-za-dobrovoljno-davanje-krvi": "2026-12-20T04:42:22.717563+00:00",
   "https://www.kurir.rs/zabava/zena/10164483/receptv-za-puding-kuglice-idealne-za-slavsku-trpezu": "2026-12-20T05:11:57.518437+00:00",
   "https://www.kurir.rs/stars/10196532/maja-marijana-otkrila-sta-je-sve-radila-u-detinjstvu": "2026-12-20T05:27:10.720997+00:00",
   "https://www.kurir.rs/sport/kosarka/10196856/kada-i-gde-gledati-utakmicu-crvena-zvezda-fmp": "2026-12-20T05:27:10.720997+00:00",
@@ -9693,7 +9692,9 @@
   "https://www.kurir.rs/vesti/srbija/10201512/dom-zdravlja-u-adicama-zatvoren": "2026-12-25T04:22:43.456378+00:00",
   "https://www.espreso.co.rs/vesti/beograd/1636520/iskljucenje-struje-za-25-decembar-2026": "2026-12-25T04:37:32.028329+00:00",
   "https://www.kurir.rs/vesti/beograd/10201503/novogodisnji-bazar-na-pijaci-stari-merkator": "2026-12-25T04:37:32.028329+00:00",
-  "https://www.euronews.rs/svet/fokus/258042/seik-hasina-planira-povratak-u-banglades-do-subote/vest": "2026-12-25T04:37:32.028329+00:00"
+  "https://www.euronews.rs/svet/fokus/258042/seik-hasina-planira-povratak-u-banglades-do-subote/vest": "2026-12-25T04:37:32.028329+00:00",
+  "https://www.kurir.rs/vesti/beograd/10201281/bez-struje-danas-u-beogradu": "2026-12-25T04:52:40.060434+00:00",
+  "https://www.kurir.rs/sport/fudbal/10201627/uefa-pravi-cetvrto-evropsko-takmicenje": "2026-12-25T04:52:40.060434+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9704,12 +9705,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-24T13:49+00:00",
-   "novih": 8,
-   "ukupno": 15865,
-   "sekundi": 634.3
-  },
   {
    "vreme": "2026-12-24T14:01+00:00",
    "novih": 8,
@@ -10063,6 +10058,12 @@
    "novih": 2,
    "ukupno": 16149,
    "sekundi": 415.7
+  },
+  {
+   "vreme": "2026-12-25T05:01+00:00",
+   "novih": 2,
+   "ukupno": 16151,
+   "sekundi": 554.6
   }
  ],
  "licnosti_foto": {
@@ -13568,23 +13569,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "bibislav": {
     "since_id": "2135508670427578514",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "savomanojlovic": {
     "since_id": "2136086547258630284",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "zdravkoponos": {
     "since_id": "2134972393378484514",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "pavlegrbovic": {
     "since_id": "2136205398281498917",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "avucic": {
     "since_id": "2136219805308911675",
@@ -13600,7 +13601,7 @@
    },
    "sns_srbija": {
     "since_id": "2136214887219044482",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "vlada_srbije": {
     "since_id": null,
@@ -13660,7 +13661,7 @@
    },
    "acasapic": {
     "since_id": null,
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "borkostef": {
     "since_id": "2134977795071611273",
@@ -13672,11 +13673,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2136020863107420278",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
@@ -13684,15 +13685,15 @@
    },
    "srdjanmil037": {
     "since_id": "2136068439055663302",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "zoranlutovac": {
     "since_id": "2136194275281133607",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "pajticbojan": {
     "since_id": "2135031117182894304",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "n_zelenovic": {
     "since_id": "2136197531302506710",
@@ -13700,35 +13701,35 @@
    },
    "boskoobradovic": {
     "since_id": "2136109117542441285",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "sasaradulovich": {
     "since_id": "2135656078176100676",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "zaklina_prva": {
     "since_id": "2136082429882646752",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "stevanoccrp": {
     "since_id": "2135724913881235503",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "igorbrakus": {
     "since_id": "2130814483782148326",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "radoholicar": {
     "since_id": "2136195146538438954",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "borakonj": {
     "since_id": "2136246896578461960",
@@ -13736,7 +13737,7 @@
    },
    "narodnipokrets": {
     "since_id": "2136196039958774168",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "direktnors": {
     "since_id": "2136199070569889924",
@@ -13824,19 +13825,19 @@
    },
    "zatrijebacki": {
     "since_id": "2136229412484092231",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "srbininfo": {
     "since_id": "2136272068362518619",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "mfaserbia": {
     "since_id": "2136112163509121478",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "izlaz_dot_com": {
     "since_id": "2136227929856114787",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "tihinavezi": {
     "since_id": "2135516887580819647",
@@ -13844,11 +13845,11 @@
    },
    "relativizacija": {
     "since_id": "2136205281269043306",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "seanmilanovic": {
     "since_id": "2136186509560893832",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "masinars": {
     "since_id": "2136182136600228352",
@@ -13856,7 +13857,7 @@
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -13876,51 +13877,51 @@
    },
    "tahirtblo": {
     "since_id": "2135119134606192805",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "brandonbutch": {
     "since_id": "2135562399868489860",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "blokadahf": {
     "since_id": null,
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "blokada_mfub": {
     "since_id": "2133879962079818178",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "blokadamatf": {
     "since_id": null,
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "blokadaraf": {
     "since_id": "2135807376053678580",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "mz_novog_sada": {
     "since_id": "2136155455445504511",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "platformazasrb": {
     "since_id": "2136135420010471578",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "_m_a_r_i_j_a_a_": {
     "since_id": "2136241623189045593",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    },
    "0xlooopy": {
     "since_id": "2136249006728823173",
-    "t": 1798170802.1105807
+    "t": 1798174422.3501477
    }
   },
   "posts": [
@@ -26633,14 +26634,6 @@
  "foto_cache": {
   "t:sava centar": {
    "t": 1798043972.3882504,
-   "items": []
-  },
-  "t:savski venac": {
-   "t": 1797568827.0872743,
-   "items": []
-  },
-  "t:zabrana afd": {
-   "t": 1797568842.7268934,
    "items": []
   },
   "t:atlanta hoks": {
@@ -97723,6 +97716,10 @@
     0.493,
     0.541
    ]
+  },
+  "medij:https://www.kurir.rs/vesti/beograd/10201281/bez-struje-danas-u-beogradu": {
+   "t": 1798174397.6020231,
+   "k": null
   }
  },
  "x_objave": {
@@ -114053,7 +114050,7 @@
   "yt": "LiC7PtzgKA4",
   "live": "none",
   "naslov": "Konferencija za novinare narodne poslanice prof. dr Aleksandre Ilić 24.12.2026.",
-  "provereno": "2026-12-25T04:39:37.324067+00:00",
+  "provereno": "2026-12-25T04:54:57.139551+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-24T21:33:57+00:00",
