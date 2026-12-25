@@ -41,7 +41,7 @@
   "koliko birača ima pravo glasa"
  ],
  "published": "2026-12-25T09:07:16.140731+00:00",
- "updated": "2026-12-25T18:39:21.130252+00:00",
+ "updated": "2026-12-25T18:54:18.736433+00:00",
  "sources": [
   {
    "name": "B92",
@@ -96,6 +96,18 @@
    "url": "https://www.b92.net/info/politika/296809/utvrdjen-konacan-broj-biraca-evo-koliko-ljudi-ce-moci-da-glasa-u-nedelju/vest",
    "title": "Utvrđen konačan broj birača – evo koliko ljudi će moći da glasa u nedelju",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/rik-utvrdio-konacan-broj-biraca-za-predsotjece-vanredne-predsednicke-izbore",
+   "title": "RIK utvrdio konačan broj birača za predsotjeće vanredne predsedničke izbore",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636842/konacan-broj-biraca-za-predsednicke-izbore",
+   "title": "RIK objavio konačan broj birača za predsedničke izbore",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -107,7 +119,9 @@
   "RIK utvrdio konačan broj birača na predsedničkim izborima",
   "PRAVO GLASA IMA 6.448.150 BIRAČA! RIK se oglasio pred predsedničke izbore: Glasaće se na 8.307 biračkih mesta, od kojih je 8.226 u zemlji i 81 u inostranstvu",
   "RIK zaključio birački spisak: Konačan broj birača nešto veći od ranije utvrđenog",
-  "Utvrđen konačan broj birača – evo koliko ljudi će moći da glasa u nedelju"
+  "Utvrđen konačan broj birača – evo koliko ljudi će moći da glasa u nedelju",
+  "RIK utvrdio konačan broj birača za predsotjeće vanredne predsedničke izbore",
+  "RIK objavio konačan broj birača za predsedničke izbore"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -136,6 +150,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": 8,
+ "novo_od_pisanja": 10,
  "boost": 1.6
 }
