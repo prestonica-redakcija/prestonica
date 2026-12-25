@@ -88,18 +88,24 @@
  "hidden": false,
  "score_at_pub": 2.101,
  "image": {
-  "src": "foto/svet-planeta.jpg",
-  "credit": "NASA / EPIC",
-  "ilustracija": true,
-  "local": true,
-  "fokus": null,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Daniel Torok / Public domain",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+  "osoba": "Donald Tramp",
+  "alt": "Donald Tramp, zvanični portret",
   "kvalitet": {
    "ok": true,
-   "w": 1800,
-   "h": 1125,
-   "ostrina": 613.0,
+   "w": 1280,
+   "h": 1707,
+   "ostrina": 516.3,
    "razlog": ""
-  }
+  },
+  "fokus": [
+   0.534,
+   0.382
+  ]
  },
  "provera": [
   {
