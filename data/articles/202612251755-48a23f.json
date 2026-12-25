@@ -42,7 +42,7 @@
   "vučićević otvoreno pismo"
  ],
  "published": "2026-12-25T16:55:00.133471+00:00",
- "updated": "2026-12-25T17:39:26.000316+00:00",
+ "updated": "2026-12-25T17:54:28.142958+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -67,13 +67,20 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4458455-dragan-j-vucicevic-oglasio-se-pismom-iz-zatvora",
    "title": "Dragan J. Vučićević oglasio se pismom iz zatvora",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1636833/dragan-j-vucicevic-se-oglasio-iz-zatvora",
+   "title": "Dragan J. Vučićević se oglasio iz zatvora: Evo šta je napisao",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Otvoreno pismo Dragana J. Vučićevića",
   "''Ja, Dragan J. Vučićević...'' Otvoreno pismo glavnog urednika Informera - Pročitajte dobro ove reči! (VIDEO)",
   "DRAGAN J. VUČIĆEVIĆ SE OGLASIO IZ ZATVORA: Nakon produženja pritvora napisao otvoreno pismo, poručio da neće odustati",
-  "Dragan J. Vučićević oglasio se pismom iz zatvora"
+  "Dragan J. Vučićević oglasio se pismom iz zatvora",
+  "Dragan J. Vučićević se oglasio iz zatvora: Evo šta je napisao"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,18 +103,26 @@
  "mediji": {
   "glavni": "QTjqTApcuhI",
   "ceo": "",
-  "dodatno": [],
-  "t": "2026-12-25T17:28:17.667504+00:00",
-  "n": 2,
+  "dodatno": [
+   "13gBVkpTuMs"
+  ],
+  "t": "2026-12-25T17:57:52.636878+00:00",
+  "n": 3,
   "info": {
    "QTjqTApcuhI": {
     "naslov": "Otvoreno pismo glavnog urednika Informera",
     "kanal": "Informer",
     "published": "2026-12-25T16:32:21+00:00",
     "zvanicno": false
+   },
+   "13gBVkpTuMs": {
+    "naslov": "Specijal Informera: Kuburović, Vidović i Šukalo o produženju pritvora",
+    "kanal": "Informer",
+    "published": "2026-12-25T17:39:45+00:00",
+    "zvanicno": false
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
