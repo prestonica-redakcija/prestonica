@@ -52,17 +52,18 @@
  "hidden": false,
  "score_at_pub": 1.92,
  "image": {
-  "src": "foto/beograd-hram.jpg",
-  "credit": "Pexels / Kelly",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Kragujevac_001.jpg/1280px-Kragujevac_001.jpg",
+  "credit": "Wikimedia Commons / BrankaVV / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Kragujevac_001.jpg",
   "alt": "UKC Kragujevac zabranio posete onkološkim pacijentima i na odeljenjima intenzivne nege",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 788,
-   "ostrina": 4617.2,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 0,
    "razlog": ""
   }
  },
