@@ -33,7 +33,7 @@
   "povređeni u saobraćajnoj nesreći beograd"
  ],
  "published": "2026-12-24T06:24:02.344428+00:00",
- "updated": "2026-12-25T05:37:13.981659+00:00",
+ "updated": "2026-12-25T06:22:31.949378+00:00",
  "sources": [
   {
    "name": "N1",
@@ -76,6 +76,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4457999-mirna-noc-u-beogradu-jedna-saobracajna-nezgoda-bez-povredjenih",
    "title": "Mirna noć u Beogradu: Jedna saobraćajna nezgoda, bez povređenih",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10202104/saobracajna-nesreca-u-beogradu-bez-povredjenih",
+   "title": "IZVEŠTAJ HITNE POMOĆI, INTERVENISALI 147 PUTA TOKOM NOĆI: U Beogradu zabeležena jedna saobraćajna nesreća",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/296558/hitna-pomoc-u-beogradu-tokom-noci-jedna-saobracajna-nezgoda/vest",
+   "title": "Hitna pomoć: U Beogradu tokom noći jedna saobraćajna nezgoda",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -85,7 +97,9 @@
   "Hitna pomoć: Dve osobe lakše povređene u dve saobraćajne nezgode u Beogradu",
   "NOĆ U BEOGRADU: Dvoje povređenih u dve saobraćajke",
   "Saobraćajna nezgoda Beograd: Dve osobe lakše povređene tokom noći",
-  "Mirna noć u Beogradu: Jedna saobraćajna nezgoda, bez povređenih"
+  "Mirna noć u Beogradu: Jedna saobraćajna nezgoda, bez povređenih",
+  "IZVEŠTAJ HITNE POMOĆI, INTERVENISALI 147 PUTA TOKOM NOĆI: U Beogradu zabeležena jedna saobraćajna nesreća",
+  "Hitna pomoć: U Beogradu tokom noći jedna saobraćajna nezgoda"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -113,8 +127,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2026-12-25T05:37:13.981659+00:00",
  "verzija": 2
 }

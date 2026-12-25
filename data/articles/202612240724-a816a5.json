@@ -40,7 +40,7 @@
   "stanje na putevima srbija danas"
  ],
  "published": "2026-12-24T06:24:02.344428+00:00",
- "updated": "2026-12-25T05:52:17.582264+00:00",
+ "updated": "2026-12-25T06:22:31.949378+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -89,6 +89,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458000-zadrzavanja-samo-za-teretnjake-na-izlazu-na-sremskoj-raci-danas-pojacan-saobracaj",
    "title": "Zadržavanja samo za teretnjake na izlazu na Sremskoj Rači, danas pojačan saobraćaj",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309317/zadrzavanja-samo-za-teretnjake-na-izlazu-na-sremskoj-raci-danas-pojacan-saobracaj/vest",
+   "title": "Zadržavanja samo za teretnjake na izlazu na Sremskoj Rači, danas pojačan saobraćaj",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -99,6 +105,7 @@
   "AMSS: Teretnjaci čekaju tri sata na izlazu iz zemlje na graničnom prelazu Sremska Rača",
   "Kamioni čekaju 3 sata na granici: Zadržavanja i za putnička vozila na nekoliko prelaza, evo gde su najveće gužve",
   "AMSS o stanju na granicama: Na ovom graničnom prelazu čeka se 3 sata!",
+  "Zadržavanja samo za teretnjake na izlazu na Sremskoj Rači, danas pojačan saobraćaj",
   "Zadržavanja samo za teretnjake na izlazu na Sremskoj Rači, danas pojačan saobraćaj"
  ],
  "author": "Redakcija Prestonice",
@@ -127,8 +134,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-25T05:52:17.582264+00:00",
  "verzija": 2
 }
