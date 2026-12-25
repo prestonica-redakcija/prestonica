@@ -60,6 +60,11 @@ limiti:
   izjava_po_osvezavanju: 2        # koliko tekstova iz YouTube kanala i stranaka po osvežavanju
   min_skor_izjava: 0.8
 
+# Kvota po rubrici (Daniel 25.12.2026): Svet sa oko 60 na oko 20 vesti dnevno, jer je 18% tekstova donosilo 4% poseta sa Google-a.
+# najvise vesti u poslednjih "sati" sati; veoma jaka priča (skor ili važnost) izlazi i preko kvote
+kvota_rubrika:
+  svet: {najvise: 5, sati: 6, uvek_od_skora: 6, uvek_od_vaznosti: 8}
+
 # Duple vesti (Daniel 21.12.2026, P5): motor ih sam spaja, a link na kopiju vodi na pravu vest.
 # prag: koliko vesti moraju da se poklapaju (0.42 = izmereno; veći broj = ređe spajanje)
 spajanje:
@@ -203,6 +208,7 @@ beograd:
             savski venac, stari grad, vracar, vračar, surcin, surčin, obrenovac, mladenovac, lazarevac, grock, grock, barajev, sopot, borca, borča,
             kaludjerica, kaluđerica, gsp, bg bus, beograd na vodi, ada ciganlij, slavij, terazij, knez mihailov, kalemegdan, karaburm, mirijev,
             banjic, banjič, dedinj, senjak, konjarnik, batajnic, ugrinovc, gradsko vece, gradsko veće, gradonacelnik beograd, gradonačelnik beograd]
+  pojacanje: 1.4   # gradska vest (naslov) dobija prednost pri izboru; Daniel 25.12.2026: manje sveta, više Beograda
   # vest sa samo rečju "Beograd" ne ide na stranicu ako je državna ili diplomatska (npr. "ambasador u Beogradu")
   drzavno: [skupstin, vlad, ambasad, izaslan, misij, ministar, predsednik, premijer, mandatar, savet evrope, evropsk, eu , nato, tuzilast, tužilašt,
             sud , suda, ekspo, rik , izbor, kandidat, stranka, stranke, sns, studentska lista, britan, nemack, nemač, ameri, rusij, kin]

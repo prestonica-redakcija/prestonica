@@ -16,7 +16,7 @@ import time
 from datetime import timedelta
 from zoneinfo import ZoneInfo
 
-from . import build, cluster, config, fetch, kopije, medijske, pravila, provera, rank, store, prati, tisina
+from . import build, cluster, config, fetch, kopije, kvota, medijske, pravila, provera, rank, store, prati, tisina
 from .images import Images
 from .telegram import Telegram, handle_commands
 from .util import age_hours, broken_body, fold, now_utc, paragraphs, parse_iso, quotes, sentence_case_caps, skrati_naslov, slugify
@@ -425,6 +425,9 @@ def main() -> None:
 
         todo.sort(key=lambda x: -x[0])
         izjave.sort(key=lambda x: -x[0])
+        pre_kvote = len(todo)
+        todo = kvota.prosejaj(cfg, articles, todo)
+        log.info("Kvota rubrika: %d priča čeka mesto", pre_kvote - len(todo))
         todo = todo[: max(0, int(cfg.limiti["max_novih_po_osvezavanju"]) - int(cfg.limiti.get("izjava_po_osvezavanju", 2)))] + izjave[: int(cfg.limiti.get("izjava_po_osvezavanju", 2))] + todo[max(0, int(cfg.limiti["max_novih_po_osvezavanju"]) - int(cfg.limiti.get("izjava_po_osvezavanju", 2))):]
 
         # vest koju je motor spojio je već plaćena, pa se i dalje broji u dnevni plafon (trošak ostaje isti)
@@ -464,6 +467,9 @@ def main() -> None:
             pub = now.isoformat() if live else c["latest"]
             a = make_article(out, "vest", cfg, articles, srcs[:naj_izvora], pub)
             if pravila.blokira(a) or tisina.zabranjeno(a):
+                continue
+            if kvota.preko(cfg, articles, a, score):
+                log.info("Kvota rubrike %s je puna, preskačem: %s", a["section"], a["slug"])
                 continue
             a["score_at_pub"] = score
             a["image"] = images.choose(a, out)
