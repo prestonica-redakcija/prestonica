@@ -72,6 +72,11 @@ class Sadrzaj(unittest.TestCase):
         self.assertFalse(tisina.izvor_zabranjen({"title": "Barič: identifikovane žrtve", "summary": "rekao je Dačić", "spektar": "centar"}))
         self.assertTrue(tisina.snimak_zabranjen({"title": "SNIMAK – KONFERENCIJA JOVANOV I BRNABIĆ", "spektar": "centar"}))
         self.assertFalse(tisina.snimak_zabranjen({"title": "Gde danas nema struje u Beogradu?", "spektar": "centar"}))
+        gosti = {"title": "O sistemskim promenama i dijalogu", "spektar": "centar", "rubrika": "politika",
+                 "opis": "Govore politikolog Mladen Mrdalj i Snežana Paunović ispred SPS-a."}
+        self.assertTrue(tisina.snimak_zabranjen(gosti))
+        self.assertFalse(tisina.snimak_zabranjen(dict(gosti, rubrika="svet")))
+        self.assertFalse(tisina.snimak_zabranjen(dict(gosti, opis="Govore politikolog Mladen Mrdalj i Ljubomir Đurić.")))
         self.assertTrue(tisina.objava_zabranjena({"grupa": "opozicija", "text": "Dobro jutro"}))
         self.assertFalse(tisina.objava_zabranjena({"grupa": "novinari", "text": "Sneg pada u Beogradu"}))
 

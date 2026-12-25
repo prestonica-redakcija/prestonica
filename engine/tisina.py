@@ -141,7 +141,14 @@ def snimak_zabranjen(v: dict) -> bool:
     t = _spoj(v.get("title"), v.get("naslov"))
     if v.get("spektar") == "stranka" or re.search(r"skupstin|konferencij|poslani|dva ugla|izjave dana|odbor", t):
         return True
-    return any(razlog(x, v.get("opis", ""), v.get("tekst") or "") for x in (v.get("naslov"), v.get("title")) if x)
+    if any(razlog(x, v.get("opis", ""), v.get("tekst") or "") for x in (v.get("naslov"), v.get("title")) if x):
+        return True
+    # Gosti emisija se često predstavljaju samo u opisu ("ispred SPS-a"), pa se stranke u domaćoj politici traže i tamo.
+    # Prezimena političara ne: previše su česta, pa bi padali i snimci koji sa strankama nemaju veze.
+    if v.get("rubrika") != "politika" or v.get("nas"):
+        return False
+    stranke = _spisak()[1]
+    return bool(stranke and stranke.search(_spoj(v.get("opis"), v.get("tekst") or "")))
 
 
 def skupstina_prikaz(sk: dict) -> dict:
