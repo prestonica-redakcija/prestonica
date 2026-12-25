@@ -37,7 +37,7 @@
   "novi pazar vesti danas"
  ],
  "published": "2026-12-24T11:38:55.824756+00:00",
- "updated": "2026-12-25T17:39:26.000316+00:00",
+ "updated": "2026-12-25T21:40:53.628505+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -74,6 +74,12 @@
    "url": "https://www.tanjug.rs/srbija/hronika/309488/policija-u-novom-sadu-uhapsila-muskarca-zbog-stavljanja-u-promet-narkotika/vest",
    "title": "Policija u Novom Sadu uhapsila muškarca zbog stavljanja u promet narkotika",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/region/crna-gora/10203007/podgorica-muskarcu-zadrzavanje-krsenje-zabrane-posecivanja-kuce",
+   "title": "PREKRŠIO MERU NADZORA: Muškarcu u Podgorici određeno zadržavanje do 72 sata",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -82,7 +88,8 @@
   "U Pazaru uhapšena osmorica policajaca zbog prebijanja muškarca koji je kasnije podlegao povredama",
   "Uhapšeno osam policajaca u Novom Pazaru zbog prebijanja muškarca koji je kasnije podlegao povredama",
   "Više javno tužilaštvo u Novom Pazaru: Uhapšeno sedam policijskih službenika, određeno im zadržavanje do 48 sati",
-  "Policija u Novom Sadu uhapsila muškarca zbog stavljanja u promet narkotika"
+  "Policija u Novom Sadu uhapsila muškarca zbog stavljanja u promet narkotika",
+  "PREKRŠIO MERU NADZORA: Muškarcu u Podgorici određeno zadržavanje do 72 sata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -112,6 +119,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
