@@ -40,7 +40,7 @@
   "vreme 25. decembar 2026"
  ],
  "published": "2026-12-25T06:07:15.789354+00:00",
- "updated": "2026-12-25T09:37:26.339050+00:00",
+ "updated": "2026-12-25T09:52:15.008582+00:00",
  "sources": [
   {
    "name": "N1",
@@ -143,6 +143,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458118-rhmz-izdao-najnoviju-prognozu-vremena-srbiju-danas-ceka-sneg",
    "title": "RHMZ izdao najnoviju prognozu vremena: Srbiju danas čeka sneg",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4458109-temperatura-je-vec-u-minusu-a-veje-i-sneg-detaljna-prognoza-do-kraja-dana-i-za-vikend",
+   "title": "Temperatura je već u minusu, a veje i sneg: Detaljna prognoza do kraja dana i za vikend",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -162,7 +168,8 @@
   "Pašće sneg u Srbiji; Meteorolog otkrio kakvo nas vreme očekuje za praznike",
   "Naslovne stane za petak, 25. decembar 2026. godine",
   "Meteorolog Nedeljko Todorović otkriva kakvo nas vreme očekuje za Novu godinu i Božić",
-  "RHMZ izdao najnoviju prognozu vremena: Srbiju danas čeka sneg"
+  "RHMZ izdao najnoviju prognozu vremena: Srbiju danas čeka sneg",
+  "Temperatura je već u minusu, a veje i sneg: Detaljna prognoza do kraja dana i za vikend"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -197,8 +204,8 @@
    }
   }
  },
- "novo_od_pisanja": 3,
- "boost": 1.56,
+ "novo_od_pisanja": 4,
+ "boost": 1.6,
  "prepisano": "2026-12-25T07:52:57.996303+00:00",
  "verzija": 2
 }

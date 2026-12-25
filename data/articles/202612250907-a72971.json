@@ -42,17 +42,24 @@
   "privredni sud beograd tužba alta grupa"
  ],
  "published": "2026-12-25T08:07:50.218427+00:00",
- "updated": "2026-12-25T09:47:18.669070+00:00",
+ "updated": "2026-12-25T09:52:15.008582+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/biznis/firma-daneta-sijana-tuzila-davora-macuru-i-alta-grupu/",
    "title": "SAZNAJEMO Firma Daneta Šijana, koja je masovno dobijala poslove od države, tužila Davora Macuru i Alta grupu: U banci joj zarobljeno više od 10 miliona evra",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/nova-firma-daneta-sijana-tuzila-davora-macuru-i-alta-grupu-za-vise-od-10-miliona-evra/",
+   "title": "Nova: Firma Daneta Šijana tužila Davora Macuru i Alta grupu za više od 10 miliona evra",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "SAZNAJEMO Firma Daneta Šijana, koja je masovno dobijala poslove od države, tužila Davora Macuru i Alta grupu: U banci joj zarobljeno više od 10 miliona evra"
+  "SAZNAJEMO Firma Daneta Šijana, koja je masovno dobijala poslove od države, tužila Davora Macuru i Alta grupu: U banci joj zarobljeno više od 10 miliona evra",
+  "Nova: Firma Daneta Šijana tužila Davora Macuru i Alta grupu za više od 10 miliona evra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +87,7 @@
   "n": 4,
   "info": {}
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

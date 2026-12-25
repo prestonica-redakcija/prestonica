@@ -40,7 +40,7 @@
   "saobraćaj sarajevo pale obustavljen"
  ],
  "published": "2026-12-25T08:07:50.218427+00:00",
- "updated": "2026-12-25T09:31:35.773004+00:00",
+ "updated": "2026-12-25T09:52:15.008582+00:00",
  "sources": [
   {
    "name": "Al Jazeera Balkans",
@@ -125,6 +125,18 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4458074-raste-broj-mrtvih-u-tragicnom-pozaru-u-restoranu-bazeni-na-bentbasi",
    "title": "Raste broj mrtvih u tragičnom požaru u restoranu \"Bazeni\" na Bentbaši: Saobraćaj ka Palama obustavljen",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/svet/bosna/1636723/u-pozaru-na-bentbasi-stradao-fuad-colpa",
+   "title": "U požaru na Bentbaši stradao Fuad Čolpa! Vatrena stihija progutala poznati restoran, poznati novi detalji",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1684083/ceo-region-soku-stravicnom-pozaru-sarajevu-poginuo-poznati-fudbalski-funkcioner",
+   "title": "CEO REGION U ŠOKU! U stravičnom požaru u Sarajevu poginuo poznati fudbalski funkcioner",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -141,7 +153,9 @@
   "Veliki požar u Sarajevu, gori poznati restoran: Obustavljen saobraćaj prema Palama",
   "Veliki požar na Bentbaši u Sarajevu, obustavljen saobraćaj prema Palama",
   "Veliki požar u Sarajevu; Ima mrtvih FOTO",
-  "Raste broj mrtvih u tragičnom požaru u restoranu \"Bazeni\" na Bentbaši: Saobraćaj ka Palama obustavljen"
+  "Raste broj mrtvih u tragičnom požaru u restoranu \"Bazeni\" na Bentbaši: Saobraćaj ka Palama obustavljen",
+  "U požaru na Bentbaši stradao Fuad Čolpa! Vatrena stihija progutala poznati restoran, poznati novi detalji",
+  "CEO REGION U ŠOKU! U stravičnom požaru u Sarajevu poginuo poznati fudbalski funkcioner"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -172,8 +186,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.48,
+ "novo_od_pisanja": 2,
+ "boost": 1.6,
  "prepisano": "2026-12-25T09:07:16.140731+00:00",
  "verzija": 2
 }
