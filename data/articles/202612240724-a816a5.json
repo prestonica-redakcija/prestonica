@@ -40,7 +40,7 @@
   "stanje na putevima srbija danas"
  ],
  "published": "2026-12-24T06:24:02.344428+00:00",
- "updated": "2026-12-25T08:37:36.319125+00:00",
+ "updated": "2026-12-25T17:39:26.000316+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -113,6 +113,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458057-najveze-guzve-iz-pravca-madjarske-i-hrvatske-pojacan-saobracaj-se-ocekuje-i-na-svim-auto-putevima",
    "title": "Najveže gužve iz pravca Mađarske i Hrvatske: Pojačan saobraćaj se očekuje i na svim auto-putevima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4458454-teretnjaci-cekaju-sat-vremena-na-izlazu-iz-zemlje-na-sremskoj-raci",
+   "title": "Teretnjaci čekaju sat vremena na izlazu iz zemlje na Sremskoj Rači",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -127,7 +133,8 @@
   "Zadržavanja samo za teretnjake na izlazu na Sremskoj Rači, danas pojačan saobraćaj",
   "Zadržavanja samo za teretnjake na izlazu na Sremskoj Rači",
   "AMSS: Za vikend najveće gužve na graničnim prelazima iz pravca Mađarske i Hrvatske",
-  "Najveže gužve iz pravca Mađarske i Hrvatske: Pojačan saobraćaj se očekuje i na svim auto-putevima"
+  "Najveže gužve iz pravca Mađarske i Hrvatske: Pojačan saobraćaj se očekuje i na svim auto-putevima",
+  "Teretnjaci čekaju sat vremena na izlazu iz zemlje na Sremskoj Rači"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -155,7 +162,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
+ "novo_od_pisanja": 5,
  "boost": 1.6,
  "prepisano": "2026-12-25T05:52:17.582264+00:00",
  "verzija": 2

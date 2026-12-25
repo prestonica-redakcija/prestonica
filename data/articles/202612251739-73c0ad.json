@@ -34,7 +34,7 @@
   "zaposleni na određeno javni sektor"
  ],
  "published": "2026-12-25T16:39:58.798383+00:00",
- "updated": "2026-12-25T17:09:52.351106+00:00",
+ "updated": "2026-12-25T17:39:26.000316+00:00",
  "sources": [
   {
    "name": "N1",
@@ -65,6 +65,12 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1636826/stigla-odluka-vlade-koja-se-tice-zaposlenih-u-javnom-sektoru",
    "title": "Komisija Vlade Srbije: Nastavlja se radno angažovanje lica zaposlenih na određeno vreme u javnom sektoru",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/309489/vlada-nastavak-radnog-angazovanja-zaposlenih-na-odredeno-vreme-do-31-decembra/vest",
+   "title": "Vlada: Nastavak radnog angažovanja zaposlenih na određeno vreme do 31. decembra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -72,7 +78,8 @@
   "Vlada Srbije u tehničkom mandatu: Odobren nastavak angažovanja zaposlenih na određeno vreme u javnom sektoru",
   "ODLUKA KOMISIJE VLADE SRBIJE: Nastavlja se radno angažovanje lica zaposlenih na određeno vreme u javnom sektoru",
   "Vladina komisija dala saglasnost za nastavak angažovanja zaposlenih na određeno",
-  "Komisija Vlade Srbije: Nastavlja se radno angažovanje lica zaposlenih na određeno vreme u javnom sektoru"
+  "Komisija Vlade Srbije: Nastavlja se radno angažovanje lica zaposlenih na određeno vreme u javnom sektoru",
+  "Vlada: Nastavak radnog angažovanja zaposlenih na određeno vreme do 31. decembra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,6 +107,6 @@
   "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
