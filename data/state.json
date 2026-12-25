@@ -9691,7 +9691,8 @@
   "https://www.telegraf.rs/vesti/svet/4457971-napadi-na-tankere-iraku-prouzrokovali-ogromnu-stetu-stotine-miliona-dolara-su-u-pitanju": "2026-12-25T03:08:12.347120+00:00",
   "https://www.telegraf.rs/sport/ostali-sportovi/4457899-vlada-donela-resenje-o-dodeli-nacionalnog-sportskog-priznanja-zorani-arunovic": "2026-12-25T03:23:03.795769+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/258121/kurs-evra-danas-kursna-lista-nbs-za-25-decembar/vest": "2026-12-25T04:07:53.978644+00:00",
-  "https://www.kurir.rs/planeta/10201492/u-vitlejemu-hiljade-ljudi-slave-bozic": "2026-12-25T04:07:53.978644+00:00"
+  "https://www.kurir.rs/planeta/10201492/u-vitlejemu-hiljade-ljudi-slave-bozic": "2026-12-25T04:07:53.978644+00:00",
+  "https://www.kurir.rs/vesti/srbija/10201512/dom-zdravlja-u-adicama-zatvoren": "2026-12-25T04:22:43.456378+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9702,12 +9703,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-24T13:17+00:00",
-   "novih": 7,
-   "ukupno": 15851,
-   "sekundi": 548.0
-  },
   {
    "vreme": "2026-12-24T13:34+00:00",
    "novih": 6,
@@ -10061,6 +10056,12 @@
    "novih": 0,
    "ukupno": 16146,
    "sekundi": 456.6
+  },
+  {
+   "vreme": "2026-12-25T04:30+00:00",
+   "novih": 1,
+   "ukupno": 16147,
+   "sekundi": 469.6
   }
  ],
  "licnosti_foto": {
@@ -10824,27 +10825,6 @@
    "skip": false,
    "viewers": null,
    "slug": "zasto-je-vucevicu-odredjen-pritvor-do-30-dana-uz-njega-jos-veuc9zvz9ii"
-  },
-  {
-   "id": "DJdH8Raswwc",
-   "title": "Reljanović: Mnogi sistemi neće raditi kako treba ako ljudi ostanu bez posla | Skupština",
-   "naslov": "Reljanović: Mnogi sistemi neće raditi kako treba ako ljudi ostanu bez posla | Skupština",
-   "kanal": "Prestonica",
-   "published": "2026-12-23T16:11:31+00:00",
-   "thumb": "https://i.ytimg.com/vi/DJdH8Raswwc/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Mario Reljanović (Studentska lista) upozorio je u Skupštini da ljudima angažovanim u javnom sektoru na privremenim i povremenim poslovima i na određeno vreme ugovori možda neće biti produženi.",
-   "tekst": [
-    "Mario Reljanović (Studentska lista) upozorio je u Skupštini da ljudima angažovanim u javnom sektoru na privremenim i povremenim poslovima i na određeno vreme ugovori možda neće biti produženi. Rekao je da se Vladina komisija koja daje saglasnost nije sastala od 10. decembra i da je danas stigao odgovor da će se sastati do kraja meseca.",
-    "Podsećanje: skupštinski Odbor za rad i studentski pokret ranije su tražili od te komisije da obustavi davanje saglasnosti do izbora nove vlade, osim u slučaju izuzetne potrebe (izvor: republika.rs).",
-    "Izvor: prenos Narodne skupštine Republike Srbije, 23. decembar 2026."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "reljanovic-mnogi-sistemi-nece-raditi-kako-treba-ako-ljudi-djdh8raswwc"
   },
   {
    "id": "ji_dFZAg1JA",
@@ -12731,6 +12711,27 @@
    "slug": "jovo-bakic-sazvao-vanrednu-konferenciju-u-skupstini-zbog-bed2hgghdca"
   },
   {
+   "id": "DJdH8Raswwc",
+   "title": "Reljanović: Mnogi sistemi neće raditi kako treba ako ljudi ostanu bez posla | Skupština",
+   "naslov": "Reljanović: Mnogi sistemi neće raditi kako treba ako ljudi ostanu bez posla | Skupština",
+   "kanal": "Prestonica",
+   "published": "2026-12-23T16:11:31+00:00",
+   "thumb": "https://i.ytimg.com/vi/DJdH8Raswwc/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Mario Reljanović (Studentska lista) upozorio je u Skupštini da ljudima angažovanim u javnom sektoru na privremenim i povremenim poslovima i na određeno vreme ugovori možda neće biti produženi.",
+   "tekst": [
+    "Mario Reljanović (Studentska lista) upozorio je u Skupštini da ljudima angažovanim u javnom sektoru na privremenim i povremenim poslovima i na određeno vreme ugovori možda neće biti produženi. Rekao je da se Vladina komisija koja daje saglasnost nije sastala od 10. decembra i da je danas stigao odgovor da će se sastati do kraja meseca.",
+    "Podsećanje: skupštinski Odbor za rad i studentski pokret ranije su tražili od te komisije da obustavi davanje saglasnosti do izbora nove vlade, osim u slučaju izuzetne potrebe (izvor: republika.rs).",
+    "Izvor: prenos Narodne skupštine Republike Srbije, 23. decembar 2026."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "reljanovic-mnogi-sistemi-nece-raditi-kako-treba-ako-ljudi-djdh8raswwc"
+  },
+  {
    "id": "nQ3k_Vao9io",
    "title": "Bakić: Imam nade da bismo polovinom januara mogli do vlade | Skupština",
    "naslov": "Bakić: Imam nade da bismo polovinom januara mogli do vlade | Skupština",
@@ -13434,7 +13435,7 @@
    "slug": "ostajes-li-sutra-bez-struje-vracar-zvezdara-dobanovci-23-12-jshkvi85vts"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -13766,11 +13767,11 @@
    },
    "tvnova_s": {
     "since_id": "2136206626109444237",
-    "t": 1798168147.3921826
+    "t": 1798172611.58914
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1798168147.3921826
+    "t": 1798172611.58914
    },
    "srdjan_nogo": {
     "since_id": "2135793514675900759",
@@ -13782,11 +13783,11 @@
    },
    "etfblokada": {
     "since_id": "2136153540057842040",
-    "t": 1798168147.3921826
+    "t": 1798172611.58914
    },
    "nastraninaroda": {
     "since_id": "2136220855365501269",
-    "t": 1798168147.3921826
+    "t": 1798172611.58914
    },
    "bcenzure": {
     "since_id": "2136205522109899101",
@@ -97710,6 +97711,14 @@
   "medij:https://www.telegraf.rs/sport/ostali-sportovi/4457899-vlada-donela-resenje-o-dodeli-nacionalnog-sportskog-priznanja-zorani-arunovic": {
    "t": 1798169865.5739386,
    "k": null
+  },
+  "medij:https://www.kurir.rs/vesti/srbija/10201512/dom-zdravlja-u-adicama-zatvoren": {
+   "t": 1798172598.2452104,
+   "k": null
+  },
+  "t:dom zdravlja adice": {
+   "t": 1798172598.6184676,
+   "items": []
   }
  },
  "x_objave": {
@@ -114040,7 +114049,7 @@
   "yt": "LiC7PtzgKA4",
   "live": "none",
   "naslov": "Konferencija za novinare narodne poslanice prof. dr Aleksandre Ilić 24.12.2026.",
-  "provereno": "2026-12-25T04:09:59.976503+00:00",
+  "provereno": "2026-12-25T04:24:44.337824+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-24T21:33:57+00:00",
