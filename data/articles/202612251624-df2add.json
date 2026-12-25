@@ -37,7 +37,7 @@
   "mup saopštenje vračar"
  ],
  "published": "2026-12-25T15:24:08.914004+00:00",
- "updated": "2026-12-25T15:39:09.060490+00:00",
+ "updated": "2026-12-25T15:54:16.978223+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,12 +56,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4458378-policija-sprecila-napad-na-vracaru-decak-14-zatecen-u-345-ujutru-sa-dva-molotovljeva-koktela",
    "title": "Policija sprečila napad na Vračaru: Dečak (14) zatečen u 3.45 ujutru sa dva Molotovljeva koktela",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/mup-uhapsena-dva-maloletnika-osumnjicena-za-planiranje-napada-molotovljevim-koktelima-na-vracaru",
+   "title": "MUP: Uhapšena dva maloletnika osumnjičena za planiranje napada Molotovljevim koktelima na Vračaru",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258343-mup-uhapsena-dva-maloletnika-sa-molotovljevim-koktelima-na-vracaru-nameravali-da-ih-bace",
+   "title": "MUP: Uhapšena dva maloletnika sa Molotovljevim koktelima na Vračaru, nameravali da ih bace",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Dvojica maloletnika uhapšena zbog namere da bace Molotovljeve koktele na objekat na Vračaru",
   "HAPŠENJE NA VRAČARU! Maloletnik (14) zatečen sa dva Molotovljeva koktela: Tinejdžer (16) ga nagovarao da ih baci na objekat",
-  "Policija sprečila napad na Vračaru: Dečak (14) zatečen u 3.45 ujutru sa dva Molotovljeva koktela"
+  "Policija sprečila napad na Vračaru: Dečak (14) zatečen u 3.45 ujutru sa dva Molotovljeva koktela",
+  "MUP: Uhapšena dva maloletnika osumnjičena za planiranje napada Molotovljevim koktelima na Vračaru",
+  "MUP: Uhapšena dva maloletnika sa Molotovljevim koktelima na Vračaru, nameravali da ih bace"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +103,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
