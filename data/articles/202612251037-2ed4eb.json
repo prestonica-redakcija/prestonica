@@ -38,7 +38,7 @@
   "vatrogasci čajetina"
  ],
  "published": "2026-12-25T09:37:26.339050+00:00",
- "updated": "2026-12-25T10:07:10.434870+00:00",
+ "updated": "2026-12-25T11:36:47.054192+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -75,6 +75,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458147-gori-fabrika-kod-cajetine-veliki-pozar-guta-silose-20-vatrogasaca-na-terenu",
    "title": "Gori fabrika kod Čajetine: Veliki požar guta silose, 20 vatrogasaca na terenu",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/lokalizovan-pozar-u-fabrici-za-preradu-drveta-u-braneskom-polju/",
+   "title": "Lokalizovan požar u fabrici za preradu drveta na području opštine Čajetina",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -83,7 +89,8 @@
   "GORI FABRIKA KOD ČAJETINE! Bukti požar u industrijskoj zoni u Braneškom polju: Vatra zahvatila četiri silosa, na terenu veliki broj vatrogasaca",
   "Požar u fabrici kod Čajetine! Vatra buknula u Braneškom polju i zahvatila četiri silosa, vatrograsci na terenu",
   "Veliki požar u Čajetini: Gori fabrika, vatra zahvatila silose",
-  "Gori fabrika kod Čajetine: Veliki požar guta silose, 20 vatrogasaca na terenu"
+  "Gori fabrika kod Čajetine: Veliki požar guta silose, 20 vatrogasaca na terenu",
+  "Lokalizovan požar u fabrici za preradu drveta na području opštine Čajetina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -111,6 +118,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

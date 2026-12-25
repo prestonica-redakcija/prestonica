@@ -37,16 +37,30 @@
   "barič požar posledice po životnu sredinu"
  ],
  "published": "2026-12-25T11:21:33.101809+00:00",
- "updated": "2026-12-25T11:21:33.101809+00:00",
+ "updated": "2026-12-25T11:36:47.054192+00:00",
  "sources": [
   {
    "name": "Beta",
    "url": "https://beta.rs/content/258324-ilijevic-opasnost-od-toksicnih-gasova-u-baricu-uglavnom-prosla-mnoga-jedinjenja-ostala-u-zemljistu",
    "title": "Ilijević: Opasnost od toksičnih gasova u Bariču uglavnom prošla, mnoga jedinjenja ostala u zemljištu",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/docent-sa-hemijskog-opasnost-od-toksicnih-gasova-u-baricu-uglavnom-prosla-mnoga-jedinjenja-ostala-u-zemljistu/",
+   "title": "Docent sa Hemijskog: Opasnost od toksičnih gasova u Bariču uglavnom prošla, mnoga jedinjenja ostala u zemljištu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/ilijevic-opasnost-od-toksicnih-gasova-u-baricu-uglavnom-prosla-mnoga-jedinjenja-ostala-u-zemljistu/",
+   "title": "Ilijević: Opasnost od toksičnih gasova u Bariču uglavnom prošla, mnoga jedinjenja ostala u zemljištu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Ilijević: Opasnost od toksičnih gasova u Bariču uglavnom prošla, mnoga jedinjenja ostala u zemljištu",
+  "Docent sa Hemijskog: Opasnost od toksičnih gasova u Bariču uglavnom prošla, mnoga jedinjenja ostala u zemljištu",
   "Ilijević: Opasnost od toksičnih gasova u Bariču uglavnom prošla, mnoga jedinjenja ostala u zemljištu"
  ],
  "author": "Redakcija Prestonice",
@@ -58,14 +72,21 @@
   "ilustracija": true,
   "local": true,
   "alt": "Barič: opasnost od toksičnih gasova uglavnom prošla, jedinjenja ostala u zemljištu",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1205,
+   "ostrina": 3446.7,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "bNcH8N7eiRs",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-25T11:24:34.522325+00:00",
-  "n": 1,
+  "t": "2026-12-25T11:41:21.890692+00:00",
+  "n": 2,
   "info": {
    "bNcH8N7eiRs": {
     "naslov": "Kretanje toksičnog oblaka posle eksplozija u Bariču i pitanje posledica",
@@ -74,5 +95,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
