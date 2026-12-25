@@ -39,17 +39,24 @@
   "centralni zatvor beograd vučićević"
  ],
  "published": "2026-12-25T17:24:37.132976+00:00",
- "updated": "2026-12-25T17:24:37.132976+00:00",
+ "updated": "2026-12-25T18:24:20.894144+00:00",
  "sources": [
   {
    "name": "Informer",
    "url": "https://informer.rs/politika/vesti/1181722/ans-dragan-j-vucicevic-pritvor",
    "title": "ANS: Život Dragana J. Vučićevića ne sme biti cena njegove slobodne reči",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/309500/ans-vucicevicu-je-ugrozen-zivot-trazimo-hitno-pustanje-na-slobodu/vest",
+   "title": "ANS: Vučićeviću je ugrožen život, tražimo hitno puštanje na slobodu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "ANS: Život Dragana J. Vučićevića ne sme biti cena njegove slobodne reči"
+  "ANS: Život Dragana J. Vučićevića ne sme biti cena njegove slobodne reči",
+  "ANS: Vučićeviću je ugrožen život, tražimo hitno puštanje na slobodu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,5 +99,7 @@
    }
   }
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
