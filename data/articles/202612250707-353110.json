@@ -40,7 +40,7 @@
   "vreme 25. decembar 2026"
  ],
  "published": "2026-12-25T06:07:15.789354+00:00",
- "updated": "2026-12-25T06:07:15.789354+00:00",
+ "updated": "2026-12-25T06:37:30.274815+00:00",
  "sources": [
   {
    "name": "N1",
@@ -101,6 +101,12 @@
    "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-hladno-2/",
    "title": "Vreme danas oblačno i hladno",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/rhmz-oblacno-i-hladno-vreme-mestimicno-sa-slabom-kisom",
+   "title": "RHMZ: Oblačno i hladno vreme, mestimično sa slabom kišom",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -113,7 +119,8 @@
   "Vremenska prognoza za četvrtak, 24. decembar: Oblačno, temperatura do 11 stepeni",
   "Vremenska prognoza za petak, 25. decembar 2026: Oblačno i hladno",
   "U Srbiji danas oblačno i hladno, mestimično sa slabom kišom",
-  "Vreme danas oblačno i hladno"
+  "Vreme danas oblačno i hladno",
+  "RHMZ: Oblačno i hladno vreme, mestimično sa slabom kišom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -124,7 +131,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Oblačan zimski dan pored vode u Srbiji",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1200,
+   "ostrina": 1641.4,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "UCX18wGEtT4",
@@ -140,5 +154,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
