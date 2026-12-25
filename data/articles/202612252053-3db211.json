@@ -44,7 +44,7 @@
   "stanković crvena zvezda otkaz"
  ],
  "published": "2026-12-25T19:53:50.647877+00:00",
- "updated": "2026-12-25T19:53:50.647877+00:00",
+ "updated": "2026-12-25T21:30:17.471168+00:00",
  "sources": [
   {
    "name": "Meridian sport",
@@ -57,6 +57,12 @@
    "url": "https://mondo.rs/Sport/Fudbal/a2331726/lece-dovodi-bonucija-nista-od-dejana-stankovica.html",
    "title": "Legenda uzima posao Dejanu Stankoviću: Ostala je još jedna opcija",
    "spektar": "centar"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/lojalnost-nema-cenu-bonucijevo-ne-odjeknulo-italijom-591192",
+   "title": "Lojalnost nema cenu - Bonućijevo \"ne\" odjeknulo Italijom!",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -67,19 +73,20 @@
  "hidden": false,
  "score_at_pub": 2.82,
  "image": {
-  "src": "foto/beogradska-arena.jpg",
-  "credit": "Wikimedia Commons / Mister No / CC BY 3.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/The_Stadio_Olimpico_di_Roma_before_the_match_AS_Roma_vs_HJK_Helsinki_%282022%29.jpg/1920px-The_Stadio_Olimpico_di_Roma_before_the_match_AS_Roma_vs_HJK_Helsinki_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Vincenzo.togni / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Bonući odbio Leće, Dejan Stanković i dalje među kandidatima za klupu",
-  "fokus": null,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:The_Stadio_Olimpico_di_Roma_before_the_match_AS_Roma_vs_HJK_Helsinki_(2022).jpg",
+  "alt": "Stadion Olimpiko u Rimu",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 4010.9,
+   "w": 1920,
+   "h": 1440,
+   "ostrina": 4303.7,
    "razlog": ""
-  }
+  },
+  "fokus": null
  },
  "mediji": {
   "glavni": "",

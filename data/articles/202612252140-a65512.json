@@ -42,7 +42,7 @@
   "hibel rts intervju"
  ],
  "published": "2026-12-25T20:40:54.207492+00:00",
- "updated": "2026-12-25T21:11:00.157409+00:00",
+ "updated": "2026-12-25T21:30:17.471168+00:00",
  "sources": [
   {
    "name": "B92",
@@ -86,19 +86,23 @@
  "hidden": false,
  "score_at_pub": 2.474,
  "image": {
-  "src": "foto/skupstina.jpg",
-  "credit": "Pexels / Esma Nur Büyükgüçlü",
+  "src": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBzdHJpa2VyJTIwc3RhZGl1bSUyMG1hdGNofGVufDF8MHx8fDE3OTgxNDc1NTh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Vienna Reyes",
   "ilustracija": true,
-  "local": true,
-  "alt": "Hibel iz UEFA: ako FSS ne sprovede izbore, sledi komitet za normalizaciju",
-  "fokus": null,
+  "local": false,
+  "alt": "Fudbalski stadion",
+  "link": "https://unsplash.com/@viennachanges",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2139.8,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 9080.1,
    "razlog": ""
-  }
+  },
+  "fokus": [
+   0.528,
+   0.979
+  ]
  },
  "mediji": {
   "glavni": "",

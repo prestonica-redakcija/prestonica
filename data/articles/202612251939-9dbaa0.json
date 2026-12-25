@@ -40,7 +40,7 @@
   "kossev penzioneri"
  ],
  "published": "2026-12-25T18:39:21.130252+00:00",
- "updated": "2026-12-25T18:39:21.130252+00:00",
+ "updated": "2026-12-25T21:30:17.471168+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -56,17 +56,18 @@
  "hidden": false,
  "score_at_pub": 5.079,
  "image": {
-  "src": "foto/palata-srbija.jpg",
-  "credit": "Wikimedia Commons / Michael Angelkovich / CC BY-SA 3.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/City_of_Pristina,Kosovo_in_2025.03.jpg/1280px-City_of_Pristina,Kosovo_in_2025.03.jpg",
+  "credit": "Wikimedia Commons / CAPTAIN RAJU / CC0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Skupština Kosova o penzionerima: osnovna penzija 150 evra, rezolucija bez glasanja",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:City_of_Pristina,Kosovo_in_2025.03.jpg",
+  "alt": "Priština",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1088,
-   "ostrina": 4469.0,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 0,
    "razlog": ""
   }
  },

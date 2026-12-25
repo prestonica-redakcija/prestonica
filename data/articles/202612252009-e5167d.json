@@ -44,7 +44,7 @@
   "netanjahu iran vesti"
  ],
  "published": "2026-12-25T19:09:14.557892+00:00",
- "updated": "2026-12-25T19:24:01.226032+00:00",
+ "updated": "2026-12-25T21:30:17.471168+00:00",
  "sources": [
   {
    "name": "B92",
@@ -74,19 +74,24 @@
  "hidden": false,
  "score_at_pub": 2.186,
  "image": {
-  "src": "foto/policija-srbija.jpg",
-  "credit": "Wikimedia Commons / Dickelbers / CC BY-SA 4.0",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Avigdor_Lieberman_2017.jpg/1280px-Avigdor_Lieberman_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Jim Mattis / Public domain",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Avigdor_Lieberman_2017.jpg",
+  "osoba": "Avigdor Liberman",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 933,
-   "ostrina": 2647.9,
+   "w": 1280,
+   "h": 1749,
+   "ostrina": 97.8,
    "razlog": ""
   },
-  "alt": "Liberman traži istragu o Netanjahuovoj naredbi da vojska napadne Iran",
-  "fokus": null
+  "alt": "Avigdor Liberman",
+  "fokus": [
+   0.508,
+   0.264
+  ]
  },
  "mediji": {
   "glavni": "",
@@ -97,5 +102,6 @@
   "info": {}
  },
  "novo_od_pisanja": 1,
- "boost": 1.08
+ "boost": 1.08,
+ "zakljucano": true
 }
