@@ -427,7 +427,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         render("article.html", a["_url"], a=a, related=[], active=a["section"], title=a["headline"], vid=None, noindex=pravila.blokira(a))
 
     # Sakrivene kopije: stari link (Instagram, X, Google) vodi na pravu vest umesto na stranicu 404
-    _svi, _javni = {a["id"]: a for a in articles}, {id(a) for a in visible}
+    _svi = {a["id"]: a for a in articles}
+    _javni = {id(a) for a in visible + tiho if not pravila.blokira(a)}   # i vest sklonjena u izbornoj tišini ima svoju stranicu
     n_pre = 0
     for a in articles:
         if not a.get("hidden") or not a.get("spojeno_u") or (out / "vesti" / f"{a['slug']}.html").exists():
