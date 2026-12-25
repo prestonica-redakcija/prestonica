@@ -44,7 +44,7 @@
   "uredba o klasifikaciji delatnosti"
  ],
  "published": "2026-12-25T09:22:28.934739+00:00",
- "updated": "2026-12-25T14:07:39.369071+00:00",
+ "updated": "2026-12-25T14:52:20.290726+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
@@ -63,12 +63,19 @@
    "url": "https://n1info.rs/najave-emisija/novi-dan-nestrpljivi-za-promene/",
    "title": "Novi dan: (Ne)strpljivi za promene?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/296677/ups-primena-nove-klasifikacije-delatnosti-od-1-januara/vest",
+   "title": "Nova pravila za firme od 1. januara: Samo 30 dana za besplatnu promenu šifre delatnosti",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "UPS upozorava privrednike da provere nove šifre delatnosti pre 1. januara",
   "UPS: Primena nove klasifikacije delatnosti od 1. januara, 30 dana za besplatnu promenu šifre",
-  "Novi dan: (Ne)strpljivi za promene?"
+  "Novi dan: (Ne)strpljivi za promene?",
+  "Nova pravila za firme od 1. januara: Samo 30 dana za besplatnu promenu šifre delatnosti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +103,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

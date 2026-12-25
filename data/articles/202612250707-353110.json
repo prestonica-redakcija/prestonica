@@ -41,7 +41,7 @@
   "vreme 25. decembar 2026"
  ],
  "published": "2026-12-25T06:07:15.789354+00:00",
- "updated": "2026-12-25T14:07:39.369071+00:00",
+ "updated": "2026-12-25T14:52:20.290726+00:00",
  "sources": [
   {
    "name": "N1",
@@ -162,6 +162,18 @@
    "url": "https://www.danas.rs/vesti/ekonomija/radno-vreme-nova-godina-bozic-prodavnice-pijace/",
    "title": "Radno vreme trgovina za Novu godinu i Božić",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636807/vremenska-prognoza-do-kraja-2026-godine",
+   "title": "U toku noći kiša i sneg, za vikend suvo i hladno: Od utorka osetno toplije vreme, a za Novu godinu - šok!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4458326-prolecni-bozic-sirom-evrope-temperature-i-preko-20-stepeni-u-spaniji-letnjih-25-sneg-zavejao-alpe",
+   "title": "Prolećni Božić širom Evrope: Temperature i preko 20 stepeni, u Španiji letnjih 25 – sneg zavejao Alpe",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -184,7 +196,9 @@
   "RHMZ izdao najnoviju prognozu vremena: Srbiju danas čeka sneg",
   "Temperatura je već u minusu, a veje i sneg: Detaljna prognoza do kraja dana i za vikend",
   "Čak 15 stepeni, pa sneg: Detaljna prognoza vremena do Božića",
-  "Radno vreme trgovina za Novu godinu i Božić"
+  "Radno vreme trgovina za Novu godinu i Božić",
+  "U toku noći kiša i sneg, za vikend suvo i hladno: Od utorka osetno toplije vreme, a za Novu godinu - šok!",
+  "Prolećni Božić širom Evrope: Temperature i preko 20 stepeni, u Španiji letnjih 25 – sneg zavejao Alpe"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -219,7 +233,7 @@
    }
   }
  },
- "novo_od_pisanja": 1,
+ "novo_od_pisanja": 3,
  "boost": 1.6,
  "prepisano": "2026-12-25T12:08:11.851208+00:00",
  "verzija": 3

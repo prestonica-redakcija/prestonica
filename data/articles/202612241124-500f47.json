@@ -41,7 +41,7 @@
   "sopstveni biznis srbija anketa"
  ],
  "published": "2026-12-24T10:24:00.434508+00:00",
- "updated": "2026-12-25T08:52:37.218182+00:00",
+ "updated": "2026-12-25T14:52:20.290726+00:00",
  "sources": [
   {
    "name": "N1",
@@ -84,6 +84,18 @@
    "url": "https://biznis.telegraf.rs/karijera/4458089-u-srbiji-skoro-cetiri-od-svakih-deset-zaposlenih-planira-da-promeni-posao-u-narednih-godinu-dana",
    "title": "U Srbiji skoro četiri od svakih deset zaposlenih planira da promeni posao u narednih godinu dana",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258338-u-srbiji-se-svaki-treci-brak-razvede",
+   "title": "U Srbiji se svaki treći brak razvede",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/u-srbiji-se-svaki-treci-brak-razvede/",
+   "title": "U Srbiji se svaki treći brak razvede",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -93,7 +105,9 @@
   "Istraživanje: Promenu posla u Srbiji planira za trećinu manje zaposlenih nego 2025.",
   "Radnici u Srbiji najviše strahuju od gubitka posla među zaposlenima ispitanim u četiri zemlje regiona",
   "Istraživanje tržišta rada: Strah od otkaza u Srbiji i dalje najviši u regionu",
-  "U Srbiji skoro četiri od svakih deset zaposlenih planira da promeni posao u narednih godinu dana"
+  "U Srbiji skoro četiri od svakih deset zaposlenih planira da promeni posao u narednih godinu dana",
+  "U Srbiji se svaki treći brak razvede",
+  "U Srbiji se svaki treći brak razvede"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -128,6 +142,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }
