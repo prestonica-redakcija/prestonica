@@ -35,7 +35,7 @@
   "koliko košta evro danas"
  ],
  "published": "2026-12-24T04:09:22.413696+00:00",
- "updated": "2026-12-25T06:52:41.823705+00:00",
+ "updated": "2026-12-25T07:37:47.075693+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -66,13 +66,20 @@
    "url": "https://nova.rs/vesti/biznis/dinar-danas-prema-evru-vredi-04-odsto-manje-nego-na-pocetku-ove-godine/",
    "title": "Dinar danas prema evru vredi 0,4 odsto manje nego na početku ove godine",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4458038-nbs-objavila-zvanicni-srednji-kurs-dinara-za-danas-25-decembar",
+   "title": "NBS objavila zvanični srednji kurs dinara za danas: 25. decembar",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Kurs evra danas stabilan, dolar nastavlja da slabi: Evo koliko dinar vredi prema obe valute",
   "KURSNA LISTA ZA 24. DECEMBAR: Ovo su današnje vrednosti dinara prema evru i dolaru",
   "Kursna lista NBS: Dinar stabilan prema evru, prema dolaru oslabio na dnevnom nivou",
-  "Dinar danas prema evru vredi 0,4 odsto manje nego na početku ove godine"
+  "Dinar danas prema evru vredi 0,4 odsto manje nego na početku ove godine",
+  "NBS objavila zvanični srednji kurs dinara za danas: 25. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,6 +107,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

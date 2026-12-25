@@ -43,17 +43,24 @@
   "zakon o posledicama nesreće u bariču"
  ],
  "published": "2026-12-25T07:22:54.119305+00:00",
- "updated": "2026-12-25T07:22:54.119305+00:00",
+ "updated": "2026-12-25T07:37:47.075693+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
    "url": "https://biznis.rs/vesti/srbija/kako-ce-privreda-u-baricu-preziveti-pks-predlaze-osam-mera-pomoci/",
    "title": "Kako će privreda u Bariču preživeti – PKS predlaže osam mera pomoći",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4458029-necemo-preziveti-bez-ozbiljne-pomoci-pks-trazi-osam-hitnih-mera-za-firme-i-privrednike-iz-barica",
+   "title": "\"Nećemo preživeti bez ozbiljne pomoći“: PKS traži osam hitnih mera za firme i privrednike iz Bariča",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Kako će privreda u Bariču preživeti – PKS predlaže osam mera pomoći"
+  "Kako će privreda u Bariču preživeti – PKS predlaže osam mera pomoći",
+  "\"Nećemo preživeti bez ozbiljne pomoći“: PKS traži osam hitnih mera za firme i privrednike iz Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,7 +71,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "PKS predlaže osam mera pomoći za privrednike u Bariču nakon eksplozije",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 788,
+   "ostrina": 3267.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -73,5 +87,7 @@
   "t": "2026-12-25T07:25:21.146522+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
