@@ -58,17 +58,20 @@
  "hidden": false,
  "score_at_pub": 3.014,
  "image": {
-  "src": "foto/beograd-tvrdjava.jpg",
-  "credit": "Pexels / Boris Hamer",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%D0%93%D1%80%D0%B0%D1%87%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D1%81%D0%B2%D0%B0_%D1%83_%D1%81%D1%98%D0%B0%D1%98%D1%83.jpg/1280px-%D0%93%D1%80%D0%B0%D1%87%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D1%81%D0%B2%D0%B0_%D1%83_%D1%81%D1%98%D0%B0%D1%98%D1%83.jpg",
+  "credit": "Wikimedia Commons / Sasa993 / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Predstava „Pesma crne ptice“ Narodnog pozorišta u Prištini sutra u Gračanici",
-  "fokus": null,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B0%D1%87%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D1%81%D0%B2%D0%B0_%D1%83_%D1%81%D1%98%D0%B0%D1%98%D1%83.jpg",
+  "alt": "Manastir Gračanica noću",
+  "fokus": [
+   0.6,
+   0.3
+  ],
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2505.8,
+   "w": 1280,
+   "h": 2276,
    "razlog": ""
   }
  },
