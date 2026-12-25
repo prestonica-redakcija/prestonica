@@ -41,7 +41,7 @@
   "vreme 25. decembar 2026"
  ],
  "published": "2026-12-25T06:07:15.789354+00:00",
- "updated": "2026-12-25T23:40:39.576720+00:00",
+ "updated": "2026-12-25T23:55:33.006333+00:00",
  "sources": [
   {
    "name": "N1",
@@ -216,6 +216,12 @@
    "url": "https://beta.rs/content/258363-vremenska-prognoza-za-subotu-26-decembar-oblacno-temperatura-do-devet-stepeni",
    "title": "Vremenska prognoza za subotu, 26. decembar: Oblačno, temperatura do devet stepeni",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-temperatura-do-devet-stepeni/",
+   "title": "Vreme danas oblačno, temperatura do devet stepeni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -247,7 +253,8 @@
   "Radno vreme trgovinskih objekata za vreme praznika",
   "Dostavljači u Španiji štrajkuju za Božić i Novu godinu",
   "Danas umereno oblačno, na jugu i zapadu ponegde kiša i sneg: Temperatura do devet stepeni",
-  "Vremenska prognoza za subotu, 26. decembar: Oblačno, temperatura do devet stepeni"
+  "Vremenska prognoza za subotu, 26. decembar: Oblačno, temperatura do devet stepeni",
+  "Vreme danas oblačno, temperatura do devet stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -282,7 +289,7 @@
    }
   }
  },
- "novo_od_pisanja": 1,
+ "novo_od_pisanja": 2,
  "boost": 1.6,
  "prepisano": "2026-12-25T23:25:44.451876+00:00",
  "verzija": 4
