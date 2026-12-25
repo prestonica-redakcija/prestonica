@@ -9971,9 +9971,9 @@
  "telegram_offset": 0,
  "pins": {
   "202612231051-74b09d": "2026-12-27T19:00:00+00:00",
-  "202612222052-2410bd": "2026-12-25T21:00:00+00:00",
-  "202612232140-bdab0e": "2026-12-25T21:00:00+00:00",
-  "202612240939-96796d": "2026-12-25T21:00:00+00:00"
+  "202612222052-2410bd": "2026-12-26T07:00:00+00:00",
+  "202612232140-bdab0e": "2026-12-26T07:00:00+00:00",
+  "202612240939-96796d": "2026-12-26T07:00:00+00:00"
  },
  "fokus": [],
  "runs": [
@@ -11181,7 +11181,8 @@
     "Mi danas",
     "geopolitika"
    ],
-   "slug": "baric-kao-nova-tacka-sukoba-velikih-sila-slucaj-prva-iskra-rtehih-plya"
+   "slug": "baric-kao-nova-tacka-sukoba-velikih-sila-slucaj-prva-iskra-rtehih-plya",
+   "skip": true
   },
   {
    "id": "5DZ7xHeL72U",
@@ -11835,7 +11836,8 @@
     "Treći osnovni sud",
     "Kurir"
    ],
-   "slug": "cedomir-jovanovic-pusten-iz-treceg-osnovnog-suda-nakon-ix8m4nlkpao"
+   "slug": "cedomir-jovanovic-pusten-iz-treceg-osnovnog-suda-nakon-ix8m4nlkpao",
+   "skip": true
   },
   {
    "id": "b9BiTizPOpI",
@@ -12197,7 +12199,8 @@
     "Pentagon",
     "Karipsko more"
    ],
-   "slug": "havana-na-nisanu-vasingtona-da-li-je-vojna-intervencija-na-qx5tvwafz40"
+   "slug": "havana-na-nisanu-vasingtona-da-li-je-vojna-intervencija-na-qx5tvwafz40",
+   "skip": true
   },
   {
    "id": "086gkmnl3gs",
@@ -12245,7 +12248,8 @@
     "nadležnosti",
     "Nova S"
    ],
-   "slug": "sofija-mandic-o-podeli-nadleznosti-u-izvrsnoj-vlasti-4og9dxjqthe"
+   "slug": "sofija-mandic-o-podeli-nadleznosti-u-izvrsnoj-vlasti-4og9dxjqthe",
+   "skip": true
   },
   {
    "id": "DMmRXUmBq_E",
@@ -178994,7 +178998,8 @@
     "Blažo Marković"
    ],
    "slug": "prve-info-revolucija-jede-svoju-decu-gosti-miletic--54tz6tlhrk",
-   "spektar": "vlast"
+   "spektar": "vlast",
+   "skip": true
   },
   "iAxKb-9eouU": {
    "id": "iAxKb-9eouU",
@@ -179078,7 +179083,8 @@
     "Karipsko more"
    ],
    "slug": "havana-na-nisanu-vasingtona-da-li-je-vojna-intervencija-na-qx5tvwafz40",
-   "spektar": "centar"
+   "spektar": "centar",
+   "skip": true
   },
   "086gkmnl3gs": {
    "id": "086gkmnl3gs",
@@ -179118,7 +179124,8 @@
     "Nova S"
    ],
    "slug": "sofija-mandic-o-podeli-nadleznosti-u-izvrsnoj-vlasti-4og9dxjqthe",
-   "spektar": "opozicija"
+   "spektar": "opozicija",
+   "skip": true
   },
   "DMmRXUmBq_E": {
    "id": "DMmRXUmBq_E",
@@ -179838,7 +179845,8 @@
     "Kurir"
    ],
    "slug": "cedomir-jovanovic-pusten-iz-treceg-osnovnog-suda-nakon-ix8m4nlkpao",
-   "spektar": "vlast"
+   "spektar": "vlast",
+   "skip": true
   },
   "b9BiTizPOpI": {
    "id": "b9BiTizPOpI",
@@ -180435,7 +180443,8 @@
     "geopolitika"
    ],
    "slug": "baric-kao-nova-tacka-sukoba-velikih-sila-slucaj-prva-iskra-rtehih-plya",
-   "spektar": "centar"
+   "spektar": "centar",
+   "skip": true
   }
  },
  "skupstina_snimci": [

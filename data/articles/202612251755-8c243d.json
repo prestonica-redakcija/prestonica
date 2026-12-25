@@ -55,17 +55,22 @@
  "hidden": false,
  "score_at_pub": 2.185,
  "image": {
-  "src": "foto/hala-cair-nis.jpg",
-  "credit": "Wikimedia Commons / Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Nikola Jokić: Trenutno ne igram najbolju košarku u karijeri, ali sam blizu",
-  "fokus": null,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nikola_Jokic_free_throw_%28cropped%29.jpg/1280px-Nikola_Jokic_free_throw_%28cropped%29.jpg",
+  "credit": "Wikimedia Commons / All-Pro Reels / CC BY-SA 2.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
+  "osoba": "Nikola Jokić",
+  "alt": "Nikola Jokić",
+  "fokus": [
+   0.538,
+   0.145
+  ],
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 1710.4,
+   "w": 1280,
+   "h": 1743,
+   "ostrina": 224.2,
    "razlog": ""
   }
  },
