@@ -47,7 +47,7 @@
   "srpski košarkaši u turskoj"
  ],
  "published": "2026-12-25T18:09:26.937234+00:00",
- "updated": "2026-12-25T19:09:14.557892+00:00",
+ "updated": "2026-12-25T19:24:01.226032+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -78,6 +78,18 @@
    "url": "https://www.telegraf.rs/sport/kosarka/4458479-avramovic-pogodio-sa-pola-terenea-sale-djordjevic-razbio-trabzonspor-i-prekinuo-crnu-seriju",
    "title": "Avramović pogodio sa pola terenea, Sale Đorđević razbio Trabzonspor i prekinuo crnu seriju",
    "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/fenomenalni-avramovic-obradovao-dordevica-bahcesehir-brojao-do-101-591191",
+   "title": "Fenomenalni Avramović obradovao Đorđevića, Bahčešehir \"brojao\" do 101",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1684293/aleksa-avramovic-bahcesehir-trabzon-aleksandar-djordjevic-pobeda-izvestaj-rezultat-tabela-najnovije-vesti",
+   "title": "Poraz od Bosne brzo zaboravljen: Aleksa Avramović i Baščešehir razbili Trabzon",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -85,30 +97,27 @@
   "Aleksa dominirao, nova pobeda Saleta Đorđevića!",
   "Aleksa dirigovao Saletovim Bahčešehirom – čuva se vrh u Turskoj",
   "Đorđević na vrhu Turske, Avramović doneo novu pobedu Bahčešehiru",
-  "Avramović pogodio sa pola terenea, Sale Đorđević razbio Trabzonspor i prekinuo crnu seriju"
+  "Avramović pogodio sa pola terenea, Sale Đorđević razbio Trabzonspor i prekinuo crnu seriju",
+  "Fenomenalni Avramović obradovao Đorđevića, Bahčešehir \"brojao\" do 101",
+  "Poraz od Bosne brzo zaboravljen: Aleksa Avramović i Baščešehir razbili Trabzon"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 2.025,
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Aleksa_Avramovi%C4%87_4_Bah%C3%A7e%C5%9Fehir_Koleji_SK_Eurocup_20261027_%282%29_%28cropped%29.JPG/1280px-Aleksa_Avramovi%C4%87_4_Bah%C3%A7e%C5%9Fehir_Koleji_SK_Eurocup_20261027_%282%29_%28cropped%29.JPG",
-  "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Aleksa_Avramovi%C4%87_4_Bah%C3%A7e%C5%9Fehir_Koleji_SK_Eurocup_20261027_(2)_(cropped).JPG",
-  "osoba": "Aleksa Avramović",
+  "src": "foto/beograd-ada.jpg",
+  "credit": "Pexels / Boris Hamer",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Bahčešehir prekinuo niz od dva poraza i savladao Trabzonspor 101:79",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1280,
-   "h": 1556,
-   "ostrina": 2175.9,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2603.0,
    "razlog": ""
-  },
-  "alt": "Aleksa Avramović sa 7 asistencija i trojkom sa pola terena vodio Bahčešehir do pobede nad Trabzonom",
-  "fokus": [
-   0.473,
-   0.141
-  ]
+  }
  },
  "mediji": {
   "glavni": "",
@@ -118,8 +127,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2026-12-25T19:09:14.557892+00:00",
  "verzija": 2
 }
