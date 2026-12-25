@@ -40,7 +40,7 @@
   "saobraćaj sarajevo pale obustavljen"
  ],
  "published": "2026-12-25T08:07:50.218427+00:00",
- "updated": "2026-12-25T08:07:50.218427+00:00",
+ "updated": "2026-12-25T08:22:46.076229+00:00",
  "sources": [
   {
    "name": "Al Jazeera Balkans",
@@ -53,11 +53,25 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4458034-pogledajte-razmere-ogromnog-pozara-kod-sarajeva-poznati-restoran-u-potpunosti-unisten",
    "title": "Pogledajte razmere ogromnog požara kod Sarajeva: Poznati restoran u potpunosti uništen",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4458047-jedna-osoba-stradala-u-pozaru-u-sarajevu",
+   "title": "Jedna osoba stradala u požaru u Sarajevu: Devet vatrogasnih ekipa se bori sa stihijom",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/region/bosna-i-hercegovina/10202205/jedna-osoba-poginula-u-pozaru-u-sarajevu",
+   "title": "JEDNA OSOBA STRADALA U STRAVIČNOM POŽARU U SARAJEVU! Vatrena stihija progutala poznati restoran, pogledajte jeziv snimak iz vazduha! (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Požar u sarajevskom restoranu Bazeni, objekt gotovo u potpunosti izgorio",
-  "Pogledajte razmere ogromnog požara kod Sarajeva: Poznati restoran u potpunosti uništen"
+  "Pogledajte razmere ogromnog požara kod Sarajeva: Poznati restoran u potpunosti uništen",
+  "Jedna osoba stradala u požaru u Sarajevu: Devet vatrogasnih ekipa se bori sa stihijom",
+  "JEDNA OSOBA STRADALA U STRAVIČNOM POŽARU U SARAJEVU! Vatrena stihija progutala poznati restoran, pogledajte jeziv snimak iz vazduha! (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,14 +82,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Sarajevo: u požaru u restoranu Bazeni na Bentbaši stradala jedna osoba",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 732,
+   "ostrina": 3815.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-25T08:11:48.867060+00:00",
-  "n": 1,
+  "t": "2026-12-25T08:25:35.430585+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

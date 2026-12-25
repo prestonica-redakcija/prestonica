@@ -41,7 +41,7 @@
   "elektroprivreda republike srpske konsolidacija"
  ],
  "published": "2026-12-24T15:39:05.800550+00:00",
- "updated": "2026-12-24T17:24:06.384349+00:00",
+ "updated": "2026-12-25T08:22:46.076229+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -66,13 +66,20 @@
    "url": "https://nova.rs/vesti/svet/dodik-najavio-ukidanje-putnickog-zeleznickog-saobracaja-u-republici-srpskoj-vise-od-300-radnika-ostaje-bez-posla/",
    "title": "Dodik najavio ukidanje putničkog železničkog saobraćaja u Republici Srpskoj, više od 300 radnika ostaje bez posla",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/region/rs-ukida-putnicki-zeleznicki-saobracaj-jer-nema-ekonomske-racunice/",
+   "title": "Republika Srpska ukida putnički železnički saobraćaj jer nema ekonomske računice",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Igor Dodik: Ukidamo putničke vozove",
   "Dodik najavio ukidanje putničkog željezničkog saobraćaja u RS-u",
   "Igor Dodik: Ukinućemo putnički železnički saobraćaj, nema ekonomskog opravdanja",
-  "Dodik najavio ukidanje putničkog železničkog saobraćaja u Republici Srpskoj, više od 300 radnika ostaje bez posla"
+  "Dodik najavio ukidanje putničkog železničkog saobraćaja u Republici Srpskoj, više od 300 radnika ostaje bez posla",
+  "Republika Srpska ukida putnički železnički saobraćaj jer nema ekonomske računice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,6 +107,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

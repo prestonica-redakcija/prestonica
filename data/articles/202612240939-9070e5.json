@@ -44,7 +44,7 @@
   "beogradski sajam smeštaj stranci"
  ],
  "published": "2026-12-24T08:39:20.425335+00:00",
- "updated": "2026-12-25T08:07:50.218427+00:00",
+ "updated": "2026-12-25T08:22:46.076229+00:00",
  "sources": [
   {
    "name": "N1",
@@ -93,13 +93,20 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458055-gradjani-i-danas-u-baricu-na-obnovi-objekata-nadlezni-na-terenu-leva-strana-i-dalje-crvena-zona",
    "title": "Građani i danas u Bariču na obnovi objekata: Nadležni na terenu, leva strana i dalje crvena zona",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309330/gradani-u-baricu-i-dalje-rade-na-obnovi-objekata-nadlezne-sluzbe-dezuraju/vest",
+   "title": "Građani u Bariču i dalje rade na obnovi objekata, nadležne službe dežuraju",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Glavaš: Opasno boraviti u crvenoj zoni, velika količina nafte u Eko-Dunavu - kad tužilac dozvoli prevozi se na dalje lokacije",
   "U crvenoj zoni u Bariču, u Eko Dunavu, ima dosta nafte: Razmatra se da Obrenovački put bude jednosmeran",
   "Štetu od eksplozija u Bariču prijavilo 1.200 građana",
-  "Građani i danas u Bariču na obnovi objekata: Nadležni na terenu, leva strana i dalje crvena zona"
+  "Građani i danas u Bariču na obnovi objekata: Nadležni na terenu, leva strana i dalje crvena zona",
+  "Građani u Bariču i dalje rade na obnovi objekata, nadležne službe dežuraju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -136,6 +143,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
