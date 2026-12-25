@@ -75,6 +75,15 @@ class Sadrzaj(unittest.TestCase):
         self.assertTrue(tisina.objava_zabranjena({"grupa": "opozicija", "text": "Dobro jutro"}))
         self.assertFalse(tisina.objava_zabranjena({"grupa": "novinari", "text": "Sneg pada u Beogradu"}))
 
+    def test_plejer_skupstine(self):
+        snimak = {"yt": "LiC7PtzgKA4", "live": "none", "naslov": "Konferencija za novinare narodne poslanice", "objavljen": "x"}
+        self.assertEqual(tisina.skupstina_prikaz(snimak)["yt"], "")
+        self.assertEqual(tisina.skupstina_prikaz(dict(snimak, live="live"))["live"], "none")
+        sednica = {"yt": "x", "live": "live", "naslov": "Peta sednica Narodne skupštine"}
+        self.assertEqual(tisina.skupstina_prikaz(sednica), sednica)
+        with sat(datetime(2026, 12, 27, 20, 0, tzinfo=BG)):
+            self.assertEqual(tisina.skupstina_prikaz(snimak), snimak)
+
     def test_stara_vest_se_sklanja(self):
         self.assertTrue(tisina.skloni_sa_naslovne(vest("Karić u Vranju", kad="2026-12-24T18:00:00+01:00")))
         self.assertFalse(tisina.skloni_sa_naslovne(vest("Karić u Vranju", kad="2026-12-01T18:00:00+01:00")))
