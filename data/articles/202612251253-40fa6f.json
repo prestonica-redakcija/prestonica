@@ -35,7 +35,7 @@
   "cena evrodizela"
  ],
  "published": "2026-12-25T11:53:01.458794+00:00",
- "updated": "2026-12-25T11:53:01.458794+00:00",
+ "updated": "2026-12-25T12:08:11.851208+00:00",
  "sources": [
   {
    "name": "N1",
@@ -66,6 +66,24 @@
    "url": "https://nova.rs/vesti/biznis/objavljene-nove-cene-goriva-pojeftinili-i-benzin-i-dizel/",
    "title": "Objavljene nove cene goriva: Pojeftinili i benzin i dizel",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/novcanik/4458083-stigle-su-nove-cene-goriva-pojeftinila-oba-derivata",
+   "title": "Stigle su nove cene goriva: Pojeftinila oba derivata",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1636768/nove-cene-goriva-u-srbiji-do-31-decembra",
+   "title": "Nove cene goriva u Srbiji: Važiće do 31. decembra",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/258177/objavljene-nove-cene-goriva/vest",
+   "title": "Objavljene nove cene goriva: Poznato koliko će koštati benzin i dizel",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -73,7 +91,10 @@
   "Jeftiniji i dizel i benzin: Objavljene nove cene goriva",
   "Pojeftinili i dizel i benzin: Objavljene nove cene goriva",
   "POJEFTINILI DIZEL I BENZIN: Ovo su nove cene goriva u Srbiji",
-  "Objavljene nove cene goriva: Pojeftinili i benzin i dizel"
+  "Objavljene nove cene goriva: Pojeftinili i benzin i dizel",
+  "Stigle su nove cene goriva: Pojeftinila oba derivata",
+  "Nove cene goriva u Srbiji: Važiće do 31. decembra",
+  "Objavljene nove cene goriva: Poznato koliko će koštati benzin i dizel"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,14 +105,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Nove cene goriva u Srbiji: evrodizel 226 dinara, benzin 187 dinara",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 9255.8,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-25T11:55:44.204231+00:00",
-  "n": 1,
+  "t": "2026-12-25T12:11:23.722204+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
