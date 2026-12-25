@@ -36,7 +36,7 @@
   "crveni krst barič domaćinstva"
  ],
  "published": "2026-12-25T10:22:07.786694+00:00",
- "updated": "2026-12-25T10:22:07.786694+00:00",
+ "updated": "2026-12-25T10:37:05.874147+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -49,11 +49,25 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458151-crveni-krst-srbije-podelio-impresivnu-brojku-za-pomoc-baricu-prikupljeno-210-milijardi-dinara",
    "title": "Crveni krst Srbije podelio impresivnu brojku: Za pomoć Bariču prikupljeno 2,10 milijardi dinara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/crveni-krst-srbije-za-pomoc-baricu-prikupljeno-210-milijardi-dinara",
+   "title": "Crveni krst Srbije: Za pomoć Bariču prikupljeno 2,10 milijardi dinara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/296644/crveni-krst-srbije-za-pomoc-baricu-prikupljeno-210-milijardi-dinara/vest",
+   "title": "Crveni krst Srbije: Za pomoć Bariču prikupljeno 2,10 milijardi dinara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Crveni krst Srbije: Za pomoć Bariču prikupljeno 2,10 milijardi dinara",
-  "Crveni krst Srbije podelio impresivnu brojku: Za pomoć Bariču prikupljeno 2,10 milijardi dinara"
+  "Crveni krst Srbije podelio impresivnu brojku: Za pomoć Bariču prikupljeno 2,10 milijardi dinara",
+  "Crveni krst Srbije: Za pomoć Bariču prikupljeno 2,10 milijardi dinara",
+  "Crveni krst Srbije: Za pomoć Bariču prikupljeno 2,10 milijardi dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,7 +76,15 @@
   "src": "foto/beograd-hram.jpg",
   "credit": "Pexels / Kelly",
   "ilustracija": true,
-  "local": true
+  "local": true,
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 788,
+   "ostrina": 4617.2,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -80,8 +102,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-25T10:25:32.917439+00:00",
-  "n": 1,
+  "t": "2026-12-25T10:40:56.922235+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
