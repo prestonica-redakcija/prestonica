@@ -39,7 +39,7 @@
   "šapić vest danas"
  ],
  "published": "2026-12-25T12:23:15.604447+00:00",
- "updated": "2026-12-25T12:52:56.667527+00:00",
+ "updated": "2026-12-25T13:37:51.520999+00:00",
  "sources": [
   {
    "name": "B92",
@@ -58,12 +58,19 @@
    "url": "https://www.tanjug.rs/srbija/hronika/309405/tuzilastvo-ulozilo-zalbu-na-odluku-suda-da-sapicu-ne-odredi-pritvor/vest",
    "title": "Tužilaštvo uložilo žalbu na odluku suda da Šapiću ne odredi pritvor",
    "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258331-tuzilastvo-ulozilo-zalbu-zbog-neodredivanja-pritvora-za-aleksandra-sapica",
+   "title": "Tužilaštvo uložilo žalbu zbog neodređivanja pritvora za Aleksandra Šapića",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Tužilaštvo uložilo žalbu zbog puštanja Šapića",
   "Tužilaštvo uložilo žalbu na rešenje suda kojim je Aleksandar Šapić pušten da se brani sa slobode",
-  "Tužilaštvo uložilo žalbu na odluku suda da Šapiću ne odredi pritvor"
+  "Tužilaštvo uložilo žalbu na odluku suda da Šapiću ne odredi pritvor",
+  "Tužilaštvo uložilo žalbu zbog neodređivanja pritvora za Aleksandra Šapića"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -106,6 +113,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

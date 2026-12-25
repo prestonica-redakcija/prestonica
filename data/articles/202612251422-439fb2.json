@@ -63,7 +63,15 @@
   "src": "foto/skupstina.jpg",
   "credit": "Pexels / Esma Nur Büyükgüçlü",
   "ilustracija": true,
-  "local": true
+  "local": true,
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2139.8,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -76,8 +84,8 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-25T13:26:48.405841+00:00",
-  "n": 1,
+  "t": "2026-12-25T13:41:32.467018+00:00",
+  "n": 2,
   "info": {}
  }
 }
