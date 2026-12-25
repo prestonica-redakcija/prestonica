@@ -42,7 +42,7 @@
   "broj zaposlenih it srbija 2026"
  ],
  "published": "2026-12-24T11:53:51.760317+00:00",
- "updated": "2026-12-24T12:09:04.764572+00:00",
+ "updated": "2026-12-25T08:52:37.218182+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4457637-srpski-it-sektor-gubi-zamah-broj-zaposlenih-raste-devet-puta-sporije-nego-pre-tri-godine",
    "title": "Srpski IT sektor gubi zamah: Broj zaposlenih raste devet puta sporije nego pre tri godine",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/broj-zaposlenih-u-it-sektoru-u-srbiji-raste-devet-puta-sporije-nego-pre-tri-godine",
+   "title": "Broj zaposlenih u IT sektoru u Srbiji raste devet puta sporije nego pre tri godine",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "SITA: Broj zaposlenih u IT sektoru u SRB raste devet puta sporije nego pre tri godine",
   "Broj zaposlenih u IT sektoru u Srbiji raste devet puta sporije nego pre tri godine",
-  "Srpski IT sektor gubi zamah: Broj zaposlenih raste devet puta sporije nego pre tri godine"
+  "Srpski IT sektor gubi zamah: Broj zaposlenih raste devet puta sporije nego pre tri godine",
+  "Broj zaposlenih u IT sektoru u Srbiji raste devet puta sporije nego pre tri godine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +101,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

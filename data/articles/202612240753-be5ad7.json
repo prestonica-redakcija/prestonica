@@ -39,7 +39,7 @@
   "tihomir stanić atelje 212"
  ],
  "published": "2026-12-24T06:53:58.904102+00:00",
- "updated": "2026-12-24T23:08:53.190348+00:00",
+ "updated": "2026-12-25T08:52:37.218182+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -88,6 +88,18 @@
    "url": "https://radar.nova.rs/politika/agencija-za-sprecavanje-korupcije-sns/",
    "title": "Agencija za naknadno sprečavanje korupcije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4458066-sta-sve-poseduje-dusan-bajatovic-98-nepokretnosti-39-hektara-zemlje-i-481-milion-dinara-godisnjih-prihoda",
+   "title": "Šta sve poseduje Dušan Bajatović: 98 nepokretnosti, 39 hektara zemlje i 48,1 milion dinara godišnjih prihoda",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4458086-bajatovic-prijavio-98-nekretnina-11-vozila-i-40-hektara-zemlje-poznato-koliko-zaradjuje-direktor-srbijagasa",
+   "title": "Bajatović prijavio 98 nekretnina, 11 vozila i 40 hektara zemlje: Poznato koliko zarađuje direktor Srbijagasa",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -97,7 +109,9 @@
   "Imovinska karta Dušana Bajatovića: 98 nekretnina, 11 vozila i plovila; 48 miliona dinara godišnjeg prihoda",
   "Imovinska karta Željka Hubača: Evo koliko nekretnina ima u vlasništvu i koliki su mu ukupni mesečni prihodi",
   "Šta sve poseduje Željko Hubač? Objavljena imovinska karta, evo koliki su mu mesečni prihodi",
-  "Agencija za naknadno sprečavanje korupcije"
+  "Agencija za naknadno sprečavanje korupcije",
+  "Šta sve poseduje Dušan Bajatović: 98 nepokretnosti, 39 hektara zemlje i 48,1 milion dinara godišnjih prihoda",
+  "Bajatović prijavio 98 nekretnina, 11 vozila i 40 hektara zemlje: Poznato koliko zarađuje direktor Srbijagasa"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -125,6 +139,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
