@@ -38,7 +38,7 @@
   "požar sarajevo danas"
  ],
  "published": "2026-12-25T06:52:41.823705+00:00",
- "updated": "2026-12-25T08:07:50.218427+00:00",
+ "updated": "2026-12-25T08:37:36.319125+00:00",
  "sources": [
   {
    "name": "B92",
@@ -69,6 +69,12 @@
    "url": "https://www.b92.net/info/region/296560/veliki-pozar-na-bentbasi-u-sarajevu/vest",
    "title": "Veliki požar u Sarajevu; Ima mrtvih FOTO",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4458074-raste-broj-mrtvih-u-tragicnom-pozaru-u-restoranu-bazeni-na-bentbasi",
+   "title": "Raste broj mrtvih u tragičnom požaru u restoranu \"Bazeni\" na Bentbaši: Saobraćaj ka Palama obustavljen",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -76,7 +82,8 @@
   "VELIKI POŽAR U SARAJEVU! Hitno obustavljen saobraćaj prema Palama! (FOTO)",
   "Veliki požar u Sarajevu, gori poznati restoran: Obustavljen saobraćaj prema Palama",
   "Veliki požar na Bentbaši u Sarajevu, obustavljen saobraćaj prema Palama",
-  "Veliki požar u Sarajevu; Ima mrtvih FOTO"
+  "Veliki požar u Sarajevu; Ima mrtvih FOTO",
+  "Raste broj mrtvih u tragičnom požaru u restoranu \"Bazeni\" na Bentbaši: Saobraćaj ka Palama obustavljen"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +111,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
