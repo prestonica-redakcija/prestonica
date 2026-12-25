@@ -38,7 +38,7 @@
   "koliko iznosi prosečna plata u srbiji"
  ],
  "published": "2026-12-25T11:36:47.054192+00:00",
- "updated": "2026-12-25T11:36:47.054192+00:00",
+ "updated": "2026-12-25T11:55:29.913118+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,11 +51,39 @@
    "url": "https://www.danas.rs/vesti/ekonomija/prosecna-plata-u-oktobru-119-724-dinara/",
    "title": "Prosečna plata u oktobru 119.724 dinara",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/prosecna-plata-u-oktobru-preko-119-000-dinara-a-koliko-su-zaradjivali-programeri",
+   "title": "Prosečna plata u oktobru preko 119.000 dinara: A koliko su zarađivali programeri?",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/novcanik/4458203-prosecna-plata-u-srbiji-119724-dinara-polovina-zaposlenih-prima-manje-od-95000-statistika-detaljno-otkriva",
+   "title": "Prosečna plata u Srbiji 119.724 dinara, polovina zaposlenih prima manje od 95.000: Statistika detaljno otkriva",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/prosecno-neto-plata-veca-za-36-odsto-realno-u-odnosu-na-isti-mesec-prosle-godine/",
+   "title": "Prosečno neto plata veća za 3,6 odsto realno u odnosu na isti mesec prošle godine",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/republicki-zavod-za-statistiku-objavio-iznose-prosecne-i-medijalne-zarade-za-oktobar",
+   "title": "Republički zavod za statistiku objavio iznose prosečne i medijalne zarade za oktobar",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U Srbiji prosečna zarada za oktobar 119.724 dinara, medijalna 94.937 dinara",
-  "Prosečna plata u oktobru 119.724 dinara"
+  "Prosečna plata u oktobru 119.724 dinara",
+  "Prosečna plata u oktobru preko 119.000 dinara: A koliko su zarađivali programeri?",
+  "Prosečna plata u Srbiji 119.724 dinara, polovina zaposlenih prima manje od 95.000: Statistika detaljno otkriva",
+  "Prosečno neto plata veća za 3,6 odsto realno u odnosu na isti mesec prošle godine",
+  "Republički zavod za statistiku objavio iznose prosečne i medijalne zarade za oktobar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,14 +94,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Prosečna neto plata u Srbiji u oktobru 119.724 dinara, medijalna 94.937 dinara",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 4227.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-25T11:41:21.890692+00:00",
-  "n": 1,
+  "t": "2026-12-25T11:55:44.204231+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

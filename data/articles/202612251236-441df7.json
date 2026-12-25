@@ -37,7 +37,7 @@
   "natalitet srbija"
  ],
  "published": "2026-12-25T11:36:47.054192+00:00",
- "updated": "2026-12-25T11:36:47.054192+00:00",
+ "updated": "2026-12-25T11:53:01.458794+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -50,10 +50,17 @@
    "url": "https://n1info.rs/vesti/rzs-broj-stanovnika-srbije-smanjen-za-jos-33214/",
    "title": "RZS: Zbog negativnog prirodnog priraštaja broj stanovnika Srbije smanjen za još 33.214",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/rzs-zbog-negativnog-prirodnog-prirastaja-broj-stanovnika-srbije-smanjen-za-jos-33-214/",
+   "title": "RZS: Zbog negativnog prirodnog priraštaja broj stanovnika Srbije smanjen za još 33.214",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "RZS: Negativan prirodni priraštaj smanjio broj stanovnika Srbije za 33.214",
+  "RZS: Zbog negativnog prirodnog priraštaja broj stanovnika Srbije smanjen za još 33.214",
   "RZS: Zbog negativnog prirodnog priraštaja broj stanovnika Srbije smanjen za još 33.214"
  ],
  "author": "Redakcija Prestonice",
@@ -65,7 +72,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "RZS: u Srbiji za 11 meseci rođeno 52.886 beba, preminulo 86.100 osoba",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 3998.4,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -78,8 +92,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-25T11:41:21.890692+00:00",
-  "n": 1,
+  "t": "2026-12-25T11:55:44.204231+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

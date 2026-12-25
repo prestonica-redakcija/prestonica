@@ -44,7 +44,7 @@
   "rts beograd zaposleni danas"
  ],
  "published": "2026-12-25T11:36:47.054192+00:00",
- "updated": "2026-12-25T11:36:47.054192+00:00",
+ "updated": "2026-12-25T11:53:01.458794+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,11 +57,18 @@
    "url": "https://www.novosti.rs/vesti/politika/1684138/deo-zaposlenih-rts-javnom-servisu-ponovo-prave-spiskovi-nepodobnih",
    "title": "DEO ZAPOSLENIH RTS-A: Na javnom servisu se ponovo prave spiskovi nepodobnih",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4458204-deo-zaposlenih-rts-a-na-javnom-servisu-se-ponovo-prave-spiskovi-nepodobnih",
+   "title": "Deo zaposlenih RTS-a: Na javnom servisu se ponovo prave spiskovi nepodobnih",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Deo zaposlenih RTS-a: Na javnom servisu se ponovo prave spiskovi nepodobnih",
-  "DEO ZAPOSLENIH RTS-A: Na javnom servisu se ponovo prave spiskovi nepodobnih"
+  "DEO ZAPOSLENIH RTS-A: Na javnom servisu se ponovo prave spiskovi nepodobnih",
+  "Deo zaposlenih RTS-a: Na javnom servisu se ponovo prave spiskovi nepodobnih"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -72,14 +79,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Deo zaposlenih RTS-a tvrdi da se na javnom servisu prave spiskovi nepodobnih",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 896.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-25T11:41:21.890692+00:00",
-  "n": 1,
+  "t": "2026-12-25T11:55:44.204231+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
