@@ -36,7 +36,7 @@
   "azil u srbiji prava"
  ],
  "published": "2026-12-25T12:23:15.604447+00:00",
- "updated": "2026-12-25T12:23:15.604447+00:00",
+ "updated": "2026-12-25T12:52:56.667527+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,12 +55,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4458239-izdata-prva-biometrijska-licna-karta-za-lice-sa-azilom-u-srbiji-laksi-pristup-poslu-bankama-i-zdravstvu",
    "title": "Izdata prva biometrijska lična karta za lice sa azilom u Srbiji: Lakši pristup poslu, bankama i zdravstvu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/mup-prva-biometrijska-licna-karta-za-osobu-kojoj-je-odobren-azil-u-srbiji/",
+   "title": "MUP: Prva biometrijska lična karta za osobu kojoj je odobren azil u Srbiji",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/izdata-prva-biometrijska-licna-karta-azilanti/",
+   "title": "MUP: Izdata prva biometrijska lična karta za osobu kojoj je odobreno utočište u Srbiji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Izdata prva biometrijska lična karta za lice kome je odobreno utočište u Srbiji",
   "Izdata prva lična karta za lice sa odobrenim azilom u Srbiji: Lakši pristup poslu, zdravstvu i bankarskim uslugama",
-  "Izdata prva biometrijska lična karta za lice sa azilom u Srbiji: Lakši pristup poslu, bankama i zdravstvu"
+  "Izdata prva biometrijska lična karta za lice sa azilom u Srbiji: Lakši pristup poslu, bankama i zdravstvu",
+  "MUP: Prva biometrijska lična karta za osobu kojoj je odobren azil u Srbiji",
+  "MUP: Izdata prva biometrijska lična karta za osobu kojoj je odobreno utočište u Srbiji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,5 +101,7 @@
   "t": "2026-12-25T12:41:51.861606+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
