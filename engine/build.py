@@ -21,7 +21,7 @@ from .fokus import stil as _fokus_stil
 from . import kopije, pravila, rank, tisina, widgets
 from .config import Config
 from .cluster import COMMON as _COMMON
-from .util import age_hours, fold, now_utc, broken_body, paragraphs, parse_iso, quotes, slugify, sr_date, stems
+from .util import age_hours, fold, google_naslov, now_utc, broken_body, paragraphs, parse_iso, quotes, slugify, sr_date, stems
 
 log = logging.getLogger("prestonica")
 SR_MON_SHORT = ["jan", "feb", "mar", "apr", "maj", "jun", "jul", "avg", "sep", "okt", "nov", "dec"]
@@ -53,6 +53,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     (out / "vesti").mkdir(parents=True)
     tz = ZoneInfo(cfg.portal.get("vremenska_zona", "Europe/Belgrade"))
     now = datetime.now(tz)
+    lic_mapa: list[str] = []
     pins = state.get("pins") or {}
 
     visible = [a for a in articles if not a.get("hidden")]
@@ -394,6 +395,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
                 continue
             cards.append({**p, "n": len(items), "n7": recent_n, "last": items[0] if items else None, "img": p_img})
             px = [x for x in xposts if p.get("x") and x["x"].lower() == str(p["x"]).lstrip("@").lower()][:6]
+            if len(items) >= 5:   # u mapu sajta idu samo ličnosti sa dovoljno tekstova; tanke strane Google-u ne nudimo
+                lic_mapa.append(f"{p['slug']}.html")
             render("person.html", f"{p['slug']}.html", p={**p, "img": p_img}, items=items[:80], xposts=px, active="licnosti", title=p["ime"])
         cards.sort(key=lambda c: (bool(c.get("auto")), -c["n7"], -c["n"]))
         lim = int((cfg.portal.get("licnosti_auto") or {}).get("najvise_na_stranici", 120))
@@ -421,7 +424,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         sec = a["section"]
         rel = heapq.nsmallest(4, (x for x in visible if x is not a),
                               key=lambda x: (-len(tags & _tagset[id(x)]), x["section"] != sec, _negts[id(x)]))
-        render("article.html", a["_url"], a=a, related=rel, active=a["section"], title=a.get("seo_title") or a["headline"], vid=a.get("_video"))
+        render("article.html", a["_url"], a=a, related=rel, active=a["section"], title=google_naslov(a), vid=a.get("_video"))
     for a in tiho:
         a["_people"], a["_x"], a["_video"], a["_mediji"] = [], [], None, None
         render("article.html", a["_url"], a=a, related=[], active=a["section"], title=a["headline"], vid=None, noindex=pravila.blokira(a))
@@ -468,7 +471,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     except Exception as e:  # živa traka nikad ne sme da obori izgradnju sajta
         log.warning("sada.json nije napravljen: %s", e)
 
-    _feeds(cfg, out, by_date, [v["_url"] for v in videos] + [v["_url"] for v in stari])
+    _feeds(cfg, out, by_date, [v["_url"] for v in videos] + [v["_url"] for v in stari],
+           lic_mapa)
     _produkcija(cfg, out, by_date, state)
     if cfg.portal.get("domen"):
         (out / "CNAME").write_text(cfg.portal["domen"] + "\n")
@@ -764,7 +768,7 @@ def _section_css(cfg: Config) -> str:
             f"\n{dark.replace('.r-', ':root[data-theme=\"dark\"] .r-')}")
 
 
-def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = None) -> None:
+def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = None, licnosti: list[str] | None = None) -> None:
     base = f"https://{cfg.portal.get('domen', 'example.org')}/"
     items = []
     for a in arts[:50]:
@@ -779,10 +783,11 @@ def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = N
         encoding="utf-8",
     )
     urls = ["", "beograd.html", "najnovije.html", "uzivo.html", "analize.html", "licnosti.html", "video.html", "skupstina.html"] + (
-        ["skupstina-videoteka.html"] if (out / "skupstina-videoteka.html").exists() else []) +[f"{k}.html" for k in cfg.rubrike] + [a["_url"] for a in arts] + (extra or [])
+        ["skupstina-videoteka.html"] if (out / "skupstina-videoteka.html").exists() else []) +[f"{k}.html" for k in cfg.rubrike] + (licnosti or []) + [a["_url"] for a in arts] + (extra or [])
+    izmena = {a["_url"]: a.get("updated") or a["published"] for a in arts}   # lastmod: Google po njemu zna koju vest da pročita ponovo
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        + "".join(f"<url><loc>{base}{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
+        + "".join(f"<url><loc>{base}{u}</loc>" + (f"<lastmod>{izmena[u]}</lastmod>" if izmena.get(u) else "") + "</url>" for u in urls) + "</urlset>", encoding="utf-8")
     news = [a for a in arts if age_hours(a["published"]) < 48][:1000]
     (out / "news-sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '

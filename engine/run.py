@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 from . import build, cluster, config, fetch, kopije, medijske, pravila, provera, rank, store, prati, tisina
 from .images import Images
 from .telegram import Telegram, handle_commands
-from .util import age_hours, broken_body, fold, now_utc, paragraphs, parse_iso, quotes, sentence_case_caps, slugify
+from .util import age_hours, broken_body, fold, now_utc, paragraphs, parse_iso, quotes, sentence_case_caps, skrati_naslov, slugify
 from .writer import get_writer
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -53,7 +53,7 @@ def make_article(out: dict, kind: str, cfg, articles: list[dict], sources: list[
         "people": out.get("osobe", []) or [],
         "places": out.get("mesta", []) or [],
         "importance": max(1, min(10, int((re.findall(r"\d+", str(out.get("vaznost", 5))) or [5])[0]))),
-        "seo_title": re.sub(r"\s+", " ", str(out.get("seo_naslov") or "")).strip().rstrip(".")[:70],
+        "seo_title": skrati_naslov(out.get("seo_naslov")),
         "meta_desc": re.sub(r"\s+", " ", str(out.get("meta_opis") or "")).strip()[:170],
         "searches": [str(t).strip().lower() for t in (out.get("pretrage") or []) if str(t).strip()][:8],
         "published": published,

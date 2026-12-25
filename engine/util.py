@@ -148,3 +148,25 @@ def quotes(s: str) -> str:
 def broken_body(v) -> bool:
     """Tekst rasparčan na pojedinačna slova (stari zapis, razmaci izgubljeni): mora se ponovo napisati."""
     return isinstance(v, list) and len(v) > 20 and sum(len(str(x)) <= 1 for x in v) / len(v) > 0.9
+
+
+def skrati_naslov(tekst: str, granica: int = 70) -> str:
+    """Naslov za Google bez presečene reči: skraćuje na celu reč i skida viseće veznike i predloge sa kraja."""
+    t = re.sub(r"\s+", " ", str(tekst or "")).strip().rstrip(".")
+    if len(t) <= granica:
+        return t
+    reci = t[:granica + 1].rsplit(" ", 1)[0].split(" ")
+    while len(reci) > 1 and ((len(reci[-1]) <= 2 and reci[-1].islower()) or reci[-1].lower() in _VISECE):
+        reci.pop()
+    return " ".join(reci).rstrip(" ,;:-–")
+
+
+_VISECE = {"zbog", "posle", "pre", "kod", "bez", "nad", "pod", "uoči", "oko", "ali", "ili", "kao", "što", "koji", "koja", "koje", "protiv", "prema", "preko"}
+
+
+def google_naslov(a: dict) -> str:
+    """<title> vesti. Stariji tekstovi imaju seo_title presečen tačno na 70 znakova, usred reči: takav se skraćuje na celu reč."""
+    s = str(a.get("seo_title") or "").strip()
+    if not s:
+        return a["headline"]
+    return skrati_naslov(s, 69) if len(s) == 70 else s
