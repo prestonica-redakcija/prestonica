@@ -35,7 +35,7 @@
   "koliko košta evro danas"
  ],
  "published": "2026-12-24T04:09:22.413696+00:00",
- "updated": "2026-12-25T07:37:47.075693+00:00",
+ "updated": "2026-12-25T07:52:57.996303+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -72,6 +72,24 @@
    "url": "https://biznis.telegraf.rs/info-biz/4458038-nbs-objavila-zvanicni-srednji-kurs-dinara-za-danas-25-decembar",
    "title": "NBS objavila zvanični srednji kurs dinara za danas: 25. decembar",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/309325/srednji-kurs-dinara-za-evro-danas-1177790-dinara-za-dolar-1099916/vest",
+   "title": "Srednji kurs dinara za evro danas 117,7790 dinara, za dolar 109,9916",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1684042/srednji-kurs-dinara-nbs-dolar-evro-najnovije-vesti",
+   "title": "SREDNjI KURS DINARA: Ovo su današnje vrednosti",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258305-na-danasnji-dan-25-decembar",
+   "title": "Na današnji dan 25. decembar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -79,7 +97,10 @@
   "KURSNA LISTA ZA 24. DECEMBAR: Ovo su današnje vrednosti dinara prema evru i dolaru",
   "Kursna lista NBS: Dinar stabilan prema evru, prema dolaru oslabio na dnevnom nivou",
   "Dinar danas prema evru vredi 0,4 odsto manje nego na početku ove godine",
-  "NBS objavila zvanični srednji kurs dinara za danas: 25. decembar"
+  "NBS objavila zvanični srednji kurs dinara za danas: 25. decembar",
+  "Srednji kurs dinara za evro danas 117,7790 dinara, za dolar 109,9916",
+  "SREDNjI KURS DINARA: Ovo su današnje vrednosti",
+  "Na današnji dan 25. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -107,6 +128,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }

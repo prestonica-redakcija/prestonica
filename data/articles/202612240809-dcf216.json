@@ -44,7 +44,7 @@
   "studentska lista predsednički izbori"
  ],
  "published": "2026-12-24T07:09:10.337661+00:00",
- "updated": "2026-12-24T19:24:11.479558+00:00",
+ "updated": "2026-12-25T07:52:57.996303+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -57,11 +57,18 @@
    "url": "https://insajder.net/teme/kolika-se-izlaznost-ocekuje-na-predsednickim-izborima-i-sta-bi-mogla-da-pokaze",
    "title": "Kolika se izlaznost očekuje na predsedničkim izborima i šta bi mogla da pokaže?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/predsednicki-izbori-broj-biraca/",
+   "title": "Koliko građana ima pravo glasa na predsedničkim izborima?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Sad kad smo dobili ime budućeg premijera, vratimo fokus na predsedničke izbore: Zašto je važna velika izlaznost?",
-  "Kolika se izlaznost očekuje na predsedničkim izborima i šta bi mogla da pokaže?"
+  "Kolika se izlaznost očekuje na predsedničkim izborima i šta bi mogla da pokaže?",
+  "Koliko građana ima pravo glasa na predsedničkim izborima?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +111,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
