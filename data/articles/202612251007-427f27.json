@@ -41,7 +41,7 @@
   "koliko birača ima pravo glasa"
  ],
  "published": "2026-12-25T09:07:16.140731+00:00",
- "updated": "2026-12-25T18:24:20.894144+00:00",
+ "updated": "2026-12-25T18:39:21.130252+00:00",
  "sources": [
   {
    "name": "B92",
@@ -60,12 +60,54 @@
    "url": "https://nova.rs/vesti/politika/rik-utvrdio-konacan-broj-biraca-za-predsednicke-izbore/",
    "title": "RIK utvrdio konačan broj birača za predsedničke izbore: Pravo glasa ima 6.448.150 građana",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1684291/rik-konacan-broj-biraca-predsednicke-izbore-6-448-150",
+   "title": "RIK: Konačan broj birača za predsedničke izbore 6.448.150",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4458481-rik-utvrdio-konacan-broj-biraca-za-predsednicke-izbore",
+   "title": "RIK utvrdio konačan broj birača za predsedničke izbore",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/rik-konacan-broj-biraca-predsednicki-izbori-2026/",
+   "title": "RIK utvrdio konačan broj birača na predsedničkim izborima",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10202862/rik-pravo-glasa-ima-6-448-150-biraca",
+   "title": "PRAVO GLASA IMA 6.448.150 BIRAČA! RIK se oglasio pred predsedničke izbore: Glasaće se na 8.307 biračkih mesta, od kojih je 8.226 u zemlji i 81 u inostranstvu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/izbori26/rik-biracki-spisak-predsednicki-izbori/",
+   "title": "RIK zaključio birački spisak: Konačan broj birača nešto veći od ranije utvrđenog",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/296809/utvrdjen-konacan-broj-biraca-evo-koliko-ljudi-ce-moci-da-glasa-u-nedelju/vest",
+   "title": "Utvrđen konačan broj birača – evo koliko ljudi će moći da glasa u nedelju",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Predsednički izboru: Ovo su nova pravila; Kakve su posledice nedolaska članova biračkih odbora?",
   "Predsednički izbori: Ovo su nova pravila; Kakve su posledice nedolaska članova biračkih odbora?",
-  "RIK utvrdio konačan broj birača za predsedničke izbore: Pravo glasa ima 6.448.150 građana"
+  "RIK utvrdio konačan broj birača za predsedničke izbore: Pravo glasa ima 6.448.150 građana",
+  "RIK: Konačan broj birača za predsedničke izbore 6.448.150",
+  "RIK utvrdio konačan broj birača za predsedničke izbore",
+  "RIK utvrdio konačan broj birača na predsedničkim izborima",
+  "PRAVO GLASA IMA 6.448.150 BIRAČA! RIK se oglasio pred predsedničke izbore: Glasaće se na 8.307 biračkih mesta, od kojih je 8.226 u zemlji i 81 u inostranstvu",
+  "RIK zaključio birački spisak: Konačan broj birača nešto veći od ranije utvrđenog",
+  "Utvrđen konačan broj birača – evo koliko ljudi će moći da glasa u nedelju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +136,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 8,
+ "boost": 1.6
 }
