@@ -55,7 +55,7 @@
   "Skupština: Milica Zavetnica radnika izbacila sa posla - on joj sad poručuje da će biti uhapšena!"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 2.779,
  "image": {
   "src": "foto/skupstina.jpg",
@@ -86,5 +86,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "tisina": true,
+ "spojeno_trazeno": true
 }
