@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4454903-danas-toplije-oblacno-i-uglavnom-suvo-do-21-stepen": "2026-12-20T04:27:31.079589+00:00",
-  "https://www.euronews.rs/biznis/novac/257216/kurs-evra-i-dolara-za-nedelju-i-ponedeljak/vest": "2026-12-20T04:27:31.079589+00:00",
   "https://www.kurir.rs/vesti/beograd/10196926/lokacije-za-dobrovoljno-davanje-krvi": "2026-12-20T04:42:22.717563+00:00",
   "https://www.kurir.rs/zabava/zena/10164483/receptv-za-puding-kuglice-idealne-za-slavsku-trpezu": "2026-12-20T05:11:57.518437+00:00",
   "https://www.kurir.rs/stars/10196532/maja-marijana-otkrila-sta-je-sve-radila-u-detinjstvu": "2026-12-20T05:27:10.720997+00:00",
@@ -9692,7 +9690,10 @@
   "https://www.telegraf.rs/sport/ostali-sportovi/4457899-vlada-donela-resenje-o-dodeli-nacionalnog-sportskog-priznanja-zorani-arunovic": "2026-12-25T03:23:03.795769+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/258121/kurs-evra-danas-kursna-lista-nbs-za-25-decembar/vest": "2026-12-25T04:07:53.978644+00:00",
   "https://www.kurir.rs/planeta/10201492/u-vitlejemu-hiljade-ljudi-slave-bozic": "2026-12-25T04:07:53.978644+00:00",
-  "https://www.kurir.rs/vesti/srbija/10201512/dom-zdravlja-u-adicama-zatvoren": "2026-12-25T04:22:43.456378+00:00"
+  "https://www.kurir.rs/vesti/srbija/10201512/dom-zdravlja-u-adicama-zatvoren": "2026-12-25T04:22:43.456378+00:00",
+  "https://www.espreso.co.rs/vesti/beograd/1636520/iskljucenje-struje-za-25-decembar-2026": "2026-12-25T04:37:32.028329+00:00",
+  "https://www.kurir.rs/vesti/beograd/10201503/novogodisnji-bazar-na-pijaci-stari-merkator": "2026-12-25T04:37:32.028329+00:00",
+  "https://www.euronews.rs/svet/fokus/258042/seik-hasina-planira-povratak-u-banglades-do-subote/vest": "2026-12-25T04:37:32.028329+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9703,12 +9704,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-24T13:34+00:00",
-   "novih": 6,
-   "ukupno": 15857,
-   "sekundi": 637.6
-  },
   {
    "vreme": "2026-12-24T13:49+00:00",
    "novih": 8,
@@ -10062,6 +10057,12 @@
    "novih": 1,
    "ukupno": 16147,
    "sekundi": 469.6
+  },
+  {
+   "vreme": "2026-12-25T04:44+00:00",
+   "novih": 2,
+   "ukupno": 16149,
+   "sekundi": 415.7
   }
  ],
  "licnosti_foto": {
@@ -26632,28 +26633,6 @@
  "foto_cache": {
   "t:sava centar": {
    "t": 1798043972.3882504,
-   "items": []
-  },
-  "t:dom zdravlja nis": {
-   "t": 1797567932.1890264,
-   "items": [
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Dom_zdravlja_Ni%C5%A1.jpg/1920px-Dom_zdravlja_Ni%C5%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 2048,
-     "h": 1536,
-     "god": 2010,
-     "credit": "Wikimedia Commons / Milstam86 at Serbian Wikipedia / CC BY-SA 3.0 rs",
-     "link": "https://commons.wikimedia.org/wiki/File:Dom_zdravlja_Ni%C5%A1.jpg",
-     "naslov": "Dom zdravlja Niš.jpg"
-    }
-   ]
-  },
-  "t:pravoslavna crkva": {
-   "t": 1797567951.5958152,
-   "items": []
-  },
-  "t:eparhija vranjska": {
-   "t": 1797567952.0678031,
    "items": []
   },
   "t:savski venac": {
@@ -97719,6 +97698,31 @@
   "t:dom zdravlja adice": {
    "t": 1798172598.6184676,
    "items": []
+  },
+  "medij:https://www.espreso.co.rs/vesti/beograd/1636520/iskljucenje-struje-za-25-decembar-2026": {
+   "t": 1798173485.7910912,
+   "k": {
+    "src": "https://www.espreso.co.rs/data/images/2022/08/10/09/1233687_filip02-news1_share.jpg",
+    "autor": "Nebojša Mandić",
+    "opis": "Isključenje struje za 25. decembar: Ovi delovi Beograda su na spisku Nebojša Mandić"
+   }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8QmFuZ2xhZGVzaCUyMERoYWthJTIwcG9saXRpY2FsJTIwcHJvdGVzdHxlbnwxfDB8fHwxNzk4MTczNTA3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798173507.6345406,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 672.7,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8QmFuZ2xhZGVzaCUyMERoYWthJTIwcG9saXRpY2FsJTIwcHJvdGVzdHxlbnwxfDB8fHwxNzk4MTczNTA3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798173507.748095,
+   "f": [
+    0.493,
+    0.541
+   ]
   }
  },
  "x_objave": {
@@ -114049,7 +114053,7 @@
   "yt": "LiC7PtzgKA4",
   "live": "none",
   "naslov": "Konferencija za novinare narodne poslanice prof. dr Aleksandre Ilić 24.12.2026.",
-  "provereno": "2026-12-25T04:24:44.337824+00:00",
+  "provereno": "2026-12-25T04:39:37.324067+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-24T21:33:57+00:00",
