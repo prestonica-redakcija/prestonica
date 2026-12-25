@@ -44,17 +44,24 @@
   "vučić pismo iz zatvora"
  ],
  "published": "2026-12-24T20:39:29.825238+00:00",
- "updated": "2026-12-24T20:39:29.825238+00:00",
+ "updated": "2026-12-25T23:11:00.479893+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/politika/10201222/hapsenja-bivsih-zvanicnika-pravda-ili-politicka-odmazda",
    "title": "PISMO IZ ZATVORA ILI POLITIČKI OBRAČUN? Vučić tvrdi da je sledeći na listi za hapšenje, analitičari upozoravaju da bi to bio znak STRAHA OD NJEGOVOG POVRATKA",
    "spektar": "vlast"
+  },
+  {
+   "name": "Radar",
+   "url": "https://radar.nova.rs/misljenja/njuznet-milos-vucevic-pisma-iz-zatvora/",
+   "title": "Pisma iz zatvora",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "PISMO IZ ZATVORA ILI POLITIČKI OBRAČUN? Vučić tvrdi da je sledeći na listi za hapšenje, analitičari upozoravaju da bi to bio znak STRAHA OD NJEGOVOG POVRATKA"
+  "PISMO IZ ZATVORA ILI POLITIČKI OBRAČUN? Vučić tvrdi da je sledeći na listi za hapšenje, analitičari upozoravaju da bi to bio znak STRAHA OD NJEGOVOG POVRATKA",
+  "Pisma iz zatvora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -98,5 +105,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
