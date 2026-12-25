@@ -46,7 +46,7 @@
   "rešetnjikov beograd"
  ],
  "published": "2026-12-24T09:53:48.749009+00:00",
- "updated": "2026-12-24T10:39:14.141724+00:00",
+ "updated": "2026-12-25T15:24:08.914004+00:00",
  "sources": [
   {
    "name": "Al Jazeera Balkans",
@@ -65,12 +65,19 @@
    "url": "https://www.danas.rs/svet/rusija-sabotaza-baric-izvori-ap/",
    "title": "Izvori AP-a: Sumnja se da iza smrtonosnih eksplozija u fabrici eksploziva u Bariču stoji ruska sabotaža",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Standard",
+   "url": "https://standard.rs/2026/12/25/ko-je-zapalio-prvu-iskru/",
+   "title": "Ko je zapalio Prvu iskru?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Preliminarni nalazi: Izvori AP-a povezuju ruski GRU sa smrtonosnim eksplozijama u fabrici eksploziva u Srbiji",
   "SUMNJA NA RUSKU SABOTAŽU U BARIČU: Zapadne službe povezuju GRU i dronove sa eksplozijama u \"Prvoj iskri\", Moskva odbacuje optužbe",
-  "Izvori AP-a: Sumnja se da iza smrtonosnih eksplozija u fabrici eksploziva u Bariču stoji ruska sabotaža"
+  "Izvori AP-a: Sumnja se da iza smrtonosnih eksplozija u fabrici eksploziva u Bariču stoji ruska sabotaža",
+  "Ko je zapalio Prvu iskru?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -113,6 +120,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
