@@ -40,17 +40,24 @@
   "bezgotovinsko plaćanje rizik"
  ],
  "published": "2026-12-25T10:07:10.434870+00:00",
- "updated": "2026-12-25T10:07:10.434870+00:00",
+ "updated": "2026-12-25T13:07:48.740907+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/ekonomija/preporuka-evropske-centralne-banke-slamaricom-protiv-sajber-napada/",
    "title": "Preporuka Evropske centralne banke: Slamaricom protiv sajber-napada",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1636788/ekonomista-vladimir-vasic-otkrio-koliko-bi-svaka-kuca-u-srbiji-trebalo-da-ima-kesa-za-slucaj-sajber-napada",
+   "title": "Koliko gotovine treba držati u kući za slučaj sajber napada: Ekonomista Vasić savetuje rezervu \"za četiri dana\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Preporuka Evropske centralne banke: Slamaricom protiv sajber-napada"
+  "Preporuka Evropske centralne banke: Slamaricom protiv sajber-napada",
+  "Koliko gotovine treba držati u kući za slučaj sajber napada: Ekonomista Vasić savetuje rezervu \"za četiri dana\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,5 +92,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
