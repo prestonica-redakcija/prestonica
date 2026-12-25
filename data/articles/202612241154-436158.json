@@ -44,7 +44,7 @@
   "fn scar l vojska srbije"
  ],
  "published": "2026-12-24T10:54:01.888378+00:00",
- "updated": "2026-12-24T11:53:51.760317+00:00",
+ "updated": "2026-12-25T14:22:43.787521+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -75,6 +75,12 @@
    "url": "https://n1info.rs/english/news/serbian-army-deploys-anti-drone-equipment-to-protect-military-facilities/",
    "title": "Serbian army deploys anti-drone equipment to protect military facilities",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4458344-nova-odbrana-od-dronova-pametni-nisan-stiti-skladista-vojske-srbije",
+   "title": "Nova odbrana od dronova: Pametni nišan štiti skladišta Vojske Srbije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -82,7 +88,8 @@
   "Specijalci opremljeni antidron puškama sa pametnim nišanima čuvaju vojna skladišta",
   "Vojske Srbije koristi antidron puške u zaštiti vojnih magacina",
   "Specijalci opremljeni antidron puškama čuvaju vojna skladišta",
-  "Serbian army deploys anti-drone equipment to protect military facilities"
+  "Serbian army deploys anti-drone equipment to protect military facilities",
+  "Nova odbrana od dronova: Pametni nišan štiti skladišta Vojske Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -110,6 +117,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
