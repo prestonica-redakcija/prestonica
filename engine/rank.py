@@ -31,6 +31,17 @@ def keyword_factor(text: str, cfg: Config, fokus: list[str]) -> float:
     return min(f, 4.0)
 
 
+def gradska(c: dict, cfg: Config) -> bool:
+    """Gradska vest: Beograd ili opština u naslovu, a tema nije državna. Gleda se samo naslov, jer agencije tekst počinju sa BEOGRAD."""
+    b = cfg.portal.get("beograd") or {}
+    grad, drz = [fold(k) for k in b.get("kljucne", [])], [fold(k) for k in b.get("drzavno", [])]
+    for it in c["items"]:
+        t = " " + fold(it["title"]) + " "
+        if any(f" {k}" in t for k in grad) and not any(f" {k}" in t for k in drz):
+            return True
+    return False
+
+
 def cluster_score(c: dict, cfg: Config, fokus: list[str]) -> float:
     # Svaki dodatni izvor donosi manje (da jedan medij sa 5 tekstova ne "pobedi")
     by_source: dict[str, float] = {}
@@ -45,6 +56,8 @@ def cluster_score(c: dict, cfg: Config, fokus: list[str]) -> float:
     section = max(set(hints), key=hints.count)
     text = " ".join(it["title"] + " " + it.get("summary", "") + " " + " ".join(it.get("categories", [])) for it in c["items"])
     kw = keyword_factor(text, cfg, fokus)
+    if kw and gradska(c, cfg):
+        kw = min(4.0, kw * float((cfg.portal.get("beograd") or {}).get("pojacanje", 1.0)))
     fresh = 0.5 ** (age_hours(c["latest"]) / float(cfg.limiti["poluzivot_sati"]))
     c["section_hint"] = section
     return round(coverage * both * cfg.weight(section) * kw * (0.4 + 0.6 * fresh) * 3, 3)
