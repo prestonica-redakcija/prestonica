@@ -64,18 +64,24 @@
  "hidden": false,
  "score_at_pub": 2.801,
  "image": {
-  "src": "foto/beograd-ada.jpg",
-  "credit": "Pexels / Boris Hamer",
-  "ilustracija": true,
-  "local": true,
-  "fokus": null,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Vasilije_Mici%C4%87_22_BC_%C5%BDalgiris_EuroLeague_20180223_%281%29.jpg/1280px-Vasilije_Mici%C4%87_22_BC_%C5%BDalgiris_EuroLeague_20180223_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Sakhalinio / CC BY-SA 4.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Vasilije_Mici%C4%87_22_BC_%C5%BDalgiris_EuroLeague_20180223_(1).jpg",
+  "osoba": "Vasilije Micić",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2603.0,
+   "w": 1280,
+   "h": 1911,
+   "ostrina": 1069.2,
    "razlog": ""
-  }
+  },
+  "alt": "Vasilije Micić, 2018. godina",
+  "fokus": [
+   0.441,
+   0.151
+  ]
  },
  "provera": [
   {
@@ -91,5 +97,6 @@
   "t": "2026-12-25T11:10:51.528697+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

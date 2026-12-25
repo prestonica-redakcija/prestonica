@@ -56,19 +56,23 @@
  "hidden": false,
  "score_at_pub": 2.007,
  "image": {
-  "src": "foto/beograd-sv-marko.jpg",
-  "credit": "Pexels / Kelly",
+  "src": "https://images.unsplash.com/photo-1645976442233-bcf005876613?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBtYXJrZXQlMjB2ZWdldGFibGVzJTIwc2hvcHBlcnMlMjB3aW50ZXJ8ZW58MXwwfHx8MTc5Nzc3NTA2Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Remy Gieling",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "alt": "Tezga sa voćem i povrćem, ilustracija",
+  "link": "https://unsplash.com/@gieling",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 788,
-   "ostrina": 1628.9,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 2647.9,
    "razlog": ""
   },
-  "alt": "Cene voća i povrća na pijacama u Srbiji: razlike između Beograda, Leskovca, Loznice i Čačka",
-  "fokus": null
+  "fokus": [
+   0.411,
+   0.527
+  ]
  },
  "mediji": {
   "glavni": "",

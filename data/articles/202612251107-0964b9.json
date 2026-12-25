@@ -8,7 +8,7 @@
  "body": [
   "Prema poređenju koje iznosi Sport Klub, Jokić u sezoni 2026/27. prosečno postiže 23,3 poena po utakmici, dok je prošle sezone imao 27,7. Skokova ima deset po meču, a prošle sezone ih je imao 13.",
   "Asistencije su takođe u blagom padu: sada beleži skoro devet po utakmici, a prošle sezone 10,7. Procenat šuta iz igre spustio se sa 57 na 53 odsto, a šut za tri poena sa 38 na 33 odsto.",
-  "Jedini pokazatelji koji su u porastu, navodi isti medij, jesu minutaža i procenat šuta sa linije za slobodna bacanja.",
+  "Plus-minus, razlika koju tim pravi dok je Jokić na parketu, sada je +4,4, a prošle sezone bio je 8,5. Jedini pokazatelji koji su u porastu, navodi isti medij, jesu minutaža i procenat šuta sa linije za slobodna bacanja.",
   "Jokić je o tome govorio posle pobede Nagetsa nad Lejkersima. „Sada nije to isti nivo, ali tu je negde i dalje”, rekao je, dodavši da pokušava da dobije meč, posebno sa novim saigračima.",
   "Sport Klub navodi da razlozi mogu biti u ekipi koja se nekoliko sezona nije adekvatno osvežavala, u protivnicima, ali i u samom igraču. Isti medij podseća da je trostruki MVP godinama igrao na gotovo nezamislivom nivou i da su njegove sadašnje brojke i dalje odlične, ali da pomažu da se objasni zašto se Denver ne kotira kao ranije na vrhu."
  ],
@@ -45,26 +45,38 @@
    "url": "https://sportklub.rs/kosarka/nba/jokic-ne-lici-na-sebe-a-to-sada-dokazuju-i-brojevi/",
    "title": "Jokić ne liči na sebe, a to sada dokazuju i brojevi",
    "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/kosarka/nba/nikola-jokic-nba-statistika-ocajna-statistika-slobodan-pad/",
+   "title": "Šta se dešava sa Nikolom Jokićem, statistika u slobodnom padu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Jokić ne liči na sebe, a to sada dokazuju i brojevi"
+  "Jokić ne liči na sebe, a to sada dokazuju i brojevi",
+  "Šta se dešava sa Nikolom Jokićem, statistika u slobodnom padu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 2.224,
  "image": {
-  "src": "foto/hala-cair-nis.jpg",
-  "credit": "Wikimedia Commons / Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Nikola Jokić beleži slabije brojke nego prošle sezone, poeni pali sa 27,7 na 23,3",
-  "fokus": null,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nikola_Jokic_free_throw_%28cropped%29.jpg/1280px-Nikola_Jokic_free_throw_%28cropped%29.jpg",
+  "credit": "Wikimedia Commons / All-Pro Reels / CC BY-SA 2.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
+  "osoba": "Nikola Jokić",
+  "alt": "Nikola Jokić",
+  "fokus": [
+   0.538,
+   0.145
+  ],
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 1710.4,
+   "w": 1280,
+   "h": 1743,
+   "ostrina": 224.2,
    "razlog": ""
   }
  },
@@ -75,5 +87,6 @@
   "t": "2026-12-25T10:54:30.037931+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
