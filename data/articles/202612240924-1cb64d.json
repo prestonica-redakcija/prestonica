@@ -38,7 +38,7 @@
   "bukit timah auto-put incident"
  ],
  "published": "2026-12-24T08:24:03.557847+00:00",
- "updated": "2026-12-24T15:09:12.615873+00:00",
+ "updated": "2026-12-25T13:52:42.018301+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,12 +57,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4457500-policija-ubila-vozaca-autobusa-posle-opsteg-haosa-zbog-vanzemaljaca-razbijeno-45-vozila-povredjena-21-osoba",
    "title": "Policija ubila vozača autobusa posle opšteg haosa: Zbog \"vanzemaljaca\" razbijeno 45 vozila, povređena 21 osoba",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4458330-u-udesu-tokom-potere-u-baru-povredjena-dva-maloletnika-i-policajac-uhapsen-vozac-policijskog-vozila",
+   "title": "U udesu tokom potere u Baru povređena dva maloletnika i policajac: Uhapšen vozač policijskog vozila",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Singapur: Policija usmrtila vozača autobusa koji je oštetio 45 vozila, povređena 21 osoba",
   "POTERA NA AUTO-PUTU, UPUCAN VOZAČ AUTOBUSA, KRENUO \"DA VIDI VANZEMALJCE\"! Ovo su snimci haosa u Singapuru, oštećeno 45 vozila, povređena 21 osoba (FOTO, VIDEO)",
-  "Policija ubila vozača autobusa posle opšteg haosa: Zbog \"vanzemaljaca\" razbijeno 45 vozila, povređena 21 osoba"
+  "Policija ubila vozača autobusa posle opšteg haosa: Zbog \"vanzemaljaca\" razbijeno 45 vozila, povređena 21 osoba",
+  "U udesu tokom potere u Baru povređena dva maloletnika i policajac: Uhapšen vozač policijskog vozila"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +97,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

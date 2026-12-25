@@ -39,7 +39,7 @@
   "belgrade airport emisije ugljen-dioksida"
  ],
  "published": "2026-12-25T12:52:56.667527+00:00",
- "updated": "2026-12-25T13:37:51.520999+00:00",
+ "updated": "2026-12-25T13:52:42.018301+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -64,13 +64,20 @@
    "url": "https://beta.rs/content/258330-aerodrom-nikola-tesla-dostigao-nivo-4-medunarodne-akreditacije-za-upravljanje-emisijama-co2",
    "title": "Aerodrom Nikola Tesla dostigao nivo 4 međunarodne akreditacije za upravljanje emisijama CO2",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/beogradski-aerodrom-smanjene-emisije-ugljen-dioksida-za-24-odsto-i-dostignut-cetvrti-nivo-upravljanja-emisijama",
+   "title": "Beogradski aerodrom: Smanjene emisije ugljen-dioksida za 24 odsto i dostignut četvrti nivo upravljanja emisijama",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Beogradski aeordrom: Smanjene emisije CO2 za 24 odsto, dostignut nivo 4 upravljanja emisijama",
   "Aerodrom Nikola Tesla smanjio emisije CO₂ za 24 odsto u odnosu na 2018. godinu",
   "Aerodrom Nikola Tesla dostigao četvrti nivo međunarodne akreditacije za upravljanje emisijama CO2",
-  "Aerodrom Nikola Tesla dostigao nivo 4 međunarodne akreditacije za upravljanje emisijama CO2"
+  "Aerodrom Nikola Tesla dostigao nivo 4 međunarodne akreditacije za upravljanje emisijama CO2",
+  "Beogradski aerodrom: Smanjene emisije ugljen-dioksida za 24 odsto i dostignut četvrti nivo upravljanja emisijama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -98,6 +105,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
