@@ -53,24 +53,17 @@
  "hidden": false,
  "score_at_pub": 2.136,
  "image": {
-  "src": "https://pbs.twimg.com/media/HZ60peAWMAAkWxo.jpg",
-  "credit": "Foto: @MilenkoJovanov / X",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://x.com/MilenkoJovanov/status/2134341903113970137",
-  "osoba": "Milenko Jovanov",
-  "izvor_x": true,
-  "objavljeno": "2026-12-19T17:35:38.000+00:00",
+  "src": "foto/skupstina.jpg",
+  "credit": "Pexels / Esma Nur Büyükgüçlü",
+  "ilustracija": true,
+  "local": true,
   "alt": "Jovanov odgovorio Čupiću: da li isti kriterijum odgovornosti važi i za plenum",
-  "fokus": [
-   0.342,
-   0.59
-  ],
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1080,
-   "h": 939,
-   "ostrina": 3428.8,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2139.8,
    "razlog": ""
   }
  },
@@ -81,5 +74,15 @@
   "t": "2026-12-20T06:44:07.843857+00:00",
   "n": 4,
   "info": {}
+ },
+ "slika_predlog": {
+  "src": "https://pbs.twimg.com/media/HaZVUaWWoAAbBMG.jpg",
+  "credit": "Foto: @MilenkoJovanov / X",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://x.com/MilenkoJovanov/status/2136488889296519291",
+  "osoba": "",
+  "izvor_x": true,
+  "objavljeno": "2026-12-25T15:46:59.000+00:00"
  }
 }
