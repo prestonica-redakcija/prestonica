@@ -39,17 +39,31 @@
   "barič deca pomoć"
  ],
  "published": "2026-12-26T15:09:22.663742+00:00",
- "updated": "2026-12-26T15:09:22.663742+00:00",
+ "updated": "2026-12-26T15:24:26.778007+00:00",
  "sources": [
   {
    "name": "Insajder",
    "url": "https://insajder.net/prenosimo/cupic-pozvao-kompanije-da-doniraju-novogodisnje-i-bozicne-paketice-za-decu-iz-barica-i-svratista",
    "title": "Čupić pozvao kompanije da doniraju novogodišnje i božićne paketiće za decu iz Bariča i svratišta",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4458711-predsednik-narodne-skupstine-poziva-kompanije-da-se-prikljuce-humanitarnoj-akciji-za-decu-iz-barica",
+   "title": "Predsednik Narodne skupštine poziva kompanije da se priključe humanitarnoj akciji za decu iz Bariča",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/cupic-pozvao-kompanije-da-se-prikljuce-poslanicima-u-humanitarnoj-akciji-prikupljanja-paketica-za-decu-iz-barica/",
+   "title": "Čupić pozvao kompanije da se priključe poslanicima u humanitarnoj akciji prikupljanja paketića za decu iz Bariča",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Čupić pozvao kompanije da doniraju novogodišnje i božićne paketiće za decu iz Bariča i svratišta"
+  "Čupić pozvao kompanije da doniraju novogodišnje i božićne paketiće za decu iz Bariča i svratišta",
+  "Predsednik Narodne skupštine poziva kompanije da se priključe humanitarnoj akciji za decu iz Bariča",
+  "Čupić pozvao kompanije da se priključe poslanicima u humanitarnoj akciji prikupljanja paketića za decu iz Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,7 +74,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Skupština Srbije prikuplja novogodišnje i božićne paketiće za decu iz Bariča i svratišta",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 1308.5,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -69,5 +90,7 @@
   "t": "2026-12-26T15:12:56.683460+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
