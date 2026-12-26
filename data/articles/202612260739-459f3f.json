@@ -46,7 +46,7 @@
   "kijev nestanak struje i vode"
  ],
  "published": "2026-12-26T06:39:12.507239+00:00",
- "updated": "2026-12-26T09:25:24.412764+00:00",
+ "updated": "2026-12-26T09:53:33.442962+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -185,6 +185,24 @@
    "url": "https://insajder.net/prenosimo/evropska-komanda-sad-bozicno-primirje-izmedu-rusije-i-ukrajine-se-postuje",
    "title": "Evropska komanda SAD: Božićno primirje između Rusije i Ukrajine se poštuje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/posle-bozicnog-primirja-u-ruskim-napadima-veliki-deo-kijeva-bez-vode/",
+   "title": "Posle božićnog primirja, u ruskim napadima veliki deo Kijeva bez vode",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/u-ruskom-udaru-posle-kraja-bozicnog-primirja-veliki-deo-kijeva-ostao-bez-vode/",
+   "title": "U ruskom udaru posle kraja božićnog primirja veliki deo Kijeva ostao bez vode",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258369-kijev-ostao-bez-vode-posle-ruskog-udara-po-isteku-primirja",
+   "title": "Kijev ostao bez vode posle ruskog udara po isteku primirja",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -210,7 +228,10 @@
   "Završeno božićno primirje u zoni ''specijalne vojne operacije'' u Ukrajini",
   "ISTEKLO BOŽIĆNO PRIMIRJE RUSIJE I UKRAJINE: Dve strane se međusobno optuživale za brojna kršenja sporazuma",
   "Isteklo dvodnevno božićno primirje između Rusije i Ukrajine, obe strane se međusobno optužuju za kršenja",
-  "Evropska komanda SAD: Božićno primirje između Rusije i Ukrajine se poštuje"
+  "Evropska komanda SAD: Božićno primirje između Rusije i Ukrajine se poštuje",
+  "Posle božićnog primirja, u ruskim napadima veliki deo Kijeva bez vode",
+  "U ruskom udaru posle kraja božićnog primirja veliki deo Kijeva ostao bez vode",
+  "Kijev ostao bez vode posle ruskog udara po isteku primirja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -239,8 +260,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-26T08:38:45.207342+00:00",
  "verzija": 2
 }
