@@ -51,12 +51,19 @@
  "hidden": false,
  "score_at_pub": 2.925,
  "image": {
-  "src": "foto/beograd-hram.jpg",
-  "credit": "Pexels / Kelly",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hol_RTS-a.jpg/1280px-Hol_RTS-a.jpg",
+  "credit": "Wikimedia Commons / zeljkojoksimovic / CC BY 2.0",
   "ilustracija": true,
-  "local": true,
-  "alt": "REM raspisao konkurs za šest članova Upravnog odbora RTS-a, rok za prijave 15 dana",
-  "fokus": null
+  "local": false,
+  "alt": "Hol RTS-a",
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",

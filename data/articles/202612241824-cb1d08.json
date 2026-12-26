@@ -83,17 +83,20 @@
  "hidden": false,
  "score_at_pub": 2.79,
  "image": {
-  "src": "foto/beograd-neboderi.jpg",
-  "credit": "Pexels / Nikola Kojević",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Leonardo_Bonucci_1_%28cropped%29.jpg/1280px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Leonardo_Bonucci_1_%28cropped%29.jpg",
+  "credit": "Wikimedia Commons / Clément Bucco-Lechat / CC BY-SA 3.0 (arhiva 2015)",
   "ilustracija": true,
-  "local": true,
-  "alt": "Leće ponudio klupu Leonardu Bonućiju, on još nije doneo odluku",
-  "fokus": null,
+  "local": false,
+  "alt": "Leonardo Bonući u dresu Italije, 2015.",
+  "fokus": [
+   0.6,
+   0.12
+  ],
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 3998.4,
+   "w": 1280,
+   "h": 2112,
+   "ostrina": 0,
    "razlog": ""
   }
  },

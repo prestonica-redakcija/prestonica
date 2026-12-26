@@ -44,7 +44,7 @@
   "đoković adelejd 2027"
  ],
  "published": "2026-12-26T09:08:32.135229+00:00",
- "updated": "2026-12-26T09:08:32.135229+00:00",
+ "updated": "2026-12-26T09:26:01.294446+00:00",
  "sources": [
   {
    "name": "B92",
@@ -57,22 +57,41 @@
    "url": "https://mondo.rs/Sport/Tenis/a2332087/zasto-novak-djokovic-mora-da-igra-u-vrscu.html",
    "title": "Zašto Đoković mora da igra za Srbiju? Vršac ga čeka, to je uslov svih uslova",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/novak-djokovic-uslov-za-oi/",
+   "title": "Novak Đoković mora da zaigra u Srbiji da bi nastupio na Olimpijskim igrama",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Đoković mora da igra za Srbiju da bi ispunio važan uslov",
-  "Zašto Đoković mora da igra za Srbiju? Vršac ga čeka, to je uslov svih uslova"
+  "Zašto Đoković mora da igra za Srbiju? Vršac ga čeka, to je uslov svih uslova",
+  "Novak Đoković mora da zaigra u Srbiji da bi nastupio na Olimpijskim igrama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 4.891,
  "image": {
-  "src": "foto/hala-cair-nis.jpg",
-  "credit": "Wikimedia Commons / Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Đoković bi nastupom protiv Austrije u Vršcu ispunio uslov za Olimpijske igre 2028",
-  "fokus": null
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/1280px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg",
+  "credit": "Wikimedia Commons / Andymiah / CC BY-SA 4.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg",
+  "osoba": "Novak Đoković",
+  "alt": "Novak Đoković",
+  "fokus": [
+   0.488,
+   0.354
+  ],
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 1707,
+   "ostrina": 2320.7,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",

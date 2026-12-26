@@ -7,6 +7,7 @@
  "lead": "U Bariču kod Beograda nastavlja se popis štete posle eksplozije u fabrici „Prva iskra“: do sada je 984 objekta proglašeno bezbednim, dok je oko 60 odsto objekata privremeno ili potpuno neupotrebljivo. Građani Obrenovca moraju sami da podnesu prijavu za naknadu štete, jer obilazak komisije nije i prijava.",
  "body": [
   "Prema podacima koje prenose Kurir i Telegraf, a koji se pozivaju na RTS, u Bariču se nastavlja procena bezbednosti objekata oštećenih u eksploziji. Za 984 objekta utvrđeno je da su bezbedna i da njihova obnova može da počne. Telegraf navodi da se procenat od oko 60 odsto neupotrebljivih odnosi na pregledane objekte, dok Kurir govori o oko 60 odsto objekata uopšte.",
+  "Prema podacima gradske komisije od petka, 583 objekta su potpuno neupotrebljiva, a još 859 privremeno neupotrebljiva i na njima radovi za sada ne mogu bezbedno da se izvode. Popis svih objekata trebalo bi da bude završen oko Božića (Kurir, N1).",
   "Iz Gradske opštine Obrenovac poručuju da su procena oštećenja i podnošenje zahteva za naknadu štete dva odvojena postupka. Čak i ako je komisija obišla domaćinstvo, fotografisala oštećenja i evidentirala stanje, vlasnici moraju sami da podnesu zahtev u zgradi „Posavine“ u Obrenovcu.",
   "Obaveza se, prema saopštenju opštine, odnosi na sve građane sa teritorije Obrenovca čiji su stambeni objekti oštećeni, bez obzira na mesnu zajednicu i stepen štete, pa i na one kojima su stradali prozori, stolarija, stakla ili krovovi. Prijave se primaju na Trgu Zorana Đinđića 6, radnim danima od 8 do 20 časova, a subotom od 8 do 14 časova. Opština apeluje da se ne čeka dolazak komisije.",
   "Gradski zavod za javno zdravlje Beograd saopštio je da je voda iz obrenovačkog vodovoda ispravna, odnosno u skladu s propisima. Zbog mogućeg zagađenja zemljišta i podzemnih voda građanima u ugroženom području savetuje da ne koriste vodu iz privatnih bunara, javnih česama i kaptaža sa prirodnom izvorskom vodom dok se ne provere njena fizičko-hemijska i mikrobiološka ispravnost.",
@@ -42,7 +43,7 @@
   "eksplozija barič danas"
  ],
  "published": "2026-12-26T07:38:54.537342+00:00",
- "updated": "2026-12-26T07:54:00.409976+00:00",
+ "updated": "2026-12-26T09:26:01.294446+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -61,30 +62,37 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1636872/danas-se-nastavlja-procena-stete-nakon-eksplozije-u-baricu",
    "title": "Danas se nastavlja procena štete nakon eksplozije u Bariču: Oko 60% objekata privremeno ili potpuno neupotrebljivo",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10202151/aleksandar-sapic-se-obraca-javnosti",
+   "title": "PRVO OBRAĆANJE ALEKSANDRA ŠAPIĆA NAKON HAPŠENJA! Gradonačelnik Beograda i Darko Glavaš na konferenciji za medije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/belgrade-mayor-in-baric-984-buildings-safe-859-temporarily-unusable-583-completely-unusable-after-blast/",
+   "title": "Belgrade mayor in Baric: 984 buildings safe, 859 temporarily unusable, 583 completely unusable after blast",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "ČAK 60 ODSTO OBJEKATA U BARIČU NEUPOTREBLJIVO: Stravične posledice eksplozije u Prvoj iskri, nastavlja se utvrđivanje štete",
   "Nastavlja se procena štete nakon eksplozije u Bariču: Oko 60% objekata privremeno ili potpuno neupotrebljivo",
-  "Danas se nastavlja procena štete nakon eksplozije u Bariču: Oko 60% objekata privremeno ili potpuno neupotrebljivo"
+  "Danas se nastavlja procena štete nakon eksplozije u Bariču: Oko 60% objekata privremeno ili potpuno neupotrebljivo",
+  "PRVO OBRAĆANJE ALEKSANDRA ŠAPIĆA NAKON HAPŠENJA! Gradonačelnik Beograda i Darko Glavaš na konferenciji za medije",
+  "Belgrade mayor in Baric: 984 buildings safe, 859 temporarily unusable, 583 completely unusable after blast"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 1.793,
  "image": {
-  "src": "foto/tramvaj-beograd.jpg",
-  "credit": "Wikimedia Commons / Sharon Hahn Darlin / CC BY 2.0",
+  "src": "foto/baric-eksplozija-cuckovic.jpg",
+  "credit": "Foto: Miroslav Čučković (@Cuckovicm) na X",
   "ilustracija": true,
   "local": true,
   "alt": "Barič posle eksplozije u Prvoj iskri: 984 objekta bezbedna, oko 60 odsto neupotrebljivo",
-  "fokus": null,
-  "kvalitet": {
-   "ok": true,
-   "w": 1600,
-   "h": 1205,
-   "ostrina": 3446.7,
-   "razlog": ""
-  }
+  "fokus": null
  },
  "mediji": {
   "glavni": "sz1PmvkgA-Y",
