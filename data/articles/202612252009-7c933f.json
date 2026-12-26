@@ -38,7 +38,7 @@
   "reka sava kvalitet vode"
  ],
  "published": "2026-12-25T19:09:14.557892+00:00",
- "updated": "2026-12-26T08:38:45.207342+00:00",
+ "updated": "2026-12-26T14:54:25.937773+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,12 +57,19 @@
    "url": "https://balkans.aljazeera.net/news/2026/12/26/beogradski-zavod-voda-iz-obrenovackog-vodovoda-ispravna-upozorenje-za-bunare-i-cesme?traffic_source=rss",
    "title": "Beogradski zavod: Voda iz obrenovačkog vodovoda ispravna, upozorenje za bunare i česme",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/gradski-zavod-voda-iz-obrenovackog-vodovoda-ispravna-gradjani-ugrozenog-podrucja-da-ne-koriste-vodu-iz-bunara-i-javnih-cesmi/",
+   "title": "Gradski zavod: Voda iz obrenovačkog vodovoda ispravna, građani ugroženog područja da ne koriste vodu iz bunara i javnih česmi",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda u skladu sa propisom",
   "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda u skladu sa propisom",
-  "Beogradski zavod: Voda iz obrenovačkog vodovoda ispravna, upozorenje za bunare i česme"
+  "Beogradski zavod: Voda iz obrenovačkog vodovoda ispravna, upozorenje za bunare i česme",
+  "Gradski zavod: Voda iz obrenovačkog vodovoda ispravna, građani ugroženog područja da ne koriste vodu iz bunara i javnih česmi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +97,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
