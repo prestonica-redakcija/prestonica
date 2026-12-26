@@ -41,7 +41,7 @@
   "vreme 25. decembar 2026"
  ],
  "published": "2026-12-25T06:07:15.789354+00:00",
- "updated": "2026-12-26T06:39:12.507239+00:00",
+ "updated": "2026-12-26T07:23:59.931273+00:00",
  "sources": [
   {
    "name": "N1",
@@ -264,6 +264,18 @@
    "url": "https://www.danas.rs/vesti/ekonomija/poskupljenja-cene-u-srbiji-2027-godina/",
    "title": "Koja poskupljenja nas očekuju od Nove godine?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/danas-u-srbiji-oblacno-ponegde-sa-slabim-padavinama-najvisa-temperatura-do-devet-stepeni",
+   "title": "Danas u Srbiji oblačno, ponegde sa slabim padavinama, najviša temperatura do devet stepeni",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/saj-blistao-na-severu-za-bozic-591212",
+   "title": "Šaj blistao na severu za Božić!",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -303,7 +315,9 @@
   "Prvi dan vikenda donosi pretežno oblačno vreme: Temperatura do devet stepeni",
   "Danas oblačno, ponegde sa slabim padavinama, najviša temperatura devet stepeni",
   "Sudoku za subotu 26.12.2026.",
-  "Koja poskupljenja nas očekuju od Nove godine?"
+  "Koja poskupljenja nas očekuju od Nove godine?",
+  "Danas u Srbiji oblačno, ponegde sa slabim padavinama, najviša temperatura do devet stepeni",
+  "Šaj blistao na severu za Božić!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -338,7 +352,7 @@
    }
   }
  },
- "novo_od_pisanja": 5,
+ "novo_od_pisanja": 7,
  "boost": 1.6,
  "prepisano": "2026-12-26T05:54:19.057542+00:00",
  "verzija": 5
