@@ -47,7 +47,7 @@
   </figure>
   {% else %}
   <figure class="art-fig">
-    <img src="{{ a|img(root, 'l') }}"{{ a|fokus }} alt="{{ a.image.alt or a.headline }}">
+    <img src="{{ a|img(root, 'l') }}"{% if a|srcset %} srcset="{{ a|srcset }}" sizes="(max-width: 1100px) 100vw, 1100px"{% endif %}{{ a|fokus }} alt="{{ a.image.alt or a.headline }}" decoding="async">
     <figcaption>{% if a.image.ilustracija %}<span class="ill">Ilustracija</span>{% endif %}Foto: {% if a.image.link %}<a href="{{ a.image.link }}" target="_blank" rel="noopener nofollow">{{ a.image.credit }}</a>{% else %}{{ a.image.credit }}{% endif %}</figcaption>
   </figure>
   {% endif %}
@@ -90,7 +90,9 @@
       <section class="komentari" id="komentari">
         <div class="shead"><span class="shead-dot"></span><h2>Komentari</h2><span class="shead-line"></span></div>
         <hyvor-talk-comments website-id="{{ kom.hyvor_website_id }}" page-id="{{ a.id }}" loading="lazy" colors="os"></hyvor-talk-comments>
-        <script async src="https://talk.hyvor.com/embed/embed.js" type="module"></script>
+        <script>/* 26.12.2026: komentari (133 KB) se učitavaju tek kad im se čitalac približi, da ne koče otvaranje članka */
+        (function(){var k=document.currentScript.previousElementSibling,g=0;function u(){if(g)return;g=1;var s=document.createElement("script");s.type="module";s.async=true;s.src="https://talk.hyvor.com/embed/embed.js";document.body.appendChild(s)}
+        if(!k||!("IntersectionObserver" in window))return u();var o=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){o.disconnect();u()}},{rootMargin:"1200px"});o.observe(k.parentElement)})()</script>
       </section>
       {% endif %}
     </div>

@@ -3202,6 +3202,7 @@ a.f5-c:hover,a.f5-s:hover{background:rgba(255,255,255,.08);border-color:rgba(255
 .sada--c::after{display:none}
 .sada--c .sada-live{color:var(--ink)}
 .sada--c .sada-sat{border-color:var(--line)}
+.sada--c .sada-rub{color:var(--ink-3);border-color:var(--line)}
 .sada--c .sada-sat b{color:var(--ink);font-family:var(--display);font-size:17px;font-weight:800}
 .sada--c .sada-sat small,.sada--c .sada-upd,.sada--c .sada-cnt{color:var(--ink-3)}
 .sada--c .sada-cnt b{color:var(--ink)}
