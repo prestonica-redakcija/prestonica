@@ -43,7 +43,7 @@
   "beogradski sajam evakuisani barič"
  ],
  "published": "2026-12-26T08:53:44.754098+00:00",
- "updated": "2026-12-26T08:53:44.754098+00:00",
+ "updated": "2026-12-26T09:08:32.135229+00:00",
  "sources": [
   {
    "name": "B92",
@@ -56,11 +56,25 @@
    "url": "https://www.kurir.rs/vesti/drustvo/10203135/na-lecenju-oko-170-osoba-povredjenih-u-eksploziji-u-baricu",
    "title": "Na lečenju oko 170 osoba povređenih u eksploziji u Bariču, devet u kritičnom: Glavaš izneo najnovije informacije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309591/glavas-na-lecenju-oko-170-osoba-povredenih-u-eksploziji-u-baricu-devet-u-kriticnom-stanju/vest",
+   "title": "Glavaš: Na lečenju oko 170 osoba povređenih u eksploziji u Bariču, devet u kritičnom stanju",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4458602-devet-osoba-u-kriticnom-stanju-nakon-eksplozije-u-baricu-vise-od-3000-objekata-pregledano",
+   "title": "Devet osoba u kritičnom stanju nakon eksplozije u Bariču: Više od 3.000 objekata pregledano",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "\"Devet osoba povređenih u eksploziji u Bariču u kritičnom stanju\" VIDEO",
-  "Na lečenju oko 170 osoba povređenih u eksploziji u Bariču, devet u kritičnom: Glavaš izneo najnovije informacije"
+  "Na lečenju oko 170 osoba povređenih u eksploziji u Bariču, devet u kritičnom: Glavaš izneo najnovije informacije",
+  "Glavaš: Na lečenju oko 170 osoba povređenih u eksploziji u Bariču, devet u kritičnom stanju",
+  "Devet osoba u kritičnom stanju nakon eksplozije u Bariču: Više od 3.000 objekata pregledano"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -71,7 +85,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Barič: na lečenju oko 170 povređenih u eksploziji, devet u kritičnom stanju",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1205,
+   "ostrina": 3446.7,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -89,5 +110,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
