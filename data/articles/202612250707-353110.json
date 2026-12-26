@@ -41,7 +41,7 @@
   "vreme 25. decembar 2026"
  ],
  "published": "2026-12-25T06:07:15.789354+00:00",
- "updated": "2026-12-25T23:55:33.006333+00:00",
+ "updated": "2026-12-26T04:24:43.619137+00:00",
  "sources": [
   {
    "name": "N1",
@@ -222,6 +222,12 @@
    "url": "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-temperatura-do-devet-stepeni/",
    "title": "Vreme danas oblačno, temperatura do devet stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4458513-danas-u-srbiji-oblacno-i-hladno-na-jugu-kisa-na-planinama-sneg-na-severu-i-istoku-suncani-intervali",
+   "title": "Danas u Srbiji oblačno i hladno: Na jugu kiša, na planinama sneg, na severu i istoku sunčani intervali",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -254,7 +260,8 @@
   "Dostavljači u Španiji štrajkuju za Božić i Novu godinu",
   "Danas umereno oblačno, na jugu i zapadu ponegde kiša i sneg: Temperatura do devet stepeni",
   "Vremenska prognoza za subotu, 26. decembar: Oblačno, temperatura do devet stepeni",
-  "Vreme danas oblačno, temperatura do devet stepeni"
+  "Vreme danas oblačno, temperatura do devet stepeni",
+  "Danas u Srbiji oblačno i hladno: Na jugu kiša, na planinama sneg, na severu i istoku sunčani intervali"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -289,7 +296,7 @@
    }
   }
  },
- "novo_od_pisanja": 2,
+ "novo_od_pisanja": 3,
  "boost": 1.6,
  "prepisano": "2026-12-25T23:25:44.451876+00:00",
  "verzija": 4

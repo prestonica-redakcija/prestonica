@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://nova.rs/magazin/vremenska-prognoza/vremeska-prognoza-za-ponedeljak-21-decembar/": "2026-12-21T04:21:45.378913+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4455222-danas-veoma-toplo-ali-i-kisovito-ocekuju-se-olujni-udari-vetra-temperatura-do-20-stepeni": "2026-12-21T04:21:45.378913+00:00",
-  "https://www.espreso.co.rs/vesti/drustvo/1635886/vremenska-prognoza-za-21-decembar-2026": "2026-12-21T04:21:45.378913+00:00",
-  "https://www.kurir.rs/vesti/srbija/10197502/besplatni-pregledi-u-subotici-nastavljaju-se-u-februaru": "2026-12-21T04:21:45.378913+00:00",
   "https://www.kurir.rs/vesti/beograd/10197732/gde-danas-dati-krv-spisak-lokacija-i-radno-vreme-u-srbiji": "2026-12-21T04:36:47.578407+00:00",
   "https://www.espreso.co.rs/vesti/beograd/1635870/iskljucenja-struje-u-beogradu-21-decembra-2026": "2026-12-21T04:36:47.578407+00:00",
   "https://www.kurir.rs/vesti/srbija/10197522/zimski-festival-u-loznici": "2026-12-21T04:51:46.064758+00:00",
@@ -9983,7 +9979,8 @@
   "https://www.telegraf.rs/vesti/svet/4458469-arakci-iran-se-protivi-prisustvu-sad-u-centralnoj-aziji-i-na-kavkazu": "2026-12-26T03:54:43.862181+00:00",
   "https://www.tanjug.rs/svet/drustvo/309560/zemljotres-jacine-55-stepeni-pogodio-indonezanski-region-sulavesi/vest": "2026-12-26T03:54:43.862181+00:00",
   "https://www.b92.net/info/svet/296844/zemljotres-jacine-55-stepeni-pogodio-indonezanski-region-sulavesi/vest": "2026-12-26T03:54:43.862181+00:00",
-  "https://www.euronews.rs/biznis/biznis-vesti/258249/srednji-kurs-dinara-za-evro/vest": "2026-12-26T04:10:00.251508+00:00"
+  "https://www.euronews.rs/biznis/biznis-vesti/258249/srednji-kurs-dinara-za-evro/vest": "2026-12-26T04:10:00.251508+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4458513-danas-u-srbiji-oblacno-i-hladno-na-jugu-kisa-na-planinama-sneg-na-severu-i-istoku-suncani-intervali": "2026-12-26T04:24:43.619137+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9994,12 +9991,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-25T13:16+00:00",
-   "novih": 5,
-   "ukupno": 16346,
-   "sekundi": 550.5
-  },
   {
    "vreme": "2026-12-25T13:31+00:00",
    "novih": 9,
@@ -10353,6 +10344,12 @@
    "novih": 0,
    "ukupno": 16603,
    "sekundi": 365.2
+  },
+  {
+   "vreme": "2026-12-26T04:30+00:00",
+   "novih": 0,
+   "ukupno": 16603,
+   "sekundi": 350.9
   }
  ],
  "licnosti_foto": {
@@ -13768,7 +13765,7 @@
    "slug": "zasto-je-otpad-iz-barica-opasan-u0urop980qw"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -103441,6 +103438,10 @@
   "fokus:https://images.unsplash.com/photo-1664896362010-3aaed5340512?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZWFydGhxdWFrZSUyMEluZG9uZXNpYSUyMFN1bGF3ZXNpfGVufDF8MHx8fDE3OTgyNTczMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798257334.250784,
    "f": null
+  },
+  "medij:https://www.euronews.rs/biznis/biznis-vesti/258249/srednji-kurs-dinara-za-evro/vest": {
+   "t": 1798259082.567038,
+   "k": null
   }
  },
  "x_objave": {
@@ -120042,7 +120043,7 @@
   "yt": "LiC7PtzgKA4",
   "live": "none",
   "naslov": "Konferencija za novinare narodne poslanice prof. dr Aleksandre Ilić 24.12.2026.",
-  "provereno": "2026-12-26T04:11:24.353163+00:00",
+  "provereno": "2026-12-26T04:25:36.455782+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-24T21:33:57+00:00",
