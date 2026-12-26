@@ -62,18 +62,21 @@
  "hidden": false,
  "score_at_pub": 1.81,
  "image": {
-  "src": "foto/beograd-ada.jpg",
-  "credit": "Pexels / Boris Hamer",
+  "src": "https://images.unsplash.com/photo-1739301679780-fe9f807fd499?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGFyZW5hJTIwR3JlZWNlfGVufDF8MHx8fDE3OTc4MDcyMjF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Dimitris Asproloupos",
   "ilustracija": true,
-  "local": true,
-  "fokus": null,
+  "local": false,
+  "alt": "Košarkaška dvorana, ilustracija",
+  "link": "https://unsplash.com/@dimaspros",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2603.0,
+   "w": 1600,
+   "h": 1199,
+   "ostrina": 1187.2,
    "razlog": ""
-  }
+  },
+  "fokus": null,
+  "osoba": ""
  },
  "provera": [
   {
