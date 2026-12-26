@@ -114,7 +114,7 @@
     {% if teme %}
     <div class="panel">
       <div class="panel-h"><span class="shead-dot"></span><h2>Teme dana</h2></div>
-      <div class="tags">{% for t in teme %}<a class="tag" href="{{ root }}pretraga.html?q={{ t|urlencode }}">{{ t }}</a>{% endfor %}</div>
+      <div class="tags">{% for t in stalne %}<a class="tag tag-tema" href="{{ root }}{{ t.url }}">{{ t.naziv }}</a>{% endfor %}{% for t in teme %}<a class="tag" href="{{ root }}pretraga.html?q={{ t|urlencode }}">{{ t }}</a>{% endfor %}</div>
     </div>
     {% endif %}
     {% if w.kurs %}

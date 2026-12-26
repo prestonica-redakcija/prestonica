@@ -202,6 +202,7 @@
         {% for k, naziv, nalog in [('instagram','Instagram','@prestonica.rs'),('youtube','YouTube','@prestonica'),('x','X','@Prestonicars'),('tiktok','TikTok','@prestonica.rs'),('facebook','Facebook','Prestonica'),('linkedin','LinkedIn','Prestonica')] %}
         {% if mr[k] %}<li><a class="f5-s f5-s-{{ k }}" href="{{ mr[k] }}" target="_blank" rel="noopener me" aria-label="{{ naziv }} {{ nalog }}">{{ ico(k, 18) }}<span><b>{{ naziv }}</b><small>{{ nalog }}</small></span></a></li>{% endif %}
         {% endfor %}
+        <li><a class="f5-s" href="https://www.google.com/preferences/favorites?q=prestonica.rs" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><span><b>Google</b><small>u omiljene</small></span></a></li>
         <li><a class="f5-s f5-s-rss" href="{{ root }}feed.xml" aria-label="RSS">{{ ico('rss', 18) }}<span><b>RSS</b><small>sve vesti</small></span></a></li>
       </ul>
     </div>

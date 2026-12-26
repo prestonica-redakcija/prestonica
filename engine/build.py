@@ -18,7 +18,7 @@ from markupsafe import Markup
 from PIL import Image
 
 from .fokus import stil as _fokus_stil
-from . import kopije, pravila, rank, tisina, widgets
+from . import kopije, pravila, rank, teme as teme_strane, tisina, widgets
 from .config import Config
 from .cluster import COMMON as _COMMON
 from .util import age_hours, fold, google_naslov, now_utc, broken_body, paragraphs, parse_iso, quotes, slugify, sr_date, stems
@@ -87,6 +87,14 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
 
     by_score = sorted(visible, key=lambda a: -a["_score"])
     by_date = sorted(visible, key=lambda a: a["published"], reverse=True)
+    # stalne strane po temama: tema bez nijednog teksta nema stranu, pa nema ni linka ka njoj
+    stalne = []
+    for t in teme_strane.ucitaj(cfg):
+        t["items"] = [a for a in by_date if teme_strane.pripada(t, a)]
+        if t["items"]:
+            stalne.append(t)
+            for a in t["items"]:
+                a.setdefault("_teme", []).append({"naziv": t["naziv"], "url": t["url"]})
     window = float(cfg.limiti.get("dana_na_naslovnoj", 2)) * 24
     recent = za_naslovnu(by_score, pins, window)
 
@@ -269,7 +277,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     nas_video = next((v for v in videos if v.get("nas") and age_hours(v["published"]) < 48), None)
     ostali_v = [v for v in videos if v is not nas_video]
     render("index.html", "index.html", hero=hero, top=top, sections=sections, opinion=opinion,
-           latest=by_date[:12], teme=teme, active="naslovna", title=None, videos=ostali_v[:4],
+           latest=by_date[:12], teme=teme, stalne=stalne, active="naslovna", title=None, videos=ostali_v[:4],
            nas_video=nas_video, xnaslovna=_x_home(xposts),
            sk=_sks, sk_dan=_sk_dan, sk_vesti=[a for a in _ski["vesti"] if age_hours(a["published"]) < 30][:5], sk_snimci=_ski["snimci"][:3])
     if videos:
@@ -328,6 +336,12 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
             render("section.html", "beograd.html", key="beograd", meta={"naziv": "Beograd", "boja": "#0d1730",
                    "uvod": (cfg.portal.get("beograd") or {}).get("uvod", "")}, lead=lead_bg, items=[a for a in bg if a is not lead_bg],
                    active="beograd", title=(cfg.portal.get("beograd") or {}).get("seo", "Beograd vesti danas"), latest=by_date[:8])
+
+    for t in stalne:
+        lead_t = max((a for a in t["items"] if age_hours(a["published"]) < 30), key=lambda a: a["_score"], default=t["items"][0])
+        render("tema.html", t["url"], t=t, lead=lead_t, dani=[(sr_date(d), v) for d, v in teme_strane.hronologija([a for a in t["items"] if a is not lead_t], tz)],
+               ld=[{"@type": "ListItem", "position": i + 1, "url": f"https://{cfg.portal.get('domen')}/{a['_url']}", "name": a["headline"]} for i, a in enumerate(t["items"][:20])],
+               ostale=[x for x in stalne if x is not t], active="tema", title=t["seo"], latest=by_date[:8])
 
     an = [a for a in by_date if a["kind"] in ("analiza", "autorski")][:48]
     render("section.html", "analize.html", key="analiza", meta={"naziv": "Analize i stavovi", "boja": "#b98a1e"},
@@ -472,7 +486,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         log.warning("sada.json nije napravljen: %s", e)
 
     _feeds(cfg, out, by_date, [v["_url"] for v in videos] + [v["_url"] for v in stari],
-           lic_mapa)
+           lic_mapa, {t["url"]: t["items"][0]["published"] for t in stalne})
     _produkcija(cfg, out, by_date, state)
     if cfg.portal.get("domen"):
         (out / "CNAME").write_text(cfg.portal["domen"] + "\n")
@@ -768,7 +782,8 @@ def _section_css(cfg: Config) -> str:
             f"\n{dark.replace('.r-', ':root[data-theme=\"dark\"] .r-')}")
 
 
-def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = None, licnosti: list[str] | None = None) -> None:
+def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = None, licnosti: list[str] | None = None,
+           teme: dict[str, str] | None = None) -> None:
     base = f"https://{cfg.portal.get('domen', 'example.org')}/"
     items = []
     for a in arts[:50]:
@@ -783,8 +798,8 @@ def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = N
         encoding="utf-8",
     )
     urls = ["", "beograd.html", "najnovije.html", "uzivo.html", "analize.html", "licnosti.html", "video.html", "skupstina.html"] + (
-        ["skupstina-videoteka.html"] if (out / "skupstina-videoteka.html").exists() else []) +[f"{k}.html" for k in cfg.rubrike] + (licnosti or []) + [a["_url"] for a in arts] + (extra or [])
-    izmena = {a["_url"]: a.get("updated") or a["published"] for a in arts}   # lastmod: Google po njemu zna koju vest da pročita ponovo
+        ["skupstina-videoteka.html"] if (out / "skupstina-videoteka.html").exists() else []) +[f"{k}.html" for k in cfg.rubrike] + (licnosti or []) + list(teme or {}) + [a["_url"] for a in arts] + (extra or [])
+    izmena = {a["_url"]: a.get("updated") or a["published"] for a in arts} | (teme or {})   # lastmod: Google po njemu zna koju vest da pročita ponovo
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{base}{u}</loc>" + (f"<lastmod>{izmena[u]}</lastmod>" if izmena.get(u) else "") + "</url>" for u in urls) + "</urlset>", encoding="utf-8")
