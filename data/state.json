@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4455212-komisije-za-procenu-danas-u-baricu-pocinju-prijave-za-nadoknadu-ocekuje-se-i-struja": "2026-12-21T02:06:33.456902+00:00",
   "https://www.telegraf.rs/vesti/svet/4455161-bundesver-integrisao-ukrajinsko-borbeno-iskustvo-u-novu-doktrinu-kopnenih-snaga": "2026-12-21T03:06:21.098207+00:00",
   "https://www.tanjug.rs/sport/ostali-sportovi/308062/francuski-skijas-azolan-zatrazio-da-mu-se-oduzme-osvojeno-drugo-mesto-u-slalomu/vest": "2026-12-21T03:36:43.032127+00:00",
   "https://www.telegraf.rs/sport/ostali-sportovi/4455192-presedan-skijas-trazio-da-mu-se-oduzme-osvojeno-drugo-mesto": "2026-12-21T03:36:43.032127+00:00",
@@ -9979,7 +9978,8 @@
   "https://biznis.telegraf.rs/info-biz/4458428-americke-akcije-u-porastu-uoci-bozica-dok-se-ocekuje-nastavak-relija-deda-mraza": "2026-12-26T01:10:17.391461+00:00",
   "https://mondo.rs/Sport/Fudbal/a2332036/treneri-vojvodine-posetili-ofk-dif-razvoj-mladih-fudbalera.html": "2026-12-26T01:10:17.391461+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/258140/americki-fond-ulaze-100-miliona-dolara-u-ukrajinu-is-this-co/vest": "2026-12-26T01:25:27.135614+00:00",
-  "https://www.kurir.rs/region/hrvatska/10202117/preporucena-gotovina-100-evra-po-osobi-u-hrvatskoj": "2026-12-26T01:25:27.135614+00:00"
+  "https://www.kurir.rs/region/hrvatska/10202117/preporucena-gotovina-100-evra-po-osobi-u-hrvatskoj": "2026-12-26T01:25:27.135614+00:00",
+  "https://www.telegraf.rs/4458476-sud-u-pristini-produzio-pritvor-devetorici-srba-iz-opstine-zubin-potok": "2026-12-26T02:10:15.945170+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9990,12 +9990,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-25T10:58+00:00",
-   "novih": 3,
-   "ukupno": 16282,
-   "sekundi": 386.3
-  },
   {
    "vreme": "2026-12-25T11:15+00:00",
    "novih": 9,
@@ -10349,6 +10343,12 @@
    "novih": 0,
    "ukupno": 16599,
    "sekundi": 316.4
+  },
+  {
+   "vreme": "2026-12-26T02:17+00:00",
+   "novih": 0,
+   "ukupno": 16599,
+   "sekundi": 451.3
   }
  ],
  "licnosti_foto": {
@@ -14150,11 +14150,11 @@
    },
    "zatrijebacki": {
     "since_id": "2136609475402322073",
-    "t": 1798246601.247471
+    "t": 1798251057.2663898
    },
    "srbininfo": {
     "since_id": "2136587040523419964",
-    "t": 1798246601.247471
+    "t": 1798251057.2663898
    },
    "mfaserbia": {
     "since_id": "2136352923902750975",
@@ -14170,11 +14170,11 @@
    },
    "relativizacija": {
     "since_id": "2136540736686522443",
-    "t": 1798246601.247471
+    "t": 1798251057.2663898
    },
    "seanmilanovic": {
     "since_id": "2136622531033403559",
-    "t": 1798246601.247471
+    "t": 1798251057.2663898
    },
    "masinars": {
     "since_id": "2136536969135955994",
@@ -26769,7 +26769,7 @@
    "brandonbutch": {
     "img": "https://pbs.twimg.com/profile_images/1682124958946738176/3UQwS5gO_200x200.jpg",
     "ime_x": "Brandon Butch",
-    "t": 1797991686.7693
+    "t": 1798251057.2656405
    },
    "gefublokadi": {
     "img": "https://pbs.twimg.com/profile_images/2098342742313095168/i2yVZn89_200x200.jpg",
@@ -119755,7 +119755,7 @@
   "yt": "LiC7PtzgKA4",
   "live": "none",
   "naslov": "Konferencija za novinare narodne poslanice prof. dr Aleksandre Ilić 24.12.2026.",
-  "provereno": "2026-12-26T01:56:11.433782+00:00",
+  "provereno": "2026-12-26T02:12:00.941269+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-24T21:33:57+00:00",
