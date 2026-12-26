@@ -45,17 +45,24 @@
   "radovi na putevima januar 2027"
  ],
  "published": "2026-12-26T13:08:46.234043+00:00",
- "updated": "2026-12-26T13:08:46.234043+00:00",
+ "updated": "2026-12-26T13:23:44.268279+00:00",
  "sources": [
   {
    "name": "Insajder",
    "url": "https://insajder.net/prenosimo/putevi-srbije-obustava-saobracaja-na-putu-mislodin-duboko-ka-beogradu-do-19-casova",
    "title": "Putevi Srbije: Obustava saobraćaja na putu Mislođin – Duboko ka Beogradu do 19 časova",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309647/na-raskrsnici-za-malu-mostanicu-do-19-casova-obustavljen-saobracaj-ka-beogradu/vest",
+   "title": "Na raskrsnici za Malu Moštanicu do 19 časova obustavljen saobraćaj ka Beogradu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Putevi Srbije: Obustava saobraćaja na putu Mislođin – Duboko ka Beogradu do 19 časova"
+  "Putevi Srbije: Obustava saobraćaja na putu Mislođin – Duboko ka Beogradu do 19 časova",
+  "Na raskrsnici za Malu Moštanicu do 19 časova obustavljen saobraćaj ka Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,7 +73,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Obustavljen saobraćaj na putu Mislođin – Duboko ka Beogradu do 19 časova",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1205,
+   "ostrina": 3446.7,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -75,5 +89,7 @@
   "t": "2026-12-26T13:11:33.055391+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

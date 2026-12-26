@@ -3,23 +3,23 @@
  "slug": "beograd-sedmoro-studenata-podnelo-krivicne-prijave-zbog-spijunskog",
  "kind": "vest",
  "section": "drustvo",
- "headline": "Beograd: sedmoro studenata podnelo krivične prijave zbog špijunskog softvera Pegasus i NOVI2",
- "lead": "Sedmoro pripadnika studentskog pokreta podnelo je Višem javnom tužilaštvu u Beogradu krivične prijave protiv nepoznatih lica iz BIA, MUP-a, UKP-a i VBA, kao i protiv odgovornih u kompaniji NSO Group. Povod je sumnja da im je na telefone instaliran špijunski softver, saopštili su studenti.",
+ "headline": "Studenti u Beogradu podneli prijave zbog Pegasusa i NOVI2: traže utvrđivanje odgovornosti",
+ "lead": "Sedmoro pripadnika studentskog pokreta podnelo je Višem javnom tužilaštvu u Beogradu krivične prijave protiv nepoznatih lica iz BIA, MUP-a, UKP-a i VBA, kao i protiv odgovornih u kompaniji NSO Group, zbog sumnje da su im na telefone instalirani špijunski softveri Pegasus i NOVI2. U saopštenju poručuju da „odgovornost za represiju ne sme ostati neutvrđena“, a vest su prenele i N1, Kurir i RTS.",
  "body": [
-  "Prema saopštenju objavljenom na sajtu studenata, koje prenosi N1, prijave su 25. decembra predate Posebnom odeljenju za borbu protiv visokotehnološkog kriminala Višeg javnog tužilaštva u Beogradu. Reč je o dva različita softvera, Pegasusu i NOVI2.",
+  "Prema saopštenju objavljenom na sajtu studenata, prijave su 25. decembra predate Posebnom odeljenju za borbu protiv visokotehnološkog kriminala Višeg javnog tužilaštva u Beogradu. Reč je o dva različita softvera, Pegasusu i NOVI2.",
   "Studenti navode da Pegasus omogućava zaražavanje telefona na daljinu, bez znanja vlasnika, takozvanim „zero-click“ napadom. NOVI2, kako tvrde, instaliran je fizičkim pristupom uređaju dok se telefon nalazio u posedu policije.",
   "Slučajeve su, prema njihovim rečima, forenzički potvrdili SHARE fondacija i Citizen Lab Univerziteta u Torontu, a nalaz o softveru NOVI2 potvrdio je i Security Lab organizacije Amnesty International.",
   "Prijavama je obuhvaćeno pet krivičnih dela: neovlašćeno prikupljanje ličnih podataka, neovlašćeno prisluškivanje i snimanje, pravljenje i unošenje računarskih virusa, neovlašćeni pristup zaštićenom računaru i zloupotreba službenog položaja. Studenti ističu da se sva ona gone po službenoj dužnosti.",
-  "Podsećaju da je u decembru 2024. deset organizacija civilnog društva podnelo zajedničku prijavu zbog softvera NoviSpy protiv novinara i aktivista, ali da podnosiocima, kako kažu, nije poznato da je za dve godine postignut napredak. U oktobru je podneta i prijava u ime studentkinje Jelene Kontić zbog infekcije telefona softverom Pegasus.",
-  "Studenti se pozivaju i na izveštaj SHARE fondacije „Paradoks nadzora: spajver, represija i otpor u Srbiji“, u kom se, kako navode, opisuje i zloupotreba forenzičkog alata Cellebrite UFED za otključavanje telefona pre instalacije špijunskog softvera. Traže da se utvrdi ko je odobravao nabavku i upotrebu ovih alata i koliko je ljudi bilo izloženo nezakonitom nadzoru. U izvoru nema odgovora nadležnih institucija ni kompanije NSO Group na ove navode."
+  "Podsećaju da je u decembru 2024. deset organizacija civilnog društva podnelo zajedničku prijavu zbog softvera NoviSpy protiv novinara i aktivista, ali da podnosiocima, kako kažu, nije poznato da je za dve godine postignut napredak. U oktobru je podneta i prijava u ime studentkinje Jelene Kontić zbog infekcije telefona Pegasusom. Pozivaju se i na izveštaj SHARE fondacije „Paradoks nadzora: spajver, represija i otpor u Srbiji“, u kom se, kako navode, opisuje i zloupotreba alata Cellebrite UFED za otključavanje telefona pre instalacije špijunskog softvera.",
+  "U saopštenju, koje citira Kurir, stoji da promena vlasti sama po sebi ne znači nestanak struktura, opreme i praksi koje su omogućavale nezakonit nadzor. Studenti traže da se istraže svi slučajevi, utvrdi ko je odobravao nabavku i upotrebu ovih alata i koliko je ljudi bilo izloženo nezakonitom nadzoru. U izvorima nema odgovora nadležnih institucija ni kompanije NSO Group na ove navode."
  ],
  "tags": [
-  "špijunski softver",
   "Pegasus",
   "NOVI2",
+  "špijunski softver",
   "krivične prijave",
-  "SHARE fondacija",
-  "nezakoniti nadzor"
+  "studenti",
+  "BIA"
  ],
  "people": [
   "Jelena Kontić"
@@ -41,7 +41,7 @@
   "visokotehnološki kriminal tužilaštvo beograd"
  ],
  "published": "2026-12-26T11:08:25.247670+00:00",
- "updated": "2026-12-26T13:08:46.234043+00:00",
+ "updated": "2026-12-26T13:23:44.268279+00:00",
  "sources": [
   {
    "name": "N1",
@@ -78,6 +78,12 @@
    "url": "https://nova.rs/vesti/drustvo/studenti-podneli-krivicne-prijave-zbog-instaliranih-spijunskih-softvera-u-njihove-telefone/",
    "title": "Studenti podneli krivične prijave zbog instaliranih špijunskih softvera u njihove telefone",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10203395/studenti-podneli-krivicne-prijave-protiv-bia-i-mup-a",
+   "title": "STUDENTI PODNELI KRIVIČNE PRIJAVE PROTIV BIA, MUP, UKP I VBA: \"Odgovornost za represiju ne sme ostati neutvrđena\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -86,7 +92,8 @@
   "SHARE fondacija: Sedam pripadnika studentskog pokreta i rektor Đokić podneli krivične prijave zbog špijuniranja telefona",
   "Špijunski softver na telefonima: Studenti podneli krivične prijave",
   "Studenti u Srbiji prijavili špijuniranje izraelskim softverom Pegasus",
-  "Studenti podneli krivične prijave zbog instaliranih špijunskih softvera u njihove telefone"
+  "Studenti podneli krivične prijave zbog instaliranih špijunskih softvera u njihove telefone",
+  "STUDENTI PODNELI KRIVIČNE PRIJAVE PROTIV BIA, MUP, UKP I VBA: \"Odgovornost za represiju ne sme ostati neutvrđena\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -114,6 +121,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 0,
+ "boost": 1.48,
+ "prepisano": "2026-12-26T13:23:44.268279+00:00",
+ "verzija": 2
 }
