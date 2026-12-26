@@ -38,7 +38,7 @@
   "deficitarna zanimanja srbija"
  ],
  "published": "2026-12-26T20:08:49.519321+00:00",
- "updated": "2026-12-26T20:08:49.519321+00:00",
+ "updated": "2026-12-26T20:26:21.612266+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,11 +51,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4458814-cistaci-prostorija-proslog-meseca-najtrazenije-zanimanje-u-srbiji-raspisano-cak-1212-konkursa-za-zaposlenje",
    "title": "Čistači prostorija prošlog meseca najtraženije zanimanje u Srbiji: Raspisano čak 1212 konkursa za zaposlenje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/258361/najtrazenija-zanimanja-u-srbiji-koje-poslove-nude-firme/vest",
+   "title": "Iznenadićete se ko je najtraženiji na tržištu rada u Srbiji: Programeri tek na drugom mestu, evo gde ima najviše posla",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Nacionalna služba za zapošljavanje: Čistači prostorija najtraženije zanimanje u Srbiji u novembru",
-  "Čistači prostorija prošlog meseca najtraženije zanimanje u Srbiji: Raspisano čak 1212 konkursa za zaposlenje"
+  "Čistači prostorija prošlog meseca najtraženije zanimanje u Srbiji: Raspisano čak 1212 konkursa za zaposlenje",
+  "Iznenadićete se ko je najtraženiji na tržištu rada u Srbiji: Programeri tek na drugom mestu, evo gde ima najviše posla"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,14 +73,21 @@
   "ilustracija": true,
   "local": true,
   "alt": "NSZ: u novembru oglašeno 12.580 slobodnih radnih mesta, najtraženiji čistači prostorija",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 1667.4,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-26T20:12:41.604109+00:00",
-  "n": 1,
+  "t": "2026-12-26T20:26:58.998836+00:00",
+  "n": 2,
   "info": {}
  }
 }

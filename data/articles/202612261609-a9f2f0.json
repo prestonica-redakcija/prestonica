@@ -34,7 +34,7 @@
   "cena goriva srbija januar 2027"
  ],
  "published": "2026-12-26T15:09:22.663742+00:00",
- "updated": "2026-12-26T20:08:49.519321+00:00",
+ "updated": "2026-12-26T20:23:45.384960+00:00",
  "sources": [
   {
    "name": "B92",
@@ -47,10 +47,24 @@
    "url": "https://www.tanjug.rs/ekonomija/srbija/309726/zabrana-izvoza-nafte-i-naftnih-derivata-produzena-do-31-januara/vest",
    "title": "Zabrana izvoza nafte i naftnih derivata produžena do 31. januara",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4458821-vlada-srbije-produzila-zabranu-izvoza-nafte-i-naftnih-derivata-do-31-januara",
+   "title": "Vlada Srbije produžila zabranu izvoza nafte i naftnih derivata do 31. januara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1684569/nafta-naftni-derivati-zabrana-izvoza-vlada-srbije",
+   "title": "Zabrana izvoza nafte i naftnih derivata produžena do 31. januara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Privremena zabrana izvoza nafte produžena do kraja januara",
+  "Zabrana izvoza nafte i naftnih derivata produžena do 31. januara",
+  "Vlada Srbije produžila zabranu izvoza nafte i naftnih derivata do 31. januara",
   "Zabrana izvoza nafte i naftnih derivata produžena do 31. januara"
  ],
  "author": "Redakcija Prestonice",
@@ -79,6 +93,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
