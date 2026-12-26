@@ -40,7 +40,7 @@
   "magla vožnja upozorenje amss"
  ],
  "published": "2026-12-25T18:24:20.894144+00:00",
- "updated": "2026-12-25T21:30:17.471168+00:00",
+ "updated": "2026-12-26T07:54:00.409976+00:00",
  "sources": [
   {
    "name": "N1",
@@ -59,12 +59,19 @@
    "url": "https://beta.rs/content/258352-amss-praznicni-talas-pojacanog-saobracaja-za-vikend-dostize-vrhunac",
    "title": "AMSS: Praznični talas pojačanog saobraćaja za vikend dostiže vrhunac",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/pojacan-saobracaj-pred-praznike-gde-su-najvece-guzve/",
+   "title": "Pojačan saobraćaj pred praznike: Gde su najveće gužve",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "AMSS: Praznični talas pojačanog saobraćaja za vikend dostiže vrhunac",
   "AMSS: Praznični talas pojačanog saobraćaja za vikend dostiže vrhunac",
-  "AMSS: Praznični talas pojačanog saobraćaja za vikend dostiže vrhunac"
+  "AMSS: Praznični talas pojačanog saobraćaja za vikend dostiže vrhunac",
+  "Pojačan saobraćaj pred praznike: Gde su najveće gužve"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,6 +108,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

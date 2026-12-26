@@ -42,7 +42,7 @@
   "eksplozija barič danas"
  ],
  "published": "2026-12-26T07:38:54.537342+00:00",
- "updated": "2026-12-26T07:38:54.537342+00:00",
+ "updated": "2026-12-26T07:54:00.409976+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -55,11 +55,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4458577-nastavlja-se-procena-stete-nakon-eksplozije-u-baricu-oko-60-objekata-privremeno-ili-potpuno-neupotrebljivo",
    "title": "Nastavlja se procena štete nakon eksplozije u Bariču: Oko 60% objekata privremeno ili potpuno neupotrebljivo",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1636872/danas-se-nastavlja-procena-stete-nakon-eksplozije-u-baricu",
+   "title": "Danas se nastavlja procena štete nakon eksplozije u Bariču: Oko 60% objekata privremeno ili potpuno neupotrebljivo",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "ČAK 60 ODSTO OBJEKATA U BARIČU NEUPOTREBLJIVO: Stravične posledice eksplozije u Prvoj iskri, nastavlja se utvrđivanje štete",
-  "Nastavlja se procena štete nakon eksplozije u Bariču: Oko 60% objekata privremeno ili potpuno neupotrebljivo"
+  "Nastavlja se procena štete nakon eksplozije u Bariču: Oko 60% objekata privremeno ili potpuno neupotrebljivo",
+  "Danas se nastavlja procena štete nakon eksplozije u Bariču: Oko 60% objekata privremeno ili potpuno neupotrebljivo"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,7 +77,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Barič posle eksplozije u Prvoj iskri: 984 objekta bezbedna, oko 60 odsto neupotrebljivo",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1205,
+   "ostrina": 3446.7,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "sz1PmvkgA-Y",
@@ -94,5 +108,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
