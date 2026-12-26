@@ -169,7 +169,8 @@ izborna_tisina:
 
 # Komentari (Hyvor Talk, uz odobrenje redakcije). Prazno = komentari isključeni.
 komentari:
-  hyvor_website_id: "16803"
+  # 26.12.2026: Hyvor licenca je istekla i ispod svakog članka je stajala crvena greška. Za povratak komentara vratiti "16803".
+  hyvor_website_id: ""
 
 # Telegram: tvoj privatni kanal za unos tekstova i komandi (vidi README)
 telegram:
