@@ -39,7 +39,7 @@
   "zimska služba putevi srbije"
  ],
  "published": "2026-12-25T06:22:31.949378+00:00",
- "updated": "2026-12-25T18:09:26.937234+00:00",
+ "updated": "2026-12-26T06:24:08.553318+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-snega-na-kolovozu-ima-na-teritoriji-ivanjice-krusevca-i-vranja/",
    "title": "Putevi Srbije: Snega na kolovozu ima na teritoriji Ivanjice, Kruševca i Vranja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4458565-sneg-oko-ivanjice-krusevca-i-vranja-odroni-kod-zajecara-detaljno-stanje-na-putevima-u-srbiji",
+   "title": "Sneg oko Ivanjice, Kruševca i Vranja, odroni kod Zaječara: Detaljno stanje na putevima u Srbiji",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Putevi prohodni, raskvašeni sneg samo na pojedinim deonicama kod Ivanjice i Vranja",
   "Putevi prohodni, raskvašeni sneg samo na pojedinim deonicama kod Ivanjice i Vranja",
-  "Putevi Srbije: Snega na kolovozu ima na teritoriji Ivanjice, Kruševca i Vranja"
+  "Putevi Srbije: Snega na kolovozu ima na teritoriji Ivanjice, Kruševca i Vranja",
+  "Sneg oko Ivanjice, Kruševca i Vranja, odroni kod Zaječara: Detaljno stanje na putevima u Srbiji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

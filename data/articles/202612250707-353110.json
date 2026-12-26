@@ -41,7 +41,7 @@
   "vreme 25. decembar 2026"
  ],
  "published": "2026-12-25T06:07:15.789354+00:00",
- "updated": "2026-12-26T06:09:16.587228+00:00",
+ "updated": "2026-12-26T06:24:08.553318+00:00",
  "sources": [
   {
    "name": "N1",
@@ -246,6 +246,18 @@
    "url": "https://n1info.rs/vesti/prvi-dan-vikenda-donosi-pretezno-oblacno-vreme-temperatura-do-devet-stepeni/",
    "title": "Prvi dan vikenda donosi pretežno oblačno vreme: Temperatura do devet stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309565/danas-oblacno-ponegde-sa-slabim-padavinama-najvisa-temperatura-devet-stepeni/vest",
+   "title": "Danas oblačno, ponegde sa slabim padavinama, najviša temperatura devet stepeni",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/zanimljivosti/sudoku/4455731-sudoku-za-subotu-26122026",
+   "title": "Sudoku za subotu 26.12.2026.",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -282,7 +294,9 @@
   "Danas u Srbiji oblačno i hladno: Na jugu kiša, na planinama sneg, na severu i istoku sunčani intervali",
   "Za Novu godinu 13 stepeni, a za Božić moguć sneg: Meteorolog otkriva kakvo nas vreme očekuje, 2027. mogla bi da bude najtoplija godina",
   "DANAS OBLAČNO I HLADNIJE VREME U SRBIJI! Padaće KIŠA, a evo kada možemo da očekujemo prve pahulje",
-  "Prvi dan vikenda donosi pretežno oblačno vreme: Temperatura do devet stepeni"
+  "Prvi dan vikenda donosi pretežno oblačno vreme: Temperatura do devet stepeni",
+  "Danas oblačno, ponegde sa slabim padavinama, najviša temperatura devet stepeni",
+  "Sudoku za subotu 26.12.2026."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -317,7 +331,7 @@
    }
   }
  },
- "novo_od_pisanja": 2,
+ "novo_od_pisanja": 4,
  "boost": 1.6,
  "prepisano": "2026-12-26T05:54:19.057542+00:00",
  "verzija": 5

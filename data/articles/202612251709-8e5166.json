@@ -39,7 +39,7 @@
   "gsp izmene linija 26. decembar"
  ],
  "published": "2026-12-25T16:09:54.689877+00:00",
- "updated": "2026-12-25T23:55:33.006333+00:00",
+ "updated": "2026-12-26T06:24:08.553318+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -58,12 +58,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458533-linija-19-menja-trasu-do-30-marta-naredne-godine",
    "title": "Linija 19 u Kragujevcu menja trasu do 30. marta naredne godine",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4458420-danas-i-sutra-izmene-u-javnom-prevozu-zbog-radova-u-bulevaru-mihajla-pupina",
+   "title": "Danas i sutra izmene u javnom prevozu zbog radova u Bulevaru Mihajla Pupina",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Sutra izmene javnog prevoza zbog radova u Bulevaru Mihajla Pupina",
   "IZMENE LINIJA JAVNOG PREVOZA NA NOVOM BEOGRADU: Više autobusa menja trase zbog radova u Bulevaru Mihajla Pupina",
-  "Linija 19 u Kragujevcu menja trasu do 30. marta naredne godine"
+  "Linija 19 u Kragujevcu menja trasu do 30. marta naredne godine",
+  "Danas i sutra izmene u javnom prevozu zbog radova u Bulevaru Mihajla Pupina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
