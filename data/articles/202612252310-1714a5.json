@@ -38,7 +38,7 @@
   "nagrada za studente sa najvišim prosekom 30.000 dinara"
  ],
  "published": "2026-12-25T22:10:42.215145+00:00",
- "updated": "2026-12-25T22:25:51.093245+00:00",
+ "updated": "2026-12-26T00:25:27.267063+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -61,17 +61,18 @@
  "hidden": false,
  "score_at_pub": 1.903,
  "image": {
-  "src": "foto/uprava-zgrada.jpg",
-  "credit": "Wikimedia Commons / Artemco / CC-BY-SA-4.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Blick_%C3%BCber_Vranje.jpg/1280px-Blick_%C3%BCber_Vranje.jpg",
+  "credit": "Wikimedia Commons / Elmie / CC0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Vranje nagrađuje najbolje studente do 30.000 dinara, prvoj bebi u 2027. godini 100.000",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Vranje.jpg",
+  "alt": "Pogled na Vranje",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 1154.0,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 0,
    "razlog": ""
   }
  },

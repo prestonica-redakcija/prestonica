@@ -38,7 +38,7 @@
   "srbija rusija prijateljske utakmice rukomet"
  ],
  "published": "2026-12-25T22:41:00.568822+00:00",
- "updated": "2026-12-25T22:55:48.741905+00:00",
+ "updated": "2026-12-26T00:25:27.267063+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -61,17 +61,18 @@
  "hidden": false,
  "score_at_pub": 2.554,
  "image": {
-  "src": "foto/studio-mikrofon.jpg",
-  "credit": "Pexels",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Serbia_vs._Sweden.jpg/1280px-Serbia_vs._Sweden.jpg",
+  "credit": "Wikimedia Commons / Guillaume Baviere / CC BY 2.0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Rukometaši Srbije na Svetskom prvenstvu ciljaju četvrtfinale i olimpijske kvalifikacije",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Serbia_vs._Sweden.jpg",
+  "alt": "Rukometaši Srbije u utakmici protiv Švedske, arhiva",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 931,
-   "ostrina": 835.2,
+   "w": 1280,
+   "h": 944,
+   "ostrina": 0,
    "razlog": ""
   }
  },
