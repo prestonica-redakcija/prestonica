@@ -9980,7 +9980,11 @@
   "https://www.telegraf.rs/vesti/beograd/4458422-delovi-palilule-i-vozdovca-u-ponedeljak-bez-vode": "2026-12-26T02:40:04.196232+00:00",
   "https://www.telegraf.rs/sport/fudbal/4458442-otvoren-prvi-muzej-kosarke-u-srbiji-i-regionu": "2026-12-26T03:10:00.272402+00:00",
   "https://www.telegraf.rs/sport/fudbal/4458392-buendija-nece-nigde-ostaje-u-birmingemu": "2026-12-26T03:10:00.272402+00:00",
-  "https://www.kurir.rs/sport/fudbal/10202545/emilijano-buendija-produzio-ugovor-sa-aston-vilom": "2026-12-26T03:10:00.272402+00:00"
+  "https://www.kurir.rs/sport/fudbal/10202545/emilijano-buendija-produzio-ugovor-sa-aston-vilom": "2026-12-26T03:10:00.272402+00:00",
+  "https://www.euronews.rs/svet/fokus/258220/arakci-iran-protiv-prisustva-sad-na-kavkazu/vest": "2026-12-26T03:54:43.862181+00:00",
+  "https://www.telegraf.rs/vesti/svet/4458469-arakci-iran-se-protivi-prisustvu-sad-u-centralnoj-aziji-i-na-kavkazu": "2026-12-26T03:54:43.862181+00:00",
+  "https://www.tanjug.rs/svet/drustvo/309560/zemljotres-jacine-55-stepeni-pogodio-indonezanski-region-sulavesi/vest": "2026-12-26T03:54:43.862181+00:00",
+  "https://www.b92.net/info/svet/296844/zemljotres-jacine-55-stepeni-pogodio-indonezanski-region-sulavesi/vest": "2026-12-26T03:54:43.862181+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9991,12 +9995,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-25T12:47+00:00",
-   "novih": 10,
-   "ukupno": 16335,
-   "sekundi": 593.0
-  },
   {
    "vreme": "2026-12-25T13:01+00:00",
    "novih": 6,
@@ -10350,6 +10348,12 @@
    "novih": 0,
    "ukupno": 16601,
    "sekundi": 473.9
+  },
+  {
+   "vreme": "2026-12-26T04:03+00:00",
+   "novih": 2,
+   "ukupno": 16603,
+   "sekundi": 527.3
   }
  ],
  "licnosti_foto": {
@@ -13896,23 +13900,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "bibislav": {
     "since_id": "2135508670427578514",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "savomanojlovic": {
     "since_id": "2136374820983964035",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "zdravkoponos": {
     "since_id": "2134972393378484514",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "pavlegrbovic": {
     "since_id": "2136570675082965026",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "avucic": {
     "since_id": "2136443605329854563",
@@ -13928,7 +13932,7 @@
    },
    "sns_srbija": {
     "since_id": "2136560983871230367",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "vlada_srbije": {
     "since_id": null,
@@ -13988,7 +13992,7 @@
    },
    "acasapic": {
     "since_id": null,
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "borkostef": {
     "since_id": "2136473810870153632",
@@ -14000,11 +14004,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2136520770377457693",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
@@ -14012,15 +14016,15 @@
    },
    "srdjanmil037": {
     "since_id": "2136517451122663884",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "zoranlutovac": {
     "since_id": "2136467224919457948",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "pajticbojan": {
     "since_id": "2135031117182894304",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "n_zelenovic": {
     "since_id": "2136532153290654175",
@@ -14028,35 +14032,35 @@
    },
    "boskoobradovic": {
     "since_id": "2136109117542441285",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "sasaradulovich": {
     "since_id": "2136385660487340511",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "zaklina_prva": {
     "since_id": "2136082429882646752",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "stevanoccrp": {
     "since_id": "2135724913881235503",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "igorbrakus": {
     "since_id": "2130814483782148326",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "radoholicar": {
     "since_id": "2136195146538438954",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "borakonj": {
     "since_id": "2136469671821902303",
@@ -14064,7 +14068,7 @@
    },
    "narodnipokrets": {
     "since_id": "2136380085657592114",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "direktnors": {
     "since_id": "2136520497810833470",
@@ -14096,11 +14100,11 @@
    },
    "tvnova_s": {
     "since_id": "2136560208860053993",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "srdjan_nogo": {
     "since_id": "2136597606264361170",
@@ -14112,7 +14116,7 @@
    },
    "etfblokada": {
     "since_id": "2136507264613900706",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "nastraninaroda": {
     "since_id": "2136536554357068110",
@@ -14160,11 +14164,11 @@
    },
    "mfaserbia": {
     "since_id": "2136352923902750975",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "izlaz_dot_com": {
     "since_id": "2136581486002225437",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "tihinavezi": {
     "since_id": "2135516887580819647",
@@ -14184,7 +14188,7 @@
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -14204,55 +14208,55 @@
    },
    "tahirtblo": {
     "since_id": "2135119134606192805",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "brandonbutch": {
     "since_id": "2135562399868489860",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "blokadahf": {
     "since_id": null,
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "blokada_mfub": {
     "since_id": "2133879962079818178",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "blokadamatf": {
     "since_id": null,
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "blokadaraf": {
     "since_id": "2136560230309724290",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "mz_novog_sada": {
     "since_id": "2136475512583209417",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "platformazasrb": {
     "since_id": "2136553624226693479",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "_m_a_r_i_j_a_a_": {
     "since_id": "2136589777906651404",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "0xlooopy": {
     "since_id": "2136587795502137580",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    },
    "nismoisti_x": {
     "since_id": "2136395071440236568",
-    "t": 1798252853.0712736
+    "t": 1798257344.2945137
    }
   },
   "posts": [
@@ -103404,6 +103408,38 @@
   "fokus:https://images.unsplash.com/photo-1615105424935-6a91165dea7d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8QXN0b24lMjBWaWxsYSUyMGZvb3RiYWxsJTIwc3RhZGl1bSUyMEJpcm1pbmdoYW18ZW58MXwwfHx8MTc5ODI1NDY0Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798254646.990806,
    "f": null
+  },
+  "t:centralna azija": {
+   "t": 1798257317.5883832,
+   "items": []
+  },
+  "kvalitet:https://images.unsplash.com/photo-1577701122197-c9607038bd90?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Q2F1Y2FzdXMlMjBtb3VudGFpbnMlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5ODI1NzMxN3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798257318.6597898,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 1377.8,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1577701122197-c9607038bd90?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Q2F1Y2FzdXMlMjBtb3VudGFpbnMlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5ODI1NzMxN3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798257318.7991831,
+   "f": null
+  },
+  "kvalitet:https://images.unsplash.com/photo-1664896362010-3aaed5340512?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZWFydGhxdWFrZSUyMEluZG9uZXNpYSUyMFN1bGF3ZXNpfGVufDF8MHx8fDE3OTgyNTczMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798257334.1482732,
+   "q": {
+    "ok": true,
+    "w": 1600,
+    "h": 1067,
+    "ostrina": 2002.1,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1664896362010-3aaed5340512?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZWFydGhxdWFrZSUyMEluZG9uZXNpYSUyMFN1bGF3ZXNpfGVufDF8MHx8fDE3OTgyNTczMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798257334.250784,
+   "f": null
   }
  },
  "x_objave": {
@@ -120005,7 +120041,7 @@
   "yt": "LiC7PtzgKA4",
   "live": "none",
   "naslov": "Konferencija za novinare narodne poslanice prof. dr Aleksandre Ilić 24.12.2026.",
-  "provereno": "2026-12-26T03:41:16.105934+00:00",
+  "provereno": "2026-12-26T03:56:52.350907+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-24T21:33:57+00:00",
