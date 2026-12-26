@@ -46,17 +46,24 @@
   "izborna tišina"
  ],
  "published": "2026-12-26T23:24:15.241429+00:00",
- "updated": "2026-12-26T23:24:15.241429+00:00",
+ "updated": "2026-12-26T23:39:20.618293+00:00",
  "sources": [
   {
    "name": "Beta",
    "url": "https://beta.rs/content/258386-srbija-danas-bira-predsednika-pravo-glasa-ima-6-448-150-gradana",
    "title": "Srbija danas bira predsednika, pravo glasa ima 6.448.150 građana",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10203805/danas-su-u-srbiji-predsednicki-izbori",
+   "title": "DANAS SU U SRBIJI PREDSEDNIČKI IZBORI! Sve što treba da znate o glasanju - 3 kandidata, 6.448.150 birača, 8.307 biračkih mesta...",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Srbija danas bira predsednika, pravo glasa ima 6.448.150 građana"
+  "Srbija danas bira predsednika, pravo glasa ima 6.448.150 građana",
+  "DANAS SU U SRBIJI PREDSEDNIČKI IZBORI! Sve što treba da znate o glasanju - 3 kandidata, 6.448.150 birača, 8.307 biračkih mesta..."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -67,7 +74,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Predsednički izbori u Srbiji: pravo glasa ima 6.448.150 birača, birališta rade od 7 do 20",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1088,
+   "ostrina": 4469.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -76,5 +90,7 @@
   "t": "2026-12-26T23:25:35.388441+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
