@@ -57,9 +57,24 @@ class Slike(unittest.TestCase):
         self.assertTrue(img["local"])
         self.assertFalse(img.get("osoba"))
 
-    def test_prava_fotografija_sa_naloga_i_dalje_ima_prednost(self):
+    def test_ni_fotografija_sa_naloga_ne_dobija_ime(self):
         self.im.set_xposts([objava("Aleksandar Vučić", "avucic", THUMB, FOTO)])
-        self.assertEqual(self.im.choose(self.a, {})["src"], FOTO)
+        img = self.im.choose(self.a, {})
+        self.assertEqual((img["src"], img["osoba"]), (PORTRET, "Aleksandar Vučić"))
+        # fotografija ima prednost nad sličicom videa, i čeka urednika bez imena
+        self.assertEqual((self.a["slika_predlog"]["src"], self.a["slika_predlog"]["osoba"]), (FOTO, ""))
+
+    def test_nalog_institucije_iz_naslova(self):
+        self.im.set_xposts([objava("CRTA", "CRTArs", FOTO)])
+        img = self.im.choose(vest("Crta o izborima: promene su vidljive"), {})
+        self.assertEqual((img["src"], img["osoba"]), (FOTO, ""))
+
+    def test_obicna_rec_u_naslovu_nije_nalog(self):
+        self.im.set_xposts([objava("Mašina", "MasinaRS", FOTO)])
+        a = vest("Kralj Čarls: saosećanje razlikuje ljude od mašina", "svet", osobe=["Čarls Treći"])
+        self.assertNotEqual(self.im.choose(a, {})["src"], FOTO)
+        a = vest("Kralj Čarls: čovek nije mašina", "svet", osobe=["Čarls Treći"])
+        self.assertNotEqual(self.im.choose(a, {})["src"], FOTO)
 
     def test_urednikova_potvrda_ostaje(self):
         self.a["image"] = {"src": THUMB, "osoba": "Aleksandar Vučić", "izvor_x": True}

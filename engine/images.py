@@ -129,6 +129,14 @@ class Images:
         """Sličica video snimka sa X-a (amplify_video_thumb, ext_tw_video_thumb, tweet_video_thumb), a ne fotografija."""
         return "video_thumb" in src
 
+    @staticmethod
+    def _kao_naziv(ime: str, a: dict) -> bool:
+        """Naziv naloga od jedne reči stoji u naslovu kao ime, a ne kao obična reč: kartica portala Mašina
+        otišla je 25.12.2026. na vest o kralju Čarlsu zbog reči "mašina" u naslovu (P14)."""
+        if len(fold(ime).split()) > 1:
+            return True
+        return any(w[0].isupper() and fold(w) == fold(ime) for w in re.findall(r"\w+", a.get("headline", "")))
+
     def _x_photo(self, a: dict, avoid: set[str]) -> dict | None:
         """Fotografija iz objave samog aktera na X-u.
 
@@ -136,9 +144,11 @@ class Images:
         slika ne može da pripada drugom čoveku istog prezimena. Uz sliku uvek ide
         potpis čiji je nalog.
 
-        Sličica videa nije dokaz ko je na njoj (P12, Daniel 23.12.2026): 11 od 41 u decembru nije prikazivalo
-        osobu čije je ime nosilo. Uz naslov sa osobom zato ne ide sama na vest, nego čeka urednika u polju
-        slika_predlog. Urednik je pogleda i, ako je na njoj ta osoba, prepiše je u image i doda "osoba"."""
+        Nalog osobe nije dokaz ko je na slici: 11 od 41 sličice videa u decembru nije prikazivalo osobu čije je
+        ime nosilo (P12, Daniel 23.12.2026), a ni obična fotografija nije pouzdana, npr. snimak ekrana portala uz
+        vest o Mariniki Tepić (P14, Daniel 25.12.2026). Uz naslov sa osobom zato nijedna slika sa X-a ne ide sama
+        na vest, nego čeka urednika u polju slika_predlog. Urednik je pogleda i, ako je na njoj ta osoba, prepiše
+        je u image i doda "osoba". Fotografija ima prednost nad sličicom videa."""
         if not getattr(self, "xposts", None):
             return None
         # Daniel 19.12.2026: slika sa X-a samo sa naloga GLAVNE osobe naslova, ili institucije/stranke
@@ -155,22 +165,25 @@ class Images:
                 continue
             if glavna and slika_odgovara(ime, a):
                 kandidati.append(p)
-            elif fold(ime) not in ljudi and len(fold(ime)) >= 3 and f" {fold(ime)} " in naslov and not glavna:
+            elif fold(ime) not in ljudi and len(fold(ime)) >= 3 and f" {fold(ime)} " in naslov and not glavna \
+                    and self._kao_naziv(ime, a):
                 kandidati.append(p)   # nalog institucije ili stranke iz naslova, vest bez glavne osobe
         kandidati.sort(key=lambda p: p.get("published", ""), reverse=True)
+        predlozi = []
         for p in kandidati:
             for src in p["slike"]:
                 if src in avoid:
                     continue
                 img = {"src": src, "credit": f"Foto: @{p.get('x', '')} / X", "ilustracija": False,
                        "local": False, "link": f"https://x.com/{p.get('x', '')}/status/{p.get('id', '')}",
-                       "osoba": glavna if glavna and slika_odgovara(str(p.get("ime", "")), a) else "", "izvor_x": True,
+                       "osoba": "", "izvor_x": True,
                        "objavljeno": p.get("published", "")}
-                if glavna and self._iz_videa(src):
-                    if "slika_predlog" not in a and not self.pravila.zabranjena(img):
-                        a["slika_predlog"] = {**img, "osoba": ""}
-                    continue
-                return img
+                if not glavna:
+                    return img
+                if not self.pravila.zabranjena(img):
+                    predlozi.append(img)
+        if predlozi and "slika_predlog" not in a:
+            a["slika_predlog"] = min(predlozi, key=lambda i: self._iz_videa(i["src"]))
         return None
 
     def _person_photo(self, name: str, avoid: set[str]) -> dict | None:
