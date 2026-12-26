@@ -42,7 +42,7 @@
   "francuska tužilaštvo bobinji"
  ],
  "published": "2026-12-25T21:11:00.157409+00:00",
- "updated": "2026-12-26T06:39:12.507239+00:00",
+ "updated": "2026-12-26T15:54:39.078342+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,12 +61,26 @@
    "url": "https://www.telegraf.rs/vesti/svet/4458564-osumnjiceni-za-bacanje-beba-bliznakinja-kroz-prozor-u-pantenu-danas-pred-sudijom",
    "title": "Osumnjičeni za bacanje beba bliznakinja kroz prozor u Pantenu danas pred sudijom",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/hronika/309680/pariz-muskarac-i-zvanicno-optuzen-za-ubistvo-nakon-sto-je-bacio-dve-bebe-kroz-prozor/vest",
+   "title": "Pariz: Muškarac i zvanično optužen za ubistvo nakon što je bacio dve bebe kroz prozor",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/planeta/10203538/muskarac-optuzen-za-ubistvo-bacio-bebe-kroz-prozor",
+   "title": "MUŠKARAC I ZVANIČNO OPTUŽEN ZA UBISTVO: Tromesečne bliznakinje bacio kroz prozor sa trećeg sprata, jedna beba preminula, druga se bori za život",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Osumnjičeni za bacanje beba bliznakinja kroz prozor u Pantenu sutra pred sudijom",
   "OSUMNJIČENI ZA BACANJE BEBA BLIZNAKINJA KROZ PROZOR SUTRA PRED SUDIJOM: Jedna devojčica preminula, drugoj se lekari bore za život",
-  "Osumnjičeni za bacanje beba bliznakinja kroz prozor u Pantenu danas pred sudijom"
+  "Osumnjičeni za bacanje beba bliznakinja kroz prozor u Pantenu danas pred sudijom",
+  "Pariz: Muškarac i zvanično optužen za ubistvo nakon što je bacio dve bebe kroz prozor",
+  "MUŠKARAC I ZVANIČNO OPTUŽEN ZA UBISTVO: Tromesečne bliznakinje bacio kroz prozor sa trećeg sprata, jedna beba preminula, druga se bori za život"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +109,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
