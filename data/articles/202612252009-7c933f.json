@@ -40,7 +40,7 @@
   "reka sava kvalitet vode"
  ],
  "published": "2026-12-25T19:09:14.557892+00:00",
- "updated": "2026-12-26T16:09:41.721121+00:00",
+ "updated": "2026-12-26T16:24:43.925695+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -71,6 +71,12 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4458729-gzjz-beograd-voda-iz-obrenovackog-vodovoda-u-skladu-sa-propisom",
    "title": "GZJZ Beograd: Voda iz obrenovačkog vodovoda u skladu sa propisom",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/309685/gzjz-beograd-voda-iz-obrenovackog-vodovoda-u-skladu-sa-propisom/vest",
+   "title": "GZJZ Beograd: Voda iz obrenovačkog vodovoda u skladu sa propisom",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -78,6 +84,7 @@
   "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda u skladu sa propisom",
   "Beogradski zavod: Voda iz obrenovačkog vodovoda ispravna, upozorenje za bunare i česme",
   "Gradski zavod: Voda iz obrenovačkog vodovoda ispravna, građani ugroženog područja da ne koriste vodu iz bunara i javnih česmi",
+  "GZJZ Beograd: Voda iz obrenovačkog vodovoda u skladu sa propisom",
   "GZJZ Beograd: Voda iz obrenovačkog vodovoda u skladu sa propisom"
  ],
  "author": "Redakcija Prestonice",
@@ -106,8 +113,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-26T16:09:41.721121+00:00",
  "verzija": 2
 }
