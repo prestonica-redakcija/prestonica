@@ -41,7 +41,7 @@
   "vreme 25. decembar 2026"
  ],
  "published": "2026-12-25T06:07:15.789354+00:00",
- "updated": "2026-12-26T09:23:41.158943+00:00",
+ "updated": "2026-12-26T09:38:50.375732+00:00",
  "sources": [
   {
    "name": "N1",
@@ -288,6 +288,24 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458601-za-novu-godinu-i-do-prolecnih-18-stepeni-a-pred-bozic-sneg-poznat-datum-zahladjenja",
    "title": "Za Novu godinu i do prolećnih 18 stepeni, a pred Božić sneg: Poznat datum zahlađenja",
    "spektar": "vlast"
+  },
+  {
+   "name": "Ozon press",
+   "url": "https://www.ozonpress.net/hronika/bez-prave-zime-narednih-dana/",
+   "title": "Bez prave zime narednih dana",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258366-na-danasnji-dan-26-decembar",
+   "title": "Na današnji dan 26. decembar",
+   "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/nova-godina-donosi-i-nova-poskupljenja/",
+   "title": "Nova godina donosi i nova poskupljenja",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -331,7 +349,10 @@
   "Danas u Srbiji oblačno, ponegde sa slabim padavinama, najviša temperatura do devet stepeni",
   "Šaj blistao na severu za Božić!",
   "Šta će biti sa Beogradskim metroom na koji se čeka više od 50 godina? Čučković otkrio detalje o projektu",
-  "Za Novu godinu i do prolećnih 18 stepeni, a pred Božić sneg: Poznat datum zahlađenja"
+  "Za Novu godinu i do prolećnih 18 stepeni, a pred Božić sneg: Poznat datum zahlađenja",
+  "Bez prave zime narednih dana",
+  "Na današnji dan 26. decembar",
+  "Nova godina donosi i nova poskupljenja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -366,7 +387,7 @@
    }
   }
  },
- "novo_od_pisanja": 9,
+ "novo_od_pisanja": 12,
  "boost": 1.6,
  "prepisano": "2026-12-26T05:54:19.057542+00:00",
  "verzija": 5
