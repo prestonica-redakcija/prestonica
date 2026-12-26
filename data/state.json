@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/sport/fudbal/4455239-tim-iz-premijer-lige-otpustio-trenera": "2026-12-21T01:21:17.106451+00:00",
   "https://www.telegraf.rs/vesti/srbija/4455212-komisije-za-procenu-danas-u-baricu-pocinju-prijave-za-nadoknadu-ocekuje-se-i-struja": "2026-12-21T02:06:33.456902+00:00",
   "https://www.telegraf.rs/vesti/svet/4455161-bundesver-integrisao-ukrajinsko-borbeno-iskustvo-u-novu-doktrinu-kopnenih-snaga": "2026-12-21T03:06:21.098207+00:00",
   "https://www.tanjug.rs/sport/ostali-sportovi/308062/francuski-skijas-azolan-zatrazio-da-mu-se-oduzme-osvojeno-drugo-mesto-u-slalomu/vest": "2026-12-21T03:36:43.032127+00:00",
@@ -9978,7 +9977,9 @@
   "https://www.b92.net/sport/kosarka/nba/296846/nba-bozicni-spektakl-filadelfija-76ersi-pobedili-los-andjeles-lejkerse/vest": "2026-12-26T00:55:40.115933+00:00",
   "https://www.telegraf.rs/sport/ostali-sportovi/4458407-u-nedelju-druga-usce-novogodisnja-trka-deo-prihoda-za-baric": "2026-12-26T01:10:17.391461+00:00",
   "https://biznis.telegraf.rs/info-biz/4458428-americke-akcije-u-porastu-uoci-bozica-dok-se-ocekuje-nastavak-relija-deda-mraza": "2026-12-26T01:10:17.391461+00:00",
-  "https://mondo.rs/Sport/Fudbal/a2332036/treneri-vojvodine-posetili-ofk-dif-razvoj-mladih-fudbalera.html": "2026-12-26T01:10:17.391461+00:00"
+  "https://mondo.rs/Sport/Fudbal/a2332036/treneri-vojvodine-posetili-ofk-dif-razvoj-mladih-fudbalera.html": "2026-12-26T01:10:17.391461+00:00",
+  "https://www.euronews.rs/biznis/biznis-vesti/258140/americki-fond-ulaze-100-miliona-dolara-u-ukrajinu-is-this-co/vest": "2026-12-26T01:25:27.135614+00:00",
+  "https://www.kurir.rs/region/hrvatska/10202117/preporucena-gotovina-100-evra-po-osobi-u-hrvatskoj": "2026-12-26T01:25:27.135614+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9989,12 +9990,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-25T10:17+00:00",
-   "novih": 7,
-   "ukupno": 16263,
-   "sekundi": 643.4
-  },
   {
    "vreme": "2026-12-25T10:31+00:00",
    "novih": 7,
@@ -10348,6 +10343,12 @@
    "novih": 0,
    "ukupno": 16599,
    "sekundi": 328.4
+  },
+  {
+   "vreme": "2026-12-26T01:33+00:00",
+   "novih": 0,
+   "ukupno": 16599,
+   "sekundi": 479.0
   }
  ],
  "licnosti_foto": {
@@ -10980,26 +10981,6 @@
    "skip": false,
    "viewers": null,
    "slug": "dimovic-ministarki-gradjani-dobro-pokazali-sta-misle-o-nama-mxmbmbhhgma"
-  },
-  {
-   "id": "ksLeS1qbvW4",
-   "title": "El Sarag pita šta radi šestoro ljudi za birački spisak, ministarka odgovara | Skupština",
-   "naslov": "El Sarag pita šta radi šestoro ljudi za birački spisak, ministarka odgovara | Skupština",
-   "kanal": "Prestonica",
-   "published": "2026-12-24T13:16:24+00:00",
-   "thumb": "https://i.ytimg.com/vi/ksLeS1qbvW4/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Narodna poslanica Studentske liste Sara El Sarag pitala je na skupštinskom Odboru za pravosuđe šta šestoro ljudi zaduženih za birački spisak u Ministarstvu državne uprave i lokalne samouprave radi van izbornih rokova.",
-   "tekst": [
-    "Narodna poslanica Studentske liste Sara El Sarag pitala je na skupštinskom Odboru za pravosuđe šta šestoro ljudi zaduženih za birački spisak u Ministarstvu državne uprave i lokalne samouprave radi van izbornih rokova. Ministarka Snežana Paunović odgovorila je da rade puno radno vreme, a u predizbornom procesu neretko i 24 časa. Pitanje i odgovor su dva isečka iste rasprave.",
-    "Izvor: prenos Narodne skupštine Republike Srbije, 24. decembar 2026."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "el-sarag-pita-sta-radi-sestoro-ljudi-za-biracki-spisak-ksles1qbvw4"
   },
   {
    "id": "QZ1aTXCsMwk",
@@ -12806,6 +12787,26 @@
    "skip": true
   },
   {
+   "id": "ksLeS1qbvW4",
+   "title": "El Sarag pita šta radi šestoro ljudi za birački spisak, ministarka odgovara | Skupština",
+   "naslov": "El Sarag pita šta radi šestoro ljudi za birački spisak, ministarka odgovara | Skupština",
+   "kanal": "Prestonica",
+   "published": "2026-12-24T13:16:24+00:00",
+   "thumb": "https://i.ytimg.com/vi/ksLeS1qbvW4/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Narodna poslanica Studentske liste Sara El Sarag pitala je na skupštinskom Odboru za pravosuđe šta šestoro ljudi zaduženih za birački spisak u Ministarstvu državne uprave i lokalne samouprave radi van izbornih rokova.",
+   "tekst": [
+    "Narodna poslanica Studentske liste Sara El Sarag pitala je na skupštinskom Odboru za pravosuđe šta šestoro ljudi zaduženih za birački spisak u Ministarstvu državne uprave i lokalne samouprave radi van izbornih rokova. Ministarka Snežana Paunović odgovorila je da rade puno radno vreme, a u predizbornom procesu neretko i 24 časa. Pitanje i odgovor su dva isečka iste rasprave.",
+    "Izvor: prenos Narodne skupštine Republike Srbije, 24. decembar 2026."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "el-sarag-pita-sta-radi-sestoro-ljudi-za-biracki-spisak-ksles1qbvw4"
+  },
+  {
    "id": "jmIpNXj0jvQ",
    "title": "Kokanović: Imena komisije nisu javna zbog pritisaka | Skupština",
    "naslov": "Kokanović: Imena komisije nisu javna zbog pritisaka | Skupština",
@@ -13865,15 +13866,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2135323973135282679",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "parandilovicnls": {
     "since_id": "2136566327439659184",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -13881,15 +13882,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2133142336096141411",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "dragandjilas": {
     "since_id": "2135287308756697253",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "marinikatepic": {
     "since_id": "2136171650819191104",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "radomirlazovic": {
     "since_id": null,
@@ -13913,15 +13914,15 @@
    },
    "avucic": {
     "since_id": "2136443605329854563",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "anabrnabic": {
     "since_id": "2136435447588942300",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "milos_vucevic": {
     "since_id": "2134704519498129441",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "sns_srbija": {
     "since_id": "2136560983871230367",
@@ -13929,11 +13930,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "studentblokade": {
     "since_id": "2136537490781602132",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -13969,19 +13970,19 @@
    },
    "markodjuric": {
     "since_id": "2136102933737423332",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "nstarovic": {
     "since_id": "2136511719413293489",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "milenkojovanov": {
     "since_id": "2136488889296519291",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "vladimir_orlic": {
     "since_id": null,
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "acasapic": {
     "since_id": null,
@@ -13989,11 +13990,11 @@
    },
    "borkostef": {
     "since_id": "2136473810870153632",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "dobrinacelnik": {
     "since_id": "2136520770377457693",
@@ -14005,7 +14006,7 @@
    },
    "boristadic58": {
     "since_id": "2132209166135804073",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "srdjanmil037": {
     "since_id": "2136517451122663884",
@@ -14021,7 +14022,7 @@
    },
    "n_zelenovic": {
     "since_id": "2136532153290654175",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "boskoobradovic": {
     "since_id": "2136109117542441285",
@@ -14057,7 +14058,7 @@
    },
    "borakonj": {
     "since_id": "2136469671821902303",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "narodnipokrets": {
     "since_id": "2136380085657592114",
@@ -14065,31 +14066,31 @@
    },
    "direktnors": {
     "since_id": "2136520497810833470",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "crtars": {
     "since_id": "2136481359229051099",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "veceivan": {
     "since_id": "2136501044868010495",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "repjoewilson": {
     "since_id": "2136553237528433027",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "jugoslavcosic": {
     "since_id": "2135778113749500332",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "tvnova_s": {
     "since_id": "2136560208860053993",
@@ -14101,11 +14102,11 @@
    },
    "srdjan_nogo": {
     "since_id": "2136597606264361170",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "agrifblokira": {
     "since_id": "2136453728760676454",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "etfblokada": {
     "since_id": "2136507264613900706",
@@ -14117,7 +14118,7 @@
    },
    "bcenzure": {
     "since_id": "2136522577182953718",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "bezstraha26279": {
     "since_id": "2132032212749226213",
@@ -14125,27 +14126,27 @@
    },
    "lazidetektor": {
     "since_id": "2136559467969810731",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "nedeljniknin": {
     "since_id": "2136597859487158578",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "trajkovic_rada": {
     "since_id": "2136179787563778276",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "stateinl": {
     "since_id": "2135424289104908370",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "tvbalkaninfo": {
     "since_id": "2136141542779760934",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "1152justice": {
     "since_id": "2130670531410043134",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "zatrijebacki": {
     "since_id": "2136609475402322073",
@@ -14165,7 +14166,7 @@
    },
    "tihinavezi": {
     "since_id": "2135516887580819647",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "relativizacija": {
     "since_id": "2136540736686522443",
@@ -14177,7 +14178,7 @@
    },
    "masinars": {
     "since_id": "2136536969135955994",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
@@ -14193,11 +14194,11 @@
    },
    "pavewayiv": {
     "since_id": null,
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "denbvk": {
     "since_id": "2131781167368278118",
-    "t": 1798243918.9727077
+    "t": 1798248374.2983477
    },
    "tahirtblo": {
     "since_id": "2135119134606192805",
@@ -119754,7 +119755,7 @@
   "yt": "LiC7PtzgKA4",
   "live": "none",
   "naslov": "Konferencija za novinare narodne poslanice prof. dr Aleksandre Ilić 24.12.2026.",
-  "provereno": "2026-12-26T01:11:43.617529+00:00",
+  "provereno": "2026-12-26T01:27:21.370350+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-24T21:33:57+00:00",
