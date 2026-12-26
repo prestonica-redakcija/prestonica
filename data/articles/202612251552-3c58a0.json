@@ -42,7 +42,7 @@
   "nba trejd gordon"
  ],
  "published": "2026-12-25T14:52:20.290726+00:00",
- "updated": "2026-12-25T15:08:05.845986+00:00",
+ "updated": "2026-12-26T03:24:48.139122+00:00",
  "sources": [
   {
    "name": "B92",
@@ -79,17 +79,22 @@
  "hidden": false,
  "score_at_pub": 3.043,
  "image": {
-  "src": "foto/studio-mikrofon.jpg",
-  "credit": "Pexels",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Jokić o odlasku Erona Gordona iz Denvera: među pet najboljih saigrača u karijeri",
-  "fokus": null,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nikola_Jokic_free_throw_%28cropped%29.jpg/1280px-Nikola_Jokic_free_throw_%28cropped%29.jpg",
+  "credit": "Wikimedia Commons / All-Pro Reels / CC BY-SA 2.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
+  "osoba": "Nikola Jokić",
+  "alt": "Nikola Jokić",
+  "fokus": [
+   0.538,
+   0.145
+  ],
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 931,
-   "ostrina": 835.2,
+   "w": 1280,
+   "h": 1743,
+   "ostrina": 224.2,
    "razlog": ""
   }
  },
