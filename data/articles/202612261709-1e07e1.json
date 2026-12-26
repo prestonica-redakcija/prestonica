@@ -66,17 +66,21 @@
  "hidden": false,
  "score_at_pub": 2.131,
  "image": {
-  "src": "foto/hala-cair-nis.jpg",
-  "credit": "Wikimedia Commons / Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Makabi traži Koloka iz Crvene zvezde i spreman je da plati obeštećenje",
-  "fokus": null,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Christian_Koloko_35_KK_Crvena_zvezda_EuroLeague_20261203_%285%29.JPG/1280px-Christian_Koloko_35_KK_Crvena_zvezda_EuroLeague_20261203_%285%29.JPG",
+  "credit": "Wikimedia Commons / Zafer / CC BY-SA 4.0",
+  "ilustracija": false,
+  "alt": "Kristijan Koloko u dresu Crvene zvezde",
+  "fokus": [
+   0.55,
+   0.16
+  ],
+  "link": "https://commons.wikimedia.org/wiki/File:Christian_Koloko_35_KK_Crvena_zvezda_EuroLeague_20261203_%285%29.JPG",
+  "osoba": "Kristijan Koloko",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 1710.4,
+   "w": 1280,
+   "h": 1920,
+   "ostrina": 785.0,
    "razlog": ""
   }
  },

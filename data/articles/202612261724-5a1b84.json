@@ -45,7 +45,7 @@
   "crvena zvezda zagreb 3. januar"
  ],
  "published": "2026-12-26T16:24:43.925695+00:00",
- "updated": "2026-12-26T18:09:04.246968+00:00",
+ "updated": "2026-12-26T18:27:08.297388+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -106,6 +106,24 @@
    "url": "https://www.tanjug.rs/sport/kosarka/309705/na-redovnoj-skupstini-kk-crvena-zvezda-prezentovana-detaljna-finansijska-situacija/vest",
    "title": "Na redovnoj Skupštini KK Crvena zvezda prezentovana detaljna finansijska situacija",
    "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/zvezda-odrzala-skupstinu-planovi/",
+   "title": "Zvezda održala Skupštinu: O finansijama, transferu Batlera i planovima za 2027. godinu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Mondo",
+   "url": "https://mondo.rs/Sport/Kosarka/a2332319/zeljko-drcelic-pricao-o-transferima-i-finansijama-zvezde.html",
+   "title": "Održana skupština KK Crvena zvezda: Drčelić pričao o Batleru i finansijskoj konstrukciji do kraja sezone",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/sport/kosarka/1636946/zvezda-odrzala-skupstinu-drcelic-otkrio-sve-o-finansijama",
+   "title": "Zvezda održala Skupštinu, Drčelić otkrio sve o finansijama",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -118,25 +136,34 @@
   "Crvena zvezda sumirala godinu na Skupštini: Drčelić otkrio detalje o finansijama, Batlerovom odlasku i budućnosti kluba",
   "Zvezda održala Skupštinu kluba, teme sponzorstva i ostanak aktuelnog igračkog kadra",
   "Zvezda održala Skupštinu: Drčelić govorio o igračkom kadru i planovima za nastavak sezone",
-  "Na redovnoj Skupštini KK Crvena zvezda prezentovana detaljna finansijska situacija"
+  "Na redovnoj Skupštini KK Crvena zvezda prezentovana detaljna finansijska situacija",
+  "Zvezda održala Skupštinu: O finansijama, transferu Batlera i planovima za 2027. godinu",
+  "Održana skupština KK Crvena zvezda: Drčelić pričao o Batleru i finansijskoj konstrukciji do kraja sezone",
+  "Zvezda održala Skupštinu, Drčelić otkrio sve o finansijama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 5.898,
  "image": {
-  "src": "foto/skupstina.jpg",
-  "credit": "Pexels / Esma Nur Büyükgüçlü",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://www.espreso.co.rs/data/images/2026/12/26/17/1630292_drcelic_share.jpg",
+  "credit": "Foto: KK Crvena zvezda / Espreso",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://www.espreso.co.rs/sport/kosarka/1636946/zvezda-odrzala-skupstinu-drcelic-otkrio-sve-o-finansijama",
+  "medij": "Espreso",
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2139.8,
+   "w": 1200,
+   "h": 800,
+   "ostrina": 431.8,
    "razlog": ""
   },
-  "alt": "Skupština Crvene zvezde: Drčelić izneo finansije kluba, intervju u nedelju",
-  "fokus": null
+  "alt": "Skupština KK Crvena zvezda u Beogradu",
+  "fokus": [
+   0.482,
+   0.45
+  ]
  },
  "mediji": {
   "glavni": "",
