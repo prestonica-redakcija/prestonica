@@ -36,7 +36,7 @@
   "kosovske bezbednosne snage vesti"
  ],
  "published": "2026-12-26T11:23:23.258929+00:00",
- "updated": "2026-12-26T13:23:44.268279+00:00",
+ "updated": "2026-12-26T14:09:35.192494+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
@@ -49,11 +49,18 @@
    "url": "https://www.novosti.rs/vesti/politika/1684461/pristina-zvecka-oruzjem-kurti-pokazao-naoruzanje-koje-stiglo-sad-video",
    "title": "PRIŠTINA ZVECKA ORUŽJEM Kurti pokazao naoružanje koje je stiglo iz SAD (VIDEO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/kosovske-bezbednosne-snage-novo-naoruzanje-sad/",
+   "title": "KBS-u stiglo novo naoružanje iz SAD, uključujući hiljade pušaka i bacače granata",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Kurti: Za KBS stiglo naoružanje iz SAD – automatske puške i bacači granata",
-  "PRIŠTINA ZVECKA ORUŽJEM Kurti pokazao naoružanje koje je stiglo iz SAD (VIDEO)"
+  "PRIŠTINA ZVECKA ORUŽJEM Kurti pokazao naoružanje koje je stiglo iz SAD (VIDEO)",
+  "KBS-u stiglo novo naoružanje iz SAD, uključujući hiljade pušaka i bacače granata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,6 +89,6 @@
   "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
