@@ -37,7 +37,7 @@
   "kraljevo kokain 765 grama"
  ],
  "published": "2026-12-26T18:23:58.336351+00:00",
- "updated": "2026-12-26T18:23:58.336351+00:00",
+ "updated": "2026-12-26T18:39:03.767196+00:00",
  "sources": [
   {
    "name": "N1",
@@ -50,11 +50,25 @@
    "url": "https://www.danas.rs/vesti/drustvo/kraljevcanin-uhapsen-tokom-istrage-o-paljenju-tehnomanije-u-nisu/",
    "title": "Kraljevčanin uhapšen tokom istrage o paljenju Tehnomanije u Nišu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/309711/uhapsen-ls-iz-kraljeva-u-okviru-istrage-o-pozaru-u-prodavnici-tehnicke-robe-u-nisu/vest",
+   "title": "Uhapšen L.S. iz Kraljeva u okviru istrage o požaru u prodavnici tehničke robe u Nišu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10203657/hapsenje-zbog-pozara-u-tehnomaniji-nis",
+   "title": "KRALJEVČANIN UHAPŠEN TOKOM ISTRAGE O PALJENJU TEHNOMANIJE U NIŠU: Kod njega pronađeni pištolj i 765 grama sumnjivog praha",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Kraljevčanin uhapšen tokom istrage o paljenju Tehnomanije u Nišu",
-  "Kraljevčanin uhapšen tokom istrage o paljenju Tehnomanije u Nišu"
+  "Kraljevčanin uhapšen tokom istrage o paljenju Tehnomanije u Nišu",
+  "Uhapšen L.S. iz Kraljeva u okviru istrage o požaru u prodavnici tehničke robe u Nišu",
+  "KRALJEVČANIN UHAPŠEN TOKOM ISTRAGE O PALJENJU TEHNOMANIJE U NIŠU: Kod njega pronađeni pištolj i 765 grama sumnjivog praha"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,7 +79,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Kraljevčanin uhapšen u istrazi o paljenju Tehnomanije u Nišu, pronađeni pištolj i kokain",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 732,
+   "ostrina": 3815.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -74,5 +95,7 @@
   "t": "2026-12-26T18:26:09.411891+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

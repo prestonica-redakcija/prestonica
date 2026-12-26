@@ -35,17 +35,24 @@
   "plata u državnoj administraciji"
  ],
  "published": "2026-12-26T18:23:58.336351+00:00",
- "updated": "2026-12-26T18:23:58.336351+00:00",
+ "updated": "2026-12-26T18:39:03.767196+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/ekonomija/vesti/1684542/plate-javni-sektor",
    "title": "Plate u javnom sektoru veće nego kod privatnika: Evo u kojoj grani su najveće",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/309708/plate-u-javnom-sektoru-vece-nego-kod-privatnika-najvece-u-drzavnim-preduzecima/vest",
+   "title": "Plate u javnom sektoru veće nego kod privatnika, najveće u državnim preduzećima",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Plate u javnom sektoru veće nego kod privatnika: Evo u kojoj grani su najveće"
+  "Plate u javnom sektoru veće nego kod privatnika: Evo u kojoj grani su najveće",
+  "Plate u javnom sektoru veće nego kod privatnika, najveće u državnim preduzećima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,7 +63,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Plate u Srbiji: javni sektor u oktobru oko 6.000 dinara iznad privatnog",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 4227.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "Pr7eGo5wWEY",
@@ -72,5 +86,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
