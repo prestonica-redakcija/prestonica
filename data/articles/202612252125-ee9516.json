@@ -43,7 +43,7 @@
   "superliga odbojka tabela"
  ],
  "published": "2026-12-25T20:25:39.055212+00:00",
- "updated": "2026-12-26T13:23:44.268279+00:00",
+ "updated": "2026-12-26T13:54:37.393038+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -74,6 +74,18 @@
    "url": "https://meridiansport.rs/odbojka/aleksa-brdovic-novi-trener-crvene-zvezde/",
    "title": "Aleksa Brđović novi trener Crvene zvezde",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/ostali-sportovi/1684465/sada-sve-gotovo-zvezda-ima-novog-trenera",
+   "title": "SADA JE SVE GOTOVO! Zvezda ima novog trenera!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/ostali-sportovi/zvanicno-aleksa-brdovic-preuzeo-crvenu-zvezdu-591249",
+   "title": "Zvanično - Aleksa Brđović preuzeo Crvenu zvezdu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -81,7 +93,9 @@
   "Buran decembar završen ostavkom: Brazilac napustio klupu Crvene zvezde!",
   "Zvezda rutinski slavila protiv Voše i dogovorila dolazak Alekse Brđovića",
   "Crvena zvezda ima novog trenera: Brđović dolazi da reši probleme",
-  "Aleksa Brđović novi trener Crvene zvezde"
+  "Aleksa Brđović novi trener Crvene zvezde",
+  "SADA JE SVE GOTOVO! Zvezda ima novog trenera!",
+  "Zvanično - Aleksa Brđović preuzeo Crvenu zvezdu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -109,6 +123,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

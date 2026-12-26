@@ -39,7 +39,7 @@
   "glasanje u dijaspori radno vreme"
  ],
  "published": "2026-12-26T09:38:50.375732+00:00",
- "updated": "2026-12-26T13:45:25.768857+00:00",
+ "updated": "2026-12-26T13:54:37.393038+00:00",
  "sources": [
   {
    "name": "N1",
@@ -70,13 +70,20 @@
    "url": "https://n1info.rs/english/news/voting-begins-in-serbias-presidential-election-in-six-countries/",
    "title": "Voting begins in Serbia's presidential election in six countries",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4458697-drzavljani-srbije-glasaju-u-39-drzava-vec-danas-u-sest-zemalja",
+   "title": "Državljani Srbije glasaju u 39 država, već danas u šest zemalja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Već počelo glasanje: Građani Srbije u šest država biraju predsednika",
   "Državljani Srbije već glasaju za predsednika u ovih šest država",
   "Počinje glasanje u dijaspori za predsjednika Srbije",
-  "Počelo glasanje za predsednika Srbije u šest država: Otvorena biračka mesta"
+  "Počelo glasanje za predsednika Srbije u šest država: Otvorena biračka mesta",
+  "Državljani Srbije glasaju u 39 država, već danas u šest zemalja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -103,6 +110,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
