@@ -35,17 +35,24 @@
   "granica srbije čekanje"
  ],
  "published": "2026-12-26T17:54:15.523323+00:00",
- "updated": "2026-12-26T17:54:15.523323+00:00",
+ "updated": "2026-12-26T18:09:04.246968+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/drustvo/309701/bez-zadrzavanja-na-naplatnim-stanicama-i-granicnim-prelazima/vest",
    "title": "Bez zadržavanja na naplatnim stanicama i graničnim prelazima",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10203636/nema-zadrzavanja-na-granicnim-prelazima-i-naplatnim-stanicama",
+   "title": "Stanje na putevima u Srbiji: Poznato da li ima zadržavanja na graničnim prelazima i naplatnim stanicama",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Bez zadržavanja na naplatnim stanicama i graničnim prelazima"
+  "Bez zadržavanja na naplatnim stanicama i graničnim prelazima",
+  "Stanje na putevima u Srbiji: Poznato da li ima zadržavanja na graničnim prelazima i naplatnim stanicama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -56,14 +63,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Nema zadržavanja na graničnim prelazima i naplatnim stanicama u Srbiji",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 788,
+   "ostrina": 4617.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-26T17:56:10.920115+00:00",
-  "n": 1,
+  "t": "2026-12-26T18:12:50.271028+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
