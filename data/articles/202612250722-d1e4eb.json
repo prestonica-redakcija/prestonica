@@ -46,7 +46,7 @@
   "isključenje struje vračar"
  ],
  "published": "2026-12-25T06:22:31.949378+00:00",
- "updated": "2026-12-25T06:22:31.949378+00:00",
+ "updated": "2026-12-26T05:24:26.435729+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -65,12 +65,19 @@
    "url": "https://www.kurir.rs/vesti/beograd/10201281/bez-struje-danas-u-beogradu",
    "title": "STRUJE OD 9 SATI NEMA U OVOM DELU CENTRA BEOGRADA: Radovi u još dve opštine, a spisak najduži u Lazarevcu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10202171/iskljucenja-struje-u-beogradu-vozdovac-i-surcin",
+   "title": "DVE BEOGRADSKE OPŠTINE DANAS BEZ STRUJE: Detaljan spisak ulica na Voždovcu i u Surčinu!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Danas bez struje više delova Beograda: Proverite da li je vaša ulica na listi isključenja",
   "Isključenje struje za 25. decembar: Ovi delovi Beograda su na spisku",
-  "STRUJE OD 9 SATI NEMA U OVOM DELU CENTRA BEOGRADA: Radovi u još dve opštine, a spisak najduži u Lazarevcu"
+  "STRUJE OD 9 SATI NEMA U OVOM DELU CENTRA BEOGRADA: Radovi u još dve opštine, a spisak najduži u Lazarevcu",
+  "DVE BEOGRADSKE OPŠTINE DANAS BEZ STRUJE: Detaljan spisak ulica na Voždovcu i u Surčinu!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,5 +104,7 @@
   "t": "2026-12-25T09:40:50.851134+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

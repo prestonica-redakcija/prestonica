@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4455276-porodice-sa-decom-i-stariji-iz-barica-danas-se-useljavaju-u-suplju-stenu-na-avali": "2026-12-21T05:22:19.762203+00:00",
-  "https://mondo.rs/Sport/Kosarka/a2329306/goga-bitadze-zavrsio-sezonu.html": "2026-12-21T05:22:19.762203+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4455277-danas-je-najkraci-dan-i-najduza-noc-u-godini-zima-pocinje-veceras-u-2150-casova": "2026-12-21T05:22:19.762203+00:00",
   "https://www.telegraf.rs/vesti/srbija/4455278-komisije-za-procenu-danas-u-baricu-pocinju-prijave-za-nadoknadu-ocekuje-se-i-struja": "2026-12-21T05:37:20.724349+00:00",
   "https://biznis.rs/vesti/srbija/pet-ekonomskih-tema-na-pragu-2027-godine/": "2026-12-21T05:37:20.724349+00:00",
   "https://www.kurir.rs/stars/10197352/jezivi-detalj-smrti-milana-radulovica-lace": "2026-12-21T05:37:20.724349+00:00",
@@ -9979,7 +9976,10 @@
   "https://www.kurir.rs/vesti/srbija/10202436/novogodisnji-bazar-pacijenata-iz-loznice": "2026-12-26T04:54:36.522147+00:00",
   "https://www.b92.net/info/svet/296819/kuba-spremna-za-americki-napad/vest": "2026-12-26T04:54:36.522147+00:00",
   "https://www.kurir.rs/planeta/10202139/tramp-zapretio-iranu-unistenje-ako-se-ne-ponasaju": "2026-12-26T04:54:36.522147+00:00",
-  "https://mondo.rs/Sport/Kosarka/a2332105/luka-doncic-dao-100-dolara-svakom-zaposlenom-u-lejkersima.html": "2026-12-26T05:09:27.055202+00:00"
+  "https://mondo.rs/Sport/Kosarka/a2332105/luka-doncic-dao-100-dolara-svakom-zaposlenom-u-lejkersima.html": "2026-12-26T05:09:27.055202+00:00",
+  "https://www.kurir.rs/vesti/beograd/10202171/iskljucenja-struje-u-beogradu-vozdovac-i-surcin": "2026-12-26T05:24:26.435729+00:00",
+  "https://www.kurir.rs/stars/10202464/jelena-radanovic-o-vakcinama-kontroverzne-tvrdnje": "2026-12-26T05:24:26.435729+00:00",
+  "https://www.kurir.rs/stars/10202687/aleks-korac-istetovirala-ime-svoje-civave-i-datum-rodjenja-drugarice": "2026-12-26T05:24:26.435729+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -9990,12 +9990,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-25T14:15+00:00",
-   "novih": 5,
-   "ukupno": 16375,
-   "sekundi": 516.5
-  },
   {
    "vreme": "2026-12-25T14:33+00:00",
    "novih": 5,
@@ -10349,6 +10343,12 @@
    "novih": 0,
    "ukupno": 16605,
    "sekundi": 402.1
+  },
+  {
+   "vreme": "2026-12-26T05:31+00:00",
+   "novih": 1,
+   "ukupno": 16606,
+   "sekundi": 417.6
   }
  ],
  "licnosti_foto": {
@@ -14117,7 +14117,7 @@
    },
    "nastraninaroda": {
     "since_id": "2136536554357068110",
-    "t": 1798258239.2305079
+    "t": 1798262720.8341432
    },
    "bcenzure": {
     "since_id": "2136522577182953718",
@@ -103449,6 +103449,14 @@
   "t:bajina basta": {
    "t": 1798260911.2265096,
    "items": []
+  },
+  "medij:https://www.kurir.rs/stars/10202464/jelena-radanovic-o-vakcinama-kontroverzne-tvrdnje": {
+   "t": 1798262708.3554857,
+   "k": null
+  },
+  "t:mmr vakcina": {
+   "t": 1798262708.7505634,
+   "items": []
   }
  },
  "x_objave": {
@@ -120059,7 +120067,7 @@
   "yt": "LiC7PtzgKA4",
   "live": "none",
   "naslov": "Konferencija za novinare narodne poslanice prof. dr Aleksandre Ilić 24.12.2026.",
-  "provereno": "2026-12-26T05:10:39.758014+00:00",
+  "provereno": "2026-12-26T05:26:11.021498+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-24T21:33:57+00:00",
