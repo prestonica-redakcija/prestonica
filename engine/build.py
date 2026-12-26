@@ -90,7 +90,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     # stalne strane po temama: tema bez nijednog teksta nema stranu, pa nema ni linka ka njoj
     stalne = []
     for t in teme_strane.ucitaj(cfg):
-        t["items"] = [a for a in by_date if teme_strane.pripada(t, a)]
+        t["items"] = [a for a in by_date if teme_strane.pripada(t, a) and not teme_strane.sklonjeno_u_tisini(a)]
         if t["items"]:
             stalne.append(t)
             for a in t["items"]:

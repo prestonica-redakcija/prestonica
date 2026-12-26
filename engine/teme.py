@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import re
 
+from . import tisina
 from .util import latin, parse_iso
 
 
@@ -18,6 +19,13 @@ def ucitaj(cfg) -> list[dict]:
 
 def pripada(tema: dict, a: dict) -> bool:
     return a.get("section") not in tema["_bez"] and bool(tema["_re"].search(latin(a.get("headline", ""))))
+
+
+def sklonjeno_u_tisini(a: dict) -> bool:
+    """U izbornoj tišini strana ne izvlači ni ranije stranačke izjave: bez rubrike Politika i svega što tišina zabranjuje.
+    I uvod se gleda kao naslov (npr. poslanica jedne liste). Vraća se samo kad tišina prođe."""
+    return tisina.aktivna() and (a.get("section") == "politika" or tisina.zabranjeno(a)
+                                 or tisina.zabranjeno({"headline": f"{a.get('headline', '')}. {a.get('lead', '')}", "section": a.get("section")}))
 
 
 def hronologija(items: list[dict], tz, na_dan: int = 3, dana: int = 30) -> list[tuple]:

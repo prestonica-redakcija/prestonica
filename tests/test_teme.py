@@ -6,6 +6,7 @@ import sys
 import unittest
 from datetime import timezone
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -34,6 +35,17 @@ class Pripadnost(unittest.TestCase):
         self.assertFalse(u("struja", "Epstin: novi dokumenti"))
         self.assertFalse(u("expo", "Brnabić: ekspoze je gotov"))
         self.assertFalse(u("struja", "Australija: domaćinstva bez struje", "svet"))
+
+
+class Tisina(unittest.TestCase):
+    def test_samo_dok_traje(self):
+        izjava = {"headline": "Studentska lista: EPS ostaje državni", "section": "ekonomija"}
+        politika = {"headline": "Skupština o EXPO 2027", "section": "politika"}
+        servis = {"headline": "Kvar ostavio deo Čukarice bez grejanja", "section": "drustvo"}
+        with mock.patch("engine.tisina.aktivna", return_value=True):
+            self.assertEqual([teme.sklonjeno_u_tisini(a) for a in (izjava, politika, servis)], [True, True, False])
+        with mock.patch("engine.tisina.aktivna", return_value=False):
+            self.assertFalse(teme.sklonjeno_u_tisini(izjava) or teme.sklonjeno_u_tisini(politika))
 
 
 class Hronologija(unittest.TestCase):
