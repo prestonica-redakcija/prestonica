@@ -8,7 +8,7 @@ from datetime import datetime
 
 from . import tisina
 from .config import Config
-from .util import fold, sentence_case_caps, sr_date
+from .util import fold, paragraphs, sentence_case_caps, sr_date
 
 log = logging.getLogger("prestonica")
 
@@ -37,6 +37,40 @@ TOOL = {
         "required": ["preskoci", "rubrika", "naslov", "uvod", "pasusi", "oznake", "vaznost", "foto_upit_en"],
     },
 }
+
+
+def _lista(v) -> list[str]:
+    """Lista kratkih pojmova: model ponekad vrati JSON tekst ili nabrajanje sa zarezima umesto liste."""
+    if isinstance(v, str):
+        try:
+            v = json.loads(v) if v.strip().startswith("[") else v.split(",")
+        except ValueError:
+            v = v.strip(' []').split(",")
+    if not isinstance(v, list):
+        return []
+    return [t for t in (x.strip().strip('"') for x in v if isinstance(x, str)) if t]
+
+
+def sredi_odgovor(out: dict | None) -> dict | None:
+    """Odgovor modela spreman za make_article, ili None kad nema naslov, uvod ili pasuse (P14, 25.12.2026).
+
+    Alat traži ta polja, ali ih model ponekad ipak izostavi. 24.12. u 18:52Z je zbog jednog takvog odgovora
+    palo celo osvežavanje. Loš odgovor se sada tretira kao i greška API-ja: ta priča se preskače."""
+    if not isinstance(out, dict) or out.get("preskoci"):
+        return out if isinstance(out, dict) else None
+    out = dict(out)
+    for polje in ("naslov", "uvod", "rubrika", "foto_upit_en", "foto_osoba"):
+        v = out.get(polje)
+        out[polje] = v.strip() if isinstance(v, str) else ""
+    for polje in ("oznake", "osobe", "mesta", "pretrage"):
+        out[polje] = _lista(out.get(polje))
+    out["pasusi"] = paragraphs(out["pasusi"]) if isinstance(out.get("pasusi"), (list, str)) else []
+    fali = [polje for polje in ("naslov", "uvod", "pasusi") if not out[polje]]
+    if fali:
+        log.error("Loš odgovor modela, preskačem (nema: %s): %s", ", ".join(fali), out["naslov"][:80])
+        return None
+    return out
+
 
 RULES = """
 TEHNIČKA PRAVILA (obavezna):

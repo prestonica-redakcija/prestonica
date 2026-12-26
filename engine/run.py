@@ -20,7 +20,7 @@ from . import build, cluster, config, fetch, kopije, kvota, medijske, pravila, p
 from .images import Images
 from .telegram import Telegram, handle_commands
 from .util import age_hours, broken_body, fold, now_utc, paragraphs, parse_iso, quotes, sentence_case_caps, skrati_naslov, slugify
-from .writer import get_writer
+from .writer import get_writer, sredi_odgovor
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("prestonica")
@@ -276,6 +276,7 @@ def main() -> None:
             if p.name.lower() == "readme.md":
                 continue
             posts.append({"text": p.read_text(encoding="utf-8"), "photo": None, "file": p})
+        posts += state.pop("autorski_red", None) or []      # tekstovi za koje je model prošli put loše odgovorio
         # autorski tekst o izborima stigao u tišini ne propada: čeka zatvaranje biračkih mesta
         if tisina.aktivna():
             ceka = [p for p in posts if tisina.razlog("", "", p["text"])
@@ -289,7 +290,12 @@ def main() -> None:
             posts += state.pop("tisina_red", None) or []
         for post in posts:
             out = writer.owner(post["text"])
+            out = sredi_odgovor({**out, "preskoci": False} if out else None)      # autorski tekst se nikad ne preskače
             if not out:
+                if not post.get("file"):      # Telegram poruka se čita samo jednom: čuva se za sledeće osvežavanje
+                    if not post.get("ponovo"):
+                        tg.reply("Autorski tekst još nije objavljen: model nije dobro odgovorio. Pokušavam ponovo u sledećem osvežavanju.")
+                    state.setdefault("autorski_red", []).append({"text": post["text"], "photo": post.get("photo"), "ponovo": True})
                 continue
             a = make_article(out, "autorski", cfg, articles, [], now.isoformat())
             a["importance"] = max(a["importance"], 8)
@@ -449,8 +455,8 @@ def main() -> None:
                 for it in sorted(c["items"], key=lambda i: -i["poverenje"])[:3]:
                     if it.get("tip") != "izjava":  # YouTube i stranke: koristi se opis, ne stranica
                         texts[it["link"]] = fetch.fulltext(it["link"])
-            out = writer.news(c, texts, model)
-            if out is None:  # greška API-ja: priča ostaje za sledeće osvežavanje
+            out = sredi_odgovor(writer.news(c, texts, model))
+            if out is None:  # greška API-ja ili odgovor bez naslova, uvoda ili pasusa: priča ostaje za sledeće osvežavanje
                 errors += 1
                 if errors >= 3 and new_count == 0:
                     log.error("Claude API ne odgovara ispravno, prekidam ovo osvežavanje")
@@ -499,7 +505,7 @@ def main() -> None:
                     if it.get("tip") != "izjava":
                         texts[it["link"]] = fetch.fulltext(it["link"])
                 pc = {"items": [prev] + add[:5], "sources": e["sources"]}
-                out = writer.news(pc, texts)
+                out = sredi_odgovor(writer.news(pc, texts))
                 if not out or out.get("preskoci") or not out.get("pasusi") or pravila.blokira(out) or tisina.zabranjeno(out):
                     continue
                 e["headline"] = (out.get("naslov") or e["headline"]).strip()
@@ -571,7 +577,7 @@ def main() -> None:
             if cands:
                 base = cands[0]
                 rel = [x for x in cands[1:] if set(fold(" ".join(x["tags"])).split()) & set(fold(" ".join(base["tags"])).split())]
-                out = writer.analysis(base, rel)
+                out = sredi_odgovor(writer.analysis(base, rel))
                 if out and not out.get("preskoci") and not tisina.zabranjeno(out):
                     a = make_article(out, "analiza", cfg, articles, base["sources"][:4], now.isoformat())
                     a["analysis_of"] = base["id"]
@@ -589,7 +595,7 @@ def main() -> None:
                      and {"vlast", "opozicija"} <= {s.get("spektar", "centar") for s in a["sources"]}]
             cands.sort(key=lambda a: -len(a["sources"]))
             if cands:
-                out = writer.media(cands[0])
+                out = sredi_odgovor(writer.media(cands[0]))
                 if out and not out.get("preskoci") and not tisina.zabranjeno(out):
                     out["rubrika"] = "mediji" if "mediji" in cfg.rubrike else out.get("rubrika")
                     m = make_article(out, "analiza", cfg, articles, cands[0]["sources"][:12], now.isoformat())
@@ -614,7 +620,7 @@ def main() -> None:
                      and a["section"] in ("ekonomija", "drustvo", "politika") and age_hours(a["published"]) < 18 and usluzna(a) >= 2]
             cands.sort(key=lambda a: -(usluzna(a) + rank.article_score(a, cfg, {})))
             if cands:
-                out = writer.objasnjenje(cands[0])
+                out = sredi_odgovor(writer.objasnjenje(cands[0]))
                 if out and not out.get("preskoci") and not tisina.zabranjeno(out):
                     e = make_article(out, "vest", cfg, articles, cands[0]["sources"][:6], now.isoformat())
                     e["explainer_of"] = cands[0]["id"]
