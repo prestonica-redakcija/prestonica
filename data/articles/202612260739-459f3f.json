@@ -46,7 +46,7 @@
   "kijev nestanak struje i vode"
  ],
  "published": "2026-12-26T06:39:12.507239+00:00",
- "updated": "2026-12-26T10:23:37.419839+00:00",
+ "updated": "2026-12-26T10:38:21.199066+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -221,6 +221,24 @@
    "url": "https://insajder.net/prenosimo/u-ruskom-udaru-posle-kraja-bozicnog-primirja-veliki-deo-kijeva-ostao-bez-vode",
    "title": "U ruskom udaru posle kraja božićnog primirja veliki deo Kijeva ostao bez vode",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4458633-novi-detalji-pozara-u-mirijevu-lokalizovana-vatra-jedna-osoba-povredjena",
+   "title": "Brza akcija vatrogasaca u Mirijevu: Požar potpuno ugašen, jedna osoba povređena",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10203238/veliki-pozar-u-mirijevu",
+   "title": "NOVI DETALJI VELIKOG POŽARA U MIRIJEVU: Gorele stvari i klima-uređaj, jedna osoba povređena",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1636896/jedna-osoba-povredjena-u-pozaru-u-mirijevu",
+   "title": "Jedna osoba povređena u požaru u Mirijevu: Gorele stvari i klima-uređaj u stanu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -252,7 +270,10 @@
   "Kijev ostao bez vode posle ruskog udara po isteku primirja",
   "Kijev: Poginula jedna osoba, broj povređenih porastao na 14",
   "Ruski napad na Kijev nakon isteka božićnog primirja: Jedna osoba poginula, 13 povređeno",
-  "U ruskom udaru posle kraja božićnog primirja veliki deo Kijeva ostao bez vode"
+  "U ruskom udaru posle kraja božićnog primirja veliki deo Kijeva ostao bez vode",
+  "Brza akcija vatrogasaca u Mirijevu: Požar potpuno ugašen, jedna osoba povređena",
+  "NOVI DETALJI VELIKOG POŽARA U MIRIJEVU: Gorele stvari i klima-uređaj, jedna osoba povređena",
+  "Jedna osoba povređena u požaru u Mirijevu: Gorele stvari i klima-uređaj u stanu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -281,7 +302,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
+ "novo_od_pisanja": 4,
  "boost": 1.6,
  "prepisano": "2026-12-26T10:08:32.087937+00:00",
  "verzija": 3
