@@ -213,6 +213,38 @@ beograd:
   drzavno: [skupstin, vlad, ambasad, izaslan, misij, ministar, predsednik, premijer, mandatar, savet evrope, evropsk, eu , nato, tuzilast, tužilašt,
             sud , suda, ekspo, rik , izbor, kandidat, stranka, stranke, sns, studentska lista, britan, nemack, nemač, ameri, rusij, kin]
 
+# Stalne strane po temama (Daniel 26.12.2026): tema-<ključ>.html, pune se same. Vest ulazi u temu po naslovu.
+# izraz = regularni izraz nad naslovom u latinici ((?i) = bez obzira na velika slova); bez_rubrika = rubrike koje se ne uzimaju
+stalne_teme:
+  baric:
+    naziv: "Barič"
+    seo: "Barič: najnovije vesti i hronologija posle eksplozije u Prvoj iskri"
+    uvod: "Sve o eksploziji u fabrici Prva iskra u Bariču na jednom mestu: istraga, šteta na kućama, voda i struja, pomoć meštanima."
+    izraz: '\bBarič(?:u|a|om|an\w*|k\w+)?\b|\bPrv\w+ iskr\w+'
+  grejanje:
+    naziv: "Grejanje"
+    seo: "Grejanje u Beogradu i Srbiji: kvarovi, cene i vesti danas"
+    uvod: "Grejanje u Beogradu i Srbiji: kvarovi i prekidi, Beogradske elektrane i toplane, cene i dugovi za grejanje."
+    izraz: '(?i)\bgrejanj\w*|\btoplan\w*|\bbeogradsk\w+ elektran\w+'
+    bez_rubrika: [svet, sport, kultura]
+  struja:
+    naziv: "Struja"
+    seo: "Cena struje, isključenja i EPS: najnovije vesti"
+    uvod: "Cena struje i računi, najavljena isključenja i kvarovi, odluke EPS-a i Elektrodistribucije Srbije."
+    izraz: '\b[Ss]truj(?:a|e|u|om)\b|\b[Ee]lektrodistribucij\w*|\bEPS(?:-\w{1,3})?\b|\b[Ee]lektričn\w+ energij\w*'
+    bez_rubrika: [svet, sport, kultura]
+  nis:
+    naziv: "NIS"
+    seo: "NIS: sankcije, prodaja ruskog udela i gorivo, najnovije vesti"
+    uvod: "Naftna industrija Srbije: sankcije i dozvole, prodaja ruskog udela, snabdevanje gorivom i cene na pumpama."
+    izraz: '\bNIS(?:-\w{1,3})?\b|\bNaftn\w+ industrij\w+ Srbije'
+    bez_rubrika: [svet, sport, kultura]
+  expo:
+    naziv: "EXPO 2027"
+    seo: "EXPO 2027 Beograd: gradnja, troškovi i najnovije vesti"
+    uvod: "EXPO 2027 u Beogradu: gradnja i bezbednost objekata, troškovi i ugovori, odluke Vlade i Skupštine."
+    izraz: '(?i)\be(?:ks|x)po(?:-?(?:a|u|om|m))?\b'
+
 # Podkategorije na vrhu rubrike (telefon, Daniel 17.12.2026): jezičci filtriraju tekstove na strani bez učitavanja.
 # Reči se porede bez kvačica, od početka reči ("rec=" = cela reč); jezičak bez nijednog teksta se ne prikazuje.
 podkategorije:

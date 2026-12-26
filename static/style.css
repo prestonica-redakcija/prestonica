@@ -3461,3 +3461,12 @@ html.tema-prelaz,html.tema-prelaz *,html.tema-prelaz *::before,html.tema-prelaz 
 .rh-prazno{margin:22px 0;font:500 14px/1.5 var(--sans);color:var(--ink-3)}
 .rh-prazno button{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--brand);cursor:pointer}
 @media (prefers-reduced-motion:reduce){.rh-ln{transition:none}.rh-ulaz{animation:none}}
+
+/* Stalne strane po temama i dugme za Google (26.12.2026) */
+.tema-uvod{margin:12px 0 0;max-width:62ch;font:400 16px/1.5 var(--sans);color:rgba(242,239,232,.88)}
+.tema-dan{margin-top:28px}
+.tag.tag-tema{border-color:var(--brand);color:var(--brand);font-weight:700}
+.xfollow.omiljeni{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.xfollow.omiljeni svg{color:var(--brand)}
+a.xfollow:not(.omiljeni){color:#fff!important}
+a.xfollow,a.xfollow span{text-decoration:none!important}

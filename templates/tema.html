@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% from "macros.html" import card, row %}
+{% block desc %}{{ t.uvod }}{% endblock %}
+{% block podnav %}
+<section class="rh" aria-label="{{ t.naziv }}">
+  <div class="wrap rh-in">
+    <div class="rh-top"><span class="rh-e">Tema</span><span class="rh-ak"><a class="rh-bc" href="{{ root }}index.html">Naslovna</a></span></div>
+    <h1 class="rh-t">{{ t.naziv }}</h1>
+    <p class="tema-uvod">{{ t.uvod }}</p>
+    <p class="rh-m">Tekstova o ovoj temi: {{ t['items']|length }} · poslednji {{ t['items'][0]._time }}</p>
+  </div>
+</section>
+{% endblock %}
+{% block main %}
+{% if domain %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":t.seo,"description":t.uvod,"url":"https://" ~ domain ~ "/" ~ t.url,"inLanguage":"sr-Latn","dateModified":t['items'][0].published,"mainEntity":{"@type":"ItemList","itemListElement":ld}}|tojson }}</script>{% endif %}
+<div class="layout">
+  <div class="col-main">
+    {{ card(lead, root, rubrike, 'xl') }}
+    {% for dan, vesti in dani %}
+    <div class="shead tema-dan"><span class="shead-dot" aria-hidden="true"></span><h2>{{ dan }}</h2><span class="shead-line" aria-hidden="true"></span></div>
+    <ol class="rows rows-wide">{% for a in vesti %}{{ row(a, root, rubrike) }}{% endfor %}</ol>
+    {% endfor %}
+    <p class="mt"><a class="btn btn-ghost" href="{{ root }}pretraga.html?q={{ t.naziv|urlencode }}">Svi tekstovi u pretrazi</a></p>
+  </div>
+  <aside class="col-side">
+    {% if ostale %}<div class="panel">
+      <div class="panel-h"><span class="shead-dot"></span><h2>Ostale teme</h2></div>
+      <div class="tags">{% for x in ostale %}<a class="tag tag-tema" href="{{ root }}{{ x.url }}">{{ x.naziv }}</a>{% endfor %}</div>
+    </div>{% endif %}
+    <div class="panel">
+      <div class="panel-h"><span class="shead-dot"></span><h2>Najnovije sa portala</h2></div>
+      <ol class="rows">{% for a in latest %}{{ row(a, root, rubrike) }}{% endfor %}</ol>
+    </div>
+  </aside>
+</div>
+{% endblock %}

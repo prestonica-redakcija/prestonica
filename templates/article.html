@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import card, label, rcls, yt as ytp, share, xpost, anketa as anketa_m, xfollow %}
+{% from "macros.html" import card, label, rcls, yt as ytp, share, xpost, anketa as anketa_m, xfollow, omiljeni %}
 {% block desc %}{{ a.meta_desc or a.lead }}{% endblock %}
 {% block meta %}
 <meta property="og:title" content="{{ a.headline }}">
@@ -83,7 +83,8 @@
       {% endif %}
       <div class="share-box"><span class="eyebrow">Podeli vest</span>{{ share(a._url, a.headline, True) }}</div>
       {{ xfollow() }}
-      {% if a.tags %}<div class="tags art-tags">{% for t in a.tags %}<a class="tag" href="{{ root }}pretraga.html?q={{ t|urlencode }}">{{ t }}</a>{% endfor %}</div>{% endif %}
+      {{ omiljeni() }}
+      {% if a.tags or a._teme %}<div class="tags art-tags">{% for t in a._teme or [] %}<a class="tag tag-tema" href="{{ root }}{{ t.url }}">Sve o temi: {{ t.naziv }}</a>{% endfor %}{% for t in a.tags %}<a class="tag" href="{{ root }}pretraga.html?q={{ t|urlencode }}">{{ t }}</a>{% endfor %}</div>{% endif %}
       {% set kom = (portal.komentari or {}) %}
       {% if kom.hyvor_website_id %}
       <section class="komentari" id="komentari">
