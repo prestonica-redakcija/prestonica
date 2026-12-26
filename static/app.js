@@ -1384,6 +1384,11 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
     if (s < 172800) return "juče"; return d.getDate() + "." + (d.getMonth() + 1) + ".";
   }
   function src(u) { return !u ? "" : /^https?:/.test(u) ? u : ROOT + u; }
+  // sličica u listi uzima malu verziju iste fotografije, ne onu za veliki kadar
+  function mala(u) {
+    return src(u).replace(/(images\.unsplash\.com\/.*[?&]w=)\d+/, "$1330").replace(/(^|\/)foto\/m\//, "$1foto/s/")
+      .replace(/(upload\.wikimedia\.org\/.*\/)800px-/, "$1330px-");
+  }
   function href(x) { return /^https?:/.test(x.u) ? x.u : ROOT + x.u; }
   var OZNAKA = { vest: "", video: "Naš snimak", x: "Objava na X-u", skupstina: "Uživo" };
   var KLASA = { video: "v", x: "x", skupstina: "s" };
@@ -1400,7 +1405,7 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
     a.innerHTML = '<span class="sada-ph' + (film ? " sada-film" : "") + (vt ? " sada-vt" : "") + '">'
       + (vt ? '<img class="sada-bgi" src="' + esc(src(x.i || ("https://i.ytimg.com/vi/" + x.yt + "/hqdefault.jpg"))) + '" alt="" decoding="async" onerror="this.remove()">'
             + '<span class="sada-fon"><img src="https://i.ytimg.com/vi/' + esc(x.yt) + '/oar2.jpg" alt="" decoding="async" onerror="var p=this.closest(\'.sada-ph\');if(p)p.classList.add(\'sada-vt-no\');this.onerror=null;this.src=\'' + esc(src(x.i || "")) + '\'">'
-        : (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : ""))
+        : (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" fetchpriority="high" decoding="async" onerror="this.remove()">' : ""))
       + (film ? '<iframe title="" tabindex="-1" aria-hidden="true" allow="autoplay; encrypted-media" frameborder="0" src="https://www.youtube-nocookie.com/embed/'
           + esc(x.yt) + '?autoplay=1&mute=1&controls=0&loop=1&playlist=' + esc(x.yt)
           + '&playsinline=1&modestbranding=1&rel=0&disablekb=1&fs=0&iv_load_policy=3&enablejsapi=1&origin=' + encodeURIComponent(location.origin) + '"></iframe>' : "")
@@ -1475,7 +1480,7 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
       var li = document.createElement("li"), b = document.createElement("button");
       b.type = "button";
       b.innerHTML = '<span class="sada-ix" aria-hidden="true">' + ("0" + (k + 1)).slice(-2) + "</span>"
-        + '<span class="sada-mi">' + (x.i ? '<img src="' + esc(src(x.i)) + '" alt="" loading="lazy" onerror="this.remove()">' : "") + "</span>"
+        + '<span class="sada-mi">' + (x.i ? '<img src="' + esc(mala(x.i)) + '" alt="" loading="lazy" onerror="this.remove()">' : "") + "</span>"
         + '<span class="sada-mt"><b>' + esc(x.t) + "</b><small>" + esc(OZNAKA[x.k] || x.sn || "Vest") + " · " + esc(kad(x.d)) + "</small></span>"
         + '<span class="sada-pr" aria-hidden="true"><i></i></span>';
       b.addEventListener("click", function () { prikazi(k, true); });

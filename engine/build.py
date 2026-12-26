@@ -206,6 +206,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     env = Environment(loader=FileSystemLoader(root / "templates"), autoescape=select_autoescape(["html", "xml"]))
     env.filters["img"] = lambda a, root_rel, size="m": _img_url(a, root_rel, size)
     # Zakon 2 (Daniel 19.12.2026): glava se ne seče ni u jednom formatu: object-position na lica (engine/fokus.py)
+    env.filters["srcset"] = _img_srcset
     env.filters["fokus"] = lambda a: Markup(_fokus_stil(a))
     env.filters["xtext"] = _xtext
     css = (root / "static" / "style.css").read_text(encoding="utf-8") + _section_css(cfg)
@@ -744,6 +745,9 @@ def _mreze_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict],
                                     encoding="utf-8")
 
 
+UNSPLASH = "https://images.unsplash.com/"
+
+
 def _img_url(a: dict, root_rel: str, size: str = "m") -> str:
     img = a.get("image") or {}
     src = img.get("src", "")
@@ -758,7 +762,26 @@ def _img_url(a: dict, root_rel: str, size: str = "m") -> str:
         return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{m.group(3)}/{w}px-{m.group(3)}"
     if "upload.wikimedia.org" in src and "?" in src:
         return src.split("?", 1)[0]
+    if src.startswith(UNSPLASH):  # m je 1100: veliki kadar "Srbija sada" mora biti oštar i na retina ekranu, a telefon istu sliku koristi i u članku
+        return _unsplash(src, {"s": 330, "m": 1100}.get(size, 1400))
     return src
+
+
+def _unsplash(src: str, sirina: int) -> str:
+    """26.12.2026: fotografije su stizale kao 1600 px JPEG (~370 KB, i za sličicu u listi); njihov server sam pravi manju u lakšem formatu."""
+    if not re.search(r"[?&]w=\d+", src):
+        return src
+    src = re.sub(r"([?&])w=\d+", rf"\g<1>w={sirina}", src)
+    src = re.sub(r"([?&])q=\d+", r"\g<1>q=70", src)
+    return re.sub(r"([?&])fm=\w+", r"\g<1>auto=format", src)
+
+
+def _img_srcset(a: dict) -> str:
+    """Tri širine glavne slike u članku: telefon uzima onu koja mu je oštra, a ne onu za računar."""
+    src = (a.get("image") or {}).get("src", "")
+    if not src.startswith(UNSPLASH) or _unsplash(src, 800) == src:
+        return ""
+    return ", ".join(f"{_unsplash(src, w)} {w}w" for w in (800, 1100, 1400))
 
 
 def _copy_photos(root: Path, out: Path, arts: list[dict]) -> None:
