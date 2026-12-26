@@ -46,7 +46,7 @@
   "isključenje struje vračar"
  ],
  "published": "2026-12-25T06:22:31.949378+00:00",
- "updated": "2026-12-26T05:39:20.597735+00:00",
+ "updated": "2026-12-26T08:08:43.172680+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -77,6 +77,12 @@
    "url": "https://www.espreso.co.rs/vesti/beograd/1636700/iskljucenje-struje-za-26-decembar-2026",
    "title": "Na spisku samo dve opštine: Ko će biti bez struje do 17 sati?",
    "spektar": "vlast"
+  },
+  {
+   "name": "Južne vesti",
+   "url": "https://www.juznevesti.com/servisne-informacije/planirana-iskljucenja-struje-u-nisu-najavljeni-radovi-u-vise-ulica-i-naselju-medosevac/",
+   "title": "Planirana isključenja struje u Nišu, najavljeni radovi u više ulica i naselju Medoševac",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -84,7 +90,8 @@
   "Isključenje struje za 25. decembar: Ovi delovi Beograda su na spisku",
   "STRUJE OD 9 SATI NEMA U OVOM DELU CENTRA BEOGRADA: Radovi u još dve opštine, a spisak najduži u Lazarevcu",
   "DVE BEOGRADSKE OPŠTINE DANAS BEZ STRUJE: Detaljan spisak ulica na Voždovcu i u Surčinu!",
-  "Na spisku samo dve opštine: Ko će biti bez struje do 17 sati?"
+  "Na spisku samo dve opštine: Ko će biti bez struje do 17 sati?",
+  "Planirana isključenja struje u Nišu, najavljeni radovi u više ulica i naselju Medoševac"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -112,6 +119,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
