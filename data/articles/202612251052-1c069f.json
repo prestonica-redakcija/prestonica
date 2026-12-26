@@ -38,7 +38,7 @@
   "užice vesti hronika"
  ],
  "published": "2026-12-25T09:52:15.008582+00:00",
- "updated": "2026-12-25T22:25:51.093245+00:00",
+ "updated": "2026-12-26T07:38:54.537342+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -123,6 +123,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458545-u-sudaru-voza-i-automobila-u-pristini-povredjeno-11-osoba",
    "title": "U sudaru voza i automobila u Prištini povređeno 11 osoba",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4458574-sesnaestogodisnjak-preminuo-u-bolnici-posle-sudara-tesko-povredjeni-njegov-saputnik-i-policajac-u-baru",
+   "title": "Šesnaestogodišnjak preminuo u bolnici posle sudara: Teško povređeni njegov saputnik i policajac u Baru",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/svet/crna-gora/1636869/sesnaestogodisnjak-preminuo-u-bolnici-nakon-udesa-u-baru",
+   "title": "Šesnaestogodišnjak preminuo u bolnici nakon udesa u Baru: Teško povređeni njegov saputnik i policajac",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -139,7 +151,9 @@
   "Sudar voza i automobila u Prištini, 11 osoba povređeno",
   "Strašan sudar voza u automobila na jugu Srbije: 11 osoba hitno prevezeno u bolnicu",
   "Sudar voza i automobila u Prištini; Veliki broj povređenih FOTO",
-  "U sudaru voza i automobila u Prištini povređeno 11 osoba"
+  "U sudaru voza i automobila u Prištini povređeno 11 osoba",
+  "Šesnaestogodišnjak preminuo u bolnici posle sudara: Teško povređeni njegov saputnik i policajac u Baru",
+  "Šesnaestogodišnjak preminuo u bolnici nakon udesa u Baru: Teško povređeni njegov saputnik i policajac"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -167,7 +181,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 9,
+ "novo_od_pisanja": 11,
  "boost": 1.6,
  "prepisano": "2026-12-25T11:53:01.458794+00:00",
  "verzija": 2
