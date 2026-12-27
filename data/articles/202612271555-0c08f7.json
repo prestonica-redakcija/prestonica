@@ -45,7 +45,7 @@
   "rik biračka mesta glasanje nije počelo"
  ],
  "published": "2026-12-27T14:55:58.123001+00:00",
- "updated": "2026-12-27T14:55:58.123001+00:00",
+ "updated": "2026-12-27T15:10:46.042622+00:00",
  "sources": [
   {
    "name": "N1",
@@ -58,11 +58,25 @@
    "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459075-izuzetno-niska-izlaznost-u-novom-pazaru-na-pet-birackih-mesta-bez-glasanja",
    "title": "Izuzetno niska izlaznost u Novom Pazaru: Na pet biračkih mesta bez glasanja",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/27/na-pet-birackih-mjesta-u-novom-pazaru-niko-nije-dosao?traffic_source=rss",
+   "title": "Na pet biračkih mjesta u Novom Pazaru niko nije došao",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/niska-izlaznost-u-novom-pazaru/",
+   "title": "Niska izlaznost u Novom Pazaru, na pet biračkih mesta bez glasanja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Na pet biračkih mesta u Novom Pazaru glasanje nije ni počelo: Predsednik i članovi odbora nisu došli",
-  "Izuzetno niska izlaznost u Novom Pazaru: Na pet biračkih mesta bez glasanja"
+  "Izuzetno niska izlaznost u Novom Pazaru: Na pet biračkih mesta bez glasanja",
+  "Na pet biračkih mjesta u Novom Pazaru niko nije došao",
+  "Niska izlaznost u Novom Pazaru, na pet biračkih mesta bez glasanja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,5 +103,7 @@
   "t": "2026-12-27T14:58:41.176247+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

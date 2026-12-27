@@ -44,17 +44,31 @@
   "obrenovac kvalitet vode"
  ],
  "published": "2026-12-27T14:55:58.123001+00:00",
- "updated": "2026-12-27T14:55:58.123001+00:00",
+ "updated": "2026-12-27T15:10:46.042622+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/vesti/beograd/4459072-opstina-obrenovac-strucni-timovi-pregledali-vise-od-3700-ostecenih-objekata-u-baricu",
    "title": "Opština Obrenovac: Stručni timovi pregledali više od 3.700 oštećenih objekata u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309852/go-obrenovac-strucni-timovi-pregledali-vise-od-3700-ostecenih-objekata-u-baricu/vest",
+   "title": "GO Obrenovac: Stručni timovi pregledali više od 3.700 oštećenih objekata u Bariču",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/297163/nove-informacije-o-stanju-na-terenu-saopstio-stab-za-vanredne-situacije-obrenovac/vest",
+   "title": "Oglasio se Štab: Stručni timovi pregledali više od 3.700 oštećenih objekata",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Opština Obrenovac: Stručni timovi pregledali više od 3.700 oštećenih objekata u Bariču"
+  "Opština Obrenovac: Stručni timovi pregledali više od 3.700 oštećenih objekata u Bariču",
+  "GO Obrenovac: Stručni timovi pregledali više od 3.700 oštećenih objekata u Bariču",
+  "Oglasio se Štab: Stručni timovi pregledali više od 3.700 oštećenih objekata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,7 +79,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Obrenovac: posle eksplozije u Bariču pregledano 3.774 objekta, skoro četvrtina neupotrebljiva",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 1308.5,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "Xc0s-gZpgqY",
@@ -89,5 +110,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

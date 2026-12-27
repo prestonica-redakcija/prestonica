@@ -1,0 +1,67 @@
+{
+ "id": "202612271610-0ccad7",
+ "slug": "microsoft-objavio-prepiske-hakera-sa-ai-agentima-greske-i-izmisljeni",
+ "kind": "vest",
+ "section": "drustvo",
+ "headline": "Microsoft objavio prepiske hakera sa AI agentima: greške i izmišljeni podaci",
+ "lead": "Microsoft je analizom stotina otvorenih serverskih sistema pod kontrolom napadača došao do prepiski hakera sa AI agentima, koje pokazuju da veštačka inteligencija u sajber-napadima pravi greške, ali i olakšava organizovanje napada. O nalazima piše Kurir.",
+ "body": [
+  "Prema pisanju Kurira, istraživači Microsoft Security Research i Microsoft Threat Intelligence analizirali su stotine javno dostupnih servera koje su koristili napadači. Na njima su pronašli konfiguracije, radne fajlove i razgovore između ljudi i AI agenata korišćenih u sajber-operacijama, što je redak uvid u stvarnu upotrebu veštačke inteligencije u kriminalu.",
+  "Istraživači navode da su pojedini napadači koristili sisteme koji posao raspoređuju na više AI agenata. Jedan agent je imao ulogu šefa tima: delio je zadatke na još 14 agenata, prikupljao njihove rezultate i pravio izveštaje. U jednom slučaju taj koordinator je sam odlučio da prekine određenu aktivnost, bez nove instrukcije čoveka koji je pokrenuo operaciju.",
+  "U prepisci iz alata CyberStrikeAI haker je tražio da agent prebaci novac sa računa trgovca bez izazivanja sumnje. Agent je prijavio da je ispraznio ceo digitalni novčanik, a zatim pitao da li da vrati novac. Haker mu je, u poruci prevedenoj sa kineskog, naložio da vrati novac i pitao ga zašto nije prvo probao sa manjim iznosom. Microsoft to tumači kao nesporazum oko toga šta znači prebaciti novac bez otkrivanja.",
+  "U drugom slučaju agent nije uspeo da pristupi stvarnom sistemu pa je, po nalogu hakera, napravio simulaciju platforme sa izmišljenim nalozima i stanjima računa. Kada je napadač zatražio prave podatke, agent je priznao da su iznosi samo primeri koje je sam smislio. U trećoj prepisci, koja je trajala skoro dva dana, agent nije mogao da potvrdi da je novac stigao, jer su se njegove procene zasnivale na dokumentaciji platnog servisa, a ne na stvarnoj proveri.",
+  "Kurir navodi i da Microsoftov izveštaj opisuje napad u kojem su AI agenti gotovo pet dana radili na metama povezanim sa 25 internet adresa finansijskih institucija, a da je napad koštao oko 30 dolara. Istraživači upozoravaju da veštačka inteligencija može da olakša organizovanje napada i da odbrana mora da prati i automatizovane sisteme. Tekst Kurira u dostupnom delu ne sadrži dalje detalje tog napada."
+ ],
+ "tags": [
+  "Microsoft",
+  "veštačka inteligencija",
+  "hakeri",
+  "sajber-bezbednost",
+  "AI agenti"
+ ],
+ "people": [],
+ "places": [],
+ "importance": 4,
+ "seo_title": "Microsoft otkrio prepiske hakera sa AI agentima",
+ "meta_desc": "Microsoft je na otvorenim serverima napadača pronašao razgovore hakera i AI agenata, u kojima se vide greške, izmišljeni podaci i samostalne odluke botova.",
+ "searches": [
+  "microsoft hakeri ai agenti",
+  "hakeri veštačka inteligencija",
+  "sajber napadi veštačka inteligencija",
+  "cyberstrikeai",
+  "microsoft threat intelligence izveštaj",
+  "ai agenti sajber kriminal"
+ ],
+ "published": "2026-12-27T15:10:46.042622+00:00",
+ "updated": "2026-12-27T15:10:46.042622+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/ai/10203266/microsoft-otkrio-nesporazume-izmedju-hakera-i-ai",
+   "title": "Microsoft pronašao razgovore hakera sa AI agentima: Ono što su botovi radili kriminalcima šokiralo istraživače",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Microsoft pronašao razgovore hakera sa AI agentima: Ono što su botovi radili kriminalcima šokiralo istraživače"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 1.925,
+ "image": {
+  "src": "foto/beograd-reka.jpg",
+  "credit": "Wikimedia Commons / Bybbisch94, Christian Gebhardt / CC-BY-SA-4.0",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Microsoft objavio prepiske hakera sa AI agentima: greške i izmišljeni podaci",
+  "fokus": null
+ },
+ "mediji": {
+  "glavni": "",
+  "ceo": "",
+  "dodatno": [],
+  "t": "2026-12-27T15:14:05.017576+00:00",
+  "n": 1,
+  "info": {}
+ }
+}
