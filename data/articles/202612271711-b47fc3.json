@@ -38,17 +38,45 @@
   "koliko je glasalo do 16 časova"
  ],
  "published": "2026-12-27T16:11:26.667113+00:00",
- "updated": "2026-12-27T16:11:26.667113+00:00",
+ "updated": "2026-12-27T16:26:28.794382+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/vesti/politika/1684755/najnoviji-presek-izlaznosti-16-sati-rik-saopstio-poslednje-informacije",
    "title": "NAJNOVIJI PRESEK IZLAZNOSTI DO 16 SATI: RIK saopštio poslednje informacije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-1600-sati-na-izbore-izaslo-2498-odsto-upisanih-biraca/vest",
+   "title": "Josipović: Do 16.00 sati na izbore izašlo 24,98 odsto upisanih birača",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/rik-do-16-sati-na-izbore-izaslo-2498-odsto-upisanih-biraca",
+   "title": "RIK: Do 16 sati na izbore izašlo 24,98 odsto upisanih birača",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/izbori/rik-do-16-casova-glasalo-2498-odsto-upisanih-biraca-27-12-2026",
+   "title": "RIK: Do 16 časova glasalo 24,98 odsto upisanih birača",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459113-najnovije-informacije-rik-a-do-16-sati-na-izbore-izaslo-2498-odsto-biraca-poznat-presek-po-gradovima",
+   "title": "Najnovije informacije RIK-a! Do 16 sati na izbore izašlo 24,98 odsto birača, poznat presek po gradovima",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "NAJNOVIJI PRESEK IZLAZNOSTI DO 16 SATI: RIK saopštio poslednje informacije"
+  "NAJNOVIJI PRESEK IZLAZNOSTI DO 16 SATI: RIK saopštio poslednje informacije",
+  "Josipović: Do 16.00 sati na izbore izašlo 24,98 odsto upisanih birača",
+  "RIK: Do 16 sati na izbore izašlo 24,98 odsto upisanih birača",
+  "RIK: Do 16 časova glasalo 24,98 odsto upisanih birača",
+  "Najnovije informacije RIK-a! Do 16 sati na izbore izašlo 24,98 odsto birača, poznat presek po gradovima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,14 +87,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Izlaznost na predsedničkim izborima do 16 sati 24,98 odsto, u Beogradu 29,25",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1088,
+   "ostrina": 4469.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-27T16:14:56.352036+00:00",
-  "n": 1,
+  "t": "2026-12-27T16:28:43.826919+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
