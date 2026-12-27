@@ -42,7 +42,7 @@
   "kongres sps"
  ],
  "published": "2026-12-27T20:45:54.337774+00:00",
- "updated": "2026-12-27T20:45:54.337774+00:00",
+ "updated": "2026-12-27T21:04:09.520168+00:00",
  "sources": [
   {
    "name": "B92",
@@ -55,11 +55,32 @@
    "url": "https://www.kurir.rs/vesti/politika/10204461/ivica-dacic-se-oglasio-iz-staba-sps-nakon-prvih-preliminarnih-rezultata-glasanja-na-izborima",
    "title": "\"MOŽEMO DA SLAVIMO, BEZ OBZIRA ŠTO NISAM POBEDIO!\" Oglasio se Ivica Dačić posle izbora: \"Ovo nas vraća na političku scenu! Sutra dajem nalog za štabove\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/297226/dacic-ja-sam-se-zrtvovao-ovo-je-vaskrsenje-sps/vest",
+   "title": "Dačić: \"Ja sam se žrtvovao, ovo je vaskrsenje SPS\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ivica-dacic-mozemo-da-slavimo-bez-obzira-sto-nisam-pobedio-na-predsednickim-izborima-ovo-je-vaskrs-sps-a/",
+   "title": "Ivica Dačić: Možemo da slavimo bez obzira što nisam pobedio na predsedničkim izborima, ovo je \"vaskrs\" SPS-a",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/ivica-dacic-ja-sam-se-zrtvovao-zbog-socijalisticke-partije-srbije-ovo-je-vaskrs-sps-a/",
+   "title": "Ivica Dačić: Ja sam se žrtvovao zbog Socijalističke partije Srbije. Ovo je \"vaskrs\" SPS-a",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Dačić: \"Možemo da slavimo, bez obzira što nismo pobedili\"",
-  "\"MOŽEMO DA SLAVIMO, BEZ OBZIRA ŠTO NISAM POBEDIO!\" Oglasio se Ivica Dačić posle izbora: \"Ovo nas vraća na političku scenu! Sutra dajem nalog za štabove\""
+  "\"MOŽEMO DA SLAVIMO, BEZ OBZIRA ŠTO NISAM POBEDIO!\" Oglasio se Ivica Dačić posle izbora: \"Ovo nas vraća na političku scenu! Sutra dajem nalog za štabove\"",
+  "Dačić: \"Ja sam se žrtvovao, ovo je vaskrsenje SPS\"",
+  "Ivica Dačić: Možemo da slavimo bez obzira što nisam pobedio na predsedničkim izborima, ovo je \"vaskrs\" SPS-a",
+  "Ivica Dačić: Ja sam se žrtvovao zbog Socijalističke partije Srbije. Ovo je \"vaskrs\" SPS-a"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,23 +91,45 @@
   "ilustracija": true,
   "local": true,
   "alt": "Dačić posle izbora: SPS može da slavi iako nije pobedio, sutra nalog za izborne štabove",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2139.8,
+   "razlog": ""
+  }
  },
  "mediji": {
-  "glavni": "",
+  "glavni": "O6YxbR4wE-4",
   "ceo": "",
   "dodatno": [
+   "8401_lGoNpo",
    "12NfzGKmEts"
   ],
-  "t": "2026-12-27T20:51:10.334240+00:00",
-  "n": 1,
+  "t": "2026-12-27T21:06:54.347365+00:00",
+  "n": 2,
   "info": {
    "12NfzGKmEts": {
     "naslov": "Iz štaba SPS-a ocenjuju da je cilj ostvaren: Dačić osvojio oko 9,2 odsto glasova",
     "kanal": "Insajder",
     "published": "2026-12-27T20:33:05+00:00",
     "zvanicno": false
+   },
+   "O6YxbR4wE-4": {
+    "naslov": "Dačić posle izbora: Ovo nas vraća na političku scenu",
+    "kanal": "Kurir",
+    "published": "2026-12-27T20:57:01+00:00",
+    "zvanicno": false
+   },
+   "8401_lGoNpo": {
+    "naslov": "Dačić: SPS je pokazao da ostaje važan politički činilac",
+    "kanal": "Insajder",
+    "published": "2026-12-27T20:56:04+00:00",
+    "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

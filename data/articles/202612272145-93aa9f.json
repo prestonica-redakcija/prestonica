@@ -76,14 +76,36 @@
   "ilustracija": true,
   "local": true,
   "alt": "Predsednički izbori u Srbiji: Kurir navodi da je Saičić osvojio 86,6 odsto glasova",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1088,
+   "ostrina": 4469.0,
+   "razlog": ""
+  }
  },
  "mediji": {
-  "glavni": "",
+  "glavni": "8zvxQoyltvg",
   "ceo": "",
-  "dodatno": [],
-  "t": "2026-12-27T20:51:10.334240+00:00",
-  "n": 1,
-  "info": {}
+  "dodatno": [
+   "Ok18NV-ikgQ"
+  ],
+  "t": "2026-12-27T21:06:54.347365+00:00",
+  "n": 2,
+  "info": {
+   "8zvxQoyltvg": {
+    "naslov": "Slavlje u izbornom štabu Radomira Saičića nakon predsedničkih izbora",
+    "kanal": "Insajder",
+    "published": "2026-12-27T20:58:03+00:00",
+    "zvanicno": false
+   },
+   "Ok18NV-ikgQ": {
+    "naslov": "Saičić u obraćanju: Želim da Srbija bude zemlja na koju će se drugi ugledati",
+    "kanal": "Kurir",
+    "published": "2026-12-27T20:24:50+00:00",
+    "zvanicno": false
+   }
+  }
  }
 }
