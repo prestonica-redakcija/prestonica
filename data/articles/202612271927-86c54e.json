@@ -39,7 +39,7 @@
   "koliko je građana glasalo do 18 časova"
  ],
  "published": "2026-12-27T18:27:39.306433+00:00",
- "updated": "2026-12-27T18:45:49.439045+00:00",
+ "updated": "2026-12-27T18:57:24.669753+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -52,36 +52,48 @@
    "url": "https://www.novosti.rs/vesti/politika/1684785/najmanje-izlaznost-istoriji-srbije-uspostavljanja-visestranacja",
    "title": "Najmanje izlaznost u istoriji Srbije, od uspostavljanja višestranačja",
    "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1182157/predsednicki-izbori-izlaznost-glasanje",
+   "title": "Totalni debakl predsedničkih izbora! Najmanje izlaznost u istoriji Srbije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "RIK saopštio koliko je građana izašlo na birališta do 18 časova",
-  "Najmanje izlaznost u istoriji Srbije, od uspostavljanja višestranačja"
+  "Najmanje izlaznost u istoriji Srbije, od uspostavljanja višestranačja",
+  "Totalni debakl predsedničkih izbora! Najmanje izlaznost u istoriji Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 3.543,
  "image": {
-  "src": "foto/zastava.jpg",
-  "credit": "Pexels / Kelly",
-  "ilustracija": true,
-  "local": true,
-  "alt": "RIK: do 18 časova na predsedničkim izborima glasalo 30,17 odsto birača",
-  "fokus": null,
+  "src": "https://www.novosti.rs/data/images/2026-12-27/776859_viber-image-2026-12-27-07-57-20-906_kup.jpg",
+  "credit": "Foto: Z. Jovanović / Večernje novosti",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://www.novosti.rs/vesti/politika/1684785/najmanje-izlaznost-istoriji-srbije-uspostavljanja-visestranacja",
+  "medij": "Večernje novosti",
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 898.9,
+   "w": 1216,
+   "h": 688,
+   "ostrina": 300.2,
    "razlog": ""
-  }
+  },
+  "alt": "RIK: do 18 časova na predsedničkim izborima glasalo 30,17 odsto birača",
+  "fokus": null
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-27T18:30:58.130687+00:00",
-  "n": 1,
+  "t": "2026-12-27T18:59:40.162557+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
