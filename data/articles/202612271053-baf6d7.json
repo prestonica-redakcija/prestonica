@@ -47,17 +47,24 @@
   "vanredna situacija čukarica obrenovac"
  ],
  "published": "2026-12-27T09:53:01.225517+00:00",
- "updated": "2026-12-27T09:53:01.225517+00:00",
+ "updated": "2026-12-27T10:07:59.559292+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/drustvo/309783/glavas-ocekuje-se-da-u-sredu-800-domacinstava-u-maloj-mostanici-dobiju-vodu/vest",
    "title": "Glavaš: Očekuje se da u sredu 800 domaćinstava u Maloj Moštanici dobiju vodu",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10203946/glavas-oko-800-domacinstava-u-maloj-mostanici-u-sredu-dobija-vodu",
+   "title": "Oko 800 domaćinstava u Maloj Moštanici u sredu dobija vodu: Glavaš najavio da sutra počinje testiranje sistema, završavaju se radovi i ka Bariču",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Glavaš: Očekuje se da u sredu 800 domaćinstava u Maloj Moštanici dobiju vodu"
+  "Glavaš: Očekuje se da u sredu 800 domaćinstava u Maloj Moštanici dobiju vodu",
+  "Oko 800 domaćinstava u Maloj Moštanici u sredu dobija vodu: Glavaš najavio da sutra počinje testiranje sistema, završavaju se radovi i ka Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,5 +98,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
