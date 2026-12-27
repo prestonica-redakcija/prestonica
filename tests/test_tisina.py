@@ -88,6 +88,16 @@ class Sadrzaj(unittest.TestCase):
         self.assertTrue(tisina.skloni_sa_naslovne(vest("Karić u Vranju", kad="2026-12-24T18:00:00+01:00")))
         self.assertFalse(tisina.skloni_sa_naslovne(vest("Karić u Vranju", kad="2026-12-01T18:00:00+01:00")))
 
+    def test_stranica_snimka_iz_tisine_je_zatvorena(self):
+        nov = {"title": "Karić u Vranju", "spektar": "centar", "published": "2026-12-27T08:00:00+00:00"}
+        self.assertTrue(tisina.stranica_snimka_zatvorena(nov))
+        # tačno na početku tišine (ponoć po Beogradu) i pre nje
+        self.assertTrue(tisina.stranica_snimka_zatvorena(dict(nov, published="2026-12-24T23:00:00+00:00")))
+        self.assertFalse(tisina.stranica_snimka_zatvorena(dict(nov, published="2026-12-24T22:59:00+00:00")))
+        self.assertFalse(tisina.stranica_snimka_zatvorena(dict(nov, title="Gde danas nema struje u Beogradu?")))
+        with sat(datetime(2026, 12, 27, 20, 0, tzinfo=BG)):
+            self.assertFalse(tisina.stranica_snimka_zatvorena(nov))
+
     def test_anketa_redakcije_ceka(self):
         cfg = mock.Mock(portal={"ankete": {"ukljuceno": True, "api_url": "/api"}})
         st = {"ankete_red": [{"pitanje": "P?", "opcije": ["a", "b"]}]}
