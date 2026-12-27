@@ -32,17 +32,24 @@
   "alta banka štediše isplata"
  ],
  "published": "2026-12-27T12:54:58.918599+00:00",
- "updated": "2026-12-27T12:54:58.918599+00:00",
+ "updated": "2026-12-27T13:10:08.810945+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/ekonomija/vesti/1684696/isplaceno-vise-22-300-gradjana-4-500-firmi-postanska-stedionica-vratila-93-79-odsto-depozita-alta-banke",
    "title": "ISPLAĆENO VIŠE OD 22.300 GRAĐANA I 4.500 FIRMI: Poštanska štedionica vratila 93,79 odsto depozita Alta banke",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4459026-bps-isplatila-9379-odsto-ukupno-raspolozivih-osiguranih-depozita-alta-banke",
+   "title": "BPŠ isplatila 93,79 odsto ukupno raspoloživih osiguranih depozita Alta banke",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "ISPLAĆENO VIŠE OD 22.300 GRAĐANA I 4.500 FIRMI: Poštanska štedionica vratila 93,79 odsto depozita Alta banke"
+  "ISPLAĆENO VIŠE OD 22.300 GRAĐANA I 4.500 FIRMI: Poštanska štedionica vratila 93,79 odsto depozita Alta banke",
+  "BPŠ isplatila 93,79 odsto ukupno raspoloživih osiguranih depozita Alta banke"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -53,7 +60,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Poštanska štedionica isplatila 93,79 odsto osiguranih depozita Alta banke",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 6035.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -62,5 +76,7 @@
   "t": "2026-12-27T12:58:45.200585+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
