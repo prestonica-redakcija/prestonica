@@ -44,7 +44,7 @@
   "obrenovac kvalitet vode"
  ],
  "published": "2026-12-27T14:55:58.123001+00:00",
- "updated": "2026-12-27T15:10:46.042622+00:00",
+ "updated": "2026-12-27T17:41:18.425785+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -63,12 +63,26 @@
    "url": "https://www.b92.net/info/drustvo/297163/nove-informacije-o-stanju-na-terenu-saopstio-stab-za-vanredne-situacije-obrenovac/vest",
    "title": "Oglasio se Štab: Stručni timovi pregledali više od 3.700 oštećenih objekata",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10204350/pregledana-3-774-objekta-u-baricu",
+   "title": "PREGLEDANA 3.774 OBJEKTA U BARIČU: 904 ocenjena kao neupotrebljiva, a privremeno neupotrebljivo 1.180",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/pregledani-objekti-osteceni-u-eksploziji-u-baricu/",
+   "title": "Štab za vanredne situacije Obrenovac: Pregledana 3.774 objekta oštećena u eksploziji u Bariču",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Opština Obrenovac: Stručni timovi pregledali više od 3.700 oštećenih objekata u Bariču",
   "GO Obrenovac: Stručni timovi pregledali više od 3.700 oštećenih objekata u Bariču",
-  "Oglasio se Štab: Stručni timovi pregledali više od 3.700 oštećenih objekata"
+  "Oglasio se Štab: Stručni timovi pregledali više od 3.700 oštećenih objekata",
+  "PREGLEDANA 3.774 OBJEKTA U BARIČU: 904 ocenjena kao neupotrebljiva, a privremeno neupotrebljivo 1.180",
+  "Štab za vanredne situacije Obrenovac: Pregledana 3.774 objekta oštećena u eksploziji u Bariču"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -111,6 +125,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
