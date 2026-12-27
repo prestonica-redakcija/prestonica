@@ -45,17 +45,31 @@
   "izborni dan beograd"
  ],
  "published": "2026-12-27T19:44:10.548557+00:00",
- "updated": "2026-12-27T19:44:10.548557+00:00",
+ "updated": "2026-12-27T21:19:09.555764+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/politika/izbori26/gde-je-bogoljub-karic/",
    "title": "Gde je Bogoljub Karić?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10204481/bogoljub-karic-cestitao-saicicu-nakon-izbora",
+   "title": "PRVA REAKCIJA BOGOLJUBA KARIĆA POSLE IZBORA \"Moja životna misija nikada nije bila vezana za funkcije i položaje, čestitam Saičiću\"",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459287-karic-priznao-poraz-i-cestitao-saicicu-moja-misija-nikada-nije-bila-vezana-za-funkcije-i-polozaje",
+   "title": "Karić priznao poraz i čestitao Saičiću: \"Moja misija nikada nije bila vezana za funkcije i položaje\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Gde je Bogoljub Karić?"
+  "Gde je Bogoljub Karić?",
+  "PRVA REAKCIJA BOGOLJUBA KARIĆA POSLE IZBORA \"Moja životna misija nikada nije bila vezana za funkcije i položaje, čestitam Saičiću\"",
+  "Karić priznao poraz i čestitao Saičiću: \"Moja misija nikada nije bila vezana za funkcije i položaje\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,5 +96,7 @@
   "t": "2026-12-27T20:34:22.453405+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
