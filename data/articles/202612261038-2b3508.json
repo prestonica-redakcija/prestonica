@@ -42,7 +42,7 @@
   "glasanje u dijaspori radno vreme"
  ],
  "published": "2026-12-26T09:38:50.375732+00:00",
- "updated": "2026-12-27T10:07:59.559292+00:00",
+ "updated": "2026-12-27T10:22:49.520946+00:00",
  "sources": [
   {
    "name": "N1",
@@ -367,6 +367,42 @@
    "url": "https://www.kurir.rs/vesti/srbi-na-kim/10203941/biracka-mesta-za-gradjane-sa-kosova-i-metohije-otvorena-na-vreme",
    "title": "EVO KAKVA JE SITUACIJA NA BIRALIŠTIMA GDE GLASAJU SRBI SA KiM: Potpuno drugačija slika u odnosu na parlamentarne izbore (VIDEO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10203955/predsednicki-izbori-izlaznost-do-10-casova",
+   "title": "IZLAZNOST DO 10 SATI 5,01 ODSTO! Najnoviji podaci Republičke izborne komisije - Najveći odziv birača u Beogradu, najmanji na jugu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4458965-rik-saopstio-kolika-je-izlaznost-do-10-casova",
+   "title": "RIK saopštio kolika je izlaznost na predsedničkim izborima do 10 časova",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1684648/presek-izlaznosti-10-casova-evo-koliko-biraca-glasalo-predsednickim-izborima",
+   "title": "PRESEK IZLAZNOSTI DO 10 ČASOVA: Evo koliko je birača glasalo na predsedničkim izborima",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/izbori/rik-do-10-sati-na-izborima-za-predsednika-srbije-glasalo-501-odsto-biraca-27-12-2026",
+   "title": "RIK: Do 10 sati na izborima za predsednika Srbije glasalo 5,01 odsto birača",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/izbori26/rik-o-izlaznosti-do-10-casova-glasalo-5-odsto-gradjana/",
+   "title": "RIK o izlaznosti: Do 10 časova glasalo 5 odsto građana",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/crta-bez-ozbiljnih-nepravilnosti-osam-odsto-birackih-mesta-otvoreno-sa-zakasnjenjem/",
+   "title": "CRTA: Bez ozbiljnih nepravilnosti, osam odsto biračkih mesta otvoreno sa zakašnjenjem",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -421,7 +457,13 @@
   "GLASANjE SRBA SA KOSOVA I METOHIJE: Biračka mesta otvorena na vreme, nema većeg odziva",
   "Biračka mesta otvorena i u Novom Pazaru: Na pojedinim nedovoljno članova biračkih odbora - dolaze i odlaze",
   "Kragujevac: Stigao prvi broj o izlaznosti do 10 časova",
-  "EVO KAKVA JE SITUACIJA NA BIRALIŠTIMA GDE GLASAJU SRBI SA KiM: Potpuno drugačija slika u odnosu na parlamentarne izbore (VIDEO)"
+  "EVO KAKVA JE SITUACIJA NA BIRALIŠTIMA GDE GLASAJU SRBI SA KiM: Potpuno drugačija slika u odnosu na parlamentarne izbore (VIDEO)",
+  "IZLAZNOST DO 10 SATI 5,01 ODSTO! Najnoviji podaci Republičke izborne komisije - Najveći odziv birača u Beogradu, najmanji na jugu",
+  "RIK saopštio kolika je izlaznost na predsedničkim izborima do 10 časova",
+  "PRESEK IZLAZNOSTI DO 10 ČASOVA: Evo koliko je birača glasalo na predsedničkim izborima",
+  "RIK: Do 10 sati na izborima za predsednika Srbije glasalo 5,01 odsto birača",
+  "RIK o izlaznosti: Do 10 časova glasalo 5 odsto građana",
+  "CRTA: Bez ozbiljnih nepravilnosti, osam odsto biračkih mesta otvoreno sa zakašnjenjem"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -448,7 +490,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
+ "novo_od_pisanja": 11,
  "boost": 1.6,
  "prepisano": "2026-12-27T08:53:15.622312+00:00",
  "verzija": 8
