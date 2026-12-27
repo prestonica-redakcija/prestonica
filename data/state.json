@@ -9795,7 +9795,8 @@
     "Ivan S. Petrović",
     "krivične prijave"
    ],
-   "slug": "advokat-sukalo-o-ivanu-s-petrovicu-covek-stanca-krivicne-grh8bf3ojti"
+   "slug": "advokat-sukalo-o-ivanu-s-petrovicu-covek-stanca-krivicne-grh8bf3ojti",
+   "skip": true
   },
   {
    "id": "czM5Oa6n0Z4",
@@ -9820,7 +9821,8 @@
     "Bertolt Breht",
     "Informer"
    ],
-   "slug": "bakarec-stihovima-bertolta-brehta-opisao-sudbinu-dragana-j-czm5oa6n0z4"
+   "slug": "bakarec-stihovima-bertolta-brehta-opisao-sudbinu-dragana-j-czm5oa6n0z4",
+   "skip": true
   },
   {
    "id": "YRGFKEjlgGE",
@@ -9899,7 +9901,8 @@
     "Srbin.info",
     "Dejan Petar Zlatanović"
    ],
-   "slug": "ana-markovic-o-radu-srpske-diplomatije-i-iskustvima-iz-9zqcbyhm0uw"
+   "slug": "ana-markovic-o-radu-srpske-diplomatije-i-iskustvima-iz-9zqcbyhm0uw",
+   "skip": true
   },
   {
    "id": "eIDcQ53XjZ0",
@@ -9925,7 +9928,8 @@
     "izborni dan",
     "biračka mesta"
    ],
-   "slug": "srbija-bira-predsednika-kako-protice-izborni-dan-eidcq53xjz0"
+   "slug": "srbija-bira-predsednika-kako-protice-izborni-dan-eidcq53xjz0",
+   "skip": true
   },
   {
    "id": "GM7gOTakO1w",
@@ -13391,7 +13395,7 @@
     "prikazi": true,
     "rubrika": "drustvo",
     "tema": "Obrenovac: voda iz vodovoda ispravna za piće",
-    "vest": "202612271137-9c3be9"
+    "vest": "202612261509-e55eb7"
    },
    {
     "id": "2137151543937733047",
@@ -13658,7 +13662,7 @@
     "prikazi": true,
     "rubrika": "politika",
     "tema": "CRTA: nema većih nepravilnosti pri otvaranju biračkih mesta",
-    "vest": "202612271152-8817d3"
+    "vest": "202612271137-d80c8c"
    },
    {
     "id": "2137135911011766473",
@@ -13672,7 +13676,7 @@
     "prikazi": true,
     "rubrika": "politika",
     "tema": "Poziv građanima da izađu na biračka mesta, redovi",
-    "vest": "202612271152-8817d3"
+    "vest": "202612271137-d80c8c"
    },
    {
     "id": "2137135778425712844",
@@ -13728,7 +13732,7 @@
     "prikazi": true,
     "rubrika": "politika",
     "tema": "CRTA: sva biračka mesta otvorena, 8% kasnilo, bez većih nepravilnosti",
-    "vest": "202612271152-8817d3"
+    "vest": "202612271137-d80c8c"
    },
    {
     "id": "2137132845260828933",
@@ -14197,7 +14201,7 @@
     "text": "Leptejebo ko da su izbori u Švedskoj a ne u Srbiji...\n\nTreba se navići na ovu normalnost.",
     "published": "2026-12-27T09:05:20.000+00:00",
     "lajk": 521,
-    "prikazi": true,
+    "prikazi": false,
     "rubrika": "politika",
     "tema": "Komentar na mirnu atmosferu na izborima u Srbiji",
     "vest": "202612271037-009bab"
@@ -162833,7 +162837,8 @@
     "Dejan Petar Zlatanović"
    ],
    "slug": "ana-markovic-o-radu-srpske-diplomatije-i-iskustvima-iz-9zqcbyhm0uw",
-   "spektar": "desnica"
+   "spektar": "desnica",
+   "skip": true
   },
   "eIDcQ53XjZ0": {
    "id": "eIDcQ53XjZ0",
@@ -162855,7 +162860,8 @@
     "biračka mesta"
    ],
    "slug": "srbija-bira-predsednika-kako-protice-izborni-dan-eidcq53xjz0",
-   "spektar": "centar"
+   "spektar": "centar",
+   "skip": true
   },
   "GM7gOTakO1w": {
    "id": "GM7gOTakO1w",
@@ -162979,7 +162985,8 @@
     "Informer"
    ],
    "slug": "bakarec-stihovima-bertolta-brehta-opisao-sudbinu-dragana-j-czm5oa6n0z4",
-   "spektar": "vlast"
+   "spektar": "vlast",
+   "skip": true
   },
   "grH8bf3OjtI": {
    "id": "grH8bf3OjtI",
@@ -163000,7 +163007,8 @@
     "krivične prijave"
    ],
    "slug": "advokat-sukalo-o-ivanu-s-petrovicu-covek-stanca-krivicne-grh8bf3ojti",
-   "spektar": "vlast"
+   "spektar": "vlast",
+   "skip": true
   }
  },
  "skupstina_snimci": [

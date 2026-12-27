@@ -13,7 +13,8 @@
   "U delu saopštenja koji je prenet nisu navedeni rezultati analize uzoraka sa ovih česmi.",
   "Kvalitet reke Save u svim dosadašnjim vanrednim uzorcima odgovara II klasi površinskih voda, a kontroliše se dva puta nedeljno (Tanjug, Telegraf).",
   "U Mislođinu je izmerena povećana koncentracija formaldehida. Zavod je vezuje za sagorevanje neadekvatnog čvrstog goriva, a ne za eksploziju u fabrici.",
-  "Ko ulazi u Barič radi raščišćavanja treba da nosi zaštitnu masku, po mogućnosti KN95 ili FFP2. Podaci o vazduhu objavljuju se na sajtu www.beoeko.com."
+  "Ko ulazi u Barič radi raščišćavanja treba da nosi zaštitnu masku, po mogućnosti KN95 ili FFP2. Podaci o vazduhu objavljuju se na sajtu www.beoeko.com.",
+  "Gde vodosnabdevanje još nije uspostavljeno, vodu dovoze auto-cisterne, i noću. U Bariču su, između ostalog, na Baričkoj reci, kod Policijske stanice, u Dalmatinskoj kod kasarne i kod crkve, a u Maloj Moštanici kod Doma, male pijace, pošte i škole. Postavljeno je i 10 rezervoara sa tehničkom vodom, saopštila je opština Obrenovac, a prenosi Telegraf."
  ],
  "tags": [
   "Barič",
@@ -45,7 +46,7 @@
   "barič eksplozija namenska industrija"
  ],
  "published": "2026-12-26T14:09:35.192494+00:00",
- "updated": "2026-12-26T18:27:08.297388+00:00",
+ "updated": "2026-12-27T12:35:31.071992+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -100,6 +101,24 @@
    "url": "https://insajder.net/prenosimo/gradski-zavod-za-javno-zdravlje-voda-iz-obrenovackog-vodovoda-ispravna-ne-preporucuje-se-koriscenje-vode-iz-bunara-u-ugrozenom-podrucju-i-dalje-maske-neophodne-u-baricu",
    "title": "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda ispravna, ne preporučuje se korišćenje vode iz bunara u ugroženom području, i dalje maske neophodne u Bariču",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/309800/go-obrenovac-voda-iz-obrenovackog-vodovoda-ispravna-za-pice-kontrole-kontinuirane/vest",
+   "title": "GO Obrenovac: Voda iz obrenovačkog vodovoda ispravna za piće, kontrole kontinuirane",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4458968-voda-u-obrenovcu-ispravna-za-pice-cisterne-u-baricu-i-maloj-mostanici-dostupne-i-nocu",
+   "title": "Voda u Obrenovcu ispravna za piće: Cisterne u Bariču i Maloj Moštanici dostupne i noću",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/go-obrenovac-voda-iz-vodovoda-ispravna-za-pice-auto-cisterne-obilaze-naselja-bez-redovnog-snabdevanja",
+   "title": "GO Obrenovac: Voda iz vodovoda ispravna za piće, auto-cisterne obilaze naselja bez redovnog snabdevanja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -111,7 +130,10 @@
   "GZJZ Beograd: Voda iz obrenovačkog vodovoda u skladu sa propisom",
   "GZJZ Beograd: Voda iz obrenovačkog vodovoda u skladu sa propisom",
   "Voda iz obrenovačkog vodovoda je ispravna, evo šta važi za bunare, česme, vazduh i zaštitne maske: Oglasio se GZJZ",
-  "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda ispravna, ne preporučuje se korišćenje vode iz bunara u ugroženom području, i dalje maske neophodne u Bariču"
+  "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda ispravna, ne preporučuje se korišćenje vode iz bunara u ugroženom području, i dalje maske neophodne u Bariču",
+  "GO Obrenovac: Voda iz obrenovačkog vodovoda ispravna za piće, kontrole kontinuirane",
+  "Voda u Obrenovcu ispravna za piće: Cisterne u Bariču i Maloj Moštanici dostupne i noću",
+  "GO Obrenovac: Voda iz vodovoda ispravna za piće, auto-cisterne obilaze naselja bez redovnog snabdevanja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
