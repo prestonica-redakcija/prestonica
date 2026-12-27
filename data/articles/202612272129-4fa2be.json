@@ -40,7 +40,7 @@
   "studentska lista izbori"
  ],
  "published": "2026-12-27T20:29:13.824714+00:00",
- "updated": "2026-12-27T22:02:18.668492+00:00",
+ "updated": "2026-12-27T23:04:57.981028+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -59,11 +59,18 @@
    "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459234-prve-poruke-novog-predsednika-srbije-radomira-saicica-jedna-upucena-i-onima-koji-nisu-glasali-za-njega",
    "title": "Prve poruke novog predsednika Srbije Radomira Saičića: Jedna upućena i onima koji nisu glasali za njega",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/297220/prvi-govor-radomira-saicica-nakon-proglasenja-pobede/vest",
+   "title": "Prvi govor Radomira Saičića nakon proglašenja pobede",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "„Želim da deca ne idu iz Srbije“: Govor Radomira Saičića nakon proglašenja pobede",
-  "Radomir Saičić drži prvi govor nakon proglašenja pobede"
+  "Radomir Saičić drži prvi govor nakon proglašenja pobede",
+  "Prvi govor Radomira Saičića nakon proglašenja pobede"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -120,5 +127,7 @@
    }
   }
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
