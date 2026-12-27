@@ -33,7 +33,7 @@
   "požar rafinerija dunav mol"
  ],
  "published": "2026-12-27T11:41:42.247697+00:00",
- "updated": "2026-12-27T11:41:42.247697+00:00",
+ "updated": "2026-12-27T11:54:48.965797+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -46,9 +46,16 @@
    "url": "https://biznis.telegraf.rs/info-biz/4459000-mol-ocekuje-250-miliona-dolara-druge-privremene-isplate-osiguranja",
    "title": "MOL očekuje 250 miliona dolara druge privremene isplate osiguranja",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/309818/mol-ocekuje-250-miliona-dolara-druge-privremene-isplate-osiguranja/vest",
+   "title": "MOL očekuje 250 miliona dolara druge privremene isplate osiguranja",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
+  "MOL očekuje 250 miliona dolara druge privremene isplate osiguranja",
   "MOL očekuje 250 miliona dolara druge privremene isplate osiguranja",
   "MOL očekuje 250 miliona dolara druge privremene isplate osiguranja"
  ],
@@ -61,7 +68,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "MOL očekuje 250 miliona dolara druge privremene isplate od osiguravača",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 788,
+   "ostrina": 3267.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -70,5 +84,7 @@
   "t": "2026-12-27T11:44:42.750371+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

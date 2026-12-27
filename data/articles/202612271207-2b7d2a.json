@@ -48,17 +48,24 @@
   "izbori 27. decembar"
  ],
  "published": "2026-12-27T11:07:38.366145+00:00",
- "updated": "2026-12-27T11:07:38.366145+00:00",
+ "updated": "2026-12-27T11:54:48.965797+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4458984-presek-izlaznosti-do-10-casova-u-vecim-gradovima-u-srbiji-komisije-navode-manji-odziv-nego-u-oktobru",
    "title": "Presek izlaznosti do 10 časova u većim gradovima u Srbiji: Komisije navode manji odziv nego u oktobru",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1637006/presek-izlaznosti-do-10-casova-u-vecim-gradovima-u-srbiji",
+   "title": "Manji odziv nego u oktobru! Presek izlaznosti do 10 časova u većim gradovima u Srbiji",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Presek izlaznosti do 10 časova u većim gradovima u Srbiji: Komisije navode manji odziv nego u oktobru"
+  "Presek izlaznosti do 10 časova u većim gradovima u Srbiji: Komisije navode manji odziv nego u oktobru",
+  "Manji odziv nego u oktobru! Presek izlaznosti do 10 časova u većim gradovima u Srbiji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,5 +101,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

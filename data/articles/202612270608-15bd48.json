@@ -38,7 +38,7 @@
   "mraz i magla srbija"
  ],
  "published": "2026-12-27T05:08:41.120437+00:00",
- "updated": "2026-12-27T07:23:26.957376+00:00",
+ "updated": "2026-12-27T11:54:48.965797+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -75,6 +75,12 @@
    "url": "https://insajder.net/prenosimo/vremenska-prognoza-za-nedelju-27-decembar-hladno-sa-maglom-i-mrazem-do-osam-stepeni",
    "title": "Vremenska prognoza za nedelju, 27. decembar: Hladno sa maglom i mrazem, do osam stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/297120/vremenska-prognoza-za-28-decembar/vest",
+   "title": "Poznato kakvo nas vreme očekuje sutra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -83,7 +89,8 @@
   "Danas suvo uz promenljivu oblačnost, maksimalna temperatura do 8 stepeni",
   "Ujutra mraz i magla, tokom dana oblačno ali suvo vreme",
   "Od jutra mraz i magla, tokom dana oblačno sa kišom: Evo kakvo nas vreme danas očekuje",
-  "Vremenska prognoza za nedelju, 27. decembar: Hladno sa maglom i mrazem, do osam stepeni"
+  "Vremenska prognoza za nedelju, 27. decembar: Hladno sa maglom i mrazem, do osam stepeni",
+  "Poznato kakvo nas vreme očekuje sutra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -125,6 +132,6 @@
    }
   }
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
