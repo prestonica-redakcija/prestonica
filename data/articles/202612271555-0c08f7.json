@@ -45,7 +45,7 @@
   "rik biračka mesta glasanje nije počelo"
  ],
  "published": "2026-12-27T14:55:58.123001+00:00",
- "updated": "2026-12-27T15:10:46.042622+00:00",
+ "updated": "2026-12-27T15:41:19.215315+00:00",
  "sources": [
   {
    "name": "N1",
@@ -70,13 +70,27 @@
    "url": "https://www.danas.rs/vesti/politika/niska-izlaznost-u-novom-pazaru/",
    "title": "Niska izlaznost u Novom Pazaru, na pet biračkih mesta bez glasanja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459074-u-banjaluci-do-11-casova-glasalo-94-od-761-biraca-sve-protice-u-redu",
+   "title": "U Banjaluci do 11 časova glasalo 94 od 761 birača, sve protiče u redu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/gik-novi-pazar-do-14-casova-glasalo-73-odsto-biraca-na-pet-birackih-mesta-glasanje-nije-ni-pocelo",
+   "title": "GIK Novi Pazar: Do 14 časova glasalo 7,3 odsto birača, na pet biračkih mesta glasanje nije ni počelo",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Na pet biračkih mesta u Novom Pazaru glasanje nije ni počelo: Predsednik i članovi odbora nisu došli",
   "Izuzetno niska izlaznost u Novom Pazaru: Na pet biračkih mesta bez glasanja",
   "Na pet biračkih mjesta u Novom Pazaru niko nije došao",
-  "Niska izlaznost u Novom Pazaru, na pet biračkih mesta bez glasanja"
+  "Niska izlaznost u Novom Pazaru, na pet biračkih mesta bez glasanja",
+  "U Banjaluci do 11 časova glasalo 94 od 761 birača, sve protiče u redu",
+  "GIK Novi Pazar: Do 14 časova glasalo 7,3 odsto birača, na pet biračkih mesta glasanje nije ni počelo"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +118,6 @@
   "n": 1,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
