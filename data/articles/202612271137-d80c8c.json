@@ -40,17 +40,24 @@
   "biračka mesta nestanak struje"
  ],
  "published": "2026-12-27T10:37:33.386218+00:00",
- "updated": "2026-12-27T10:37:33.386218+00:00",
+ "updated": "2026-12-27T12:10:14.505575+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/rik-objavio-kolika-je-izlaznost-do-10-casova/",
    "title": "RIK objavio kolika je izlaznost do 10 časova u odnosu na prethodne predsedničke izbore",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459007-rik-saopstio-kolika-je-izlaznost-na-predsednickim-izborima-do-12-casova",
+   "title": "RIK saopštio kolika je izlaznost na predsedničkim izborima do 12 časova",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "RIK objavio kolika je izlaznost do 10 časova u odnosu na prethodne predsedničke izbore"
+  "RIK objavio kolika je izlaznost do 10 časova u odnosu na prethodne predsedničke izbore",
+  "RIK saopštio kolika je izlaznost na predsedničkim izborima do 12 časova"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,8 +83,8 @@
   "dodatno": [
    "eIDcQ53XjZ0"
   ],
-  "t": "2026-12-27T11:26:57.906592+00:00",
-  "n": 3,
+  "t": "2026-12-27T12:12:43.210983+00:00",
+  "n": 4,
   "info": {
    "eIDcQ53XjZ0": {
     "naslov": "Srbija bira predsednika: kako protiče izborni dan",
@@ -86,5 +93,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
