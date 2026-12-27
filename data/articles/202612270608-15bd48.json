@@ -38,7 +38,7 @@
   "mraz i magla srbija"
  ],
  "published": "2026-12-27T05:08:41.120437+00:00",
- "updated": "2026-12-27T05:08:41.120437+00:00",
+ "updated": "2026-12-27T05:53:29.338299+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -51,11 +51,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4458786-ujutru-mraz-i-magla-tokom-dana-oblacno-ali-suvo-vreme-danas-do-8-stepeni",
    "title": "Ujutru mraz i magla, tokom dana oblačno, ali suvo vreme: Do 8 stepeni",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/vremenska-prognoza-27-decembar-2026/",
+   "title": "Danas suvo uz promenljivu oblačnost, maksimalna temperatura do 8 stepeni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Hladno sa maglom i mrazem, do osam stepeni",
-  "Ujutru mraz i magla, tokom dana oblačno, ali suvo vreme: Do 8 stepeni"
+  "Ujutru mraz i magla, tokom dana oblačno, ali suvo vreme: Do 8 stepeni",
+  "Danas suvo uz promenljivu oblačnost, maksimalna temperatura do 8 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,5 +103,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
