@@ -42,7 +42,7 @@
   "glasanje u dijaspori radno vreme"
  ],
  "published": "2026-12-26T09:38:50.375732+00:00",
- "updated": "2026-12-27T07:38:13.651777+00:00",
+ "updated": "2026-12-27T07:53:15.138142+00:00",
  "sources": [
   {
    "name": "N1",
@@ -241,6 +241,24 @@
    "url": "https://kossev.info/predsednicki-izbori-srbija-glasanje-biraci-sa-kosova/",
    "title": "U Srbiji danas predsednički izbori, birači sa Kosova glasaju u četiri opštine centralne Srbije",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/309772/dimitrijevic-sva-biracka-mesta-otvorena-na-vreme/vest",
+   "title": "Dimitrijević: Sva biračka mesta otvorena na vreme",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1684611/rik-saopstio-vazne-vesti-izborima-sva-biracka-mesta-otvorena-vreme-manji-problemi-odmah-reseni",
+   "title": "RIK SAOPŠTIO VAŽNE VESTI O IZBORIMA: Sva biračka mesta otvorena na vreme, manji problemi odmah rešeni",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10203833/biracka-mesta-za-gradjane-sa-kosova-otvorena-na-vreme",
+   "title": "BIRALIŠTA NA KOJIMA GLASAJU GRAĐANI SA KiM OTVORENA NA VREME: Nema kašnjenja ni nepravilnosti, ovo je detaljan raspored",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -275,7 +293,10 @@
   "Predsednik RIK-a: Sva biračka mesta otvorena na vreme",
   "Predsednik RIK-a: Sva biračka mesta otvorena na vreme",
   "Predsednik RIK-a: Sva biračka mesta otvorena na vreme",
-  "U Srbiji danas predsednički izbori, birači sa Kosova glasaju u četiri opštine centralne Srbije"
+  "U Srbiji danas predsednički izbori, birači sa Kosova glasaju u četiri opštine centralne Srbije",
+  "Dimitrijević: Sva biračka mesta otvorena na vreme",
+  "RIK SAOPŠTIO VAŽNE VESTI O IZBORIMA: Sva biračka mesta otvorena na vreme, manji problemi odmah rešeni",
+  "BIRALIŠTA NA KOJIMA GLASAJU GRAĐANI SA KiM OTVORENA NA VREME: Nema kašnjenja ni nepravilnosti, ovo je detaljan raspored"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -302,7 +323,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
+ "novo_od_pisanja": 3,
  "boost": 1.6,
  "prepisano": "2026-12-27T07:38:13.651777+00:00",
  "verzija": 6
