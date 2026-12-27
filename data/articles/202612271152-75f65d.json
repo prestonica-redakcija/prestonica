@@ -39,7 +39,7 @@
   "putovanje za praznike srbija"
  ],
  "published": "2026-12-27T10:52:35.201331+00:00",
- "updated": "2026-12-27T14:55:58.123001+00:00",
+ "updated": "2026-12-27T18:12:43.422020+00:00",
  "sources": [
   {
    "name": "B92",
@@ -76,6 +76,12 @@
    "url": "https://www.kosovo-online.com/vesti/izbori/na-prelazu-merdare-bez-guzvi-i-u-popodnevnim-casovima-niska-izlaznost-u-raci-27-12",
    "title": "Na prelazu Merdare bez dužih zadržavanja",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/amss-upozorio-vozace-na-mestimicne-odrone/",
+   "title": "AMSS upozorio vozače na mestimične odrone",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -84,7 +90,8 @@
   "AMSS: Bez zadržavanja na terminalima graničnih prelaza, povoljni uslovi za vožnju",
   "Bez zadržavanja na naplatnim stanicama i graničnim prelazima",
   "Stanje na putevima u Srbiji: Poznato da li ima zadržavanja na graničnim prelazima i naplatnim stanicama",
-  "Na prelazu Merdare bez dužih zadržavanja"
+  "Na prelazu Merdare bez dužih zadržavanja",
+  "AMSS upozorio vozače na mestimične odrone"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -112,6 +119,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
