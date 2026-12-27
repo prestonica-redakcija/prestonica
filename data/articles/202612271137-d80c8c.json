@@ -42,7 +42,7 @@
   "biračka mesta nestanak struje"
  ],
  "published": "2026-12-27T10:37:33.386218+00:00",
- "updated": "2026-12-27T13:10:08.810945+00:00",
+ "updated": "2026-12-27T13:25:28.253577+00:00",
  "sources": [
   {
    "name": "N1",
@@ -271,6 +271,18 @@
    "url": "https://www.danas.rs/vesti/politika/kakva-je-izlaznost-u-pojedinim-mestima-u-srbiji-do-podneva/",
    "title": "Kakva je izlaznost u pojedinim mestima u Srbiji do podneva?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459033-crta-saopstila-koliko-je-biraca-glasalo-do-13-casova",
+   "title": "Crta saopštila koliko je birača glasalo do 13 časova",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/kragujevac-objavljeni-prvi-podatak-o-odzivu-do-14-sati-zbog-izostanka-clanova-bm-nece-svi-prijavljeni-moci-da-glasaju-od-kuce/",
+   "title": "Kragujevac: Objavljeni prvi podatak o odzivu do 14 sati, zbog izostanka članova BM neće svi prijavljeni moći da glasaju od kuće",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -311,7 +323,9 @@
   "Predsednik RIK-a zamolio građane: \"Ne objavljujte rezultate iz inostranstva dok traje izborna tišina\"",
   "RIK uputio hitno upozorenje građanima; \"Zabranjeno je objavljivanje rezultata\"",
   "Predsednički izbori u Užicu – Do 12 časova izlaznost oko 16 odsto",
-  "Kakva je izlaznost u pojedinim mestima u Srbiji do podneva?"
+  "Kakva je izlaznost u pojedinim mestima u Srbiji do podneva?",
+  "Crta saopštila koliko je birača glasalo do 13 časova",
+  "Kragujevac: Objavljeni prvi podatak o odzivu do 14 sati, zbog izostanka članova BM neće svi prijavljeni moći da glasaju od kuće"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -348,5 +362,5 @@
  "boost": 1.6,
  "prepisano": "2026-12-27T13:10:08.810945+00:00",
  "verzija": 4,
- "novo_od_pisanja": 0
+ "novo_od_pisanja": 2
 }
