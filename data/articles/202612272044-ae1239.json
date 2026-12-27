@@ -37,17 +37,24 @@
   "izbori 27. decembar 2026"
  ],
  "published": "2026-12-27T19:44:10.548557+00:00",
- "updated": "2026-12-27T19:44:10.548557+00:00",
+ "updated": "2026-12-27T19:59:15.225529+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/vesti/politika/1684801/studentska-lista-objavila-rezultate-najmanja-izlaznost-istoriji-srbije",
    "title": "STUDENTSKA LISTA OBJAVILA REZULTATE: Najmanja izlaznost u istoriji Srbije",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/mond-izborni-test-za-studentsku-listu/",
+   "title": "Mond: Izborni test za Studentsku listu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "STUDENTSKA LISTA OBJAVILA REZULTATE: Najmanja izlaznost u istoriji Srbije"
+  "STUDENTSKA LISTA OBJAVILA REZULTATE: Najmanja izlaznost u istoriji Srbije",
+  "Mond: Izborni test za Studentsku listu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,16 +65,24 @@
   "ilustracija": true,
   "local": true,
   "alt": "Izlaznost na predsedničkim izborima oko 33,5 odsto, navodi Studentski pokret",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 1441.3,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "3ugyt9Yjr-0",
   "ceo": "",
   "dodatno": [
+   "eEFWX_JiXY0",
    "4JNjoFUcS0E"
   ],
-  "t": "2026-12-27T19:47:44.299109+00:00",
-  "n": 1,
+  "t": "2026-12-27T20:03:20.117114+00:00",
+  "n": 2,
   "info": {
    "3ugyt9Yjr-0": {
     "naslov": "Radomir Saičić: Rano je za procene koliko je ljudi glasalo za mene",
@@ -80,7 +95,15 @@
     "kanal": "Insajder",
     "published": "2026-12-27T19:24:01+00:00",
     "zvanicno": false
+   },
+   "eEFWX_JiXY0": {
+    "naslov": "Radomir Saičić o izlaznosti: solidna je, optimista sam i uveren u podršku građana",
+    "kanal": "Insajder",
+    "published": "2026-12-27T19:49:13+00:00",
+    "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
