@@ -42,7 +42,7 @@
   "barič obilazak"
  ],
  "published": "2026-12-26T09:38:50.375732+00:00",
- "updated": "2026-12-27T06:26:06.167484+00:00",
+ "updated": "2026-12-27T15:56:28.349759+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -79,6 +79,18 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/309750/od-danas-izmena-rezima-saobracaja-na-teritoriji-barica-vazi-od-7-do-19-casova/vest",
    "title": "Od danas izmena režima saobraćaja na teritoriji Bariča, važi od 7 do 19 časova",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/obrenovac-izmenjen-rezim-saobracaja-na-podrucju-barica/",
+   "title": "Izmenjen režim saobraćaja na području Bariča",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/obrenovac-izmenjen-rezim-saobracaja-na-podrucju-barica/",
+   "title": "Obrenovac: Izmenjen režim saobraćaja na području Bariča",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -87,7 +99,9 @@
   "Od sutra izmena režima saobraćaja na teritoriji Bariča zbog vanredne situacije",
   "Doneta odluka o izmeni režima saobraćaja na teritoriji Bariča: Zbog vanredne situacije biće zabranjen prolaz",
   "Od sutra izmenjen režim saobraćaja u Bariču: Vozila iz pravca Obrenovca preusmeravaju se kroz Mislođin",
-  "Od danas izmena režima saobraćaja na teritoriji Bariča, važi od 7 do 19 časova"
+  "Od danas izmena režima saobraćaja na teritoriji Bariča, važi od 7 do 19 časova",
+  "Izmenjen režim saobraćaja na području Bariča",
+  "Obrenovac: Izmenjen režim saobraćaja na području Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -122,6 +136,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

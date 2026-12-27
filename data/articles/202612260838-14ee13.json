@@ -45,7 +45,7 @@
   "vezenkov pir evroliga"
  ],
  "published": "2026-12-26T07:38:54.537342+00:00",
- "updated": "2026-12-27T09:08:12.429477+00:00",
+ "updated": "2026-12-27T15:56:28.349759+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -64,12 +64,19 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4458932-zvezda-najbolja-u-evropi",
    "title": "Zvezda najbolja u Evropi",
    "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/video-poluvreme-zvezda-skoro-kao-partizan-juce-591335",
+   "title": "(VIDEO) POLUVREME - Zvezda skoro kao Partizan juče",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "KO SU STATISTIČKI VLADARI EVROLIGE POSLE 19 KOLA?! Partizan i Zvezda imaju čime da se pohvale, a srpski zet dominira u jednoj kategoriji!",
   "KO SU STATISTIČKI VLADARI EVROLIGE POSLE 19 KOLA?! Partizan i Zvezda imaju čime da se pohvale, a srpski zet dominira u jednoj kategoriji!",
-  "Zvezda najbolja u Evropi"
+  "Zvezda najbolja u Evropi",
+  "(VIDEO) POLUVREME - Zvezda skoro kao Partizan juče"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,6 +109,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
