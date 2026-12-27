@@ -144,6 +144,13 @@ def snimak_zabranjen(v: dict) -> bool:
     return any(razlog(x, v.get("opis", ""), v.get("tekst") or "") for x in (v.get("naslov"), v.get("title")) if x)
 
 
+def stranica_snimka_zatvorena(v: dict) -> bool:
+    """Stranica snimka objavljenog od početka tišine: nema je ni na direktnom linku dok tišina traje, posle se vraća sama.
+    Stariji snimci ostaju na svom linku, isto kao i starije vesti (skloni_sa_naslovne)."""
+    od = _vreme("od")
+    return aktivna() and parse_iso(v["published"]) >= od and snimak_zabranjen(v)
+
+
 def skupstina_prikaz(sk: dict) -> dict:
     """Glavni plejer Skupštine: u tišini ostaje samo sednica koja je uživo, bez starih snimaka i konferencija poslanika."""
     if not aktivna() or (sk.get("live") == "live" and "konferencij" not in _spoj(sk.get("naslov"))):
