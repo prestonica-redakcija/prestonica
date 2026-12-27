@@ -39,7 +39,7 @@
   "koliko je građana glasalo do 18 časova"
  ],
  "published": "2026-12-27T18:27:39.306433+00:00",
- "updated": "2026-12-27T18:57:24.669753+00:00",
+ "updated": "2026-12-27T19:12:26.243766+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -58,12 +58,19 @@
    "url": "https://informer.rs/politika/vesti/1182157/predsednicki-izbori-izlaznost-glasanje",
    "title": "Totalni debakl predsedničkih izbora! Najmanje izlaznost u istoriji Srbije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1684785/najmanja-izlaznost-istoriji-srbije-uspostavljanja-visestranacja",
+   "title": "Najmanja izlaznost u istoriji Srbije, od uspostavljanja višestranačja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "RIK saopštio koliko je građana izašlo na birališta do 18 časova",
   "Najmanje izlaznost u istoriji Srbije, od uspostavljanja višestranačja",
-  "Totalni debakl predsedničkih izbora! Najmanje izlaznost u istoriji Srbije"
+  "Totalni debakl predsedničkih izbora! Najmanje izlaznost u istoriji Srbije",
+  "Najmanja izlaznost u istoriji Srbije, od uspostavljanja višestranačja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +101,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
