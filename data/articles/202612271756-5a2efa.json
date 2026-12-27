@@ -33,7 +33,7 @@
   "vožnja po magli saveti"
  ],
  "published": "2026-12-27T16:56:09.289321+00:00",
- "updated": "2026-12-27T16:56:09.289321+00:00",
+ "updated": "2026-12-27T17:11:06.044530+00:00",
  "sources": [
   {
    "name": "N1",
@@ -46,11 +46,25 @@
    "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-upozorenje-magla/",
    "title": "Putevi Srbije upozorili vozače na maglu, pogotovo na deonicama u blizini reka",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/putevi-srbije-upozorili-vozace-na-maglu-pogotovo-na-deonicama-u-blizini-reka",
+   "title": "Putevi Srbije upozorili vozače na maglu, pogotovo na deonicama u blizini reka",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4459133-putevi-srbije-uputili-vazno-upozorenje-vozacima",
+   "title": "Putevi Srbije uputili važno upozorenje vozačima",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Putevi Srbije upozorili vozače na maglu, pogotovo na deonicama u blizini reka",
-  "Putevi Srbije upozorili vozače na maglu, pogotovo na deonicama u blizini reka"
+  "Putevi Srbije upozorili vozače na maglu, pogotovo na deonicama u blizini reka",
+  "Putevi Srbije upozorili vozače na maglu, pogotovo na deonicama u blizini reka",
+  "Putevi Srbije uputili važno upozorenje vozačima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,7 +75,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Putevi Srbije upozorili vozače na maglu, najviše uz reke, u kotlinama i klisurama",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 6035.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -70,5 +91,7 @@
   "t": "2026-12-27T16:58:26.110903+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
