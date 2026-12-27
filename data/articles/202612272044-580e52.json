@@ -46,7 +46,7 @@
   "izborni dan beograd"
  ],
  "published": "2026-12-27T19:44:10.548557+00:00",
- "updated": "2026-12-27T21:34:39.175099+00:00",
+ "updated": "2026-12-27T21:53:29.837311+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -77,6 +77,24 @@
    "url": "https://www.b92.net/info/politika/297230/karic-se-oglasio-nakon-izbora-cestitao-saicicu-pa-porucio-izbori-prolaze-srbija-ostaje/vest",
    "title": "Karić se oglasio nakon izbora; Čestitao Saičiću, pa poručio: \"Izbori prolaze, Srbija ostaje\"",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/ko-je-sve-cestitao-saicicu/",
+   "title": "Ko je sve čestitao Saičiću?",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/karic-cestitao-saicicu-zelim-mu-uspeh-u-obavljanju-odgovorne-duznosti-postujem-volju-gradjana/",
+   "title": "Karić čestitao Saičiću: Želim mu uspeh u obavljanju odgovorne dužnosti, poštujem volju građana",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/karic-cestitao-pobedu-saicicu-postujem-demokratski-izrazenu-volju-gradana-srbije",
+   "title": "Karić čestitao pobedu Saičiću: Poštujem demokratski izraženu volju građana Srbije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -84,7 +102,10 @@
   "PRVA REAKCIJA BOGOLJUBA KARIĆA POSLE IZBORA \"Moja životna misija nikada nije bila vezana za funkcije i položaje, čestitam Saičiću\"",
   "Karić priznao poraz i čestitao Saičiću: \"Moja misija nikada nije bila vezana za funkcije i položaje\"",
   "Prvo oglašavanje Bogoljuba Karića nakon rezultata: \"Izbori prolaze, Srbija ostaje",
-  "Karić se oglasio nakon izbora; Čestitao Saičiću, pa poručio: \"Izbori prolaze, Srbija ostaje\""
+  "Karić se oglasio nakon izbora; Čestitao Saičiću, pa poručio: \"Izbori prolaze, Srbija ostaje\"",
+  "Ko je sve čestitao Saičiću?",
+  "Karić čestitao Saičiću: Želim mu uspeh u obavljanju odgovorne dužnosti, poštujem volju građana",
+  "Karić čestitao pobedu Saičiću: Poštujem demokratski izraženu volju građana Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -112,8 +133,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-27T21:34:39.175099+00:00",
  "verzija": 2
 }

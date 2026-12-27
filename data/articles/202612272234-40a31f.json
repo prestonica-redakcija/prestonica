@@ -41,17 +41,24 @@
   "kriza demokratije srbija"
  ],
  "published": "2026-12-27T21:34:39.175099+00:00",
- "updated": "2026-12-27T21:34:39.175099+00:00",
+ "updated": "2026-12-27T21:49:24.839469+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459305-vuletic-mala-izlaznost-na-izborima-pokazuje-da-su-srbija-i-demokratija-izgubile",
    "title": "Vuletić: Mala izlaznost na izborima pokazuje da su Srbija i demokratija izgubile",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1684828/profesor-vuletic-mala-izlaznost-izborima-pokazuje-srbija-demokratija-izgubile",
+   "title": "PROFESOR VULETIĆ Mala izlaznost na izborima pokazuje da su Srbija i demokratija izgubile",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Vuletić: Mala izlaznost na izborima pokazuje da su Srbija i demokratija izgubile"
+  "Vuletić: Mala izlaznost na izborima pokazuje da su Srbija i demokratija izgubile",
+  "PROFESOR VULETIĆ Mala izlaznost na izborima pokazuje da su Srbija i demokratija izgubile"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,7 +69,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Sociolog Vuletić: niska izlaznost na predsedničkim izborima pokazuje krizu demokratije",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 898.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -71,5 +85,7 @@
   "t": "2026-12-27T21:39:35.442132+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
