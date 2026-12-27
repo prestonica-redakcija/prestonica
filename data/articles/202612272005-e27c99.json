@@ -11,7 +11,8 @@
   "Procena izlaznosti: prema posmatračkoj misiji Crta, do 19 časova glasalo je 31,8 odsto birača, uz moguću grešku od 1,1 procentni poen (Telegraf). Grupa građana „Studenti ponovo pobeđuju“, koja je predložila Saičića, navodi da je do 19 časova glasalo 2.058.000 građana (N1). To nisu podaci RIK-a.",
   "Glasalo se na 8.307 biračkih mesta, od čega je 81 u inostranstvu, a pravo glasa ima 6.448.150 birača.",
   "Za pobedu u prvom krugu kandidatu treba više od polovine glasova birača koji su glasali. Ako to niko ne ostvari, u drugi krug idu dva kandidata sa najviše glasova. Izlaznost ne utiče na punovažnost izbora, podseća Kurir.",
-  "Procene istraživača i izjave izbornih štabova nisu rezultat. Kad ih objavimo, biće označene kao procene, sa imenom izvora."
+  "Procena pre izbora, nije izlazna anketa: istraživačka kuća Latenta objavila je 22. decembra projekciju na osnovu ankete od 8. do 16. decembra. Po njoj bi Saičić dobio 76,7 odsto glasova, Dačić 11,9, a Karić 7,6 odsto, uz izlaznost od oko 40 odsto (Danas, B92).",
+  "Procene istraživača i izjave izbornih štabova nisu rezultat. Rezultat je samo ono što objavi RIK."
  ],
  "tags": [
   "predsednički izbori",
@@ -40,7 +41,7 @@
   "drugi krug predsedničkih izbora"
  ],
  "published": "2026-12-27T19:08:21+00:00",
- "updated": "2026-12-27T19:27:27.464996+00:00",
+ "updated": "2026-12-27T19:43:20+00:00",
  "sources": [
   {
    "name": "N1",
@@ -67,64 +68,10 @@
    "spektar": "centar"
   },
   {
-   "name": "Studenti u blokadi",
-   "url": "https://www.youtube.com/watch?v=kh2QlMtYhrY",
-   "title": "Predsednički izbori | Do 10 časova na izbore je izašlo 315.000 građana | Studenti ponovo pobeđuju!",
-   "spektar": "stranka"
-  },
-  {
    "name": "Insajder",
    "url": "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca",
    "title": "CRTA: Do 19 časova na predsedničke izbore izašlo 31,8 odsto birača",
    "spektar": "opozicija"
-  },
-  {
-   "name": "Studenti u blokadi",
-   "url": "https://www.youtube.com/watch?v=9y7KM5-_eEI",
-   "title": "Predsednički izbori | Obraćanje u 19 časova | Studenti ponovo pobeđuju!",
-   "spektar": "stranka"
-  },
-  {
-   "name": "Studenti u blokadi",
-   "url": "https://www.youtube.com/watch?v=IK6u9kGEV7U",
-   "title": "Predsednički izbori | Ni medvedi nisu uspeli da zaustave naše kontrolore | Studenti ponovo pobeđuju!",
-   "spektar": "stranka"
-  },
-  {
-   "name": "Studenti u blokadi",
-   "url": "https://www.youtube.com/watch?v=dtsisJjXLvo",
-   "title": "Predsednički izbori | Izađi i glasaj, važno je! | Studenti ponovo pobeđuju!",
-   "spektar": "stranka"
-  },
-  {
-   "name": "Studenti u blokadi",
-   "url": "https://www.youtube.com/watch?v=eTn_5b0G_80",
-   "title": "Predsednički izbori | Izađi i galsaj! +1 | Studenti ponovo pobeđuju!",
-   "spektar": "stranka"
-  },
-  {
-   "name": "Studenti u blokadi",
-   "url": "https://www.youtube.com/watch?v=3Y6Nf6Hg1Mk",
-   "title": "Predsednički izbori | Da se dijaspora vrati kući! Izađi i glasaj! | Studenti ponovo pobeđuju!",
-   "spektar": "stranka"
-  },
-  {
-   "name": "Studenti u blokadi",
-   "url": "https://www.youtube.com/watch?v=1NtBl3OGg_U",
-   "title": "Predsednički izbori | Ilija Srdanović - Sledimo primer dijaspore! | Studenti ponovo pobeđuju!",
-   "spektar": "stranka"
-  },
-  {
-   "name": "N1",
-   "url": "https://n1info.rs/vesti/srdanovic-na-izbore-izlazimo-kao-gradjani-komsije-ne-kao-narodni-poslanici/",
-   "title": "Srdanović: Na izbore izlazimo kao građani, komšije - ne kao narodni poslanici",
-   "spektar": "opozicija"
-  },
-  {
-   "name": "Beta",
-   "url": "https://beta.rs/content/258399-koms-mladi-u-predsednickoj-kampanji--manje-obracanja-nego-za-parlamentarne-izbore",
-   "title": "KOMS: Mladi u predsedničkoj kampanji - manje obraćanja nego za parlamentarne izbore",
-   "spektar": "centar"
   },
   {
    "name": "Kosovo Online",
@@ -149,6 +96,18 @@
    "url": "https://www.youtube.com/watch?v=pX2sGtMiVbU",
    "title": "Prve projekcije izbornih rezultata",
    "spektar": "stranka"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/297192/citaoci-b92net-prognoziraju-radomir-saicic-predsednik-srbije/vest",
+   "title": "Čitaoci B92.net prognoziraju – Saičić predsednik već posle prvog kruga; Da li će biti u pravu?",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/istrazivanje-prognoza-predsednicki-izbori-latenta/",
+   "title": "Istraživačka kuća Latenta objavila prognozu izlaznosti za predsedničke izbore",
+   "spektar": "opozicija"
   }
  ],
  "author": "Redakcija Prestonice",
