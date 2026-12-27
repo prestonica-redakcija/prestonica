@@ -43,7 +43,7 @@
   "biračka mesta nestanak struje"
  ],
  "published": "2026-12-27T10:37:33.386218+00:00",
- "updated": "2026-12-27T12:35:31.071992+00:00",
+ "updated": "2026-12-27T12:40:05.897492+00:00",
  "sources": [
   {
    "name": "N1",
@@ -200,6 +200,24 @@
    "url": "https://www.tanjug.rs/srbija/politika/309808/dimitrijevic-rik-glasanje-za-sada-protice-u-najboljem-mogucem-redu/vest",
    "title": "Dimitrijević (RIK): Glasanje za sada protiče u najboljem mogućem redu",
    "spektar": "centar"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/izbori/rik-do-12-sati-izlaznost-na-izborima-za-predsednika-srbije-1232-odsto-27-12-2026",
+   "title": "RIK: Do 12 sati izlaznost na izborima za predsednika Srbije 12,32 odsto",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/izborni-stab-studentskog-pokreta-o-izlaznosti-do-12-casova-glasalo-790-hiljada-gradjana/",
+   "title": "Izborni štab Studentskog pokreta o izlaznosti do 12 časova: Koliko građana je glasalo?",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/josipovic-rzs-do-podneva-glasalo-1232-odsto-upisanih-biraca",
+   "title": "Josipović (RZS): Do podneva glasalo 12,32 odsto upisanih birača",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -228,25 +246,34 @@
   "Jakšić: Izlaznost birača iz Kosovsko-mitrovačkog okruga do 10 sati manja nego 25. oktobra",
   "Nedeljković: U Rači manja izlaznost birača iz Kosovskog upravnog okruga",
   "(Video) Jakšić: Izlaznost birača iz Kosovsko-mitrovačkog okruga do 10 sati manja nego 25. oktobra",
-  "Dimitrijević (RIK): Glasanje za sada protiče u najboljem mogućem redu"
+  "Dimitrijević (RIK): Glasanje za sada protiče u najboljem mogućem redu",
+  "RIK: Do 12 sati izlaznost na izborima za predsednika Srbije 12,32 odsto",
+  "Izborni štab Studentskog pokreta o izlaznosti do 12 časova: Koliko građana je glasalo?",
+  "Josipović (RZS): Do podneva glasalo 12,32 odsto upisanih birača"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 4.012,
  "image": {
-  "src": "foto/vlada-srbije.jpg",
-  "credit": "Wikimedia Commons / Zoricasavic51 / CC BY-SA 3.0",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Zgrada Vlade Srbije",
-  "fokus": null,
+  "src": "https://www.novosti.rs/data/images/2026-12-27/776885_photo_kup.jpg",
+  "credit": "Foto: Z. Jovanovic / Večernje novosti",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://www.novosti.rs/vesti/politika/1684685/najnoviji-presek-izlaznosti-12-sati-evo-koliko-biraca-glasalo-predsednickim-izborima",
+  "medij": "Večernje novosti",
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1280,
-   "h": 960,
-   "ostrina": 1441.3,
+   "w": 1216,
+   "h": 688,
+   "ostrina": 521.9,
    "razlog": ""
-  }
+  },
+  "alt": "Izlaznost na predsedničkim izborima do 12 časova 12,32 odsto, u Beogradu veća od 14 odsto",
+  "fokus": [
+   0.763,
+   0.276
+  ]
  },
  "mediji": {
   "glavni": "",
@@ -256,7 +283,8 @@
   "n": 4,
   "info": {}
  },
- "boost": 1.56,
+ "boost": 1.6,
  "prepisano": "2026-12-27T12:24:58.707778+00:00",
- "verzija": 2
+ "verzija": 2,
+ "novo_od_pisanja": 3
 }
