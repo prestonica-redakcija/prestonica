@@ -5,7 +5,7 @@
 #  Dodaj ili ukloni osobu i sistem to preuzima pri sledećem osvežavanju.
 # =====================================================================
 licnosti:
-  - {ime: Miroslav Aleksić,    uloga: "Narodni pokret Srbije",        kljucne: [aleksic], x: MiikiAleksic}
+  - {ime: Miroslav Aleksić,    uloga: "Narodni pokret Srbije",        kljucne: [miroslav aleksic, miroslava aleksic, miroslavu aleksic, miroslavom aleksic, miki aleksic], x: MiikiAleksic}
   - {ime: Miloš Parandilović,  uloga: "Novo lice Srbije",             kljucne: [parandilovic], x: ParandilovicNLS}
   - {ime: Aleksandar Vučić,    uloga: "Srpska napredna stranka",      kljucne: [vucic]}
   - {ime: Ilija Srdanović,     uloga: "Studentska lista",             kljucne: [srdanovic]}
@@ -18,6 +18,6 @@ licnosti:
   - {ime: Savo Manojlović,     uloga: "Kreni-Promeni",                kljucne: [manojlovic]}
   - {ime: Miloš Jovanović,     uloga: "Nova DSS",                     kljucne: [jovanovic milos, milos jovanovic]}
   - {ime: Boško Obradović,     uloga: "Dveri",                        kljucne: [obradovic bosko, bosko obradovic]}
-  - {ime: Zdravko Ponoš,       uloga: "Srce",                         kljucne: [ponos]}
+  - {ime: Zdravko Ponoš,       uloga: "Srce",                         kljucne: [zdravko ponos, zdravka ponos, zdravku ponos, zdravkom ponos, general ponos, generala ponos]}
   - {ime: Siniša Mali,         uloga: "Srpska napredna stranka",      kljucne: [sinisa mali]}
   - {ime: Dragan J. Vučićević, uloga: "Informer",                     kljucne: [vucicevic]}
