@@ -41,7 +41,7 @@
   "berza poslednja nedelja godine"
  ],
  "published": "2026-12-28T09:04:59.818817+00:00",
- "updated": "2026-12-28T09:34:33.613030+00:00",
+ "updated": "2026-12-28T11:21:56.606394+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -54,11 +54,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4459475-cena-nafte-probila-granicu-od-90-dolara-evropske-berze-na-oprezu-zbog-situacije-na-kubi",
    "title": "Cena nafte probila granicu od 90 dolara, evropske berze na oprezu zbog situacije na Kubi",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/258521/evropske-berze-oprezne-brent-iznad-90-dolara/vest",
+   "title": "Trampov udar na Kubu uneo nemir na tržišta: Evropske berze oprezne, nafta Brent iznad 90 dolara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Oprez na evropskim berzama nakon Trampovog udara na Kubu, Brent iznad 90 dolara",
-  "Cena nafte probila granicu od 90 dolara, evropske berze na oprezu zbog situacije na Kubi"
+  "Cena nafte probila granicu od 90 dolara, evropske berze na oprezu zbog situacije na Kubi",
+  "Trampov udar na Kubu uneo nemir na tržišta: Evropske berze oprezne, nafta Brent iznad 90 dolara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,6 +99,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
