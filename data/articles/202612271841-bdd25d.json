@@ -35,7 +35,7 @@
   "preševo granica danas"
  ],
  "published": "2026-12-27T17:41:18.425785+00:00",
- "updated": "2026-12-27T22:50:02.917178+00:00",
+ "updated": "2026-12-28T05:19:53.554080+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -48,11 +48,18 @@
    "url": "https://www.kurir.rs/vesti/srbija/10204370/informacije-o-zadrzavanju-na-granicnim-prelazima",
    "title": "AMSS: Putnička vozila čekaju 20 minuta na izlazu iz zemlje na Preševu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4459342-uprava-granicne-policije-putnicka-vozila-bez-zadrzavanja-na-granicnim-prelazima-srbije",
+   "title": "Uprava granične policije: Putnička vozila bez zadržavanja na graničnim prelazima Srbije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "AMSS: Putnička vozila čekaju 20 minuta na izlazu iz zemlje na graničnom prelazu Preševo",
-  "AMSS: Putnička vozila čekaju 20 minuta na izlazu iz zemlje na Preševu"
+  "AMSS: Putnička vozila čekaju 20 minuta na izlazu iz zemlje na Preševu",
+  "Uprava granične policije: Putnička vozila bez zadržavanja na graničnim prelazima Srbije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +88,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
