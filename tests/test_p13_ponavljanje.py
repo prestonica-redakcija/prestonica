@@ -73,6 +73,12 @@ class Ponavljanje(unittest.TestCase):
         self.assertGreaterEqual(len(c), 12)
         self.assertLessEqual(max(c.values()) - min(c.values()), 1, c)
 
+    def test_izbori_u_sportu_nisu_politicki_izbori(self):
+        for i in range(6):
+            s = self.objavi(vest(f"Predsednik fudbalskog saveza suspendovan {i}", oznake=["fudbalski izbori"], rubrika="sport") | {"places": ["Svilajnac"]})
+            self.assertFalse(s["src"].startswith(("foto/izbori-", "foto/skupstina")), s["src"])
+        self.assertTrue(self.objavi(vest("Niža izlaznost na predsedničkim izborima"))["src"].startswith("foto/izbori-"))
+
     def test_vlada_ima_vise_slika(self):
         c = Counter(self.objavi(vest(f"Vlada Srbije usvojila uredbu {i}"))["src"] for i in range(9))
         self.assertGreaterEqual(len(c), 3)
