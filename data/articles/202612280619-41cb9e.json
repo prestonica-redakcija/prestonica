@@ -37,7 +37,7 @@
   "temperatura danas srbija"
  ],
  "published": "2026-12-28T05:19:53.554080+00:00",
- "updated": "2026-12-28T05:19:53.554080+00:00",
+ "updated": "2026-12-28T05:34:49.743931+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -50,11 +50,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1637011/vremenska-prognoza-za-28-decembar-2026",
    "title": "Vremenska prognoza za početak nedelje: Najviša dnevna temperatura do 10 stepeni",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4459186-ujutru-mraz-tokom-dana-uglavnom-suvo-najvisa-dnevna-do-10-c",
+   "title": "Ujutru mraz, tokom dana uglavnom suvo: Najviša dnevna do 10 °C",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "U Srbiji danas oblačno i suvo, temperatura do 10 stepeni",
-  "Vremenska prognoza za početak nedelje: Najviša dnevna temperatura do 10 stepeni"
+  "Vremenska prognoza za početak nedelje: Najviša dnevna temperatura do 10 stepeni",
+  "Ujutru mraz, tokom dana uglavnom suvo: Najviša dnevna do 10 °C"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,5 +95,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
