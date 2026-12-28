@@ -36,7 +36,7 @@
   "lufthanza vesti"
  ],
  "published": "2026-12-28T13:56:21.521072+00:00",
- "updated": "2026-12-28T16:03:23.901166+00:00",
+ "updated": "2026-12-28T17:20:07.065697+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -49,11 +49,18 @@
    "url": "https://www.tanjug.rs/svet/politika/310115/osoblje-avio-kompanije-lufthanza-odbacilo-predlozeni-sporazum-o-radu/vest",
    "title": "Osoblje avio-kompanije Lufthanza odbacilo predloženi sporazum o radu",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://aero.telegraf.rs/avio-kompanije/4459644-kabinsko-osoblje-lufthanze-odbacilo-sporazum-o-platama-i-uslovima-rada",
+   "title": "Kabinsko osoblje Lufthanze odbacilo sporazum o platama i uslovima rada",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Nema dogovora u Lufthanzi: Kabinsko osoblje odbacilo ponuđene uslove kompanije",
-  "Osoblje avio-kompanije Lufthanza odbacilo predloženi sporazum o radu"
+  "Osoblje avio-kompanije Lufthanza odbacilo predloženi sporazum o radu",
+  "Kabinsko osoblje Lufthanze odbacilo sporazum o platama i uslovima rada"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,6 +89,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
