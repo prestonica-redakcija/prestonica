@@ -58,17 +58,20 @@
  "hidden": false,
  "score_at_pub": 3.444,
  "image": {
-  "src": "foto/skupstina.jpg",
-  "credit": "Pexels / Esma Nur Büyükgüçlü",
+  "src": "foto/portret-vucic-3.jpg",
+  "credit": "Wikimedia Commons / Oliver Bunic - European Commission / CC BY 4.0 (arhiva 2024)",
   "ilustracija": true,
   "local": true,
-  "alt": "Vučić: poslanička grupa Srbija pobeđuje učestvuje u pripremi paketića za decu iz Bariča",
-  "fokus": null,
+  "alt": "Aleksandar Vučić, arhiva 2024",
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "osoba": "Aleksandar Vučić",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2139.8,
+   "w": 1095,
+   "h": 1083,
    "razlog": ""
   }
  },

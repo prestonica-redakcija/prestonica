@@ -61,17 +61,20 @@
  "hidden": false,
  "score_at_pub": 1.887,
  "image": {
-  "src": "foto/vlada-srbije.jpg",
-  "credit": "Wikimedia Commons / Zoricasavic51 / CC BY-SA 3.0",
+  "src": "foto/portret-vucic-1.jpg",
+  "credit": "Wikimedia Commons / Oliver Bunic / CC BY 4.0 (arhiva 2025)",
   "ilustracija": true,
   "local": true,
-  "alt": "Vučić tvrdi da je pritvor Vučićeviću naložen politički i najavljuje da će otkriti ime",
-  "fokus": null,
+  "alt": "Aleksandar Vučić, arhiva 2025",
+  "fokus": [
+   0.3,
+   0.3
+  ],
+  "osoba": "Aleksandar Vučić",
   "kvalitet": {
    "ok": true,
-   "w": 1280,
-   "h": 960,
-   "ostrina": 1441.3,
+   "w": 1400,
+   "h": 1135,
    "razlog": ""
   }
  },

@@ -116,17 +116,20 @@
  "hidden": false,
  "score_at_pub": 12.529,
  "image": {
-  "src": "foto/skupstina.jpg",
-  "credit": "Pexels / Esma Nur Büyükgüçlü",
+  "src": "foto/portret-dacic-1.jpg",
+  "credit": "Wikimedia Commons / European Commission / CC BY 4.0 (arhiva 2023)",
   "ilustracija": true,
   "local": true,
-  "alt": "Dačić posle izbora: SPS može da slavi iako nije pobedio, sutra nalog za izborne štabove",
-  "fokus": null,
+  "alt": "Ivica Dačić, arhiva 2023",
+  "fokus": [
+   0.6,
+   0.35
+  ],
+  "osoba": "Ivica Dačić",
   "kvalitet": {
    "ok": true,
    "w": 1400,
-   "h": 1050,
-   "ostrina": 2139.8,
+   "h": 1151,
    "razlog": ""
   }
  },

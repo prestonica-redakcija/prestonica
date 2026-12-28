@@ -10,7 +10,7 @@
   "Najkraći prekid biće na Novom Beogradu, gde će bez struje biti dva sata, od 9 do 11 časova, u ulici Tošin bunar. Na Savskom vencu isključenje je najavljeno od 9 do 15 časova, u Užičkoj ulici.",
   "Najduže će bez struje biti pojedini delovi Čukarice, gde prekid traje do osam sati, od 9 do 17 časova. Na spisku su, između ostalih, ulice Beogradska, Čitačka, Lukićeva, Školska i Živanićeva. Na drugim delovima Čukarice termini su od 8 do 14 i od 9 do 15 časova (naselje Sremčica).",
   "Na Voždovcu, u naselju Ripanj, bez struje će od 8.30 do 14 časova biti potrošači u ulicama Palanački potok i Timočki put. U Mladenovcu isključenja traju od 9 do 16 časova, a obuhvataju više ulica, među kojima su Proleterskih brigada i Slavka Manojlovića.",
-  "U Surčinu, u naselju Bečmen, struje neće biti od 8.30 do 14.30 časova, a na spisku su, prema Kurirovom pregledu, desetine ulica, među njima Glavna, Dobanovačka i Jedanaestog oktobra. Objavljeni spisak u izvoru nije potpun, pa potrošači tačne ulice i brojeve treba da provere u rasporedu Elektrodistribucije Srbije."
+  "U Surčinu, u naseljima Bečmen, Jakovo, Ključ i Petrovčić, struje neće biti od 8.30 do 14.30 časova, a na spisku su, prema Kurirovom pregledu, desetine ulica, među njima Glavna, Dobanovačka i Jedanaestog oktobra. Espreso je preneo ceo spisak sa kućnim brojevima. Potrošači tačne ulice i brojeve mogu da provere i u rasporedu Elektrodistribucije Srbije."
  ],
  "tags": [
   "isključenje struje",
@@ -45,35 +45,42 @@
   "isključenje struje voždovac ripanj"
  ],
  "published": "2026-12-28T05:05:07.471602+00:00",
- "updated": "2026-12-28T05:05:07.471602+00:00",
+ "updated": "2026-12-28T06:26:01.020152+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/beograd/10204020/planirana-iskljucenja-struje-u-beogradu-28-decembra",
    "title": "SEDAM BEOGRADSKIH OPŠTINA DANAS BEZ STRUJE: Neki ostaju u mraku i do 8 sati - proverite da li je vaša ulica na spisku",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/beograd/1637002/iskljucenje-struje-za-28-decembar-2026",
+   "title": "Dugačak spisak isključenja za danas: Svi ovi delovi Beograda će biti bez struje",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "SEDAM BEOGRADSKIH OPŠTINA DANAS BEZ STRUJE: Neki ostaju u mraku i do 8 sati - proverite da li je vaša ulica na spisku"
+  "SEDAM BEOGRADSKIH OPŠTINA DANAS BEZ STRUJE: Neki ostaju u mraku i do 8 sati - proverite da li je vaša ulica na spisku",
+  "Dugačak spisak isključenja za danas: Svi ovi delovi Beograda će biti bez struje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 4.341,
  "image": {
-  "src": "foto/beograd-sv-marko.jpg",
-  "credit": "Pexels / Kelly",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dalekovod_i_trafo_u_bloku_64_NBG.jpg/1280px-Dalekovod_i_trafo_u_bloku_64_NBG.jpg",
+  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Dalekovod_i_trafo_u_bloku_64_NBG.jpg",
+  "alt": "Dalekovod na Novom Beogradu",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 788,
-   "ostrina": 1628.9,
+   "w": 1280,
+   "h": 832,
    "razlog": ""
-  },
-  "alt": "Beograd danas bez struje u sedam opština: isključenja traju od dva do osam sati",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "sc7iedyNLiQ",
