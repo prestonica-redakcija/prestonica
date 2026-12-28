@@ -1813,3 +1813,26 @@ document.addEventListener("error", function (e) {
   window.addEventListener("resize", function () { crta(tabs.querySelector("button.on"), true); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { crta(tabs.querySelector("button.on"), true); });
 })();
+
+/* ---------- Obećanja pod lupom: tri dela strane i izbor po tome ko odlučuje (Daniel 28.12.2026) ---------- */
+(function () {
+  var okvir = document.querySelector("[data-obl]"); if (!okvir) return;
+  var tabs = [].slice.call(okvir.querySelectorAll("[role=tab]"));
+  function deo(t) { return t.getAttribute("aria-controls"); }
+  function prikazi(id) {
+    if (!tabs.some(function (t) { return deo(t) === id; })) id = deo(tabs[0]);
+    tabs.forEach(function (t) { var on = deo(t) === id;
+      t.setAttribute("aria-selected", on ? "true" : "false"); t.tabIndex = on ? 0 : -1;
+      document.getElementById(deo(t)).hidden = !on; });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { prikazi(deo(t)); try { history.replaceState(null, "", "#" + deo(t)); } catch (e) {} });
+    t.addEventListener("keydown", function (e) { var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return;
+      var n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); n.click(); });
+  });
+  var filt = [].slice.call(document.querySelectorAll(".obl-filt button")), red = [].slice.call(document.querySelectorAll(".obl-ob"));
+  filt.forEach(function (b) { b.addEventListener("click", function () {
+    filt.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+    var f = b.getAttribute("data-f"); red.forEach(function (r) { r.hidden = !!f && r.getAttribute("data-k") !== f; }); }); });
+  prikazi(location.hash.slice(1)); window.addEventListener("hashchange", function () { prikazi(location.hash.slice(1)); });
+})();
