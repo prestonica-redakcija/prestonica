@@ -44,6 +44,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tisina as IT  # noqa: E402
+import imena as IM  # noqa: E402
 import dnevnik as DN  # noqa: E402  ytdlp() i ff_proxy() sa proxy-jem
 from naslov import Naslov  # noqa: E402  Google dozvola (/data/yt-oauth.json)
 
@@ -488,23 +489,26 @@ def prepis_tekst(reci: list[tuple[float, float, str]], bl: list[tuple[float, flo
     return "\n".join(redovi)
 
 
-def opisi(x: dict, kat: dict, reci, bl) -> dict:
+def opisi(x: dict, kat: dict, reci, bl, imena: IM.Imena | None = None) -> dict:
     from rezija import claude          # isti poziv kao TV (alat „odgovor“, popravka JSON-a)
     tekst = prepis_tekst(reci, bl) or "(prepis nije dostupan: koristi samo zvaničan naslov i opis; poglavlja i govornici prazni)"
     if len(tekst) > 380_000:          # ~95k tokena: ravnomerno proređeno
         korak_r = -(-len(tekst) // 380_000)
         tekst = "\n".join(tekst.splitlines()[::korak_r])
     poc = datetime.fromisoformat(x["pocetak"]).astimezone(TZ)
+    spisak = ("Tačno pisanje imena (samo za pravopis; ko nije pomenut u prepisu, ne pominje se): "
+              + ", ".join(imena.spisak()) + "\n") if imena and imena.spisak() else ""
     j = None
     try:
         j = claude(
             f"Zvanični snimak: {latinica(x['naslov'])}\nKanal: {x['izvor']}\nKategorija videoteke: {kat['naziv']}\n"
-            f"Datum: {datum(poc)}\nZvaničan opis: {latinica(x.get('opis', ''))[:2000]}\n\n"
+            f"Datum: {datum(poc)}\nZvaničan opis: {latinica(x.get('opis', ''))[:2000]}\n{spisak}\n"
             "Ispod je prepis snimka po delovima od 20 s; broj u zagradi je sekunda od početka snimka.\n"
             "Pravi završnu verziju za videoteku YouTube kanala Prestonica (vesti iz Beograda i Srbije). "
             "Sve na srpskom, latinicom, ekavski. Samo činjenice iz prepisa i zvaničnog naslova, bez ocena i bez "
             "izmišljanja. Ime osobe samo ako je izgovoreno u prepisu (predsedavajući daje reč, govornik se "
-            "predstavi); funkcija samo ako je izgovorena ili je u zvaničnom naslovu. Ne pogađaj po glasu.\n"
+            "predstavi); funkcija samo ako je izgovorena ili je u zvaničnom naslovu. Ne pogađaj po glasu. "
+            "Procenat ili broj glasova navedi samo ako je u prepisu jasan i slaže se sa ostalim brojkama; inače ga izostavi.\n"
             "Vrati JSON:\n"
             '{"tema": "do 60 znakova, najvažnija konkretna stvar (zakon, budžet, ime, broj), npr. Budžet Beograda za 2027.",'
             ' "dogadjaj": "do 55 znakova, šta je događaj, npr. Sednica Skupštine grada Beograda ili Odbor za finansije",'
@@ -1171,6 +1175,14 @@ def sacuvaj(st: dict):
     tmp.replace(STANJE)
 
 
+def ispravi_titl(cues: list[dict], imena: IM.Imena) -> None:
+    """Imena u titlu koji je TV napravio uživo; broj reči ostaje isti, pa i vreme svake reči."""
+    prisutne: set[int] = set()
+    for _ in range(2):               # prvi prolaz nalazi ko je naveden punim imenom
+        for c in cues:
+            c["t"] = imena.tekst(c["t"], prisutne=prisutne)
+
+
 def obradi(st: dict, k: dict, x: dict, otpremi: bool = True, privatnost: str | None = None) -> str:
     kat = next(c for c in k["kategorije"] if c["id"] == x["kat"])
     rd = RAD / "rad" / x["id"]
@@ -1197,6 +1209,8 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True, privatnost: str | N
     if len(reci) < kraj / 60:
         # STALNO PRAVILO (Daniel 17.12.): video bez titla se ne objavljuje
         raise RuntimeError(f"nema prepisa za titl ({len(reci)} reči na {hms(kraj)})")
+    imena = IM.ucitaj(k)
+    reci = [(a, b, t) for (a, b, _), t in zip(reci, imena.reci([w[2] for w in reci]))]
     govor = [(a, b) for a, b, _ in reci]
     bl = blokovi(govor, float(k.get("pauza_s", 60)), kraj)
     if sum(b - a for a, b in bl) < 120:
@@ -1206,7 +1220,7 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True, privatnost: str | N
     mapa = Mapa(bl)
     poc = datetime.fromisoformat(x["pocetak"])
     dan = datum(poc)
-    meta = x.get("meta") or opisi(x, kat, reci, bl)
+    meta = imena.meta(x.get("meta") or opisi(x, kat, reci, bl, imena))
     x["meta"] = meta
     sacuvaj(st)
     # imena govornika: tačno u trenutku kad uzme reč, samo unutar onoga što ostaje
@@ -1229,6 +1243,7 @@ def obradi(st: dict, k: dict, x: dict, otpremi: bool = True, privatnost: str | N
     ploce.sort(key=lambda p: p["t"])
     # titl reč po reč: naš titl uživo (već preveden) ili iz prepisa (strani govor prevodi Claude)
     cues = titlovi_lokalni(lokalni_snimak(x["id"])[0]) if x["prepis"] == "titl" else []
+    ispravi_titl(cues, imena)
     if sum(len(c["t"].split()) for c in cues) < len(reci) * 0.6:
         cues = titlovi_iz_reci(reci, jezici_whispera(rd) if x["prepis"] == "whisper" else [])
     if not cues:

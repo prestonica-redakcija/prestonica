@@ -90,3 +90,14 @@ kategorije:
     samo_prenosi: true
     min_min: 15
     prioritet: 5
+
+# Tačno pisanje imena (tv/imena.py): prepis, titl, naslov, opis, poglavlja i oznake se proveravaju prema ovom spisku,
+# uz osobe iz licnosti.yaml i oznake.yaml. Ispravlja se samo reč koja zvuči isto (Sajčić -> Saičić), padež ostaje.
+# Jedna reč = mesto. `greske` = poznat pogrešan oblik prezimena koji ne zvuči isto.
+imena:
+  - Radomir Saičić
+  - Bogoljub Karić
+  - Đuro Macut
+  - Marko Đurić
+  - {ime: Nenad Baletić, greske: [Balatić]}
+  - Barič
