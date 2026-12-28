@@ -44,7 +44,7 @@
   "makabi tel aviv vesti"
  ],
  "published": "2026-12-27T10:22:49.520946+00:00",
- "updated": "2026-12-27T12:35:31.071992+00:00",
+ "updated": "2026-12-28T03:35:00.808029+00:00",
  "sources": [
   {
    "name": "Sportske.net",
@@ -75,6 +75,12 @@
    "url": "https://sportklub.rs/kosarka/euroleague/kamar-boldvin-makabi-povreda-duzina-pauze/",
    "title": "Novi peh za Makabi: Plejmejker pauzira do dva meseca",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4459071-povredio-se-boldvin-nece-ga-biti-na-terenu-i-do-dva-meseca",
+   "title": "Povredio se Boldvin, neće ga biti na terenu i do dva meseca",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -82,7 +88,8 @@
   "Košarkaš Makabija Kamar Boldvin odsustvuje šest do osam nedelja van terena",
   "Totalni haos u Makabiju: Amerikanac želi da napusti klub, a važan igrač se povredio",
   "Loše vesti za Makabi",
-  "Novi peh za Makabi: Plejmejker pauzira do dva meseca"
+  "Novi peh za Makabi: Plejmejker pauzira do dva meseca",
+  "Povredio se Boldvin, neće ga biti na terenu i do dva meseca"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -111,6 +118,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
