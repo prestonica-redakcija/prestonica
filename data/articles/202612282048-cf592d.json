@@ -41,7 +41,7 @@
   "strela srboeksport"
  ],
  "published": "2026-12-28T19:48:40.715313+00:00",
- "updated": "2026-12-28T20:05:42.273509+00:00",
+ "updated": "2026-12-28T21:10:07.871082+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -66,13 +66,27 @@
    "url": "https://nova.rs/vesti/drustvo/preminuo-obrenovacki-privrednik-misa-nikolic-vlasnik-kompanija-srboeksport-i-strela/",
    "title": "Preminuo obrenovački privrednik Miša Nikolić, vlasnik kompanija \"Srboeksport\" i \"Strela\": Nedavno mu bačeni eksplozivi na kuću",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10205339/misa-nikolic-preminuo-u-74-godini",
+   "title": "Umro privrednik Miša Nikolić u 74. godini",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4459928-umro-misa-nikolic-iz-obrenovca-otac-privrednika-kom-je-bacena-bomba-u-dvoriste",
+   "title": "Umro Miša Nikolić iz Obrenovca, otac privrednika kom je bačena bomba u dvorište",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Preminuo obrenovački privrednik Miroslav Nikolić, vlasnik kompanija \"Srboeksport\" i \"Strela\": Nedavno mu bačeni eksplozivi na kuću",
   "UMRO BIZNISMEN MIROSLAV NIKOLIĆ: Vlasnik \"Strele\" i \"Srboeksporta\" preminuo u 74. godini",
   "Umro biznismen Miroslav Nikolić: Vlasnik \"Strele\" i \"Srboeksporta\" preminuo u 74. godini",
-  "Preminuo obrenovački privrednik Miša Nikolić, vlasnik kompanija \"Srboeksport\" i \"Strela\": Nedavno mu bačeni eksplozivi na kuću"
+  "Preminuo obrenovački privrednik Miša Nikolić, vlasnik kompanija \"Srboeksport\" i \"Strela\": Nedavno mu bačeni eksplozivi na kuću",
+  "Umro privrednik Miša Nikolić u 74. godini",
+  "Umro Miša Nikolić iz Obrenovca, otac privrednika kom je bačena bomba u dvorište"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -101,6 +115,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

@@ -40,18 +40,32 @@
   "izlaznost kragujevac izbori"
  ],
  "published": "2026-12-28T00:05:19.849211+00:00",
- "updated": "2026-12-28T03:23:55.137787+00:00",
+ "updated": "2026-12-28T21:10:07.871082+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/politika/izbori26/gik-kragujevac-saicic-na-izborima-dobio-vise-od-87-posto-glasova/",
    "title": "GIK Kragujevac: Saičić na izborima dobio više od 87 posto glasova",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/28/rik-utvrdio-preliminarne-rezultate-izbora-u-srbiji-radomir-saicic-osvojio-8482-posto-glasova?traffic_source=rss",
+   "title": "RIK utvrdio preliminarne rezultate izbora u Srbiji: Radomir Saičić osvojio 84,82 posto glasova",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10205459/rik-preliminarni-rezultati-predsednickih-izbora-srbija",
+   "title": "RIK OBJAVILA PRELIMINARNE REZULTATE PREDSEDNIČKIH IZBORA U SRBIJI: Obrađeno više od 99 odsto biračkih mesta, evo koliko su glasova osvojili kandidati",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "GIK Kragujevac: Saičić na izborima dobio više od 87 posto glasova",
-  "Saičić u Kraljevu osvojio 85,52 odsto glasova"
+  "Saičić u Kraljevu osvojio 85,52 odsto glasova",
+  "RIK utvrdio preliminarne rezultate izbora u Srbiji: Radomir Saičić osvojio 84,82 posto glasova",
+  "RIK OBJAVILA PRELIMINARNE REZULTATE PREDSEDNIČKIH IZBORA U SRBIJI: Obrađeno više od 99 odsto biračkih mesta, evo koliko su glasova osvojili kandidati"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +95,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
