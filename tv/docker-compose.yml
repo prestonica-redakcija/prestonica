@@ -25,6 +25,7 @@ services:
     shm_size: 512mb
     env_file: .env
     command: ["nice", "-n", "15", "python3", "/tv/videoteka.py", "petlja"]
+    # 28.12.: prepis (whisper, ~1,5 GB) uz prenos uživo popunio je svih 7,7 GB i program se rušio; pre ponovnog uključivanja ograničiti memoriju
     # najviše 2 od 4 jezgra, važi i za ručno "docker compose run videoteka ..."; program (tv) uvek ima prednost
     cpus: 2.0
     volumes:
