@@ -3,6 +3,7 @@
 
   pretraga.py prepis  <folder> [od] [do]    naš prepis zvuka (m4a u folderu, od početka snimka) -> tw-<od>.jsonl
   pretraga.py razlike <folder>              tekst sa razlikama između dva prepisa -> razlike.txt
+  pretraga.py pomeraj <folder> <zvuk>       koliko YouTube verzija kasni za našim snimkom, na 12 mesta
   pretraga.py slicice <folder>              sličice izjava iz mp4 delova (naziv ...-<od>-<do>.mp4) -> sprajt
   pretraga.py pregled <folder>              slika za potvrdu: ko govori i od kog minuta -> pregled.jpg
   pretraga.py izvezi  <folder> [datum]      data/skupstina-pretraga/<id>.json; sa datumom potvrde (GGGG-MM-DD) ide na portal
@@ -51,6 +52,30 @@ def prepis(d: Path, od: float = 0, do: float = 0) -> None:
                 o.write(json.dumps({"t": w.word, "s": round(w.start + od, 2), "e": round(w.end + od, 2)}, ensure_ascii=False) + "\n")
             o.flush()
     print("prepis gotov za", round(time.time() - t0), "s")
+
+
+def pomeraj(d: Path, drugi: Path, opseg: float = 600) -> None:
+    """Pomeraj zvuka YouTube verzije prema našem snimku. Poklapanje ispod 0,3 nije pouzdano (tišina, drugi miks)."""
+    import numpy as np
+
+    def uzmi(f):
+        k = ["ffmpeg", "-nostdin", "-loglevel", "error", "-i", str(f), "-f", "s16le", "-ac", "1", "-ar", "4000", "-"]
+        return np.frombuffer(subprocess.run(k, capture_output=True, check=True).stdout, np.int16).astype("float32")
+
+    a, b = uzmi(next(iter([*d.glob("zvuk*.m4a"), *d.glob("*.m4a")]))), uzmi(drugi)
+    kraj = len(a) / 4000
+    for t in np.linspace(20, kraj - 40, 12):
+        x, od = a[int(t * 4000):int((t + 15) * 4000)], int(max(0, t - opseg) * 4000)
+        y = b[od:int((t + opseg + 15) * 4000)]
+        if len(y) <= len(x):
+            continue
+        n = len(x) + len(y)
+        c = np.fft.irfft(np.fft.rfft(y, n) * np.conj(np.fft.rfft(x, n)), n)[:len(y) - len(x)]
+        s = np.concatenate([[0], np.cumsum(y.astype("float64") ** 2)])
+        e = s[len(x):len(x) + len(c)] - s[:len(c)]
+        c = c / np.sqrt((x ** 2).sum() * np.maximum(e, e.mean() / 10) + 1)      # tiha mesta ne smeju da pobede deljenjem sa nulom
+        i = int(c.argmax())
+        print(f"{t:7.0f} s  pomeraj {(od + i) / 4000 - t:8.2f}  poklapanje {c[i]:.2f}")
 
 
 def _kadar(d: Path, t: float, o: Path, filter_: str) -> bool:
@@ -162,6 +187,8 @@ if __name__ == "__main__":
     elif kom == "razlike":
         sastavi(folder, *_ucitaj(folder), razlike=folder / "razlike.txt")
         print(folder / "razlike.txt")
+    elif kom == "pomeraj":
+        pomeraj(folder, Path(ostalo[0]))
     elif kom in ("slicice", "pregled"):
         globals()[kom](folder)
     elif kom == "izvezi":
