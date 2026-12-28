@@ -41,17 +41,24 @@
   "srbija bronzane medalje olimpijada"
  ],
  "published": "2026-12-28T07:50:09.489981+00:00",
- "updated": "2026-12-28T07:50:09.489981+00:00",
+ "updated": "2026-12-28T08:04:57.183649+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/drustvo/310008/reprezentacija-srbije-osvojila-tri-bronzane-medalje-na-medunarodnoj-naucnoj-olimpijadi/vest",
    "title": "Reprezentacija Srbije osvojila tri bronzane medalje na Međunarodnoj naučnoj olimpijadi",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4459417-reprezentacija-srbije-osvojila-3-bronzane-medalje-na-medjunarodnoj-naucnoj-olimpijadi",
+   "title": "Reprezentacija Srbije osvojila 3 bronzane medalje na Međunarodnoj naučnoj olimpijadi",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Reprezentacija Srbije osvojila tri bronzane medalje na Međunarodnoj naučnoj olimpijadi"
+  "Reprezentacija Srbije osvojila tri bronzane medalje na Međunarodnoj naučnoj olimpijadi",
+  "Reprezentacija Srbije osvojila 3 bronzane medalje na Međunarodnoj naučnoj olimpijadi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -62,7 +69,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Srbija osvojila tri bronzane medalje na juniorskoj naučnoj olimpijadi u Sofiji",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2505.8,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -71,5 +85,7 @@
   "t": "2026-12-28T07:53:34.271635+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
