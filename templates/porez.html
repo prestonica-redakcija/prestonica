@@ -36,7 +36,7 @@
   <div><span class="pz-lb">Oblik</span><div class="pz-seg" id="pz-fmt"><button data-v="post">Objava 4:5</button><button data-v="story">Stori 9:16</button></div></div>
   <div><span class="pz-lb">Brojevi</span><div class="pz-seg" id="pz-mod"><button data-v="hilj">Od 1.000 dinara</button><button data-v="din">Moji iznosi</button></div></div>
   <div><span class="pz-lb">Stavke na slici, najviše šest</span><div class="pz-row" id="pz-izb"></div></div>
-  <button class="pz-go" id="pz-cuvaj">Sačuvaj sliku</button><p class="pz-msg" id="pz-msg" role="status"></p>
+  <button class="pz-go" id="pz-cuvaj">Sačuvaj sliku</button><button class="pz-drugo" id="pz-otvori">Otvori celu sliku</button><p class="pz-msg" id="pz-msg" role="status"></p>
  </div></div></section>
 <details class="pz-how"><summary>Kako računamo i odakle su podaci</summary>
 <ul>
@@ -55,6 +55,7 @@
 <li><a target="_blank" rel="noopener" href="https://ipc.rs/vest/najniza-mesecna-osnovica-za-placanje-doprinosa-za-2027-godinu-iznosi-57172-dinara_v2518">Osnovice doprinosa za 2027.</a></li>
 <li><a target="_blank" rel="noopener" href="https://www.stat.gov.rs/sr-latn/oblasti/trziste-rada/zarade">RZS, zarade za oktobar 2026.</a></li>
 </ul></details>
+<dialog class="pz-cela" id="pz-cela" aria-label="Slika preko celog ekrana"><p>Zadrži prst na slici i izaberi čuvanje.<br>Ako se meni ne pojavi, napravi snimak ekrana.</p><img id="pz-velika" alt="Slika za deljenje sa raspodelom poreza"><button id="pz-zatvori">Zatvori</button></dialog>
 <p class="pz-foot">Informativni račun za zaposlene sa punim radnim vremenom. Ne zamenjuje obračun poslodavca.</p>
 </div>
 <script type="application/json" id="pz-podaci">{{ podaci|tojson }}</script>

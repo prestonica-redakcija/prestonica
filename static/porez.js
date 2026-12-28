@@ -40,7 +40,7 @@ function crtaj(){
  $('izb').innerHTML=B.map(x=>`<button class="pz-chip" data-k="${x[0]}" aria-pressed="${S.izb.includes(x[0])}">${KRATKO[x[0]]||x[1]}</button>`).join('');
  clearTimeout(crtaj.t);crtaj.t=setTimeout(slika,120);
  }
-const cv=document.createElement('canvas');let url;
+const cv=document.createElement('canvas');
 function slika(){
  const st=S.fmt==='story',W=1080,H=st?1920:1350,c=cv.getContext('2d'),L=st?150:96,D=st?930:984;cv.width=W;cv.height=H;
  const T=(t,x,y,font,col,al='left')=>{c.font=font;c.fillStyle=col;c.textAlign=al;c.fillText(t,x,y);return c.measureText(t).width};
@@ -62,7 +62,8 @@ function slika(){
  const it=B.filter(b=>S.izb.includes(b[0])),rh=st?84:80;
  for(const b of it){const v=R.rep*q*b[2]/UK;T(KRATKO[b[0]]||b[1],L,y+54,`600 38px ${I}`,'#fff');T((din||v>=10?f(v):v.toFixed(1).replace('.',','))+' din',D,y+54,`700 46px ${SR}`,'#fff','right');y+=rh;c.fillStyle='#283A66';c.fillRect(L,y-6,D-L,2)}
  const fy=st?1476:H-72;T('Izračunaj svoj',L,fy,`600 32px ${I}`,'#96A8CE');T('prestonica.rs/porez',D,fy,`700 34px ${I}`,'#fff','right');
- cv.toBlob(b=>{if(!b)return;const n=URL.createObjectURL(b);$('slika').src=n;if(url)URL.revokeObjectURL(url);url=n;cv.b=b},'image/png')}
+ // data: adresa, jer se blob: slika u nekim pregledačima ne može sačuvati dodirom
+ $('slika').src=$('velika').src=cv.toDataURL('image/png');cv.toBlob(b=>{cv.b=b},'image/png')}
 const upis=n=>{S.neto=Math.min(5e6,Math.max(0,n||0))};
 $('neto').addEventListener('input',e=>{const n=+e.target.value.replace(/\D/g,'').slice(0,7);upis(n);e.target.value=n?f(n):'';crtaj()});
 $('neto').addEventListener('focus',e=>e.target.select());
@@ -73,13 +74,16 @@ $('pdv').addEventListener('change',e=>{S.pdv=e.target.checked;crtaj()});
 $('deo').addEventListener('input',e=>{S.deo=+e.target.value;crtaj()});
 $('izb').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k,i=S.izb.indexOf(k);
  if(i>=0)S.izb.splice(i,1);else if(S.izb.length<6)S.izb.push(k);else{$('msg').textContent='Prvo skini jednu stavku, na slici ima mesta za šest.';return}$('msg').textContent='';crtaj()});
-const dodir=matchMedia('(pointer:coarse)').matches;
+// Čuvanje: 1) meni za deljenje, 2) preuzimanje na računaru, 3) slika preko celog ekrana, koja radi i kad prva dva ne postoje
+const dodir=navigator.maxTouchPoints>0&&matchMedia('(any-pointer:coarse)').matches; // i iPad sa tastaturom
+const cela=$('cela'),otvori=()=>{cela.showModal?cela.showModal():cela.setAttribute('open','')},zatvori=()=>{cela.close?cela.close():cela.removeAttribute('open')};
 if(dodir)$('cuvaj').textContent='Podeli ili sačuvaj sliku';
-$('cuvaj').addEventListener('click',async()=>{const m=$('msg');m.textContent='';if(!cv.b)return;
- const file=new File([cv.b],'moj-porez.png',{type:'image/png'});
- if(dodir&&navigator.canShare?.({files:[file]})){
-  try{await navigator.share({files:[file]})}catch(e){if(e.name!=='AbortError')m.textContent='Zadrži prst na slici i izaberi „Sačuvaj u Slike“.'}return}
- const a=document.createElement('a');a.href=url;a.download=file.name;a.click();m.textContent='Slika je sačuvana u preuzimanjima.'});
+$('otvori').addEventListener('click',otvori);$('zatvori').addEventListener('click',zatvori);
+$('cuvaj').addEventListener('click',async()=>{const m=$('msg');m.textContent='';
+ if(dodir){
+  try{const file=new File([cv.b],'moj-porez.png',{type:'image/png'});if(!navigator.canShare({files:[file]}))throw 0;await navigator.share({files:[file]})}
+  catch(e){if(e?.name!=='AbortError')otvori()}return}
+ const a=document.createElement('a');a.href=$('slika').src;a.download='moj-porez.png';a.click();m.textContent='Slika je sačuvana u preuzimanjima.'});
 $('neto').value=f(S.neto);crtaj();
 const zn='ŠĐČĆŽšđčćž0123';
 Promise.all(['800 50px "Playfair Display"','700 76px "Source Serif 4"','400 50px "Source Serif 4"','500 32px Inter','600 38px Inter','700 34px Inter'].map(x=>document.fonts.load(x,zn))).then(slika,()=>{});
