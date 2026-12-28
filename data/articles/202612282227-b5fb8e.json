@@ -60,7 +60,7 @@
   "Đoković đuskao uz Sinana, pa razbio Zvereva za finale u Rijadu i borbu za milione VIDEO"
  ],
  "author": "Redakcija Prestonice",
- "hidden": false,
+ "hidden": true,
  "score_at_pub": 2.083,
  "image": {
   "src": "foto/beograd-ada.jpg",
@@ -68,7 +68,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Đoković savladao Zvereva u polufinalu turnira u Rijadu, u sredu igra finale sa Musetijem",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2603.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -77,5 +84,7 @@
   "t": "2026-12-28T21:31:26.895417+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "spojeno_u": "202612282241-b6569e",
+ "spojeno_t": "2026-12-28T21:45:03.904886+00:00"
 }

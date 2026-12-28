@@ -44,7 +44,7 @@
   "visoki savet tužilaca"
  ],
  "published": "2026-12-28T21:10:07.871082+00:00",
- "updated": "2026-12-28T21:27:09.759170+00:00",
+ "updated": "2026-12-28T21:41:59.350028+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -57,10 +57,24 @@
    "url": "https://www.tanjug.rs/srbija/politika/310278/tuzilac-stefanovic-mogu-samo-nezakonito-da-me-razrese/vest",
    "title": "Tužilac Stefanović: Mogu samo nezakonito da me razreše",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/310278/tuzilac-stefanovic-od-2510-u-nekim-tuzilastvima-odluke-se-donose-zbog-pranja-biografija/vest",
+   "title": "Tužilac Stefanović: Od 25.10. u nekim tužilaštvima odluke se donose zbog pranja biografija",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4459937-tuzilac-stefanovic-mogu-samo-nezakonito-da-me-razrese",
+   "title": "Tužilac Stefanović: Mogu samo nezakonito da me razreše",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Stefanović o svom mandatu: Mogu da me razreše samo nezakonito, neću sam otići",
+  "Tužilac Stefanović: Mogu samo nezakonito da me razreše",
+  "Tužilac Stefanović: Od 25.10. u nekim tužilaštvima odluke se donose zbog pranja biografija",
   "Tužilac Stefanović: Mogu samo nezakonito da me razreše"
  ],
  "author": "Redakcija Prestonice",
@@ -97,6 +111,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

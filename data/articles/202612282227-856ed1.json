@@ -43,17 +43,24 @@
   "six kings slam nagradni fond"
  ],
  "published": "2026-12-28T21:27:09.759170+00:00",
- "updated": "2026-12-28T21:27:09.759170+00:00",
+ "updated": "2026-12-28T21:41:59.350028+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/sport/tenis/novak-djokovic-zarada-saudijska-arabija/",
    "title": "Evo koliko Novak može da zaradi u Saudijskoj Arabiji",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/tenis/10205476/novak-djokovic-milioni-zaradjeni-u-rijadu",
+   "title": "OVO JE PRAVA LOVA! Novak već zaradio milione, a pobeda u finalu donosi mu pravo bogatstvo!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Evo koliko Novak može da zaradi u Saudijskoj Arabiji"
+  "Evo koliko Novak može da zaradi u Saudijskoj Arabiji",
+  "OVO JE PRAVA LOVA! Novak već zaradio milione, a pobeda u finalu donosi mu pravo bogatstvo!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,7 +71,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Đoković u finalu Slema šest kraljeva u Rijadu, pobedniku šest miliona dolara",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 1050,
+   "ostrina": 2603.0,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -80,5 +94,7 @@
   "t": "2026-12-28T21:31:26.895417+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

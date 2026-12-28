@@ -41,7 +41,7 @@
   "berza poslednja nedelja godine"
  ],
  "published": "2026-12-28T09:04:59.818817+00:00",
- "updated": "2026-12-28T11:21:56.606394+00:00",
+ "updated": "2026-12-28T21:41:59.350028+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,12 +60,19 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/258521/evropske-berze-oprezne-brent-iznad-90-dolara/vest",
    "title": "Trampov udar na Kubu uneo nemir na tržišta: Evropske berze oprezne, nafta Brent iznad 90 dolara",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/310281/cena-nafte-brent-pala-ispod-90-dolara-wti-ispod-80-dolara-po-barelu/vest",
+   "title": "Cena nafte Brent pala ispod 90 dolara, WTI ispod 80 dolara po barelu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Oprez na evropskim berzama nakon Trampovog udara na Kubu, Brent iznad 90 dolara",
   "Cena nafte probila granicu od 90 dolara, evropske berze na oprezu zbog situacije na Kubi",
-  "Trampov udar na Kubu uneo nemir na tržišta: Evropske berze oprezne, nafta Brent iznad 90 dolara"
+  "Trampov udar na Kubu uneo nemir na tržišta: Evropske berze oprezne, nafta Brent iznad 90 dolara",
+  "Cena nafte Brent pala ispod 90 dolara, WTI ispod 80 dolara po barelu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +106,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
