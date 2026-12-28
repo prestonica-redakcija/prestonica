@@ -10,7 +10,7 @@
   "Beta piše da se formiranje Vlade očekuje u januaru, po završetku dogovora studenata, Studentske liste i mandatara Dejana Šoškića, bivšeg guvernera Narodne banke Srbije. Kao novinu u radu skupštine agencija izdvaja istupe novog predsednika parlamenta Aleksandra Čupića i odbore koji zasedaju gotovo svakodnevno i preispituju posledice prethodnog upravljanja državom.",
   "Drugi događaj na listi je eksplozija u vojnoj fabrici „Prva iskra” u Bariču kod Beograda 12. decembra. Prema Betinim navodima, poginulo je najmanje 20 ljudi, a povređeno je više od 1.700. Uništena je cela fabrika, a oštećeno je oko 2.000 stambenih objekata, kao i škola, crkva, vrtić i komunalna infrastruktura. Uništeno je ili oštećeno i oko 70 kompanija.",
   "Uzroci eksplozije su, kako navodi Beta, predmet rasprave. Pojedini zapadni mediji, među njima Njujork tajms, optužili su rusku vojnu obaveštajnu službu, ali su se, prema Beti, oslonili na indicije i navodne izjave anonimnih predstavnika bezbednosnih struktura, bez dokaza. Ruska strana je odbacila optužbe i tražila da učestvuje u istrazi. Istragu vodi Javno tužilaštvo za organizovani kriminal, a uključiće se i tri tužioca i dva eksperta Agencije EU za pravosudnu saradnju. Beta dodaje da niko iz rukovodstva fabrike ni nadležnih organa nije uhapšen, iako je, kako piše, nesporno da je u fabrici bilo višestruko više eksploziva od dozvoljenog.",
-  "Treće na listi je izbor Radomira Saičića, kandidata grupe građana Studenti ponovo pobeđuju, za predsednika u prvom krugu sa 83,7 odsto glasova. Ivica Dačić (SPS) osvojio je 9,2 odsto, a Bogoljub Karić (Pokret „Snaga Srbije”) 4,1 odsto. Izlaznost je, prema Beti, bila 33,2 odsto, a na nju su uticali mali broj kandidata, prekid kampanje posle tragedije u Bariču i bojkot SNS-a.",
+  "Treće na listi je izbor Radomira Saičića, kandidata grupe građana Studenti ponovo pobeđuju, za predsednika u prvom krugu. Beta navodi 83,7 odsto glasova za Saičića, 9,2 odsto za Ivicu Dačića (SPS) i 4,1 odsto za Bogoljuba Karića (Pokret „Snaga Srbije”). To su brojke iz procene Crte objavljene u izbornoj noći, a ne rezultat. Prema preliminarnim rezultatima RIK-a, Saičić ima 84,82 odsto, Dačić 8,47, a Karić 4,17 odsto. Izlaznost je, prema Beti, bila 33,2 odsto, a na nju su uticali mali broj kandidata, prekid kampanje posle tragedije u Bariču i bojkot SNS-a.",
   "U izboru sportskih događaja Beta je istakla evropsku titulu vaterpolista Srbije u Beogradu i treću nagradu za najboljeg igrača sveta Dušanu Mandiću, uspehe atletičarke Angeline Topić i pobedu Španije na Svetskom prvenstvu u fudbalu. Preostali delovi obe liste nisu bili dostupni u preuzetim tekstovima."
  ],
  "tags": [
@@ -41,7 +41,7 @@
  "meta_desc": "Agencija Beta izdvojila je najvažnije događaje u Srbiji u 2026: pobedu Studentske liste na izborima, eksploziju u Bariču i izbor Radomira Saičića.",
  "searches": [],
  "published": "2026-12-28T11:37:05.110817+00:00",
- "updated": "2026-12-28T11:52:50.456172+00:00",
+ "updated": "2026-12-28T21:31:13.131747+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -72,6 +72,12 @@
    "url": "https://beta.rs/content/258435-najvazniji-dogadaji-u-regionu-u-2026-godini",
    "title": "Najvažniji događaji u regionu u 2026. godini",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10205459/rik-preliminarni-rezultati-predsednickih-izbora-srbija",
+   "title": "RIK: preliminarni rezultati predsedničkih izbora",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -79,7 +85,8 @@
   "Najvažniji događaji u Srbiji u 2026. godini",
   "Najvažniji ekonomski događaji u Srbiji u 2026. godini",
   "Najvažniji događaji u svetu u 2026. godini",
-  "Najvažniji događaji u regionu u 2026. godini"
+  "Najvažniji događaji u regionu u 2026. godini",
+  "RIK: preliminarni rezultati predsedničkih izbora"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -109,5 +116,6 @@
   "info": {}
  },
  "novo_od_pisanja": 3,
- "boost": 1.24
+ "boost": 1.24,
+ "zakljucano": true
 }
