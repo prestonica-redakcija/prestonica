@@ -1117,6 +1117,7 @@ def opis_videa(x: dict, kat: dict, meta: dict, mapa: Mapa, dan: str) -> str:
     delovi += [f"Izvor: zvaničan snimak, kanal {x['izvor']} (https://www.youtube.com/watch?v={x['id']}). "
                "Snimak je skraćen samo za pauze; dodati su naša grafika, imena govornika i poglavlja. "
                "Izjave učesnika su njihovi stavovi, ne stavovi Prestonice.",
+               "🔔 Pretplatite se: https://www.youtube.com/@prestonica?sub_confirmation=1\n"
                "Prestonica TV uživo 24/7: https://www.youtube.com/@prestonica/live\nSve vesti: https://prestonica.rs",
                ]
     ozn = oznake_za(" ".join([meta.get("tema", ""), meta.get("dogadjaj", ""), meta.get("opis", ""), x.get("naslov", "")]

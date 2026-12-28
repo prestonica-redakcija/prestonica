@@ -33,7 +33,7 @@ OZNAKE = ["skupstina uzivo", "skupština srbije uživo", "narodna skupstina uziv
           "narodna skupština", "prestonica", "prestonica tv", "vesti srbija", "srbija danas", "skupstina srbije"]
 
 PODNOZJE = ("Sve vesti: https://prestonica.rs\nX: https://x.com/Prestonicars\n\n"
-            "🔔 Pretplatite se i uključite obaveštenja da ne propustite sledeći prenos.\n\n"
+            "🔔 Pretplatite se i uključite obaveštenja da ne propustite sledeći prenos: https://www.youtube.com/@prestonica?sub_confirmation=1\n\n"
             "{izvor}Izjave učesnika su njihovi stavovi, ne stavovi Prestonice.\n\n"
             "#SkupštinaUživo #NarodnaSkupština #Prestonica")
 
