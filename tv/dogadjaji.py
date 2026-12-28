@@ -159,7 +159,7 @@ class Dogadjaji:
             delovi.append("DNEVNI RED\n" + "\n".join(f"• {r}" for r in red))
         delovi += [
             "Titl na srpskom pravimo uživo, reč po reč. Strani govornici imaju srpski prevod.",
-            "🔔 Pretplatite se i uključite obaveštenja da ne propustite sledeći prenos.",
+            "🔔 Pretplatite se i uključite obaveštenja da ne propustite sledeći prenos: https://www.youtube.com/@prestonica?sub_confirmation=1",
             f"Izvor signala: zvanični prenos ({x.get('izvor') or 'zvanični kanal'}). Prenos bez izmena; dodati su logo, "
             "titl i obaveštenja. Izjave učesnika su njihovi stavovi, ne stavovi Prestonice.",
             "Sve vesti: https://prestonica.rs\n\n#Prestonica #SkupštinaUživo #Srbija"]
