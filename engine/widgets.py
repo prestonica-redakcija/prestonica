@@ -59,19 +59,95 @@ def _gorivo_parse(page: str) -> dict | None:
             break
     if len(out) < 2:
         return None
-    do = re.search(r"važiti do (\d{1,2})\.(\d{1,2})\.\d{4}", t)
-    return {"cene": out, "do": f"{int(do.group(1))}.{int(do.group(2))}." if do else ""}
+    do = re.search(r"važiti do (\d{1,2})\.(\d{1,2})\.(\d{4})", t)
+    if not do:
+        return {"cene": out, "do": "", "do_iso": ""}
+    d, m, g = (int(x) for x in do.groups())
+    return {"cene": out, "do": f"{d}.{m}.", "do_iso": f"{g:04d}-{m:02d}-{d:02d}"}
+
+
+def _gorivo_sat(dan: str):
+    """Trenutak smene cenovnika: tog dana u 15h po Beogradu. None ako datum ne valja."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    try:
+        return datetime.strptime(str(dan), "%Y-%m-%d").replace(hour=15, tzinfo=ZoneInfo("Europe/Belgrade"))
+    except ValueError:
+        return None
+
+
+def _gorivo_upis(u: dict) -> dict:
+    """Ručno upisana cena iz config/gorivo.yaml u istom obliku kao sa izvora. ValueError ako upis ne valja."""
+    if not isinstance(u, dict):
+        raise ValueError("fajl mora da ima polja od, do, izvor i cene")
+    od, do = _gorivo_sat(u.get("od")), _gorivo_sat(u.get("do"))
+    if not od or not do or not od < do:
+        raise ValueError("polja od i do moraju biti datumi GGGG-MM-DD, od pre do")
+    if not str(u.get("izvor") or "").startswith("https://"):
+        raise ValueError("polje izvor mora biti link (https://)")
+    cene = u.get("cene")
+    nazivi = [n for n, _ in GORIVA]
+    if not isinstance(cene, dict) or not {"Evrodizel", "BMB 95"} <= set(cene) <= set(nazivi):
+        raise ValueError(f"cene moraju imati Evrodizel i BMB 95; dozvoljeni nazivi: {', '.join(nazivi)}")
+    out = []
+    for n in nazivi:
+        if n not in cene:
+            continue
+        c = cene[n]
+        if isinstance(c, bool) or not isinstance(c, (int, float)) or not 50 <= c <= 500:
+            raise ValueError(f"{n}: cena mora biti broj u dinarima, od 50 do 500")
+        out.append({"naziv": n, "cena": round(c), "min": round(c)})
+    return {"cene": out, "do": f"{do.day}.{do.month}.", "do_iso": do.date().isoformat(), "od_iso": od.date().isoformat()}
+
+
+def _gorivo_izbor(izvor: dict | None, upis: dict | None, sada) -> dict | None:
+    """Ručni upis važi od svog početka dok izvor ne objavi istu cenu ili cenu za noviji period (P17, Daniel 28.12.2026).
+    Isti period sa drugom cenom: važi upis (npr. promena akcize usred nedelje).
+    Gorivo koje nije upisano (najčešće autoplin) ostaje sa izvora."""
+    izbor = izvor
+    if upis and sada >= _gorivo_sat(upis["od_iso"]):
+        upisane = {c["naziv"]: c for c in upis["cene"]}
+        sa_izvora = {c["naziv"]: c for c in (izvor or {}).get("cene", [])}
+        iste = all(n in sa_izvora and sa_izvora[n]["cena"] == c["cena"] for n, c in upisane.items())
+        do = (izvor or {}).get("do_iso", "")
+        if do > upis["do_iso"] or (do == upis["do_iso"] and iste):
+            upis = None
+    else:
+        upis = None
+    if upis:
+        cene = [upisane.get(n) or sa_izvora.get(n) for n, _ in GORIVA]
+        izbor = {"cene": [c for c in cene if c], "do": upis["do"], "do_iso": upis["do_iso"]}
+    if not izbor:
+        return None
+    kraj = _gorivo_sat(izbor.get("do_iso", ""))
+    return {**izbor, "isteklo": bool(kraj and sada >= kraj)}
 
 
 def gorivo() -> dict | None:
-    """Cene goriva u Srbiji (menjaju se petkom u 15h). Keš 6 sati, da se izvor ne opterećuje."""
+    """Cene goriva u Srbiji (menjaju se petkom u 15h): izvor, ili ručni upis iz config/gorivo.yaml kad izvor kasni."""
+    from datetime import datetime, timezone
+    from .config import _yaml
+    upis = None
+    try:
+        upis = _gorivo_upis(_yaml("gorivo.yaml"))
+    except Exception as e:                      # loš upis ne sme da zaustavi portal
+        print(f"  ! config/gorivo.yaml preskočen: {e}")
+    return _gorivo_izbor(_gorivo_izvor(), upis, datetime.now(timezone.utc))
+
+
+def _gorivo_izvor() -> dict | None:
+    """Cene sa nafta.hr. Keš 6 sati, da se izvor ne opterećuje; kad cenovnik istekne, pola sata, da se nova cena brzo uhvati."""
     import json
     import time
     from .config import ROOT
     cf = ROOT / ".og-cache" / "gorivo.json"
     try:
-        if cf.exists() and time.time() - cf.stat().st_mtime < 6 * 3600:
-            return json.loads(cf.read_text(encoding="utf-8"))
+        if cf.exists():
+            d = json.loads(cf.read_text(encoding="utf-8"))
+            kraj = _gorivo_sat(d.get("do_iso", ""))
+            vazi = bool(kraj and time.time() < kraj.timestamp())
+            if time.time() - cf.stat().st_mtime < (6 * 3600 if vazi else 1800):
+                return d
     except Exception:
         pass
     try:
@@ -251,3 +327,9 @@ def fudbal() -> list[dict]:
     for g in grupe:
         g["otvori"] = g is cilj
     return grupe
+
+
+if __name__ == "__main__":
+    # Provera ručnog upisa pre slanja: python -m engine.widgets
+    from .config import _yaml as _y
+    print("Upis je ispravan:", _gorivo_upis(_y("gorivo.yaml")))

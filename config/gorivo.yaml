@@ -1,0 +1,17 @@
+# Ručno upisana cena goriva za polje "Gorivo · cena po litru" (P17, Daniel 28.12.2026).
+#
+# Upisuje Glavni urednik čim je nova cena objavljena (obično petkom oko 15h), iz vesti sa navedenim izvorom:
+#   od     datum od kog cena važi; na portalu se pojavljuje tog dana u 15h, ne ranije
+#   do     datum do kog važi, sledeći petak (kad mediji pišu "do četvrtka", upisati petak posle njega)
+#   izvor  link na vest ili objavu ministarstva iz koje je cena prepisana
+#   cene   dinari po litru; Evrodizel i BMB 95 su obavezni, Autoplin samo ako je objavljen (inače ostaje sa nafta.hr)
+#
+# Ova cena ima prednost nad nafta.hr dok taj sajt ne objavi istu cenu ili cenu za noviji period. Stari upis ne treba brisati,
+# samo ga zameniti novim. Neispravan upis se preskače i portal prikazuje nafta.hr.
+# Provera pre slanja: python -m engine.widgets
+od: 2026-12-25
+do: 2027-01-01
+izvor: https://www.b92.net/biz/srbija/vesti/296657/cene-goriva-do-1-januara-2027-godine/vest
+cene:
+  Evrodizel: 226
+  BMB 95: 187
