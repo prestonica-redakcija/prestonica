@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block desc %}Pretraži šta su poslanici i ministri izgovorili u Narodnoj skupštini. Upiši ime ili temu i pusti snimak od tačnog trenutka.{% endblock %}
+{% block meta %}<meta property="og:title" content="Ko je šta rekao u Skupštini"><meta property="og:description" content="Upiši ime ili temu i pusti snimak od tačnog trenutka."><meta property="og:type" content="website">{% if domain %}<meta property="og:url" content="https://{{ domain }}/{{ page_path }}"><meta property="og:image" content="https://{{ domain }}/og/prestonica.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://{{ domain }}/og/prestonica.jpg">{% endif %}
+{% if sp_css %}<link rel="stylesheet" href="{{ root }}{{ sp_css }}">{% endif %}{% endblock %}
+{% block main %}
+<div class="skp">
+{% if tisina %}
+<h1>Ko je šta rekao u Skupštini</h1>
+<p>U toku je izborna tišina. Pretraga izjava radi ponovo posle zatvaranja biračkih mesta.</p>
+{% else %}
+<section class="skp-hero">
+  <h1>Ko je šta rekao u Skupštini</h1>
+  <p>Upiši ime ili temu. Dobijaš tačan trenutak u snimku.</p>
+  <form id="skp-f" role="search"><input id="skp-q" name="q" type="search" enterkeyhint="search" autocomplete="off" aria-label="Ime ili tema" placeholder="Ime ili tema"><button type="button" id="skp-x" aria-label="Obriši upit">×</button><button id="skp-go">Traži</button></form>
+  <div class="skp-row" id="skp-sg"></div>
+</section>
+<div class="skp-sum" aria-live="polite"><h2 id="skp-h">Učitavam prepise</h2><span id="skp-c"></span></div>
+<div class="skp-row skp-who" id="skp-who" role="group" aria-label="Govornik"></div>
+<section class="skp-map" id="skp-map" hidden><h3>Gde se u snimku pominje</h3><div class="skp-maps" id="skp-maps"></div></section>
+<div class="skp-grid"><div><div id="skp-res"></div><button type="button" id="skp-more" hidden>Prikaži još</button><button type="button" id="skp-old" hidden>Pretraži i starije snimke</button></div>
+<aside class="skp-pl" id="skp-pl" hidden aria-label="Snimak i prepis">
+  <div class="skp-ph"><div><b id="skp-pn"></b><small id="skp-ps"></small></div><button type="button" id="skp-cl" aria-label="Zatvori snimak">×</button></div>
+  <div class="skp-vb" id="skp-vb"></div>
+  <div class="skp-ac"><button type="button" id="skp-cp">Kopiraj izjavu</button><a id="skp-ya" target="_blank" rel="noopener">YouTube</a><a id="skp-gr">Prijavi grešku</a></div>
+  <div id="skp-tx" tabindex="0" role="region" aria-label="Prepis"></div>
+</aside></div>
+<section class="skp-how">
+  <h2>Kako znamo ko govori</h2>
+  <ul>
+    <li><b>Ime se ne pogađa</b>Govornik dobija ime kad ga predsedavajući najavi, kad se sam predstavi ili kad mu se neko obrati po imenu. Inače piše „Ime nije potvrđeno“.</li>
+    <li><b>Dva prepisa</b>Svaki snimak prepisuju dva programa, nezavisno jedan od drugog. Gde se razlikuju, uz izjavu stoji „Proveri u snimku pre citiranja“.</li>
+    <li><b>Snimak je dokaz</b>Prepis je automatski i može da pogreši. Zato svaki rezultat otvara tačan trenutak u snimku.</li>
+  </ul>
+  <h2>Šta je pretraženo</h2>
+  <ul>{% for s in sednice %}
+    <li><b>{{ s.naziv }}</b>{{ s.datum }} Snimak traje {{ s.traje }}.{% if s.napomena %} {{ s.napomena }}{% endif %} Govore: {{ s.imena|join(', ') }}.</li>{% endfor %}
+  </ul>
+</section>
+<script id="skp-podaci" type="application/json">{{ podaci|tojson }}</script>
+<script src="{{ root }}{{ sp_js }}" defer></script>
+{% endif %}
+</div>
+{% endblock %}

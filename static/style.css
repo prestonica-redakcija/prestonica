@@ -3601,3 +3601,14 @@ body.page-obecanja .sada{display:none}
 @media (prefers-reduced-motion:reduce){.obl-str{transition:none}}
 .obl-tb thead td{width:56px;padding:0;border:0}
 .obl-leg+.obl-pr{border-top:2px solid var(--ink)}
+
+/* Skupština: ulaz u pretragu izgovorenog (skupstina-pretraga.html) */
+.sk-trazi{background:#0f2142;color:#fff;border-radius:var(--r-lg);padding:clamp(20px,3vw,32px)}
+.sk-trazi h2{margin:0 0 6px;font-family:var(--display);font-weight:800;font-size:clamp(24px,2.8vw,34px);line-height:1.1;color:#fff}
+.sk-trazi p{margin:0 0 16px;color:#c3cce2}
+.sk-trazi form{display:flex;gap:6px;max-width:640px;padding:5px;background:#fff;border-radius:14px}
+.sk-trazi form:focus-within{outline:3px solid #ffb3bc}
+.sk-trazi input{flex:1;min-width:0;height:46px;padding:0 12px;border:0;background:none;color:#10141f;font:600 17px var(--sans);outline:0;-webkit-appearance:none;appearance:none}
+.sk-trazi input::placeholder{color:#5b6375;font-weight:500}
+.sk-trazi .btn{height:46px;border-radius:10px;padding:0 20px}
+@media(max-width:1100px){body:has(.skp) .sada{display:none}}
