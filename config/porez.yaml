@@ -1,0 +1,41 @@
+# Kalkulator „Gde ide tvoj porez“ (porez.html). Sve brojke su ovde, u kodu ih nema.
+# Kad se usvoji budžet za 2027: zameniti "budzet" i "stavke" (iznosi u milionima dinara) i proveriti opise.
+
+# Pravila za platu po godini isplate, dinari: neoporezivi iznos, najniža i najviša osnovica doprinosa, minimalna cena sata
+pravila:
+  2026: {neop: 34221, min: 51297, max: 732820, sat: 371}
+  2027: {neop: 37369, min: 57172, max: 816740, sat: 405}
+
+# RZS, neto zarade za oktobar 2026.
+zarade: {medijalna: 94937, prosecna: 119724, period: "oktobar 2026."}
+
+# Procena: deo potrošnje (robe i usluga) sa stopom PDV-a od 10%, ostatak je sa 20%
+pdv_deo_10: 0.527
+
+budzet:
+  ukupno_mil: 2907734      # zbir stavki; bez otplate duga i finansijskih ulaganja Ministarstva finansija
+  mlrd: "2.908"
+  tabela: https://www.mfin.gov.rs//upload/media/jvzxJ9_6a9e84e7c5a74.xlsx
+  zakon: https://www.mfin.gov.rs/propisi/zakon-o-budzetu-republike-srbije-za-2026-godinu-slubeni-glasnik-rs-br-1082025
+
+# Rebalans za 2026 („Sl. glasnik RS“ 80/2026), posebni deo po funkcijama. "kratko" je naziv na slici za deljenje.
+stavke:
+  - {k: skole, naziv: Škole i vrtići, mil: 334571, opis: "Predškolsko i osnovno obrazovanje 211,3 mlrd, srednje 95,4 mlrd."}
+  - {k: penzije, naziv: Dodatak za penzije, mil: 319759, opis: "Novac iz budžeta za ono što doprinosi ne pokriju u penzionom fondu."}
+  - {k: vojska, naziv: Vojska i odbrana, mil: 315988, opis: "Vojna odbrana 314,5 mlrd."}
+  - {k: uprava, naziv: Državna uprava i opšte službe, kratko: Državna uprava, mil: 270585, opis: "Ministarstva, Poreska uprava, carina, Skupština i druge opšte službe. Ovde su i eksproprijacija zemljišta 24,0 mlrd, linijska infrastruktura 18,7 mlrd i izvršenje sudskih postupaka 13,0 mlrd."}
+  - {k: kamate, naziv: Kamate na državni dug, kratko: Kamate na dug, mil: 197057, opis: "Strane kamate 101,5 mlrd, domaće 75,0 mlrd. Otplata glavnice nije uračunata."}
+  - {k: fakulteti, naziv: Fakulteti i nauka, mil: 172498, opis: "Visoko obrazovanje 113,4 mlrd, istraživanja 59,1 mlrd."}
+  - {k: policija, naziv: Policija i bezbednost, mil: 155057, opis: "Policija 141,9 mlrd, BIA 10,7 mlrd."}
+  - {k: deca, naziv: Porodica i deca, mil: 152863, opis: "Roditeljski i dečji dodatak, naknade za porodilje i druga prava porodica."}
+  - {k: zdravlje, naziv: Dodatak za zdravstvo, mil: 142940, opis: "Podrška zdravstvenom fondu 89,4 mlrd, ostalo su bolnice, retke bolesti i posebni programi."}
+  - {k: putevi, naziv: Putevi, mil: 134524, opis: "Najveći projekti: auto-put Pojate - Preljina 28,6 mlrd, brza saobraćajnica Novi Sad - Ruma 12,1 mlrd, obilaznica oko Kragujevca 9,0 mlrd."}
+  - {k: poljoprivreda, naziv: Poljoprivreda, mil: 120219, opis: "Direktna plaćanja 89,1 mlrd, ruralni razvoj 12,9 mlrd."}
+  - {k: socijala, naziv: Socijalna i boračka zaštita, kratko: Socijalna zaštita, mil: 108826, opis: "Ustanove socijalne zaštite 33,8 mlrd, socijalna davanja 32,2 mlrd, boračko-invalidska zaštita 27,7 mlrd."}
+  - {k: privreda, naziv: "Privreda, energetika i ostali saobraćaj", kratko: Privreda, mil: 106020, opis: "Ulaganja od posebnog značaja 27,1 mlrd, Resavica 6,7 mlrd, rezerve nafte i gasa 5,9 mlrd, rečni i vazdušni saobraćaj."}
+  - {k: pruge, naziv: Pruge i metro, mil: 91188, opis: "Železnički saobraćaj 25,2 mlrd, beogradski metro 24,8 mlrd, pruga Zemun Polje - Nacionalni stadion 19,9 mlrd."}
+  - {k: sudovi, naziv: Sudovi i zatvori, mil: 85560, opis: "Sudovi i tužilaštva 64,0 mlrd, zatvori 21,6 mlrd."}
+  - {k: expo, naziv: EXPO 2027 i Nacionalni stadion, kratko: EXPO i stadion, mil: 78718, opis: "EXPO 54,0 mlrd, stadion 11,3 mlrd, saobraćajnice za EXPO 7,0 mlrd, podrška realizaciji 6,4 mlrd."}
+  - {k: sredina, naziv: Životna sredina i komunalije, kratko: Životna sredina, mil: 58228, opis: "Zaštita životne sredine 26,3 mlrd, vode 18,2 mlrd, kanalizacija, otpad i lokalna infrastruktura 12,1 mlrd."}
+  - {k: opstine, naziv: Pomoć opštinama i gradovima, kratko: Pomoć opštinama, mil: 35562, opis: "Transferi opštinama i gradovima."}
+  - {k: kultura, naziv: "Kultura, sport i verske zajednice", kratko: Kultura i sport, mil: 27571, opis: "Kultura 17,9 mlrd, sport 8,3 mlrd, verske i druge zajednice 1,4 mlrd."}
