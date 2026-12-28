@@ -44,7 +44,7 @@
   "kup radivoja koraća subotica 2027"
  ],
  "published": "2026-12-28T14:42:40.962102+00:00",
- "updated": "2026-12-28T14:42:40.962102+00:00",
+ "updated": "2026-12-28T14:58:43.550163+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -63,12 +63,40 @@
    "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4459711-partizan-se-oglasio-zofri-lovernj-se-povredio",
    "title": "Partizan se oglasio, Žofri Lovernj se povredio",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/kosarka/sok-za-partizan-i-nova-povreda-centar-mora-na-operaciju/",
+   "title": "Šok za Partizan i nova povreda, centar mora na operaciju",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10205174/zofri-lovernj-mora-na-operaciju",
+   "title": "NOVE LOŠE VESTI ZA PARTIZAN I PENJAROJU: Centar crno-belih mora na OPERACIJU! Klub se oglasio i otkrio detalje!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/aba/297412/zofri-lovernj-mora-na-operaciju-kolena/vest",
+   "title": "Lovernj mora na operaciju",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1685083/najnovije-kosarkaske-vesti-problem-djoan-penjaroja-igrac-crno-belih-mora-operaciju-partizan-ostao-bez-centra-zofri-lovernj",
+   "title": "Novi udarac za Partizan! Posle Vildoze i ovaj igrač mora na operaciju!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Novi udarac za Partizan: Žofri Lovernj mora na operaciju",
   "Partizan objavio lošu vest: Žofri Lovernj mora na operaciju",
-  "Partizan se oglasio, Žofri Lovernj se povredio"
+  "Partizan se oglasio, Žofri Lovernj se povredio",
+  "Šok za Partizan i nova povreda, centar mora na operaciju",
+  "NOVE LOŠE VESTI ZA PARTIZAN I PENJAROJU: Centar crno-belih mora na OPERACIJU! Klub se oglasio i otkrio detalje!",
+  "Lovernj mora na operaciju",
+  "Novi udarac za Partizan! Posle Vildoze i ovaj igrač mora na operaciju!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,7 +107,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Partizan: Žofri Lovernj ide na operaciju kolena posle utakmice protiv Mege",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 6035.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -88,5 +123,7 @@
   "t": "2026-12-28T14:47:21.428803+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
