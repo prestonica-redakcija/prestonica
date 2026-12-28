@@ -65,14 +65,36 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Zgrada_vlade_-_panoramio_(2).jpg",
   "alt": "Saičić pobedio na predsedničkim izborima sa 84,75 odsto, sociolog Petrović ocenjuje da je pokret zadržao snagu",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 852,
+   "ostrina": 2432.7,
+   "razlog": ""
+  }
  },
  "mediji": {
-  "glavni": "",
+  "glavni": "f6rfkwnNYj8",
   "ceo": "",
-  "dodatno": [],
-  "t": "2026-12-28T10:08:56.191443+00:00",
-  "n": 1,
-  "info": {}
+  "dodatno": [
+   "4mI-Wv9SB0Y"
+  ],
+  "t": "2026-12-28T10:25:31.770362+00:00",
+  "n": 2,
+  "info": {
+   "f6rfkwnNYj8": {
+    "naslov": "Ko je pobedio na izborima? Saičić 84,75%, drugog kruga nema",
+    "kanal": "Prestonica",
+    "published": "2026-12-28T08:58:31+00:00",
+    "zvanicno": false
+   },
+   "4mI-Wv9SB0Y": {
+    "naslov": "Saičić pobedio u prvom krugu, podaci RIK-a: 85 % glasova",
+    "kanal": "Prestonica",
+    "published": "2026-12-28T02:28:01+00:00",
+    "zvanicno": false
+   }
+  }
  }
 }
