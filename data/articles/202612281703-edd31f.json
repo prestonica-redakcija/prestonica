@@ -45,17 +45,24 @@
   "televizija nova novogodišnji bonusi"
  ],
  "published": "2026-12-28T16:03:23.901166+00:00",
- "updated": "2026-12-28T16:03:23.901166+00:00",
+ "updated": "2026-12-28T16:17:23.466872+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/predstavnici-novars-i-radara-na-odboru-za-informisanje-govorili-o-stanju-u-ta-dva-medija/",
    "title": "Predstavnici Nova.rs i Radara na Odboru za informisanje govorili o stanju u ta dva medija",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/nova-radar-odbor-skupstina-alpak-sns/",
+   "title": "Nova i Radar pred skupštinskim odborom: Sumnjamo na povezanost novog vlasnika sa bivšom vlašću",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Predstavnici Nova.rs i Radara na Odboru za informisanje govorili o stanju u ta dva medija"
+  "Predstavnici Nova.rs i Radara na Odboru za informisanje govorili o stanju u ta dva medija",
+  "Nova i Radar pred skupštinskim odborom: Sumnjamo na povezanost novog vlasnika sa bivšom vlašću"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,7 +73,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Nova.rs i Radar na Odboru za informisanje: tvrde da trpe pritisak novog vlasnika",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 896.2,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -75,5 +89,7 @@
   "t": "2026-12-28T16:06:59.648160+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

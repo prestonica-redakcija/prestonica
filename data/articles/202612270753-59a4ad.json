@@ -43,7 +43,7 @@
   "kuba danas vesti"
  ],
  "published": "2026-12-27T06:53:21.050987+00:00",
- "updated": "2026-12-28T12:22:48.722811+00:00",
+ "updated": "2026-12-28T16:17:23.466872+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -80,6 +80,12 @@
    "url": "https://www.danas.rs/bbc-news-serbian/sta-moze-da-usledi-posle-udara-amerike-na-kubu/",
    "title": "Šta može da usledi posle udara Amerike na Kubu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/world/2026/12/28/americki-napad-na-kubu-podijelio-saveznike-washingtona?traffic_source=rss",
+   "title": "Američki napad na Kubu podijelio saveznike Washingtona",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -88,7 +94,8 @@
   "Mediji: Amerika napala Kubu",
   "Amerikanci ulaze na Kubu?",
   "Iran stao uz Kubu nakon američkog napada: \"Ovo je zločin\"",
-  "Šta može da usledi posle udara Amerike na Kubu"
+  "Šta može da usledi posle udara Amerike na Kubu",
+  "Američki napad na Kubu podijelio saveznike Washingtona"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -126,6 +133,6 @@
    }
   }
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
