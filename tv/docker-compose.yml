@@ -1,8 +1,12 @@
 services:
+  # cpu_shares: "nice" važi samo unutar istog kontejnera, pa prednost programa nad montažom i objavama daju ovi udeli.
+  # oom_score_adj: ako memorije ipak ponestane, sistem prvo gasi montažu, program poslednji (28.12.2026).
   tv:
     build: .
     restart: always
     shm_size: 1gb
+    cpu_shares: 8192
+    oom_score_adj: -500
     env_file: .env
     volumes:
       - ./podaci:/data
@@ -12,6 +16,8 @@ services:
     build: .
     restart: always
     shm_size: 512mb
+    cpu_shares: 512
+    oom_score_adj: 300
     env_file: .env
     command: ["python3", "-m", "objave.objave"]
     volumes:
@@ -25,7 +31,11 @@ services:
     shm_size: 512mb
     env_file: .env
     command: ["nice", "-n", "15", "python3", "/tv/videoteka.py", "petlja"]
-    # 28.12.: prepis (whisper, ~1,5 GB) uz prenos uživo popunio je svih 7,7 GB i program se rušio; pre ponovnog uključivanja ograničiti memoriju
+    # 28.12.: prepis (whisper, ~1,5 GB) uz prenos uživo popunio je svih 7,7 GB i program se rušio, zato ograničenje memorije
+    mem_limit: 2500m
+    memswap_limit: 3500m
+    cpu_shares: 128
+    oom_score_adj: 900
     # najviše 2 od 4 jezgra, važi i za ručno "docker compose run videoteka ..."; program (tv) uvek ima prednost
     cpus: 2.0
     volumes:

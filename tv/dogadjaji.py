@@ -259,7 +259,8 @@ display:grid;place-items:center;font:900 60px/1 "Inter Tight"}}</style></head><b
             time.sleep(15)   # ključ mora kratko da ostane bez signala da bi YouTube sam pokrenuo novi prenos
         self.relej = subprocess.Popen(
             ["ffmpeg", "-nostdin", "-loglevel", "error", "-fflags", "+genpts",
-             "-i", f"{UDP}?fifo_size=5000000&buffer_size=8388608&overrun_nonfatal=1&timeout=30000000",
+             # fifo_size je u paketima od 188 bajtova: 100000 = 19 MB (oko 25 s programa). Ranijih 5000000 je bilo 940 MB po procesu.
+             "-i", f"{UDP}?fifo_size=100000&buffer_size=8388608&overrun_nonfatal=1&timeout=30000000",
              # slika se samo prepakuje; zvuk se ponovo kodira uz aresample, da izgubljen UDP paket ne pravi
              # seckanje ni pomeranje zvuka u odnosu na sliku
              "-map", "0:v:0", "-map", "0:a:0", "-c:v", "copy",

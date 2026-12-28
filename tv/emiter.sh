@@ -35,8 +35,10 @@ uvek python3 cuvar_slike.py &
 # slika + zvuk -> YouTube. Ključni kadar na 2 s (YouTube preporuka), 30 fps.
 # Isti kodirani signal ide i na udp://127.0.0.1:5000: odatle ga dogadjaji.py prosleđuje na prenos događaja
 # (bez ponovnog kodiranja), a na udp://127.0.0.1:5001 za prenos na X (x_prenos.py). Ako niko ne sluša, UDP paketi se samo bacaju; 24/7 prenos to ne oseti.
+# Red čekanja slike je u sirovim kadrovima od ~8 MB: 32 = najviše ~265 MB. Sa 1024 je pri zagušenju procesora rastao
+# preko 2 GB, pa je sistem gasio Xvfb, pregledač i ovaj ffmpeg (28.12.2026).
 uvek ffmpeg -nostdin -loglevel warning \
-  -thread_queue_size 1024 -f x11grab -draw_mouse 0 -video_size 1920x1080 -framerate 30 -i :99.0 \
+  -thread_queue_size 32 -f x11grab -draw_mouse 0 -video_size 1920x1080 -framerate 30 -i :99.0 \
   -thread_queue_size 1024 -f pulse -i tv.monitor \
   -map 0:v -map 1:a -af "alimiter=limit=0.94:level=disabled" \
   -c:v libx264 -preset veryfast -tune zerolatency -pix_fmt yuv420p -b:v "$BITRATE" -maxrate "$BITRATE" -bufsize 12000k \

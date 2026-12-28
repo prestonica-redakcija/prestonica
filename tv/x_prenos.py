@@ -66,7 +66,8 @@ class XPrenos:
     def _pokreni(self, izvor: dict):
         self.p = subprocess.Popen(
             ["ffmpeg", "-nostdin", "-loglevel", "error", "-fflags", "+genpts",
-             "-i", f"{UDP}?fifo_size=5000000&buffer_size=8388608&overrun_nonfatal=1&timeout=30000000",
+             # fifo_size je u paketima od 188 bajtova: 100000 = 19 MB (oko 25 s programa). Ranijih 5000000 je bilo 940 MB po procesu.
+             "-i", f"{UDP}?fifo_size=100000&buffer_size=8388608&overrun_nonfatal=1&timeout=30000000",
              "-map", "0:v:0", "-map", "0:a:0", "-c:v", "copy",
              "-af", "aresample=async=1000:first_pts=0", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
              "-f", "flv", f"{ADRESA}/{KLJUC}"],
