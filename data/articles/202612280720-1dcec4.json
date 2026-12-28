@@ -44,7 +44,7 @@
   "evrostat potrošnja hrana evropa"
  ],
  "published": "2026-12-28T06:20:11.590734+00:00",
- "updated": "2026-12-28T10:52:06.806271+00:00",
+ "updated": "2026-12-28T11:07:00.999737+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -57,11 +57,18 @@
    "url": "https://biznis.telegraf.rs/novcanik/4459542-srbi-za-namirnice-izdvajaju-24-odsto-kucnog-budzeta-koliko-placamo-hranu-u-odnosu-na-evropljane",
    "title": "Srbi za namirnice izdvajaju 24 odsto kućnog budžeta: Koliko plaćamo hranu u odnosu na Evropljane?",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1684947/cak-24-odsto-kucnog-budzeta-odlazi-namirnice-koliko-placamo-hranu-odnosu-evropljane",
+   "title": "ČAK 24 ODSTO KUĆNOG BUDžETA ODLAZI NA NAMIRNICE: Koliko plaćamo hranu u odnosu na Evropljane",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Koliko Evropljani mesečno izdvajaju za hranu? U Srbiji građani najveći deo budžeta troše na namirnice",
-  "Srbi za namirnice izdvajaju 24 odsto kućnog budžeta: Koliko plaćamo hranu u odnosu na Evropljane?"
+  "Srbi za namirnice izdvajaju 24 odsto kućnog budžeta: Koliko plaćamo hranu u odnosu na Evropljane?",
+  "ČAK 24 ODSTO KUĆNOG BUDžETA ODLAZI NA NAMIRNICE: Koliko plaćamo hranu u odnosu na Evropljane"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +96,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

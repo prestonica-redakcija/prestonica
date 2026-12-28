@@ -37,7 +37,7 @@
   "izbori danas srbija novinari"
  ],
  "published": "2026-12-27T18:12:43.422020+00:00",
- "updated": "2026-12-28T10:21:05.067721+00:00",
+ "updated": "2026-12-28T11:07:00.999737+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,12 +56,19 @@
    "url": "https://n1info.rs/vesti/nuns-izbori-protekli-mirno-i-bez-napada-na-novinare/",
    "title": "NUNS: Izbori protekli mirno i bez napada na novinare",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/nuns-predsednicki-izbori-protekli-mirno-zabelezena-dva-slucaja-ometanja-novinara/",
+   "title": "NUNS: Predsednički izbori protekli mirno, zabeležena dva slučaja ometanja novinara",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "ANEM: Bez napada na novinare i aktiviste tokom glasanja na predsedničkim izborima",
   "ANEM: Bez napada na novinare i aktiviste tokom glasanja na predsedničkim izborima",
-  "NUNS: Izbori protekli mirno i bez napada na novinare"
+  "NUNS: Izbori protekli mirno i bez napada na novinare",
+  "NUNS: Predsednički izbori protekli mirno, zabeležena dva slučaja ometanja novinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +96,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
