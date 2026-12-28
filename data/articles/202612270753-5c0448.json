@@ -36,7 +36,7 @@
   "urgentni centar beograd povređeni"
  ],
  "published": "2026-12-27T06:53:21.050987+00:00",
- "updated": "2026-12-27T08:53:15.622312+00:00",
+ "updated": "2026-12-28T06:04:43.057614+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,13 +61,20 @@
    "url": "https://nova.rs/vesti/hronika/troje-lakse-povredjeno-u-tri-saobracajna-udesa-u-beogradu-veliki-broj-intervencija/",
    "title": "Troje lakše povređeno u tri saobraćajna udesa u Beogradu, veliki broj intervencija",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4459348-hitna-pomoc-intervenisala-121-put-tokom-noci-a-15-intervencija-bilo-je-na-javnim-mestima",
+   "title": "Hitna pomoć intervenisala 121 put tokom noći, a 15 intervencija bilo je na javnim mestima",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Hitna pomoć: Tri osobe noćas lakše povređene u tri saobraćajne nezgode u Beogradu",
   "Hitna pomoć: Tri osobe povređene u tri saobraćajne nezgode",
   "Hitna pomoć: Troje lakše povređeno u tri saobraćajna udesa u Beogradu, veliki broj intervencija",
-  "Troje lakše povređeno u tri saobraćajna udesa u Beogradu, veliki broj intervencija"
+  "Troje lakše povređeno u tri saobraćajna udesa u Beogradu, veliki broj intervencija",
+  "Hitna pomoć intervenisala 121 put tokom noći, a 15 intervencija bilo je na javnim mestima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +102,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
