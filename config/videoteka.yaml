@@ -69,6 +69,9 @@ kategorije:
     naziv: "Opozicija"
     traka: "OPOZICIJA"
     kanal: [UCMcEyUEVMBONmsi-JoQM_eg, UC2pSXNbuQtoYHZFDew5-tgQ]
+    # Daniel 28.12.: bez TV snimaka. Stranke otpremaju svoja TV gostovanja bez ikakve naznake u naslovu i opisu,
+    # pa otpremljeni klipovi ne ulaze; ulaze samo prenosi uživo koje stranka sama vodi.
+    samo_prenosi: true
     min_min: 10
     prioritet: 3
   - id: studenti-gradjani

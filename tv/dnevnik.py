@@ -311,6 +311,11 @@ def potpis(f: str) -> str:
     return "Foto: " + re.sub(r"(?i)^foto:\s*", "", f) if f else ""
 
 
+# Stranke na svoje kanale otpremaju i TV gostovanja, bez naznake u naslovu: njihovi klipovi ne idu iza voditelja
+# (Daniel 28.12.: bez TV snimaka). Kadrovi iz vizuali() ostaju, jer njih oceni_snimke pregleda na logo televizije.
+STRANKE = {"UCMcEyUEVMBONmsi-JoQM_eg", "UC2pSXNbuQtoYHZFDew5-tgQ"}
+
+
 def snimci_kanala(kanali: list[tuple], sati: int = 36) -> list[dict]:
     """Najnoviji snimci sa zvaničnih kanala (naslov, id, kanal), iz RSS-a."""
     ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
@@ -531,7 +536,7 @@ def napravi(claude, glas, kanali: list[tuple], vesti_url: str, model: str, izlaz
         return None
     for v in V:
         v.update({k: c for k, c in clanak(v["u"]).items() if c})
-    S = snimci_kanala(list(kanali) + SNIMCI_DODATNO, sati=72)
+    S = snimci_kanala([x for x in kanali if x[0] not in STRANKE] + SNIMCI_DODATNO, sati=72)
     vt = "\n\n".join(f"[{i}] ({v.get('s', '')}; izvori: {', '.join(v.get('src') or [])})\nNASLOV: {v['t']}\n{v.get('tekst') or v.get('l', '')}"
                      for i, v in enumerate(V))
     st = "\n".join(f"{s['id']} | {s['kanal']} | {s['naslov']}" for s in S) or "(nema)"
