@@ -43,7 +43,7 @@
   "kuba danas vesti"
  ],
  "published": "2026-12-27T06:53:21.050987+00:00",
- "updated": "2026-12-28T09:34:33.613030+00:00",
+ "updated": "2026-12-28T10:04:48.657291+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -68,13 +68,20 @@
    "url": "https://www.b92.net/info/svet/297311/tramp-nakon-napada-na-kubu-morali-smo/vest",
    "title": "Amerikanci ulaze na Kubu?",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/297284/iran-osudio-americki-napad-na-kubu/vest",
+   "title": "Iran stao uz Kubu nakon američkog napada: \"Ovo je zločin\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Dijaz-Kanel: Kuba se neće predati pred američkom agresijom",
   "Kuba se priprema za mogući američki napad, Dijaz-Kanel poručio: \"Ovde neće biti predaje niti iznenađenja\"",
   "Mediji: Amerika napala Kubu",
-  "Amerikanci ulaze na Kubu?"
+  "Amerikanci ulaze na Kubu?",
+  "Iran stao uz Kubu nakon američkog napada: \"Ovo je zločin\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -112,6 +119,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

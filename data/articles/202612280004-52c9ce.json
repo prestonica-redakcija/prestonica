@@ -43,7 +43,7 @@
   "lukasen odlazak iz zvezde"
  ],
  "published": "2026-12-27T23:04:57.981028+00:00",
- "updated": "2026-12-28T09:34:33.613030+00:00",
+ "updated": "2026-12-28T10:04:48.657291+00:00",
  "sources": [
   {
    "name": "B92",
@@ -62,12 +62,19 @@
    "url": "https://meridiansport.rs/fudbal/zvezdin-brazilac-bi-u-spaniju/",
    "title": "Zvezdin Brazilac bi u Španiju",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/ostali-sportovi/4459514-zvezda-dovela-brazilca",
+   "title": "Zvezda dovela Brazilca",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Neizvesna sudbina na Marakani",
   "Zvezda dovela Brazilca",
-  "Zvezdin Brazilac bi u Španiju"
+  "Zvezdin Brazilac bi u Španiju",
+  "Zvezda dovela Brazilca"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +103,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
