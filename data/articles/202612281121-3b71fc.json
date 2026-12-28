@@ -41,7 +41,7 @@
   "svetlana stanarević odbor za odbranu"
  ],
  "published": "2026-12-28T10:21:05.067721+00:00",
- "updated": "2026-12-28T11:52:50.456172+00:00",
+ "updated": "2026-12-28T12:28:46.783211+00:00",
  "sources": [
   {
    "name": "N1",
@@ -54,29 +54,36 @@
    "url": "https://www.danas.rs/vesti/drustvo/skupstina-vojska-oboren-dron-baric-prva-iskra/",
    "title": "Skupština potvrdila: Vojska oborila dron iznad fabrike u Bariču dve nedelje nakon eksplozije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/serbian-parliament-confirms-drone-shot-down-in-baric-red-zone/",
+   "title": "Serbian Parliament confirms drone shot down in Baric red zone",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vojska oborila dron iznad „crvene zone“ u Bariču uoči dolaska Odbora za odbranu",
-  "Skupština potvrdila: Vojska oborila dron iznad fabrike u Bariču dve nedelje nakon eksplozije"
+  "Skupština potvrdila: Vojska oborila dron iznad fabrike u Bariču dve nedelje nakon eksplozije",
+  "Serbian Parliament confirms drone shot down in Baric red zone"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 3.407,
  "image": {
-  "src": "foto/silosi.jpg",
-  "credit": "Wikimedia Commons / Sima90 at Serbian Wikipedia / PD-user",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg/1280px-Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg",
+  "credit": "Wikimedia Commons / Bjoertvedt / CC BY-SA 4.0 (arhiva 2015)",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "alt": "Barič i Sava iz vazduha, 2015, pre eksplozije",
+  "link": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 144.9,
+   "w": 1280,
+   "h": 720,
    "razlog": ""
-  },
-  "alt": "Vojska oborila dron iznad fabrike Prva iskra u Bariču pre dolaska Odbora za odbranu",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
