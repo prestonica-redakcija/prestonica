@@ -6,6 +6,7 @@ from __future__ import annotations
 import logging
 import re
 import time
+from urllib.parse import unquote
 
 import requests
 
@@ -30,6 +31,11 @@ class Images:
         self.fallback = cfg.foto.get("rezerva", {}) or {}
         self.pravila = PravilaSlika(getattr(cfg, "slike", None))
         self.medijske = Medijske(getattr(cfg, "slike", None))   # run.py dodaje model koji gleda (medijske.oko)
+        # portreti iz banke (polje "osoba"): samo uz vest o toj osobi, nikad po ključnim rečima
+        self.portreti: dict[str, list[dict]] = {}
+        for f in self.lib:
+            for ime in [f["osoba"], *(f.get("osoba_i") or [])] if f.get("osoba") else []:   # osoba_i: drugi zapis imena
+                self.portreti.setdefault(fold(ime), []).append(f)
         self.used: dict[str, int] = {}
         self.recent: list[dict] = []
         self.cache: dict = {}          # run.py ovde stavlja state["foto_cache"] (rezultati pretrage, 7 dana)
@@ -40,7 +46,22 @@ class Images:
         for a in articles:
             src = (a.get("image") or {}).get("src")
             if src:
-                self.used[src] = self.used.get(src, 0) + 1
+                self._zabelezi(src)
+
+    @staticmethod
+    def _fajl(src: str) -> str:
+        """Isti Commons fajl u drugoj veličini (500px, 1280px, original) je ista fotografija."""
+        if "wikimedia.org/" not in src:
+            return src
+        return "wm:" + unquote(re.sub(r"^\d+px-", "", src.split("?")[0].rsplit("/", 1)[-1]))
+
+    def _zabelezi(self, src: str) -> None:
+        for k in {src, self._fajl(src)}:
+            self.used[k] = self.used.get(k, 0) + 1
+
+    def _puta(self, src: str) -> int:
+        """Koliko je puta fotografija korišćena u poslednja 72 sata, u bilo kojoj veličini."""
+        return self.used.get(self._fajl(src), 0)
 
     # --- 0. Isti nastavak priče ne dobija istu fotografiju ---
     def _siblings_used(self, a: dict) -> set[str]:
@@ -191,11 +212,25 @@ class Images:
         Nikad slobodna pretraga po imenu: isto prezime, druga osoba (Darko Šarić -> košarkaš Dario Šarić)."""
         if not name:
             return None
+        slike = []
         ph = self.known.get(fold(name))
-        if not ph or not ph.get("src") or ph["src"] in avoid:
-            return None
-        return {"src": ph["src"], "credit": ph.get("credit", ""), "ilustracija": False, "local": False,
-                "link": ph.get("link", ""), "osoba": name}
+        if ph and ph.get("src"):
+            slike.append({"src": ph["src"], "credit": ph.get("credit", ""), "ilustracija": False, "local": False,
+                          "link": ph.get("link", ""), "osoba": name})
+        for f in self.portreti.get(fold(name), []):
+            slike.append({**self._iz_banke(f), "ilustracija": False, "osoba": name})
+        zauzete = {self._fajl(x) for x in avoid}
+        slike = [s for s in slike if self._fajl(s["src"]) not in zauzete and not self.pravila.zabranjena(s)]
+        # P13 (Daniel 28.12.2026): ista fotografija se ne ponavlja dok ima druge iste osobe
+        return min(slike, key=lambda s: self._puta(s["src"]), default=None)
+
+    @staticmethod
+    def _iz_banke(f: dict) -> dict:
+        """Zapis banke kao slika vesti. Link vodi na stranicu fajla sa autorom i licencom."""
+        img = {"src": "foto/" + f["fajl"], "credit": f.get("autor", "Arhiva"), "ilustracija": f.get("ilustracija", True), "local": True}
+        if f.get("izvor"):
+            img["link"] = f["izvor"]
+        return img
 
     def wrong_person(self, a: dict) -> bool:
         """Postojeća fotografija sa Commons-a čiji naziv nosi prezime osobe iz teksta, a ta osoba nema potvrđenu
@@ -296,18 +331,27 @@ class Images:
         return not img.get("osoba") and not img.get("local") and (strano_pismo(img) or bool(osetljiv_naziv(img, a)))
 
     # --- 1. tvoja arhiva ---
-    def _library(self, text: str, naslov: str = "", kazna: bool = True, domaca: bool = False) -> tuple[dict | None, float]:
+    RASPON = 1.0      # koliko pogodak sme da bude slabiji od najboljeg da bi slika ušla u smenu
+
+    def _library(self, text: str, naslov: str = "", kazna: bool = True, domaca: bool = False,
+                 avoid: set[str] = frozenset()) -> tuple[dict | None, float]:
         """Fotografija iz arhive po ključnim rečima.
 
         Pogodak u naslovu vredi dvostruko: naslov kaže o čemu je tekst, dok se u
         telu uvek nađe poneka opšta reč. Bez toga tekst o zabrani emisije
         Informeru dobije fotografiju Skupštine, jer se reči poslanik i sednica
-        pojave usput, a informer stoji u naslovu."""
+        pojave usput, a informer stoji u naslovu.
+
+        P13 (Daniel, 28.12.2026): ista slika se ne ponavlja dok ima druge koja odgovara. Među slikama čiji je
+        pogodak najviše RASPON slabiji od najboljeg bira se ona koja je najređe korišćena u poslednja 72 sata,
+        a slika koju već nosi srodna vest (avoid) preskače se dok ima druge."""
         t = " " + fold(text) + " "
         h = " " + fold(naslov) + " "
         words, hwords = t.split(), h.split()
-        best, best_s = None, 0.0
+        pogoci: list[tuple[float, dict]] = []
         for f in self.lib:
+            if f.get("osoba") or "foto/" + f["fajl"] in avoid:
+                continue
             # strani stok iz banke ne ide uz domaću vest, a slika iz Srbije označena samo_domace ne ide uz stranu
             if (f["fajl"] in self.pravila.strane_u_banci) if domaca else f.get("samo_domace"):
                 continue
@@ -340,11 +384,15 @@ class Images:
             # jer je tačna fotografija već bila upotrebljena dva puta u istom prolazu.
             if kazna:
                 s -= min(1.5, 0.7 * self.used.get("foto/" + f["fajl"], 0))
-            if s > best_s:
-                best, best_s = f, s
-        if not best:
+            if s > 0:
+                pogoci.append((s, f))
+        if not pogoci:
             return None, 0
-        return {"src": "foto/" + best["fajl"], "credit": best.get("autor", "Arhiva"), "ilustracija": best.get("ilustracija", True), "local": True}, best_s
+        vrh = max(s for s, _ in pogoci)
+        # jak pogodak (od 2 naviše) menja se samo drugim jakim pogotkom
+        prag = max(vrh - self.RASPON, min(vrh, 2.0))
+        s, f = min((x for x in pogoci if x[0] >= prag), key=lambda x: (self.used.get("foto/" + x[1]["fajl"], 0), -x[0]))
+        return self._iz_banke(f), s
 
     def _rezerva_domaca(self, a: dict, avoid: set[str]) -> str:
         """Slika rubrike za domaću vest: najređe korišćena, i ako može ne ona koju već ima srodna vest."""
@@ -362,7 +410,7 @@ class Images:
     def _fallback(self, section: str, fajl: str = "") -> dict:
         f = fajl or self.fallback.get(section) or self.fallback.get("politika") or self.lib[0]["fajl"]
         meta = next((x for x in self.lib if x["fajl"] == f), {})
-        return {"src": "foto/" + f, "credit": meta.get("autor", "Arhiva"), "ilustracija": True, "local": True}
+        return {**self._iz_banke({"fajl": f, **meta}), "ilustracija": True}
 
     # --- 2. Wikimedia Commons: prava fotografija osobe pod slobodnom licencom ---
     def _commons(self, person: str) -> dict | None:
@@ -505,9 +553,7 @@ class Images:
         # inace cesto koriscena a tacna fotografija ispadne iz igre, pa tekst o
         # izborima dobije nasumicnu stok sliku stranog parlamenta. Kazna se posle
         # oduzima od ocene, da bira izmedju arhivskih, ali ne moze da izbaci arhivu.
-        lib, lib_s = self._library(text, a.get("headline", ""), kazna=False, domaca=samo_nase)
-        if lib and lib["src"] in avoid:
-            lib, lib_s = None, 0.0
+        lib, lib_s = self._library(text, a.get("headline", ""), kazna=False, domaca=samo_nase, avoid=avoid)
         if lib and lib_s >= 2:
             kazna = min(1.0, 0.5 * self.used.get(lib["src"], 0))
             dodaj(lib, min(7.0, 2.0 + 0.6 * lib_s) - kazna)
@@ -546,12 +592,22 @@ class Images:
                 img = kand
                 break
         if img is None:
-            img = (lib if not kandidati else None) or self.rezerva(a, avoid)
+            # slab pogodak (jedna usputna reč) vredi samo dok ta slika nije češća od slike rubrike
+            img = self.rezerva(a, avoid)
+            if lib and not kandidati and self._puta(lib["src"]) <= self._puta(img["src"]):
+                img = lib
+            # sve fotografije glavne osobe već nose srodne vesti: najređa od njih je i dalje tačnija od zgrade,
+            # ali samo dok nije češća od nje
+            osoba = self._person_photo(glavna_osoba(a), frozenset()) if self.live and samo_nase else None
+            if osoba and self._puta(osoba["src"]) <= self._puta(img["src"]):
+                q = _kv.proceni(osoba, self.cfg.root, self.cache)
+                if q is None or q["ok"]:
+                    img = {**osoba, **({"kvalitet": q} if q is not None else {})}
         img.setdefault("alt", a["headline"])
         # Zakon 2: gde su lica, da ih nijedan format (naslovna, kartica, sličica) ne preseče
         if self.live and "fokus" not in img:
             img["fokus"] = _fokus.izmeri(img, self.cfg.root, self.cache)
-        self.used[img["src"]] = self.used.get(img["src"], 0) + 1
+        self._zabelezi(img["src"])
         return img
 
     def slika_dogadjaja(self, a: dict) -> dict | None:
@@ -565,7 +621,7 @@ class Images:
         if not q or not q["ok"]:
             return None
         img.update({"kvalitet": q, "alt": a["headline"], "fokus": _fokus.izmeri(img, self.cfg.root, self.cache)})
-        self.used[img["src"]] = self.used.get(img["src"], 0) + 1
+        self._zabelezi(img["src"])
         return img
 
     def los_kvalitet(self, a: dict) -> bool:

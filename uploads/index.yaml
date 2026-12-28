@@ -14,15 +14,9 @@ fotografije:
   autor: Pexels / Esma Nur Büyükgüçlü
 - fajl: zastava.jpg
   kljucne:
-  - srbija
   - zastava
-  - studenti
-  - studentska lista
-  - izbori
   - pobeda
   - proslava
-  - protest
-  - gradjani
   autor: Pexels / Kelly
 - fajl: zastave-zgrada.jpg
   kljucne:
@@ -37,9 +31,6 @@ fotografije:
   samo_domace: true
 - fajl: beograd-sv-marko.jpg
   kljucne:
-  - beograd
-  - vlada
-  - grad
   - crkva
   - centar
   - opstina
@@ -47,7 +38,6 @@ fotografije:
   autor: Pexels / Kelly
 - fajl: beograd-hram.jpg
   kljucne:
-  - beograd
   - hram
   - crkva
   - spc
@@ -784,6 +774,550 @@ fotografije:
   ilustracija: true
   samo_domace: true
   izvor: "https://commons.wikimedia.org/wiki/File:MAXI_Konjarnik_Pijaca.jpg"
+# P13 (Daniel, 28.12.2026): slike za domaću politiku. "osoba" = portret, ide samo uz vest čija je glavna osoba ona, nikad po ključnim rečima.
+- fajl: portret-vucic-1.jpg
+  osoba: Aleksandar Vučić
+  kljucne: []
+  autor: "Wikimedia Commons / Oliver Bunic / CC BY 4.0 (arhiva 2025)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Marta_Kos_%26_Aleksandar_Vu%C4%8Di%C4%87_2025.jpg"
+- fajl: portret-vucic-2.jpg
+  osoba: Aleksandar Vučić
+  kljucne: []
+  autor: "Wikimedia Commons / Oliver Bunic / CC BY 4.0 (arhiva 2025)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Marta_Kos_%26_Aleksandar_Vu%C4%8Di%C4%87_sitting,_2025.jpg"
+- fajl: portret-vucic-3.jpg
+  osoba: Aleksandar Vučić
+  kljucne: []
+  autor: "Wikimedia Commons / Oliver Bunic - European Commission / CC BY 4.0 (arhiva 2024)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Vu%C4%8Devi%C4%87,_Scholz,_Vu%C4%8Di%C4%87_%26_%C5%A0ef%C4%8Dovi%C4%8D.jpg"
+- fajl: portret-vucevic-1.jpg
+  osoba: Miloš Vučević
+  kljucne: []
+  autor: "Wikimedia Commons / Ministry of Defence of Serbia / CC BY-SA 4.0 (arhiva 2022)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Milo%C5%A1_Vu%C4%8Devi%C4%87_Minister_of_Defence.jpg"
+- fajl: portret-vucevic-2.jpg
+  osoba: Miloš Vučević
+  kljucne: []
+  autor: "Wikimedia Commons / Miloš Vučević / CC BY-SA 4.0 (arhiva 2022)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Milo%C5%A1_Vu%C4%8Devi%C4%87.jpg"
+- fajl: portret-dacic-1.jpg
+  osoba: Ivica Dačić
+  kljucne: []
+  autor: "Wikimedia Commons / European Commission / CC BY 4.0 (arhiva 2023)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Ivica_Da%C4%8Di%C4%87_and_Ylva_Johansson.jpg"
+- fajl: portret-dacic-2.jpg
+  osoba: Ivica Dačić
+  kljucne: []
+  autor: "Wikimedia Commons / Ministarstvo spoljnih poslova Grčke / CC BY-SA 2.0 (arhiva 2022)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Nikos_Dendias_%26_Ivica_Da%C4%8Di%C4%87_2022.jpg"
+- fajl: portret-dacic-3.jpg
+  osoba: Ivica Dačić
+  kljucne: []
+  autor: "Wikimedia Commons / BMEIA / CC BY 2.0 (arhiva 2023)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Ivica_Da%C4%8Di%C4%87_%26_Alexander_Schallenberg_2023.jpg"
+- fajl: portret-cupic-1.jpg
+  osoba: Aleksandar Čupić
+  kljucne: []
+  autor: "Wikimedia Commons / U.S. Embassy in Serbia / Public domain (arhiva 2026)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Aleksandar_%C4%8Cupi%C4%87_and_Alexander_Titolo_in_the_U.S._Embassy_in_Serbia.jpg"
+- fajl: portret-cupic-2.jpg
+  osoba: Aleksandar Čupić
+  kljucne: []
+  autor: "Wikimedia Commons / Dati Bendo/European Union, 2026 / CC BY 4.0 (arhiva 2026)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_and_Aleksandar_Cupic_press_conference_3.jpg"
+- fajl: portret-brnabic-1.jpg
+  osoba: Ana Brnabić
+  kljucne: []
+  autor: "Wikimedia Commons / European People's Party / CC BY 4.0 (arhiva 2026)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Ana_Brnabi%C4%87_and_Nemanja_Starovi%C4%87_at_EPP_Political_Assembly.jpg"
+- fajl: portret-kurti-1.jpg
+  osoba: Albin Kurti
+  osoba_i: [Aljbin Kurti]
+  kljucne: []
+  autor: "Wikimedia Commons / Xavier Lejeune / CC BY 4.0 (arhiva 2024)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Albin_Kurti_2024.jpg"
+- fajl: portret-kamberi-1.jpg
+  osoba: Šaip Kamberi
+  kljucne: []
+  autor: "Wikimedia Commons / Planeti / CC0 (arhiva 2024)"
+  ilustracija: false
+  izvor: "https://commons.wikimedia.org/wiki/File:Shaip_Kamberi_deputet.jpg"
+- fajl: skupstina-noc-1.jpg
+  kljucne:
+  - skupstina
+  - parlament
+  - poslanik
+  - sednica
+  - mandat
+  - konstitutivna
+  - izbori
+  - rik
+  - studentska lista
+  - zakon
+  autor: "Wikimedia Commons / Jorge Franganillo / CC BY 4.0 (arhiva 2026)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Belgrade_-_House_of_the_National_Assembly_of_the_Republic_of_Serbia_(55664682536).jpg"
+- fajl: skupstina-ulaz.jpg
+  kljucne:
+  - skupstina
+  - parlament
+  - poslanik
+  - sednica
+  - mandat
+  - konstitutivna
+  - izbori
+  - rik
+  - studentska lista
+  - zakon
+  autor: "Wikimedia Commons / ZoranCvetkovic / CC BY-SA 3.0 (arhiva 2014)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Dom_Narodne_skup%C5%A1tine,_Beograd_12.jpg"
+- fajl: skupstina-iz-vazduha.jpg
+  kljucne:
+  - skupstina
+  - parlament
+  - poslanik
+  - sednica
+  - mandat
+  - konstitutivna
+  - izbori
+  - rik
+  - studentska lista
+  - zakon
+  autor: "Wikimedia Commons / Nikola9993 / CC BY-SA 4.0 (arhiva 2026)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Dom_Narodne_skup%C5%A1tine,_pogled_sa_Beogra%C4%91anke.jpg"
+- fajl: skupstina-dan.jpg
+  kljucne:
+  - skupstina
+  - parlament
+  - poslanik
+  - sednica
+  - mandat
+  - konstitutivna
+  - izbori
+  - rik
+  - studentska lista
+  - zakon
+  autor: "Wikimedia Commons / kallerna / CC BY-SA 4.0 (arhiva 2023)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_1.jpg"
+- fajl: skupstina-noc-2.jpg
+  kljucne:
+  - skupstina
+  - parlament
+  - poslanik
+  - sednica
+  - mandat
+  - konstitutivna
+  - izbori
+  - rik
+  - studentska lista
+  - zakon
+  autor: "Wikimedia Commons / Skelanard / CC BY-SA 4.0 (arhiva 2016)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Serbia_building_by_night.jpg"
+- fajl: skupstina-sneg.jpg
+  kljucne:
+  - skupstina
+  - parlament
+  - poslanik
+  - sednica
+  - mandat
+  - konstitutivna
+  - izbori
+  - rik
+  - studentska lista
+  - zakon
+  autor: "Wikimedia Commons / Nikola Smolenski / CC BY-SA 4.0 (arhiva 2021)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Serbia_under_snow.jpg"
+- fajl: vlada-srbije-2.jpg
+  kljucne:
+  - vlada srbije
+  - vlade srbije
+  - vladi srbije
+  - vladu srbije
+  - nova vlada
+  - nove vlade
+  - novu vladu
+  - mandatar
+  - nemanjina
+  autor: "Wikimedia Commons / Radosław Botev / CC BY 3.0 pl (arhiva 2023)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Government_Building_(Belgrade).jpg"
+- fajl: vlada-srbije-3.jpg
+  kljucne:
+  - vlada srbije
+  - vlade srbije
+  - vladi srbije
+  - vladu srbije
+  - nova vlada
+  - nove vlade
+  - novu vladu
+  - mandatar
+  - nemanjina
+  autor: "Wikimedia Commons / Mister No / CC BY 3.0 (arhiva 2013)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Zgrada_vlade_-_panoramio_(2).jpg"
+- fajl: nemanjina-ulica.jpg
+  kljucne:
+  - vlada srbije
+  - vlade srbije
+  - vladi srbije
+  - vladu srbije
+  - nova vlada
+  - nove vlade
+  - novu vladu
+  - mandatar
+  - nemanjina
+  autor: "Wikimedia Commons / Jorge Franganillo / CC BY 4.0 (arhiva 2026)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Belgrade_-_Nemanjina.jpg"
+- fajl: ministarstvo-finansija-2.jpg
+  kljucne:
+  - ministarstvo finansija
+  - ministarstva finansija
+  - budzet srbije
+  - budzeta srbije
+  - ministar finansija
+  autor: "Wikimedia Commons / Fred Romero from Paris, France / CC BY 2.0 (arhiva 2018)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Beograd_-_Zgrada_Ministarstva_Finansija_Srbije_(43221948670).jpg"
+- fajl: novi-dvor-1.jpg
+  kljucne:
+  - novi dvor
+  - novom dvoru
+  - novog dvora
+  - predsednistvo srbije
+  - predsednistvu srbije
+  - predsednistva srbije
+  - predsednik srbije
+  - predsednika srbije
+  - predsednik republike
+  - predsednika republike
+  - predsednicki izbori
+  - predsednickih izbora
+  - predsednickim izborima
+  autor: "Wikimedia Commons / Vanja Kovac / CC BY-SA 4.0 (arhiva 2023)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Zgrada_Novog_Dvora_u_Beogradu_3.jpg"
+- fajl: novi-dvor-2.jpg
+  kljucne:
+  - novi dvor
+  - novom dvoru
+  - novog dvora
+  - predsednistvo srbije
+  - predsednistvu srbije
+  - predsednistva srbije
+  - predsednik srbije
+  - predsednika srbije
+  - predsednik republike
+  - predsednika republike
+  - predsednicki izbori
+  - predsednickih izbora
+  - predsednickim izborima
+  autor: "Wikimedia Commons / Fred Romero from Paris, France / CC BY 2.0 (arhiva 2018)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Beograd_-_Novi_Dvor_(44931223441).jpg"
+- fajl: novi-dvor-3.jpg
+  kljucne:
+  - novi dvor
+  - novom dvoru
+  - novog dvora
+  - predsednistvo srbije
+  - predsednistvu srbije
+  - predsednistva srbije
+  - predsednik srbije
+  - predsednika srbije
+  - predsednik republike
+  - predsednika republike
+  - predsednicki izbori
+  - predsednickih izbora
+  - predsednickim izborima
+  autor: "Wikimedia Commons / Rieux1 / CC BY-SA 4.0 (arhiva 2022)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Predsednistvoo.jpg"
+- fajl: stari-dvor-1.jpg
+  kljucne:
+  - stari dvor
+  - starom dvoru
+  - starog dvora
+  - skupstina grada
+  - skupstine grada
+  - skupstini grada
+  - skupstina grada beograda
+  - skupstine grada beograda
+  - skupstini grada beograda
+  - gradonacelnik beograda
+  autor: "Wikimedia Commons / Mister No / CC BY 3.0 (arhiva 2015)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Stari_dvor_-_panoramio_(2).jpg"
+- fajl: stari-dvor-2.jpg
+  kljucne:
+  - stari dvor
+  - starom dvoru
+  - starog dvora
+  - skupstina grada
+  - skupstine grada
+  - skupstini grada
+  - skupstina grada beograda
+  - skupstine grada beograda
+  - skupstini grada beograda
+  - gradonacelnik beograda
+  autor: "Wikimedia Commons / Rieux1 / CC BY-SA 4.0 (arhiva 2022)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Skupstinagrada.jpg"
+- fajl: stari-dvor-noc.jpg
+  kljucne:
+  - stari dvor
+  - starom dvoru
+  - starog dvora
+  - skupstina grada
+  - skupstine grada
+  - skupstini grada
+  - skupstina grada beograda
+  - skupstine grada beograda
+  - skupstini grada beograda
+  - gradonacelnik beograda
+  autor: "Wikimedia Commons / Philozei / CC BY-SA 4.0 (arhiva 2014)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:City_Assembly_of_Belgrade_-_Stari_dvor.jpg"
+- fajl: stari-i-novi-dvor.jpg
+  kljucne:
+  - stari dvor
+  - starom dvoru
+  - starog dvora
+  - skupstina grada
+  - skupstine grada
+  - skupstini grada
+  - skupstina grada beograda
+  - skupstine grada beograda
+  - skupstini grada beograda
+  - gradonacelnik beograda
+  - novi dvor
+  - novom dvoru
+  - novog dvora
+  autor: "Wikimedia Commons / Kajabgd / CC BY-SA 4.0 (arhiva 2023)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Stari_i_Novi_dvor.jpg"
+- fajl: banovina-1.jpg
+  kljucne:
+  - vlada vojvodine
+  - vlade vojvodine
+  - pokrajinsk
+  - skupstina vojvodine
+  - skupstine vojvodine
+  - banovina
+  - banovini
+  autor: "Wikimedia Commons / BojanPavlukovic / CC BY-SA 4.0 (arhiva 2025)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Banovina_Complex_in_Novi_Sad_-_Kompleks_Banovine_u_Novom_Sadu_01.jpg"
+- fajl: banovina-2.jpg
+  kljucne:
+  - vlada vojvodine
+  - vlade vojvodine
+  - pokrajinsk
+  - skupstina vojvodine
+  - skupstine vojvodine
+  - banovina
+  - banovini
+  autor: "Wikimedia Commons / Aktron / CC BY 3.0 (arhiva 2011)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Novi_Sad,_Mihajla_Pupina,_budova_vl%C3%A1dy_Vojvodiny_ve%C4%8Der.jpg"
+- fajl: palata-pravde-2.jpg
+  kljucne:
+  - sud
+  - sudjenje
+  - presuda
+  - pritvor
+  - optuznic
+  - postupak
+  - sudija
+  - tuzilac
+  - tuzilast
+  - krivic
+  - ocevid
+  - odbrana
+  - svedok
+  - specijalni sud
+  - visi sud
+  - apelacion
+  autor: "Wikimedia Commons / Pisanija / CC BY-SA 4.0 (arhiva 2026)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Palata_pravde_Beograd.jpg"
+- fajl: sava-centar-1.jpg
+  kljucne:
+  - sava centar
+  - sava centru
+  - sava centra
+  autor: "Wikimedia Commons / Petar Milošević / CC BY-SA 4.0 (arhiva 2025)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%B2%D0%B0_%D1%86%D0%B5%D0%BD%D1%82%D0%B0%D1%80,_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_(Sava_centar,_Belgrade,_Serbia).jpg"
+- fajl: sava-centar-2.jpg
+  kljucne:
+  - sava centar
+  - sava centru
+  - sava centra
+  autor: "Wikimedia Commons / Petar Milošević / CC BY-SA 4.0 (arhiva 2025)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%B2%D0%B0_%D1%86%D0%B5%D0%BD%D1%82%D0%B0%D1%80_%D0%BD%D0%BE%D1%9B%D1%83,_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_(Sava_centar_by_night,_Belgrade,_Serbia).jpg"
+- fajl: izbori-provera-lampom.jpg
+  kljucne:
+  - izbori
+  - izbora
+  - izborima
+  - biracko mesto
+  - birackom mestu
+  - birackih mesta
+  - birackim mestima
+  - biracki odbor
+  - glasanj
+  - birac
+  - izlaznost
+  autor: "Wikimedia Commons / OSCE PA / CC BY-SA 2.0 (arhiva 2023)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Accreditation_for_observers_at_the_registration_desk,_Belgrade,_Serbia_on_15_Dec._2023_-_43.jpg"
+- fajl: izbori-posmatraci.jpg
+  kljucne:
+  - odihr
+  - cesid
+  - izbori
+  - izbora
+  - izborima
+  - biracko mesto
+  - birackom mestu
+  - birackih mesta
+  - birackim mestima
+  - biracki odbor
+  - glasanj
+  - birac
+  - izlaznost
+  autor: "Wikimedia Commons / OSCE PA / CC BY-SA 2.0 (arhiva 2023)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Accreditation_for_observers_at_the_registration_desk,_Belgrade,_Serbia_on_15_Dec._2023_-_32.jpg"
+- fajl: rektorat-studentska-lista.jpg
+  kljucne:
+  - studentska lista
+  - studentske liste
+  - studentsku listu
+  - studentskoj listi
+  - rektorat
+  autor: "Wikimedia Commons / Novosloven / CC0 (arhiva 2026)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Studentska_lista,_skup_ispred_rektorata.jpg"
+- fajl: blokada-terazije.jpg
+  kljucne:
+  - blokade ulica
+  - blokade saobracaja
+  - blokada saobracaja
+  - studentske blokade
+  - studenti u blokadi
+  autor: "Wikimedia Commons / Sadko / CC BY 4.0 (arhiva 2025)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Blokada,_jul_2025.jpg"
+- fajl: most-na-ibru-1.jpg
+  kljucne:
+  - kosovska mitrovica
+  - kosovske mitrovice
+  - kosovskoj mitrovici
+  - severna mitrovica
+  - severnoj mitrovici
+  - sever kosova
+  - severu kosova
+  - ibar
+  - kosov
+  autor: "Wikimedia Commons / Genti Behramaj / CC BY-SA 4.0 (arhiva 2023)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Iber_Bridge_and_Iber_River,_Mitrovica.jpg"
+- fajl: most-na-ibru-2.jpg
+  kljucne:
+  - kosovska mitrovica
+  - kosovske mitrovice
+  - kosovskoj mitrovici
+  - severna mitrovica
+  - severnoj mitrovici
+  - sever kosova
+  - severu kosova
+  - ibar
+  - kosov
+  autor: "Wikimedia Commons / GentiBehramaj / CC BY 4.0 (arhiva 2025)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Ura_e_Ibrit,_Mitrovica.jpg"
+- fajl: kosovska-mitrovica.jpg
+  kljucne:
+  - kosovska mitrovica
+  - kosovske mitrovice
+  - kosovskoj mitrovici
+  - severna mitrovica
+  - severnoj mitrovici
+  - sever kosova
+  - severu kosova
+  - ibar
+  - kosov
+  autor: "Wikimedia Commons / KushtrimHoti7 / CC BY 4.0 (arhiva 2025)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Qyteti_i_Mitrovic%C3%ABs_01.jpg"
+- fajl: generalstab.jpg
+  kljucne:
+  - generalstab
+  - ministarstvo odbrane
+  - ministarstva odbrane
+  - ministarstvu odbrane
+  autor: "Wikimedia Commons / kallerna / CC BY-SA 4.0 (arhiva 2023)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Yugoslav_Ministry_of_Defence_building_1.jpg"
+- fajl: zastava-pancevo.jpg
+  kljucne:
+  - zastava srbije
+  - zastave srbije
+  - pancev
+  autor: "Wikimedia Commons / Vacant0 / CC BY-SA 4.0 (arhiva 2025)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Zastave_Srbije_i_Grada_Pan%C4%8Deva_ispred_Mesne_zajednice_u_Dolovu.jpg"
 rezerva:
   politika: skupstina.jpg
   ekonomija: finansije-tim.jpg

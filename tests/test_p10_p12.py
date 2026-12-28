@@ -52,6 +52,7 @@ class Slike(unittest.TestCase):
 
     def test_bez_potvrdjenog_portreta_ide_opsta_slika(self):
         self.im.known.clear()
+        self.im.portreti.clear()              # ni u banci (P13) nema portreta te osobe
         self.im.set_xposts([objava("Aleksandar Vučić", "avucic", THUMB)])
         img = self.im.choose(self.a, {})
         self.assertTrue(img["local"])

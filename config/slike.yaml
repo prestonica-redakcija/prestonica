@@ -78,8 +78,11 @@ strane_u_banci:
 
 # Kad ništa u banci ne odgovara temi, domaća vest dobija sliku rubrike: uvek onu koja je najređe korišćena u 72 sata.
 rezerva_domace:
-  politika: [skupstina.jpg, vlada-srbije.jpg, palata-srbija.jpg, zastava.jpg]
-  ekonomija: [narodna-banka.jpg, ministarstvo-finansija.jpg, beograd-neboderi.jpg, beograd-dunav.jpg]
+  # P13 (Daniel, 28.12.2026): 17 slika umesto 4, da se ista ne ponavlja dok ima drugih
+  politika: [skupstina.jpg, vlada-srbije.jpg, novi-dvor-1.jpg, palata-srbija.jpg, skupstina-noc-1.jpg, zastava.jpg, vlada-srbije-2.jpg,
+             skupstina-iz-vazduha.jpg, stari-i-novi-dvor.jpg, skupstina-dan.jpg, nemanjina-ulica.jpg, novi-dvor-3.jpg, skupstina-sneg.jpg,
+             vlada-srbije-3.jpg, skupstina-ulaz.jpg, novi-dvor-2.jpg, skupstina-noc-2.jpg]
+  ekonomija: [narodna-banka.jpg, ministarstvo-finansija.jpg, ministarstvo-finansija-2.jpg, beograd-neboderi.jpg, beograd-dunav.jpg]
   drustvo: [beograd-fasada.jpg, beograd-zgrada.jpg, tramvaj-beograd.jpg, beograd-reka.jpg, beograd-hram.jpg]
   hronika: [policija-srbija.jpg, policija-vozila.jpg]
   mediji: [tv-ekrani.jpg, studio-mikrofon.jpg]
