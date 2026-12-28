@@ -6,7 +6,7 @@ run-name: "isečak ${{ inputs.oznaka }} ${{ inputs.radnja }} ${{ inputs.izvor }}
 on:
   workflow_dispatch:
     inputs:
-      radnja: { description: "spisak | prepis | isecak | zvuk", default: "spisak" }
+      radnja: { description: "spisak | prepis | reci | isecak | zvuk", default: "spisak" }
       izvor: { description: "YouTube id ili link (YouTube, X, Instagram, TikTok...)", default: "" }
       od: { description: "od (sekunde, mm:ss ili h:mm:ss)", default: "" }
       do: { description: "do", default: "" }
@@ -30,7 +30,7 @@ jobs:
           OZNAKA: ${{ inputs.oznaka }}
         run: |
           set -euo pipefail
-          case "$RADNJA" in spisak|prepis|isecak|zvuk) ;; *) echo "nepoznata radnja"; exit 1;; esac
+          case "$RADNJA" in spisak|prepis|reci|isecak|zvuk) ;; *) echo "nepoznata radnja"; exit 1;; esac
           # samo bezbedni znakovi idu u komandu na serveru
           cisto() { printf '%s' "$1" | tr -cd 'A-Za-z0-9_.:/?=&%~+@-' | cut -c1-500; }
           I=$(cisto "$IZVOR"); O=$(cisto "$OD" | tr -cd '0-9:.'); D=$(cisto "$DO" | tr -cd '0-9:.')
@@ -38,6 +38,14 @@ jobs:
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           S="ssh -i $HOME/.ssh/tv root@$TV_SERVER"
+          # reci: ceo prepis snimka, reč po reč (prepis daje samo poslednjih 300 redova); samo čitanje
+          if [ "$RADNJA" = reci ]; then
+            V=$(printf '%s' "$I" | tr -cd 'A-Za-z0-9_-'); [ -n "$V" ] || { echo "treba id snimka"; exit 1; }
+            mkdir -p izlaz
+            $S "cd /opt/prestonica/tv && docker compose exec -T tv cat /data/snimak/$V/reci.jsonl" > "izlaz/reci-$V.jsonl"
+            $S "cd /opt/prestonica/tv && docker compose exec -T tv cat /data/snimak/$V/pocetak.txt" > "izlaz/pocetak-$V.txt" || true
+            ls -la izlaz; exit 0
+          fi
           ARGS="$RADNJA"; [ -n "$I" ] && ARGS="$ARGS '$I'"; [ -n "$O$D" ] && ARGS="$ARGS '${O:--}' '${D:--}'"
           rc=0
           $S "cd /opt/prestonica/tv && docker compose exec -T -e OZNAKA=$Z tv python3 /tv/alati/isecak.py $ARGS" \

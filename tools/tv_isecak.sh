@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Isečak, zvuk ili prepis preko Prestonica TV servera (kad YouTube blokira preuzimanje iz oblaka).
 #   tools/tv_isecak.sh spisak
-#   tools/tv_isecak.sh prepis <youtube_id>
+#   tools/tv_isecak.sh prepis <youtube_id>                         (poslednjih 300 redova)
+#   tools/tv_isecak.sh reci <id>                                    (ceo prepis, reč po reč: reci-<id>.jsonl)
 #   tools/tv_isecak.sh isecak <youtube_id|link> <od> <do>      (do 10 min; 1234, 20:34 ili 1:02:03)
 #   tools/tv_isecak.sh zvuk <youtube_id|link> [od] [do]        (m4a 16 kHz mono, do 4 h)
 # Fajlovi stižu u ${IZLAZ:-./tv-isecak}/, opis u rezultat.json. Treba `gh` sa pravom na actions.
@@ -12,7 +13,7 @@ RADNJA=${1:?radnja}; IZVOR=${2:-}; OD=${3:-}; DO=${4:-}
 OZNAKA="r$(date +%s)$RANDOM"
 IZLAZ=${IZLAZ:-./tv-isecak}
 mkdir -p "$IZLAZ"
-gh api -X POST "repos/$REPO/actions/workflows/tv-isecak.yml/dispatches" -f ref=main \
+gh api -X POST "repos/$REPO/actions/workflows/tv-isecak.yml/dispatches" -f "ref=${GRANA:-main}" \
   -f "inputs[radnja]=$RADNJA" -f "inputs[izvor]=$IZVOR" -f "inputs[od]=$OD" -f "inputs[do]=$DO" -f "inputs[oznaka]=$OZNAKA" >/dev/null
 RUN=""
 for _ in $(seq 1 30); do
