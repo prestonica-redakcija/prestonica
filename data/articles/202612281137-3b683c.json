@@ -37,7 +37,7 @@
   "prigovor na rezultate izbora"
  ],
  "published": "2026-12-28T10:37:02.617987+00:00",
- "updated": "2026-12-28T10:37:02.617987+00:00",
+ "updated": "2026-12-28T11:52:50.456172+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -50,11 +50,18 @@
    "url": "https://www.telegraf.rs/predsednicki-izbori-2026/4459548-procedura-nakon-glasanja-satnica-za-preliminarne-rezultate-a-konacni-po-prijemu-svih-zbirnih-izvestaja",
    "title": "Procedura nakon glasanja: Satnica za preliminarne rezultate, a konačni po prijemu svih zbirnih izveštaja",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10204947/do-kada-rik-mora-da-saopsti-rezultate-predsednickih-izbora",
+   "title": "KADA STIŽU PRELIMINARNI, A KADA KONAČNI REZULTATI IZBORA: Ovo su zakonski rokovi u kojima RIK mora da se oglasi",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Preliminarni rezultati 24 časa od zatvaranja biračkih mesta, konačni po prijemu svih zbirnih izveštaja",
-  "Procedura nakon glasanja: Satnica za preliminarne rezultate, a konačni po prijemu svih zbirnih izveštaja"
+  "Procedura nakon glasanja: Satnica za preliminarne rezultate, a konačni po prijemu svih zbirnih izveštaja",
+  "KADA STIŽU PRELIMINARNI, A KADA KONAČNI REZULTATI IZBORA: Ovo su zakonski rokovi u kojima RIK mora da se oglasi"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,5 +89,7 @@
   "t": "2026-12-28T11:25:59.142295+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

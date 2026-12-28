@@ -38,7 +38,7 @@
   "gradski zavod za javno zdravlje analize vode obrenovac"
  ],
  "published": "2026-12-28T09:19:43.510886+00:00",
- "updated": "2026-12-28T09:49:58.406285+00:00",
+ "updated": "2026-12-28T11:52:50.456172+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -57,12 +57,19 @@
    "url": "https://www.kurir.rs/vesti/beograd/10204761/tehnicka-voda-stize-u-baric",
    "title": "TEHNIČKA VODA STIŽE U BARIČ Vodovod danas pušta u funkciju deo mreže od petlje Mislođin do naselja Kolonija",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/deo-barica-dobija-vodu-ali-samo-za-tehnicku-upotrebu/",
+   "title": "Deo Bariča dobija vodu, ali samo za tehničku upotrebu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Pušta se u funkciju deo vodovoda od Mislođina, voda isključivo za tehničku upotrebu",
   "Pušta se u funkciju deo vodovodne mreže u Mislođinu, voda isključivo za tehničku upotrebu",
-  "TEHNIČKA VODA STIŽE U BARIČ Vodovod danas pušta u funkciju deo mreže od petlje Mislođin do naselja Kolonija"
+  "TEHNIČKA VODA STIŽE U BARIČ Vodovod danas pušta u funkciju deo mreže od petlje Mislođin do naselja Kolonija",
+  "Deo Bariča dobija vodu, ali samo za tehničku upotrebu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +97,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
