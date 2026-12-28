@@ -53,7 +53,7 @@
   "željka cvijanović saičić"
  ],
  "published": "2026-12-27T21:19:09.555764+00:00",
- "updated": "2026-12-28T07:35:16.305680+00:00",
+ "updated": "2026-12-28T07:50:09.489981+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -330,6 +330,36 @@
    "url": "https://balkans.aljazeera.net/news/2026/12/28/svjetski-mediji-o-izborima-u-srbiji-uvjerljiva-pobjeda-saicica-u-sjeni-tragedije?traffic_source=rss",
    "title": "Svjetski mediji o izborima u Srbiji: Uvjerljiva pobjeda Saičića u sjeni tragedije",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/amerika-napala-kubu/",
+   "title": "SAD napale Kubu, Tramp kaže da je \"udar bio uspešan\"",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/sad-napale-kubu-oglasio-se-tramp/",
+   "title": "Sjedinjene Američke Države napale Kubu, oglasio se Tramp: \"Udar je bio uspešan\"",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4459403-americki-zvanicnici-operacija-protiv-kube-bila-ogranicena-nema-planova-za-nove-napade",
+   "title": "Američki zvaničnici: Operacija protiv Kube bila ograničena, nema planova za nove napade",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/tramp-napao-kubu/",
+   "title": "Tramp objavio: Napali smo Kubu, zapretio još jačim udarima (VIDEO)",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/kosta-cestitao-saicicu-eu-spremna-da-podrzi-napore-u-jacanju-vladavine-prava-i-slobode-medija/",
+   "title": "Košta čestitao Saičiću: EU spremna da podrži napore u jačanju vladavine prava i slobode medija",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -369,7 +399,12 @@
   "Stari dres, novi Jokić! Odnos 12:0 sve govori",
   "Saičić poslao poruku svetskim silama posle pobede na izborima: \"Uticajnim državama poručujem...\"",
   "EU i SAD čestitali Radomiru Saičiću pobjedu na predsjedničkim izborima u Srbiji",
-  "Svjetski mediji o izborima u Srbiji: Uvjerljiva pobjeda Saičića u sjeni tragedije"
+  "Svjetski mediji o izborima u Srbiji: Uvjerljiva pobjeda Saičića u sjeni tragedije",
+  "SAD napale Kubu, Tramp kaže da je \"udar bio uspešan\"",
+  "Sjedinjene Američke Države napale Kubu, oglasio se Tramp: \"Udar je bio uspešan\"",
+  "Američki zvaničnici: Operacija protiv Kube bila ograničena, nema planova za nove napade",
+  "Tramp objavio: Napali smo Kubu, zapretio još jačim udarima (VIDEO)",
+  "Košta čestitao Saičiću: EU spremna da podrži napore u jačanju vladavine prava i slobode medija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -404,6 +439,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": 33,
+ "novo_od_pisanja": 38,
  "boost": 1.6
 }
