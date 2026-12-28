@@ -78,7 +78,15 @@
   "credit": "NASA / EPIC",
   "ilustracija": true,
   "local": true,
-  "link": "https://epic.gsfc.nasa.gov/archive/natural/2022/07/01/png/epic_1b_20220701101617.png"
+  "link": "https://epic.gsfc.nasa.gov/archive/natural/2022/07/01/png/epic_1b_20220701101617.png",
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1800,
+   "h": 1125,
+   "ostrina": 613.0,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -95,8 +103,8 @@
    "2cx2cUtGOGU",
    "KG6vuoorTe0"
   ],
-  "t": "2026-12-28T13:44:51.667445+00:00",
-  "n": 1,
+  "t": "2026-12-28T13:59:10.047953+00:00",
+  "n": 2,
   "info": {
    "3OHuy09De2Y": {
     "naslov": "Navodni udar F-35 na brodogradilište u Havani i upozorenje ministra odbrane",
