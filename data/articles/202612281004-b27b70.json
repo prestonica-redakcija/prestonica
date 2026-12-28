@@ -33,7 +33,7 @@
   "fiskalni račun pijaca obaveza"
  ],
  "published": "2026-12-28T09:04:59.818817+00:00",
- "updated": "2026-12-28T09:04:59.818817+00:00",
+ "updated": "2026-12-28T09:49:58.406285+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -46,11 +46,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4459460-vazna-vest-za-pijacne-prodavce-poreska-uprava-objavila-do-kada-su-izuzeti-od-obavezne-fiskalizacije",
    "title": "Važna vest za pijačne prodavce: Poreska uprava objavila do kada su izuzeti od obavezne fiskalizacije",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/297312/nase-pijace-bez-fiskalnih-kasa-do-kraja-2027/vest",
+   "title": "Naše pijace bez fiskalnih kasa do kraja 2027.",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Poreska uprava: Pijačni prodavci izuzeti od obavezne fiskalizacije do kraja 2027. godine",
-  "Važna vest za pijačne prodavce: Poreska uprava objavila do kada su izuzeti od obavezne fiskalizacije"
+  "Važna vest za pijačne prodavce: Poreska uprava objavila do kada su izuzeti od obavezne fiskalizacije",
+  "Naše pijace bez fiskalnih kasa do kraja 2027."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,8 +81,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-28T09:09:42.123208+00:00",
-  "n": 1,
+  "t": "2026-12-28T09:52:57.165480+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
