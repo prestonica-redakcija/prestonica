@@ -42,17 +42,24 @@
   "evroliga prelazni rok zvezda"
  ],
  "published": "2026-12-28T17:38:02.456313+00:00",
- "updated": "2026-12-28T17:38:02.456313+00:00",
+ "updated": "2026-12-28T17:55:27.584393+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/sport/kosarka/258615/patrik-boldvin-iz-crvene-zvezde-prelazi-u-asvel/vest",
    "title": "Promene na Malom Kalemegdanu: Zvezda se rastaje sa letnjim pojačanjem",
    "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/kosarka/euroleague/patrik-boldvin-napusta-crvenu-zvezdu/",
+   "title": "Patrik Boldvin napušta Crvenu zvezdu!",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Promene na Malom Kalemegdanu: Zvezda se rastaje sa letnjim pojačanjem"
+  "Promene na Malom Kalemegdanu: Zvezda se rastaje sa letnjim pojačanjem",
+  "Patrik Boldvin napušta Crvenu zvezdu!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,7 +71,14 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Sportska_hala_%C4%8Cair.JPG",
   "alt": "Patrik Boldvin napušta Crvenu zvezdu i do kraja sezone prelazi u Asvel",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1200,
+   "ostrina": 1710.4,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -73,5 +87,7 @@
   "t": "2026-12-28T17:41:42.955215+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
