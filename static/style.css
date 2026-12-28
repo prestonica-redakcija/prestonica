@@ -3471,3 +3471,25 @@ html.tema-prelaz,html.tema-prelaz *,html.tema-prelaz *::before,html.tema-prelaz 
 .xfollow.omiljeni svg{color:var(--brand)}
 a.xfollow:not(.omiljeni){color:#fff!important}
 a.xfollow,a.xfollow span{text-decoration:none!important}
+
+/* 28.12.2026: okviri u podnožju (Kontakt i Pratite nas) su simetrični na svakom ekranu.
+   Pravila ".foot ul a" i ".f5 a" (40 px za palac) su ih skupljala na širinu teksta i sekla drugi red. */
+.f5 .f5-cards,.f5 .f5-sgrid{gap:10px!important}
+.f5 .f5-cards>li,.f5 .f5-sgrid>li{display:flex;min-width:0}
+.f5 .f5-cards .f5-c,.f5 .f5-sgrid .f5-s{display:flex;align-items:center;width:100%;box-sizing:border-box;gap:14px;min-height:64px;padding:12px 16px;border-radius:16px;opacity:1;background:rgba(255,255,255,.035)}
+.f5 .f5-cards a.f5-c:hover,.f5 .f5-sgrid a.f5-s:hover{background:rgba(255,255,255,.08)}
+.f5 .f5-sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.f5 .f5-sgrid .f5-s{gap:12px}
+.f5 .f5-sgrid .f5-s svg{width:20px;height:20px}
+.f5 .f5-c>span:not(.f5-ci):not(.f5-go),.f5 .f5-s>span{gap:4px}
+.f5 .f5-s b{line-height:1.25}
+.f5 .f5-s small{line-height:1.35}
+/* neparan broj mreža: poslednji okvir ide celom širinom, bez rupe pored */
+.f5 .f5-sgrid>li:last-child:nth-child(odd){grid-column:1/-1}
+@media (max-width:360px){.f5 .f5-sgrid .f5-s{gap:8px;padding-inline:10px}.f5 .f5-s small{font-size:11.5px;letter-spacing:0}}
+@media (min-width:621px) and (max-width:900px){.f5 .f5-sgrid .f5-s{gap:10px;padding-inline:12px}}
+@media (min-width:1181px) and (max-width:1500px){.f5 .f5-sgrid .f5-s,.f5 .f5-cards .f5-c{gap:10px;padding-inline:12px}}
+/* linija ispod linkova u dnu stoji uz tekst, ne uz ivicu polja za palac */
+.f5 .f5-legal a{border-bottom:0;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+/* omotač asistenta deli ime klase sa karticom ankete (.pa), pa je ispod podnožja ostajala prazna traka */
+#pa{background:none;border:0;border-radius:0;padding:0}
