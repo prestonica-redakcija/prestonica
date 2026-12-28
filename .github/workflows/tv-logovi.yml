@@ -18,14 +18,16 @@ jobs:
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           ssh -i ~/.ssh/tv root@"$TV_SERVER" 'bash -s' <<'KRAJ'
-          date; uptime; free -m; swapon --show; df -h / /dev/shm
+          if ! swapon --show | grep -q .; then
+            fallocate -l 4G /swapfile && chmod 600 /swapfile && mkswap /swapfile >/dev/null && swapon /swapfile
+            grep -q "^/swapfile" /etc/fstab || echo "/swapfile none swap sw 0 0" >> /etc/fstab
+            echo "vm.swappiness=10" > /etc/sysctl.d/90-prestonica.conf; sysctl -q -p /etc/sysctl.d/90-prestonica.conf
+          fi
+          # isecci za rutine (yt-dlp i njegov ffmpeg): nizak prioritet, posao se ne prekida
+          for y in $(pgrep -x yt-dlp); do for p in $y $(pgrep -P $y); do for t in /proc/$p/task/*; do renice -n 15 -p ${t##*/} >/dev/null 2>&1; done; echo "nizi prioritet: $p $(cat /proc/$p/comm)"; done; done
+          sleep 25
+          date; uptime; free -m; swapon --show
           docker stats --no-stream --format "{{.Name}} {{.CPUPerc}} {{.MemUsage}}"
-          echo "== procesi"; ps -eo pid,ppid,rss,pcpu,ni,etime,comm --sort=-rss | head -40
-          echo "== shm/tmp"; cd /opt/prestonica/tv; docker compose exec -T tv sh -c "df -h /dev/shm /tmp; du -sm /tmp" </dev/null
-          echo "== ffmpeg uloge (bez ispisa argumenata)"
-          for p in $(pgrep -x ffmpeg); do a=$(tr "\\0" " " </proc/$p/cmdline); u=""; for k in x11grab udp://127.0.0.1:5000 udp://127.0.0.1:5001 xlcdn jetstre arnndn hls_time segment_time libx264 aresample; do case "$a" in *"$k"*) u="$u $k";; esac; done; echo "$p rss=$(ps -o rss= -p $p) $(ps -o etime= -p $p) :$u"; done
-          echo "== oom"; journalctl -k --since "2026-12-27 00:00" --no-pager | grep -aE "Killed process|oom-kill" | sed -E "s/(cpuset|mems_allowed)[^ ]*//g" | cut -c1-330 | tail -60
-          echo "== broj po satu"; journalctl -k --since "2026-12-24 00:00" --no-pager | grep -a "Killed process" | awk "{print \$1,\$2,substr(\$3,1,2)}" | uniq -c
-          echo "== stanje"; python3 -c "import json;s=json.load(open('podaci/stanje.json'));d=s.get('dogadjaj') or {};print(s.get('stanje'),d.get('naslov'),d.get('snimak'))"
-          tail -5 podaci/odlozeno-postavljanje.log
+          ps -eo pid,rss,pcpu,ni,etime,comm --sort=-rss | head -14
+          journalctl -k --since "-15 min" --no-pager | grep -a "Killed process" | awk "{print \$3,\$10}"
           KRAJ
