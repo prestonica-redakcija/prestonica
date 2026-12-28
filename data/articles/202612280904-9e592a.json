@@ -42,7 +42,7 @@
   "amerika kuba rat"
  ],
  "published": "2026-12-28T08:04:57.183649+00:00",
- "updated": "2026-12-28T08:04:57.183649+00:00",
+ "updated": "2026-12-28T08:20:01.291974+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -97,6 +97,36 @@
    "url": "https://www.espreso.co.rs/svet/planeta/1637160/amerika-napala-kubu",
    "title": "AMERIKA NAPALA KUBU!",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/297285/amerika-napala-kubu/vest",
+   "title": "Počelo je; Amerika napala Kubu; Sve je uništeno; \"Ako odgovore...\" FOTO/VIDEO",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/258519/amerika-napala-kubu/vest",
+   "title": "AMERIČKI NAPAD NA KUBU Tramp potvrdio udare, oglasili se Rubio i Hegset, pojavili se i navodni snimci (FOTO/VIDEO)",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/297280/rubio-o-americkom-napadu-na-kubu/vest",
+   "title": "Rubio otkrio detalje američke operacije na Kubi; Tramp uputio novo upozorenje",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/marko-rubio-kuba-napad/",
+   "title": "Oglasio se Rubio nakon američkog napada: Kubanci zaslužuju slobodu i mir",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/blog-uzivo-pojavili-se-prvi-snimci-americkog-napada-na-kubu-tramp-potvrdio-vojnu-akciju-svet-strahuje-od-eskalacije/",
+   "title": "BLOG UŽIVO Amerika napala Kubu, pogođeni vojni objekti: Pojavili se prvi snimci, Tramp i Hegset uputili oštre pretnje Havani",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -108,7 +138,12 @@
   "AMERIKA NAPALA KUBU! TRAMP: PO MOM NAREĐENJU IZVEDENI PRECIZNI UDARI! \"Uništen vojni objekat u Havani... ako preduzmu bilo kakve poteze sledi još žešći napad!\"",
   "Tramp napao Kubu: SAD izvršile \"precizne napade\" kod Havane",
   "Uništeni vojni objekat i brodogradilište u Havani: Tramp otkrio šta je gađano u napadu SAD na Kubu",
-  "AMERIKA NAPALA KUBU!"
+  "AMERIKA NAPALA KUBU!",
+  "Počelo je; Amerika napala Kubu; Sve je uništeno; \"Ako odgovore...\" FOTO/VIDEO",
+  "AMERIČKI NAPAD NA KUBU Tramp potvrdio udare, oglasili se Rubio i Hegset, pojavili se i navodni snimci (FOTO/VIDEO)",
+  "Rubio otkrio detalje američke operacije na Kubi; Tramp uputio novo upozorenje",
+  "Oglasio se Rubio nakon američkog napada: Kubanci zaslužuju slobodu i mir",
+  "BLOG UŽIVO Amerika napala Kubu, pogođeni vojni objekti: Pojavili se prvi snimci, Tramp i Hegset uputili oštre pretnje Havani"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -118,7 +153,15 @@
   "credit": "NASA / EPIC",
   "ilustracija": true,
   "local": true,
-  "link": "https://epic.gsfc.nasa.gov/archive/natural/2022/07/01/png/epic_1b_20220701101617.png"
+  "link": "https://epic.gsfc.nasa.gov/archive/natural/2022/07/01/png/epic_1b_20220701101617.png",
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1800,
+   "h": 1125,
+   "ostrina": 613.0,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -131,8 +174,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-28T08:08:37.649648+00:00",
-  "n": 1,
+  "t": "2026-12-28T08:25:00.985040+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
