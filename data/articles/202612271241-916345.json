@@ -41,7 +41,7 @@
   "barič računi za struju otpis"
  ],
  "published": "2026-12-27T11:41:42.247697+00:00",
- "updated": "2026-12-27T12:35:31.071992+00:00",
+ "updated": "2026-12-28T00:26:07.904883+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -53,6 +53,30 @@
    "name": "B92",
    "url": "https://www.b92.net/biz/srbija/vesti/297113/skup-uvoz-i-stari-problemi-eps-a-koliko-ce-gradjani-placati-struju/vest",
    "title": "Skup uvoz i stari problemi EPS-a – koliko će građani plaćati struju?",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/strucnjak-za-energetiku-nove-cene-struje-moguce-od-februara-ili-marta-srbija-i-dalje-zavisi-od-uvoza",
+   "title": "Stručnjak za energetiku: Nove cene struje moguće od februara ili marta, Srbija i dalje zavisi od uvoza",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/agencija-za-energetiku-ima-rok-od-30-dana-da-odluci-o-zahtevu-eps-a-za-povecanje-cene-struje-nove-cene-nece-se-primenjivati-pre-1-februara-a-mozda-i-1-marta/",
+   "title": "\"Agencija za energetiku ima rok od 30 dana da odluči o zahtevu EPS-a za povećanje cene struje - nove cene neće se primenjivati pre 1. februara, a možda i 1. marta\"",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/strucnjak-za-energetiku-poskupljenje-struje-moguce-od-februara-ili-marta/",
+   "title": "Stručnjak za energetiku: Poskupljenje struje moguće od februara ili marta",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/cokolada-u-srbiji-poskupela-50-odsto-ali-profit-proizvodjaca-i-dalje-pada/",
+   "title": "Čokolada u Srbiji poskupela 50 odsto, ali profit proizvođača i dalje pada",
    "spektar": "centar"
   }
  ],
