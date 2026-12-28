@@ -41,7 +41,7 @@
   "kazne za saobraćajne prekršaje kosovo"
  ],
  "published": "2026-12-28T07:50:09.489981+00:00",
- "updated": "2026-12-28T18:41:35.523876+00:00",
+ "updated": "2026-12-28T18:56:41.416212+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -66,13 +66,27 @@
    "url": "https://nova.rs/vesti/hronika/u-sudaru-automobila-i-kombija-kod-pecinaca-18-povredjenih/",
    "title": "Užasna saobraćajna nesreća: U sudaru automobila i kombija kod Pećinaca 18 povređenih",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1637295/snimak-teske-nesrece-kod-pecinaca-video",
+   "title": "Prvi snimak strašne nesreće kod Pećinaca: Sudarili se kombi i automobil, radnici se vraćali sa posla (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4459856-dramatican-snimak-kod-pecinaca-policija-i-vatrogasci-na-terenu-kombi-pun-ljudi-se-sudario-s-automobilom",
+   "title": "Dramatičan snimak kod Pećinaca: Policija i vatrogasci na terenu, kombi pun ljudi se sudario s automobilom",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Za 11 meseci na Kosovu 96 poginulih i više od 14.500 povređenih u saobraćajnim nesrećama",
   "PRVI SNIMAK NAKON STRAVIČNE NESREĆE KOD PEĆINACA: Kombi pun ljudi se sudario s automobilom, radnici se vraćali s posla - NIKO NIJE SLUTIO UŽAS (VIDEO)",
   "U sudaru automobila i kombija kod Pećinaca - 18 povređenih",
-  "Užasna saobraćajna nesreća: U sudaru automobila i kombija kod Pećinaca 18 povređenih"
+  "Užasna saobraćajna nesreća: U sudaru automobila i kombija kod Pećinaca 18 povređenih",
+  "Prvi snimak strašne nesreće kod Pećinaca: Sudarili se kombi i automobil, radnici se vraćali sa posla (VIDEO)",
+  "Dramatičan snimak kod Pećinaca: Policija i vatrogasci na terenu, kombi pun ljudi se sudario s automobilom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -108,6 +122,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
