@@ -265,6 +265,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     from . import obecanja as _ob
     ob = _ob.ucitaj()
     base_ctx["has_obecanja"] = bool(ob)
+    from . import pretraga_skupstine as _ps
+    base_ctx["has_sk_pretraga"] = bool(_ps.ucitaj(root)[0])
 
     def render(tpl: str, path: str, **ctx):
         depth = path.count("/")
@@ -380,6 +382,11 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     if ob:
         shutil.copyfile(root / "static" / _ob.FOTO, out / "static" / _ob.FOTO)
         render("obecanja.html", "obecanja.html", ob=ob, ob_foto=_ob.FOTO, active="obecanja", title="Obećanja pod lupom")
+    # Pretraga izgovorenog u Skupštini: greška u njoj ne sme da obori izgradnju portala
+    try:
+        _ps.napravi(render, out, root)
+    except Exception as e:
+        log.warning("skupstina-pretraga.html nije napravljena: %s", e)
     if api and polls:
         render("ankete.html", "ankete.html", polls=polls[:120], active="ankete", title="Ankete čitalaca")
     (out / "ankete.json").write_text(json.dumps([{"id": p["id"], "opcije": len(p["opcije"]), "kraj": p["kraj"]} for p in polls[:60]],
@@ -828,7 +835,7 @@ def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = N
         encoding="utf-8",
     )
     urls = ["", "beograd.html", "najnovije.html", "uzivo.html", "analize.html", "licnosti.html", "video.html", "skupstina.html"] + (
-        [u for u in ("skupstina-videoteka.html", "obecanja.html") if (out / u).exists()]) +[f"{k}.html" for k in cfg.rubrike] + (licnosti or []) + list(teme or {}) + [a["_url"] for a in arts] + (extra or [])
+        [u for u in ("skupstina-videoteka.html", "skupstina-pretraga.html", "obecanja.html") if (out / u).exists()]) +[f"{k}.html" for k in cfg.rubrike] + (licnosti or []) + list(teme or {}) + [a["_url"] for a in arts] + (extra or [])
     izmena = {a["_url"]: a.get("updated") or a["published"] for a in arts} | (teme or {})   # lastmod: Google po njemu zna koju vest da pročita ponovo
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

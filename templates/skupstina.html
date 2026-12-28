@@ -49,6 +49,16 @@
   </div>
 </section>
 
+{% if has_sk_pretraga %}
+<section class="sk-sec sk-trazi">
+  <h2>Ko je šta rekao u Skupštini</h2>
+  <p>Upiši ime ili temu i pusti snimak od tog trenutka.</p>
+  <form action="{{ root }}skupstina-pretraga.html" role="search">
+    <input name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Ime ili tema" aria-label="Ime ili tema">
+    <button class="btn btn-primary">Traži</button>
+  </form>
+</section>
+{% endif %}
 {% if sk_vteka %}
 <section class="sk-sec vt-teaser">
   <div class="vt-tz-head">
