@@ -66,26 +66,31 @@
  "hidden": false,
  "score_at_pub": 3.268,
  "image": {
-  "src": "foto/pariz.jpg",
-  "credit": "Pexels",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Putin_V_2026_08_10.png/1280px-Putin_V_2026_08_10.png",
+  "credit": "Wikimedia Commons / Пресс-служба Президента России / CC BY 4.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
+  "osoba": "Vladimir Putin",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 933,
-   "ostrina": 1123.9,
+   "w": 1280,
+   "h": 1790,
+   "ostrina": 193.5,
    "razlog": ""
   },
-  "alt": "Putin posle sastanka sa Ficom: Obnova odnosa Rusije i EU zavisi od Evropljana",
-  "fokus": null
+  "alt": "Vladimir Putin",
+  "fokus": [
+   0.538,
+   0.308
+  ]
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-28T14:47:21.428803+00:00",
-  "n": 2,
+  "t": "2026-12-28T15:18:25.172417+00:00",
+  "n": 3,
   "info": {}
  }
 }
