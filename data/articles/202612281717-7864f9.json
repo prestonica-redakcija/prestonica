@@ -43,17 +43,24 @@
   "srbija eu članstvo"
  ],
  "published": "2026-12-28T16:17:23.466872+00:00",
- "updated": "2026-12-28T16:17:23.466872+00:00",
+ "updated": "2026-12-28T16:32:23.719465+00:00",
  "sources": [
   {
    "name": "Beta",
    "url": "https://beta.rs/content/258458-sider-pozvao-eu-na-blisku-saradnju-sa-novom-vladom-u-srbiji",
    "title": "Šider pozvao EU na blisku saradnju sa novom vladom u Srbiji",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/sider-gradjani-srbije-konacno-mogu-da-odahnu-eu-da-blisko-saradjuje-s-novom-vladom/",
+   "title": "Šider: Građani Srbije konačno mogu da odahnu, EU da blisko sarađuje s novom vladom",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Šider pozvao EU na blisku saradnju sa novom vladom u Srbiji"
+  "Šider pozvao EU na blisku saradnju sa novom vladom u Srbiji",
+  "Šider: Građani Srbije konačno mogu da odahnu, EU da blisko sarađuje s novom vladom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -65,7 +72,14 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Serbia_building_by_night.jpg",
   "alt": "Šider u Beogradu: EU treba blisko da sarađuje sa novom vladom Srbije",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 2488.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -74,5 +88,7 @@
   "t": "2026-12-28T16:21:06.673805+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

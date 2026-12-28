@@ -44,7 +44,7 @@
   "sad kuba rat"
  ],
  "published": "2026-12-28T16:17:23.466872+00:00",
- "updated": "2026-12-28T16:17:23.466872+00:00",
+ "updated": "2026-12-28T16:32:23.719465+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -63,11 +63,18 @@
    "url": "https://insajder.net/prenosimo/tramp-napad-na-kubu-bio-je-potpuni-uspeh-nas-vojni-cilj-je-ispunjen",
    "title": "Tramp: Napad na Kubu bio je potpuni uspeh, naš vojni cilj je ispunjen",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/310089/tramp-napad-na-kubu-bio-je-potpuni-uspeh-nas-vojni-cilj-je-ispunjen/vest",
+   "title": "Tramp: Napad na Kubu bio je potpuni uspeh, naš vojni cilj je ispunjen",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Tramp: SAD napale vojne ciljeve na Kubi",
   "Trump govorio o napadu na Kubu: ‘Naš vojni cilj je ostvaren’",
+  "Tramp: Napad na Kubu bio je potpuni uspeh, naš vojni cilj je ispunjen",
   "Tramp: Napad na Kubu bio je potpuni uspeh, naš vojni cilj je ispunjen"
  ],
  "author": "Redakcija Prestonice",
@@ -78,7 +85,15 @@
   "credit": "NASA / EPIC",
   "ilustracija": true,
   "local": true,
-  "link": "https://epic.gsfc.nasa.gov/archive/natural/2022/07/01/png/epic_1b_20220701101617.png"
+  "link": "https://epic.gsfc.nasa.gov/archive/natural/2022/07/01/png/epic_1b_20220701101617.png",
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1800,
+   "h": 1125,
+   "ostrina": 613.0,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -117,5 +132,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

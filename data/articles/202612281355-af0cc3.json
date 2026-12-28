@@ -39,7 +39,7 @@
   "cene goriva hrvatska decembar 2026"
  ],
  "published": "2026-12-28T12:55:38.172102+00:00",
- "updated": "2026-12-28T12:55:38.172102+00:00",
+ "updated": "2026-12-28T16:32:23.719465+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4459662-od-ponoci-skuplje-sve-vrste-goriva-u-hrvatskoj",
    "title": "Od ponoći skuplje sve vrste goriva u Hrvatskoj",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/svet/od-sutra-skuplji-benzin-i-dizel-u-severnoj-makedoniji/",
+   "title": "Od sutra skuplji benzin i dizel u Severnoj Makedoniji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Hrvatska: Od ponoći skuplje sve vrste goriva",
   "Dizel u Hrvatskoj u novembru skuplji 33,1 posto nego godinu ranije",
-  "Od ponoći skuplje sve vrste goriva u Hrvatskoj"
+  "Od ponoći skuplje sve vrste goriva u Hrvatskoj",
+  "Od sutra skuplji benzin i dizel u Severnoj Makedoniji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,5 +97,7 @@
   "t": "2026-12-28T13:59:10.047953+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
