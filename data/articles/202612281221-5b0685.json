@@ -41,16 +41,23 @@
   "zloupotreba službenog položaja zapošljavanje"
  ],
  "published": "2026-12-28T11:21:56.606394+00:00",
- "updated": "2026-12-28T11:21:56.606394+00:00",
+ "updated": "2026-12-28T11:37:05.110817+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/biznis/reljanovic-detaljno-preispitati-fiktivno-zaposljavanje-i-otpustanja-zbog-politicke-orijentacije/",
    "title": "Reljanović: Detaljno preispitati fiktivno zapošljavanje i otpuštanja zbog političke orijentacije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/reljanovic-detaljno-preispitati-fiktivno-zaposljavanje-i-otpustanja-zbog-politicke-orijentacije/",
+   "title": "Reljanović: Detaljno preispitati fiktivno zapošljavanje i otpuštanja zbog političke orijentacije",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Reljanović: Detaljno preispitati fiktivno zapošljavanje i otpuštanja zbog političke orijentacije",
   "Reljanović: Detaljno preispitati fiktivno zapošljavanje i otpuštanja zbog političke orijentacije"
  ],
  "author": "Redakcija Prestonice",
@@ -63,16 +70,23 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Zgrada_vlade_-_panoramio_(2).jpg",
   "alt": "Reljanović traži preispitivanje fiktivnog zapošljavanja u javnom sektoru posle izbora",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 852,
+   "ostrina": 2432.7,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "OTX874UocHQ",
-  "ceo": "Mh2iS5YGXWo",
+  "ceo": "yrHMwCUIkrM",
   "dodatno": [
-   "zVd4aUIaVRo"
+   "Mh2iS5YGXWo"
   ],
-  "t": "2026-12-28T11:25:59.142295+00:00",
-  "n": 1,
+  "t": "2026-12-28T11:40:43.078867+00:00",
+  "n": 2,
   "info": {
    "OTX874UocHQ": {
     "naslov": "Reljanović: preispitati zapošljavanje posle izbora | Skupština",
@@ -86,12 +100,14 @@
     "published": "2026-12-28T09:55:56+00:00",
     "zvanicno": false
    },
-   "zVd4aUIaVRo": {
-    "naslov": "Krstić: da ne trguju rukovodećim mestima | Skupština",
-    "kanal": "Prestonica",
-    "published": "2026-12-28T10:20:17+00:00",
-    "zvanicno": false
+   "yrHMwCUIkrM": {
+    "naslov": "Četvrta sednica Odbora za rad, socijalna pitanja, društvenu uključenost i smanjenje siromaštva",
+    "kanal": "Narodna skupština Srbije",
+    "published": "2026-12-28T11:19:00+00:00",
+    "zvanicno": true
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

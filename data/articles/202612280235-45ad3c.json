@@ -36,7 +36,7 @@
   "potrošnja gasa toplije vreme"
  ],
  "published": "2026-12-28T01:35:02.667533+00:00",
- "updated": "2026-12-28T07:50:09.489981+00:00",
+ "updated": "2026-12-28T11:37:05.110817+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -49,11 +49,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4459400-evropska-skladista-gasa-na-ivici-petogodisnjeg-minimuma",
    "title": "Evropska skladišta gasa na ivici petogodišnjeg minimuma",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/297263/evropa-zapocela-dopunu-gasnih-skladista-prvi-put-ove-grejne-sezone/vest",
+   "title": "Evropa započela dopunu gasnih skladišta, prvi put ove grejne sezone",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Evropa prvi put ove grejne sezone počela da dopunjava zalihe gasa u skladištima",
-  "Evropska skladišta gasa na ivici petogodišnjeg minimuma"
+  "Evropska skladišta gasa na ivici petogodišnjeg minimuma",
+  "Evropa započela dopunu gasnih skladišta, prvi put ove grejne sezone"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,6 +90,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
