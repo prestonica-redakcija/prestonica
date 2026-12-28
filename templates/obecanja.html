@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% macro st(k) %}{% set s = ob.statusi[k] %}<span class="obl-st{% if s[1] %} obl-{{ s[1] }}{% endif %}{% if s[2] %} pun{% endif %}">{{ s[0] }}</span>{% endmacro %}
+{% block desc %}Šta je predsednik Srbije Radomir Saičić obećao, gde je to rekao, do kada i dokle se stiglo. Svako obećanje ima izvor, rok i status.{% endblock %}
+{% block podnav %}
+<section class="obl-hero" aria-label="Obećanja pod lupom">
+  <img src="{{ root }}static/{{ ob_foto }}" alt="Novi dvor u Beogradu, sedište predsednika Srbije" width="1400" height="933" fetchpriority="high">
+  <div class="wrap">
+    <h1>Obećanja pod lupom</h1>
+    <p>Šta je Radomir Saičić obećao, gde je to rekao, do kada i dokle se stiglo.</p>
+    <ul class="obl-brojke">{% for n, t in ob.brojke %}<li><b>{{ n }}</b>{{ t }}</li>{% endfor %}</ul>
+  </div>
+</section>
+<div class="obl-tabs" data-obl><div class="wrap" role="tablist" aria-label="Delovi stranice">
+  <button type="button" role="tab" id="t-predsednik" aria-controls="predsednik" aria-selected="true">Predsednik</button>
+  {% if ob.projekti %}<button type="button" role="tab" id="t-projekti" aria-controls="projekti" aria-selected="false" tabindex="-1">Obećano i izgrađeno</button>{% endif %}
+  <button type="button" role="tab" id="t-merila" aria-controls="merila" aria-selected="false" tabindex="-1">Kako merimo</button>
+</div></div>
+{% endblock %}
+{% block main %}
+<div class="obl">
+<section id="predsednik" role="tabpanel" aria-labelledby="t-predsednik">
+  {% if ob.mandat.naslov %}
+  <h2>{{ ob.mandat.naslov }}</h2>
+  <p class="obl-uvod">{{ ob.mandat.tekst }}</p>
+  <ol class="obl-put">{% for k in ob.mandat.koraci or [] %}<li class="{{ 'sad' if k.stanje == 'sada' else k.stanje }}"><b>{{ k.naziv }}</b><span>{{ k.opis }}</span></li>{% endfor %}</ol>
+  {% endif %}
+  <h2>Šta je rekao da će uraditi</h2>
+  <div class="obl-filt" role="group" aria-label="Ko odlučuje"><button type="button" data-f="" aria-pressed="true">Sve</button><button type="button" data-f="sam" aria-pressed="false">Odlučuje sam</button><button type="button" data-f="drugi" aria-pressed="false">Zavisi i od drugih</button></div>
+  <div class="obl-lista">
+  {% for o in ob.obecanja %}
+    <details class="obl-ob" data-k="{{ o.odlucuje }}">
+      <summary><span class="obl-br">{{ loop.index }}</span><h3>{{ o.naslov }}</h3><svg class="obl-str" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="obl-meta">{{ st(o.status) }}<span>Rok: {{ o.rok[0]|lower }}{{ o.rok[1:] }}</span></span></summary>
+      <div class="obl-telo">
+        {% if o.prepricano %}<p class="obl-prep">{{ o.citat }} <span>(prepričano)</span></p>{% else %}<blockquote>„{{ o.citat }}“</blockquote>{% endif %}
+        <a class="obl-izv" href="{{ o.link }}" target="_blank" rel="noopener">{{ o.izvor }}</a>
+        <dl>
+          {% if o.ocekivanje %}<div><dt>Vrsta</dt><dd>Očekivanje, nije lično obećanje</dd></div>{% endif %}
+          <div><dt>Ko odlučuje</dt><dd>{{ o.ko }}</dd></div>
+          <div><dt>Kako proveravamo</dt><dd>{{ o.merilo }}</dd></div>
+          {% if o.tok %}<div><dt>Tok</dt>{% for t in o.tok %}<dd>{{ t.datum }} {% if t.vest %}<a href="{{ root }}{{ t.vest }}">{{ t.tekst }}</a>{% else %}{{ t.tekst }}{% endif %}</dd>{% endfor %}</div>{% endif %}
+        </dl>
+      </div>
+    </details>
+  {% endfor %}
+  </div>
+</section>
+{% if ob.projekti %}
+<section id="projekti" role="tabpanel" aria-labelledby="t-projekti" hidden>
+  <h2>Rok i cena, tada i danas</h2>
+  <p class="obl-uvod">Veliki projekti koje je obećala prethodna vlast, a dočekuje ih nova. Sve ose imaju istu razmeru, pa se kašnjenja mogu porediti.</p>
+  <div class="obl-leg"><span><i></i>obećani rok</span><span><i class="s"></i>završeno ili novi rok</span><span><i class="c"></i>kašnjenje</span></div>
+  {% for p in ob.projekti %}
+  <article class="obl-pr">
+    <div class="obl-prh"><h3>{{ p.naziv }}</h3><span class="obl-st pun {{ 'obl-zelena' if p.boja == 'zavrseno' else 'obl-oranz' }}">{{ p.ocena }}</span></div>
+    <div class="obl-osa" role="img" aria-label="Obećano: {{ p.rok[0] }} Danas: {{ p.rok[1] }}"><i class="l"></i><i class="k" style="left:{{ p.a }}%;width:{{ p.sirina }}%"></i><i class="t" style="left:{{ p.a }}%"></i><i class="t s" style="left:{{ p.b }}%"></i>{% for g, x in ob.godine %}<span class="g{% if loop.first %} prva{% elif loop.last %} zadnja{% endif %}" style="left:{{ x }}%">{{ g }}</span>{% endfor %}</div>
+    <table class="obl-tb"><thead><tr><td></td><th scope="col">Obećano</th><th scope="col">Danas</th></tr></thead><tbody><tr><th scope="row">Rok</th><td>{{ p.rok[0] }}</td><td>{{ p.rok[1] }}</td></tr><tr><th scope="row">Cena</th><td>{{ p.cena[0] }}</td><td>{{ p.cena[1] }}</td></tr></tbody></table>
+    <div class="obl-dno"><p>{{ p.napomena }}</p><div class="obl-izvori">{% for i in p.izvori %}<a class="obl-izv" href="{{ i.link }}" target="_blank" rel="noopener">{{ i.naziv }}</a>{% endfor %}</div></div>
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+<section id="merila" role="tabpanel" aria-labelledby="t-merila" hidden>
+  <h2>Šta znači koji status</h2>
+  <ul class="obl-mer">{% for k, s in ob.statusi.items() %}<li>{{ st(k) }}<span>{{ s[3] }}</span></li>{% endfor %}</ul>
+  <h2>Pravila</h2>
+  <ol class="obl-prav">
+    <li>Upisujemo samo ono za šta postoji objavljen izvor. Citat stoji od reči do reči.</li>
+    <li>Posebno označavamo očekivanje, kad je rekao šta očekuje, a ne šta će sam uraditi.</li>
+    <li>Uvek piše ko o tome odlučuje. Predsednik ne donosi zakone i ne vodi Vladu.</li>
+    <li>Status se menja samo uz dokaz: dokument, odluku ili snimak.</li>
+    <li>Svaka promena dobija datum, vest na portalu i rils.</li>
+  </ol>
+</section>
+<p class="obl-dat">Podaci: {{ ob.azurirano }} Foto: Fred Romero, CC BY 2.0, Wikimedia Commons (arhiva).</p>
+</div>
+{% endblock %}

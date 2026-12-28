@@ -1,0 +1,260 @@
+# Stranica "Obećanja pod lupom" (obecanja.html). Pravila:
+# - upisuje se samo ono za šta postoji objavljen izvor; citat od reči do reči, "prepricano: true" kad nije citat
+# - "ocekivanje: true" kad je rekao šta očekuje, a ne šta će sam uraditi
+# - status: zakletva | vlada | tok | ispunjeno | kasni | prekrseno
+# - kad se status promeni: novi red u "tok" (datum, tekst, po želji "vest" sa adresom naše vesti), pa vest na portalu i rils
+# - "odlucuje": sam | drugi. Promenite i "azurirano".
+azurirano: "28. decembar 2026."
+
+# Koraci do mandata: stanje je gotovo | sada | ceka
+mandat:
+  naslov: "Mandat još nije počeo"
+  tekst: "Predsednik stupa na dužnost kad položi zakletvu pred Skupštinom. Do tada rokovi vezani za mandat ne teku."
+  koraci:
+    - {naziv: "Izbori", opis: "27. decembar 2026.", stanje: gotovo}
+    - {naziv: "Konačni rezultati RIK-a", opis: "Čekaju se", stanje: sada}
+    - {naziv: "Zakletva u Skupštini", opis: "Datum nije objavljen", stanje: ceka}
+    - {naziv: "Mandat od pet godina", opis: "Rokovi počinju da teku", stanje: ceka}
+
+obecanja:
+  - naslov: "Nova Vlada u prvoj polovini januara"
+    citat: "Očekuje da nova Vlada bude formirana u prvoj polovini januara."
+    prepricano: true
+    ocekivanje: true
+    izvor: "B92, 24. decembar"
+    link: "https://www.b92.net/info/politika/296495/saicic-medju-prvima-cu-razgovarati-sa-srbima-sa-kim/vest"
+    rok: "15. januar 2027."
+    odlucuje: drugi
+    ko: "Narodna skupština bira Vladu. Mandatar je Dejan Šoškić."
+    status: tok
+    merilo: "Dan kada Skupština izabere Vladu."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Neće prekoračivati ovlašćenja predsednika"
+    citat: "Za razliku od svoga prethodnika, ja svakako neću prekoračivati svoja ustavna i zakonska ovlašćenja."
+    izvor: "Kurir, Požarevac, 4. decembar"
+    link: "https://www.kurir.rs/vesti/politika/10182158/saicic-u-pozarevcu"
+    rok: "Ceo mandat"
+    odlucuje: sam
+    ko: "Predsednik"
+    status: zakletva
+    merilo: "Svaki sporan potez poredimo sa Ustavom i Zakonom o predsedniku."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Prvi susreti: Srbi sa Kosova i iz susednih država"
+    citat: "Želim da od njih čujem s kojim se teškoćama suočavaju, šta očekuju od Srbije i gde im možemo konkretno pomoći."
+    izvor: "B92, 24. decembar"
+    link: "https://www.b92.net/info/politika/296495/saicic-medju-prvima-cu-razgovarati-sa-srbima-sa-kim/vest"
+    rok: "Među prvim susretima"
+    odlucuje: sam
+    ko: "Predsednik"
+    status: zakletva
+    merilo: "Da li su ti razgovori među prvima u zvaničnom kalendaru."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Obrazlagaće svoje odluke pred Skupštinom"
+    citat: "Poslanicima i predsedniku Narodne skupštine želim da kažem da ću poštovati ulogu parlamenta i biti spreman da pred njim obrazložim svoje odluke."
+    izvor: "B92, govor 27. decembra"
+    link: "https://www.b92.net/info/politika/297220/prvi-govor-radomira-saicica-nakon-proglasenja-pobede/vest"
+    rok: "Ceo mandat"
+    odlucuje: sam
+    ko: "Predsednik"
+    status: zakletva
+    merilo: "Broj dolazaka i obraćanja u Skupštini."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Odgovaraće javno za svoje odluke"
+    citat: "Za svoje odluke odgovaraću javno, a isto ću tražiti od svakoga ko obavlja državnu funkciju."
+    izvor: "B92, govor 27. decembra"
+    link: "https://www.b92.net/info/politika/297220/prvi-govor-radomira-saicica-nakon-proglasenja-pobede/vest"
+    rok: "Ceo mandat"
+    odlucuje: sam
+    ko: "Predsednik"
+    status: zakletva
+    merilo: "Konferencije sa pitanjima novinara i objavljena obrazloženja odluka."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Ista pažnja za one koji nisu glasali za njega"
+    citat: "Kao predsednik, istu ću pažnju posvetiti onima koji su mi danas ukazali poverenje i onima čije poverenje tek treba da steknem."
+    izvor: "B92, govor 27. decembra"
+    link: "https://www.b92.net/info/politika/297220/prvi-govor-radomira-saicica-nakon-proglasenja-pobede/vest"
+    rok: "Ceo mandat"
+    odlucuje: sam
+    ko: "Predsednik"
+    status: zakletva
+    merilo: "Teško merljivo. Beležimo konkretne primere, bez ocene u procentima."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Neće priznati nezavisnost Kosova"
+    citat: "…mi ne priznajemo i nikad nećemo priznati nezavisnost Kosova…"
+    izvor: "N1, 23. decembar"
+    link: "https://n1info.rs/vesti/saicic-na-predsednickim-izborima-imacemo-dva-porazena-kandidata-ali-ne-sme-biti-porazenih-glasaca/"
+    rok: "Ceo mandat"
+    odlucuje: drugi
+    ko: "Predsednik, Vlada i Skupština"
+    status: zakletva
+    merilo: "Potpisani dokumenti i zvanične izjave."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Značajni rezultati protiv korupcije za godinu dana"
+    citat: "To podrazumeva i odgovornost: istrage sumnjivih poslova, zloupotrebe položaja, ili prekoračenja ovlašćenja, krivično gonjenje odgovornih i oduzimanje protivpravno stečene imovine."
+    ocekivanje: true
+    izvor: "Al Jazeera Balkans, 24. decembar"
+    link: "https://balkans.aljazeera.net/news/balkan/2026/12/24/saicic-pobijedim-li-prvo-razgovor-sa-srbima-s-kosova-i-srpskim-zajednicama-u-susjednim-drzavama"
+    rok: "Kraj 2027."
+    odlucuje: drugi
+    ko: "Tužilaštva, sudovi i Vlada"
+    status: vlada
+    merilo: "Broj istraga, optužnica i vrednost oduzete imovine."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Lustracija"
+    citat: "Znam da će lustracija morati da bude sprovedena, što je predviđeno i studentskim programom…"
+    izvor: "Insajder, 9. decembar"
+    link: "https://insajder.net/teme/saicic-studenti-su-plenumski-rad-i-horizontalnom-demokratijom-ostvarili-ono-sto-starije-generacije-nisu-video"
+    rok: "Nije naveo"
+    odlucuje: drugi
+    ko: "Skupština donosi zakon. Mandatar Šoškić ga očekuje u prvoj polovini 2027."
+    status: vlada
+    merilo: "Predlog zakona, usvajanje, pa prva primena."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Istrage i pravična suđenja"
+    citat: "Njihovi postupci biće istraženi, imaće pravično i fer suđenje…"
+    izvor: "Insajder, 9. decembar"
+    link: "https://insajder.net/teme/saicic-studenti-su-plenumski-rad-i-horizontalnom-demokratijom-ostvarili-ono-sto-starije-generacije-nisu-video"
+    rok: "Nije naveo"
+    odlucuje: drugi
+    ko: "Tužilaštva i sudovi"
+    status: vlada
+    merilo: "Presude, trajanje postupaka i ocene nezavisnih posmatrača."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Barič: da se pokaže efikasnost države"
+    citat: "Postupanje u slučaju Barič biće prilika da se na delu pokaže efikasnost novog državnog aparata u saniranju posledica i utvrđivanju odgovornosti."
+    izvor: "B92, govor 27. decembra"
+    link: "https://www.b92.net/info/politika/297220/prvi-govor-radomira-saicica-nakon-proglasenja-pobede/vest"
+    rok: "Nije naveo"
+    odlucuje: drugi
+    ko: "Tužilaštvo i Vlada"
+    status: vlada
+    merilo: "Objavljeni nalazi istrage i obnova oštećenih kuća."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Spoljna politika nazad u institucije"
+    citat: "Odlučivanje i realizacija spoljnopolitičkih aktivnosti moraju se, iz ruku jednog čoveka, vratiti u nadležnost vlade, Ministarstva spoljnih poslova i Narodne skupštine…"
+    izvor: "Al Jazeera Balkans, 24. decembar"
+    link: "https://balkans.aljazeera.net/news/balkan/2026/12/24/saicic-pobijedim-li-prvo-razgovor-sa-srbima-s-kosova-i-srpskim-zajednicama-u-susjednim-drzavama"
+    rok: "Nije naveo"
+    odlucuje: drugi
+    ko: "Vlada, Ministarstvo spoljnih poslova i Skupština"
+    status: vlada
+    merilo: "Ko potpisuje sporazume i kako se biraju ambasadori."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Kraće čekanje na granicama, bolji vozovi i autobusi"
+    citat: "Možemo da skratimo čekanje na granicama, poboljšamo železničke i autobuske veze i olakšamo poslovanje i razmenu robe."
+    izvor: "Danas, 3. decembar"
+    link: "https://www.danas.rs/vesti/politika/saicic-kritikovao-spc/"
+    rok: "Nije naveo"
+    odlucuje: drugi
+    ko: "Vlade Srbije i susednih država"
+    status: vlada
+    merilo: "Vreme čekanja na prelazima i broj međunarodnih linija."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Zauzeće se za ratne veterane i osobe sa invaliditetom"
+    citat: "…kao vrhovni komandant Vojske Srbije smatram se odgovornim za rešavanje problema ratnih veterana…"
+    izvor: "Al Jazeera Balkans, 24. decembar"
+    link: "https://balkans.aljazeera.net/news/balkan/2026/12/24/saicic-pobijedim-li-prvo-razgovor-sa-srbima-s-kosova-i-srpskim-zajednicama-u-susjednim-drzavama"
+    rok: "Nije naveo"
+    odlucuje: drugi
+    ko: "Predsednik pokreće, resorna ministarstva odlučuju"
+    status: zakletva
+    merilo: "Pokrenute inicijative i isplaćene naknade."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+  - naslov: "Obrazovanje među najvišim prioritetima"
+    citat: "Obrazovanje će biti jedan od najviših prioriteta, uz poštovanje akademskih sloboda i autonomije univerziteta."
+    prepricano: true
+    izvor: "Insajder, Kragujevac, 6. decembar"
+    link: "https://insajder.net/politika/saicic-u-kragujevcu-postovacu-ustav-zakone-i-svoje-nadleznosti-na-svakog-gradanina-gledacu-jednako-fotovideo"
+    rok: "Nije naveo"
+    odlucuje: drugi
+    ko: "Vlada i Skupština"
+    status: vlada
+    merilo: "Udeo obrazovanja u budžetu i izmene zakona."
+    tok:
+      - {datum: "28. decembar 2026.", tekst: "Upisano"}
+
+# Obećano i izgrađeno. obecano_god i danas_god su decimalne godine za osu (2024.5 = sredina 2024). boja: kasni | zavrseno
+projekti:
+  - naziv: "Moravski koridor"
+    ocena: "Kasni tri godine"
+    boja: kasni
+    obecano_god: 2023.98
+    danas_god: 2026.98
+    rok: ["kraj 2023.", "najavljen kraj 2026."]
+    cena: ["745 mil. €", "oko 2,15 mlrd. €"]
+    napomena: "Otvoreno je oko 100 od 112 kilometara. Do 28. decembra nismo našli potvrdu da je otvorena i poslednja deonica, Vrba–Adrani. Cena je procena iz decembra 2025."
+    izvori:
+      - {naziv: "021", link: "https://www.021.rs/story/Info/Srbija/429209/Drzava-ponovo-uzela-kredit-za-Moravski-koridor-Cena-radova-utrostrucena-a-rok-odavno-probijen.html"}
+      - {naziv: "B92", link: "https://www.b92.net/biz/srbija/vesti/296648/kompletan-moravski-koridor-do-kraja-godine-na-ovom-delu-nema-ukljucenja-na-auto-put/vest"}
+  - naziv: "Fruškogorski koridor"
+    ocena: "Pomeren više od tri godine"
+    boja: kasni
+    obecano_god: 2024.2
+    danas_god: 2027.45
+    rok: ["mart 2024.", "tunel u junu 2027."]
+    cena: ["606 mil. €", "nova cena nije nađena"]
+    napomena: "Na deonici Paragovo–Ruma urađeno je više od 80 odsto. Datum u junu odnosi se na tunel Iriški venac."
+    izvori:
+      - {naziv: "021", link: "https://www.021.rs/story/Info/Srbija/295244/U-Srbiji-se-trenutno-grade-tri-tunela-najduzi-ce-biti-Iriski-venac.html"}
+      - {naziv: "Biznis.rs", link: "https://biznis.rs/vesti/srbija/zavrsetak-gradjevinskih-radova-na-tunelu-iriski-venac-do-kraja-godine/"}
+  - naziv: "Beogradski metro, prva linija"
+    ocena: "Pomeren dve godine"
+    boja: kasni
+    obecano_god: 2028.5
+    danas_god: 2030.5
+    rok: ["2028.", "2030."]
+    cena: ["4,4 mlrd. € za dve linije", "nova cena nije nađena"]
+    napomena: "Cena od 4,4 milijarde bila je preliminarna procena iz januara 2021."
+    izvori:
+      - {naziv: "Kurir Biznis", link: "https://biznis.kurir.rs/info-biz/3609343/mali-preliminarna-vrednost-izgradnje-beogradskog-metroa-44-milijarde-evra"}
+      - {naziv: "Vreme", link: "https://vreme.com/drustvo/ponovo-tek-sto-nije-mali-prvu-liniju-metroa-najavljuje-za-2030-godine/"}
+  - naziv: "Nacionalni stadion"
+    ocena: "Pomeren više od godinu dana"
+    boja: kasni
+    obecano_god: 2026.92
+    danas_god: 2028.1
+    rok: ["1. decembar 2026.", "početak 2028."]
+    cena: ["576 mil. €", "skoro 640 mil. €"]
+    napomena: "Radovi su počeli 1. maja 2024."
+    izvori:
+      - {naziv: "Biznis.rs", link: "https://biznis.rs/vesti/srbija/pocela-izgradnja-nacionalnog-stadiona-u-surcinu-rok-za-zavrsetak-decembar-2026/"}
+      - {naziv: "Radar", link: "https://radar.nova.rs/ekonomija/ekspo-iz-perspektive-javnih-finansija/"}
+  - naziv: "Brza pruga Novi Sad–Subotica"
+    ocena: "Otvorena deset meseci posle najave"
+    boja: zavrseno
+    obecano_god: 2024.9
+    danas_god: 2025.77
+    rok: ["najava: 24. novembar 2024.", "otvorena 8. oktobra 2025."]
+    cena: ["943 mil. €, ugovor", "konačna cena nije nađena"]
+    napomena: "Ugovorni rok bio je sredina 2025. Otvaranje je pomereno posle pada nadstrešnice u Novom Sadu 1. novembra 2024. Mađarski deo pruge ka Budimpešti prima putnike od 9. januara 2027, u početku bez međunarodnih vozova."
+    izvori:
+      - {naziv: "021", link: "https://www.021.rs/novi-sad/vesti/412771/jos-jedna-vuciceva-najava-vozom-do-subotice-do-kraja-avgusta"}
+      - {naziv: "Kurir Biznis", link: "https://biznis.kurir.rs/amp/4357233/vesic-redovan-saobracaj-izmedju-beograda-i-subotice-brzom-prugom-u-decembru-2024"}
+      - {naziv: "N1, otvaranje", link: "https://n1info.rs/biznis/voz-beograd-subotica-od-8-oktobra-prvih-dana-besplatno-objavljena-i-cena-karte/"}
+      - {naziv: "Danas, cena", link: "https://www.danas.rs/ekonomija/brzi-vozovi-skup-i-neisplativ-projekat-za-srbiju/"}
+      - {naziv: "N1, Mađarska", link: "https://n1info.rs/vesti/putnicki-saobracaj-na-madjarskom-delu-pruge-budimpesta-beograd-krece-9-januara/"}
+  - naziv: "Ekspo 2027, izložbeni kompleks"
+    ocena: "Kasni najmanje mesec dana"
+    boja: kasni
+    obecano_god: 2026.92
+    danas_god: 2027.08
+    rok: ["hale 1. decembra 2026.", "hale u januaru 2027."]
+    cena: ["1,193 mlrd. €", "plaćeno oko 1,4 mlrd. €"]
+    napomena: "Otvaranje izložbe zakazano je za 15. maj 2027. Fiskalni savet računa 3,7 milijardi evra kad se dodaju stadion, pruga i putevi."
+    izvori:
+      - {naziv: "Radar", link: "https://radar.nova.rs/ekonomija/ekspo-iz-perspektive-javnih-finansija/"}
+      - {naziv: "Danas", link: "https://www.danas.rs/vesti/ekonomija/fiskalni-savet-ekspo-ce-na-kraju-da-kosta-ukupno-37-milijardi-evra-nema-ekonomskog-razloga-da-se-ne-odrzi/"}
