@@ -45,7 +45,7 @@
   "sajber napadi praznici banke"
  ],
  "published": "2026-12-27T13:10:08.810945+00:00",
- "updated": "2026-12-28T06:20:11.590734+00:00",
+ "updated": "2026-12-28T07:20:07.436457+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -64,12 +64,19 @@
    "url": "https://biznis.telegraf.rs/info-biz/4459135-talas-sajber-napada-tokom-praznika-pogodio-kinu-japan-i-druge-azijske-zemlje",
    "title": "Talas sajber napada tokom praznika pogodio Kinu, Japan i druge azijske zemlje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/svet/planeta/1637142/zemljotres-pogodio-tursku",
+   "title": "Zemljotres pogodio Tursku",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Talas sajber napada tokom praznika pogodio Kinu, Japan i druge azijske zemlje",
   "Talas sajber napada tokom praznika pogodio Kinu, Japan i druge azijske zemlje",
-  "Talas sajber napada tokom praznika pogodio Kinu, Japan i druge azijske zemlje"
+  "Talas sajber napada tokom praznika pogodio Kinu, Japan i druge azijske zemlje",
+  "Zemljotres pogodio Tursku"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -98,6 +105,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
