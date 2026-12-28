@@ -44,7 +44,7 @@
   "australijan open 2027"
  ],
  "published": "2026-12-27T09:23:00.595238+00:00",
- "updated": "2026-12-28T13:10:44.039954+00:00",
+ "updated": "2026-12-28T15:29:51.325783+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -57,11 +57,25 @@
    "url": "https://sportklub.rs/tenis/atp/novak-djokovic-mateo-krimi-novi-fizioterapeut/",
    "title": "Novak kompletirao tim za Australijan open!",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/tenis/vesti/297409/mateo-krimi-dosao-u-tim-novaka-djokovica/vest",
+   "title": "Đoković pojačao tim",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/novak-djokovic-mateo-krimi-australijan-open/",
+   "title": "Novak Đoković pojačao stručni štab pred izazove u Australiji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Koji je od 10 Novakovih trijumfa na AO najtraktivniji",
-  "Novak kompletirao tim za Australijan open!"
+  "Novak kompletirao tim za Australijan open!",
+  "Đoković pojačao tim",
+  "Novak Đoković pojačao stručni štab pred izazove u Australiji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,6 +104,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

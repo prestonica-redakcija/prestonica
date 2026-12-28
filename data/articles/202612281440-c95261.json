@@ -41,7 +41,7 @@
   "nikl uvoz zabrana"
  ],
  "published": "2026-12-28T13:40:23.647776+00:00",
- "updated": "2026-12-28T13:40:23.647776+00:00",
+ "updated": "2026-12-28T14:58:43.550163+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -60,37 +60,54 @@
    "url": "https://biznis.telegraf.rs/agro-biz/4459677-sta-je-rezultat-vise-od-140000-inspekcija-tokom-godine-sa-srpskog-trzista-povuceno-155-tona-hrane",
    "title": "Šta je rezultat više od 140.000 inspekcija tokom godine: Sa srpskog tržišta povučeno 155 tona hrane",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/297393/sta-je-sve-pronadjeno-u-hrani-u-srbiji-zabranjen-uvoz-309-posiljaka/vest",
+   "title": "Šta je sve pronađeno u hrani u Srbiji? Zabranjen uvoz 309 pošiljaka",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/ministarstvo-poljoprivrede-tokom-2025-iz-prometa-povuceno-155-tona-hrane/",
+   "title": "Ministarstvo poljoprivrede: Tokom 2025. iz prometa povučeno 155 tona hrane biljnog porekla",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Ministarstvo: U Srbiji u 2026. zabranjen uvoz 309 pošiljaka, povučeno 155 tona hrane iz prometa",
   "POVUČENO 155 TONA HRANE IZ PROMETA: Zabranjen uvoz 309 pošiljaka - oglasilo se Ministarstvo poljoprivrede",
-  "Šta je rezultat više od 140.000 inspekcija tokom godine: Sa srpskog tržišta povučeno 155 tona hrane"
+  "Šta je rezultat više od 140.000 inspekcija tokom godine: Sa srpskog tržišta povučeno 155 tona hrane",
+  "Šta je sve pronađeno u hrani u Srbiji? Zabranjen uvoz 309 pošiljaka",
+  "Ministarstvo poljoprivrede: Tokom 2025. iz prometa povučeno 155 tona hrane biljnog porekla"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 5.167,
  "image": {
-  "src": "foto/suma.jpg",
-  "credit": "Wikimedia Commons / Misa.stefanovic.07 / CC-BY-SA-4.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Belgrade_-_fruit_and_vegetable_market_%2855724702889%29.jpg/1280px-Belgrade_-_fruit_and_vegetable_market_%2855724702889%29.jpg",
+  "credit": "Wikimedia Commons / Jorge Franganillo / CC BY 4.0 (arhiva 2026)",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "alt": "Tezga sa voćem i povrćem u Beogradu",
+  "link": "https://commons.wikimedia.org/wiki/File:Belgrade_-_fruit_and_vegetable_market_%2855724702889%29.jpg",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 12767.9,
+   "w": 1280,
+   "h": 960,
    "razlog": ""
   },
-  "alt": "Ministarstvo poljoprivrede: u 2026. zabranjen uvoz 309 pošiljaka, iz prometa povučeno 155 tona hrane",
-  "fokus": null
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-28T13:44:51.667445+00:00",
-  "n": 1,
+  "t": "2026-12-28T14:30:12.140856+00:00",
+  "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

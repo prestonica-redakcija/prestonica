@@ -53,19 +53,24 @@
  "hidden": false,
  "score_at_pub": 3.01,
  "image": {
-  "src": "foto/beograd-dunav.jpg",
-  "credit": "Pexels / Kelly",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Narodni_muzej_Ni%C5%A1_01.jpg/1920px-Narodni_muzej_Ni%C5%A1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Miljan Simonović / CC BY-SA 4.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Narodni_muzej_Ni%C5%A1_01.jpg",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 788,
-   "ostrina": 3267.0,
+   "w": 1920,
+   "h": 1440,
+   "ostrina": 131.3,
    "razlog": ""
   },
-  "alt": "Niš nije dobio građevinsku dozvolu za novi muzej i galeriju u Ulici generala Milojka Lešjanina",
-  "fokus": null
+  "alt": "Narodni muzej u Nišu",
+  "fokus": [
+   0.865,
+   0.369
+  ],
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",

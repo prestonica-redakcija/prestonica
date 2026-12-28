@@ -34,7 +34,7 @@
   "kragujevac hitna pomoć policija uviđaj"
  ],
  "published": "2026-12-27T22:19:48.985668+00:00",
- "updated": "2026-12-28T07:20:07.436457+00:00",
+ "updated": "2026-12-28T14:26:44.988796+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -53,12 +53,26 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4459378-maloletnik-tesko-povredjen-na-gradilistu-u-kragujevcu-hitno-prevezen-u-bolnicu",
    "title": "Maloletnik teško povređen na gradilištu u Kragujevcu: Hitno prevezen u bolnicu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637247/decak-15-tesko-povredjen-nakon-pada-na-gradilistu-privatne-klinike",
+   "title": "Drama u Kragujevcu: Dečak (15) teško povređen nakon pada na gradilištu privatne klinike",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/decak-pad-sa-visine-ukc-kragujevac/",
+   "title": "Dečak teško povređen nakon pada sa visine, životno ugrožen",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "TEŠKA NEZGODA NA GRADILIŠTU U KRAGUJEVCU! Teško povređen dečak (15), hitno prevezen u bolnicu!",
   "Teško povređen dečak (15): Nesreća na gradilištu u Kragujevcu",
-  "Maloletnik teško povređen na gradilištu u Kragujevcu: Hitno prevezen u bolnicu"
+  "Maloletnik teško povređen na gradilištu u Kragujevcu: Hitno prevezen u bolnicu",
+  "Drama u Kragujevcu: Dečak (15) teško povređen nakon pada na gradilištu privatne klinike",
+  "Dečak teško povređen nakon pada sa visine, životno ugrožen"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +103,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
