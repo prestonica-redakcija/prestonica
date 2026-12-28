@@ -45,7 +45,7 @@
   "stanje u pozorištima srbija"
  ],
  "published": "2026-12-28T17:20:07.065697+00:00",
- "updated": "2026-12-28T21:41:59.350028+00:00",
+ "updated": "2026-12-28T23:51:17.730809+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -64,12 +64,19 @@
    "url": "https://insajder.net/prenosimo/odbor-za-kulturu-i-informisanje-najavio-sednice-u-leskovcu-i-subotici-zbog-resavanja-problema-u-pozoristima",
    "title": "Odbor za kulturu i informisanje najavio sednice u Leskovcu i Subotici zbog rešavanja problema u pozorištima",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/310306/odbor-za-kulturu-neke-od-narednih-sednica-u-leskovcu-i-subotici/vest",
+   "title": "Odbor za kulturu: Neke od narednih sednica u Leskovcu i Subotici",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Odbor za kulturu i informisanje: Spasimo pozorišta, to su svetilišta kulture i progresivnih ideja",
   "Odbor za kulturu i informisanje: Spasimo pozorišta, to su svetilišta kulture i progresivnih ideja",
-  "Odbor za kulturu i informisanje najavio sednice u Leskovcu i Subotici zbog rešavanja problema u pozorištima"
+  "Odbor za kulturu i informisanje najavio sednice u Leskovcu i Subotici zbog rešavanja problema u pozorištima",
+  "Odbor za kulturu: Neke od narednih sednica u Leskovcu i Subotici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -119,6 +126,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
