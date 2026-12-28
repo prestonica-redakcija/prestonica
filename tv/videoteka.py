@@ -1381,6 +1381,8 @@ def sledeci(st: dict, k: dict) -> dict | None:
     zrelo = sad() - timedelta(minutes=30)          # YouTube treba vremena da obradi snimak prenosa
     kandidati = [x for x in st["v"].values() if x["status"] in ("ceka", "radi", "greska") and x["pokusaji"] < 3
                  and not x.get("rucno")
+                 # pravila kategorije važe i za ono što već čeka (npr. pooštrena u međuvremenu); ručni nalog ima prednost
+                 and (x.get("prednost") or kategorija(k, x["kanal"], x["naslov"], x["prenos"], x["trajanje"]))
                  and (x.get("prednost") or datetime.fromisoformat(x["kraj"]) < zrelo) and time.time() >= x.get("ponovo_t", 0)]
     kandidati.sort(key=lambda x: (not x.get("prednost"), pr.get(x["kat"], 9), -datetime.fromisoformat(x["kraj"]).timestamp()))
     return kandidati[0] if kandidati else None
