@@ -39,7 +39,7 @@
   "informer finansijska situacija"
  ],
  "published": "2026-12-28T11:37:05.110817+00:00",
- "updated": "2026-12-28T16:17:23.466872+00:00",
+ "updated": "2026-12-28T21:27:09.759170+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -64,13 +64,20 @@
    "url": "https://nova.rs/vesti/drustvo/informer-otpustio-trecinu-zaposlenih-veceras-poslednji-srpski-dnevnik/",
    "title": "Informer otpustio trećinu zaposlenih, večeras poslednji \"Srpski dnevnik\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1182441/srpski-dnevnik-informer-tv",
+   "title": "Poslednji \"Srpski dnevnik\" emitovan na Informer TV! Istina se ne može ugasiti - Do nekog sledećeg gledanja (VIDEO)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Informer večeras u 21 emituje svoj poslednji dnevnik: Trećina zaposlenih ostala bez posla",
   "Večeras u 21 čas poslednji \"Srpski dnevnik\"! Trećina zaposlenih na Informeru ostala bez posla usled pritisaka i progona",
   "Informer: Večeras poslednje emitovanje \"Srpskog dnevnika\", trećina zaposlenih ostala bez posla",
-  "Informer otpustio trećinu zaposlenih, večeras poslednji \"Srpski dnevnik\""
+  "Informer otpustio trećinu zaposlenih, večeras poslednji \"Srpski dnevnik\"",
+  "Poslednji \"Srpski dnevnik\" emitovan na Informer TV! Istina se ne može ugasiti - Do nekog sledećeg gledanja (VIDEO)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -105,6 +112,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
