@@ -394,6 +394,12 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     if anon:
         anonimno.slike(out, anon)
         render("anonimno.html", "anonimno.html", items=anon[:200], active="anonimno", title="Anonimno", noindex=True)
+    # Kalkulator poreza: greška u njemu ne sme da obori izgradnju portala
+    from . import porez as _porez
+    try:
+        _porez.napravi(render, out, root)
+    except Exception as e:
+        log.warning("porez.html nije napravljen: %s", e)
     # Prestonica UŽIVO: neprekidni prenos vesti u pregledaču, sastavljen iz naših vesti (bez videa i bez troška po gledanju)
     uz = uzivo_podaci(by_date, cfg.rubrike, state, tz)
     (out / "uzivo.json").write_text(json.dumps(uz, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -835,7 +841,7 @@ def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = N
         encoding="utf-8",
     )
     urls = ["", "beograd.html", "najnovije.html", "uzivo.html", "analize.html", "licnosti.html", "video.html", "skupstina.html"] + (
-        [u for u in ("skupstina-videoteka.html", "skupstina-pretraga.html", "obecanja.html") if (out / u).exists()]) +[f"{k}.html" for k in cfg.rubrike] + (licnosti or []) + list(teme or {}) + [a["_url"] for a in arts] + (extra or [])
+        [u for u in ("skupstina-videoteka.html", "skupstina-pretraga.html", "obecanja.html", "porez.html") if (out / u).exists()]) +[f"{k}.html" for k in cfg.rubrike] + (licnosti or []) + list(teme or {}) + [a["_url"] for a in arts] + (extra or [])
     izmena = {a["_url"]: a.get("updated") or a["published"] for a in arts} | (teme or {})   # lastmod: Google po njemu zna koju vest da pročita ponovo
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block desc %}Upiši neto platu i vidi koliko mesečno daješ za penzije, zdravstvo, škole, puteve, policiju, vojsku i ostale stavke budžeta Srbije.{% endblock %}
+{% block meta %}<meta property="og:title" content="Gde ide tvoj porez"><meta property="og:description" content="Upiši platu i vidi koliko daješ za penzije, škole, puteve, policiju i sve ostalo."><meta property="og:type" content="website">{% if domain %}<meta property="og:url" content="https://{{ domain }}/{{ page_path }}"><meta property="og:image" content="https://{{ domain }}/og/porez.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://{{ domain }}/og/porez.jpg">{% endif %}
+<link rel="stylesheet" href="{{ root }}{{ porez_css }}">{% endblock %}
+{% block main %}
+<div class="pz">
+<h1>Gde ide tvoj porez</h1>
+<p class="pz-lead">Upiši platu i vidi koliko daješ za penzije, škole, puteve, policiju i sve ostalo.</p>
+<div class="pz-ask">
+ <div><label for="pz-neto">Tvoja neto plata, mesečno</label>
+  <div class="pz-big"><input id="pz-neto" inputmode="numeric" autocomplete="off" value="94.937"><span>din</span></div>
+  <input type="range" id="pz-klizac" min="40000" max="400000" step="1000" aria-label="Neto plata">
+  <div class="pz-row" id="pz-brzo"></div></div>
+ <div style="display:grid;gap:16px">
+  <div><span class="pz-lb">Gde ti je prebivalište</span><div class="pz-seg" id="pz-mesto"><button data-v="66">Beograd</button><button data-v="77">Drugi grad</button><button data-v="74">Opština</button></div></div>
+  <div><span class="pz-lb">Pravila za platu</span><div class="pz-seg" id="pz-god"><button data-v="2026">2026.</button><button data-v="2027">Od 1. januara 2027.</button></div></div>
+ </div></div>
+
+<section class="pz-zbir" aria-live="polite"><div class="pz-res">
+ <div><p class="pz-sum" id="pz-sumt"></p><div class="pz-tot" id="pz-tot"></div><p class="pz-day" id="pz-day"></p></div>
+ <div class="pz-bar" id="pz-bar" aria-hidden="true"></div>
+ <div class="pz-key" id="pz-key"></div>
+</div></section>
+
+<section class="pz-sec">
+ <div class="pz-hd"><h2>Na šta ide tvoj novac</h2><div class="pz-seg" id="pz-per"><button data-v="1">Mesečno</button><button data-v="12">Godišnje</button></div></div>
+ <p class="pz-note">Dodirni stavku za detalje.</p>
+ <div class="pz-vat"><label class="pz-tg" for="pz-pdv"><span>Uračunaj i PDV koji platiš u kupovini <span style="font-weight:400;color:var(--ink-3)">(procena)</span></span><input type="checkbox" id="pz-pdv" role="switch"></label>
+  <div id="pz-trosi"><label for="pz-deo" style="margin:6px 0 0;font-weight:400" id="pz-deot"></label><input type="range" id="pz-deo" min="0" max="100" step="5"></div></div>
+ <div class="pz-cols"><div><h3><span>Unapred određeno</span><b id="pz-fa"></b></h3><div id="pz-la"></div></div>
+ <div><h3><span>Republički budžet</span><b id="pz-fb"></b></h3><div id="pz-lb"></div></div></div>
+</section>
+<section class="pz-sec"><h2>Podeli svoj račun</h2><p class="pz-note" style="margin-bottom:18px">Plata ne piše na slici i ostaje samo na tvom uređaju. Iz opcije „Moji iznosi“ može približno da se izračuna.</p>
+ <div class="pz-share"><img id="pz-slika" alt="Slika za deljenje sa raspodelom poreza">
+ <div class="pz-ctl">
+  <div><span class="pz-lb">Oblik</span><div class="pz-seg" id="pz-fmt"><button data-v="post">Objava 4:5</button><button data-v="story">Stori 9:16</button></div></div>
+  <div><span class="pz-lb">Boja</span><div class="pz-seg" id="pz-boja"><button data-v="svetla">Svetla</button><button data-v="tamna">Tamna</button></div></div>
+  <div><span class="pz-lb">Brojevi</span><div class="pz-seg" id="pz-mod"><button data-v="hilj">Od 1.000 dinara</button><button data-v="din">Moji iznosi</button></div></div>
+  <div><span class="pz-lb">Stavke na slici, najviše šest</span><div class="pz-row" id="pz-izb"></div></div>
+  <button class="pz-go" id="pz-cuvaj">Sačuvaj sliku</button><button class="pz-drugo" id="pz-otvori">Otvori celu sliku</button><p class="pz-msg" id="pz-msg" role="status"></p>
+ </div></div></section>
+<details class="pz-how"><summary>Kako računamo i odakle su podaci</summary>
+<ul>
+<li><b>Plata.</b> Porez je 10% na deo bruto zarade iznad neoporezivog iznosa: 34.221 dinar u 2026, 37.369 dinara za isplate od 1. januara 2027. Doprinosi: penzijski 24%, zdravstveni 10,3%, za nezaposlenost 0,75%, zajedno sa delom koji plaća poslodavac. Uračunate su najniža i najviša osnovica.</li>
+<li><b>Grad ili opština.</b> Od poreza na zaradu Beograd dobija 66%, ostali gradovi 77%, opštine 74%, prema prebivalištu. Ostatak vodimo kao republički budžet. Deo koji pripada pokrajini Vojvodini nije posebno izdvojen.</li>
+<li><b>Republički budžet.</b> Svaki dinar delimo onako kako je budžet za 2026, posle rebalansa iz avgusta, raspoređen po funkcijama: ukupno {{ b.mlrd }} milijardi dinara, bez otplate duga i bez finansijskih ulaganja Ministarstva finansija. EXPO 2027 i Nacionalni stadion izdvojeni su iz više stavki istog zakona. Pruga do stadiona je u stavci „Pruge i metro“. Grupisanje stavki je naše.</li>
+<li><b>Zašto budžet iz 2026.</b> Budžet za 2027. nije usvojen do zakonskog roka, pa godina počinje privremenim finansiranjem koje se oslanja na budžet za 2026.</li>
+<li><b>PDV je procena.</b> Uzimamo da je u potrošnji oko 53% robe i usluga sa stopom od 10% (hrana i troškovi stanovanja), a ostalo sa 20%. To je oko 12,7% svakog potrošenog dinara. Udeli hrane i stanovanja su iz ankete RZS za 2025, preuzeti iz medija. Akcize na gorivo i cigarete nisu uračunate.</li>
+</ul>
+<ul>
+<li><a target="_blank" rel="noopener" href="{{ b.tabela }}">Ministarstvo finansija: rebalans za 2026, posebni deo, tabela</a></li>
+<li><a target="_blank" rel="noopener" href="{{ b.zakon }}">Zakon o budžetu za 2026. i izmene, „Službeni glasnik RS“ 108/2025 i 80/2026</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.paragraf.rs/propisi/zakon_o_doprinosima_za_obavezno_socijalno_osiguranje.html">Zakon o doprinosima, član 44</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.paragraf.rs/propisi/zakon_o_finansiranju_lokalne_samouprave.html">Zakon o finansiranju lokalne samouprave, član 35</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.minimax.rs/sr-latn-rs/neoporezivi-iznosi-u-2026-sta-vazi-sada-a-sta-se-menja-od-2027">Neoporezivi iznos za 2026. i 2027.</a></li>
+<li><a target="_blank" rel="noopener" href="https://ipc.rs/vest/najniza-mesecna-osnovica-za-placanje-doprinosa-za-2027-godinu-iznosi-57172-dinara_v2518">Osnovice doprinosa za 2027.</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.stat.gov.rs/sr-latn/oblasti/trziste-rada/zarade">RZS, zarade za oktobar 2026.</a></li>
+</ul></details>
+<dialog class="pz-cela" id="pz-cela" aria-label="Slika preko celog ekrana"><p>Zadrži prst na slici i izaberi čuvanje.<br>Ako se meni ne pojavi, napravi snimak ekrana.</p><img id="pz-velika" alt="Slika za deljenje sa raspodelom poreza"><button id="pz-zatvori">Zatvori</button></dialog>
+<p class="pz-foot">Informativni račun za zaposlene sa punim radnim vremenom. Ne zamenjuje obračun poslodavca.</p>
+</div>
+<script type="application/json" id="pz-podaci">{{ podaci|tojson }}</script>
+<script src="{{ root }}{{ porez_js }}" defer></script>
+{% endblock %}
