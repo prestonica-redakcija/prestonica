@@ -39,7 +39,7 @@
   "putovanje za praznike srbija"
  ],
  "published": "2026-12-27T10:52:35.201331+00:00",
- "updated": "2026-12-28T17:20:07.065697+00:00",
+ "updated": "2026-12-28T17:38:02.456313+00:00",
  "sources": [
   {
    "name": "B92",
@@ -88,6 +88,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4459812-amss-bez-zadrzavanja-na-putnickim-i-teretnim-terminalima-granicnih-prelaza",
    "title": "AMSS: Bez zadržavanja na putničkim i teretnim terminalima graničnih prelaza",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/310233/amss-bez-zadrzavanja-na-putnickim-i-teretnim-terminalima-granicnih-prelaza/vest",
+   "title": "AMSS: Bez zadržavanja na putničkim i teretnim terminalima graničnih prelaza",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/297468/stanje-na-granicnim-prelazima/vest",
+   "title": "AMSS: Bez zadržavanja na putničkim i teretnim terminalima graničnih prelaza",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -98,6 +110,8 @@
   "Stanje na putevima u Srbiji: Poznato da li ima zadržavanja na graničnim prelazima i naplatnim stanicama",
   "Na prelazu Merdare bez dužih zadržavanja",
   "AMSS upozorio vozače na mestimične odrone",
+  "AMSS: Bez zadržavanja na putničkim i teretnim terminalima graničnih prelaza",
+  "AMSS: Bez zadržavanja na putničkim i teretnim terminalima graničnih prelaza",
   "AMSS: Bez zadržavanja na putničkim i teretnim terminalima graničnih prelaza"
  ],
  "author": "Redakcija Prestonice",
@@ -126,6 +140,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
