@@ -1,0 +1,188 @@
+{
+ "vreme": "2026-12-28T06:01:37Z",
+ "stranica": 6,
+ "kvar": 0,
+ "upozorenje": 7,
+ "novih": 0,
+ "reseno": [
+  "71ec05fe28"
+ ],
+ "nalazi": [
+  {
+   "id": "8f6322e6ef",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "index.html",
+   "uredjaj": "telefon/light",
+   "opis": "9 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.tb-tema 26x26",
+    "button.on 71x30",
+    "button 98x30",
+    "button 114x30",
+    "button 99x30",
+    "a 113x26",
+    "a 142x12",
+    "a 67x20"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-28T05:57:30Z"
+  },
+  {
+   "id": "e351e2b698",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "beograd.html",
+   "uredjaj": "telefon/light",
+   "opis": "4 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.tb-tema 26x26",
+    "a.rh-bc 82x26",
+    "button.on 26x38",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-28T05:57:30Z"
+  },
+  {
+   "id": "e43453d20b",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "politika.html",
+   "uredjaj": "telefon/light",
+   "opis": "4 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.tb-tema 26x26",
+    "a.rh-bc 82x26",
+    "button.on 26x38",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-28T05:57:30Z"
+  },
+  {
+   "id": "26432b5bd5",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "vesti/skupstina-srbije-danas-odrzava-javno-slusanje-o-cacilendu-u.html",
+   "uredjaj": "telefon/light",
+   "opis": "6 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.tb-tema 26x26",
+    "a 113x26",
+    "a 77x29",
+    "a 64x29",
+    "button.pa-ask 221x29",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-28T05:57:30Z"
+  },
+  {
+   "id": "26432b5bd5",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "vesti/beograd-danas-bez-vode-radovi-na-mrezi-na-paliluli-i-vozdovcu-evo.html",
+   "uredjaj": "telefon/light",
+   "opis": "6 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.tb-tema 26x26",
+    "a 113x26",
+    "a 77x29",
+    "a 68x29",
+    "button.pa-ask 221x29",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-28T05:57:30Z"
+  },
+  {
+   "id": "f1d1a22de2",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "index.html",
+   "uredjaj": "telefon/dark",
+   "opis": "9 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.tb-tema 26x26",
+    "button.on 71x30",
+    "button 98x30",
+    "button 114x30",
+    "button 99x30",
+    "a 113x26",
+    "a 142x12",
+    "a 67x20"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-28T05:57:30Z"
+  },
+  {
+   "id": "794d889bf1",
+   "tezina": "upozorenje",
+   "vrsta": "dodir",
+   "stranica": "vesti/beograd-danas-bez-vode-radovi-na-mrezi-na-paliluli-i-vozdovcu-evo.html",
+   "uredjaj": "telefon/dark",
+   "opis": "6 premalih dugmadi/linkova za prst",
+   "detalji": [
+    "button.tb-tema 26x26",
+    "a 113x26",
+    "a 77x29",
+    "a 68x29",
+    "button.pa-ask 221x29",
+    "a 30x40"
+   ],
+   "novo": false,
+   "prvi_put": "2026-12-28T05:57:30Z"
+  }
+ ],
+ "brzina": {
+  "index.html": {
+   "telefon/light": 0.71,
+   "telefon/dark": 0.67,
+   "tablet/light": 1.19,
+   "tablet/dark": 1.24,
+   "racunar/light": 0.81
+  },
+  "najnovije.html": {
+   "telefon/light": 0.21,
+   "tablet/light": 0.42,
+   "racunar/light": 0.28
+  },
+  "beograd.html": {
+   "telefon/light": 0.22,
+   "tablet/light": 0.23,
+   "racunar/light": 0.29
+  },
+  "politika.html": {
+   "telefon/light": 0.26,
+   "tablet/light": 0.19,
+   "racunar/light": 0.26
+  },
+  "vesti/skupstina-srbije-danas-odrzava-javno-slusanje-o-cacilendu-u.html": {
+   "telefon/light": 0.34,
+   "tablet/light": 0.42,
+   "racunar/light": 0.29
+  },
+  "vesti/beograd-danas-bez-vode-radovi-na-mrezi-na-paliluli-i-vozdovcu-evo.html": {
+   "telefon/light": 0.19,
+   "telefon/dark": 0.22,
+   "tablet/light": 0.22,
+   "tablet/dark": 0.2,
+   "racunar/light": 0.25
+  }
+ },
+ "istorija": [
+  {
+   "vreme": "2026-12-28T06:01:37Z",
+   "kvar": 0,
+   "upozorenje": 7,
+   "novih": 0
+  },
+  {
+   "vreme": "2026-12-28T05:57:30Z",
+   "kvar": 0,
+   "upozorenje": 8,
+   "novih": 8
+  }
+ ]
+}
