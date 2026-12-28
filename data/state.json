@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://n1info.rs/biznis/ko-je-dejan-soskic-biografija/": "2026-12-23T02:22:42.581875+00:00",
-  "https://www.youtube.com/watch?v=BxvlNwSIvJU": "2026-12-23T02:22:42.581875+00:00",
   "https://www.telegraf.rs/vesti/srbija/4456550-u-toku-obuka-tehnickog-sastava-vs-za-odrzavanje-skolskih-aviona-v-54-lasta": "2026-12-23T02:37:32.881652+00:00",
   "https://www.telegraf.rs/vesti/svet/4456590-najmanje-tri-osobe-povredjene-u-ruskom-napadu-na-kijev": "2026-12-23T03:07:45.326888+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/257739/kurs-evra-danas-kursna-lista-nbs-za-23-decembar/vest": "2026-12-23T04:07:24.330772+00:00",
@@ -8812,7 +8810,9 @@
   "https://www.tanjug.rs/ekonomija/svet/309933/evropa-prvi-put-ove-grejne-sezone-pocela-da-dopunjava-zalihe-gasa-u-skladistima/vest": "2026-12-28T01:35:02.667533+00:00",
   "https://n1info.rs/vesti/saicic-osvojio-vise-glasova-nego-aleksandar-vucic-i-sns-sa-koalicionim-partnerima-na-parlamentarnim-izborima/": "2026-12-28T02:04:59.632561+00:00",
   "https://biznis.telegraf.rs/info-biz/4459135-talas-sajber-napada-tokom-praznika-pogodio-kinu-japan-i-druge-azijske-zemlje": "2026-12-28T02:04:59.632561+00:00",
-  "https://www.euronews.rs/svet/planeta/258382/protest-ucenika-u-juznoj-koreji-zbog-opoziva-sudije/vest": "2026-12-28T02:04:59.632561+00:00"
+  "https://www.euronews.rs/svet/planeta/258382/protest-ucenika-u-juznoj-koreji-zbog-opoziva-sudije/vest": "2026-12-28T02:04:59.632561+00:00",
+  "https://biznis.telegraf.rs/info-biz/4459167-duvan-se-od-2027-vraca-u-belgijske-supermarkete": "2026-12-28T02:34:52.686160+00:00",
+  "https://www.kurir.rs/sport/kosarka/10204425/trener-slovana-pohvalio-zvezdu-nakon-poraza": "2026-12-28T02:34:52.686160+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8820,12 +8820,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-27T11:17+00:00",
-   "novih": 5,
-   "ukupno": 17086,
-   "sekundi": 605.6
-  },
   {
    "vreme": "2026-12-27T11:34+00:00",
    "novih": 9,
@@ -9179,6 +9173,12 @@
    "novih": 0,
    "ukupno": 17386,
    "sekundi": 438.4
+  },
+  {
+   "vreme": "2026-12-28T02:43+00:00",
+   "novih": 0,
+   "ukupno": 17386,
+   "sekundi": 504.8
   }
  ],
  "licnosti_foto": {
@@ -9332,6 +9332,44 @@
   }
  },
  "videos": [
+  {
+   "id": "YK-zAHBtUJk",
+   "title": "Radomir Saičić: ceo prvi govor posle pobede na izborima",
+   "naslov": "Radomir Saičić: ceo prvi govor posle pobede na izborima",
+   "kanal": "Prestonica",
+   "published": "2026-12-28T02:31:25+00:00",
+   "thumb": "https://i.ytimg.com/vi/YK-zAHBtUJk/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Ceo prvi govor Radomira Saičića posle pobede na predsedničkim izborima 27. decembra 2026, na srpskom, sa titlovima reč po reč.",
+   "tekst": [
+    "Ceo prvi govor Radomira Saičića posle pobede na predsedničkim izborima 27. decembra 2026, na srpskom, sa titlovima reč po reč. Govorio je o mladima, susedima i regionu, Skupštini i vladi, tragediji u Bariču i o onima koji nisu glasali za njega."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "radomir-saicic-ceo-prvi-govor-posle-pobede-na-izborima-yk-zahbtujk"
+  },
+  {
+   "id": "4mI-Wv9SB0Y",
+   "title": "Saičić pobedio u prvom krugu, podaci RIK-a: 85 % glasova",
+   "naslov": "Saičić pobedio u prvom krugu, podaci RIK-a: 85 % glasova",
+   "kanal": "Prestonica",
+   "published": "2026-12-28T02:28:01+00:00",
+   "thumb": "https://i.ytimg.com/vi/4mI-Wv9SB0Y/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Radomir Saičić pobedio je na predsedničkim izborima u prvom krugu, sa 84,71 odsto glasova posle obrađenih 98 odsto biračkih mesta (RIK, 28. decembar u 2.54). Rezultati nisu konačni i RIK još nije proglasio pobednika.",
+   "tekst": [
+    "Radomir Saičić pobedio je na predsedničkim izborima u prvom krugu, sa 84,71 odsto glasova posle obrađenih 98 odsto biračkih mesta (RIK, 28. decembar u 2.54). Rezultati nisu konačni i RIK još nije proglasio pobednika. Izlaznost je oko 32 odsto. Pogledajte rezultate po regionima, izjave iz izborne noći i šta sledi."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "saicic-pobedio-u-prvom-krugu-podaci-rik-a-85-glasova-4mi-wv9sb0y"
+  },
   {
    "id": "Z4MkBExN_YU",
    "title": "Izveštaj o reviziji biračkog spiska i… | Treća sednica odbora za pravosuđe i upravu, 24. 12. 2026.",
@@ -12552,45 +12590,6 @@
    "skip": false,
    "viewers": null,
    "slug": "rasuo-rvali-smo-se-sa-administracijom-za-biracki-spisak--vmvlmvz3su"
-  },
-  {
-   "id": "GxHS8rJ6X1U",
-   "title": "Paunović: Adrese 00 najveći problem, ali bez zadnje namere | Skupština",
-   "naslov": "Paunović: Adrese 00 najveći problem, ali bez zadnje namere | Skupština",
-   "kanal": "Prestonica",
-   "published": "2026-12-24T12:13:11+00:00",
-   "thumb": "https://i.ytimg.com/vi/GxHS8rJ6X1U/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Ministarka državne uprave i lokalne samouprave Snežana Paunović odgovarala je na skupštinskom Odboru za pravosuđe na pitanje o biračima upisanim na adresama sa oznakom 00.",
-   "tekst": [
-    "Ministarka državne uprave i lokalne samouprave Snežana Paunović odgovarala je na skupštinskom Odboru za pravosuđe na pitanje o biračima upisanim na adresama sa oznakom 00. Rekla je da je to najveći problem pred postavljanjem aktuelnog biračkog spiska, ali da nije posledica bilo čije zadnje namere, već neažuriranog registra, pre svega u Republičkom geodetskom zavodu. Pitanje je postavljeno u raspravi o izveštaju Komisije za reviziju biračkog spiska.",
-    "Izvor: prenos Narodne skupštine Republike Srbije, 24. decembar 2026."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "paunovic-adrese-00-najveci-problem-ali-bez-zadnje-namere-gxhs8rj6x1u"
-  },
-  {
-   "id": "g7WumyqW9WI",
-   "title": "SNIMAK – TREĆA SEDNICA ODBORA: Treća sednica Odbora za… | Narodna skupština, 24. 12. 2026.",
-   "naslov": "SNIMAK – TREĆA SEDNICA ODBORA: Treća sednica Odbora za… | Narodna skupština, 24. 12. 2026.",
-   "kanal": "Prestonica",
-   "published": "2026-12-24T11:59:18+00:00",
-   "thumb": "https://i.ytimg.com/vi/g7WumyqW9WI/maxresdefault.jpg",
-   "live": "upcoming",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Uživo: Narodna skupština, 24. 12. 2026. u 12:59. Treća sednica Odbora za dijasporu i Srbe u regionu.",
-   "tekst": [
-    "Uživo: Narodna skupština, 24. 12. 2026. u 12:59. Treća sednica Odbora za dijasporu i Srbe u regionu."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "uzivo-treca-sednica-odbora-treca-sednica-odbora-za-g7wumyqw9wi"
   }
  ],
  "_novi_snimci": false,
@@ -12726,23 +12725,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "bibislav": {
     "since_id": "2137309891412779334",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "savomanojlovic": {
     "since_id": "2137257252239163900",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "zdravkoponos": {
     "since_id": "2134972393378484514",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "pavlegrbovic": {
     "since_id": "2137330500557812185",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "avucic": {
     "since_id": "2137307810736267466",
@@ -12758,7 +12757,7 @@
    },
    "sns_srbija": {
     "since_id": "2137276392924447143",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "vlada_srbije": {
     "since_id": null,
@@ -12818,7 +12817,7 @@
    },
    "acasapic": {
     "since_id": "2137143602153132268",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "borkostef": {
     "since_id": "2136473810870153632",
@@ -12830,11 +12829,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2137279505567990264",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "boristadic58": {
     "since_id": "2137278007916012012",
@@ -12842,15 +12841,15 @@
    },
    "srdjanmil037": {
     "since_id": "2137217191736967333",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "zoranlutovac": {
     "since_id": "2137193751097569325",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "pajticbojan": {
     "since_id": "2135031117182894304",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "n_zelenovic": {
     "since_id": "2137285087565926844",
@@ -12858,35 +12857,35 @@
    },
    "boskoobradovic": {
     "since_id": "2136109117542441285",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "sasaradulovich": {
     "since_id": "2137184876264652874",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "zaklina_prva": {
     "since_id": "2136795153180278962",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "stevanoccrp": {
     "since_id": "2135724913881235503",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "igorbrakus": {
     "since_id": "2137217899374739916",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "radoholicar": {
     "since_id": "2137325359536460284",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "borakonj": {
     "since_id": "2137366962527412346",
@@ -12894,7 +12893,7 @@
    },
    "narodnipokrets": {
     "since_id": "2137288486411464717",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "direktnors": {
     "since_id": "2137267276562969021",
@@ -12906,23 +12905,23 @@
    },
    "veceivan": {
     "since_id": "2137119122454720860",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "repjoewilson": {
     "since_id": "2137336094891049312",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "jugoslavcosic": {
     "since_id": "2135778113749500332",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "tvnova_s": {
     "since_id": "2137262333302821332",
@@ -13014,7 +13013,7 @@
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -13034,55 +13033,55 @@
    },
    "tahirtblo": {
     "since_id": "2137238950376776184",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "brandonbutch": {
     "since_id": "2135562399868489860",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "blokadahf": {
     "since_id": null,
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "blokada_mfub": {
     "since_id": "2137232294393926106",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "blokadamatf": {
     "since_id": "2137278891173544427",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "blokadaraf": {
     "since_id": "2137301650154848710",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "mz_novog_sada": {
     "since_id": "2137296154391986280",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "platformazasrb": {
     "since_id": "2137205163353854137",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "_m_a_r_i_j_a_a_": {
     "since_id": "2137310138163675405",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "0xlooopy": {
     "since_id": "2137343818655572189",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    },
    "nismoisti_x": {
     "since_id": "2137216191123112425",
-    "t": 1798420890.7225728
+    "t": 1798425327.635936
    }
   },
   "posts": [
@@ -25691,96 +25690,6 @@
   "t:sava centar": {
    "t": 1798043972.3882504,
    "items": []
-  },
-  "kvalitet:https://images.unsplash.com/photo-1546593064-053d21199be1?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8c25vd3klMjBtb3VudGFpbiUyMHZpbGxhZ2UlMjB3aW50ZXIlMjBob2xpZGF5fGVufDF8MHx8fDE3OTY2MjAwNTl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797819681.4383519,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1199,
-    "ostrina": 2569.1,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Angel%2C_Louis_Armstrong_%282002%29%2C_Blok_45%2C_Novi_Beograd.jpg/1920px-Angel%2C_Louis_Armstrong_%282002%29%2C_Blok_45%2C_Novi_Beograd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
-   "t": 1797819681.97615,
-   "q": {
-    "ok": true,
-    "w": 1920,
-    "h": 1440,
-    "ostrina": 6062.9,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://images.unsplash.com/photo-1554068865-24cecd4e34b8?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwcGxheWVyJTIwc2VydmUlMjBtYXRjaHxlbnwxfDB8fHwxNzk2NjIwMDc2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797819682.1454418,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 661.0,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://images.unsplash.com/flagged/photo-1550413231-202a9d53a331?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBzdHJpa2VyJTIwaW5qdXJlZCUyMHN0YWRpdW18ZW58MXwwfHx8MTc5NjYyMDAxM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797819682.2488384,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 10391.1,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://images.unsplash.com/photo-1626003573503-2e088d82c647?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGFyZW5hJTIwZ2FtZSUyMGluanVyeXxlbnwxfDB8fHwxNzk2NjE5MTI4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797819682.3800848,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 4609.3,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://images.unsplash.com/photo-1639335875048-a14e75abc083?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8d2F0ZXIlMjBwaXBlJTIwcmVwYWlyJTIwc3RyZWV0JTIwd29ya3N8ZW58MXwwfHx8MTc5NjYxODIyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797819682.657591,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 1365.8,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://images.unsplash.com/photo-1590763022911-5a8a716cc082?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8d29tYW4lMjBtb3RvcmN5Y2xlJTIwcmlkZXIlMjBJcmFufGVufDF8MHx8fDE3OTY2MTgyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797819682.7743742,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 2878.3,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://images.unsplash.com/photo-1546512347-b93b3f59e231?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y2hpbGRyZW4lMjBOZXclMjBZZWFyJTIwZ2lmdCUyMHBhY2thZ2VzfGVufDF8MHx8fDE3OTY2MTczNTZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797819683.2337239,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 1827.7,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://images.unsplash.com/photo-1768385592680-9c6572088ac5?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZnJvc3QlMjB3aW50ZXIlMjBtb3JuaW5nJTIwcm9hZHxlbnwxfDB8fHwxNzk2NjE3MzQzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797819683.617776,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 546.5,
-    "razlog": ""
-   }
   },
   "t:val d izer": {
    "t": 1797824239.1069155,
@@ -89899,7 +89808,7 @@
   "yt": "LiC7PtzgKA4",
   "live": "none",
   "naslov": "Konferencija za novinare narodne poslanice prof. dr Aleksandre Ilić 24.12.2026.",
-  "provereno": "2026-12-28T02:21:04.765084+00:00",
+  "provereno": "2026-12-28T02:36:35.946149+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-24T21:33:57+00:00",
@@ -89946,46 +89855,6 @@
    ],
    "slug": "zoran-djajic-moramo-da-rasformiramo-bia-i-rts-yrq6c-n7gbc",
    "spektar": "desnica"
-  },
-  "vtyd_9itEoc": {
-   "id": "vtyd_9itEoc",
-   "title": "Četrdeset pet minuta opšteg HAOSA, voditeljka ne može da završi emisiju!",
-   "kanal": "Kurir",
-   "published": "2026-12-04T11:00:23+00:00",
-   "naslov": "Voditeljka ne može da završi emisiju zbog opšteg haosa u studiju",
-   "opis": "Snimak sa kanala Kurir televizije, čiji naslov navodi da je haos trajao četrdeset pet minuta i da voditeljka nije mogla da završi emisiju. Opis sadrži samo linkove ka emisijama i sajtu Kurira.",
-   "tekst": [
-    "Prema naslovu snimka, u emisiji Kurir televizije vladao je opšti haos u trajanju od četrdeset pet minuta, zbog čega voditeljka nije mogla da privede emisiju kraju.",
-    "Iz opisa se ne vidi o kojoj je emisiji reč, ko su učesnici niti šta je izazvalo nered."
-   ],
-   "rubrika": "mediji",
-   "oznake": [
-    "Kurir televizija",
-    "Kurir",
-    "TV emisija"
-   ],
-   "slug": "voditeljka-ne-moze-da-zavrsi-emisiju-zbog-opsteg-haosa-u-vtyd-9iteoc",
-   "spektar": "vlast"
-  },
-  "OVFWCL3sMG0": {
-   "id": "OVFWCL3sMG0",
-   "title": "Glasan, temperamentan, neukrotiv - takvog Dragana J. Vučićevića poznaje javnost!",
-   "kanal": "Informer",
-   "published": "2026-12-04T10:57:57+00:00",
-   "naslov": "Dragan J. Vučićević kako ga javnost poznaje: glasan, temperamentan, neukrotiv",
-   "opis": "Informer TV u snimku predstavlja Dragana J. Vučićevića kao glasnog, temperamentnog i neukrotivog, onako kako ga, prema naslovu, poznaje javnost. Opis sadrži samo podatke o gledanju Informer TV-a.",
-   "tekst": [
-    "Snimak je objavljen na kanalu Informera i u naslovu Dragana J. Vučićevića opisuje kao glasnog, temperamentnog i neukrotivog.",
-    "Opis ne navodi povod snimka niti detalje o tome šta se u njemu prikazuje."
-   ],
-   "rubrika": "mediji",
-   "oznake": [
-    "Dragan J. Vučićević",
-    "Informer",
-    "Informer TV"
-   ],
-   "slug": "dragan-j-vucicevic-kako-ga-javnost-poznaje-glasan-ovfwcl3smg0",
-   "spektar": "vlast"
   },
   "Ymh82u3XxGk": {
    "id": "Ymh82u3XxGk",
@@ -151857,6 +151726,34 @@
    ],
    "rubrika": "politika",
    "slug": "izvestaj-o-reviziji-birackog-spiska-i-treca-sednica-odbora-z4mkbexn-yu",
+   "spektar": "centar"
+  },
+  "YK-zAHBtUJk": {
+   "id": "YK-zAHBtUJk",
+   "title": "Radomir Saičić: ceo prvi govor posle pobede na izborima",
+   "kanal": "Prestonica",
+   "published": "2026-12-28T02:31:25+00:00",
+   "naslov": "Radomir Saičić: ceo prvi govor posle pobede na izborima",
+   "opis": "Ceo prvi govor Radomira Saičića posle pobede na predsedničkim izborima 27. decembra 2026, na srpskom, sa titlovima reč po reč.",
+   "tekst": [
+    "Ceo prvi govor Radomira Saičića posle pobede na predsedničkim izborima 27. decembra 2026, na srpskom, sa titlovima reč po reč. Govorio je o mladima, susedima i regionu, Skupštini i vladi, tragediji u Bariču i o onima koji nisu glasali za njega."
+   ],
+   "rubrika": "politika",
+   "slug": "radomir-saicic-ceo-prvi-govor-posle-pobede-na-izborima-yk-zahbtujk",
+   "spektar": "centar"
+  },
+  "4mI-Wv9SB0Y": {
+   "id": "4mI-Wv9SB0Y",
+   "title": "Saičić pobedio u prvom krugu, podaci RIK-a: 85 % glasova",
+   "kanal": "Prestonica",
+   "published": "2026-12-28T02:28:01+00:00",
+   "naslov": "Saičić pobedio u prvom krugu, podaci RIK-a: 85 % glasova",
+   "opis": "Radomir Saičić pobedio je na predsedničkim izborima u prvom krugu, sa 84,71 odsto glasova posle obrađenih 98 odsto biračkih mesta (RIK, 28. decembar u 2.54). Rezultati nisu konačni i RIK još nije proglasio pobednika.",
+   "tekst": [
+    "Radomir Saičić pobedio je na predsedničkim izborima u prvom krugu, sa 84,71 odsto glasova posle obrađenih 98 odsto biračkih mesta (RIK, 28. decembar u 2.54). Rezultati nisu konačni i RIK još nije proglasio pobednika. Izlaznost je oko 32 odsto. Pogledajte rezultate po regionima, izjave iz izborne noći i šta sledi."
+   ],
+   "rubrika": "politika",
+   "slug": "saicic-pobedio-u-prvom-krugu-podaci-rik-a-85-glasova-4mi-wv9sb0y",
    "spektar": "centar"
   }
  },
