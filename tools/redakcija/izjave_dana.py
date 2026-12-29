@@ -9,7 +9,7 @@ Pravila ugrađena u šablon:
   "širokoj pozadini" = isti snimak zamućen i zatamnjen preko celog ekrana (Daniel: "da mu da široko pozadinu").
 - Brend iz brend.py (boje, Inter, logotip, MX 150 / SAFE_RIGHT 870 u 9:16, safe zone IG i YouTube).
 - Titl dva reda (PRAVILA-VIZUAL 3), ime i funkcija govornika, "IZVOR: <zvaničan nalog>" u kadru.
-- Zvuk: original govornika, svaki isečak izjednačen pa ceo video loudnorm -14 LUFS (IG/YT standard).
+- Zvuk: original govornika sa stišanim šumom (zvuk.py, 29.12.2026; reči se ne menjaju), svaki isečak izjednačen pa ceo video loudnorm -14 LUFS (IG/YT standard).
 
 Upotreba: python3 izjave_dana.py spec.json
 spec = {
@@ -32,6 +32,7 @@ spec = {
      "titl": [{"a": 12.0, "b": 18.2, "t": "..."}, ...],   # vremena u fajlu; ili "tekst": "..." (raspodela po rečima)
      "naslov": "Gde je otišlo 379 miliona?",   # 9:16 vest: kratak citat govornika kao naslov (njegove reči)
      "kratko": "NPS",                         # 9:16 vest: stranka/funkcija kratko uz ime (inače funkcija)
+     "ocisti_zvuk": true,                     # opciono: false kad su skandiranje, aplauz ili buka deo vesti
      "dno": 765, "fokus": [0.65, 0.29]}       # opciono: traka kanala od y px u izvoru; ručno lice (0..1)
   ]
 }
@@ -712,6 +713,23 @@ def filtri_pozadine(R, sw, sh, fx=0.5):
     return bg + fg, y
 
 
+def zvuk_isecka(isecak, t0, t1, tmp, i, ulazi):
+    """Očišćen govor kao dodatni ulaz (Daniel 29.12.2026); "ocisti_zvuk": false u isečku zadržava originalan zvuk."""
+    wav = os.path.join(tmp, f"zvuk_{i}.wav")
+    if isecak.get("ocisti_zvuk", True) is False:
+        return 0, []
+    if not os.path.exists(wav):
+        try:
+            import zvuk
+            wav = zvuk.ocisti(isecak["video"], t0, t1, tmp, f"zvuk_{i}")
+        except Exception as e:
+            print(f"zvuk: original ({e})", flush=True)
+            wav = None
+    if not wav:
+        return 0, []
+    return sum(1 for x in ulazi if x == "-i"), ["-i", wav]
+
+
 def _render_isecak_stari(R, sp, isecak, i, n, tmp, out):
     sw, sh = probe(isecak["video"])
     t0, t1 = float(isecak["od"]), float(isecak["do"])
@@ -733,7 +751,9 @@ def _render_isecak_stari(R, sp, isecak, i, n, tmp, out):
     last = "u0"
     nb = "0x0d1730"
     fc += f";[{last}]fade=t=in:st=0:d=0.25:color={nb},fade=t=out:st={max(0, dur - 0.25):.2f}:d=0.25:color={nb},format=yuv420p[v]"
-    fc += f";[0:a]aresample=48000,afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.3):.2f}:d=0.3,loudnorm=I=-16:TP=-2:LRA=9[au]"
+    zi, zu = zvuk_isecka(isecak, t0, t1, tmp, i, ulazi)
+    ulazi += zu
+    fc += f";[{zi}:a]aresample=48000,afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.3):.2f}:d=0.3,loudnorm=I=-16:TP=-2:LRA=9[au]"
     run(["ffmpeg", "-loglevel", "error", "-y"] + ulazi + ["-filter_complex", fc, "-map", "[v]", "-map", "[au]"] + kodek(dur) + [out])
 
 
@@ -920,7 +940,9 @@ def render_isecak_vest(R, sp, isecak, i, n, tmp, out):
           + f"[s2][4:v]overlay=0:{titl_y - pad}:eof_action=pass[u0]")
     nb = "0x0d1730"
     fc += f";[u0]fade=t=in:st=0:d=0.25:color={nb},fade=t=out:st={max(0, dur - 0.25):.2f}:d=0.25:color={nb},format=yuv420p[v]"
-    fc += f";[0:a]aresample=48000,afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.3):.2f}:d=0.3,loudnorm=I=-16:TP=-2:LRA=9[au]"
+    zi, zu = zvuk_isecka(isecak, t0, t1, tmp, i, ulazi)
+    ulazi += zu
+    fc += f";[{zi}:a]aresample=48000,afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 0.3):.2f}:d=0.3,loudnorm=I=-16:TP=-2:LRA=9[au]"
     run(["ffmpeg", "-loglevel", "error", "-y"] + ulazi + ["-filter_complex", fc, "-map", "[v]", "-map", "[au]"] + kodek(dur) + [out])
 
 
