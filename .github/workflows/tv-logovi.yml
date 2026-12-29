@@ -25,14 +25,23 @@ jobs:
           fi
           # samo napusteni isecci filma (vlasnik posla je potvrdio): isecak.py za ova dva snimka i njihovi potomci
           cd /opt/prestonica/tv; date
-          docker compose exec -T tv python3 - <<'PY'
-          import os,requests
-          for m in ("claude-haiku-5-5","claude-sonnet-5-5"):
-              r=requests.post("https://api.anthropic.com/v1/messages",headers={"x-api-key":os.environ.get("ANTHROPIC_API_KEY",""),"anthropic-version":"2023-06-01"},json={"model":m,"max_tokens":16,"messages":[{"role":"user","content":"ok"}]},timeout=30)
-              e=(r.json().get("error") or {}); print(m,r.status_code,str(e.get("message"))[:120])
+          docker compose logs --since 100m videoteka 2>&1 </dev/null | grep -a "Videoteka" | cut -c1-260 | tail -12
+          docker compose exec -T videoteka python3 - <<'PY'
+          import json,glob,os
+          import videoteka as V
+          st=V.ucitaj() if hasattr(V,"ucitaj") else {}
+          def nadji(o):
+              if isinstance(o,dict):
+                  if "remFNy_e1hU" in json.dumps(list(o.values()),default=str)[:3000] and "status" in o: return o
+                  for v in o.values():
+                      r=nadji(v)
+                      if r: return r
+              if isinstance(o,list):
+                  for v in o:
+                      r=nadji(v)
+                      if r: return r
+          x=nadji(st) or {}
+          print({k:(v if len(str(v))<400 else str(v)[:400]) for k,v in x.items()})
           PY
-          echo "== poslednje greske 400"; docker compose logs --since 3h tv videoteka 2>&1 </dev/null | grep -a "api.anthropic.com" | cut -c1-120 | tail -3
-          echo "== tv"; docker compose logs --since 75m tv 2>&1 </dev/null | grep -aE "INFO X:|X uživo|Naslov prenosa|Događaji|Snimam|više nije" | cut -c1-190 | tail -20
-          echo "== videoteka"; docker compose logs --since 3h videoteka 2>&1 </dev/null | grep -a "Videoteka" | cut -c1-190 | tail -8
           free -m | sed -n 2,3p
           KRAJ
