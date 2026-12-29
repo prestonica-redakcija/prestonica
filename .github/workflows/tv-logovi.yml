@@ -25,23 +25,6 @@ jobs:
           fi
           # samo napusteni isecci filma (vlasnik posla je potvrdio): isecak.py za ova dva snimka i njihovi potomci
           cd /opt/prestonica/tv; date
-          docker compose logs --since 100m videoteka 2>&1 </dev/null | grep -a "Videoteka" | cut -c1-260 | tail -12
-          docker compose exec -T videoteka python3 - <<'PY'
-          import json,glob,os
-          import videoteka as V
-          st=V.ucitaj() if hasattr(V,"ucitaj") else {}
-          def nadji(o):
-              if isinstance(o,dict):
-                  if "remFNy_e1hU" in json.dumps(list(o.values()),default=str)[:3000] and "status" in o: return o
-                  for v in o.values():
-                      r=nadji(v)
-                      if r: return r
-              if isinstance(o,list):
-                  for v in o:
-                      r=nadji(v)
-                      if r: return r
-          x=nadji(st) or {}
-          print({k:(v if len(str(v))<400 else str(v)[:400]) for k,v in x.items()})
-          PY
-          free -m | sed -n 2,3p
+          docker compose exec -T videoteka sh -c 'S=/data/videoteka/rad/remFNy_e1hU; D=/data/videoteka/gotovo/remFNy_e1hU; ls -la $S | cut -c1-120; mkdir -p $D; for f in plan.json titlovi.json whisper.jsonl; do [ -f $S/$f ] && cp -n $S/$f $D/; done; ls -la $D' </dev/null
+          docker compose logs --since 20m videoteka 2>&1 </dev/null | grep -a "Videoteka" | cut -c1-260 | tail -6
           KRAJ
