@@ -35,5 +35,7 @@ jobs:
           echo "gasenja od 20:28:"; journalctl -k --since "2026-12-28 19:28:00" --no-pager | grep -a "Killed process" | cut -c1-130
           cd /opt/prestonica/tv; python3 -c "import json;s=json.load(open('podaci/stanje.json'));d=s.get('dogadjaj') or {};print('stanje',s.get('stanje'),(d.get('naslov') or '')[:70],d.get('snimak'))"
           tail -2 podaci/odlozeno-postavljanje.log
+          echo "log videoteke"; docker compose logs --since 9h videoteka 2>&1 </dev/null | grep -avE "h264|PPS" | cut -c1-190 | tail -25
+          echo "broj padova dela programa"; docker compose logs --since 9h tv 2>&1 </dev/null | grep -aE "je stao|restartujem|LOŠE" | cut -c1-150 | tail -15
           docker compose logs --since 35m tv 2>&1 </dev/null | grep -aE "je stao|Čuvar (slike|zvuka)" | cut -c1-150 | tail -12
           KRAJ
