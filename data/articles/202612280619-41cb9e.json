@@ -37,7 +37,7 @@
   "temperatura danas srbija"
  ],
  "published": "2026-12-28T05:19:53.554080+00:00",
- "updated": "2026-12-28T23:20:28.501530+00:00",
+ "updated": "2026-12-29T00:06:13.215597+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -74,6 +74,12 @@
    "url": "https://nova.rs/magazin/vremenska-prognoza/vremenska-prognoza-za-utorak-29-decembar-2026-danas-suncano-temperatura-do-13-stepeni/",
    "title": "Vremenska prognoza za utorak 29. decembar 2026: Danas sunčano, temperatura do 13 stepeni",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/danas-suncano-temperatura-do-13-stepeni/",
+   "title": "Danas sunčano, temperatura do 13 stepeni",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -82,7 +88,8 @@
   "Ujutru mraz, tokom dana uglavnom suvo: Najviša dnevna do 10 °C",
   "U Srbiji danas oblačno i suvo, temperatura do 10 stepeni",
   "Vremenska prognoza za ponedeljak, 28. decembar: Oblačno i suvo, do 10 stepeni",
-  "Vremenska prognoza za utorak 29. decembar 2026: Danas sunčano, temperatura do 13 stepeni"
+  "Vremenska prognoza za utorak 29. decembar 2026: Danas sunčano, temperatura do 13 stepeni",
+  "Danas sunčano, temperatura do 13 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -117,8 +124,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-28T23:20:28.501530+00:00",
  "verzija": 2
 }
