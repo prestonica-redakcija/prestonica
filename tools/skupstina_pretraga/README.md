@@ -29,6 +29,10 @@ Zahteva: `pip install faster-whisper spylls pyyaml pillow numpy`, `ffmpeg`, `gh`
    `izvor: nas`. `pomeraj` = YouTube vreme minus vreme našeg snimka: zvuk YouTube verzije (`tv_isecak.sh zvuk <YouTube id>`) se uporedi sa
    `zvuk.m4a` na bar 10 mesta od početka do kraja (`pretraga.py pomeraj <folder> <zvuk YouTube verzije>`). Videoteka seče pauze, pa
    `pomeraj` tada ima po red za svaki deo: `[[od sekunde, pomeraj], …]`.
+   Kad YouTube traži potvrdu da server nije bot, zvuk našeg javnog snimka daje vidIQ (`extract_audio`, 1 kredit).
+   Zvuk sa servera ume da ima rupe, pa vreme prepisa zavisi od toga kako je isečen (22.12. razlika 6 s u drugom delu). Zato na kraju
+   prepiši 8-10 kratkih delova NOVOG snimka i uporedi vreme reči sa podacima: dozvoljeno je do 0,3 s.
+   `kraj` (neobavezno): sekunda našeg snimka do koje ide završna verzija; izjave posle toga ne ulaze.
 7. `pretraga.py slicice <folder>` (samo ako ima mp4 delova sa imenom `…-<od>-<do>.mp4`) i `pretraga.py pregled <folder>`: slika za potvrdu.
 8. Danielu ide slika i kartica: ko govori, od kog minuta, šta nije sigurno. Opcije: „Potvrđujem sve“, „Ima greška“, „Ne objavljuj ovu sednicu“.
 9. Posle potvrde: `pretraga.py izvezi <folder> <datum potvrde>`, `python3 tests/test_pretraga_skupstine.py`, pa na `main`.
