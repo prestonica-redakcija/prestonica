@@ -26,14 +26,23 @@ jobs:
           # samo napusteni isecci filma (vlasnik posla je potvrdio): isecak.py za ova dva snimka i njihovi potomci
           cd /opt/prestonica/tv; date
           docker compose exec -T tv python3 - <<'PY'
-          import os,requests
-          for m in ("claude-haiku-5-5","claude-sonnet-5-5"):
-              r=requests.post("https://api.anthropic.com/v1/messages",headers={"x-api-key":os.environ.get("ANTHROPIC_API_KEY",""),"anthropic-version":"2023-06-01"},json={"model":m,"max_tokens":16,"messages":[{"role":"user","content":"ok"}]},timeout=30)
-              e=(r.json().get("error") or {}); print(m,r.status_code,e.get("type"),str(e.get("message"))[:300])
+          import os,json,requests,glob,re
+          from datetime import datetime
+          from pathlib import Path
+          def tok(m,t):
+              r=requests.post("https://api.anthropic.com/v1/messages/count_tokens",headers={"x-api-key":os.environ.get("ANTHROPIC_API_KEY",""),"anthropic-version":"2023-06-01"},json={"model":m,"messages":[{"role":"user","content":t}]},timeout=30)
+              return r.json().get("input_tokens") if r.status_code==200 else str((r.json().get("error") or {}).get("message"))[:90]
+          for f in sorted(glob.glob("/data/snimak/*/prepis.jsonl")):
+              R=[json.loads(l) for l in open(f) if l.strip()]
+              if not R: continue
+              d=datetime.fromtimestamp(os.path.getmtime(f)).strftime("%d.%m %H:%M")
+              t="\n".join("[00:00] "+r["tekst"] for r in R if r["tekst"])
+              print(d,Path(f).parent.name[:40],"min",round(R[-1]["do"]/60),"blokova",len(R),"znakova",len(t),"tokeni 20k zn:",tok("claude-sonnet-5-5",t[:20000]) if len(t)>20000 else "")
+          for f in sorted(glob.glob("/data/dnevnik/*/*.json"))[-8:]+sorted(glob.glob("/data/dnevnik/*.json"))[-8:]:
+              print(f,os.path.getsize(f))
           PY
-          echo "== prve i poslednje greske"; docker compose logs --since 14h -t tv 2>&1 </dev/null | grep -a "api.anthropic.com" | cut -c1-200 > /tmp/a400; wc -l < /tmp/a400; head -3 /tmp/a400; tail -1 /tmp/a400
-          docker compose logs --since 14h videoteka 2>&1 </dev/null | grep -aE "anthropic|Videoteka:.*(otprem|bez|gres|nije)" | cut -c1-200 | tail -12
-          grep -aE "X:|X u" /dev/null; docker compose logs --since 6h tv 2>&1 </dev/null | grep -aE "INFO X:|X uživo|WARNING" | cut -c1-200 | tail -12
-          free -m | sed -n 2,3p; ps -eo rss,etime,comm --sort=-rss | head -5
-          rm -f /tmp/a400
+          docker compose logs --since 48h tv 2>&1 </dev/null | grep -aE "INFO Dnevnik|Snimam (prenos|snimak)|više nije uživo|Claude bez|WARNING Rezime" | cut -c1-120 | sort | uniq | awk '{k=substr($0,1,16)} 1' | tail -70
+          echo "== rezimei/api ok"; docker compose logs --since 48h videoteka 2>&1 </dev/null | grep -aE "otpremljeno|prepis|Claude" | cut -c1-140 | tail -25
+          echo "== objave"; docker compose logs --since 48h objave 2>&1 </dev/null | cut -c1-140 | tail -15
+          docker compose exec -T videoteka sh -c 'ls -d /data/videoteka/* | head; find /data/videoteka -name "*.jsonl" -newermt "2026-12-27" -size +0 | xargs -r wc -c | tail -25' </dev/null
           KRAJ
