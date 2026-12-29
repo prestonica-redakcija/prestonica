@@ -62,24 +62,20 @@
  "hidden": false,
  "score_at_pub": 3.131,
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mihailo_Jovanovi%C4%87.JPG/1280px-Mihailo_Jovanovi%C4%87.JPG",
-  "credit": "Wikimedia Commons / autor / CC BY-SA 3.0 rs",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Mihailo_Jovanovi%C4%87.JPG",
-  "osoba": "Mihailo Jovanović",
+  "src": "foto/nemanjina-ulica.jpg",
+  "credit": "Wikimedia Commons / Jorge Franganillo / CC BY 4.0 (arhiva 2026)",
+  "ilustracija": true,
+  "local": true,
+  "link": "https://commons.wikimedia.org/wiki/File:Belgrade_-_Nemanjina.jpg",
+  "osoba": "",
   "kvalitet": {
    "ok": true,
    "w": 1280,
-   "h": 1524,
-   "ostrina": 2996.3,
+   "h": 768,
    "razlog": ""
   },
-  "alt": "Mihailo Jovanović: Kancelarija za IT i eUpravu nema veze sa esDnevnikom",
-  "fokus": [
-   0.468,
-   0.287
-  ]
+  "alt": "Zgrade državnih organa u Nemanjinoj ulici u Beogradu",
+  "fokus": null
  },
  "mediji": {
   "glavni": "jbcj6FRhsNM",
@@ -110,5 +106,6 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "zakljucano": true
 }
