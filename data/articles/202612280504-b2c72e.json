@@ -35,7 +35,7 @@
   "kurs dinara"
  ],
  "published": "2026-12-28T04:04:54.130205+00:00",
- "updated": "2026-12-29T04:38:16.965218+00:00",
+ "updated": "2026-12-29T07:38:19.799318+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -78,6 +78,18 @@
    "url": "https://www.espreso.co.rs/vesti/ekonomija/1637272/kurs-evra-za-danas-29-decembar-2026",
    "title": "Oglasili se iz Narodne banke Srbije: Evo šta se danas dešava sa kursom evra",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/310326/srednji-kurs-dinara-za-evro-danas-1174920-dinara/vest",
+   "title": "Srednji kurs dinara za evro danas 117,4920 dinara",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1685228/kursna-lista-29-decembar-ovo-danasnje-vrednosti-dinara-prema-evru-dolaru",
+   "title": "KURSNA LISTA ZA 29. DECEMBAR: Ovo su današnje vrednosti dinara prema evru i dolaru",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -87,7 +99,9 @@
   "Srednji kurs dinara za evro danas 117,6486 dinara, za dolar 110,1269",
   "Devizni kurs: Evro sutra 117,49 dinara",
   "Najnovija kursna lista NBS: Evo koliko danas vrede evro i dolar",
-  "Oglasili se iz Narodne banke Srbije: Evo šta se danas dešava sa kursom evra"
+  "Oglasili se iz Narodne banke Srbije: Evo šta se danas dešava sa kursom evra",
+  "Srednji kurs dinara za evro danas 117,4920 dinara",
+  "KURSNA LISTA ZA 29. DECEMBAR: Ovo su današnje vrednosti dinara prema evru i dolaru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -115,6 +129,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 5,
- "boost": 1.4
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }
