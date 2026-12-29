@@ -37,20 +37,11 @@ jobs:
           old=V.YT().api("GET","videos",params={"part":"snippet,status","id":Y})["items"][0]
           if not (D/"yt-staro.json").exists(): (D/"yt-staro.json").write_text(json.dumps(old,ensure_ascii=False,indent=1))
           print("STARI NASLOV",old["snippet"]["title"],old["status"]["privacyStatus"])
-          m=json.loads((D/"meta-novo.json").read_text())
-          for p in m["poglavlja"]: p["naslov"]=p["naslov"].replace("Bakarečev","Bakarecov").replace("Bakarecev","Bakarecov")
-          if not any(float(p["t"])>7420 for p in m["poglavlja"]): m["poglavlja"].append({"t":7430,"naslov":"Nastavak sednice"})
-          dan=V.datum(V.datetime.fromisoformat(x["pocetak"]))
-          o=V.opis_videa(x,kat,m,V.Mapa(bl),dan).replace("GOVORE\n","GOVORE (prva dva sata)\n").replace("naša grafika, imena govornika i poglavlja","naša grafika i poglavlja").replace("Bakarečev","Bakarecov")
-          n=(m["tema"]+" | "+m["dogadjaj"]+", "+dan)[:100]
           sn=old["snippet"]
-          tg=[str(t)[:30] for t in (m.get("oznake") or [])][:10]+[t for t in sn.get("tags",[])]
-          tg=list(dict.fromkeys(tg))
-          while len(",".join(tg))>450: tg.pop()
-          (D/"meta-novo.json").write_text(json.dumps(m,ensure_ascii=False,indent=1))
-          V.YT().api("PUT","videos",params={"part":"snippet"},json={"id":Y,"snippet":{"title":n,"description":o[:4900],"tags":tg,"categoryId":sn["categoryId"],"defaultLanguage":"sr","defaultAudioLanguage":"sr"}})
+          sn2={k2:sn[k2] for k2 in ("description","tags","categoryId","defaultLanguage","defaultAudioLanguage") if k2 in sn}
+          sn2["title"]="Pozorišta, Manasija i RTV | Četvrta sednica Odbora za kulturu i informisanje, 28. 12. 2026."
+          V.YT().api("PUT","videos",params={"part":"snippet"},json={"id":Y,"snippet":sn2})
           z=V.YT().api("GET","videos",params={"part":"snippet,status","id":Y})["items"][0]
-          print("SADA",z["snippet"]["title"],z["status"]["privacyStatus"],len(z["snippet"]["description"]),"POGLAVLJA" in z["snippet"]["description"], "https://prestonica.rs" in z["snippet"]["description"], len(o))
-          print([l for l in z["snippet"]["description"].split("\n") if "Bakarec" in l or "Nastavak" in l][-6:])
+          print("SADA",z["snippet"]["title"],z["status"]["privacyStatus"],len(z["snippet"]["description"]),len(z["snippet"].get("tags",[])))
           PY
           KRAJ
