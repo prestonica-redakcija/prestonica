@@ -25,6 +25,29 @@ jobs:
           fi
           # samo napusteni isecci filma (vlasnik posla je potvrdio): isecak.py za ova dva snimka i njihovi potomci
           cd /opt/prestonica/tv; date
-          docker compose exec -T videoteka sh -c 'S=/data/videoteka/rad/remFNy_e1hU; D=/data/videoteka/gotovo/remFNy_e1hU; ls -la $S | cut -c1-120; mkdir -p $D; for f in plan.json titlovi.json whisper.jsonl; do [ -f $S/$f ] && cp -n $S/$f $D/; done; ls -la $D' </dev/null
-          docker compose logs --since 20m videoteka 2>&1 </dev/null | grep -a "Videoteka" | cut -c1-260 | tail -6
+          docker compose exec -T videoteka python3 - <<'PY' 2>&1 | sed -E 's#(https?://)[^/@ ]+@#\1***@#g'
+          import json,sys,time
+          sys.path.insert(0,"/tv")
+          from pathlib import Path
+          import videoteka as V
+          I="remFNy_e1hU"; Y="M7dqooHJMqs"
+          k=V.konfig(); x=V.ucitaj()["v"][I]; kat=next(c for c in k["kategorije"] if c["id"]==x["kat"])
+          D=V.RAD/"gotovo"/I; plan=json.loads((D/"plan.json").read_text()); bl=[tuple(b) for b in plan["delovi"]]
+          print("prepis",x.get("prepis"),"delovi",bl)
+          old=V.YT().api("GET","videos",params={"part":"snippet,status","id":Y})["items"][0]
+          if not (D/"yt-staro.json").exists(): (D/"yt-staro.json").write_text(json.dumps(old,ensure_ascii=False,indent=1))
+          print("STARI NASLOV",old["snippet"]["title"],old["status"]["privacyStatus"])
+          ls=V.lokalni_snimak(I); print("lokalni",bool(ls[0]),ls[1])
+          reci=V.reci_lokalne(ls[0]) if ls[0] else []
+          print("lokalni prepis",len(reci),round(V.pokrivenost(reci,plan["izvor_s"]),2))
+          if V.pokrivenost(reci,plan["izvor_s"])<0.7:
+              t=Path("/tmp/prepis-"+I); t.mkdir(exist_ok=True)
+              reci=V.reci_youtube(I,t); print("youtube prepis",len(reci),round(V.pokrivenost(reci,plan["izvor_s"]),2))
+          if V.pokrivenost(reci,plan["izvor_s"])>=0.7:
+              im=V.IM.ucitaj(k); m=im.meta(V.opisi(x,kat,reci,bl,im))
+              (D/"meta-novo.json").write_text(json.dumps(m,ensure_ascii=False,indent=1))
+              dan=V.datum(V.datetime.fromisoformat(x["pocetak"]))
+              print("NOVI NASLOV",m["tema"],"|",m["dogadjaj"],dan)
+              print(V.opis_videa(x,kat,m,V.Mapa(bl),dan))
+          PY
           KRAJ
