@@ -19,6 +19,33 @@ log = logging.getLogger("prestonica")
 API = "https://api.x.com/2"
 
 
+def rezervni_token() -> str:
+    """Token za čitanje iz ključa za X objave (X_API_KEY, X_API_SECRET). To je drugi X projekat, sa svojim kreditom."""
+    k, t = os.environ.get("X_API_KEY", ""), os.environ.get("X_API_SECRET", "")
+    if not k or not t:
+        return ""
+    try:
+        r = requests.post("https://api.x.com/oauth2/token", auth=(k, t), data={"grant_type": "client_credentials"}, timeout=20)
+        return str(r.json().get("access_token") or "") if r.status_code == 200 else ""
+    except Exception as e:
+        log.warning("X rezervni ključ: %s", type(e).__name__)
+        return ""
+
+
+def _get(url: str, *, headers: dict, **kw):
+    """GET ka X-u. Kad je kredit portalovog ključa potrošen (402), čitanje jednom prelazi na ključ za objave
+    i na njemu ostaje do kraja kruga (zaglavlje se menja na mestu)."""
+    r = requests.get(url, headers=headers, **kw)
+    if r.status_code == 402 and not headers.get("X-Rezerva"):
+        headers["X-Rezerva"] = "1"
+        t = rezervni_token()
+        if t:
+            log.info("X: kredit portalovog ključa je potrošen, čitam ključem za objave")
+            headers["Authorization"] = f"Bearer {t}"
+            r = requests.get(url, headers=headers, **kw)
+    return r
+
+
 def _yaml() -> dict:
     path = ROOT / "config" / "x_nalozi.yaml"
     return (yaml.safe_load(path.read_text(encoding="utf-8")) or {}) if path.exists() else {}
@@ -63,7 +90,7 @@ def _following(cfg, state: dict, hdr: dict) -> None:
     if not handle or time.time() - st.get("pratim_t", 0) < float(xs.get("pratilac_svakih_sati", 24)) * 3600:
         return
     try:
-        r = requests.get(f"{API}/users/by/username/{handle}", headers=hdr, timeout=20)
+        r = _get(f"{API}/users/by/username/{handle}", headers=hdr, timeout=20)
         uid = (r.json().get("data") or {}).get("id")
         if not uid:
             log.warning("X: nalog portala @%s nije pronađen: %s", handle, r.text[:200])
@@ -73,7 +100,7 @@ def _following(cfg, state: dict, hdr: dict) -> None:
             params = {"max_results": 1000, "user.fields": "name"}
             if token:
                 params["pagination_token"] = token
-            r = requests.get(f"{API}/users/{uid}/following", params=params, headers=hdr, timeout=30)
+            r = _get(f"{API}/users/{uid}/following", params=params, headers=hdr, timeout=30)
             data = r.json()
             if r.status_code != 200:
                 log.warning("X: lista praćenih %s %s", r.status_code, str(data)[:200])
@@ -106,7 +133,7 @@ def _profiles(st: dict, accs: list[dict], ids: dict, hdr: dict, every_h: float) 
     due = [a["x"] for a in accs if ids.get(a["x"].lower()) and now - (prof.get(a["x"].lower()) or {}).get("t", 0) > every_h * 3600]
     for i in range(0, len(due), 100):
         try:
-            r = requests.get(f"{API}/users/by", params={"usernames": ",".join(due[i:i + 100]),
+            r = _get(f"{API}/users/by", params={"usernames": ",".join(due[i:i + 100]),
                              "user.fields": "profile_image_url,name"}, headers=hdr, timeout=20)
             if r.status_code != 200:
                 log.warning("X profili: %s %s", r.status_code, r.text[:200])
@@ -139,7 +166,7 @@ def fetch(cfg, state: dict) -> int:
     need = [a["x"] for a in accs if a["x"].lower() not in ids]
     for i in range(0, len(need), 100):
         try:
-            r = requests.get(f"{API}/users/by", params={"usernames": ",".join(need[i:i + 100]),
+            r = _get(f"{API}/users/by", params={"usernames": ",".join(need[i:i + 100]),
                              "user.fields": "profile_image_url,name"}, headers=hdr, timeout=20)
             data = r.json()
             for u in data.get("data") or []:
@@ -181,7 +208,7 @@ def fetch(cfg, state: dict) -> int:
         else:
             params["start_time"] = (now_utc() - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
         try:
-            r = requests.get(f"{API}/users/{ids[h]}/tweets", params=params, headers=hdr, timeout=20)
+            r = _get(f"{API}/users/{ids[h]}/tweets", params=params, headers=hdr, timeout=20)
             if r.status_code in (402, 403, 429):
                 log.warning("X: %s %s", r.status_code, r.text[:200])
                 break
