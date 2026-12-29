@@ -40,10 +40,12 @@ jobs:
           ls=V.lokalni_snimak(I); print("lokalni",bool(ls[0]),ls[1])
           reci=V.reci_lokalne(ls[0]) if ls[0] else []
           print("lokalni prepis",len(reci),round(V.pokrivenost(reci,plan["izvor_s"]),2))
-          if V.pokrivenost(reci,plan["izvor_s"])<0.7:
-              t=Path("/tmp/prepis-"+I); t.mkdir(exist_ok=True)
-              reci=V.reci_youtube(I,t); print("youtube prepis",len(reci),round(V.pokrivenost(reci,plan["izvor_s"]),2))
-          if V.pokrivenost(reci,plan["izvor_s"])>=0.7:
+          r=[]
+          for a,b,_ in reci:
+              if r and a-r[-1][1]<120: r[-1][1]=b
+              else: r.append([a,b])
+          print("pokriveno",[(V.hms(a),V.hms(b)) for a,b in r])
+          if reci:
               im=V.IM.ucitaj(k); m=im.meta(V.opisi(x,kat,reci,bl,im))
               (D/"meta-novo.json").write_text(json.dumps(m,ensure_ascii=False,indent=1))
               dan=V.datum(V.datetime.fromisoformat(x["pocetak"]))
