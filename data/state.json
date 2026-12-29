@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.kurir.rs/vesti/beograd/10200622/novogodisnji-program-u-sumicama": "2026-12-24T04:24:12.101183+00:00",
   "https://www.espreso.co.rs/vesti/beograd/1636317/iskljucenje-struje-za-24-decembar-2026": "2026-12-24T04:39:25.078967+00:00",
   "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-pre-podne-suncano-u-ostatku-dana-oblacno-temperatura-do-11-stepeni/": "2026-12-24T04:39:25.078967+00:00",
   "https://www.telegraf.rs/vesti/srbija/4457232-pre-podne-sunce-posle-podne-kisa-temperatura-od-0-do-11-c": "2026-12-24T04:39:25.078967+00:00",
@@ -8619,7 +8618,12 @@
   "https://www.telegraf.rs/vesti/srbija/4459893-ujutru-oblacno-uz-slabu-kisu-i-sneg-od-podneva-razvedravanje-najvisa-dnevna-do-13-stepeni": "2026-12-29T04:23:31.412297+00:00",
   "https://www.tanjug.rs/srbija/politika/310290/ambasadasvi-drzavljani-srbije-za-koje-ima-podataka-da-su-na-kubi-dobro-su-i-sigurni/vest": "2026-12-29T04:23:31.412297+00:00",
   "https://nova.rs/vesti/svet/ambasada-srbije-u-havani-svi-nasi-drzavljani-su-dobro/": "2026-12-29T04:23:31.412297+00:00",
-  "https://www.danas.rs/svet/ambasada-srbije-u-havani-drzavljani-srbije-na-kubi-na-sigurnom/": "2026-12-29T04:23:31.412297+00:00"
+  "https://www.danas.rs/svet/ambasada-srbije-u-havani-drzavljani-srbije-na-kubi-na-sigurnom/": "2026-12-29T04:23:31.412297+00:00",
+  "https://www.espreso.co.rs/vesti/ekonomija/1637272/kurs-evra-za-danas-29-decembar-2026": "2026-12-29T04:38:16.965218+00:00",
+  "https://www.espreso.co.rs/vesti/beograd/1637146/iskljucenje-struje-za-29-decembar-2026": "2026-12-29T04:38:16.965218+00:00",
+  "https://www.kurir.rs/vesti/beograd/10204735/bez-vode-danas-u-beogradu": "2026-12-29T04:38:16.965218+00:00",
+  "https://www.kurir.rs/zabava/zena/10198365/samo-1-sastojak-od-smrznute-pice-pravi-cudo-nevidjeno": "2026-12-29T04:38:16.965218+00:00",
+  "https://www.kurir.rs/vesti/srbija/10204821/aleksandar-kikanovic-trci-za-dusana-na-bozic": "2026-12-29T04:38:16.965218+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8627,12 +8631,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-28T12:03+00:00",
-   "novih": 6,
-   "ukupno": 17561,
-   "sekundi": 660.8
-  },
   {
    "vreme": "2026-12-28T12:16+00:00",
    "novih": 5,
@@ -8986,6 +8984,12 @@
    "novih": 1,
    "ukupno": 17856,
    "sekundi": 619.2
+  },
+  {
+   "vreme": "2026-12-29T04:45+00:00",
+   "novih": 2,
+   "ukupno": 17858,
+   "sekundi": 462.5
   }
  ],
  "licnosti_foto": {
@@ -12347,7 +12351,7 @@
    "slug": "pravda-za-srpske-zrtve-u-emisiji-tacka-balkana-na-tanjugu-yd7aiom2zj0"
   }
  ],
- "_novi_snimci": true,
+ "_novi_snimci": false,
  "x": {
   "ids": {
    "miikialeksic": "2591230740",
@@ -12480,23 +12484,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "bibislav": {
     "since_id": "2137692434872033733",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "savomanojlovic": {
     "since_id": "2137583868714586500",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "zdravkoponos": {
     "since_id": "2137502798988058814",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "pavlegrbovic": {
     "since_id": "2137686134733873424",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "avucic": {
     "since_id": "2137508017293668609",
@@ -12512,7 +12516,7 @@
    },
    "sns_srbija": {
     "since_id": "2137652309190463770",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "vlada_srbije": {
     "since_id": null,
@@ -12572,7 +12576,7 @@
    },
    "acasapic": {
     "since_id": "2137143602153132268",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "borkostef": {
     "since_id": "2136473810870153632",
@@ -12584,11 +12588,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2137464794890256599",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "boristadic58": {
     "since_id": "2137278007916012012",
@@ -12596,15 +12600,15 @@
    },
    "srdjanmil037": {
     "since_id": "2137560349679251599",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "zoranlutovac": {
     "since_id": "2137741015033516421",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "pajticbojan": {
     "since_id": "2135031117182894304",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "n_zelenovic": {
     "since_id": "2137640365515493833",
@@ -12612,35 +12616,35 @@
    },
    "boskoobradovic": {
     "since_id": "2137583384989675595",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "sasaradulovich": {
     "since_id": "2137492360292425922",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "zaklina_prva": {
     "since_id": "2137649078850773302",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "stevanoccrp": {
     "since_id": "2135724913881235503",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "igorbrakus": {
     "since_id": "2137217899374739916",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "radoholicar": {
     "since_id": "2137667918196621691",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "borakonj": {
     "since_id": "2137660571352739893",
@@ -12648,7 +12652,7 @@
    },
    "narodnipokrets": {
     "since_id": "2137611576240697536",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "direktnors": {
     "since_id": "2137613212573118533",
@@ -12656,7 +12660,7 @@
    },
    "crtars": {
     "since_id": "2137640344561078438",
-    "t": 1798513558.28628
+    "t": 1798519154.4151373
    },
    "veceivan": {
     "since_id": "2137531483606643141",
@@ -12680,11 +12684,11 @@
    },
    "tvnova_s": {
     "since_id": "2137660224462860522",
-    "t": 1798513558.28628
+    "t": 1798519154.4151373
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1798513558.28628
+    "t": 1798519154.4151373
    },
    "srdjan_nogo": {
     "since_id": "2137690950587580718",
@@ -12696,11 +12700,11 @@
    },
    "etfblokada": {
     "since_id": "2137625660525072507",
-    "t": 1798513558.28628
+    "t": 1798519154.4151373
    },
    "nastraninaroda": {
     "since_id": "2137658688156692891",
-    "t": 1798513558.28628
+    "t": 1798519154.4151373
    },
    "bcenzure": {
     "since_id": "2137647416861999439",
@@ -12768,7 +12772,7 @@
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -12788,55 +12792,55 @@
    },
    "tahirtblo": {
     "since_id": "2137599405159280648",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "brandonbutch": {
     "since_id": "2135562399868489860",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "blokadahf": {
     "since_id": "2137492602412769393",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "blokada_mfub": {
     "since_id": "2137232294393926106",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "blokadamatf": {
     "since_id": "2137278891173544427",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "blokadaraf": {
     "since_id": "2137636855369871596",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "mz_novog_sada": {
     "since_id": "2137602609309536437",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "platformazasrb": {
     "since_id": "2137626283576308112",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "_m_a_r_i_j_a_a_": {
     "since_id": "2137566072945496148",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "0xlooopy": {
     "since_id": "2137712297149964433",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    },
    "nismoisti_x": {
     "since_id": "2137216191123112425",
-    "t": 1798514475.1397266
+    "t": 1798519154.4151373
    }
   },
   "posts": [
@@ -25547,20 +25551,6 @@
   "t:sava centar": {
    "t": 1798043972.3882504,
    "items": []
-  },
-  "kvalitet:https://images.unsplash.com/photo-1713711437257-0232e837f40c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBzdHJpa2VyJTIwaW5qdXJ5JTIwcmVjb3Zlcnl8ZW58MXwwfHx8MTc5NzkxNDIzN3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797914238.1561868,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 422.6,
-    "razlog": ""
-   }
-  },
-  "fokus:https://images.unsplash.com/photo-1713711437257-0232e837f40c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBzdHJpa2VyJTIwaW5qdXJ5JTIwcmVjb3Zlcnl8ZW58MXwwfHx8MTc5NzkxNDIzN3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797914238.270923,
-   "f": null
   },
   "kvalitet:https://images.unsplash.com/photo-1593115057322-e94b77572f20?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y291cnQlMjBidWlsZGluZyUyMGdhdmVsfGVufDF8MHx8fDE3OTc5MTUxMjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1797915123.7287447,
@@ -73772,6 +73762,14 @@
     0.368,
     0.518
    ]
+  },
+  "medij:https://www.kurir.rs/vesti/beograd/10204735/bez-vode-danas-u-beogradu": {
+   "t": 1798519124.2444925,
+   "k": null
+  },
+  "medij:https://www.kurir.rs/vesti/srbija/10204821/aleksandar-kikanovic-trci-za-dusana-na-bozic": {
+   "t": 1798519146.4213943,
+   "k": null
   }
  },
  "x_objave": {
@@ -91375,7 +91373,7 @@
   "yt": "jEw7lPTL2dc",
   "live": "none",
   "naslov": "Javno slušanje 28.12.2026.",
-  "provereno": "2026-12-29T04:25:45.109803+00:00",
+  "provereno": "2026-12-29T04:39:58.413356+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-29T01:11:40+00:00",

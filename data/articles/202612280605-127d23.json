@@ -45,7 +45,7 @@
   "isključenje struje voždovac ripanj"
  ],
  "published": "2026-12-28T05:05:07.471602+00:00",
- "updated": "2026-12-28T06:26:01.020152+00:00",
+ "updated": "2026-12-29T04:38:16.965218+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -58,11 +58,18 @@
    "url": "https://www.espreso.co.rs/vesti/beograd/1637002/iskljucenje-struje-za-28-decembar-2026",
    "title": "Dugačak spisak isključenja za danas: Svi ovi delovi Beograda će biti bez struje",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/beograd/1637146/iskljucenje-struje-za-29-decembar-2026",
+   "title": "Dug spisak isključenja za 29. decembar: Ovi delovi Beograda će biti bez struje",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "SEDAM BEOGRADSKIH OPŠTINA DANAS BEZ STRUJE: Neki ostaju u mraku i do 8 sati - proverite da li je vaša ulica na spisku",
-  "Dugačak spisak isključenja za danas: Svi ovi delovi Beograda će biti bez struje"
+  "Dugačak spisak isključenja za danas: Svi ovi delovi Beograda će biti bez struje",
+  "Dug spisak isključenja za 29. decembar: Ovi delovi Beograda će biti bez struje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,5 +103,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
