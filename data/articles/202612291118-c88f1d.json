@@ -40,7 +40,7 @@
   "đoković danas tenis"
  ],
  "published": "2026-12-29T10:18:02.711852+00:00",
- "updated": "2026-12-29T10:18:02.711852+00:00",
+ "updated": "2026-12-29T11:50:49.428273+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -63,17 +63,22 @@
  "hidden": false,
  "score_at_pub": 2.813,
  "image": {
-  "src": "foto/beograd-ada.jpg",
-  "credit": "Pexels / Boris Hamer",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Novak Đoković u finalu turnira u Rijadu, posle pobede nad Zverevim govorio o arapskom jeziku",
-  "fokus": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Novak_Djokovic_Paris_2024_Olympic_Games.jpg/1280px-Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "credit": "Wikimedia Commons / Andymiah / CC BY-SA 4.0 (arhiva 2024)",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "alt": "Novak Đoković, arhivska fotografija",
+  "fokus": [
+   0.47,
+   0.27
+  ],
+  "osoba": "Novak Đoković",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2603.0,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 2061.1,
    "razlog": ""
   }
  },
