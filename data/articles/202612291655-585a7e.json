@@ -38,7 +38,7 @@
   "dejan šoškić odbor za finansije"
  ],
  "published": "2026-12-29T15:55:00+00:00",
- "updated": "2026-12-29T17:01:37.439536+00:00",
+ "updated": "2026-12-29T17:18:55.289183+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -75,6 +75,12 @@
    "url": "https://insajder.net/prenosimo/savet-guvernera-o-alta-banci-nalozena-izrada-i-vanredne-revizije-svih-postupanja-nbs",
    "title": "Savet guvernera o Alta banci: Naložena izrada i vanredne revizije svih postupanja NBS",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/297727/nema-smene-bez-dokaza-nbs-reagovala-povodom-postupka-za-razresenje-clanova-saveta-guvernera/vest",
+   "title": "Nema smene bez dokaza; NBS reagovala povodom postupka za razrešenje članova Saveta guvernera",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -83,12 +89,13 @@
   "Jednoglasno izglasano: Pokrenuto ispitivanje razloga za razrešenje članova Saveta guvernera NBS",
   "Odbor za finansije ispituje da li postoje razlozi za razrešenje Saveta guvernera NBS zbog slučaja Alta banke",
   "Savet guvernera o Alta banci: Naložena izrada i vanredne revizije svih postupanja NBS",
-  "Savet guvernera o Alta banci: Naložena izrada i vanredne revizije svih postupanja NBS"
+  "Savet guvernera o Alta banci: Naložena izrada i vanredne revizije svih postupanja NBS",
+  "Nema smene bez dokaza; NBS reagovala povodom postupka za razrešenje članova Saveta guvernera"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 5.0,
- "novo_od_pisanja": 2,
+ "novo_od_pisanja": 3,
  "image": {
   "src": "foto/narodna-banka.jpg",
   "credit": "Wikimedia Commons / Fred Romero from Paris, France / CC BY 2.0",
@@ -133,5 +140,5 @@
    }
   }
  },
- "boost": 1.16
+ "boost": 1.24
 }
