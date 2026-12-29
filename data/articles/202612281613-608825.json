@@ -44,7 +44,7 @@
   "kuba danas vesti"
  ],
  "published": "2026-12-28T15:13:49.197003+00:00",
- "updated": "2026-12-29T00:50:50.996287+00:00",
+ "updated": "2026-12-29T05:38:18.332227+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -129,6 +129,12 @@
    "url": "https://nova.rs/vesti/svet/kubanski-predsednik-imamo-pravo-da-se-branimo/",
    "title": "Kubanski predsednik: Imamo pravo da se branimo",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4459957-oci-sveta-usmerene-na-kubu-sad-prekrsile-medjunarodno-pravo-napadom-protesti-u-vise-drzava",
+   "title": "Oči sveta usmerene na Kubu: SAD prekršile međunarodno pravo napadom? Protesti u više država",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -145,7 +151,8 @@
   "\"SAD se zasnivaju na lažima, žele da istrebe naš narod\" Oglasio se predsednik Kube nakon napada",
   "Kubanski predsednik oštro odgovorio Trampu: \"Žele da istrebe naš narod, ali nećemo odustati od odbrane zemlje\"",
   "\"Suzbili smo drogu koja dolazi morem\": Tramp oštro odgovorio predsednici Meksika nakon napada na Kubu",
-  "Kubanski predsednik: Imamo pravo da se branimo"
+  "Kubanski predsednik: Imamo pravo da se branimo",
+  "Oči sveta usmerene na Kubu: SAD prekršile međunarodno pravo napadom? Protesti u više država"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -197,8 +204,8 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.56,
+ "novo_od_pisanja": 3,
+ "boost": 1.6,
  "prepisano": "2026-12-29T00:35:55.686571+00:00",
  "verzija": 2
 }
