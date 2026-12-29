@@ -848,7 +848,7 @@ def _feeds(cfg: Config, out: Path, arts: list[dict], extra: list[str] | None = N
         encoding="utf-8",
     )
     urls = ["", "beograd.html", "najnovije.html", "uzivo.html", "analize.html", "licnosti.html", "video.html", "skupstina.html"] + (
-        [u for u in ("skupstina-videoteka.html", "skupstina-pretraga.html", "obecanja.html", "porez.html") if (out / u).exists()]) +[f"{k}.html" for k in cfg.rubrike] + (licnosti or []) + list(teme or {}) + [a["_url"] for a in arts] + (extra or [])
+        [u for u in ("skupstina-videoteka.html", "skupstina-pretraga.html", "obecanja.html", "porez.html", "kraj.html") if (out / u).exists()]) +[f"{k}.html" for k in cfg.rubrike] + (licnosti or []) + list(teme or {}) + [a["_url"] for a in arts] + (extra or [])
     izmena = {a["_url"]: a.get("updated") or a["published"] for a in arts} | (teme or {})   # lastmod: Google po njemu zna koju vest da pročita ponovo
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
