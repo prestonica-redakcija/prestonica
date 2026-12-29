@@ -24,24 +24,18 @@ jobs:
             echo "vm.swappiness=10" > /etc/sysctl.d/90-prestonica.conf; sysctl -q -p /etc/sysctl.d/90-prestonica.conf
           fi
           # samo napusteni isecci filma (vlasnik posla je potvrdio): isecak.py za ova dva snimka i njihovi potomci
-          cd /opt/prestonica/tv; date
-          docker compose exec -T videoteka python3 - <<'PY' 2>&1 | sed -E 's#(https?://)[^/@ ]+@#\1***@#g'
-          import json,sys,time
-          sys.path.insert(0,"/tv")
-          from pathlib import Path
-          import videoteka as V
-          I="remFNy_e1hU"; Y="M7dqooHJMqs"
-          k=V.konfig(); x=V.ucitaj()["v"][I]; kat=next(c for c in k["kategorije"] if c["id"]==x["kat"])
-          D=V.RAD/"gotovo"/I; plan=json.loads((D/"plan.json").read_text()); bl=[tuple(b) for b in plan["delovi"]]
-          print("prepis",x.get("prepis"),"delovi",bl)
-          old=V.YT().api("GET","videos",params={"part":"snippet,status","id":Y})["items"][0]
-          if not (D/"yt-staro.json").exists(): (D/"yt-staro.json").write_text(json.dumps(old,ensure_ascii=False,indent=1))
-          print("STARI NASLOV",old["snippet"]["title"],old["status"]["privacyStatus"])
-          sn=old["snippet"]
-          sn2={k2:sn[k2] for k2 in ("description","tags","categoryId","defaultLanguage","defaultAudioLanguage") if k2 in sn}
-          sn2["title"]="Pozorišta, Manasija i RTV | Četvrta sednica Odbora za kulturu i informisanje, 28. 12. 2026."
-          V.YT().api("PUT","videos",params={"part":"snippet"},json={"id":Y,"snippet":sn2})
-          z=V.YT().api("GET","videos",params={"part":"snippet,status","id":Y})["items"][0]
-          print("SADA",z["snippet"]["title"],z["status"]["privacyStatus"],len(z["snippet"]["description"]),len(z["snippet"].get("tags",[])))
-          PY
+          stablo() { for c in $(pgrep -P $1); do stablo $c; done; echo $1; }
+          for p in $(pgrep -f "alati/isecak.py"); do
+            a=$(tr "\\0" " " </proc/$p/cmdline 2>/dev/null); case "$a" in python3*fS1_J73b9LA*|python3*0PEyK8iaRI0*|nice*fS1_J73b9LA*|nice*0PEyK8iaRI0*) for x in $(stablo $p); do echo "gasim $x $(cat /proc/$x/comm)"; kill $x; done;; *) echo "ostavljam $p $(cat /proc/$p/comm 2>/dev/null)";; esac
+          done
+          sleep 5
+          date; uptime; free -m
+          docker ps --format "{{.Names}} {{.Status}}"; docker stats --no-stream --format "{{.Name}} {{.CPUPerc}} {{.MemUsage}}"
+          ps -eo pid,ppid,rss,pcpu,ni,etime,comm --sort=-pcpu | head -14
+          echo "gasenja od 20:28:"; journalctl -k --since "2026-12-28 19:28:00" --no-pager | grep -a "Killed process" | cut -c1-130
+          cd /opt/prestonica/tv; python3 -c "import json;s=json.load(open('podaci/stanje.json'));d=s.get('dogadjaj') or {};print('stanje',s.get('stanje'),(d.get('naslov') or '')[:70],d.get('snimak'))"
+          tail -2 podaci/odlozeno-postavljanje.log
+          echo "log videoteke"; docker compose logs --since 9h videoteka 2>&1 </dev/null | grep -avE "h264|PPS" | cut -c1-190 | tail -25
+          echo "broj padova dela programa"; docker compose logs --since 9h tv 2>&1 </dev/null | grep -aE "je stao|restartujem|LOŠE" | cut -c1-150 | tail -15
+          docker compose logs --since 35m tv 2>&1 </dev/null | grep -aE "je stao|Čuvar (slike|zvuka)" | cut -c1-150 | tail -12
           KRAJ
