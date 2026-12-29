@@ -2,11 +2,13 @@
 // Ruta: prestonica.rs/api/stat*        Veza sa bazom: D1, ime promenljive DB
 //
 // ULAZ (sa sajta, bez ključa — šalje ga brojač u templates/base.html):
-//   POST /api/stat/v   {id,p,r,n,s,w,u, c?,dn?,dp?,sn?}   pregled strane
+//   POST /api/stat/v   {id,p,r,n,s,w,u, c?,dn?,dp?,sn?, j?}   pregled strane (j=1: uređaj redakcije)
 //   POST /api/stat/x   {id,sek,dub}                        izlaz: vreme na strani i dubina čitanja
 //
 // IZLAZ (za aplikaciju, traži zaglavlje X-Kljuc = tajna STAT_KLJUC):
-//   GET  /api/stat/izvestaj?od=<ms>&do=<ms>   pun izveštaj o portalu
+//   GET  /api/stat/izvestaj?od=<ms>&do=<ms>&ko=ljudi|sve   pun izveštaj o portalu (podrazumevano: ljudi)
+//   GET  /api/stat/posetioci?od=&do=&vrsta=   ko je stvarno došao: spisak posetilaca sa razlogom
+//   POST /api/stat/oznaci    {sesija, vrsta}  ručna oznaka: covek | robot | ti | "" (vrati na procenu)
 //   GET  /api/stat/uzivo                      ko je na sajtu sada
 //   GET  /api/stat/google?od=&do=             Google Analytics 4 + Search Console
 //   GET  /api/stat/youtube                    kanal i poslednji videi
@@ -159,13 +161,85 @@ function robot(ua) {
   return !ua || /bot|crawler|spider|crawl|slurp|headless|preview|monitor|curl|wget|python-requests|facebookexternalhit|bingpreview|lighthouse|pingdom|uptime/i.test(ua);
 }
 
+// Hosting i mreže kompanija, ne kućni ni mobilni internet: takve posete se ne upisuju.
+const DC_ASN = new Set([32934, 63293, 16509, 14618, 15169, 396982, 8075, 14061, 16276, 24940, 20473, 63949, 45102, 31898, 51167]);
+function dataCentar(cf) {
+  if (!cf) return false;
+  if (DC_ASN.has(Number(cf.asn))) return true;
+  return /amazon|facebook|meta platforms|google|microsoft|digitalocean|ovh|hetzner|linode|vultr|choopa|contabo|alibaba|tencent|oracle|bytedance|huawei cloud|scaleway|leaseweb|censys|internet measurement/i.test(String(cf.asOrganization || ""));
+}
+
+/* ------------------------------------------ ko je došao: čovek, robot, ti */
+// Vrsta se računa za celu sesiju (jedan posetilac u jednom danu) i upisuje u svaki njen
+// pregled, pa se računa ponovo posle svakog novog pregleda i svakog izlaza sa strane.
+//   ti      uređaj redakcije (j=1) ili ručna oznaka
+//   robot   ponašanje programa: procena, ne merenje
+//   covek   izmereno vreme na strani ili prihvaćen kolačić
+//   nejasno otvorio stranu, a nema nijednog traga čitanja
+// razlog je kratak kod koji aplikacija prevodi u rečenicu.
+const VRSTE = ["covek", "robot", "ti", "nejasno"];
+const RAZLOG_SQL = "CASE " +
+  "WHEN MAX(ja)=1 THEN 'ti:uredjaj' " +
+  "WHEN MAX(zemlja='CN')=1 THEN 'robot:kina' " +
+  "WHEN MAX(uredjaj='Mobilni' AND sistem='Windows')=1 THEN 'robot:lazni-telefon' " +
+  "WHEN MAX(uredjaj='Računar' AND sistem='Linux')=1 AND (COUNT(sek)=0 OR MAX(zemlja='US')=1) THEN 'robot:linux' " +
+  "WHEN COUNT(*)>=25 AND COUNT(sek)=0 THEN 'robot:masovno' " +
+  "WHEN MAX(uredjaj='Računar' AND sistem='Linux')=1 THEN 'nejasno:linux' " +
+  "WHEN COUNT(sek)>0 THEN 'covek:vreme' " +
+  "WHEN COUNT(ck)>0 THEN 'covek:kolacic' " +
+  "ELSE 'nejasno:bez-traga' END";
+
+async function razvrstaj(env, sesija) {
+  if (!sesija) return;
+  // ručna oznaka ima prednost: važi za sesiju, a preko kolačića i za naredne dane
+  const o = await env.DB.prepare(
+    "SELECT vrsta, procena FROM oznake WHERE kljuc=?1 OR kljuc IN (SELECT 'ck:'||ck FROM pregledi WHERE sesija=?1 AND ck IS NOT NULL) ORDER BY t DESC LIMIT 1"
+  ).bind(sesija).first();
+  let razlog;
+  if (o) razlog = o.vrsta + (o.procena ? ":procena" : ":rucno");
+  else razlog = ((await env.DB.prepare("SELECT " + RAZLOG_SQL + " r FROM pregledi WHERE sesija=?1").bind(sesija).first()) || {}).r;
+  if (!razlog) return;
+  await env.DB.prepare("UPDATE pregledi SET vrsta=?2, razlog=?3 WHERE sesija=?1 AND (vrsta IS NOT ?2 OR razlog IS NOT ?3)")
+    .bind(sesija, razlog.split(":")[0], razlog).run();
+}
+
+async function oznaci(env, telo) {
+  const sesija = tekst(telo.sesija, 40), vrsta = tekst(telo.vrsta, 10);
+  if (!/^[a-f0-9]{32}$/.test(sesija)) throw new Error("Neispravan posetilac.");
+  if (vrsta && !["covek", "robot", "ti"].includes(vrsta)) throw new Error("Nepoznata oznaka.");
+  const cks = ((await env.DB.prepare("SELECT DISTINCT ck FROM pregledi WHERE sesija=?1 AND ck IS NOT NULL").bind(sesija).all()).results || []).map((r) => r.ck);
+  for (const k of [sesija, ...cks.map((c) => "ck:" + c)]) {
+    if (vrsta) await env.DB.prepare("INSERT INTO oznake (kljuc,vrsta,procena,t) VALUES (?1,?2,0,?3) ON CONFLICT(kljuc) DO UPDATE SET vrsta=?2, procena=0, t=?3").bind(k, vrsta, Date.now()).run();
+    else await env.DB.prepare("DELETE FROM oznake WHERE kljuc=?1").bind(k).run();
+  }
+  const sesije = new Set([sesija]);
+  for (const c of cks)
+    for (const r of (await env.DB.prepare("SELECT DISTINCT sesija FROM pregledi WHERE ck=?1").bind(c).all()).results || []) sesije.add(r.sesija);
+  for (const s of sesije) await razvrstaj(env, s);
+  return { ok: true, sesija: sesije.size };
+}
+
+async function posetioci(env, od, dok, vrsta) {
+  const f = VRSTE.includes(vrsta) ? " AND vrsta='" + vrsta + "'" : "";
+  const { results } = await env.DB.prepare(
+    "SELECT sesija, MAX(vrsta) vrsta, MAX(razlog) razlog, MIN(t) prvi, MAX(t) zadnji, COUNT(*) v, COUNT(DISTINCT put) strana, SUM(sek) sek, " +
+    "MAX(zemlja) zemlja, MAX(grad) grad, MAX(uredjaj) uredjaj, MAX(sistem) sistem, MAX(pregledac) pregledac, " +
+    "MAX(CASE WHEN izvor<>'Interno' THEN izvor END) izvor, MAX(CASE WHEN dn>1 THEN 1 ELSE 0 END) vraca, MAX(naslov) naslov, MAX(put) put " +
+    "FROM pregledi WHERE t>=?1 AND t<?2" + f + " GROUP BY sesija ORDER BY zadnji DESC LIMIT 200"
+  ).bind(od, dok).all();
+  return { posetioci: results || [], generisano: Date.now() };
+}
+
 /* ---------------------------------------------------------- baza: šeme */
 
 async function pripremi(env) {
   if (spremno) return;
   await env.DB.exec("CREATE TABLE IF NOT EXISTS pregledi (id TEXT PRIMARY KEY, t INTEGER NOT NULL, dan TEXT NOT NULL, sat INTEGER NOT NULL, dow INTEGER NOT NULL, put TEXT NOT NULL, naslov TEXT, rubrika TEXT, izvor TEXT, ref TEXT, uredjaj TEXT, sistem TEXT, pregledac TEXT, zemlja TEXT, grad TEXT, sesija TEXT, ck TEXT, dn INTEGER, dp INTEGER, sn INTEGER, sek INTEGER, dub INTEGER)");
-  // starija baza nema kolonu za sliku: dodaje se jednom, greska znaci da vec postoji
-  try { await env.DB.exec("ALTER TABLE pregledi ADD COLUMN slika TEXT"); } catch (e) { /* vec postoji */ }
+  // starija baza nema ove kolone: dodaju se jednom, greska znaci da vec postoji
+  for (const k of ["slika TEXT", "ja INTEGER", "vrsta TEXT", "razlog TEXT"])
+    try { await env.DB.exec("ALTER TABLE pregledi ADD COLUMN " + k); } catch (e) { /* vec postoji */ }
+  await env.DB.exec("CREATE TABLE IF NOT EXISTS oznake (kljuc TEXT PRIMARY KEY, vrsta TEXT NOT NULL, procena INTEGER NOT NULL DEFAULT 0, t INTEGER NOT NULL)");
+  await env.DB.exec("CREATE INDEX IF NOT EXISTS i_pregledi_sesija ON pregledi (sesija)");
   await env.DB.exec("CREATE INDEX IF NOT EXISTS i_pregledi_t ON pregledi (t)");
   await env.DB.exec("CREATE INDEX IF NOT EXISTS i_pregledi_dan ON pregledi (dan)");
   await env.DB.exec("CREATE TABLE IF NOT EXISTS kes (kljuc TEXT PRIMARY KEY, t INTEGER NOT NULL, telo TEXT NOT NULL)");
@@ -182,6 +256,8 @@ async function upisPregled(req, env, telo) {
   if (!/^[a-z0-9]{8,24}$/i.test(id)) return;
 
   const t = Date.now(), v = vreme(t), cf = req.cf || {};
+  const ja = telo.j === 1 ? 1 : null;                  // uređaj redakcije: beleži se, ali odvojeno od čitalaca
+  if (!ja && dataCentar(cf)) return;
   const ip = req.headers.get("CF-Connecting-IP") || "";
   const so = env.STAT_SO || "prestonica";
   // otisak posetioca važi samo za jedan dan: isti čovek sutra = novi posetilac
@@ -193,8 +269,8 @@ async function upisPregled(req, env, telo) {
   const w = broj(telo.w, 0);
 
   await env.DB.prepare(
-    "INSERT OR IGNORE INTO pregledi (id,t,dan,sat,dow,put,naslov,rubrika,izvor,ref,uredjaj,sistem,pregledac,zemlja,grad,sesija,ck,dn,dp,sn,slika,sek,dub) " +
-    "VALUES (?1,?2,?3,?4,?5,?6,?7,?8,?9,?10,?11,?12,?13,?14,?15,?16,?17,?18,?19,?20,?21,NULL,NULL)"
+    "INSERT OR IGNORE INTO pregledi (id,t,dan,sat,dow,put,naslov,rubrika,izvor,ref,uredjaj,sistem,pregledac,zemlja,grad,sesija,ck,dn,dp,sn,slika,ja,sek,dub) " +
+    "VALUES (?1,?2,?3,?4,?5,?6,?7,?8,?9,?10,?11,?12,?13,?14,?15,?16,?17,?18,?19,?20,?21,?22,NULL,NULL)"
   ).bind(
     id, t, v.dan, v.sat, v.dow,
     tekst(telo.p, 300) || "/", tekst(telo.n, 300), tekst(telo.s, 60),
@@ -206,8 +282,10 @@ async function upisPregled(req, env, telo) {
     telo.dn != null ? broj(telo.dn, null) : null,
     telo.dp != null ? broj(telo.dp, null) : null,
     telo.sn != null ? broj(telo.sn, null) : null,
-    /^https?:\/\//.test(tekst(telo.i, 400)) ? tekst(telo.i, 400) : null
+    /^https?:\/\//.test(tekst(telo.i, 400)) ? tekst(telo.i, 400) : null,
+    ja
   ).run();
+  await razvrstaj(env, sesija);
 }
 
 async function upisIzlaz(env, telo) {
@@ -217,6 +295,8 @@ async function upisIzlaz(env, telo) {
   const dub = Math.max(0, Math.min(broj(telo.dub, 0), 100));
   if (sek <= 0) return;
   await env.DB.prepare("UPDATE pregledi SET sek=?2, dub=?3 WHERE id=?1 AND sek IS NULL").bind(id, sek, dub).run();
+  const p = await env.DB.prepare("SELECT sesija FROM pregledi WHERE id=?1").bind(id).first();
+  if (p) await razvrstaj(env, p.sesija);
 }
 
 /* ------------------------------------------------------- IZLAZ: izveštaj */
@@ -228,7 +308,9 @@ const UK = "SELECT COUNT(*) v, COUNT(DISTINCT sesija) u, " +
   "SUM(CASE WHEN sek IS NOT NULL AND sek <= 10 THEN 1 ELSE 0 END) brzo " +
   "FROM pregledi WHERE t >= ?1 AND t < ?2";
 
-async function izvestaj(env, od, dok) {
+async function izvestaj(env, od, dok, ko) {
+  // podrazumevano se broje samo ljudi; "sve" vraća staru sliku, sa robotima
+  const F = ko === "sve" ? "" : " AND vrsta='covek'";
   const trajanje = dok - od;
   const posat = trajanje <= 50 * 36e5;                 // do ~2 dana: grafik po satu
   const kljucNiza = posat ? "dan || ' ' || printf('%02d', sat)" : "dan";
@@ -237,11 +319,11 @@ async function izvestaj(env, od, dok) {
   const red = (sql, ...a) => env.DB.prepare(sql).bind(...a).all().then((r) => r.results || []);
   const jedan = (sql, ...a) => env.DB.prepare(sql).bind(...a).first();
 
-  const [ukupno, ranije, niz, nizRanije, top, sati, dani, izvori, refovi, rubrike, uredjaji, sistemi, zemlje, gradovi, pregledaci, povZbir, povDani, povRazmaci] = await Promise.all([
-    jedan(UK, od, dok),
-    jedan(UK, rOd, rDo),
-    red("SELECT " + kljucNiza + " k, COUNT(*) v, COUNT(DISTINCT sesija) u FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY k", od, dok),
-    red("SELECT " + kljucNiza + " k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY k", rOd, rDo),
+  const [ukupno, ranije, niz, nizRanije, top, sati, dani, izvori, refovi, rubrike, uredjaji, sistemi, zemlje, gradovi, pregledaci, povZbir, povDani, povRazmaci, vrste, vrsteRanije] = await Promise.all([
+    jedan(UK + F, od, dok),
+    jedan(UK + F, rOd, rDo),
+    red("SELECT " + kljucNiza + " k, COUNT(*) v, COUNT(DISTINCT sesija) u FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY k", od, dok),
+    red("SELECT " + kljucNiza + " k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY k", rOd, rDo),
     red(
       "SELECT put, MAX(naslov) naslov, MAX(rubrika) rubrika, MAX(slika) slika, COUNT(*) v, COUNT(DISTINCT sesija) u, " +
       "AVG(CASE WHEN sek IS NOT NULL THEN sek END) sek, AVG(CASE WHEN dub IS NOT NULL THEN dub END) dub, " +
@@ -251,24 +333,27 @@ async function izvestaj(env, od, dok) {
       "SUM(CASE WHEN izvor='Facebook' THEN 1 ELSE 0 END) f, " +
       "SUM(CASE WHEN izvor='Direktno' THEN 1 ELSE 0 END) d, " +
       "SUM(CASE WHEN izvor='Interno' THEN 1 ELSE 0 END) i " +
-      "FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY put ORDER BY v DESC LIMIT 400", od, dok),
-    red("SELECT sat k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY sat", od, dok),
-    red("SELECT dow k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY dow", od, dok),
-    red("SELECT izvor k, COUNT(*) v, COUNT(DISTINCT sesija) u FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY izvor ORDER BY v DESC", od, dok),
-    red("SELECT ref k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2 AND ref<>'' AND ref IS NOT NULL GROUP BY ref ORDER BY v DESC LIMIT 20", od, dok),
-    red("SELECT rubrika k, COUNT(*) v, AVG(CASE WHEN sek IS NOT NULL THEN sek END) sek FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY rubrika ORDER BY v DESC", od, dok),
-    red("SELECT uredjaj k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY uredjaj ORDER BY v DESC", od, dok),
-    red("SELECT sistem k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY sistem ORDER BY v DESC", od, dok),
-    red("SELECT zemlja k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY zemlja ORDER BY v DESC LIMIT 25", od, dok),
-    red("SELECT grad k, MAX(zemlja) z, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2 AND grad<>'' AND grad IS NOT NULL GROUP BY grad, zemlja ORDER BY v DESC LIMIT 25", od, dok),
-    red("SELECT pregledac k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY pregledac ORDER BY v DESC", od, dok),
-    jedan("SELECT COUNT(DISTINCT ck) sa, COUNT(DISTINCT CASE WHEN dn<=1 THEN ck END) novi, COUNT(DISTINCT CASE WHEN dn>1 THEN ck END) stari, AVG(sn) sn, AVG(CASE WHEN dp>0 THEN dp END) dp FROM pregledi WHERE t>=?1 AND t<?2 AND ck IS NOT NULL", od, dok),
-    red("SELECT CASE WHEN dn=1 THEN '1. dan' WHEN dn<=3 THEN '2-3 dana' WHEN dn<=7 THEN '4-7 dana' WHEN dn<=30 THEN '8-30 dana' ELSE 'preko 30 dana' END k, COUNT(DISTINCT ck) v FROM pregledi WHERE t>=?1 AND t<?2 AND ck IS NOT NULL AND dn IS NOT NULL GROUP BY k ORDER BY v DESC", od, dok),
-    red("SELECT CASE WHEN dp=1 THEN 'sutra opet' WHEN dp<=3 THEN 'posle 2-3 dana' WHEN dp<=7 THEN 'posle nedelje' ELSE 'posle duže pauze' END k, COUNT(DISTINCT ck) v FROM pregledi WHERE t>=?1 AND t<?2 AND ck IS NOT NULL AND dp>0 GROUP BY k ORDER BY v DESC", od, dok),
+      "FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY put ORDER BY v DESC LIMIT 400", od, dok),
+    red("SELECT sat k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY sat", od, dok),
+    red("SELECT dow k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY dow", od, dok),
+    red("SELECT izvor k, COUNT(*) v, COUNT(DISTINCT sesija) u FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY izvor ORDER BY v DESC", od, dok),
+    red("SELECT ref k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " AND ref<>'' AND ref IS NOT NULL GROUP BY ref ORDER BY v DESC LIMIT 20", od, dok),
+    red("SELECT rubrika k, COUNT(*) v, AVG(CASE WHEN sek IS NOT NULL THEN sek END) sek FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY rubrika ORDER BY v DESC", od, dok),
+    red("SELECT uredjaj k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY uredjaj ORDER BY v DESC", od, dok),
+    red("SELECT sistem k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY sistem ORDER BY v DESC", od, dok),
+    red("SELECT zemlja k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY zemlja ORDER BY v DESC LIMIT 25", od, dok),
+    red("SELECT grad k, MAX(zemlja) z, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " AND grad<>'' AND grad IS NOT NULL GROUP BY grad, zemlja ORDER BY v DESC LIMIT 25", od, dok),
+    red("SELECT pregledac k, COUNT(*) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY pregledac ORDER BY v DESC", od, dok),
+    jedan("SELECT COUNT(DISTINCT ck) sa, COUNT(DISTINCT CASE WHEN dn<=1 THEN ck END) novi, COUNT(DISTINCT CASE WHEN dn>1 THEN ck END) stari, AVG(sn) sn, AVG(CASE WHEN dp>0 THEN dp END) dp FROM pregledi WHERE t>=?1 AND t<?2" + F + " AND ck IS NOT NULL", od, dok),
+    red("SELECT CASE WHEN dn=1 THEN '1. dan' WHEN dn<=3 THEN '2-3 dana' WHEN dn<=7 THEN '4-7 dana' WHEN dn<=30 THEN '8-30 dana' ELSE 'preko 30 dana' END k, COUNT(DISTINCT ck) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " AND ck IS NOT NULL AND dn IS NOT NULL GROUP BY k ORDER BY v DESC", od, dok),
+    red("SELECT CASE WHEN dp=1 THEN 'sutra opet' WHEN dp<=3 THEN 'posle 2-3 dana' WHEN dp<=7 THEN 'posle nedelje' ELSE 'posle duže pauze' END k, COUNT(DISTINCT ck) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " AND ck IS NOT NULL AND dp>0 GROUP BY k ORDER BY v DESC", od, dok),
+    red("SELECT COALESCE(vrsta,'nejasno') k, COUNT(*) v, COUNT(DISTINCT sesija) u, COUNT(DISTINCT CASE WHEN razlog LIKE '%:procena' THEN sesija END) procena FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY k", od, dok),
+    red("SELECT COALESCE(vrsta,'nejasno') k, COUNT(*) v, COUNT(DISTINCT sesija) u FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY k", rOd, rDo),
   ]);
 
   return {
     od, do: dok, hourly: posat, generisano: Date.now(),
+    ko: ko === "sve" ? "sve" : "ljudi", vrste, vrsteRanije,
     ukupno: ukupno || {}, ranije: ranije || {},
     niz, nizRanije, top, sati, dani,
     izvori, refovi, rubrike, uredjaji, sistemi, zemlje, gradovi, pregledaci,
@@ -277,13 +362,14 @@ async function izvestaj(env, od, dok) {
 }
 
 async function uzivo(env) {
+  // bez robota i bez redakcije; "nejasno" ulazi jer se vreme čitanja zna tek na izlasku sa strane
   const sada = Date.now(), granica = sada - ZIVO_MIN * 6e4, pola = sada - 30 * 6e4;
   const red = (sql, ...a) => env.DB.prepare(sql).bind(...a).all().then((r) => r.results || []);
   const [a, minuti, izvori, stranice] = await Promise.all([
-    env.DB.prepare("SELECT COUNT(DISTINCT sesija) n FROM pregledi WHERE t>=?1").bind(granica).first(),
-    red("SELECT t/60000 m, COUNT(*) v FROM pregledi WHERE t>=?1 GROUP BY m", pola),
-    red("SELECT izvor k, COUNT(*) v FROM pregledi WHERE t>=?1 GROUP BY izvor ORDER BY v DESC", pola),
-    red("SELECT put, MAX(naslov) naslov, MAX(slika) slika, COUNT(*) v FROM pregledi WHERE t>=?1 GROUP BY put ORDER BY v DESC LIMIT 10", granica),
+    env.DB.prepare("SELECT COUNT(DISTINCT sesija) n FROM pregledi WHERE t>=?1 AND COALESCE(vrsta,'nejasno') IN ('covek','nejasno')").bind(granica).first(),
+    red("SELECT t/60000 m, COUNT(*) v FROM pregledi WHERE t>=?1 AND COALESCE(vrsta,'nejasno') IN ('covek','nejasno') GROUP BY m", pola),
+    red("SELECT izvor k, COUNT(*) v FROM pregledi WHERE t>=?1 AND COALESCE(vrsta,'nejasno') IN ('covek','nejasno') GROUP BY izvor ORDER BY v DESC", pola),
+    red("SELECT put, MAX(naslov) naslov, MAX(slika) slika, COUNT(*) v FROM pregledi WHERE t>=?1 AND COALESCE(vrsta,'nejasno') IN ('covek','nejasno') GROUP BY put ORDER BY v DESC LIMIT 10", granica),
   ]);
   return { aktivni: (a || {}).n || 0, sada, minuti, izvori, stranice };
 }
@@ -606,7 +692,15 @@ export default {
         let dok = broj(url.searchParams.get("do"), sada);
         if (dok <= od) dok = od + 36e5;
         if (dok - od > 400 * 864e5) od = dok - 400 * 864e5;
-        return json(await izvestaj(env, od, dok), 200, origin);
+        return json(await izvestaj(env, od, dok, url.searchParams.get("ko")), 200, origin);
+      }
+      if (put === "/posetioci") {
+        const sada = Date.now();
+        return json(await posetioci(env, broj(url.searchParams.get("od"), sada - 864e5), broj(url.searchParams.get("do"), sada), url.searchParams.get("vrsta")), 200, origin);
+      }
+      if (put === "/oznaci" && req.method === "POST") {
+        const telo = JSON.parse(await req.text());
+        return json(await oznaci(env, telo && typeof telo === "object" ? telo : {}), 200, origin);
       }
       if (put === "/uzivo") return json(await uzivo(env), 200, origin);
 
