@@ -37,7 +37,7 @@
   "kalendar isplate penzija"
  ],
  "published": "2026-12-29T10:18:02.711852+00:00",
- "updated": "2026-12-29T13:37:35.797802+00:00",
+ "updated": "2026-12-29T13:52:46.789214+00:00",
  "sources": [
   {
    "name": "Espreso",
@@ -74,6 +74,12 @@
    "url": "https://biznis.telegraf.rs/info-biz/4460292-poznato-kada-krece-isplata-decembarskih-uvecanih-penzija-bice-vise-za-75-odsto",
    "title": "Poznato kada kreće isplata decembarskih uvećanih penzija: Biće više za 7,5 odsto",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/310415/isplata-decembarskih-penzija-pocinje-5-januara-stize-povisica-od-75-odsto/vest",
+   "title": "Isplata decembarskih penzija počinje 5. januara, stiže povišica od 7,5 odsto",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -82,7 +88,8 @@
   "PIO fond je objavio datume isplata uvećanih penzija u januaru: Dolazi do male izmene zbog praznika",
   "STIŽU DECEMBARSKE UVEĆANE PENZIJE: Objavljen kalendar isplate, evo ko prvi dobija novac",
   "Gde sve IT-jevci ulažu svoj novac?",
-  "Poznato kada kreće isplata decembarskih uvećanih penzija: Biće više za 7,5 odsto"
+  "Poznato kada kreće isplata decembarskih uvećanih penzija: Biće više za 7,5 odsto",
+  "Isplata decembarskih penzija počinje 5. januara, stiže povišica od 7,5 odsto"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -111,8 +118,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2026-12-29T13:37:35.797802+00:00",
  "verzija": 2
 }
