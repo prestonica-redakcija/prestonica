@@ -33,7 +33,7 @@
   "hitna pomoć beograd 29. decembar"
  ],
  "published": "2026-12-29T05:38:18.332227+00:00",
- "updated": "2026-12-29T06:41:55.496493+00:00",
+ "updated": "2026-12-29T06:53:32.393518+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -46,11 +46,18 @@
    "url": "https://www.espreso.co.rs/vesti/beograd/1637326/retko-ko-sinoc-nije-pio-u-beogradu-hitna-pomoc-imala-pune-ruke-posla-cak-115-intervencija",
    "title": "RETKO KO SINOĆ NIJE PIO U BEOGRADU: Hitna pomoć imala pune ruke posla, čak 115 intervencija!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/dve-saobracajne-nesrece-tokom-noci-u-beogradu-bez-teze-povredjenih/",
+   "title": "Dve saobraćajne nesreće tokom noći u Beogradu, bez teže povređenih",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Hitna pomoć u Beogradu imala ukupno 115 intervencija tokom noći, devet na javnim mestima",
-  "RETKO KO SINOĆ NIJE PIO U BEOGRADU: Hitna pomoć imala pune ruke posla, čak 115 intervencija!"
+  "RETKO KO SINOĆ NIJE PIO U BEOGRADU: Hitna pomoć imala pune ruke posla, čak 115 intervencija!",
+  "Dve saobraćajne nesreće tokom noći u Beogradu, bez teže povređenih"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,5 +85,7 @@
   "t": "2026-12-29T05:39:50.142505+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
