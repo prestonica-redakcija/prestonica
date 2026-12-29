@@ -72,20 +72,23 @@
  "hidden": false,
  "score_at_pub": 3.386,
  "image": {
-  "src": "foto/vatrogasci-srbija.jpg",
-  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Davide_Martello.jpg/1280px-Davide_Martello.jpg",
+  "credit": "Wikimedia Commons / Harry Horstmann / CC BY-SA 3.0 (arhiva 2013)",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Sektor_za_vanredne_situacije_MUP_Srbije_Zastava_Daily.jpg",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Davide_Martello.jpg#David-Martelo",
+  "alt": "Davide Martelo za klavirom, Hamburg 2013.",
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "osoba": "David Martelo",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1035,
-   "ostrina": 3724.1,
+   "w": 1280,
+   "h": 853,
    "razlog": ""
-  },
-  "alt": "Pijanista David Martelo, deportovan 2025, danas svira u Nišu za pomoć Bariču",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
