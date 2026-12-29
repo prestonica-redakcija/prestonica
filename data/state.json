@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/svet/4457315-avganistan-tvrdi-da-je-izveo-vazdusne-napade-na-objekat-u-pakistanu-odgovor-za-napad-na-paktiku": "2026-12-24T00:39:22.930255+00:00",
   "https://biznis.telegraf.rs/info-biz/4457093-tojota-pokrece-novu-globalnu-ekspanziju-u-2027-planira-proizvodnju-10-miliona-automobila": "2026-12-24T01:09:32.728692+00:00",
   "https://sportske.net/vest/kosarka/rebec-treci-put-u-zelezniku-591034": "2026-12-24T01:09:32.728692+00:00",
   "https://www.kurir.rs/vesti/srbija/10200211/koncert-zajedno-za-baric-u-aleksandrovcu": "2026-12-24T01:09:32.728692+00:00",
@@ -8608,7 +8607,11 @@
   "https://mondo.rs/Sport/Tenis/a2333371/novak-djokovic-nije-hteo-da-otkrije-tajnu.html": "2026-12-29T00:35:55.686571+00:00",
   "https://www.kurir.rs/sport/tenis/10205468/novak-djokovic-prve-reci-rijad-sest-kraljeva": "2026-12-29T00:35:55.686571+00:00",
   "https://www.espreso.co.rs/svet/planeta/1637314/oglasio-se-predsednik-kube-nakon-napada-amerike": "2026-12-29T00:35:55.686571+00:00",
-  "https://www.euronews.rs/svet/fokus/258645/dijaz-kanel-americki-napad-krsi-medunarodno-pravo/vest": "2026-12-29T00:35:55.686571+00:00"
+  "https://www.euronews.rs/svet/fokus/258645/dijaz-kanel-americki-napad-krsi-medunarodno-pravo/vest": "2026-12-29T00:35:55.686571+00:00",
+  "https://www.espreso.co.rs/svet/planeta/1637262/donald-tramp-upozorio-predsednicu-meksika-nakon-napada-na-kubu": "2026-12-29T00:50:50.996287+00:00",
+  "https://nova.rs/vesti/svet/kubanski-predsednik-imamo-pravo-da-se-branimo/": "2026-12-29T00:50:50.996287+00:00",
+  "https://mondo.rs/Sport/Tenis/a2333352/novak-djokovic-spektakularan-poen-protiv-zvereva.html": "2026-12-29T00:50:50.996287+00:00",
+  "https://www.espreso.co.rs/sport/tenis/1637306/novak-djokovic-aleksander-zverev-sest-kraljeva-slema-2026": "2026-12-29T00:50:50.996287+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8616,12 +8619,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-28T08:45+00:00",
-   "novih": 4,
-   "ukupno": 17468,
-   "sekundi": 641.7
-  },
   {
    "vreme": "2026-12-28T08:59+00:00",
    "novih": 1,
@@ -8975,6 +8972,12 @@
    "novih": 0,
    "ukupno": 17849,
    "sekundi": 454.9
+  },
+  {
+   "vreme": "2026-12-29T00:57+00:00",
+   "novih": 1,
+   "ukupno": 17850,
+   "sekundi": 415.4
   }
  ],
  "licnosti_foto": {
@@ -12460,23 +12463,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "bibislav": {
     "since_id": "2137692434872033733",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "savomanojlovic": {
     "since_id": "2137583868714586500",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "zdravkoponos": {
     "since_id": "2137502798988058814",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "pavlegrbovic": {
     "since_id": "2137686134733873424",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "avucic": {
     "since_id": "2137508017293668609",
@@ -12492,7 +12495,7 @@
    },
    "sns_srbija": {
     "since_id": "2137652309190463770",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "vlada_srbije": {
     "since_id": null,
@@ -12552,7 +12555,7 @@
    },
    "acasapic": {
     "since_id": "2137143602153132268",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "borkostef": {
     "since_id": "2136473810870153632",
@@ -12564,11 +12567,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2137464794890256599",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "boristadic58": {
     "since_id": "2137278007916012012",
@@ -12576,15 +12579,15 @@
    },
    "srdjanmil037": {
     "since_id": "2137560349679251599",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "zoranlutovac": {
     "since_id": "2137614249841107258",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "pajticbojan": {
     "since_id": "2135031117182894304",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "n_zelenovic": {
     "since_id": "2137640365515493833",
@@ -12592,35 +12595,35 @@
    },
    "boskoobradovic": {
     "since_id": "2137583384989675595",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "sasaradulovich": {
     "since_id": "2137492360292425922",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "zaklina_prva": {
     "since_id": "2137649078850773302",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "stevanoccrp": {
     "since_id": "2135724913881235503",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "igorbrakus": {
     "since_id": "2137217899374739916",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "radoholicar": {
     "since_id": "2137667918196621691",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "borakonj": {
     "since_id": "2137660571352739893",
@@ -12628,7 +12631,7 @@
    },
    "narodnipokrets": {
     "since_id": "2137611576240697536",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "direktnors": {
     "since_id": "2137613212573118533",
@@ -12640,23 +12643,23 @@
    },
    "veceivan": {
     "since_id": "2137531483606643141",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "repjoewilson": {
     "since_id": "2137584501089812655",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "jugoslavcosic": {
     "since_id": "2135778113749500332",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "tvnova_s": {
     "since_id": "2137660224462860522",
@@ -12748,7 +12751,7 @@
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -12768,58 +12771,74 @@
    },
    "tahirtblo": {
     "since_id": "2137599405159280648",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "brandonbutch": {
     "since_id": "2135562399868489860",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "blokadahf": {
     "since_id": "2137492602412769393",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "blokada_mfub": {
     "since_id": "2137232294393926106",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "blokadamatf": {
     "since_id": "2137278891173544427",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "blokadaraf": {
     "since_id": "2137636855369871596",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "mz_novog_sada": {
     "since_id": "2137602609309536437",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "platformazasrb": {
     "since_id": "2137626283576308112",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "_m_a_r_i_j_a_a_": {
     "since_id": "2137566072945496148",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    },
    "0xlooopy": {
-    "since_id": "2137343818655572189",
-    "t": 1798501067.4222293
+    "since_id": "2137712297149964433",
+    "t": 1798505502.067279
    },
    "nismoisti_x": {
     "since_id": "2137216191123112425",
-    "t": 1798501067.4222293
+    "t": 1798505502.067279
    }
   },
   "posts": [
+   {
+    "id": "2137712297149964433",
+    "x": "0xLooopy",
+    "ime": "Loopy",
+    "grupa": "",
+    "uloga": "",
+    "text": "Andrej Karpathy (OpenAI co-founder) on his own app:\n\n\"that app shouldn't exist\"\n\nhe watched one prompt do the whole product's job, and it \"blew my mind\"\n\n29 minutes with the man who coined vibe coding:\n\n0:57 → the moment he stopped correcting AI code\n5:09 → one prompt kills his https://t.co/FuH5LiSFa1 https://t.co/qvOlJzXoBw",
+    "published": "2026-12-29T00:48:23.000+00:00",
+    "lajk": 3,
+    "slike": [
+     "https://pbs.twimg.com/amplify_video_thumb/2137711794160328704/img/uWXcvyN9Qzj0FR34.jpg"
+    ],
+    "prikazi": false,
+    "rubrika": "svet",
+    "tema": "Karpathy o vibe codingu i veštačkoj inteligenciji, intervju"
+   },
    {
     "id": "2137701082662916599",
     "x": "srbininfo",
@@ -24642,19 +24661,6 @@
     "rubrika": "politika",
     "tema": "Joe Wilson: ruska sabotaža iza smrti civila u Srbiji, pozivanje na NYT",
     "vest": "202612252024-52fde4"
-   },
-   {
-    "id": "2136552566104170801",
-    "x": "NedeljnikNIN",
-    "ime": "NIN",
-    "grupa": "",
-    "uloga": "",
-    "text": "Primirje između Rusije i Ukrajine pod znakom pitanja, Evropa traži produženje do 8. januara\nhttps://t.co/VtkF6lPPgn",
-    "published": "2026-12-25T20:00:01.000+00:00",
-    "lajk": 0,
-    "prikazi": true,
-    "rubrika": "svet",
-    "tema": "Primirje Rusije i Ukrajine neizvesno, Evropa traži produženje do 8. januara"
    }
   ],
   "pratim": [
@@ -25527,13 +25533,6 @@
   "t:sava centar": {
    "t": 1798043972.3882504,
    "items": []
-  },
-  "fokus:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/KBC_Zemun_%281%29.JPG/1920px-KBC_Zemun_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
-   "t": 1797899827.9467986,
-   "f": [
-    0.754,
-    0.772
-   ]
   },
   "kvalitet:https://images.unsplash.com/photo-1581008697088-01a4e6b743aa?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBtYXRjaCUyMFN0YW1mb3JkJTIwQnJpZGdlJTIwc3RhZGl1bXxlbnwxfDB8fHwxNzk3OTAxNjczfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1797901673.5566711,
@@ -73718,6 +73717,23 @@
     "ostrina": 2061.1,
     "razlog": ""
    }
+  },
+  "kvalitet:https://images.unsplash.com/photo-1556816214-fda351e4a7fb?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwbWF0Y2glMjBjcm93ZCUyMHN0YWRpdW18ZW58MXwwfHx8MTc5ODUwNTQ5Mnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798505493.114479,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 933,
+    "ostrina": 793.6,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1556816214-fda351e4a7fb?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwbWF0Y2glMjBjcm93ZCUyMHN0YWRpdW18ZW58MXwwfHx8MTc5ODUwNTQ5Mnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798505493.268315,
+   "f": [
+    0.537,
+    0.648
+   ]
   }
  },
  "x_objave": {
@@ -91321,7 +91337,7 @@
   "yt": "S9sWBlJ8d_U",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za obrazovanje, nauku, tehnološki razvoj i informatičko društvo 28.12.2026.",
-  "provereno": "2026-12-29T00:37:31.629631+00:00",
+  "provereno": "2026-12-29T00:52:45.239758+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-28T19:21:36+00:00",
