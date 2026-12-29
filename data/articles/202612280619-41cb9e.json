@@ -37,7 +37,7 @@
   "temperatura danas srbija"
  ],
  "published": "2026-12-28T05:19:53.554080+00:00",
- "updated": "2026-12-29T06:23:24.875872+00:00",
+ "updated": "2026-12-29T06:38:41.418074+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -104,6 +104,12 @@
    "url": "https://www.telegraf.rs/zanimljivosti/sudoku/4459730-sudoku-za-utorak-29122026",
    "title": "Sudoku za utorak 29.12.2026.",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/tokom-dana-pretezno-suncano-i-toplije-do-nove-godine-osetan-porast-temperature/",
+   "title": "Tokom dana pretežno sunčano i toplije, do Nove godine osetan porast temperature",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -117,7 +123,8 @@
   "Ujutru oblačno uz slabu kišu i sneg, od podneva razvedravanje: Najviša dnevna do 13 stepeni",
   "DANAS U SRBIJI SUNČANO VREME, TEMPERATURA DO 12 STEPENI: Evo kada stiže jako zahlađenje sa snegom!",
   "Danas pretežno sunčano, temperatura do 12 stepeni",
-  "Sudoku za utorak 29.12.2026."
+  "Sudoku za utorak 29.12.2026.",
+  "Tokom dana pretežno sunčano i toplije, do Nove godine osetan porast temperature"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -152,7 +159,7 @@
    }
   }
  },
- "novo_od_pisanja": 5,
+ "novo_od_pisanja": 6,
  "boost": 1.6,
  "prepisano": "2026-12-28T23:20:28.501530+00:00",
  "verzija": 2

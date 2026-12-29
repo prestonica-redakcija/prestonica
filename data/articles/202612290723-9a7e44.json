@@ -38,16 +38,23 @@
   "putevi srbije danas"
  ],
  "published": "2026-12-29T06:23:24.875872+00:00",
- "updated": "2026-12-29T06:23:24.875872+00:00",
+ "updated": "2026-12-29T06:38:41.418074+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/drustvo/310311/najoptereceniji-putni-pravci-prohodni-sneg-do-pet-centimetara-u-pojedinim-delovima/vest",
    "title": "Najopterećeniji putni pravci prohodni, sneg do pet centimetara u pojedinim delovima",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/najoptereceniji-putni-pravci-prohodni-sneg-do-pet-centimetara-u-pojedinim-delovima",
+   "title": "Najopterećeniji putni pravci prohodni, sneg do pet centimetara u pojedinim delovima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Najopterećeniji putni pravci prohodni, sneg do pet centimetara u pojedinim delovima",
   "Najopterećeniji putni pravci prohodni, sneg do pet centimetara u pojedinim delovima"
  ],
  "author": "Redakcija Prestonice",
@@ -59,7 +66,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Putevi Srbije: putevi prvog prioriteta prohodni, mestimično do pet centimetara snega",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 899,
+   "ostrina": 3262.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -68,5 +82,7 @@
   "t": "2026-12-29T06:25:28.519515+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
