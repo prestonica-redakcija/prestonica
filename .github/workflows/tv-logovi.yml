@@ -32,10 +32,19 @@ jobs:
               except Exception: j = {}
               d = j.get("data") or {}
               print(ime, x.status_code, j.get("title"), j.get("detail"), d.get("username") if isinstance(d, dict) else "", {k: d.get(k) for k in ("project_usage", "project_cap", "cap_reset_day")} if put.startswith("usage") else "")
-          r("citanje kljuc portala", "users/by/username/Prestonicars", headers=H)
-          r("citanje kljuc za objave", "users/by/username/Prestonicars", auth=O)
-          r("nalog kljuca za objave", "users/me", auth=O)
-          r("potrosnja kljuc portala", "usage/tweets", headers=H)
+          b = requests.post("https://api.x.com/oauth2/token", auth=(os.environ["X_API_KEY"], os.environ["X_API_SECRET"]), data={"grant_type": "client_credentials"}, timeout=20)
+          t = b.json().get("access_token", "")
+          if t: print("::add-mask::" + t)
+          print("bearer iz kljuca za objave", b.status_code, "isti kao portalov:", t == os.environ["X_BEARER_TOKEN"])
+          H2 = {"Authorization": "Bearer " + t}
+          def id_(h):
+              d = requests.get(A + "usage/tweets", headers=h, timeout=20).json().get("data") or {}
+              return d.get("project_id"), d.get("project_usage"), d.get("cap_reset_day")
+          a, c = id_(H), id_(H2)
+          print("isti projekat:", a[0] == c[0], "potrosnja:", a[1:], c[1:])
+          for ime, kw in (("pretraga portalov", {"headers": H}), ("pretraga novi bearer", {"headers": H2}), ("pretraga OAuth1", {"auth": O})):
+              x = requests.get(A + "tweets/search/recent", params={"query": "from:ParlamentSrbija", "max_results": 10}, timeout=20, **kw)
+              print(ime, x.status_code, x.json().get("detail"), (x.json().get("meta") or {}).get("result_count"))
           PY
       - name: Dijagnostika memorije
         env:
