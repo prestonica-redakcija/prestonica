@@ -18,7 +18,7 @@ log = logging.getLogger("prestonica")
 
 STRANA = "kraj.html"
 DIR = "kraj"
-VIDEO = {"id": "4lqJvh1T_wE", "naslov": "Ko je ostao kod kuće? Izbori 2026. u brojkama"}   # naš video o istim podacima
+VIDEO = {"id": "x-UzLOUh4MY", "naslov": "Ko je ostao kod kuće? Izbori 2026. u brojkama"}   # naš video o istim podacima
 
 
 def ucitaj(root: Path) -> dict:

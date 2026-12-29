@@ -200,6 +200,9 @@ nas_kanal:
   handle: "@prestonica"
   naziv: Prestonica
   rubrika: politika
+  # Naš snimak otpremljen ponovo (ispravljen zvuk ili slika). Stari ID: novi ID. Portal svuda prikazuje novi, a adresa starog vodi na novi.
+  zamenjeni:
+    "4lqJvh1T_wE": "x-UzLOUh4MY"   # Izbori 2026. u brojkama, ispravljen glas (vlasnik, 29.12.2026)
 
 # Stranica Beograd (beograd.html): sve vesti iz grada i opština. Reči se porede bez kvačica, od početka reči.
 beograd:

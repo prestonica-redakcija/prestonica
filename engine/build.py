@@ -128,8 +128,9 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
 
     w = {"kurs": widgets.kurs() if live_widgets else [], "vreme": widgets.vreme() if live_widgets else None, "gorivo": widgets.gorivo() if live_widgets else None,
          "trzista": widgets.trzista() if live_widgets else [], "fudbal": widgets.fudbal() if live_widgets else []}
+    zamenjeni = (cfg.portal.get("nas_kanal") or {}).get("zamenjeni") or {}   # ponovo otpremljen naš snimak: stari ID -> novi
     videos = [dict(v) for v in (state.get("videos") or []) if not v.get("skip") and v.get("live") != "upcoming" and not pravila.blokira(v)
-              and not tisina.snimak_zabranjen(v)]
+              and not tisina.snimak_zabranjen(v) and v["id"] not in zamenjeni]
     if any("naslov" in v for v in videos):
         videos = [v for v in videos if "naslov" in v]
     today_d = now.date()
@@ -150,6 +151,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     for a in visible:
         own = next((src["url"].split("v=")[1][:11] for src in a["sources"] if "youtube.com/watch?v=" in src.get("url", "")), None)
         vid_id = a.get("video_id") or own
+        vid_id = zamenjeni.get(vid_id, vid_id)
         a["_video"] = None
         if vid_id:
             a["_video"] = by_id.get(vid_id) or {"id": vid_id, "_h": a["headline"], "live": "none",
@@ -164,6 +166,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     def _snimak(i: str, info: dict) -> dict | None:
         if not i:
             return None
+        i = zamenjeni.get(i, i)
         v = by_id.get(i)
         if v is None:
             z = next((x for x in (state.get("skupstina_snimci") or []) if x["id"] == i), None) \
@@ -303,7 +306,16 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     # stariji snimci iz trajne arhive: nisu u listama, ali njihova stranica ostaje živa
     _tekuci = {v["id"] for v in videos}
     stari = []
-    for rec in (state.get("video_arhiva") or {}).values():
+    _arhiva = state.get("video_arhiva") or {}
+    for rec in _arhiva.values():
+        if rec.get("id") in zamenjeni:   # stara adresa ostaje živa i vodi na novi snimak
+            n = next((v for v in videos if v["id"] == zamenjeni[rec["id"]]), None) or _arhiva.get(zamenjeni[rec["id"]]) or {}
+            if n.get("slug") and rec.get("slug") and n["slug"] != rec["slug"]:
+                (out / "video" / f"{rec['slug']}.html").write_text(
+                    env.get_template("preusmerenje.html").render(
+                        a={"headline": n.get("naslov") or n.get("title", ""), "lead": n.get("opis", ""), "_url": f"video/{n['slug']}.html"},
+                        cilj=n["slug"] + ".html", portal=cfg.portal, domain=cfg.portal.get("domen", "")), encoding="utf-8")
+            continue
         if rec.get("id") in _tekuci or not rec.get("slug") or rec.get("skip") or pravila.blokira(rec):
             continue
         v = dict(rec)
