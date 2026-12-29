@@ -36,7 +36,7 @@
   "kurs dinara decembar 2026"
  ],
  "published": "2026-12-28T07:20:07.436457+00:00",
- "updated": "2026-12-29T17:33:55.021750+00:00",
+ "updated": "2026-12-29T18:21:09.304185+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -67,6 +67,12 @@
    "url": "https://beta.rs/content/258517-devizni-kurs-evro-sutra-117-46-dinara",
    "title": "Devizni kurs: Evro sutra 117,46 dinara",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/310505/srednji-kurs-dinara-za-evro-u-sredu-1174581-dinar/vest",
+   "title": "Srednji kurs dinara za evro u sredu 117,4581 dinar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -74,7 +80,8 @@
   "Srednji kurs dinara za evro u ponedeljak 117,6486 dinara",
   "PROMENA VREDNOSTI KURSA DINARA: NBS objavila nove brojke",
   "Devizni kurs: Evro sutra 117,45 dinara",
-  "Devizni kurs: Evro sutra 117,46 dinara"
+  "Devizni kurs: Evro sutra 117,46 dinara",
+  "Srednji kurs dinara za evro u sredu 117,4581 dinar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +111,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
