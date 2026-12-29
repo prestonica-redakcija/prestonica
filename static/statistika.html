@@ -81,6 +81,7 @@ main{padding-top:18px;display:grid;gap:16px}
 .kpi .d{font-size:12.5px;font-weight:700;color:var(--mut)}
 .up{color:var(--good)!important}.dn{color:var(--bad)!important}
 .kpi .d span{font-weight:600;color:var(--mut)}
+.kpi .d .odt{color:var(--ink);font-weight:800}.kpi.hl .d .odt{color:#fff}
 .kpi.hl{background:var(--navy);border-color:var(--navy);color:#fff}
 .kpi.hl .l,.kpi.hl .d span{color:#aeb8d0}
 .kpi.hl .up{color:#5fe0a8!important}.kpi.hl .dn{color:#ff8a97!important}
@@ -487,9 +488,12 @@ function delta(cur,prev,inv){
 function renderKpis(){
   var a=data.ukupno||{}, b=data.ranije||{};
   var ppa=a.u?a.v/a.u:0, ppb=b.u?b.v/b.u:0, ka=pct(a.kraj,a.merljivo), kb=pct(b.kraj,b.merljivo), za=pct(a.brzo,a.merljivo), zb=pct(b.brzo,b.merljivo);
+  // uvek ukupan zbir, a ispod koliko su od toga pravi ljudi; poređenje je za ono što je izabrano
+  var sv=(data.vrste||[]).reduce(function(s,x){s.v+=x.v;s.u+=x.u;if(x.k==="covek"){s.lv=x.v;s.lu=x.u}return s},{v:0,u:0,lv:0,lu:0});
+  var od=function(x,o){return'<b class="odt">od toga '+n(x)+(o||"")+' pravih ljudi</b><br>'};
   var cards=[
-    ["Pregledi",n(a.v),delta(a.v,b.v),1],
-    [ko==="sve"?"Posetioci sa robotima":"Pravi ljudi",n(a.u),delta(a.u,b.u)],
+    ["Pregledi, ukupno",n(sv.v),od(sv.lv," od")+delta(a.v,b.v),1],
+    ["Posetioci, ukupno",n(sv.u),od(sv.lu)+delta(a.u,b.u)],
     ["Strana po posetiocu",ppa?pf.format(ppa):"—",delta(ppa,ppb)],
     ["Prosečno vreme čitanja",dur(a.sek),delta(a.sek,b.sek)],
     ["Pročitano do kraja",a.merljivo?pf.format(ka)+"%":"—",delta(ka,kb)],
@@ -505,7 +509,9 @@ var RZ={"ti:uredjaj":"tvoj uređaj, potvrđeno","ti:rucno":"označio si: ti","ti
 function renderKo(){
   var m={},mr={};(data.vrste||[]).forEach(function(x){m[x.k]=x});(data.vrsteRanije||[]).forEach(function(x){mr[x.k]=x});
   var uk=VR.reduce(function(s,x){return s+((m[x[0]]||{}).u||0)},0), c=(m.covek||{}).u||0, cr=(mr.covek||{}).u||0, pr=(m.ti||{}).procena||0;
-  $("#koSub").textContent=data.label+" · "+n(c)+" pravih ljudi od "+n(uk)+" zabeleženih posetilaca"+(cr?" · prethodni period "+n(cr):"");
+  var z=data.zbir||{};
+  $("#koSub").textContent=data.label+": ukupno "+n(uk)+" posetilaca, od toga "+n(c)+" pravih ljudi"+(cr?" (prethodni period "+n(cr)+")":"")+
+    (z.v?". Od "+z.od.slice(8)*1+"."+z.od.slice(5,7)*1+"."+z.od.slice(0,4)+".: ukupno "+n(z.v)+" pregleda, od toga "+n(z.ljudi)+" od pravih ljudi.":"");
   $("#koBox").innerHTML=VR.map(function(x){var r=m[x[0]]||{u:0,v:0};
     return'<button type="button" data-vr="'+x[0]+'" aria-pressed="'+(koVrsta===x[0])+'" class="'+(koVrsta===x[0]?"on":"")+'"><span class="l"><i style="background:'+x[2]+'"></i>'+(x[0]==="ti"&&pr?"Verovatno ti":x[1])+'</span><div class="v">'+n(r.u)+'</div><div class="d">'+n(r.v)+' pregleda<br>'+(x[0]==="ti"&&pr?"Procena, još nije potvrđeno":x[3])+'</div></button>'}).join("");
   $("#koBar").innerHTML=VR.map(function(x){var u=(m[x[0]]||{}).u||0;return u?'<i style="width:'+pct(u,uk).toFixed(2)+'%;background:'+x[2]+'"></i>':""}).join("");

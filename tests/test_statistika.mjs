@@ -80,6 +80,8 @@ const lj = await iz(), sv = await iz("sve");
 assert.equal(lj.ukupno.u, 3);
 assert.equal(sv.ukupno.u, 8);
 assert.deepEqual(Object.fromEntries(lj.vrste.map((x) => [x.k, x.u])), { covek: 3, nejasno: 1, robot: 3, ti: 1 });
+assert.equal(lj.zbir.v, sv.ukupno.v);
+assert.equal(lj.zbir.ljudi, lj.ukupno.v);
 assert.equal((await zovi("/posetioci")).status, 401);
 const po = await (await zovi("/posetioci?vrsta=robot&do=" + (Date.now() + 1000), { kljuc: "1234" })).json();
 assert.equal(po.posetioci.length, 3);
