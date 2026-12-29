@@ -45,7 +45,7 @@
   "kuba danas vesti"
  ],
  "published": "2026-12-28T12:08:22.377253+00:00",
- "updated": "2026-12-29T07:08:27.333385+00:00",
+ "updated": "2026-12-29T08:55:31.994230+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -76,6 +76,12 @@
    "url": "https://www.danas.rs/bbc-news-serbian/tramp-se-odlucio-za-ograniceni-napad-na-kubu-ali-sta-sledi/",
    "title": "Tramp se odlučio za ograničeni napad na Kubu, ali šta sledi",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/297578/kijev-strahuje-da-ce-napad-sad-na-kubu-ohrabriti-putina/vest",
+   "title": "\"Napad na Kubu će sigurno ohrabriti Putina\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -83,7 +89,8 @@
   "Putinov čovek: \"Mala Trampova pobednička operacija\"",
   "Medvedev: Trampu je posle neuspeha u Iranu bila potrebna „mala pobedonosna operacija“ na Kubi",
   "\"Posle fijaska u Iranu trebala mu je mala pobeda, ali...\" Medvedev žestoko isprozivao Trampa posle napada na Kubu!",
-  "Tramp se odlučio za ograničeni napad na Kubu, ali šta sledi"
+  "Tramp se odlučio za ograničeni napad na Kubu, ali šta sledi",
+  "\"Napad na Kubu će sigurno ohrabriti Putina\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -116,6 +123,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
