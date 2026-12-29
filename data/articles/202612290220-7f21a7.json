@@ -49,7 +49,7 @@
   "tramp kuba vojna akcija"
  ],
  "published": "2026-12-29T01:20:57.058630+00:00",
- "updated": "2026-12-29T16:30:31.409073+00:00",
+ "updated": "2026-12-29T16:45:32.912378+00:00",
  "sources": [
   {
    "name": "N1",
@@ -164,6 +164,18 @@
    "url": "https://insajder.net/prenosimo/kina-u-savetu-bezbednosti-un-osudila-napade-na-kubu-pozvala-sad-da-obustave-vojne-operacije",
    "title": "Kina u Savetu bezbednosti UN osudila napade na Kubu, pozvala SAD da obustave vojne operacije",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/310325/amerikan-erlajns-obustavlja-letove-ka-kubi-do-nove-godine/vest",
+   "title": "Amerikan erlajns obustavlja letove ka Kubi do Nove godine",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/297645/kris-kons-trazi-od-marka-rubija-da-pred-senatom-odgovara-o-kubi-i-iranu/vest",
+   "title": "Raste pritisak na Trampovu administraciju; Rubio pozvan pred Senat",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -185,30 +197,27 @@
   "Gutereš osudio napad SAD na Kubu kao kršenje međunarodnog prava, pozvao na uzdržanost",
   "Savet bezbednosti UN o Kubi: Gutereš ocenio da su SAD prekršile međunarodno pravo",
   "Kina osudila američki napad na Kubu, pozvala Vašington da obustavi operacije",
-  "Kina u Savetu bezbednosti UN osudila napade na Kubu, pozvala SAD da obustave vojne operacije"
+  "Kina u Savetu bezbednosti UN osudila napade na Kubu, pozvala SAD da obustave vojne operacije",
+  "Amerikan erlajns obustavlja letove ka Kubi do Nove godine",
+  "Raste pritisak na Trampovu administraciju; Rubio pozvan pred Senat"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 2.379,
  "image": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/1280px-Emmanuel_Macron_2025_%28cropped%29.jpg",
-  "credit": "Wikimedia Commons / Nebojša Tejić / STA / Public domain (arhiva 2025)",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_%28cropped%29.jpg",
-  "alt": "Makron: američki udari na Kubu kršenje međunarodnog prava, Rusija i Kina osudile napad",
+  "src": "foto/pariz.jpg",
+  "credit": "Pexels",
+  "ilustracija": true,
+  "local": true,
   "kvalitet": {
    "ok": true,
-   "w": 1280,
-   "h": 1771,
-   "ostrina": 3248.3,
+   "w": 1400,
+   "h": 933,
+   "ostrina": 1123.9,
    "razlog": ""
   },
-  "osoba": "Emanuel Makron",
-  "fokus": [
-   0.5,
-   0.3
-  ]
+  "alt": "Gutereš na Savetu bezbednosti UN: američki napad na Kubu krši međunarodno pravo",
+  "fokus": null
  },
  "mediji": {
   "glavni": "EicBTwGGS5U",
@@ -227,7 +236,7 @@
    }
   }
  },
- "novo_od_pisanja": 0,
+ "novo_od_pisanja": 2,
  "boost": 1.6,
  "prepisano": "2026-12-29T16:30:31.409073+00:00",
  "verzija": 4
