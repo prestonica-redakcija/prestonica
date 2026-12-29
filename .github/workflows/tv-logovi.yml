@@ -10,6 +10,33 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: X kredit
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: |
+          pip -q install requests requests_oauthlib 2>/dev/null
+          LC_ALL=C date -u "+%a %b %d %T UTC %Y"
+          python3 - <<'PY'
+          import os, requests
+          from requests_oauthlib import OAuth1
+          A = "https://api.x.com/2/"
+          H = {"Authorization": "Bearer " + os.environ["X_BEARER_TOKEN"]}
+          O = OAuth1(*[os.environ[k] for k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET")])
+          def r(ime, put, **kw):
+              x = requests.get(A + put, timeout=20, **kw)
+              try: j = x.json()
+              except Exception: j = {}
+              d = j.get("data") or {}
+              print(ime, x.status_code, j.get("title"), j.get("detail"), d.get("username") if isinstance(d, dict) else "", {k: d.get(k) for k in ("project_usage", "project_cap", "cap_reset_day")} if put.startswith("usage") else "")
+          r("citanje kljuc portala", "users/by/username/Prestonicars", headers=H)
+          r("citanje kljuc za objave", "users/by/username/Prestonicars", auth=O)
+          r("nalog kljuca za objave", "users/me", auth=O)
+          r("potrosnja kljuc portala", "usage/tweets", headers=H)
+          PY
       - name: Dijagnostika memorije
         env:
           TV_SERVER: ${{ secrets.TV_SERVER }}
