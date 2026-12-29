@@ -41,17 +41,31 @@
   "upravni odbori zdravstvenih ustanova"
  ],
  "published": "2026-12-29T14:25:20.966196+00:00",
- "updated": "2026-12-29T14:25:20.966196+00:00",
+ "updated": "2026-12-29T14:41:36.141967+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/vesti/politika/poslanici-studetske-liste-upozorili-da-odlazeca-vlast-pokusava-da-imenuje-direktore-u-zdravstvu/",
    "title": "Poslanici Studetske liste upozorili da odlazeća vlast pokušava da imenuje direktore u zdravstvu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258513-zdravstvo-studentska-lista-upozorila-da-odlazeca-vlast-pokusava-da-imenuje-direktore",
+   "title": "Zdravstvo: Studentska lista upozorila da odlazeća vlast pokušava da imenuje direktore",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/poslanici-studetske-liste-upozorili-da-odlazeca-vlast-pokusava-da-imenuje-direktore-u-zdravstvu/",
+   "title": "Poslanici Studentske liste upozorili da odlazeća vlast pokušava da imenuje direktore u zdravstvu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Poslanici Studetske liste upozorili da odlazeća vlast pokušava da imenuje direktore u zdravstvu"
+  "Poslanici Studetske liste upozorili da odlazeća vlast pokušava da imenuje direktore u zdravstvu",
+  "Zdravstvo: Studentska lista upozorila da odlazeća vlast pokušava da imenuje direktore",
+  "Poslanici Studentske liste upozorili da odlazeća vlast pokušava da imenuje direktore u zdravstvu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,10 +88,19 @@
  },
  "mediji": {
   "glavni": "",
-  "ceo": "",
+  "ceo": "_R5ImKMCOWQ",
   "dodatno": [],
-  "t": "2026-12-29T14:29:25.008836+00:00",
-  "n": 1,
-  "info": {}
- }
+  "t": "2026-12-29T14:43:39.138024+00:00",
+  "n": 2,
+  "info": {
+   "_R5ImKMCOWQ": {
+    "naslov": "KZN narodnih poslanika Katarine Stanaković, Lidije Dimitrijević i Ilije Srdanovića 29.12.2026.",
+    "kanal": "Narodna skupština Srbije",
+    "published": "2026-12-29T14:12:31+00:00",
+    "zvanicno": true
+   }
+  }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
