@@ -319,7 +319,7 @@ async function izvestaj(env, od, dok, ko) {
   const red = (sql, ...a) => env.DB.prepare(sql).bind(...a).all().then((r) => r.results || []);
   const jedan = (sql, ...a) => env.DB.prepare(sql).bind(...a).first();
 
-  const [ukupno, ranije, niz, nizRanije, top, sati, dani, izvori, refovi, rubrike, uredjaji, sistemi, zemlje, gradovi, pregledaci, povZbir, povDani, povRazmaci, vrste, vrsteRanije] = await Promise.all([
+  const [ukupno, ranije, niz, nizRanije, top, sati, dani, izvori, refovi, rubrike, uredjaji, sistemi, zemlje, gradovi, pregledaci, povZbir, povDani, povRazmaci, vrste, vrsteRanije, zbir] = await Promise.all([
     jedan(UK + F, od, dok),
     jedan(UK + F, rOd, rDo),
     red("SELECT " + kljucNiza + " k, COUNT(*) v, COUNT(DISTINCT sesija) u FROM pregledi WHERE t>=?1 AND t<?2" + F + " GROUP BY k", od, dok),
@@ -349,11 +349,13 @@ async function izvestaj(env, od, dok, ko) {
     red("SELECT CASE WHEN dp=1 THEN 'sutra opet' WHEN dp<=3 THEN 'posle 2-3 dana' WHEN dp<=7 THEN 'posle nedelje' ELSE 'posle duže pauze' END k, COUNT(DISTINCT ck) v FROM pregledi WHERE t>=?1 AND t<?2" + F + " AND ck IS NOT NULL AND dp>0 GROUP BY k ORDER BY v DESC", od, dok),
     red("SELECT COALESCE(vrsta,'nejasno') k, COUNT(*) v, COUNT(DISTINCT sesija) u, COUNT(DISTINCT CASE WHEN razlog LIKE '%:procena' THEN sesija END) procena FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY k", od, dok),
     red("SELECT COALESCE(vrsta,'nejasno') k, COUNT(*) v, COUNT(DISTINCT sesija) u FROM pregledi WHERE t>=?1 AND t<?2 GROUP BY k", rOd, rDo),
+    // zbir od početka brojanja: ukupno i koliko su od toga pravi ljudi
+    env.DB.prepare("SELECT COUNT(*) v, SUM(CASE WHEN vrsta='covek' THEN 1 ELSE 0 END) ljudi, MIN(dan) od FROM pregledi").first(),
   ]);
 
   return {
     od, do: dok, hourly: posat, generisano: Date.now(),
-    ko: ko === "sve" ? "sve" : "ljudi", vrste, vrsteRanije,
+    ko: ko === "sve" ? "sve" : "ljudi", vrste, vrsteRanije, zbir: zbir || {},
     ukupno: ukupno || {}, ranije: ranije || {},
     niz, nizRanije, top, sati, dani,
     izvori, refovi, rubrike, uredjaji, sistemi, zemlje, gradovi, pregledaci,
