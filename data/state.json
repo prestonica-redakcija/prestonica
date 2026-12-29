@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://biznis.telegraf.rs/info-biz/4457093-tojota-pokrece-novu-globalnu-ekspanziju-u-2027-planira-proizvodnju-10-miliona-automobila": "2026-12-24T01:09:32.728692+00:00",
-  "https://sportske.net/vest/kosarka/rebec-treci-put-u-zelezniku-591034": "2026-12-24T01:09:32.728692+00:00",
-  "https://www.kurir.rs/vesti/srbija/10200211/koncert-zajedno-za-baric-u-aleksandrovcu": "2026-12-24T01:09:32.728692+00:00",
-  "https://www.euronews.rs/svet/fokus/257889/sef-nasa-astronauti-u-svemiru-vise-nisu-bezbedni/vest": "2026-12-24T01:09:32.728692+00:00",
   "https://www.kurir.rs/sport/kosarka/10200873/matic-rebec-se-vraca-u-fmp-po-treci-put": "2026-12-24T01:24:42.951953+00:00",
   "https://www.telegraf.rs/sport/fudbal/4457155-arteta-otkrio-kada-se-saka-vraca-na-teren-arsenal-nece-da-rizikuje-novu-povredu-svoje-najvece-zvezde": "2026-12-24T01:39:21.931432+00:00",
   "https://www.telegraf.rs/4457228-zukorlic-izrazavamo-spremnost-da-podrzimo-vladu-ali-zavisice-od-stava-mandatara": "2026-12-24T02:09:29.923032+00:00",
@@ -8619,7 +8615,13 @@
   "https://www.euronews.rs/biznis/biznis-vesti/258599/hakeri-odneli-86-miliona-dolara/vest": "2026-12-29T01:05:45.717583+00:00",
   "https://www.tanjug.rs/svet/hronika/310280/najmanje-18-osoba-ubijeno-u-napadu-naoruzanih-napadaca-u-nigeriji/vest": "2026-12-29T01:05:45.717583+00:00",
   "https://www.euronews.rs/svet/fokus/258639/najmanje-18-ubijenih-u-napadu-u-zamfari-u-nigeriji/vest": "2026-12-29T01:05:45.717583+00:00",
-  "https://www.telegraf.rs/vesti/svet/4459922-krvavi-vikend-najmanje-18-osoba-ubijeno-u-napadu-naoruzanih-napadaca-u-nigeriji": "2026-12-29T01:05:45.717583+00:00"
+  "https://www.telegraf.rs/vesti/svet/4459922-krvavi-vikend-najmanje-18-osoba-ubijeno-u-napadu-naoruzanih-napadaca-u-nigeriji": "2026-12-29T01:05:45.717583+00:00",
+  "https://www.euronews.rs/svet/fokus/258489/u-napadima-na-severu-mozambika-ubijene-34-osobe/vest": "2026-12-29T01:20:57.058630+00:00",
+  "https://www.telegraf.rs/sport/fudbal/4459793-dovedena-i-zamena-za-slavisu-jokanovica": "2026-12-29T01:20:57.058630+00:00",
+  "https://insajder.net/prenosimo/makron-vojna-akcija-sad-protiv-kube-izvedena-je-uz-krsenje-medunarodnog-prava": "2026-12-29T01:20:57.058630+00:00",
+  "https://n1info.rs/svet/makron-vojna-akcija-sad-protiv-kube-izvedena-uz-krsenje-medjunarodnog-prava/": "2026-12-29T01:20:57.058630+00:00",
+  "https://www.danas.rs/svet/emanuel-makron-vojna-akcija-sad-protiv-kube-izvedena-uz-krsenje-medjunarodnog-prava/": "2026-12-29T01:20:57.058630+00:00",
+  "https://www.espreso.co.rs/vesti/ekonomija/1637190/kuca-i-hektar-zemlje-za-samo-23000-evra": "2026-12-29T01:20:57.058630+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8627,12 +8629,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-28T09:15+00:00",
-   "novih": 11,
-   "ukupno": 17480,
-   "sekundi": 617.6
-  },
   {
    "vreme": "2026-12-28T09:30+00:00",
    "novih": 9,
@@ -8986,6 +8982,12 @@
    "novih": 2,
    "ukupno": 17852,
    "sekundi": 417.5
+  },
+  {
+   "vreme": "2026-12-29T01:27+00:00",
+   "novih": 1,
+   "ukupno": 17853,
+   "sekundi": 392.6
   }
  ],
  "licnosti_foto": {
@@ -25541,20 +25543,6 @@
   "t:sava centar": {
    "t": 1798043972.3882504,
    "items": []
-  },
-  "kvalitet:https://images.unsplash.com/photo-1581008697088-01a4e6b743aa?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBtYXRjaCUyMFN0YW1mb3JkJTIwQnJpZGdlJTIwc3RhZGl1bXxlbnwxfDB8fHwxNzk3OTAxNjczfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797901673.5566711,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1123,
-    "ostrina": 672.9,
-    "razlog": ""
-   }
-  },
-  "fokus:https://images.unsplash.com/photo-1581008697088-01a4e6b743aa?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBtYXRjaCUyMFN0YW1mb3JkJTIwQnJpZGdlJTIwc3RhZGl1bXxlbnwxfDB8fHwxNzk3OTAxNjczfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797901673.6869533,
-   "f": null
   },
   "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Petar_Petkovi%C4%87_2021.jpg/500px-Petar_Petkovi%C4%87_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
    "t": 1797908845.4200976,
@@ -73770,6 +73758,24 @@
   "fokus:https://images.unsplash.com/photo-1661332628678-5c6e1c3f29f6?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8TmlnZXJpYSUyMHZpbGxhZ2UlMjBhdHRhY2slMjBhZnRlcm1hdGh8ZW58MXwwfHx8MTc5ODUwNjQwNHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798506405.3996654,
    "f": null
+  },
+  "medij:https://mondo.rs/Sport/Ostali-sportovi/a2333403/aleksej-sarana-osvojio-bronzu-na-svetskom-prvenstvu-u-ubrzanom-sahu.html": {
+   "t": 1798507248.9450057,
+   "k": null
+  },
+  "medij:https://biznis.telegraf.rs/info-biz/4459705-struja-po-starom-jos-dve-godine-aers-produzio-vazenje-postojece-metodologije-do-kraja-2028": {
+   "t": 1798507254.800871,
+   "k": null
+  },
+  "kvalitet:foto/kremlj-dan.jpg": {
+   "t": 1798507292.3760934,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 1754,
+    "ostrina": 1049.6,
+    "razlog": ""
+   }
   }
  },
  "x_objave": {
@@ -91370,13 +91376,13 @@
   }
  ],
  "skupstina": {
-  "yt": "S9sWBlJ8d_U",
+  "yt": "jEw7lPTL2dc",
   "live": "none",
-  "naslov": "Četvrta sednica Odbora za obrazovanje, nauku, tehnološki razvoj i informatičko društvo 28.12.2026.",
-  "provereno": "2026-12-29T01:07:41.632567+00:00",
+  "naslov": "Javno slušanje 28.12.2026.",
+  "provereno": "2026-12-29T01:22:42.885528+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
-  "objavljen": "2026-12-28T19:21:36+00:00",
+  "objavljen": "2026-12-29T01:11:40+00:00",
   "vrsta": "snimak"
  },
  "video_arhiva": {
@@ -153158,6 +153164,14 @@
   }
  },
  "skupstina_snimci": [
+  {
+   "id": "jEw7lPTL2dc",
+   "naslov": "Javno slušanje 28.12.2026.",
+   "published": "2026-12-29T01:11:40+00:00",
+   "kanal": "Narodna skupština Srbije",
+   "zvanicno": true,
+   "opis": "javno slušanje: Primena propisa, bezbednosni i drugi rizici u zaštiti javnog interesa u vezi sa postavljanjem kampa u Pionirskom parku tzv. „Ćacilendu“ u periodu od 6. marta 2025. godine do 25. oktobra 2026. godine 28.12.2026."
+  },
   {
    "id": "S9sWBlJ8d_U",
    "naslov": "Četvrta sednica Odbora za obrazovanje, nauku, tehnološki razvoj i informatičko društvo 28.12.2026.",

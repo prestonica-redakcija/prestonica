@@ -47,7 +47,7 @@
   "nigerija vesti"
  ],
  "published": "2026-12-29T01:05:45.717583+00:00",
- "updated": "2026-12-29T01:05:45.717583+00:00",
+ "updated": "2026-12-29T01:20:57.058630+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -66,12 +66,19 @@
    "url": "https://www.telegraf.rs/vesti/svet/4459922-krvavi-vikend-najmanje-18-osoba-ubijeno-u-napadu-naoruzanih-napadaca-u-nigeriji",
    "title": "Krvavi vikend: Najmanje 18 osoba ubijeno u napadu naoružanih napadača u Nigeriji",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/258489/u-napadima-na-severu-mozambika-ubijene-34-osobe/vest",
+   "title": "Masakr na severu Mozambika: U napadima islamističkih pobunjenika ubijene najmanje 34 osobe",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Najmanje 18 osoba ubijeno u napadu naoružanih napadača u Nigeriji",
   "Napad na severozapadu Nigerije: Najmanje 18 ubijenih, više kuća spaljeno",
-  "Krvavi vikend: Najmanje 18 osoba ubijeno u napadu naoružanih napadača u Nigeriji"
+  "Krvavi vikend: Najmanje 18 osoba ubijeno u napadu naoružanih napadača u Nigeriji",
+  "Masakr na severu Mozambika: U napadima islamističkih pobunjenika ubijene najmanje 34 osobe"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,5 +106,7 @@
   "t": "2026-12-29T01:06:54.200285+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
