@@ -18,17 +18,6 @@ jobs:
           mkdir -p ~/.ssh && printf '%s\n' "$TV_SSH_KEY" > ~/.ssh/tv && chmod 600 ~/.ssh/tv
           ssh-keyscan -H "$TV_SERVER" >> ~/.ssh/known_hosts 2>/dev/null
           ssh -i ~/.ssh/tv root@"$TV_SERVER" 'bash -s' <<'KRAJ'
-          if ! swapon --show | grep -q .; then
-            fallocate -l 4G /swapfile && chmod 600 /swapfile && mkswap /swapfile >/dev/null && swapon /swapfile
-            grep -q "^/swapfile" /etc/fstab || echo "/swapfile none swap sw 0 0" >> /etc/fstab
-            echo "vm.swappiness=10" > /etc/sysctl.d/90-prestonica.conf; sysctl -q -p /etc/sysctl.d/90-prestonica.conf
-          fi
-          # samo napusteni isecci filma (vlasnik posla je potvrdio): isecak.py za ova dva snimka i njihovi potomci
-          stablo() { for c in $(pgrep -P $1); do stablo $c; done; echo $1; }
-          for p in $(pgrep -f "alati/isecak.py"); do
-            a=$(tr "\\0" " " </proc/$p/cmdline 2>/dev/null); case "$a" in python3*fS1_J73b9LA*|python3*0PEyK8iaRI0*|nice*fS1_J73b9LA*|nice*0PEyK8iaRI0*) for x in $(stablo $p); do echo "gasim $x $(cat /proc/$x/comm)"; kill $x; done;; *) echo "ostavljam $p $(cat /proc/$p/comm 2>/dev/null)";; esac
-          done
-          sleep 5
           date; uptime; free -m
           docker ps --format "{{.Names}} {{.Status}}"; docker stats --no-stream --format "{{.Name}} {{.CPUPerc}} {{.MemUsage}}"
           ps -eo pid,ppid,rss,pcpu,ni,etime,comm --sort=-pcpu | head -14
