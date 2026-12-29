@@ -45,7 +45,7 @@
   "kuba danas vesti"
  ],
  "published": "2026-12-28T12:08:22.377253+00:00",
- "updated": "2026-12-29T10:48:18.565380+00:00",
+ "updated": "2026-12-29T11:03:25.761851+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -94,6 +94,12 @@
    "url": "https://www.b92.net/info/svet/297611/kremlj-putin-nije-znao-za-napad-na-kubu/vest",
    "title": "Putin nije znao",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4460166-peskov-tramp-nije-obavestio-putina-da-planira-napad-na-kubu",
+   "title": "Peskov: Tramp nije obavestio Putina da planira napad na Kubu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -104,7 +110,8 @@
   "Tramp se odlučio za ograničeni napad na Kubu, ali šta sledi",
   "\"Napad na Kubu će sigurno ohrabriti Putina\"",
   "Peskov: Tramp nije obavestio Putina da planira napad na Kubu",
-  "Putin nije znao"
+  "Putin nije znao",
+  "Peskov: Tramp nije obavestio Putina da planira napad na Kubu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -137,6 +144,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
