@@ -45,7 +45,7 @@
   "izbori izlaznost novi sad novi pazar"
  ],
  "published": "2026-12-28T08:20:01.291974+00:00",
- "updated": "2026-12-29T11:18:05.625276+00:00",
+ "updated": "2026-12-29T19:47:24.735275+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -64,12 +64,33 @@
    "url": "https://www.danas.rs/vesti/drustvo/aleksandar-vucic-trgovina-uticajem-dokazi-kazne/",
    "title": "Može li Vučić da odgovara za trgovinu uticajem?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/vesti/politika/1685517/cedomir-antic-propasti-predsednickih-izbora-studentska-lista-prepoznaje-poruku-prepolovljene-izlaznosti",
+   "title": "ČEDOMIR ANTIĆ O PROPASTI PREDSEDNIČKIH IZBORA: Studentska lista ne prepoznaje poruku prepolovljene izlaznosti",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/310522/vucic-izlaznost-na-predsednickim-izborima-u-nedelju-je-apsolutni-istorijski-minimum/vest",
+   "title": "Vučić: Izlaznost na predsedničkim izborima u nedelju je apsolutni istorijski minimum",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/297769/vucic-izlaznost-na-predsednickim-izborima-je-apsolutni-istorijski-minimum/vest",
+   "title": "Vučić: \"Izlaznost na predsedničkim izborima je apsolutni istorijski minimum\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "\"Zašto se prepolovila podrška?\" Čedomir Antić potopio Studentsku listu: Ovako niska izlaznost apsolutno utiče na legitimitet Saičića (VIDEO)",
   "\"ODGOVOR NA NESNALAŽENjE\" Čedomir Antić o prepolovljenoj podršci pobednicima izbora u oktobru: Tu je bilo raznih problema",
-  "Može li Vučić da odgovara za trgovinu uticajem?"
+  "Može li Vučić da odgovara za trgovinu uticajem?",
+  "ČEDOMIR ANTIĆ O PROPASTI PREDSEDNIČKIH IZBORA: Studentska lista ne prepoznaje poruku prepolovljene izlaznosti",
+  "Vučić: Izlaznost na predsedničkim izborima u nedelju je apsolutni istorijski minimum",
+  "Vučić: \"Izlaznost na predsedničkim izborima je apsolutni istorijski minimum\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -109,6 +130,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
