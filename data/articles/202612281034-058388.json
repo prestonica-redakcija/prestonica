@@ -40,7 +40,7 @@
   "expo 2027 odbori skupštine"
  ],
  "published": "2026-12-28T09:34:33.613030+00:00",
- "updated": "2026-12-29T06:38:41.418074+00:00",
+ "updated": "2026-12-29T09:25:47.229536+00:00",
  "sources": [
   {
    "name": "Narodna skupština",
@@ -203,6 +203,36 @@
    "url": "https://www.espreso.co.rs/vesti/politika/1637323/pet-odbora-danas-pretresa-izvestaj-vlade-velika-sednica-o-ekspo-2027-u-skupstini-srbije",
    "title": "Pet odbora danas pretresa izveštaj Vlade: Velika sednica o Ekspo 2027 u Skupštini Srbije!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10205622/skupstinski-odbor-za-finansije-o-smeni-saveta-guvernera-nbs",
+   "title": "SKUPŠTINA SRBIJE Odbor za finansije u 11.30 razmatra razloge za smenu Saveta guvernera NBS",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1637364/odbor-za-finansije-u-11-30-razmatra-razloge-za-smenu-saveta-guvernera-nbs",
+   "title": "Odbor za finansije zaseda u 11.30: Razmatraće razloge za smenu Saveta guvernera NBS",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/skupstinski-odbor-za-finansije-danas-razmatra-razloge-za-smenu-saveta-guvernera-nbs/",
+   "title": "Skupštinski Odbor za finansije danas razmatra razloge za smenu Saveta guvernera NBS",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/297595/skupstinski-odbor-za-finansije-danas-razmatra-razloge-za-smenu-saveta-guvernera-nbs/vest",
+   "title": "Skupštinski Odbor za finansije danas razmatra razloge za smenu Saveta guvernera NBS",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4460080-na-dnevnom-redu-odbora-za-finansije-danas-pokretanje-postupka-za-razresenje-saveta-guvernera-nbs",
+   "title": "Na dnevnom redu Odbora za finansije danas pokretanje postupka za razrešenje Saveta guvernera NBS",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -232,7 +262,12 @@
   "Pet skupštinskih odbora o Ekspu u utorak, 29. decembra",
   "U utorak zajednička sednica pet skupštinskih odbora, Ekspo glavna tema",
   "SVI POGLEDI UPERENI U EKSPO 2027: Pet skupštinskih odbora zaseda u utorak povodom priprema za izložbu u Beogradu",
-  "Pet odbora danas pretresa izveštaj Vlade: Velika sednica o Ekspo 2027 u Skupštini Srbije!"
+  "Pet odbora danas pretresa izveštaj Vlade: Velika sednica o Ekspo 2027 u Skupštini Srbije!",
+  "SKUPŠTINA SRBIJE Odbor za finansije u 11.30 razmatra razloge za smenu Saveta guvernera NBS",
+  "Odbor za finansije zaseda u 11.30: Razmatraće razloge za smenu Saveta guvernera NBS",
+  "Skupštinski Odbor za finansije danas razmatra razloge za smenu Saveta guvernera NBS",
+  "Skupštinski Odbor za finansije danas razmatra razloge za smenu Saveta guvernera NBS",
+  "Na dnevnom redu Odbora za finansije danas pokretanje postupka za razrešenje Saveta guvernera NBS"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -261,7 +296,7 @@
   "n": 4,
   "info": {}
  },
- "boost": 1.24,
+ "boost": 1.6,
  "zakljucano": true,
- "novo_od_pisanja": 1
+ "novo_od_pisanja": 6
 }
