@@ -267,6 +267,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     base_ctx["has_obecanja"] = bool(ob)
     from . import pretraga_skupstine as _ps
     base_ctx["has_sk_pretraga"] = bool(_ps.ucitaj(root)[0])
+    from . import kraj as _kraj
+    base_ctx["has_kraj"] = _kraj.ispravno(root)
 
     def render(tpl: str, path: str, **ctx):
         depth = path.count("/")
@@ -400,6 +402,11 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         _porez.napravi(render, out, root)
     except Exception as e:
         log.warning("porez.html nije napravljen: %s", e)
+    # Kako je glasao tvoj kraj: greška u podacima ne sme da obori izgradnju portala
+    try:
+        _kraj.napravi(render, out, root)
+    except Exception as e:
+        log.warning("kraj.html nije napravljen: %s", e)
     # Prestonica UŽIVO: neprekidni prenos vesti u pregledaču, sastavljen iz naših vesti (bez videa i bez troška po gledanju)
     uz = uzivo_podaci(by_date, cfg.rubrike, state, tz)
     (out / "uzivo.json").write_text(json.dumps(uz, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% from "macros.html" import yt as ytp %}
+{% block desc %}Upiši mesto i ulicu, pa vidi koliko je tvojih komšija izašlo na predsedničke izbore 27. decembra 2026. i za koga su glasali.{% endblock %}
+{% block meta %}<meta property="og:title" content="Kako je glasao tvoj kraj"><meta property="og:description" content="Upiši ulicu i vidi rezultat svog biračkog mesta."><meta property="og:type" content="website">{% if domain %}<meta property="og:url" content="https://{{ domain }}/{{ page_path }}"><meta property="og:image" content="https://{{ domain }}/og/kraj.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://{{ domain }}/og/kraj.jpg">{% endif %}
+<link rel="stylesheet" href="{{ root }}{{ kraj_css }}">{% endblock %}
+{% block main %}
+<div class="kg" id="kg" data-baza="{{ root }}{{ kraj_baza }}">
+<h1>Kako je glasao tvoj kraj</h1>
+<p class="kg-lead">Upiši mesto i ulicu, pa vidi koliko je tvojih komšija izašlo 27. decembra i za koga su glasali.</p>
+<div class="kg-ask">
+ <div class="kg-f"><label for="kg-q1">Opština, grad ili selo</label>
+  <div class="kg-big"><input id="kg-q1" role="combobox" aria-expanded="false" aria-controls="kg-l1" aria-autocomplete="list" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="Na primer Vračar"><button id="kg-x1" type="button" aria-label="Obriši mesto" hidden>×</button></div>
+  <ul class="kg-pre" id="kg-l1" role="listbox" aria-label="Predlozi mesta" hidden></ul>
+  <div class="kg-brzo" id="kg-brzo"></div></div>
+ <div class="kg-f" id="kg-f2" hidden><label for="kg-q2" id="kg-lb2">Ulica ili selo</label>
+  <div class="kg-big"><input id="kg-q2" role="combobox" aria-expanded="false" aria-controls="kg-l2" aria-autocomplete="list" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="Upiši ulicu"><button id="kg-x2" type="button" aria-label="Obriši ulicu" hidden>×</button></div>
+  <ul class="kg-pre" id="kg-l2" role="listbox" aria-label="Predlozi ulica" hidden></ul>
+  <div id="kg-izbor"></div></div>
+</div>
+<p class="kg-sit" id="kg-presek"></p>
+<p class="kg-vh" id="kg-stanje" role="status"></p>
+<section class="kg-rez" id="kg-rez" aria-label="Rezultat"></section>
+<section class="kg-sec" id="kg-lista" aria-label="Spisak"></section>
+<section class="kg-sec"><div class="kg-hd"><h2>Mapa Srbije</h2><div class="kg-seg" id="kg-zum"><button type="button" data-v="sr">Srbija</button><button type="button" data-v="bg">Beograd</button></div></div>
+ <div class="kg-seg kg-mera" id="kg-mera" style="margin-bottom:18px"><button type="button" data-v="iz">Izlaznost</button><button type="button" data-v="ok">Naspram oktobra</button><button type="button" data-v="s">Saičić</button><button type="button" data-v="d">Dačić</button><button type="button" data-v="k">Karić</button></div>
+ <div class="kg-map"><svg id="kg-svg" role="group" aria-label="Mapa opština"></svg><div><div class="kg-cap" id="kg-cap"></div><ul class="kg-skala" id="kg-skala"></ul></div></div></section>
+<section class="kg-sec"><h2>Podeli rezultat svog kraja</h2><p class="kg-tih" style="margin-top:6px">Na slici je mesto koje je gore izabrano.</p>
+ <div class="kg-share" style="margin-top:18px"><img id="kg-slika" alt="Slika za deljenje" width="1080" height="1350">
+ <div class="kg-ctl"><div><span class="kg-lb">Oblik</span><div class="kg-seg" id="kg-fmt"><button type="button" data-v="post">Objava 4:5</button><button type="button" data-v="story">Stori 9:16</button></div></div>
+ <div><span class="kg-lb">Boja</span><div class="kg-seg" id="kg-boja"><button type="button" data-v="svetla">Svetla</button><button type="button" data-v="tamna">Tamna</button></div></div>
+ <button type="button" class="kg-go" id="kg-cuvaj">Sačuvaj sliku</button><p class="kg-msg" id="kg-msg" role="status"></p></div></div></section>
+{% if kraj_video %}<section class="kg-sec"><h2>Cela priča u videu</h2><p class="kg-tih" style="margin-top:6px">Gde su birači ostali kod kuće i koja mesta odudaraju, mesto po mesto. Traje 14 minuta.</p>
+ <div class="kg-video">{{ ytp(kraj_video.id, kraj_video.naslov, '', '', False, True) }}</div></section>{% endif %}
+<details class="kg-how"><summary>Kako smo računali i odakle su podaci</summary>
+<ul>
+<li><b>Glasovi.</b> Tabela Republičke izborne komisije po biračkim mestima, <span id="kg-kad"></span>. Rezultat nije konačan. Obrada je Prestonice.</li>
+<li><b>Izlaznost.</b> Broj glasalih podeljen brojem upisanih, samo na mestima koja je RIK obradio. Tako računa i RIK.{% if kraj_video %} U našem videu piše 32,9 odsto, jer se tamo deli sa svim upisanim biračima, i na mestima koja RIK još nije obradio.{% endif %}</li>
+<li><b>Naspram oktobra.</b> Isto biračko mesto na parlamentarnim izborima 25. oktobra. Poredimo broj glasalih, ne iste ljude. Za opštine uzimamo samo mesta gde se broj upisanih nije promenio više od pet odsto.</li>
+<li><b>Tajnost glasa.</b> Gde je glasalo manje od deset ljudi, ili su svi glasali za istog kandidata, ne pišemo za koga. Isto važi za još poneko mesto, da se tuđi glas ne bi dobio oduzimanjem.</li>
+<li><b>Ulice.</b> Uzete su iz odluka izbornih komisija o biračkim mestima i pročitane mašinski, pa je moguća poneka greška u imenu ili broju. Tvoje biračko mesto piše na obaveštenju o glasanju i na sajtu Ministarstva državne uprave.</li>
+<li><b>Pogrešan upis.</b> Na pet mesta je u tabeli RIK-a pogrešan broj glasalih. Tamo koristimo broj listića iz kutije i to jasno piše. U zbirovima opština ostaje broj iz tabele.</li>
+<li><b>Mapa.</b> Granice opština: geoBoundaries i © saradnici OpenStreetMap-a. Niš, Požarevac, Užice i Kosovo i Metohija prikazani su kao celine.</li>
+</ul></details>
+<dialog class="kg-cela" id="kg-cela" aria-label="Slika preko celog ekrana"><p>Zadrži prst na slici i izaberi čuvanje.<br>Ako se meni ne pojavi, napravi snimak ekrana.</p><img id="kg-velika" alt="Slika za deljenje"><button type="button" id="kg-zatvori">Zatvori</button></dialog>
+</div>
+<script src="{{ root }}{{ kraj_js }}" defer></script>
+{% endblock %}
