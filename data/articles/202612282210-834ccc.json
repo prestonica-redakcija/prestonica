@@ -59,19 +59,17 @@
  "hidden": false,
  "score_at_pub": 2.199,
  "image": {
-  "src": "foto/beograd-ada.jpg",
-  "credit": "Pexels / Boris Hamer",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Carlos_Alcaraz_Argentina_Open_2024.jpg/1280px-Carlos_Alcaraz_Argentina_Open_2024.jpg",
+  "credit": "Wikimedia Commons / OMAR.ERRE / CC BY 4.0 (arhiva 2024)",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_Argentina_Open_2024.jpg",
   "alt": "Alkaraz izgubio od Muzetija u Rijadu, publika ga ispratila zviždukom",
-  "fokus": null,
-  "kvalitet": {
-   "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2603.0,
-   "razlog": ""
-  }
+  "fokus": [
+   0.52,
+   0.27
+  ],
+  "osoba": "Karlos Alkaraz"
  },
  "mediji": {
   "glavni": "",
