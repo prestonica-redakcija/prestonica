@@ -223,6 +223,23 @@ main{padding-bottom:84px}
 .ytrow .ti small{color:var(--mut);font-size:11.5px}
 .ytrow .st{text-align:right;font-variant-numeric:tabular-nums;font-size:12.5px;white-space:nowrap}
 .ytrow .st b{font-size:15px}
+/* ko je stvarno došao */
+.ko{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+.ko button{display:flex;flex-direction:column;justify-content:flex-start;text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;color:var(--ink);min-width:0;font:inherit}
+.ko button.on{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.ko .l{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--ink2)}
+.ko .l i{width:9px;height:9px;border-radius:3px;flex:0 0 auto}
+.ko .v{font-size:28px;font-weight:800;line-height:1.15;margin-top:4px;font-variant-numeric:tabular-nums}
+.ko .d{font-size:12px;color:var(--mut)}
+.kobar{display:flex;gap:2px;height:10px;border-radius:99px;overflow:hidden;background:var(--bar)}
+.kobar i{display:block;height:100%}
+.pos{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:11px 0;border-top:1px solid var(--line2);font-size:13px}
+.pos time{color:var(--mut);font-weight:700;font-variant-numeric:tabular-nums}
+.pos b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pos small{display:block;color:var(--mut);font-size:12px}
+.pos .btn{padding:8px 10px;min-height:36px;font-size:12px}
+.pos .ak{display:flex;gap:6px}
+@media (max-width:700px){.ko{grid-template-columns:repeat(2,minmax(0,1fr))}.pos{grid-template-columns:44px minmax(0,1fr)}.pos .ak{grid-column:2}}
 /* sličice uz stavke: tekst, snimak, strana */
 .sl{width:56px;height:38px;flex:0 0 auto;border-radius:7px;object-fit:cover;background:var(--panel2);
   border:1px solid var(--line);display:block}
@@ -264,7 +281,7 @@ td.t .tw>div{min-width:0}
   <h1>Komandna tabla</h1>
   <p>Portal, Google, YouTube i X na jednom mestu. Unesi PIN za pristup; čuva se samo u ovom pregledaču.</p>
   <form id="gateForm"><input type="password" id="key" placeholder="PIN za pristup" autocomplete="current-password" required>
-  <label><input type="checkbox" id="nb" checked> Ne broji moje posete portalu sa ovog uređaja</label>
+  <label><input type="checkbox" id="nb" checked> Ovo je moj uređaj: vodi moje posete odvojeno od čitalaca</label>
   <button class="btn pri" type="submit" style="width:100%;padding:12px">Otvori komandnu tablu</button>
   <div class="err" id="gErr"></div></form>
 </section>
@@ -279,6 +296,14 @@ td.t .tw>div{min-width:0}
 </div></nav>
 
 <div class="view on" id="v-portal">
+  <section class="card" id="koCard">
+    <div class="hd"><div><h2>Ko je stvarno došao</h2><p class="sub" id="koSub"></p></div>
+      <div class="tabs" id="koTabs"><button data-ko="ljudi">Samo ljudi</button><button data-ko="sve">Svi, i roboti</button></div></div>
+    <div class="ko" id="koBox"></div>
+    <div class="kobar" id="koBar" aria-hidden="true"></div>
+    <div id="koLista" style="margin-top:12px"></div>
+  </section>
+
   <section class="grid k6" id="kpis"></section>
 
   <section class="grid g21">
@@ -407,7 +432,7 @@ td.t .tw>div{min-width:0}
 var API="/api/stat", TZ="Europe/Belgrade", K="prestonica_stat_kljuc", NB="prestonica_ne_broji";
 var $=function(s){return document.querySelector(s)}, el=function(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}}
-var key=ls(K)||"", period=ls("prestonica_stat_period")||"danas", metric="v", data=null, sortK="v", sortAsc=false, showAll=false, q="";
+var key=ls(K)||"", period=ls("prestonica_stat_period")||"danas", ko=ls("prestonica_stat_ko")==="sve"?"sve":"ljudi", koVrsta="", koSve=false, koRed=[], metric="v", data=null, sortK="v", sortAsc=false, showAll=false, q="";
 var nf=new Intl.NumberFormat("sr-Latn-RS"), pf=new Intl.NumberFormat("sr-Latn-RS",{maximumFractionDigits:1});
 var regions; try{regions=new Intl.DisplayNames(["sr-Latn"],{type:"region"})}catch(e){regions=null}
 var COL={"X":"var(--c1)","Google":"var(--c3)","Google vesti":"var(--c6)","Facebook":"var(--c5)","Direktno":"var(--c4)","Interno":"var(--c7)","Instagram":"var(--c8)","Telegram":"var(--c6)","Viber":"var(--c5)","WhatsApp":"var(--c3)","Ostali pretraživači":"var(--c3)","Ostale mreže":"var(--c8)","Drugi sajtovi":"var(--c2)"};
@@ -444,7 +469,7 @@ var busy=false;
 function loadReport(){
   if(busy)return; busy=true; $("#refresh").style.opacity=".5";
   var r=range();
-  return get("/izvestaj?od="+r[0]+"&do="+r[1]).then(function(j){data=j;data.label=r[2];render();$("#upd").textContent="Ažurirano "+new Date().toLocaleTimeString("sr-Latn-RS",{hour:"2-digit",minute:"2-digit"});$("#note").hidden=true})
+  return get("/izvestaj?od="+r[0]+"&do="+r[1]+"&ko="+ko).then(function(j){data=j;data.label=r[2];render();if(koVrsta)loadPosetioci();$("#upd").textContent="Ažurirano "+new Date().toLocaleTimeString("sr-Latn-RS",{hour:"2-digit",minute:"2-digit"});$("#note").hidden=true})
   .catch(fail).finally(function(){busy=false;$("#refresh").style.opacity=""});
 }
 function loadLive(){return get("/uzivo").then(renderLive).catch(function(e){if(e.auth)fail(e)})}
@@ -464,13 +489,42 @@ function renderKpis(){
   var ppa=a.u?a.v/a.u:0, ppb=b.u?b.v/b.u:0, ka=pct(a.kraj,a.merljivo), kb=pct(b.kraj,b.merljivo), za=pct(a.brzo,a.merljivo), zb=pct(b.brzo,b.merljivo);
   var cards=[
     ["Pregledi",n(a.v),delta(a.v,b.v),1],
-    ["Posetioci",n(a.u),delta(a.u,b.u)],
+    [ko==="sve"?"Posetioci sa robotima":"Pravi ljudi",n(a.u),delta(a.u,b.u)],
     ["Strana po posetiocu",ppa?pf.format(ppa):"—",delta(ppa,ppb)],
     ["Prosečno vreme čitanja",dur(a.sek),delta(a.sek,b.sek)],
     ["Pročitano do kraja",a.merljivo?pf.format(ka)+"%":"—",delta(ka,kb)],
     ["Brzi izlasci (do 10 s)",a.merljivo?pf.format(za)+"%":"—",delta(za,zb,true)]
   ];
   $("#kpis").innerHTML=cards.map(function(c){return'<div class="card kpi'+(c[3]?" hl":"")+'"><div class="l">'+c[0]+'</div><div class="v">'+c[1]+'</div><div class="d">'+c[2]+'</div></div>'}).join("");
+}
+
+// ---- ko je stvarno došao
+var VR=[["covek","Pravi ljudi","var(--c3)","Izmereno čitanje ili prihvaćen kolačić"],["robot","Roboti","var(--c2)","Procena po ponašanju"],["ti","Ti","var(--c4)","Tvoji uređaji"],["nejasno","Nejasno","var(--prev)","Bez traga čitanja"]];
+var RZ={"ti:uredjaj":"tvoj uređaj, potvrđeno","ti:rucno":"označio si: ti","ti:procena":"verovatno ti, procena","covek:rucno":"označio si: čovek","robot:rucno":"označio si: robot",
+ "covek:vreme":"izmereno vreme čitanja","covek:kolacic":"prihvatio kolačić","robot:kina":"mreža iz Kine","robot:lazni-telefon":"telefon koji se predstavlja kao Windows","robot:linux":"Linux računar bez čitanja ili iz SAD","robot:masovno":"25 i više strana bez sekunde čitanja","nejasno:linux":"Linux računar sa izmerenim vremenom","nejasno:bez-traga":"otvorio stranu, nema traga čitanja"};
+function renderKo(){
+  var m={},mr={};(data.vrste||[]).forEach(function(x){m[x.k]=x});(data.vrsteRanije||[]).forEach(function(x){mr[x.k]=x});
+  var uk=VR.reduce(function(s,x){return s+((m[x[0]]||{}).u||0)},0), c=(m.covek||{}).u||0, cr=(mr.covek||{}).u||0, pr=(m.ti||{}).procena||0;
+  $("#koSub").textContent=data.label+" · "+n(c)+" pravih ljudi od "+n(uk)+" zabeleženih posetilaca"+(cr?" · prethodni period "+n(cr):"");
+  $("#koBox").innerHTML=VR.map(function(x){var r=m[x[0]]||{u:0,v:0};
+    return'<button type="button" data-vr="'+x[0]+'" aria-pressed="'+(koVrsta===x[0])+'" class="'+(koVrsta===x[0]?"on":"")+'"><span class="l"><i style="background:'+x[2]+'"></i>'+(x[0]==="ti"&&pr?"Verovatno ti":x[1])+'</span><div class="v">'+n(r.u)+'</div><div class="d">'+n(r.v)+' pregleda<br>'+(x[0]==="ti"&&pr?"Procena, još nije potvrđeno":x[3])+'</div></button>'}).join("");
+  $("#koBar").innerHTML=VR.map(function(x){var u=(m[x[0]]||{}).u||0;return u?'<i style="width:'+pct(u,uk).toFixed(2)+'%;background:'+x[2]+'"></i>':""}).join("");
+  document.querySelectorAll("#koTabs button").forEach(function(b){b.classList.toggle("on",b.dataset.ko===ko)});
+  if(!koVrsta)$("#koLista").innerHTML='<p class="sub">Dodirni grupu da vidiš svakog posetioca i zašto je tu svrstan.</p>';
+}
+function loadPosetioci(){
+  var v=koVrsta;if(!v||!data)return;
+  return get("/posetioci?od="+data.od+"&do="+data.do+"&vrsta="+v).then(function(j){if(v!==koVrsta)return;koRed=j.posetioci||[];renderPosetioci()}).catch(function(e){if(e.auth)fail(e);else $("#koLista").innerHTML='<div class="empty">'+esc(e.message)+'</div>'});
+}
+function renderPosetioci(){
+  var l=koSve?koRed:koRed.slice(0,12);
+  $("#koLista").innerHTML=(l.length?l.map(function(r){
+    var o=partsBg(r.zadnji), h=String(o.hour).padStart(2,"0")+":"+String(o.minute).padStart(2,"0"), rucno=/:rucno$/.test(r.razlog||"");
+    var d=function(v,t){return'<button type="button" class="btn" data-s="'+esc(r.sesija)+'" data-o="'+v+'">'+t+'</button>'};
+    return'<div class="pos"><time>'+(data.hourly?h:o.day+"."+o.month+".")+'</time><div style="min-width:0"><b>'+esc((r.grad||"Nepoznat grad")+(r.zemlja&&r.zemlja!=="RS"?", "+country(r.zemlja):""))+" · "+esc(r.sistem||"")+" "+esc(r.pregledac||"")+(r.vraca?" · povratnik":"")+'</b>'+
+      '<small>'+esc(r.izvor||"Direktno")+" · "+n(r.v)+(r.v===1?" pregled":" pregleda")+(r.sek?" · "+dur(r.sek)+" čitanja":"")+(r.strana===1?" · "+esc(r.naslov||r.put):" · "+n(r.strana)+" različitih strana")+'</small><small>Zašto: '+esc(RZ[r.razlog]||r.razlog||"još se računa")+'</small></div>'+
+      '<div class="ak">'+(rucno?d("","Poništi oznaku"):(r.razlog==="ti:uredjaj"?"":(r.vrsta==="ti"?d("ti","Da, ja sam")+d("covek","Nisam ja"):d("ti","Ovo sam ja")+(r.vrsta==="robot"?d("covek","Nije robot"):r.vrsta==="covek"?d("robot","Robot je"):""))))+'</div></div>'}).join(""):'<div class="empty">Nema nikoga u ovoj grupi za izabrani period.</div>')+
+    (koRed.length>12?'<div class="more"><button type="button" class="btn" data-sve="1">'+(koSve?"Prikaži manje":"Prikaži sve ("+(koRed.length===200?"poslednjih 200":koRed.length)+")")+'</button></div>':"");
 }
 
 // ---- grafik
@@ -557,7 +611,7 @@ function renderHours(){
 }
 
 function render(){
-  renderKpis();renderChart();renderTable();renderHours();
+  renderKo();renderKpis();renderChart();renderTable();renderHours();
   bars("#bIzv",data.izvori,{color:function(r){return COL[r.k]||"var(--acc)"},extra:function(r){return n(r.u)+" posetilaca"}});
   bars("#bRef",data.refovi,{lim:12});
   bars("#bRub",(data.rubrike||[]).map(function(r){return Object.assign({},r,{k:r.k||"Naslovna i ostale strane"})}),{lim:12,extra:function(r){return dur(r.sek)}});
@@ -845,7 +899,7 @@ $("#xTabs").addEventListener("click",function(e){var b=e.target.closest("button"
 function showGate(msg){$("#app").hidden=true;$("#gate").hidden=false;$("#gErr").textContent=msg||"";$("#key").focus()}
 function start(){
   $("#gate").hidden=true;$("#app").hidden=false;
-  $("#nbState").textContent=ls(NB)==="1"?"Tvoje posete sa ovog uređaja se ne broje.":"";
+  $("#nbState").textContent=ls(NB)==="1"?"Tvoje posete sa ovog uređaja vode se odvojeno, kao „Ti“.":"";
   document.querySelectorAll("#seg button").forEach(function(b){b.classList.toggle("on",b.dataset.p===period)});
   $("#custom").classList.toggle("on",period==="custom");
   prikazi(ls("prestonica_stat_view")||"portal",true);
@@ -856,6 +910,10 @@ $("#seg").addEventListener("click",function(e){var b=e.target.closest("button");
   if(period==="custom"&&!$("#dOd").value){var t=new Date();$("#dDo").value=t.toISOString().slice(0,10);$("#dOd").value=new Date(t-6*864e5).toISOString().slice(0,10)}
   ucitano.portal=view==="portal";ucitano.google=view==="google";UCITAJ[view]()});
 ["#dOd","#dDo"].forEach(function(s){$(s).addEventListener("change",function(){if(period==="custom"){ucitano.portal=view==="portal";ucitano.google=view==="google";UCITAJ[view]()}})});
+$("#koTabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.dataset.ko===ko)return;ko=b.dataset.ko;ls("prestonica_stat_ko",ko);loadReport()});
+$("#koBox").addEventListener("click",function(e){var b=e.target.closest("button");if(!b||!data)return;koVrsta=koVrsta===b.dataset.vr?"":b.dataset.vr;koSve=false;koRed=[];renderKo();if(koVrsta){$("#koLista").innerHTML='<div class="empty">Učitavam...</div>';loadPosetioci()}});
+$("#koLista").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.sve){koSve=!koSve;renderPosetioci();return}
+  b.disabled=true;fetch(API+"/oznaci",{method:"POST",headers:{"X-Kljuc":key,"Content-Type":"application/json"},body:JSON.stringify({sesija:b.dataset.s,vrsta:b.dataset.o})}).then(function(r){if(!r.ok)throw new Error("Oznaka nije sačuvana. Pokušaj ponovo.");return loadReport()}).catch(function(x){b.disabled=false;fail(x)})});
 $("#refresh").addEventListener("click",function(){prikazi(view,true)});
 $("#chTabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;metric=b.dataset.m;document.querySelectorAll("#chTabs button").forEach(function(x){x.classList.toggle("on",x===b)});$("#chTitle").textContent=metric==="v"?"Pregledi kroz vreme":"Posetioci kroz vreme";if(data)renderChart()});
 document.querySelector("thead").addEventListener("click",function(e){var th=e.target.closest("th");if(!th||!data)return;var k=th.dataset.k;if(k===sortK)sortAsc=!sortAsc;else{sortK=k;sortAsc=k==="naslov"||k==="i"}renderTable()});
