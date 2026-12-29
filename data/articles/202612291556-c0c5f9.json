@@ -37,7 +37,7 @@
   "sekretarijat za javni prevoz praznici"
  ],
  "published": "2026-12-29T14:56:26.414517+00:00",
- "updated": "2026-12-29T14:56:26.414517+00:00",
+ "updated": "2026-12-29T15:11:23.135766+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -50,11 +50,18 @@
    "url": "https://www.espreso.co.rs/vesti/beograd/1637435/radno-vreme-prevoa-za-praznike-u-beogradu",
    "title": "Pojedine linije menjaju trasu, evo svih detalja: Kako će raditi gradski prevoz u Beogradu za praznike?",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10206114/beograd-izmene-gradskog-prevoza-nova-godina-2027",
+   "title": "IZMENE GRADSKOG PREVOZA U BEOGRADU ZA PRAZNIKE: Noćne linije kreću već u 22 časa, menja se režim rada pojedinih dnevnih linija",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Kako će raditi gradski prevoz u Beogradu za praznike? Pojedine linije menjaju trasu, evo svih detalja",
-  "Pojedine linije menjaju trasu, evo svih detalja: Kako će raditi gradski prevoz u Beogradu za praznike?"
+  "Pojedine linije menjaju trasu, evo svih detalja: Kako će raditi gradski prevoz u Beogradu za praznike?",
+  "IZMENE GRADSKOG PREVOZA U BEOGRADU ZA PRAZNIKE: Noćne linije kreću već u 22 časa, menja se režim rada pojedinih dnevnih linija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,8 +86,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-29T15:00:36.036890+00:00",
-  "n": 1,
+  "t": "2026-12-29T15:15:48.091131+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
