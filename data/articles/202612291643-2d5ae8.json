@@ -44,7 +44,7 @@
   "palata nauke beograd"
  ],
  "published": "2026-12-29T15:43:01.446644+00:00",
- "updated": "2026-12-29T16:13:53.569349+00:00",
+ "updated": "2026-12-29T16:30:31.409073+00:00",
  "sources": [
   {
    "name": "N1",
@@ -57,30 +57,42 @@
    "url": "https://nova.rs/vesti/biznis/olja-sovljanski-slavica-porobic-katnic-i-marija-milosevic-stokic-dobitnice-priznanja-za-zene-u-nauci-za-2026-godinu/",
    "title": "Olja Šovljanski, Slavica Porobić Katnić i Marija Milošević Stokić dobitnice priznanja \"Za žene u nauci\" za 2026. godinu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/nauka/olja-sovljanski-slavica-porobic-katnic-i-marija-milosevic-stokic-dobitnice-priznanja-za-zene-u-nauci-za-2026-godinu/",
+   "title": "Olja Šovljanski, Slavica Porobić Katnić i Marija Milošević Stokić dobitnice priznanja \"Za žene u nauci\" za 2026. godinu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Olja Šovljanski, Slavica Porobić Katnić i Marija Milošević Stokić dobitnice priznanja „Za žene u nauci“ za 2026. godinu",
+  "Olja Šovljanski, Slavica Porobić Katnić i Marija Milošević Stokić dobitnice priznanja \"Za žene u nauci\" za 2026. godinu",
   "Olja Šovljanski, Slavica Porobić Katnić i Marija Milošević Stokić dobitnice priznanja \"Za žene u nauci\" za 2026. godinu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 2.538,
  "image": {
-  "src": "foto/tramvaj-beograd.jpg",
-  "credit": "Wikimedia Commons / Sharon Hahn Darlin / CC BY 2.0",
-  "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Beograd_(%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4),_Serbia_-_Tatra_Tram.jpg",
-  "alt": "Tri naučnice dobile nacionalno priznanje Za žene u nauci, svaka po 7.000 evra",
-  "fokus": null,
+  "src": "https://nova.rs/media/images/2026/12/29/1798555966_Dobitnice_Nacionalnog_priznanja_L.width-1200.webp",
+  "credit": "Foto: Ivan Todorović/L'Oreal Adria Balkan / Nova",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://nova.rs/vesti/biznis/olja-sovljanski-slavica-porobic-katnic-i-marija-milosevic-stokic-dobitnice-priznanja-za-zene-u-nauci-za-2026-godinu/",
+  "medij": "Nova",
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1205,
-   "ostrina": 3446.7,
+   "w": 1200,
+   "h": 899,
+   "ostrina": 397.5,
    "razlog": ""
-  }
+  },
+  "alt": "Tri naučnice dobile nacionalno priznanje Za žene u nauci, svaka po 7.000 evra",
+  "fokus": [
+   0.513,
+   0.373
+  ]
  },
  "mediji": {
   "glavni": "",
@@ -90,6 +102,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
