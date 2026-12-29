@@ -54,7 +54,7 @@
   "pionirski park kamp"
  ],
  "published": "2026-12-28T05:34:49.743931+00:00",
- "updated": "2026-12-29T12:18:04.134083+00:00",
+ "updated": "2026-12-29T12:33:12.735306+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -397,6 +397,24 @@
    "url": "https://meridiansport.rs/fudbal/radnicki-vraca-u-kragujevac-clana-istorijske-generacije/",
    "title": "Radnički vraća u Kragujevac člana istorijske generacije",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/297637/mali-srbija-ulazi-u-privremeno-finansiranje-do-kraja-marta-obezbedjeno-funkcionisanje-drzave/vest",
+   "title": "Mali: \"Srbija ulazi u privremeno finansiranje do kraja marta, obezbeđeno funkcionisanje države\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1685368/srbija-ulazi-privremeno-finansiranje-kraja-marta-mali-vlada-donela-uredbu-obezbedjeno-funkcionisanje-drzave",
+   "title": "SRBIJA ULAZI U PRIVREMENO FINANSIRANjE DO KRAJA MARTA Mali: Vlada donela uredbu, obezbeđeno funkcionisanje države",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1637414/srbija-ulazi-u-privremeno-finansiranje-do-kraja-marta",
+   "title": "Srbija ulazi u privremeno finansiranje do kraja marta: 730 miliona za plate, evo koliko novca ide za penzije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -456,7 +474,10 @@
   "Formirana radna grupa za praćenje poslovanja i finansija Telekoma Srbija",
   "Skupštinski odbor uvodi kontrolu poslovanja Telekoma: Formirana radna grupa",
   "Skupštinski odbor za privredu izabrao članove Radne grupe za praćenje poslovanja Telekoma",
-  "Radnički vraća u Kragujevac člana istorijske generacije"
+  "Radnički vraća u Kragujevac člana istorijske generacije",
+  "Mali: \"Srbija ulazi u privremeno finansiranje do kraja marta, obezbeđeno funkcionisanje države\"",
+  "SRBIJA ULAZI U PRIVREMENO FINANSIRANjE DO KRAJA MARTA Mali: Vlada donela uredbu, obezbeđeno funkcionisanje države",
+  "Srbija ulazi u privremeno finansiranje do kraja marta: 730 miliona za plate, evo koliko novca ide za penzije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -511,7 +532,7 @@
    }
   }
  },
- "novo_od_pisanja": 34,
+ "novo_od_pisanja": 38,
  "boost": 1.6,
  "zakljucano": true
 }
