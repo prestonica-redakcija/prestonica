@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/sport/fudbal/4457171-moto-gp-spanac-manuel-gonzalez-novi-vozac-trekhausa": "2026-12-24T03:24:25.646498+00:00",
   "https://www.espreso.co.rs/sport/kosarka/1636487/rigas-zelji-hapoel-jerusalim-evrokup-2026-27": "2026-12-24T03:54:15.328101+00:00",
   "https://nova.rs/sport/kosarka/video-nezaustavljiva-masinerija-sase-obradovica-gazi-i-bez-najboljeg-igraca/": "2026-12-24T03:54:15.328101+00:00",
   "https://mondo.rs/Sport/Kosarka/a2330935/sasa-obradovic-sa-hapoelom-lider-evrokupa-sa-skorom-11-0.html": "2026-12-24T03:54:15.328101+00:00",
@@ -8620,7 +8619,8 @@
   "https://www.tanjug.rs/ekonomija/svet/310269/kina-pred-donosenjem-sveobuhvatnog-zakona-o-vestackoj-inteligenciji/vest": "2026-12-29T02:50:42.121523+00:00",
   "https://www.euronews.rs/svet/fokus/258631/kina-predlozila-zakon-o-vestackoj-inteligenciji/vest": "2026-12-29T02:50:42.121523+00:00",
   "https://www.kurir.rs/planeta/10205482/kina-pred-donosenjem-sveobuhvatnog-zakona-o-vestackoj-inteligenciji": "2026-12-29T03:05:27.089741+00:00",
-  "https://www.kurir.rs/vesti/srbija/10204808/priznanja-za-65-najboljih-ucenika-i-studenata": "2026-12-29T03:20:30.139303+00:00"
+  "https://www.kurir.rs/vesti/srbija/10204808/priznanja-za-65-najboljih-ucenika-i-studenata": "2026-12-29T03:20:30.139303+00:00",
+  "https://www.telegraf.rs/sport/fudbal/4459794-popovic-vise-nije-selektor-australije": "2026-12-29T03:35:44.216290+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8628,12 +8628,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-28T11:31+00:00",
-   "novih": 10,
-   "ukupno": 17548,
-   "sekundi": 572.2
-  },
   {
    "vreme": "2026-12-28T11:48+00:00",
    "novih": 7,
@@ -8987,6 +8981,12 @@
    "novih": 1,
    "ukupno": 17855,
    "sekundi": 566.8
+  },
+  {
+   "vreme": "2026-12-29T03:43+00:00",
+   "novih": 0,
+   "ukupno": 17855,
+   "sekundi": 488.6
   }
  ],
  "licnosti_foto": {
@@ -73753,6 +73753,20 @@
   "t:fond za mlade talente": {
    "t": 1798514465.4044704,
    "items": []
+  },
+  "fokus:https://images.unsplash.com/photo-1518546305927-5a555bb7020d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Yml0Y29pbiUyMGNyeXB0b2N1cnJlbmN5JTIwY2hhcnR8ZW58MXwwfHx8MTc5NTcwNDEzMnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798515331.0778024,
+   "f": null
+  },
+  "kvalitet:https://images.unsplash.com/photo-1518546305927-5a555bb7020d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Yml0Y29pbiUyMGNyeXB0b2N1cnJlbmN5JTIwY2hhcnR8ZW58MXwwfHx8MTc5NTcwNDEzMnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798515331.7771354,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 935,
+    "ostrina": 3143.7,
+    "razlog": ""
+   }
   }
  },
  "x_objave": {
@@ -91356,7 +91370,7 @@
   "yt": "jEw7lPTL2dc",
   "live": "none",
   "naslov": "Javno slušanje 28.12.2026.",
-  "provereno": "2026-12-29T03:22:29.685690+00:00",
+  "provereno": "2026-12-29T03:37:13.032986+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-29T01:11:40+00:00",
