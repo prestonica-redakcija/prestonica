@@ -36,7 +36,7 @@
   "mup saopštenje novi sad hapšenje"
  ],
  "published": "2026-12-29T13:52:46.789214+00:00",
- "updated": "2026-12-29T16:17:03.878753+00:00",
+ "updated": "2026-12-29T17:01:37.439536+00:00",
  "sources": [
   {
    "name": "N1",
@@ -73,6 +73,12 @@
    "url": "https://www.espreso.co.rs/vesti/hronika/1637440/uhapsen-jovan-babic",
    "title": "Uhapšen Jovan Babić!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4460382-ovo-je-uhapseni-jovan-babic-31-sumnja-se-da-je-mesecima-zvao-policiju-i-neosnovano-se-zalio-na-institucije",
+   "title": "Ovo je uhapšeni Jovan Babić (31)! Sumnja se da je mesecima zvao policiju i neosnovano se žalio na institucije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -81,7 +87,8 @@
   "Uhapšen Novosađanin koji je više puta zvao policiju i žalio se na rad raznih institucija i fakulteta",
   "Uhapšen Novosađanin (31): Skoro dve godine neosnovano zvao policiju i žalio se na institucije i fakultet",
   "UHAPŠEN JOVAN BABIĆ: Mesecima zvao policiju i žalio se na rad različitih institucija, MUP tvrdi: \"Zloupotrebio znak za pomoć i opasnost\"",
-  "Uhapšen Jovan Babić!"
+  "Uhapšen Jovan Babić!",
+  "Ovo je uhapšeni Jovan Babić (31)! Sumnja se da je mesecima zvao policiju i neosnovano se žalio na institucije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -108,5 +115,7 @@
   "t": "2026-12-29T15:00:36.036890+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
