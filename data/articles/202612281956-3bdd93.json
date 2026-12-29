@@ -40,7 +40,7 @@
   "udes kombi sezonski radnici vladimirci"
  ],
  "published": "2026-12-28T18:56:41.416212+00:00",
- "updated": "2026-12-28T22:48:06.141212+00:00",
+ "updated": "2026-12-29T08:08:10.360006+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -113,6 +113,12 @@
    "url": "https://www.b92.net/info/hronika/297537/desetoro-povredjenih-u-nesreci-kod-pecinaca-zbrinuto-u-bolnici-u-sremskoj-mitrovici/vest",
    "title": "Detalji udesa kod Pećinaca: Poznato stanje povređenih",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4460006-posle-sudara-kod-pecinaca-jednoj-osobi-odstranjena-slezina-nema-zivotno-ugrozenih",
+   "title": "Posle sudara kod Pećinaca jednoj osobi odstranjena slezina: Nema životno ugroženih",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -127,7 +133,8 @@
   "16 osoba povređeno u sudaru kombija i automobila: Detalji strašne nesreće na auto-putu Beograd-Šid (FOTO)",
   "Strašna nesreće na auto-putu Beograd-Šid; Povređeno 18 osoba",
   "Sudar kod Pećinaca, povređeno 18 osoba",
-  "Detalji udesa kod Pećinaca: Poznato stanje povređenih"
+  "Detalji udesa kod Pećinaca: Poznato stanje povređenih",
+  "Posle sudara kod Pećinaca jednoj osobi odstranjena slezina: Nema životno ugroženih"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -156,6 +163,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
