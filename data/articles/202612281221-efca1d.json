@@ -35,7 +35,7 @@
   "godišnja inflacija bih 6,4 odsto"
  ],
  "published": "2026-12-28T11:21:56.606394+00:00",
- "updated": "2026-12-28T13:10:44.039954+00:00",
+ "updated": "2026-12-29T20:23:40.701311+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -48,11 +48,18 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/258549/inflacija-u-bih-usporila-na-64-odsto-prevoz-poskupeo/vest",
    "title": "Inflacija u BiH usporila na 6,4 odsto: Prevoz poskupeo čak 27,8 odsto",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4460486-zemljotres-u-bosni-i-hercegovini",
+   "title": "Zemljotres u Bosni i Hercegovini",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Godišnja inflacija u Bosni i Hercegovini blago usporila na 6,4 odsto u novembru",
-  "Inflacija u BiH usporila na 6,4 odsto: Prevoz poskupeo čak 27,8 odsto"
+  "Inflacija u BiH usporila na 6,4 odsto: Prevoz poskupeo čak 27,8 odsto",
+  "Zemljotres u Bosni i Hercegovini"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +88,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
