@@ -152,6 +152,8 @@ def izvezi(d: Path, potvrda: str = "") -> None:
         return round(max(0, t + [p for a, p in pomeraj if t >= a][-1]), 1)
 
     izjave = sastavi(d, s, gov)
+    if s.get("kraj"):                           # završna verzija je kraća od našeg snimka: ono posle toga ne može da se pusti
+        izjave = [x | {"do": min(x["do"], s["kraj"])} for x in izjave if x["od"] < s["kraj"]]
     sp = json.loads((d / "sprajt.json").read_text()) if (d / "sprajt.json").exists() else None
     mesto = {t: i for i, t in enumerate(sp["od"])} if sp else {}
     o = {k: s[k] for k in ("id", "datum", "naziv", "kratko", "yt", "izvor", "do")}
