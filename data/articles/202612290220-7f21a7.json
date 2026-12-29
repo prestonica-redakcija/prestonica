@@ -50,7 +50,7 @@
   "tramp kuba vojna akcija"
  ],
  "published": "2026-12-29T01:20:57.058630+00:00",
- "updated": "2026-12-29T07:23:23.566949+00:00",
+ "updated": "2026-12-29T08:23:24.272126+00:00",
  "sources": [
   {
    "name": "N1",
@@ -75,13 +75,27 @@
    "url": "https://www.tanjug.rs/svet/politika/310321/vang-ji-kina-se-protivi-akciji-sad-protiv-kube-odnosi-pekinga-i-vasingtona-stabilni/vest",
    "title": "Vang Ji: Kina se protivi akciji SAD protiv Kube, odnosi Pekinga i Vašingtona stabilni",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/310331/jansa-odgovorio-makronu-zbog-osude-americke-vojne-akcije-na-kubi/vest",
+   "title": "Janša odgovorio Makronu zbog osude američke vojne akcije na Kubi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4460024-jansa-pecnuo-makrona-zbog-osude-americke-vojne-akcije-na-kubi-tesko-je-ovde-biti-mudar",
+   "title": "Janša \"pecnuo\" Makrona zbog osude američke vojne akcije na Kubi: \"Teško je ovde biti mudar\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Makron: Vojna akcija SAD protiv Kube izvedena uz kršenje međunarodnog prava",
   "Emanuel Makron: Vojna akcija SAD protiv Kube izvedena uz kršenje međunarodnog prava",
   "Makron: Vojna akcija SAD protiv Kube izvedena je uz kršenje međunarodnog prava",
-  "Vang Ji: Kina se protivi akciji SAD protiv Kube, odnosi Pekinga i Vašingtona stabilni"
+  "Vang Ji: Kina se protivi akciji SAD protiv Kube, odnosi Pekinga i Vašingtona stabilni",
+  "Janša odgovorio Makronu zbog osude američke vojne akcije na Kubi",
+  "Janša \"pecnuo\" Makrona zbog osude američke vojne akcije na Kubi: \"Teško je ovde biti mudar\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -123,6 +137,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
