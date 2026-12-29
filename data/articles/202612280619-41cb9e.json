@@ -37,7 +37,7 @@
   "temperatura danas srbija"
  ],
  "published": "2026-12-28T05:19:53.554080+00:00",
- "updated": "2026-12-29T05:08:24.847123+00:00",
+ "updated": "2026-12-29T06:23:24.875872+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -92,6 +92,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1637213/danas-u-srbiji-suncano-vreme-temperatura-do-12-stepeni-evo-kada-stize-jako-zahladjenje-sa-snegom",
    "title": "DANAS U SRBIJI SUNČANO VREME, TEMPERATURA DO 12 STEPENI: Evo kada stiže jako zahlađenje sa snegom!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/310313/danas-pretezno-suncano-temperatura-do-12-stepeni/vest",
+   "title": "Danas pretežno sunčano, temperatura do 12 stepeni",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/zanimljivosti/sudoku/4459730-sudoku-za-utorak-29122026",
+   "title": "Sudoku za utorak 29.12.2026.",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -103,7 +115,9 @@
   "Vremenska prognoza za utorak 29. decembar 2026: Danas sunčano, temperatura do 13 stepeni",
   "Danas sunčano, temperatura do 13 stepeni",
   "Ujutru oblačno uz slabu kišu i sneg, od podneva razvedravanje: Najviša dnevna do 13 stepeni",
-  "DANAS U SRBIJI SUNČANO VREME, TEMPERATURA DO 12 STEPENI: Evo kada stiže jako zahlađenje sa snegom!"
+  "DANAS U SRBIJI SUNČANO VREME, TEMPERATURA DO 12 STEPENI: Evo kada stiže jako zahlađenje sa snegom!",
+  "Danas pretežno sunčano, temperatura do 12 stepeni",
+  "Sudoku za utorak 29.12.2026."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -138,8 +152,8 @@
    }
   }
  },
- "novo_od_pisanja": 3,
- "boost": 1.56,
+ "novo_od_pisanja": 5,
+ "boost": 1.6,
  "prepisano": "2026-12-28T23:20:28.501530+00:00",
  "verzija": 2
 }
