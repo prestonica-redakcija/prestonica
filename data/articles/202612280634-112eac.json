@@ -54,7 +54,7 @@
   "pionirski park kamp"
  ],
  "published": "2026-12-28T05:34:49.743931+00:00",
- "updated": "2026-12-29T09:42:44.765035+00:00",
+ "updated": "2026-12-29T10:03:05.831528+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -313,6 +313,24 @@
    "url": "https://nova.rs/emisije/mentalno-razgibavanje-gospodin-predsednik/",
    "title": "Mentalno razgibavanje: Gospodin Predsednik",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/euroleague/297567/sengelija-o-bareseloni/vest",
+   "title": "Šengelija o Barseloni: \"Bila je to teška odluka\"",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/4460110-bakic-ispitivao-direktora-policije-o-cacilendu-vasiljevic-otkrio-koliko-su-placeni-policajci-sa-strane",
+   "title": "Bakić ispitivao direktora policije o \"Ćacilendu\": Vasiljević otkrio koliko su plaćeni policajci sa strane",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/najave-emisija/dan-uzivo-izbori-iza-izazovi-ispred/",
+   "title": "Dan uživo: Izbori iza, izazovi ispred",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -358,7 +376,10 @@
   "Koroman: Fudbalski kriminal bio pod zaštitom državne bezbednosti",
   "Ko su bile prve dame Srbije? Ovo su žene svih predsednika od 1990. godine, jedna je najmisterioznija (FOTO)",
   "Skupština: Feđa Dimović i Jovo Bakić Dačiću sasuli u lice istinu o njegovim kriminalcima",
-  "Mentalno razgibavanje: Gospodin Predsednik"
+  "Mentalno razgibavanje: Gospodin Predsednik",
+  "Šengelija o Barseloni: \"Bila je to teška odluka\"",
+  "Bakić ispitivao direktora policije o \"Ćacilendu\": Vasiljević otkrio koliko su plaćeni policajci sa strane",
+  "Dan uživo: Izbori iza, izazovi ispred"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -413,7 +434,7 @@
    }
   }
  },
- "novo_od_pisanja": 20,
+ "novo_od_pisanja": 23,
  "boost": 1.6,
  "zakljucano": true
 }
