@@ -43,7 +43,7 @@
   "berza poslednja nedelja godine"
  ],
  "published": "2026-12-28T09:04:59.818817+00:00",
- "updated": "2026-12-28T22:29:21.164939+00:00",
+ "updated": "2026-12-29T09:10:50.401833+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -74,6 +74,12 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/258642/pale-cene-nafte-brent-oko-90-wti-oko-80-dolara/vest",
    "title": "Pale cene nafte na svetskim tržištima: Brent oko 90, WTI oko 80 dolara",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4460065-kakvo-je-stanje-na-trzistu-dan-nakon-napada-na-kubu-cena-nafte-presla-90-dolara",
+   "title": "Kakvo je stanje na tržištu dan nakon napada na Kubu? Cena nafte prešla 90 dolara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -81,7 +87,8 @@
   "Cena nafte probila granicu od 90 dolara, evropske berze na oprezu zbog situacije na Kubi",
   "Trampov udar na Kubu uneo nemir na tržišta: Evropske berze oprezne, nafta Brent iznad 90 dolara",
   "Cena nafte Brent pala ispod 90 dolara, WTI ispod 80 dolara po barelu",
-  "Pale cene nafte na svetskim tržištima: Brent oko 90, WTI oko 80 dolara"
+  "Pale cene nafte na svetskim tržištima: Brent oko 90, WTI oko 80 dolara",
+  "Kakvo je stanje na tržištu dan nakon napada na Kubu? Cena nafte prešla 90 dolara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -115,8 +122,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-28T22:29:21.164939+00:00",
  "verzija": 2
 }
