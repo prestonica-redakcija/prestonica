@@ -39,7 +39,7 @@
   "barič oštećene kuće sanacija"
  ],
  "published": "2026-12-29T18:58:19.501659+00:00",
- "updated": "2026-12-29T18:58:19.501659+00:00",
+ "updated": "2026-12-29T20:53:55.650556+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -58,12 +58,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4460449-pripadnici-vojske-srbije-pomazu-mestanima-barica-u-otklanjanju-posledica-nesrece",
    "title": "Pripadnici Vojske Srbije pomažu meštanima Bariča u otklanjanju posledica nesreće",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258531-pripadnici-vojske-srbije-pomazu-mestanima-barica-i-civilnim-vlastima",
+   "title": "Pripadnici Vojske Srbije pomažu meštanima Bariča i civilnim vlastima",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Pripadnici Vojske Srbije pomažu meštanima Bariča u otklanjanju posledica nesreće",
   "Pripadnici Vojske Srbije pomažu meštanima Bariča u otklanjanju posledica nesreće",
-  "Pripadnici Vojske Srbije pomažu meštanima Bariča u otklanjanju posledica nesreće"
+  "Pripadnici Vojske Srbije pomažu meštanima Bariča u otklanjanju posledica nesreće",
+  "Pripadnici Vojske Srbije pomažu meštanima Bariča i civilnim vlastima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,5 +98,7 @@
   "t": "2026-12-29T20:10:48.699751+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
