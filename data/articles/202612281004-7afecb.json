@@ -43,7 +43,7 @@
   "berza poslednja nedelja godine"
  ],
  "published": "2026-12-28T09:04:59.818817+00:00",
- "updated": "2026-12-29T09:10:50.401833+00:00",
+ "updated": "2026-12-29T10:18:02.711852+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -80,6 +80,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4460065-kakvo-je-stanje-na-trzistu-dan-nakon-napada-na-kubu-cena-nafte-presla-90-dolara",
    "title": "Kakvo je stanje na tržištu dan nakon napada na Kubu? Cena nafte prešla 90 dolara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1685270/poskupela-nafta-evo-sta-desava-berzama-dan-nakon-americkog-napada-kubu",
+   "title": "POSKUPELA NAFTA: Evo šta se dešava na berzama dan nakon američkog napada na Kubu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/novac/evropske-berze-blago-ojacale/",
+   "title": "Evropske berze blago ojačale",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -88,7 +100,9 @@
   "Trampov udar na Kubu uneo nemir na tržišta: Evropske berze oprezne, nafta Brent iznad 90 dolara",
   "Cena nafte Brent pala ispod 90 dolara, WTI ispod 80 dolara po barelu",
   "Pale cene nafte na svetskim tržištima: Brent oko 90, WTI oko 80 dolara",
-  "Kakvo je stanje na tržištu dan nakon napada na Kubu? Cena nafte prešla 90 dolara"
+  "Kakvo je stanje na tržištu dan nakon napada na Kubu? Cena nafte prešla 90 dolara",
+  "POSKUPELA NAFTA: Evo šta se dešava na berzama dan nakon američkog napada na Kubu",
+  "Evropske berze blago ojačale"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -122,8 +136,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.4,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-28T22:29:21.164939+00:00",
  "verzija": 2
 }
