@@ -42,7 +42,7 @@
   "mara anđelković slike"
  ],
  "published": "2026-12-28T10:21:05.067721+00:00",
- "updated": "2026-12-29T13:07:36.977373+00:00",
+ "updated": "2026-12-29T13:37:35.797802+00:00",
  "sources": [
   {
    "name": "N1",
@@ -61,12 +61,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4460271-zaposleni-u-zabeli-i-osudjenici-u-humanoj-akciji-pomoci-stanovnistvu-barica",
    "title": "Zaposleni u Zabeli i osuđenici u humanoj akciji pomoći stanovništvu Bariča",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258510-osudenici-iz-zabele-i-zaposleni-salju-pomoc-stanovnicima-barica",
+   "title": "Osuđenici iz Zabele i zaposleni šalju pomoć stanovnicima Bariča",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Humanitarna licitacija 16 radova nastradale Mare Anđelković, prihod namenjen stanovnicima Bariča",
   "Zaposleni u Zabeli i osuđenici u humanoj akciji pomoći stanovništvu",
-  "Zaposleni u Zabeli i osuđenici u humanoj akciji pomoći stanovništvu Bariča"
+  "Zaposleni u Zabeli i osuđenici u humanoj akciji pomoći stanovništvu Bariča",
+  "Osuđenici iz Zabele i zaposleni šalju pomoć stanovnicima Bariča"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +101,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
