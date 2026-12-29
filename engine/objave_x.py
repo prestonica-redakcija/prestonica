@@ -285,13 +285,14 @@ def post_video(cfg, state: dict, videos: list[dict]) -> int:
     vid = st.get("video_vidjen") or {}
     st["video_vidjen"] = {k: t for k, t in vid.items() if time.time() - t < 3 * 86400}
 
+    ponovljeni = set(((cfg.portal.get("nas_kanal") or {}).get("zamenjeni") or {}).values())   # ispravljena verzija nije nova objava
     n = 0
     sad = time.time()
     vdan = sum(1 for h in hist if _vrsta(h) == "video" and sad - h["t"] < 86400)
     for v in videos:
         if vdan + n >= int(oc.get("video_dnevno", 3)):
             break
-        if not v.get("nas") or not v.get("slug") or tisina.snimak_zabranjen(v):
+        if not v.get("nas") or not v.get("slug") or v["id"] in ponovljeni or tisina.snimak_zabranjen(v):
             continue
         kljuc = "video:" + v["id"]
         if kljuc in done or age_hours(v["published"]) > 24:

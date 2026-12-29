@@ -321,7 +321,12 @@ def main() -> None:
         # 3c. Sopstveni snimci Prestonice (dnevnik, Skupština danas). Naš naslov i naš opis
         # se zadržavaju: ovo je naš sadržaj, ne prepričavamo ga kao tuđi.
         nas_cfg = cfg.portal.get("nas_kanal") or {}
+        zamenjeni = nas_cfg.get("zamenjeni") or {}   # ponovo otpremljen naš snimak: stari se više ne uzima, ni dok je još na kanalu
+        for stari in zamenjeni:
+            vids.pop(stari, None)
         for nv in (fetch.fetch_nas_kanal(nas_cfg.get("youtube", "")) if not args.fixtures else []):
+            if nv["id"] in zamenjeni:
+                continue
             rec = vids.get(nv["id"], {})
             redovi = []
             for red in (nv.get("opis") or "").split("\n"):
