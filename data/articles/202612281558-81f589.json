@@ -38,7 +38,7 @@
   "struja 2028"
  ],
  "published": "2026-12-28T14:58:43.550163+00:00",
- "updated": "2026-12-29T10:33:25.695603+00:00",
+ "updated": "2026-12-29T11:48:12.538958+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -69,6 +69,12 @@
    "url": "https://www.espreso.co.rs/vesti/ekonomija/1637382/nova-odluka-o-racunima-za-struju-evo-kako-ce-se-obracunavati-u-srbiji-da-li-ostaju-zelena-plava-i-crvena-zona",
    "title": "NOVA ODLUKA O RAČUNIMA ZA STRUJU: Evo kako će se obračunavati u Srbiji! Da li ostaju zelena, plava i crvena zona?",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4460197-stigla-odluka-o-pravilima-obracunavanja-struje-da-li-ostaju-zelena-plava-i-crvena-zona-i-sta-je-sa-tarifama",
+   "title": "Stigla odluka o pravilima obračunavanja struje: Da li ostaju zelena, plava i crvena zona i šta je sa tarifama?",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -76,7 +82,8 @@
   "AERS produžio primenu Metodologije za cenu struje još dve godine",
   "Struja po starom još dve godine: AERS produžio važenje postojeće metodologije do kraja 2028.",
   "Način obračuna struje ostaje isti do kraja 2028.",
-  "NOVA ODLUKA O RAČUNIMA ZA STRUJU: Evo kako će se obračunavati u Srbiji! Da li ostaju zelena, plava i crvena zona?"
+  "NOVA ODLUKA O RAČUNIMA ZA STRUJU: Evo kako će se obračunavati u Srbiji! Da li ostaju zelena, plava i crvena zona?",
+  "Stigla odluka o pravilima obračunavanja struje: Da li ostaju zelena, plava i crvena zona i šta je sa tarifama?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -105,6 +112,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
