@@ -40,7 +40,7 @@
   "otopljenje srbija"
  ],
  "published": "2026-12-29T06:38:41.418074+00:00",
- "updated": "2026-12-29T08:55:31.994230+00:00",
+ "updated": "2026-12-29T23:14:26.807363+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -59,12 +59,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4460046-obrt-za-novu-godinu-i-pocetak-2027-danas-i-do-13-stepeni-rhmz-objavio-sta-nas-ceka-31-decembra",
    "title": "Obrt za Novu godinu i početak 2027: Danas i do 13 stepeni, RHMZ objavio šta nas čeka 31. decembra",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/razno/297801/na-danasnji-dan-30-decembar/vest",
+   "title": "Na današnji dan, 30. decembar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "RHMZ najavio kakve će temprature biti za Novu godinu: Stiže veliko otopljenje, a ovog dana se zima vraća na velika vrata",
   "RHMZ otkrio šta nas tačno čeka za Novu godinu: Stiže veliko otopljenje, a ovog dana se zima vraća na velika vrata!",
-  "Obrt za Novu godinu i početak 2027: Danas i do 13 stepeni, RHMZ objavio šta nas čeka 31. decembra"
+  "Obrt za Novu godinu i početak 2027: Danas i do 13 stepeni, RHMZ objavio šta nas čeka 31. decembra",
+  "Na današnji dan, 30. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,6 +99,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
