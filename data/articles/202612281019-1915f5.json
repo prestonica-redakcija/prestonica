@@ -36,7 +36,7 @@
  "meta_desc": "Gradski sekretar Darko Glavaš: u Bariču voda za 100–150 domaćinstava, struja za 1.850 potrošača, a gorivo iz crvene zone izmešta se danas ili sutra.",
  "searches": [],
  "published": "2026-12-28T09:19:43.510886+00:00",
- "updated": "2026-12-29T09:10:50.401833+00:00",
+ "updated": "2026-12-29T09:42:44.765035+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -61,13 +61,27 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4460040-ocekuje-se-suzavanje-crvene-zone-u-baricu-do-kraja-dana-vise-od-100-domacinstava-ponovo-ima-vodu",
    "title": "\"Očekuje se sužavanje crvene zone u Bariču do kraja dana\": Više od 100 domaćinstava ponovo ima vodu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10205675/glavas-suzavanje-crvene-zone-u-baricu-ocekuje-se-do-kraja-dana",
+   "title": "GLAVAŠ: Sužavanje crvene zone u Bariču očekuje se do kraja dana",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/297600/suzavanje-crvene-zone-u-baricu/vest",
+   "title": "\"Crvena zona\" u Bariču mogla bi da bude sužena do kraja dana; Četvrtina objekata nije sigurna za stanovanje?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Glavaš: Danas ili sutra izmeštanje 5,5 miliona litara nafte, radimo na sužavanju crvene zone",
   "Glavaš: Očekuje se sužavanje crvene zone u Bariču do kraja dana",
   "Glavaš: Crvena zona u Bariču mogla bi da bude sužena danas, za procenu štete potrebno još deset radnih dana",
-  "\"Očekuje se sužavanje crvene zone u Bariču do kraja dana\": Više od 100 domaćinstava ponovo ima vodu"
+  "\"Očekuje se sužavanje crvene zone u Bariču do kraja dana\": Više od 100 domaćinstava ponovo ima vodu",
+  "GLAVAŠ: Sužavanje crvene zone u Bariču očekuje se do kraja dana",
+  "\"Crvena zona\" u Bariču mogla bi da bude sužena do kraja dana; Četvrtina objekata nije sigurna za stanovanje?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,6 +116,6 @@
    }
   }
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
