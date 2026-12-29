@@ -4,12 +4,19 @@ Pregledač proces ostaje živ kad padne samo stranica, pa ga emiter.sh ne bi sam
 stranica sa greškom. Ovde se preko lokalnog DevTools porta (127.0.0.1:9222) svakih 10 s u stranici programa
 izvrši sitan JavaScript. Ako tri provere zaredom ne uspeju (stranica srušena, zaglavljena ili prikazuje grešku),
 ubija se pregledač, a emiter.sh ga ponovo pokreće za ~3 s. Najviše jednom u 2 min.
+
+Stranica programa vremenom troši sve više memorije (29.12.2026: 0,4 GB posle pokretanja, 2,5 GB posle 20 h), a kad
+server ostane bez memorije, sistem gasi delove programa. Zato se pregledač restartuje i kad pređe MEKO_MB, ali samo
+dok je na programu obična petlja vesti; usred prenosa uživo ili Dnevnika tek iznad TVRDO_MB.
 """
 from __future__ import annotations
 
+import json
 import logging
+import os
 import subprocess
 import time
+from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
@@ -21,6 +28,35 @@ PERIOD = 10        # s između provera
 PRAG = 3           # neuspelih provera zaredom pre restarta
 PAUZA = 120        # s najmanje između dva restarta
 POCETAK = 40       # s čekanja posle pokretanja/restarta, dok se program ne učita
+MEKO_MB = 2000     # iznad ovoga restart kad je na programu petlja
+TVRDO_MB = 4000    # iznad ovoga restart uvek: kratak prekid slike je bolji od gašenja celog programa
+STANJE = Path(os.environ.get("PODACI", "/data")) / "stanje.json"
+
+
+def memorija_mb(proc: Path = Path("/proc")) -> int:
+    """Najveća stranica pregledača (proces „renderer“), stvarna memorija u MB; 0 ako se ne može pročitati."""
+    najvise = 0
+    for d in proc.glob("[0-9]*"):
+        try:
+            if b"--type=renderer" not in (d / "cmdline").read_bytes():
+                continue
+            for red in (d / "status").read_text().splitlines():
+                if red.startswith("VmRSS:"):
+                    najvise = max(najvise, int(red.split()[1]) // 1024)
+        except (OSError, ValueError, IndexError):   # proces se u međuvremenu ugasio
+            continue
+    return najvise
+
+
+def stanje_programa() -> str:
+    try:
+        return str(json.loads(STANJE.read_text()).get("stanje") or "")
+    except (OSError, ValueError, AttributeError):
+        return ""
+
+
+def previse_memorije(mb: int, stanje: str) -> bool:
+    return mb > TVRDO_MB or (mb > MEKO_MB and stanje == "petlja")
 
 
 def provera(pw) -> bool:
@@ -55,6 +91,15 @@ def main() -> None:
                 poslednji, lose = time.time(), 0
                 time.sleep(POCETAK)
                 continue
+            mb = memorija_mb()
+            if mb > MEKO_MB and time.time() - poslednji > PAUZA:
+                stanje = stanje_programa()
+                if previse_memorije(mb, stanje):
+                    log.warning("Čuvar slike: stranica programa troši %d MB (stanje: %s), restartujem pregledač", mb, stanje)
+                    subprocess.run(["pkill", "-f", "--", "--kiosk"], timeout=10)
+                    poslednji, lose = time.time(), 0
+                    time.sleep(POCETAK)
+                    continue
             time.sleep(PERIOD)
 
 
