@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.kurir.rs/vesti/beograd/10200448/bez-struje-danas-u-beogradu": "2026-12-24T04:54:11.086272+00:00",
   "https://www.espreso.co.rs/vesti/drustvo/1636386/danas-u-srbiji-oblacno-vreme-temperatura-ide-do-11-stepeni-zbog-jedne-vremenske-pojave-cemo-se-smrzavati": "2026-12-24T05:09:26.110449+00:00",
   "https://n1info.rs/vesti/na-danasnji-dan-24-decembar-2026/": "2026-12-24T05:09:26.110449+00:00",
   "https://www.telegraf.rs/predsednicki-izbori-2026/4457334-izborna-tisina-uoci-predsednickih-izbora-pocinje-u-ponoc-traje-do-nedelje-u-20h": "2026-12-24T05:24:25.242108+00:00",
@@ -8620,7 +8619,11 @@
   "https://www.kurir.rs/vesti/beograd/10204735/bez-vode-danas-u-beogradu": "2026-12-29T04:38:16.965218+00:00",
   "https://www.kurir.rs/zabava/zena/10198365/samo-1-sastojak-od-smrznute-pice-pravi-cudo-nevidjeno": "2026-12-29T04:38:16.965218+00:00",
   "https://www.kurir.rs/vesti/srbija/10204821/aleksandar-kikanovic-trci-za-dusana-na-bozic": "2026-12-29T04:38:16.965218+00:00",
-  "https://www.kurir.rs/vesti/beograd/10204747/bez-struje-danas-u-beogradu": "2026-12-29T04:53:28.742635+00:00"
+  "https://www.kurir.rs/vesti/beograd/10204747/bez-struje-danas-u-beogradu": "2026-12-29T04:53:28.742635+00:00",
+  "https://www.kurir.rs/vesti/politika/10204773/zajednicka-sednica-5-odbora-o-expo-2027": "2026-12-29T05:08:24.847123+00:00",
+  "https://www.espreso.co.rs/vesti/drustvo/1637213/danas-u-srbiji-suncano-vreme-temperatura-do-12-stepeni-evo-kada-stize-jako-zahladjenje-sa-snegom": "2026-12-29T05:08:24.847123+00:00",
+  "https://n1info.rs/vesti/na-danasnji-dan-29-decembar-2026-godine/": "2026-12-29T05:08:24.847123+00:00",
+  "https://www.telegraf.rs/zanimljivosti/svastara/4459908-japanska-politicarka-snimila-provokativni-video-cilj-mi-je-doprem-do-nezainteresovanih-gradjana": "2026-12-29T05:08:24.847123+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8628,12 +8631,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-28T12:34+00:00",
-   "novih": 10,
-   "ukupno": 17576,
-   "sekundi": 689.9
-  },
   {
    "vreme": "2026-12-28T12:51+00:00",
    "novih": 10,
@@ -8987,6 +8984,12 @@
    "novih": 1,
    "ukupno": 17859,
    "sekundi": 497.8
+  },
+  {
+   "vreme": "2026-12-29T05:17+00:00",
+   "novih": 0,
+   "ukupno": 17859,
+   "sekundi": 552.8
   }
  ],
  "licnosti_foto": {
@@ -9970,28 +9973,6 @@
    "skip": false,
    "viewers": null,
    "slug": "pljacka-u-rakovici-prodavacica-nije-dala-novac-iz-ruku-oo5cyhp-7ro"
-  },
-  {
-   "id": "QLFit1ehf-o",
-   "title": "Koliko će poskupeti struja? EPS traži 21,8%, odluke još nema",
-   "naslov": "Koliko će poskupeti struja? EPS traži 21,8%, odluke još nema",
-   "kanal": "Prestonica",
-   "published": "2026-12-27T16:54:43+00:00",
-   "thumb": "https://i.ytimg.com/vi/QLFit1ehf-o/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Struja: EPS traži 21,8 odsto skuplje, odluka još nije doneta",
-   "tekst": [
-    "Struja: EPS traži 21,8 odsto skuplje, odluka još nije doneta",
-    "Zahtev EPS-a nije konačna cena. Agencija za energetiku ima 30 dana da ga proveri, uz moguće još 30. Stručnjak Željko Marković procenjuje da nova cena verovatno neće važiti pre 1. februara, a moguć je i 1. mart.",
-    "Foto: Mickey Mystique, CC BY-SA 3.0 (TENT, 2014); Stijn Dijkstra, Pexels (ilustracija)",
-    "#prestonica #srbija #vesti #beograd #struja #EPS #Shorts"
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "koliko-ce-poskupeti-struja-eps-trazi-21-8-odluke-jos-nema-qlfit1ehf-o"
   },
   {
    "id": "bx9aMW3rXIE",
@@ -11644,6 +11625,28 @@
    "spektar": "stranka",
    "viewers": null,
    "skip": true
+  },
+  {
+   "id": "QLFit1ehf-o",
+   "title": "Koliko će poskupeti struja? EPS traži 21,8%, odluke još nema",
+   "naslov": "Koliko će poskupeti struja? EPS traži 21,8%, odluke još nema",
+   "kanal": "Prestonica",
+   "published": "2026-12-27T16:54:43+00:00",
+   "thumb": "https://i.ytimg.com/vi/QLFit1ehf-o/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Struja: EPS traži 21,8 odsto skuplje, odluka još nije doneta",
+   "tekst": [
+    "Struja: EPS traži 21,8 odsto skuplje, odluka još nije doneta",
+    "Zahtev EPS-a nije konačna cena. Agencija za energetiku ima 30 dana da ga proveri, uz moguće još 30. Stručnjak Željko Marković procenjuje da nova cena verovatno neće važiti pre 1. februara, a moguć je i 1. mart.",
+    "Foto: Mickey Mystique, CC BY-SA 3.0 (TENT, 2014); Stijn Dijkstra, Pexels (ilustracija)",
+    "#prestonica #srbija #vesti #beograd #struja #EPS #Shorts"
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "koliko-ce-poskupeti-struja-eps-trazi-21-8-odluke-jos-nema-qlfit1ehf-o"
   },
   {
    "id": "m1hmgjEt2vI",
@@ -25548,20 +25551,6 @@
   "t:sava centar": {
    "t": 1798043972.3882504,
    "items": []
-  },
-  "kvalitet:https://images.unsplash.com/photo-1668343709880-ac91ea8336d9?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YXJjaGFlb2xvZ2ljYWwlMjBleGNhdmF0aW9uJTIwZmllbGQlMjBTZXJiaWF8ZW58MXwwfHx8MTc5NzkxNjAzM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797916034.3202093,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1200,
-    "ostrina": 4549.3,
-    "razlog": ""
-   }
-  },
-  "fokus:https://images.unsplash.com/photo-1668343709880-ac91ea8336d9?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YXJjaGFlb2xvZ2ljYWwlMjBleGNhdmF0aW9uJTIwZmllbGQlMjBTZXJiaWF8ZW58MXwwfHx8MTc5NzkxNjAzM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1797916034.4613996,
-   "f": null
   },
   "kvalitet:https://images.unsplash.com/photo-1752606304345-ea31a4ed89fd?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwcGxheWVyJTIwaGFyZCUyMGNvdXJ0JTIwc2VydmV8ZW58MXwwfHx8MTc5NzkxNzgzNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1797917836.2398753,
@@ -74716,7 +74705,8 @@
    "202612281511-f47fc7",
    "video:OO5CYHp-7Ro",
    "video:1xGSgnrWRkU",
-   "202612282329-e11b97"
+   "202612282329-e11b97",
+   "202612290220-7f21a7"
   ],
   "istorija": [
    {
@@ -75414,6 +75404,14 @@
     "link": true,
     "stil": "B",
     "odgovor": "2137698348626788711"
+   },
+   {
+    "t": 1798520965.5376046,
+    "id": "202612290220-7f21a7",
+    "x": "2137777979858244010",
+    "link": true,
+    "stil": "B",
+    "odgovor": "2137777989748449547"
    }
   ],
   "ankete": {
@@ -91360,7 +91358,7 @@
   "yt": "jEw7lPTL2dc",
   "live": "none",
   "naslov": "Javno slušanje 28.12.2026.",
-  "provereno": "2026-12-29T04:55:26.663619+00:00",
+  "provereno": "2026-12-29T05:10:04.756495+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-29T01:11:40+00:00",
