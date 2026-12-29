@@ -25,5 +25,15 @@ jobs:
           fi
           # samo napusteni isecci filma (vlasnik posla je potvrdio): isecak.py za ova dva snimka i njihovi potomci
           cd /opt/prestonica/tv; date
-          docker compose logs --since 10h -t videoteka 2>&1 </dev/null | grep -aE "Videoteka|Error|Killed|exited" | grep -av "PPS" | cut -c1-230 | awk "{print substr(\$0,17)}" | grep -aE -B3 -A6 "T00:3[0-9]|T04:0[0-9]|T22:2|uklju|preuz" | head -70
+          docker compose exec -T tv python3 - <<'PY'
+          import os,requests
+          for m in ("claude-haiku-5-5","claude-sonnet-5-5"):
+              r=requests.post("https://api.anthropic.com/v1/messages",headers={"x-api-key":os.environ.get("ANTHROPIC_API_KEY",""),"anthropic-version":"2023-06-01"},json={"model":m,"max_tokens":16,"messages":[{"role":"user","content":"ok"}]},timeout=30)
+              e=(r.json().get("error") or {}); print(m,r.status_code,e.get("type"),str(e.get("message"))[:300])
+          PY
+          echo "== prve i poslednje greske"; docker compose logs --since 14h -t tv 2>&1 </dev/null | grep -a "api.anthropic.com" | cut -c1-200 > /tmp/a400; wc -l < /tmp/a400; head -3 /tmp/a400; tail -1 /tmp/a400
+          docker compose logs --since 14h videoteka 2>&1 </dev/null | grep -aE "anthropic|Videoteka:.*(otprem|bez|gres|nije)" | cut -c1-200 | tail -12
+          grep -aE "X:|X u" /dev/null; docker compose logs --since 6h tv 2>&1 </dev/null | grep -aE "INFO X:|X uživo|WARNING" | cut -c1-200 | tail -12
+          free -m | sed -n 2,3p; ps -eo rss,etime,comm --sort=-rss | head -5
+          rm -f /tmp/a400
           KRAJ
