@@ -41,7 +41,7 @@
   "kraj vučićeve ere"
  ],
  "published": "2026-12-28T13:25:20.409321+00:00",
- "updated": "2026-12-28T13:25:20.409321+00:00",
+ "updated": "2026-12-30T21:47:11+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -64,15 +64,24 @@
  "hidden": false,
  "score_at_pub": 3.838,
  "image": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Radomir_Sai%C4%8Di%C4%87.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "credit": "Wikimedia Commons / Portal Mašina / CC BY 4.0",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Radomir_Sai%C4%8Di%C4%87_RIK_1.12.2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons / Sholjash / CC0",
   "ilustracija": false,
   "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Radomir_Sai%C4%8Di%C4%87.png",
-  "osoba": "Radomir Saičić",
-  "alt": "Švajcarska televizija SRF o Saičiću: nije proevropski, ali Studentska lista može da ubrza reforme",
-  "fokus": null,
-  "kvalitet": null
+  "link": "https://commons.wikimedia.org/wiki/File:Radomir_Sai%C4%8Di%C4%87_RIK_1.12.2026.jpg",
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 1578,
+   "ostrina": 143.3,
+   "razlog": ""
+  },
+  "alt": "Radomir Saičić pred Republičkom izbornom komisijom, 1. decembar 2026.",
+  "fokus": [
+   0.495,
+   0.31
+  ],
+  "osoba": "Radomir Saičić"
  },
  "mediji": {
   "glavni": "",
@@ -81,5 +90,6 @@
   "t": "2026-12-28T14:16:00.542383+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

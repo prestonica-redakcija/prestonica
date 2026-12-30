@@ -45,7 +45,7 @@
   "jovo bakić sns sudovi"
  ],
  "published": "2026-12-29T23:14:26.807363+00:00",
- "updated": "2026-12-30T15:25:28.518371+00:00",
+ "updated": "2026-12-30T21:47:11+00:00",
  "sources": [
   {
    "name": "Radar",
@@ -89,15 +89,24 @@
  "hidden": false,
  "score_at_pub": 7.133,
  "image": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Radomir_Sai%C4%8Di%C4%87.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "credit": "Wikimedia Commons / Portal Mašina / CC BY 4.0",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Radomir_Sai%C4%8Di%C4%87_RIK_1.12.2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons / Sholjash / CC0",
   "ilustracija": false,
   "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Radomir_Sai%C4%8Di%C4%87.png",
-  "osoba": "Radomir Saičić",
-  "alt": "Saičić izabran za predsednika Srbije sa 1,8 miliona glasova, odziv 33,2 odsto",
-  "fokus": null,
-  "kvalitet": null
+  "link": "https://commons.wikimedia.org/wiki/File:Radomir_Sai%C4%8Di%C4%87_RIK_1.12.2026.jpg",
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 1578,
+   "ostrina": 143.3,
+   "razlog": ""
+  },
+  "alt": "Radomir Saičić pred Republičkom izbornom komisijom, 1. decembar 2026.",
+  "fokus": [
+   0.495,
+   0.31
+  ],
+  "osoba": "Radomir Saičić"
  },
  "mediji": {
   "glavni": "x-UzLOUh4MY",
@@ -130,5 +139,6 @@
   }
  },
  "novo_od_pisanja": 3,
- "boost": 1.24
+ "boost": 1.24,
+ "zakljucano": true
 }
