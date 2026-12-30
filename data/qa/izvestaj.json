@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T05:58:14Z",
+ "vreme": "2026-12-30T05:58:06Z",
  "stranica": 6,
  "kvar": 0,
  "upozorenje": 7,
@@ -12,16 +12,16 @@
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/light",
-   "opis": "9 premalih dugmadi/linkova za prst",
+   "opis": "8 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "button.on 71x30",
+    "button 98x30",
     "button 114x30",
     "button 99x30",
-    "button 72x30",
     "a 113x26",
-    "a 142x12",
-    "a 67x20"
+    "a 67x20",
+    "a 30x40"
    ],
    "novo": false,
    "prvi_put": "2026-12-28T05:57:30Z"
@@ -62,14 +62,14 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/istrazivanje-ubs-milijarderi-u-2027-ulazu-u-akcije-infrastrukturu-i.html",
+   "stranica": "vesti/baric-pocela-isplata-od-242-840-dinara-a-deo-mestana-sam-krpi-kuce.html",
    "uredjaj": "telefon/light",
    "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
-    "a 83x29",
+    "a 68x29",
     "button.pa-ask 221x29",
     "a 30x40"
    ],
@@ -80,14 +80,14 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/hitna-pomoc-u-beogradu-tokom-noci-imala-115-intervencija-dve.html",
+   "stranica": "vesti/beograd-danas-bez-struje-iskljucenja-u-paliluli-vozdovcu-mladenovcu.html",
    "uredjaj": "telefon/light",
    "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
-    "a 67x29",
+    "a 68x29",
     "button.pa-ask 221x29",
     "a 30x40"
    ],
@@ -100,16 +100,16 @@
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/dark",
-   "opis": "9 premalih dugmadi/linkova za prst",
+   "opis": "8 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "button.on 71x30",
+    "button 98x30",
     "button 114x30",
     "button 99x30",
-    "button 72x30",
     "a 113x26",
-    "a 142x12",
-    "a 67x20"
+    "a 67x20",
+    "a 30x40"
    ],
    "novo": false,
    "prvi_put": "2026-12-28T05:57:30Z"
@@ -118,14 +118,14 @@
    "id": "794d889bf1",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/hitna-pomoc-u-beogradu-tokom-noci-imala-115-intervencija-dve.html",
+   "stranica": "vesti/beograd-danas-bez-struje-iskljucenja-u-paliluli-vozdovcu-mladenovcu.html",
    "uredjaj": "telefon/dark",
    "opis": "6 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "a 113x26",
     "a 77x29",
-    "a 67x29",
+    "a 68x29",
     "button.pa-ask 221x29",
     "a 30x40"
    ],
@@ -135,41 +135,47 @@
  ],
  "brzina": {
   "index.html": {
-   "telefon/light": 1.67,
-   "telefon/dark": 0.91,
-   "tablet/light": 1.35,
-   "tablet/dark": 1.64,
-   "racunar/light": 1.02
+   "telefon/light": 1.48,
+   "telefon/dark": 1.25,
+   "tablet/light": 1.27,
+   "tablet/dark": 1.69,
+   "racunar/light": 0.85
   },
   "najnovije.html": {
-   "telefon/light": 0.42,
-   "tablet/light": 0.42,
-   "racunar/light": 0.39
+   "telefon/light": 0.23,
+   "tablet/light": 0.32,
+   "racunar/light": 0.35
   },
   "beograd.html": {
-   "telefon/light": 0.39,
+   "telefon/light": 0.28,
    "tablet/light": 0.31,
-   "racunar/light": 0.33
+   "racunar/light": 0.32
   },
   "politika.html": {
-   "telefon/light": 0.33,
-   "tablet/light": 0.31,
-   "racunar/light": 0.29
+   "telefon/light": 0.35,
+   "tablet/light": 0.35,
+   "racunar/light": 0.31
   },
-  "vesti/istrazivanje-ubs-milijarderi-u-2027-ulazu-u-akcije-infrastrukturu-i.html": {
-   "telefon/light": 0.47,
-   "tablet/light": 0.32,
-   "racunar/light": 0.23
+  "vesti/baric-pocela-isplata-od-242-840-dinara-a-deo-mestana-sam-krpi-kuce.html": {
+   "telefon/light": 0.43,
+   "tablet/light": 0.44,
+   "racunar/light": 0.35
   },
-  "vesti/hitna-pomoc-u-beogradu-tokom-noci-imala-115-intervencija-dve.html": {
-   "telefon/light": 0.38,
-   "telefon/dark": 0.3,
-   "tablet/light": 0.34,
+  "vesti/beograd-danas-bez-struje-iskljucenja-u-paliluli-vozdovcu-mladenovcu.html": {
+   "telefon/light": 0.28,
+   "telefon/dark": 0.19,
+   "tablet/light": 0.44,
    "tablet/dark": 0.25,
-   "racunar/light": 0.24
+   "racunar/light": 0.4
   }
  },
  "istorija": [
+  {
+   "vreme": "2026-12-30T05:58:06Z",
+   "kvar": 0,
+   "upozorenje": 7,
+   "novih": 0
+  },
   {
    "vreme": "2026-12-29T05:58:14Z",
    "kvar": 0,
