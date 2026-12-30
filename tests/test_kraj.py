@@ -4,11 +4,19 @@ import shutil
 import sys
 import tempfile
 import unittest
+from datetime import timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from engine import kraj  # noqa: E402
+from engine.util import now_utc, slugify  # noqa: E402
+
+
+def vest(naslov, sati, vaznost=6, slika=None, **k):
+    s = slugify(naslov)
+    return {"headline": naslov, "published": (now_utc() - timedelta(hours=sati)).isoformat(), "importance": vaznost, "section": "politika",
+            "kind": "vest", "image": slika or {"src": f"foto/{s}.jpg", "local": True}, "_url": f"vesti/{s}.html", **k}
 
 
 class Kraj(unittest.TestCase):
@@ -73,6 +81,35 @@ class Kraj(unittest.TestCase):
         self.assertIn('href="/kraj.html"', t.render(root="/"))
         for f in ("base.html", "search.html"):
             self.assertEqual((ROOT / "templates" / f).read_text(encoding="utf-8").count('{% include "_kraj_traka.html" %}'), 1)
+
+    def test_tri_vesti_o_izborima(self):
+        naslov, t = kraj.vesti([
+            vest("Vlada usvojila uredbu o finansiranju", 1, 9),                                 # nije o izborima
+            vest("RIK: Saičić osvojio 84 odsto glasova na predsedničkim izborima", 3, 9),
+            vest("Predsednički izbori: Saičić osvojio 84 odsto glasova", 2, 9),                 # ista priča
+            vest("Predsednik Mađarske čestitao na predsedničkim izborima", 1, 7),               # čestitka ide posle izlaznosti
+            vest("Novi Pazar: izlaznost nešto preko 16 odsto", 5, 6),
+            vest("Dačić: birači su poslali jasnu poruku", 4, 5, {"src": "foto/novi-pazar-izlaznost-nesto-preko-16-odsto.jpg", "local": True}),   # ista slika
+            vest("Karić: birači traže mir", 1, 9, {"src": "https://primer.rs/a.png", "kvalitet": None}),                 # neproverena slika
+            vest("Samo u Kosjeriću izlaznost preko polovine", 60, 8, prepisano=now_utc().isoformat()),                   # osvežena
+            vest("Posmatrači: birački spisak mora da se sredi", kraj.VESTI_SATI + 1, 10),       # stara
+            vest("Zvezda: izlaznost na utakmici rekordna", 1, 9, section="sport"),
+        ])
+        self.assertEqual(naslov, "Vesti o izborima")
+        self.assertEqual([a["headline"].split(":")[0] for a in t], ["RIK", "Samo u Kosjeriću izlaznost preko polovine", "Novi Pazar"])
+
+    def test_vesti_kad_izbori_prodju(self):
+        pol = [vest("Vlada usvojila uredbu o finansiranju", 1), vest("Skupština bira odbore u petak", 2), vest("Šoškić čita ekspoze", 3)]
+        self.assertEqual(kraj.vesti([*pol, vest("RIK objavio rezultate", 200, 10)]), ("Vesti iz politike", pol))
+        self.assertEqual(kraj.vesti(pol[:2]), ("", []))
+        strana = vest("Klub poslanika dobio novo ime", 4, slika={"src": "https://primer.rs/b.jpg", "kvalitet": {"ok": True}})
+        self.assertEqual(kraj.vesti([*pol[:2], strana])[1], [*pol[:2], strana])
+
+    def test_greska_u_vestima_ne_sklanja_alat(self):
+        with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as o:
+            dobijeno = {}
+            self.assertTrue(kraj.napravi(lambda t, p, **k: dobijeno.update(k), Path(o), self.kopija(d), [{"section": "politika", "kind": "vest"}]))
+            self.assertEqual(dobijeno["kraj_vesti"], [])
 
     def test_bez_podataka(self):
         with tempfile.TemporaryDirectory() as d:

@@ -417,7 +417,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         log.warning("porez.html nije napravljen: %s", e)
     # Kako je glasao tvoj kraj: greška u podacima ne sme da obori izgradnju portala
     try:
-        _kraj.napravi(render, out, root)
+        _kraj.napravi(render, out, root, by_score)
     except Exception as e:
         log.warning("kraj.html nije napravljen: %s", e)
     # Prestonica UŽIVO: neprekidni prenos vesti u pregledaču, sastavljen iz naših vesti (bez videa i bez troška po gledanju)

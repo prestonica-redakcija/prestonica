@@ -116,6 +116,14 @@
 .kg-ul li{padding:6px 0;border-top:1px solid var(--line-2);font-size:15px;display:flex;justify-content:space-between;gap:14px}.kg-ul li span{color:var(--ink-2);text-align:right}
 .kg .kg-veza{text-decoration:underline;text-underline-offset:3px;color:var(--ink);min-height:44px;padding:0 2px}
 .kg a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* tri vesti ispod rezultata */
+.kg-vesti .kg-hd{align-items:baseline;margin-bottom:6px}.kg-vesti .kg-hd a{font-size:15px;font-weight:600;padding:10px 0}
+.kg-vesti li+li{border-top:1px solid var(--line)}
+.kg .kg-vesti li a{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;padding:14px 0;align-items:start;text-decoration:none}
+.kg-vs{display:block;overflow:hidden;background:var(--surface-2);aspect-ratio:4/3}.kg-vs img{display:block;width:100%;height:100%;object-fit:cover}.kg-vs.img-x::before{content:none}
+.kg-vesti b{display:block;font:700 18px/1.25 var(--display);text-wrap:pretty}
+.kg-vesti time{display:block;margin-top:6px;color:var(--ink-3);font-size:14px}
+.kg-vesti li a:hover b{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
 /* slika za deljenje */
 .kg-video{margin-top:18px;max-width:860px}
 .kg-share{display:grid;gap:22px 56px;padding-top:8px}
@@ -143,4 +151,6 @@
  .kg-red{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
  .kg-share{grid-template-columns:380px 1fr;align-items:start}
  .kg-ul ul{columns:2;column-gap:56px}.kg-ul li{break-inside:avoid}
+ .kg-vesti ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:8px}.kg-vesti li+li{border-top:0}
+ .kg .kg-vesti li a{grid-template-columns:1fr;padding:0}.kg-vs{aspect-ratio:16/9}.kg-vesti b{font-size:21px}
 }
