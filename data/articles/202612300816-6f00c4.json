@@ -34,17 +34,24 @@
   "dečiji dodatak 2027"
  ],
  "published": "2026-12-30T07:16:35.813503+00:00",
- "updated": "2026-12-30T07:16:35.813503+00:00",
+ "updated": "2026-12-30T07:31:34.521215+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/310564/cacak-i-naredne-godine-izdvaja-novac-za-bebe-nezaposlene-porodilje-i-deciji-dodatak/vest",
    "title": "Čačak i naredne godine izdvaja novac za bebe, nezaposlene porodilje i dečiji dodatak",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4460576-cacak-i-naredne-godine-izdvaja-novac-za-bebe-nezaposlene-porodilje-i-deciji-dodatak",
+   "title": "Čačak i naredne godine izdvaja novac za bebe: Nezaposlene porodilje i dečiji dodatak",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Čačak i naredne godine izdvaja novac za bebe, nezaposlene porodilje i dečiji dodatak"
+  "Čačak i naredne godine izdvaja novac za bebe, nezaposlene porodilje i dečiji dodatak",
+  "Čačak i naredne godine izdvaja novac za bebe: Nezaposlene porodilje i dečiji dodatak"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -55,7 +62,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Čačak i u 2027. isplaćuje jednokratnu pomoć za novorođenu decu u istim iznosima",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1030,
+   "ostrina": 2288.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -64,5 +78,7 @@
   "t": "2026-12-30T07:20:55.852169+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

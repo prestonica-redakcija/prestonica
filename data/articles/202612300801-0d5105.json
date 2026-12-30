@@ -38,17 +38,24 @@
   "šta radi za novu godinu beograd"
  ],
  "published": "2026-12-30T07:01:34.291997+00:00",
- "updated": "2026-12-30T07:01:34.291997+00:00",
+ "updated": "2026-12-30T07:31:34.521215+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/srbija/drustvo/310563/za-novu-godinu-i-bozic-mnogi-objekti-nece-raditi-ili-ce-raditi-skraceno-izmene-prevoza/vest",
    "title": "Za Novu godinu i Božić mnogi objekti neće raditi, ili će raditi skraćeno, izmene prevoza",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4460577-za-praznike-mnogi-objekti-nece-raditi-ili-ce-raditi-skraceno-slede-izmene-prevoza",
+   "title": "Za praznike mnogi objekti neće raditi ili će raditi skraćeno: Slede izmene prevoza",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Za Novu godinu i Božić mnogi objekti neće raditi, ili će raditi skraćeno, izmene prevoza"
+  "Za Novu godinu i Božić mnogi objekti neće raditi, ili će raditi skraćeno, izmene prevoza",
+  "Za praznike mnogi objekti neće raditi ili će raditi skraćeno: Slede izmene prevoza"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,5 +83,7 @@
   "t": "2026-12-30T07:20:55.852169+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
