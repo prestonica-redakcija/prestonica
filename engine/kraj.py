@@ -18,6 +18,7 @@ log = logging.getLogger("prestonica")
 
 STRANA = "kraj.html"
 DIR = "kraj"
+TRAKA_DO = "2027-01-10"   # poslednji dan trake ka alatu na naslovnoj, u pretrazi i na strani 404; posle toga se sama sklanja
 VIDEO = {"id": "x-UzLOUh4MY", "naslov": "Ko je ostao kod kuće? Izbori 2026. u brojkama"}   # naš video o istim podacima
 
 
@@ -56,6 +57,11 @@ def ispravno(root: Path) -> bool:
         log.warning("podaci za kraj.html nisu ispravni: %s", e)
         return False
     return True
+
+
+def traka(dan: str) -> bool:
+    """Da li tog dana (GGGG-MM-DD) stoji traka ka alatu."""
+    return dan <= TRAKA_DO
 
 
 def napravi(render, out: Path, root: Path) -> bool:

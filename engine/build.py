@@ -272,6 +272,7 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     base_ctx["has_sk_pretraga"] = bool(_ps.ucitaj(root)[0])
     from . import kraj as _kraj
     base_ctx["has_kraj"] = _kraj.ispravno(root)
+    base_ctx["kraj_traka"] = base_ctx["has_kraj"] and _kraj.traka(now.date().isoformat())
 
     def render(tpl: str, path: str, **ctx):
         depth = path.count("/")
