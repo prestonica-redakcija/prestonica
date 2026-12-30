@@ -39,7 +39,7 @@
   "vučić izjava danas"
  ],
  "published": "2026-12-29T19:47:24.735275+00:00",
- "updated": "2026-12-29T20:05:22.628951+00:00",
+ "updated": "2026-12-30T10:37:53.907945+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -76,13 +76,20 @@
    "url": "https://informer.rs/politika/vesti/1182722/aleksandar-vucic-o-novako-djokovicu",
    "title": "Vučić o Đokovićevoj podršci Studentskoj listi: Uvek ću ga poštovati kao sportistu i o njemu nikad ružnu reč, ali... (VIDEO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/aleksandar-vucic-o-novaku-djokovicu-studenti/",
+   "title": "Vučić o Novaku Đokoviću: Mislim da je njegov politički stav pogrešan, pričali smo veče pre nego što je podržao studente",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Aleksandar Vučić otkrio da se čuo sa Novakom Đokovićem noć pre nego što je podržao studente",
   "Vučić tvrdi da se čuo sa Đokovićem veče pre nego što je podržao studente: \"Mislim da je njegov stav pogrešan\"",
   "Vučić: \"Čuo sam se sa Đokovićem veče pre nego što je podržao studente\"",
-  "Vučić o Đokovićevoj podršci Studentskoj listi: Uvek ću ga poštovati kao sportistu i o njemu nikad ružnu reč, ali... (VIDEO)"
+  "Vučić o Đokovićevoj podršci Studentskoj listi: Uvek ću ga poštovati kao sportistu i o njemu nikad ružnu reč, ali... (VIDEO)",
+  "Vučić o Novaku Đokoviću: Mislim da je njegov politički stav pogrešan, pričali smo veče pre nego što je podržao studente"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -115,7 +122,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08,
+ "novo_od_pisanja": 2,
+ "boost": 1.16,
  "zakljucano": true
 }

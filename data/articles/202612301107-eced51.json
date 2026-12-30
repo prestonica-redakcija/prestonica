@@ -41,7 +41,7 @@
   "sever kosova policija danas"
  ],
  "published": "2026-12-30T10:07:52.341429+00:00",
- "updated": "2026-12-30T10:23:02.243692+00:00",
+ "updated": "2026-12-30T10:37:53.907945+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -54,10 +54,24 @@
    "url": "https://n1info.rs/vesti/kurti-otvorio-novu-zgradu-policijske-stanice-u-zubinom-potoku/",
    "title": "Kurti otvorio novu zgradu policijske stanice u Zubinom Potoku",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/multimedija/video/video-kurti-otvorio-policijsku-stanicu-u-zubinom-potoku-policija-radi-za-sve",
+   "title": "(Video) Kurti otvorio policijsku stanicu u Zubinom Potoku: Policija radi za sve građane",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/kurti-otvorio-novu-zgradu-policijske-stanice-u-zubinom-potoku/",
+   "title": "Kurti otvorio novu zgradu policijske stanice u Zubinom Potoku",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Kurti, Svečlja i Hoti otvorili novu zgradu KP u Zubinom Potoku: Dve policijske stanice za oko 100 policajaca",
+  "Kurti otvorio novu zgradu policijske stanice u Zubinom Potoku",
+  "(Video) Kurti otvorio policijsku stanicu u Zubinom Potoku: Policija radi za sve građane",
   "Kurti otvorio novu zgradu policijske stanice u Zubinom Potoku"
  ],
  "author": "Redakcija Prestonice",
@@ -90,6 +104,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
