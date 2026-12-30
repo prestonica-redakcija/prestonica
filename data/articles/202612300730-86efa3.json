@@ -12,7 +12,8 @@
   "Maxi i Mega Maxi 31. decembra rade do 18 časova, 1. januara ne rade, a 2. januara rade redovno. Šestog januara radno vreme je do 18 časova, 7. januara su zatvoreni, a 8. januara se vraćaju redovnom radnom vremenu.",
   "Pošta Srbije objavila je da će u neradne dane, 1. i 2. januara i 7. januara 2027, raditi dežurne pošte. Svih dana praznika otvorena je Glavna pošta u Takovskoj 2 u Beogradu, od 8 do 21.30 časova. Pošte na graničnim prelazima Čukarka, Batrovci i Horgoš, kao i na administrativnim prelazima Jarinje i Brnjak, rade non-stop, a pošta na prelazu Gradina od 7 do 18.30.",
   "U subotu, 2. januara, radi ukupno 61 dežurna pošta u Beogradu, većim gradovima i turističkim centrima, među njima i pošta na aerodromu „Nikola Tesla“ od 8 do 14 časova. Uoči praznika, 31. decembra, pošte koje inače rade celog dana zatvaraju se ranije, u 17 časova. Listu dežurnih pošta objavila je Pošta Srbije.",
-  "Gradski prevoz u Beogradu: 31. decembra redovne noćne linije kreću u 22 časa umesto u ponoć, uz nekoliko izuzetaka, a od 1. do 3. januara važi red vožnje za nedelju (Sekretarijat za javni prevoz, prenose Telegraf i Espreso)."
+  "Gradski prevoz u Beogradu: 31. decembra važi red vožnje za radni dan, noćne linije rade redovno, a 14 dnevnih linija vozi i od 22 do 4 časa. Od 1. do 3. januara važi red vožnje za nedelju (Sekretarijat za javni prevoz).",
+  "Ispravka: u prethodnoj verziji teksta pisalo je da noćne linije 31. decembra kreću u 22 časa. Prema obaveštenju Sekretarijata za javni prevoz, one rade redovno, bez izmena."
  ],
  "tags": [
   "radno vreme",
@@ -40,8 +41,14 @@
   "dežurne pošte beograd praznici"
  ],
  "published": "2026-12-30T06:30:27.489706+00:00",
- "updated": "2026-12-30T19:06:31.913736+00:00",
+ "updated": "2026-12-30T19:36:35.930747+00:00",
  "sources": [
+  {
+   "name": "Sekretarijat za javni prevoz",
+   "url": "https://www.bgprevoz.rs/vesti/informacija-o-redovima-voznje-koji-ce-biti-primenjeni-za-vreme-novogodisnjix-i-bozicnix-praznika",
+   "title": "Informacija o redovima vožnje koji će biti primenjeni za vreme novogodišnjih i božićnih praznika",
+   "spektar": "centar"
+  },
   {
    "name": "N1",
    "url": "https://n1info.rs/biznis/radno-vreme-za-novogodisnje-i-bozicne-praznike/",
@@ -110,6 +117,7 @@
   }
  ],
  "source_titles": [
+  "Informacija o redovima vožnje koji će biti primenjeni za vreme novogodišnjih i božićnih praznika",
   "Radno vreme prodavnica i pošta za praznike",
   "Petarde tokom praznika: Kolika je cena kratkotrajne zabave i da li je vreme za zabranu?",
   "Pogledajte radno vreme prodavnica i pošta za praznike",
@@ -149,7 +157,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": -996,
+ "novo_od_pisanja": -1000,
  "boost": 1.4,
  "umetci": [
   {
@@ -179,5 +187,6 @@
     "iza": "."
    }
   }
- ]
+ ],
+ "zakljucano": true
 }
