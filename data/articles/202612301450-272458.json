@@ -41,7 +41,7 @@
   "srbija 5,3 miliona stanovnika"
  ],
  "published": "2026-12-30T13:50:23.225842+00:00",
- "updated": "2026-12-30T15:48:41.391781+00:00",
+ "updated": "2026-12-30T16:20:04.691139+00:00",
  "sources": [
   {
    "name": "N1",
@@ -60,12 +60,19 @@
    "url": "https://nauka.telegraf.rs/priroda/4460931-na-zemlji-zivi-834-milijarde-ljudi",
    "title": "Objavljen novi broj stanovnika na planeti: Na Zemlji živi 8,34 milijarde ljudi",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/drustvo/310742/broj-stanovnika-na-planeti-dostigao-834-milijarde/vest",
+   "title": "Broj stanovnika na planeti dostigao 8,34 milijarde",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Na Zemlji živi 8,34 milijarde ljudi, Srbija bi do 2050. mogla da ima svega 5,3 miliona stanovnika",
   "Broj stanovnika na planeti dostigao 8,34 milijarde",
-  "Objavljen novi broj stanovnika na planeti: Na Zemlji živi 8,34 milijarde ljudi"
+  "Objavljen novi broj stanovnika na planeti: Na Zemlji živi 8,34 milijarde ljudi",
+  "Broj stanovnika na planeti dostigao 8,34 milijarde"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,6 +100,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
