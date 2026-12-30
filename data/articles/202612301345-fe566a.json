@@ -45,7 +45,7 @@
   "kodakons guči prijava"
  ],
  "published": "2026-12-30T12:45:15.003641+00:00",
- "updated": "2026-12-30T21:29:58+00:00",
+ "updated": "2026-12-30T21:32:25.317403+00:00",
  "sources": [
   {
    "name": "N1",
@@ -58,11 +58,18 @@
    "url": "https://www.danas.rs/bbc-news-serbian/bogati-kupci-su-krave-muzare-izjava-sefa-gucija-zbog-koje-su-pale-akcije-modne-kuce/",
    "title": "‘Bogati kupci su krave muzare’: izjava šefa Gučija zbog koje su pale akcije modne kuće",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/310684/direktor-keringa-uvredio-najbogatije-kupce-akcije-na-najnizem-nivou-za-deset-godina/vest",
+   "title": "Direktor Keringa uvredio najbogatije kupce, akcije na najnižem nivou za deset godina",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Guči na udaru kritika nakon što su direktori vređali kupce nazivajući ih ludacima i kravama",
-  "‘Bogati kupci su krave muzare’: izjava šefa Gučija zbog koje su pale akcije modne kuće"
+  "‘Bogati kupci su krave muzare’: izjava šefa Gučija zbog koje su pale akcije modne kuće",
+  "Direktor Keringa uvredio najbogatije kupce, akcije na najnižem nivou za deset godina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -92,5 +99,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -999,
+ "boost": 1.08
 }
