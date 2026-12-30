@@ -42,17 +42,24 @@
   "beogradske elektrane nova cena grejanja"
  ],
  "published": "2026-12-30T07:31:34.521215+00:00",
- "updated": "2026-12-30T07:31:34.521215+00:00",
+ "updated": "2026-12-30T07:47:46.495316+00:00",
  "sources": [
   {
    "name": "B92",
    "url": "https://www.b92.net/biz/srbija/vesti/297827/cekaju-nas-veci-troskovi-kome-ce-grejanje-biti-skuplje-od-januara-a-kome-od-februara/vest",
    "title": "Čekaju nas veći troškovi: Kome će grejanje biti skuplje od januara, a kome od februara?",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4460589-grejanje-poskupljuje-sirom-srbije-u-novom-sadu-i-uzicu-vec-od-1-januara-beograd-sledi-od-februara",
+   "title": "Grejanje poskupljuje širom Srbije: U Novom Sadu i Užicu već od 1. januara, Beograd sledi od februara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Čekaju nas veći troškovi: Kome će grejanje biti skuplje od januara, a kome od februara?"
+  "Čekaju nas veći troškovi: Kome će grejanje biti skuplje od januara, a kome od februara?",
+  "Grejanje poskupljuje širom Srbije: U Novom Sadu i Užicu već od 1. januara, Beograd sledi od februara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +87,7 @@
   "t": "2026-12-30T07:35:28.387882+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
