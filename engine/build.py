@@ -731,10 +731,10 @@ def _mreze_json(cfg: Config, out: Path, by_date: list[dict], videos: list[dict],
 
     def slika(a: dict | None) -> str:
         u = _img_url(a, "", "m") if a else ""
-        # Wikimedia original je često više MB: za pregled uzima se umanjena verzija od 480 px
+        # Wikimedia original je često više MB: za pregled uzima se umanjena verzija od 500 px
         m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/([0-9a-f])/([0-9a-f]{2})/([^/?#]+)", u)
         if m and not m.group(3).lower().endswith((".svg", ".tif", ".tiff")):
-            u = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{m.group(3)}/480px-{m.group(3)}"
+            u = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{m.group(3)}/500px-{m.group(3)}"
         return u
 
     ig: list[dict] = []
@@ -798,7 +798,10 @@ def _img_url(a: dict, root_rel: str, size: str = "m") -> str:
     # Umesto originala ide umanjena verzija bez parametara; sajt u app.js ima i rezervu ako umanjena ne postoji.
     m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/([0-9a-f])/([0-9a-f]{2})/([^/?#]+)", src)
     if m and not m.group(3).lower().endswith((".svg", ".tif", ".tiff", ".gif")):
-        w = {"s": 330, "m": 800}.get(size, 1280)
+        w = {"s": 330, "m": 960}.get(size, 1280)   # samo veličine sa spiska https://w.wiki/GHai, ostale Vikimedija odbija (800 je davala grešku 400)
+        W = (img.get("kvalitet") or {}).get("w") or 1280
+        if W < 1280 and W <= w:   # izmeren original je uži od tražene veličine, pa te verzije nema
+            return src.split("?", 1)[0]
         return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{m.group(3)}/{w}px-{m.group(3)}"
     if "upload.wikimedia.org" in src and "?" in src:
         return src.split("?", 1)[0]

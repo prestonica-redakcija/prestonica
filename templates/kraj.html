@@ -21,7 +21,7 @@
 <p class="kg-vh" id="kg-stanje" role="status"></p>
 <section class="kg-rez" id="kg-rez" aria-label="Rezultat"></section>
 {% if kraj_vesti %}<section class="kg-sec kg-vesti" aria-labelledby="kg-vn"><div class="kg-hd"><h2 id="kg-vn">{{ kraj_vesti_naslov }}</h2><a href="{{ root }}politika.html">Sve iz politike</a></div>
- <ul>{% for a in kraj_vesti %}<li><a href="{{ root }}{{ a._url }}"><span class="kg-vs"><img src="{{ a|img(root, 'm')|replace('/800px-', '/960px-') }}"{{ a|fokus }} alt="" loading="lazy" decoding="async"></span><span><b>{{ a.headline }}</b><time datetime="{{ a.prepisano or a.published }}" data-t="{{ a.prepisano or a.published }}">{{ a._time }}</time></span></a></li>{% endfor %}</ul></section>{% endif %}
+ <ul>{% for a in kraj_vesti %}<li><a href="{{ root }}{{ a._url }}"><span class="kg-vs"><img src="{{ a|img(root, 'm') }}"{{ a|fokus }} alt="" loading="lazy" decoding="async"></span><span><b>{{ a.headline }}</b><time datetime="{{ a.prepisano or a.published }}" data-t="{{ a.prepisano or a.published }}">{{ a._time }}</time></span></a></li>{% endfor %}</ul></section>{% endif %}
 <section class="kg-sec" id="kg-lista" aria-label="Spisak"></section>
 <section class="kg-sec"><div class="kg-hd"><h2>Mapa Srbije</h2><div class="kg-seg" id="kg-zum"><button type="button" data-v="sr">Srbija</button><button type="button" data-v="bg">Beograd</button></div></div>
  <div class="kg-seg kg-mera" id="kg-mera" style="margin-bottom:18px"><button type="button" data-v="iz">Izlaznost</button><button type="button" data-v="ok">Naspram oktobra</button><button type="button" data-v="s">Saičić</button><button type="button" data-v="d">Dačić</button><button type="button" data-v="k">Karić</button></div>
