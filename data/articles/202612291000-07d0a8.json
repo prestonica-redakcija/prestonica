@@ -4,16 +4,16 @@
  "kind": "vest",
  "section": "politika",
  "headline": "Izlaznost od 100 odsto kod Požege: šta zaista piše u zapisniku",
- "lead": "U tabeli Republičke izborne komisije stoji da je na biračkom mestu 44 u Požegi glasalo svih 120 upisanih, a na mestu 16 u Somboru 139 od 142. Prestonica je otvorila originalne zapisnike: u kutijama je bilo 55 i 41 listić.",
+ "lead": "U tabeli Republičke izborne komisije stajalo je da je na biračkom mestu 44 u Požegi glasalo svih 120 upisanih, a na mestu 16 u Somboru 139 od 142. Prestonica je otvorila originalne zapisnike: u kutijama je bilo 55 i 41 listić. RIK je 30. decembra ispravio Sombor, a upis za Požegu je ostao isti.",
  "body": [
   "Prava izlaznost na ta dva mesta je 46 i 29 odsto. Brojevi su pogrešno upisani, a rezultat izbora se time ne menja.",
   "Požega, mesto 44, selo Rečice. U rubriku za broj birača koji su izašli birački odbor je rukom upisao 120, koliko ima svih upisanih. U rubrici odmah ispod, za broj listića u kutiji, piše 55. Greška je, dakle, nastala već u zapisniku.",
-  "Sombor, mesto 16, Dom „Lenija“. U zapisniku piše da je glasao 41 birač i da je u kutiji bio 41 listić. Broj 139 stoji u drugoj rubrici: to je redni broj iz biračkog spiska pod kojim je upisan birač koji je prvi glasao. U tabelu je ušao pogrešan broj.",
+  "Sombor, mesto 16, Dom „Lenija“. U zapisniku piše da je glasao 41 birač i da je u kutiji bio 41 listić. Broj 139 stoji u drugoj rubrici: to je redni broj iz biračkog spiska pod kojim je upisan birač koji je prvi glasao. U tabelu je ušao pogrešan broj. RIK je ovaj upis ispravio 30. decembra u 11.11: u tabeli sada piše 41.",
   "Zemun, mesto 85, i Dimitrovgrad, mesta 18 i 20. Na ova tri mesta u tabelu je, umesto broja glasalih, unet broj samog biračkog mesta: 85, 18 i 20. U zapisnicima piše 62, 7 i 8, isto koliko je bilo i listića u kutijama.",
-  "Na svih pet mesta zajedno tabela beleži da su glasala 382 birača, a u kutijama su bila 173 listića. Broj važećih i nevažećih listića svuda odgovara broju listića u kutiji, pa glasovi za kandidate nisu sporni.",
-  "U celoj zemlji razlika između broja glasalih i broja listića je 386, na više od dva miliona listića. Od toga 209 dolazi sa ovih pet mesta. Na još 151 mestu razlika je od jednog do četiri. Takva razlika nastaje, na primer, kada se birač potpiše, a listić ne ubaci u kutiju.",
+  "Na svih pet mesta zajedno u tabeli je 28. decembra pisalo da su glasala 382 birača, a u kutijama su bila 173 listića. Broj važećih i nevažećih listića svuda odgovara broju listića u kutiji, pa glasovi za kandidate nisu sporni.",
+  "U celoj zemlji razlika između broja glasalih i broja listića tada je bila 386, na više od dva miliona listića. Od toga je 209 došlo sa ovih pet mesta. Na još 151 mestu razlika je od jednog do četiri. Takva razlika nastaje, na primer, kada se birač potpiše, a listić ne ubaci u kutiju.",
   "Gde je izlaznost zaista bila najveća? Među mestima sa najmanje 100 upisanih, bez zatvora i inostranstva, to su Kijevci u opštini Sjenica: glasalo je 195 od 252 upisana, odnosno 77 odsto. I taj zapisnik smo otvorili, brojevi se slažu.",
-  "Svi podaci su iz preseka RIK-a od 28. decembra u 20.33, kada je bilo obrađeno 8.237 od 8.307 biračkih mesta. Rezultat nije konačan. Obrada: Prestonica, po podacima i zapisnicima RIK-a."
+  "Podaci su iz preseka RIK-a od 28. decembra u 20.33, kada je bilo obrađeno 8.237 od 8.307 biračkih mesta, a ispravka za Sombor iz preseka od 30. decembra u 11.18. Rezultat nije konačan. Obrada: Prestonica, po podacima i zapisnicima RIK-a."
  ],
  "tags": [
   "predsednički izbori",
@@ -45,12 +45,12 @@
   "zapisnik birački odbor rik"
  ],
  "published": "2026-12-29T09:00:00+00:00",
- "updated": "2026-12-29T09:00:00+00:00",
+ "updated": "2026-12-30T11:20:00+00:00",
  "sources": [
   {
    "name": "RIK",
    "url": "https://www.rik.parlament.gov.rs/",
-   "title": "Rezultati po biračkim mestima, presek 28.12.2026. u 20.33, i zapisnici o radu biračkih odbora (Obrazac RG-2)",
+   "title": "Rezultati po biračkim mestima, preseci 28.12.2026. u 20.33 i 30.12.2026. u 11.18, i zapisnici o radu biračkih odbora (Obrazac RG-2)",
    "spektar": "centar"
   }
  ],
@@ -99,6 +99,15 @@
     "tekst": "Kako je glasao tvoj kraj",
     "iza": "."
    }
+  }
+ ],
+ "azuriranja": [
+  {
+   "kada": "2026-12-30T11:20:00+00:00",
+   "naslov": "RIK ispravio upis za Sombor",
+   "izvori": [
+    "https://www.rik.parlament.gov.rs/"
+   ]
   }
  ]
 }
