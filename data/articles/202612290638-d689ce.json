@@ -33,7 +33,7 @@
   "hitna pomoć beograd 29. decembar"
  ],
  "published": "2026-12-29T05:38:18.332227+00:00",
- "updated": "2026-12-29T09:25:47.229536+00:00",
+ "updated": "2026-12-30T05:45:32.781337+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -64,6 +64,12 @@
    "url": "https://www.kurir.rs/vesti/beograd/10205637/veliki-broj-intervencija-zbog-pijanih-na-javnom-mestu",
    "title": "NOĆ U BEOGRADU: Dve saobraćajke i veliki broj intervencija zbog pijanih na javnom mestu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4460550-hitna-pomoc-u-beogradu-imala-je-139-poziva-tokom-noci-24-na-javnom-mestu",
+   "title": "Hitna pomoć u Beogradu imala je 139 poziva tokom noći, 24 na javnom mestu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -71,7 +77,8 @@
   "RETKO KO SINOĆ NIJE PIO U BEOGRADU: Hitna pomoć imala pune ruke posla, čak 115 intervencija!",
   "Dve saobraćajne nesreće tokom noći u Beogradu, bez teže povređenih",
   "Hitna pomoć u Beogradu: Noćas dve nezgode i 117 intervencija",
-  "NOĆ U BEOGRADU: Dve saobraćajke i veliki broj intervencija zbog pijanih na javnom mestu"
+  "NOĆ U BEOGRADU: Dve saobraćajke i veliki broj intervencija zbog pijanih na javnom mestu",
+  "Hitna pomoć u Beogradu imala je 139 poziva tokom noći, 24 na javnom mestu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,6 +107,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

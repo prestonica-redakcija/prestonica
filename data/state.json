@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/beograd/4457999-mirna-noc-u-beogradu-jedna-saobracajna-nezgoda-bez-povredjenih": "2026-12-25T05:37:13.981659+00:00",
-  "https://www.euronews.rs/biznis/novac/257972/ecb-preporucuje-da-gradani-uvek-imaju-100-evra-u-gotovini/vest": "2026-12-25T05:37:13.981659+00:00",
-  "https://www.kurir.rs/stars/10201134/danijela-dvornik-o-ljubavi-sa-legendarnim-dinom": "2026-12-25T05:37:13.981659+00:00",
-  "https://www.kurir.rs/zabava/zivot/10192446/kako-zive-osudjenice-na-dozivotnu-robiju": "2026-12-25T05:37:13.981659+00:00",
-  "https://www.kurir.rs/stars/10200672/porodicna-tajna-dusice-jakovljevic": "2026-12-25T05:37:13.981659+00:00",
   "https://www.telegraf.rs/vesti/srbija/4458000-zadrzavanja-samo-za-teretnjake-na-izlazu-na-sremskoj-raci-danas-pojacan-saobracaj": "2026-12-25T05:52:17.582264+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/258045/bitkoin-pred-velikim-testom/vest": "2026-12-25T05:52:17.582264+00:00",
   "https://www.kurir.rs/stars/10201600/zivotna-prica-bobana-rajovica": "2026-12-25T05:52:17.582264+00:00",
@@ -8386,7 +8381,12 @@
   "https://www.novosti.rs/sport/kosarka/1685552/ameri-cudu-nba-zvezda-zrtvovala-3-9-miliona-dolara-pobegne-nikole-jokica": "2026-12-30T05:30:31.174074+00:00",
   "https://nova.rs/vesti/drustvo/velibor-iz-barica-ne-moze-da-ceka-drzavu-za-kompletnu-popravku-bice-potrebno-oko-20000-evra/": "2026-12-30T05:30:31.174074+00:00",
   "https://novaekonomija.rs/vesti-iz-izdanja/uzroci-i-ekoloske-posledice-eksplozije-u-baricu": "2026-12-30T05:30:31.174074+00:00",
-  "https://www.kurir.rs/stars/10206110/kuca-muzicke-zvezde-od-doma-do-rusevine": "2026-12-30T05:30:31.174074+00:00"
+  "https://www.kurir.rs/stars/10206110/kuca-muzicke-zvezde-od-doma-do-rusevine": "2026-12-30T05:30:31.174074+00:00",
+  "https://www.novosti.rs/sport/tenis/1685553/srbija-ovo-nestrpljenjem-cekala-evo-sta-sve-morate-znati-mecu-novak-djokovic-lorenco-museti": "2026-12-30T05:45:32.781337+00:00",
+  "https://www.telegraf.rs/vesti/beograd/4460550-hitna-pomoc-u-beogradu-imala-je-139-poziva-tokom-noci-24-na-javnom-mestu": "2026-12-30T05:45:32.781337+00:00",
+  "https://www.kurir.rs/sport/kosarka/evroliga/10206199/pariz-crvena-zvezda-najava-evroliga": "2026-12-30T05:45:32.781337+00:00",
+  "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4460542-pariz-crvena-zvezda-20-kolo-evrolige-gde-gledati-prenos": "2026-12-30T05:45:32.781337+00:00",
+  "https://novaekonomija.rs/vesti-iz-izdanja/sta-vucicev-rezim-ostavlja-za-sobom": "2026-12-30T05:45:32.781337+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8394,12 +8394,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-29T14:04+00:00",
-   "novih": 12,
-   "ukupno": 18022,
-   "sekundi": 709.4
-  },
   {
    "vreme": "2026-12-29T14:20+00:00",
    "novih": 8,
@@ -8753,6 +8747,12 @@
    "novih": 1,
    "ukupno": 18282,
    "sekundi": 519.7
+  },
+  {
+   "vreme": "2026-12-30T05:54+00:00",
+   "novih": 0,
+   "ukupno": 18282,
+   "sekundi": 530.1
   }
  ],
  "licnosti_foto": {
@@ -10109,25 +10109,6 @@
    "skip": false,
    "viewers": null,
    "slug": "koliko-prima-zagorka-dolovac-prijavila-768-317-dinara-obtegscqe1a"
-  },
-  {
-   "id": "Ms5St4DI6cw",
-   "title": "Dva ugla: Đukanović i Parandilović o pobedi Saičića | 28. decembar 2026.",
-   "naslov": "Dva ugla: Đukanović i Parandilović o pobedi Saičića | 28. decembar 2026.",
-   "kanal": "Prestonica",
-   "published": "2026-12-28T17:31:37+00:00",
-   "thumb": "https://i.ytimg.com/vi/Ms5St4DI6cw/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Dva ugla: pobeda Radomira Saičića na predsedničkim izborima. Dve strane, ista tema, njihovim rečima.",
-   "tekst": [
-    "Dva ugla: pobeda Radomira Saičića na predsedničkim izborima. Dve strane, ista tema, njihovim rečima."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "dva-ugla-djukanovic-i-parandilovic-o-pobedi-saicica-28-ms5st4di6cw"
   },
   {
    "id": "Bv5PrupAW_Y",
@@ -11731,6 +11712,25 @@
    "slug": "vremenska-prognoza-za-29-decembar-2026-pretezno-suncano-do-xvpsitwzhq0"
   },
   {
+   "id": "Ms5St4DI6cw",
+   "title": "Dva ugla: Đukanović i Parandilović o pobedi Saičića | 28. decembar 2026.",
+   "naslov": "Dva ugla: Đukanović i Parandilović o pobedi Saičića | 28. decembar 2026.",
+   "kanal": "Prestonica",
+   "published": "2026-12-28T17:31:37+00:00",
+   "thumb": "https://i.ytimg.com/vi/Ms5St4DI6cw/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Dva ugla: pobeda Radomira Saičića na predsedničkim izborima. Dve strane, ista tema, njihovim rečima.",
+   "tekst": [
+    "Dva ugla: pobeda Radomira Saičića na predsedničkim izborima. Dve strane, ista tema, njihovim rečima."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "dva-ugla-djukanovic-i-parandilovic-o-pobedi-saicica-28-ms5st4di6cw"
+  },
+  {
    "id": "wR1gJHwDvfo",
    "title": "SNIMAK – ČETVRTA SEDNICA ODBORA: Odbor za obrazovanje, nauku… | Narodna skupština, 28. 12. 2026.",
    "naslov": "SNIMAK – ČETVRTA SEDNICA ODBORA: Odbor za obrazovanje, nauku… | Narodna skupština, 28. 12. 2026.",
@@ -12036,15 +12036,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2137190049179693105",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "parandilovicnls": {
     "since_id": "2138021775115960575",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -12052,15 +12052,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2137295044822642984",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "dragandjilas": {
     "since_id": "2137849629941092390",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "marinikatepic": {
     "since_id": "2137851017278484557",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "radomirlazovic": {
     "since_id": null,
@@ -12084,15 +12084,15 @@
    },
    "avucic": {
     "since_id": "2138018262348714455",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "anabrnabic": {
     "since_id": "2137922846198243500",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "milos_vucevic": {
     "since_id": "2134704519498129441",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "sns_srbija": {
     "since_id": "2138026655952027677",
@@ -12100,11 +12100,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "studentblokade": {
     "since_id": "2138008937559412942",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -12140,19 +12140,19 @@
    },
    "markodjuric": {
     "since_id": "2137880863819845730",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "nstarovic": {
     "since_id": "2137815583177453948",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "milenkojovanov": {
     "since_id": "2137305630536777911",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "vladimir_orlic": {
     "since_id": null,
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "acasapic": {
     "since_id": "2137143602153132268",
@@ -12160,11 +12160,11 @@
    },
    "borkostef": {
     "since_id": "2138037712729108973",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "dobrinacelnik": {
     "since_id": "2137464794890256599",
@@ -12176,7 +12176,7 @@
    },
    "boristadic58": {
     "since_id": "2137278007916012012",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "srdjanmil037": {
     "since_id": "2137560349679251599",
@@ -12192,7 +12192,7 @@
    },
    "n_zelenovic": {
     "since_id": "2137809597586985377",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "boskoobradovic": {
     "since_id": "2137988586804818347",
@@ -12228,7 +12228,7 @@
    },
    "borakonj": {
     "since_id": "2138017219712078323",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "narodnipokrets": {
     "since_id": "2138001074418311572",
@@ -12244,23 +12244,23 @@
    },
    "veceivan": {
     "since_id": "2138085064403759615",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "repjoewilson": {
     "since_id": "2137584501089812655",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "jugoslavcosic": {
     "since_id": "2135778113749500332",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "tvnova_s": {
     "since_id": "2138025839346266381",
@@ -12300,55 +12300,55 @@
    },
    "nedeljniknin": {
     "since_id": "2138047414976106954",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "trajkovic_rada": {
     "since_id": "2137999096715645432",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "stateinl": {
     "since_id": "2135424289104908370",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "tvbalkaninfo": {
     "since_id": "2137677041952825793",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "1152justice": {
     "since_id": "2130670531410043134",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "zatrijebacki": {
     "since_id": "2138039837307425158",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "srbininfo": {
     "since_id": "2138074303505854613",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "mfaserbia": {
     "since_id": "2136352923902750975",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "izlaz_dot_com": {
     "since_id": "2138039404144759099",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "tihinavezi": {
     "since_id": "2135516887580819647",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "relativizacija": {
     "since_id": "2137987013072793881",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "seanmilanovic": {
     "since_id": "2137953655378882608",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "masinars": {
     "since_id": "2137997343190302857",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
@@ -12364,11 +12364,11 @@
    },
    "pavewayiv": {
     "since_id": null,
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "denbvk": {
     "since_id": "2131781167368278118",
-    "t": 1798605099.41444
+    "t": 1798609573.1106784
    },
    "tahirtblo": {
     "since_id": "2137998380336844874",
@@ -25139,36 +25139,6 @@
   "t:putevi srbije": {
    "t": 1798525462.5259674,
    "items": []
-  },
-  "medij:https://www.kurir.rs/vesti/drustvo/10198276/djaci-osnovne-skole-u-baricu-skupili-100-000-dinara": {
-   "t": 1798004233.6497598,
-   "k": null
-  },
-  "kvalitet:https://images.unsplash.com/photo-1518770660439-4636190af475?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y29tcHV0ZXIlMjBjaGlwJTIwcHJvY2Vzc29yJTIwdGVjaG5vbG9neXxlbnwxfDB8fHwxNzk4MDA0Mjc0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798004274.556312,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 1770.1,
-    "razlog": ""
-   }
-  },
-  "fokus:https://images.unsplash.com/photo-1518770660439-4636190af475?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y29tcHV0ZXIlMjBjaGlwJTIwcHJvY2Vzc29yJTIwdGVjaG5vbG9neXxlbnwxfDB8fHwxNzk4MDA0Mjc0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798004274.6931973,
-   "f": null
-  },
-  "medij:https://sportske.net/vest/medjunarodni-fudbal/pobegao-sa-psihijatrije-preplasio-kapitena-bajerna-590950": {
-   "t": 1798004295.312482,
-   "k": null
-  },
-  "medij:https://www.kurir.rs/vesti/drustvo/10198432/deca-prete-puskama-muce-vrsnjake-i-ulaze-u-kriminal": {
-   "t": 1798004296.2214613,
-   "k": null
-  },
-  "medij:https://sportklub.rs/kosarka/euroleague/ebuka-izundu-crvena-zvezda-ibon-navaro-cima-moneke-koloko-evroliga/": {
-   "t": 1798004322.5080976,
-   "k": null
   },
   "medij:https://www.telegraf.rs/vesti/srbija/4456656-od-9-januara-krece-putnicki-saobracaj-na-madjarskom-delu-pruge-budimpesta-bg": {
    "t": 1798006046.555802,
@@ -88200,7 +88170,7 @@
   "yt": "j6JBp2nyxO0",
   "live": "none",
   "naslov": "Zajednička sednica pet skupštinskih odbora 29.12.2026.",
-  "provereno": "2026-12-30T05:32:33.591581+00:00",
+  "provereno": "2026-12-30T05:47:27.384716+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-29T19:36:36+00:00",
