@@ -36,7 +36,7 @@
   "cene nekretnina amerika 2026"
  ],
  "published": "2026-12-29T16:30:31.409073+00:00",
- "updated": "2026-12-30T07:16:35.813503+00:00",
+ "updated": "2026-12-30T08:51:00.289933+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
@@ -49,11 +49,18 @@
    "url": "https://biznis.rs/vesti/cena-aluminijuma-na-18-mesecnom-minimumu/",
    "title": "Cena aluminijuma na 18-mesečnom minimumu",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/310585/cena-aluminijuma-pala-na-najnizi-nivo-u-poslednjih-18-meseci/vest",
+   "title": "Cena aluminijuma pala na najniži nivo u poslednjih 18 meseci",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Cene kuća u SAD u oktobru neočekivano pale za 0,6 odsto",
-  "Cena aluminijuma na 18-mesečnom minimumu"
+  "Cena aluminijuma na 18-mesečnom minimumu",
+  "Cena aluminijuma pala na najniži nivo u poslednjih 18 meseci"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,6 +89,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
