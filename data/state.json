@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.espreso.co.rs/vesti/beograd/1636520/iskljucenje-struje-za-25-decembar-2026": "2026-12-25T04:37:32.028329+00:00",
-  "https://www.kurir.rs/vesti/beograd/10201503/novogodisnji-bazar-na-pijaci-stari-merkator": "2026-12-25T04:37:32.028329+00:00",
-  "https://www.euronews.rs/svet/fokus/258042/seik-hasina-planira-povratak-u-banglades-do-subote/vest": "2026-12-25T04:37:32.028329+00:00",
   "https://www.kurir.rs/vesti/beograd/10201281/bez-struje-danas-u-beogradu": "2026-12-25T04:52:40.060434+00:00",
   "https://www.kurir.rs/sport/fudbal/10201627/uefa-pravi-cetvrto-evropsko-takmicenje": "2026-12-25T04:52:40.060434+00:00",
   "https://www.kurir.rs/planeta/10201460/eksplozija-bombe-na-sahrani-u-pakistanu": "2026-12-25T05:07:34.007881+00:00",
@@ -8380,7 +8377,10 @@
   "https://novaekonomija.rs/vesti-iz-izdanja/godina-velikih-promena": "2026-12-30T04:30:57.888678+00:00",
   "https://www.kurir.rs/planeta/10206327/raste-broj-poginulih-nakon-urusavanje-zgrade-u-nemackoj": "2026-12-30T04:30:57.888678+00:00",
   "https://www.danas.rs/svet/nemacke-vlasti-sumnjaju-da-je-za-urusavanje-zgrade-u-leverkuzenu-odgovoran-stanar/": "2026-12-30T04:30:57.888678+00:00",
-  "https://n1info.rs/svet/nemacke-vlasti-sumnjaju-da-je-za-urusavanje-zgrade-u-leverkuzenu-odgovoran-stanar/": "2026-12-30T04:30:57.888678+00:00"
+  "https://n1info.rs/svet/nemacke-vlasti-sumnjaju-da-je-za-urusavanje-zgrade-u-leverkuzenu-odgovoran-stanar/": "2026-12-30T04:30:57.888678+00:00",
+  "https://www.euronews.rs/svet/fokus/258705/rjabkov-odnosi-rusije-i-sad-kao-klackalica/vest": "2026-12-30T04:45:46.150311+00:00",
+  "https://www.kurir.rs/sport/kosarka/10206179/kako-je-derozan-napustio-denver-i-postao-slobodan-igrac": "2026-12-30T04:45:46.150311+00:00",
+  "https://novaekonomija.rs/vesti-iz-izdanja/rast-dostave-menja-nacin-na-koji-restorani-planiraju-prodaju": "2026-12-30T04:45:46.150311+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8388,12 +8388,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-29T13:03+00:00",
-   "novih": 12,
-   "ukupno": 17992,
-   "sekundi": 917.8
-  },
   {
    "vreme": "2026-12-29T13:19+00:00",
    "novih": 10,
@@ -8747,6 +8741,12 @@
    "novih": 1,
    "ukupno": 18280,
    "sekundi": 383.1
+  },
+  {
+   "vreme": "2026-12-30T04:53+00:00",
+   "novih": 0,
+   "ukupno": 18280,
+   "sekundi": 445.7
   }
  ],
  "licnosti_foto": {
@@ -70316,6 +70316,14 @@
   "fokus:https://images.unsplash.com/photo-1604180888652-f5c56cdafa64?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y29sbGFwc2VkJTIwYXBhcnRtZW50JTIwYnVpbGRpbmclMjByZXNjdWUlMjBHZXJtYW55fGVufDF8MHx8fDE3OTg2MDUwODl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798605090.8371446,
    "f": null
+  },
+  "medij:https://www.espreso.co.rs/vesti/ekonomija/1637479/kurs-evra-iznosi-1174581-dinar-30-decembar-2026-godine": {
+   "t": 1798605941.3610568,
+   "k": {
+    "src": "https://www.espreso.co.rs/data/images/2022/11/21/16/1291195_kurs1_share.jpg",
+    "autor": "Stefan Jokić",
+    "opis": "Oglasila se Narodna banka Srbije: Evo koliko će danas dinar vredeti u odnosu na evro! Stefan Jokić"
+   }
   }
  },
  "x_objave": {
@@ -88212,7 +88220,7 @@
   "yt": "j6JBp2nyxO0",
   "live": "none",
   "naslov": "Zajednička sednica pet skupštinskih odbora 29.12.2026.",
-  "provereno": "2026-12-30T04:32:32.270416+00:00",
+  "provereno": "2026-12-30T04:46:52.676136+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-29T19:36:36+00:00",
