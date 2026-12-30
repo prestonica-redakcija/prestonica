@@ -37,7 +37,7 @@
   "frenchbreaches"
  ],
  "published": "2026-12-30T08:03:12.976794+00:00",
- "updated": "2026-12-30T13:01:57.580867+00:00",
+ "updated": "2026-12-30T15:48:41.391781+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -62,13 +62,20 @@
    "url": "https://www.tanjug.rs/ekonomija/svet/310681/hakeri-potpuno-izmenili-sajtove-francuske-nacionale-skupstine-i-parlamentarnih-izbora/vest",
    "title": "Hakeri potpuno izmenili sajtove francuske Nacionale skupštine i parlamentarnih izbora",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/sajt-francuskog-parlamenta-na-meti-sajber-napada-tuzilastvo-pokrenulo-istragu",
+   "title": "Sajt francuskog parlamenta na meti sajber napada, tužilaštvo pokrenulo istragu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Hakovani sajtovi francuske Narodne skupštine i parlamentarnih izbora",
   "SAJBER-UDAR NA FRANCUSKU! Misteriozni \"0xRuby\" hakovao ključne parlamentarne sajtove: Procenjuje se da je prethodno ukrao podatke 35 miliona vlasnika nekretnina",
   "Hakovani zvanični sajtovi francuske Narodne skupštine i parlamentarnih izbora, sumnja se na istog hakera koji je ukrao podatke iz katastra",
-  "Hakeri potpuno izmenili sajtove francuske Nacionale skupštine i parlamentarnih izbora"
+  "Hakeri potpuno izmenili sajtove francuske Nacionale skupštine i parlamentarnih izbora",
+  "Sajt francuskog parlamenta na meti sajber napada, tužilaštvo pokrenulo istragu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,6 +104,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
