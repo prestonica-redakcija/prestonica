@@ -60,17 +60,22 @@
  "hidden": false,
  "score_at_pub": 1.781,
  "image": {
-  "src": "foto/beograd-ada.jpg",
-  "credit": "Pexels / Boris Hamer",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Novak Đoković o povredi Janika Sinera: koleno je veoma delikatan zglob, kalendar treba preispitati",
-  "fokus": null,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Novak_Djokovic_Paris_2024_Olympic_Games.jpg/1280px-Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "credit": "Wikimedia Commons / Andymiah / CC BY-SA 4.0 (arhiva 2024)",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "alt": "Novak Đoković",
+  "fokus": [
+   0.47,
+   0.27
+  ],
+  "osoba": "Novak Đoković",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2603.0,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 2061.1,
    "razlog": ""
   }
  },

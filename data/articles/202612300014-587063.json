@@ -57,19 +57,24 @@
  "hidden": false,
  "score_at_pub": 1.73,
  "image": {
-  "src": "foto/policija-srbija.jpg",
-  "credit": "Wikimedia Commons / Dickelbers / CC BY-SA 4.0",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Cvetkovic_1312_AnderlechtSTVV.jpg/1280px-Cvetkovic_1312_AnderlechtSTVV.jpg",
+  "credit": "Wikimedia Commons / KALMPSPAZ / CC BY-SA 4.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Cvetkovic_1312_AnderlechtSTVV.jpg",
+  "osoba": "Mihajlo Cvetković",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 933,
-   "ostrina": 2647.9,
+   "w": 1280,
+   "h": 1707,
+   "ostrina": 1430.8,
    "razlog": ""
   },
-  "alt": "Mihajlo Cvetković: Anderleht traži 30 miliona evra za srpskog napadača",
-  "fokus": null
+  "alt": "Mihajlo Cvetković",
+  "fokus": [
+   0.523,
+   0.317
+  ]
  },
  "mediji": {
   "glavni": "",
