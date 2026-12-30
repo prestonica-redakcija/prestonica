@@ -3612,3 +3612,17 @@ body.page-obecanja .sada{display:none}
 .sk-trazi input::placeholder{color:#5b6375;font-weight:500}
 .sk-trazi .btn{height:46px;border-radius:10px;padding:0 20px}
 @media(max-width:1100px){body:has(.skp) .sada{display:none}}
+
+/* Traka ka alatu „Kako je glasao tvoj kraj“: naslovna, pretraga i strana 404 */
+.kt{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:center;margin:14px 0 2px;padding:13px 14px 13px 18px;
+  color:#fff;background:linear-gradient(100deg,#0f2142 55%,#1a3160);border-left:5px solid #d62638;text-align:left}
+.kt-o{grid-column:1;font:700 11px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffd166}
+.kt-n{grid-column:1;margin-top:3px;font:700 22px/1.15 var(--display);color:#fff}
+.kt-p{grid-column:1;margin-top:4px;font:500 13.5px/1.35 var(--sans);color:#c9d3e8;text-wrap:balance}
+.kt-s{grid-column:2;grid-row:1/span 3;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#d62638;color:#fff;transition:transform .2s var(--ease)}
+.kt:hover .kt-s{transform:translateX(3px)}
+.kt:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+.search-head .kt{margin:16px 0 18px}
+@media (min-width:900px){.kt{grid-template-columns:auto auto minmax(0,1fr) auto;column-gap:22px;padding:10px 14px 10px 22px;margin:16px 0 0}
+ .kt-o,.kt-n,.kt-p{grid-column:auto;margin:0}.kt-n{font-size:23px;white-space:nowrap}.kt-p{font-size:15px}.kt-s{grid-column:4;grid-row:1;width:40px;height:40px}}
+@media (prefers-reduced-motion:reduce){.kt-s{transition:none}}

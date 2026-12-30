@@ -49,7 +49,7 @@
 {% else %}
   <div class="empty"><span class="ring" aria-hidden="true"><i></i></span><h1>Stranica nije pronađena</h1><p id="nf-t">Možda je vest premeštena. Pokušajte pretragu.</p>
   <div class="empty-actions"><a class="btn btn-primary" href="{{ root }}index.html">Naslovna</a><a class="btn btn-ghost" href="{{ root }}pretraga.html">Pretraga</a></div></div>
-  <script>(function(){var p=location.pathname;if(/^\/video\/.+\.html$/.test(p)&&p.indexOf("/video/vesti/")!==0){document.getElementById("nf-t").textContent="Ovaj snimak više nije dostupan. Prebacujemo vas na najnovije video vesti.";setTimeout(function(){location.replace("/video.html")},1500)}else{var m=p.match(/\/(vesti\/[^\/]+\.html)$/);if(m&&p!=="/"+m[1])location.replace("/"+m[1])}})();</script>
+  <script>(function(){var p=location.pathname;{% if has_kraj %}/* /kran, /kralj, /grad, /kraj 25. oktobar: pogrešno ukucana adresa alata */var q=p;try{q=decodeURIComponent(p)}catch(e){}if(/^\/(kra[a-z]{0,3}|grad)([^a-zčćžšđ].*)?$/i.test(q)&&!/^\/kraj(\.html)?$/.test(q)){location.replace("/kraj.html");return}{% endif %}if(/^\/video\/.+\.html$/.test(p)&&p.indexOf("/video/vesti/")!==0){document.getElementById("nf-t").textContent="Ovaj snimak više nije dostupan. Prebacujemo vas na najnovije video vesti.";setTimeout(function(){location.replace("/video.html")},1500)}else{var m=p.match(/\/(vesti\/[^\/]+\.html)$/);if(m&&p!=="/"+m[1])location.replace("/"+m[1])}})();</script>
 {% endif %}
 </article>
 {% endblock %}

@@ -9,6 +9,7 @@
       <input id="sp-q" type="search" autocomplete="off" placeholder="npr. Skupština, kurs dinara, Šoškić, NIS, &quot;nova vlada&quot;" aria-label="Pojam za pretragu">
       <button class="btn btn-primary" type="submit">Traži</button>
     </form>
+    {% if kraj_traka %}{% include "_kraj_traka.html" %}{% endif %}
     <p class="search-tips">Radi bez kvačica (<i>soskic</i>), ćirilicom (<i>Скупштина</i>) i sa delom reči (<i>investic</i>). Tačna fraza pod navodnicima. Isključi reč znakom minus (<i>vlada -kosovo</i>).</p>
   </div>
 

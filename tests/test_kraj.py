@@ -63,6 +63,17 @@ class Kraj(unittest.TestCase):
             self.assertEqual(len(list((baza / "o").glob("*.json"))), len(json.loads((baza / "zbir.json").read_text(encoding="utf-8"))["j"]))
             self.assertTrue((Path(o) / dobijeno["kraj_css"]).exists() and (Path(o) / dobijeno["kraj_js"]).exists())
 
+    def test_traka_se_sama_sklanja(self):
+        self.assertTrue(kraj.traka("2026-12-30") and kraj.traka(kraj.TRAKA_DO))
+        self.assertFalse(kraj.traka("2027-01-11"))
+
+    def test_gde_stoji_traka(self):
+        from jinja2 import Environment, FileSystemLoader
+        t = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True).get_template("_kraj_traka.html")
+        self.assertIn('href="/kraj.html"', t.render(root="/"))
+        for f in ("base.html", "search.html"):
+            self.assertEqual((ROOT / "templates" / f).read_text(encoding="utf-8").count('{% include "_kraj_traka.html" %}'), 1)
+
     def test_bez_podataka(self):
         with tempfile.TemporaryDirectory() as d:
             self.assertFalse(kraj.napravi(lambda *a, **k: self.fail("bez podataka nema strane"), Path(d), Path(d)))

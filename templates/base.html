@@ -107,6 +107,7 @@
     </div>
   </nav>
 </header>
+{% if kraj_traka and page_path in ('index.html', '404.html') %}<div class="wrap">{% include "_kraj_traka.html" %}</div>{% endif %}
 <section class="sada sada--c" data-sada{% if not active or active == 'naslovna' %} data-ekran{% endif %} data-src="{{ root }}sada.json" data-rub="{{ active or '' }}" aria-label="Srbija sada">
   <div class="sada-aur" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap sada-in">
