@@ -6,7 +6,7 @@
  "headline": "Grejanje poskupljuje u Novom Sadu i Užicu od 1. januara, u Beogradu od februara",
  "lead": "Grejanje u Beogradu poskupljuje od 1. februara 2027, a u Novom Sadu i Užicu od 1. januara, rekao je za RTS Dušan Macura iz Udruženja „Toplane Srbije“. Koliko će računi biti veći još nije objavljeno. Od 15 zahteva toplana šest je odobreno, a devet čeka lokalne samouprave.",
  "body": [
-  "Prema rečima Macure, predsednika Upravnog odbora Udruženja, zahteve za korekciju cena podnelo je 15 sistema daljinskog grejanja, što obuhvata oko 85 odsto konzuma u Srbiji. Zahtev toplane u Nišu je još u proceduri, prenose Tanjug, N1 i B92. Iznos poskupljenja u izvorima nije naveden, pa se ne zna koliko će veći biti račun za grejanje u Beogradu, Novom Sadu i Užicu.",
+  "Prema rečima Macure, predsednika Upravnog odbora Udruženja, zahteve za korekciju cena podnelo je 15 sistema daljinskog grejanja, što obuhvata oko 85 odsto konzuma u Srbiji. Zahtev toplane u Nišu je još u proceduri, prenose Tanjug, N1 i B92: njen Nadzorni odbor predložio je da varijabilni deo cene poraste za 18,8 odsto, a odluku donosi Gradsko veće. Iznos poskupljenja za Beograd, Novi Sad i Užice u izvorima nije naveden, pa se ne zna koliko će veći biti račun za grejanje u ta tri grada.",
   "Kao razlog Macura navodi rast cena energenata: od početka godine nafta je poskupela 45 odsto, a prirodni gas 145 odsto. Cena gasa koji nabavljaju toplane porasla je sa 42 evra po megavat-satu na početku grejne sezone u septembru na 57 evra krajem novembra, dok je cena gasa na referentnoj TTF berzi krajem oktobra dostigla 100 evra. Struja koju toplane plaćaju kao industrijski potrošači poskupela je sa 107 na 165 evra po megavat-satu, odnosno 54 odsto.",
   "Toplane su dužne da lokalnoj samoupravi podnesu obrazložen zahtev kada se cena energenta promeni za najmanje tri odsto. Lokalna samouprava proverava metodologiju i usvaja nove cene, a prema Zakonu o zaštiti prava potrošača mora da prođe još mesec dana da bi postale pravosnažne. Macura kaže da troškovi energije i energenata čine oko 65 odsto troškova toplana: uz njihov rast od 40 odsto cena toplotne energije morala bi da poraste oko 26 odsto, što bi, kako je rekao, bilo neodrživo za krajnje potrošače.",
   "Dugovanja toplana samo prema „Srbijagasu“ premašuju 14 milijardi dinara. Macura tvrdi da trenutno nema opasnosti od prekida isporuke gasa, ali upozorava da odlaganje i reprogramiranje dugova suštinski ne rešava problem. Udruženje se, kako je rekao, hitno obratilo nadležnima i održalo vanredne sednice Upravnog odbora i Skupštine, a o temi se razgovaralo i na sednici skupštinskog Odbora za energetiku.",
@@ -109,6 +109,18 @@
    "url": "https://forbes.n1info.rs/vesti/od-1-januara-skuplje-grejanje-u-novom-sadu-i-uzicu-od-februara-i-u-beogradu/",
    "title": "Toplane Srbije: Od 1. januara skuplje grejanje u Novom Sadu i Užicu, od februara i u Beogradu",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/higher-gas-prices-push-up-district-heating-bills/",
+   "title": "Higher gas prices push up district heating bills",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/poklon-za-novu-godinu-od-prekosutra-poskupljuje-grejanje",
+   "title": "Poklon za Novu godinu: Od prekosutra poskupljuje grejanje",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -122,7 +134,9 @@
   "Macura: Zahteve za povećanje cena grejanja podnelo 15 toplana, šest dobilo odobrenje",
   "Predsednik UO udruženja Toplane Srbije: Zahteve za povećanje cena grejanja podnelo 15 toplana, odobreno šest",
   "Od 1. januara skuplje grejanje u Novom Sadu i Užicu, od februara i u Beogradu",
-  "Toplane Srbije: Od 1. januara skuplje grejanje u Novom Sadu i Užicu, od februara i u Beogradu"
+  "Toplane Srbije: Od 1. januara skuplje grejanje u Novom Sadu i Užicu, od februara i u Beogradu",
+  "Higher gas prices push up district heating bills",
+  "Poklon za Novu godinu: Od prekosutra poskupljuje grejanje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -152,11 +166,20 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": -998,
+ "novo_od_pisanja": -1000,
  "boost": 1.6,
  "prepisano": "2026-12-30T08:35:23.740382+00:00",
  "verzija": 2,
  "umetci": [
+  {
+   "posle": 1,
+   "link": {
+    "pre": "Predlog za Niš: ",
+    "adresa": "vesti/niska-toplana-predlozila-poskupljenje-grejanja-od-18-8-odsto-odluku.html",
+    "tekst": "varijabilni deo cene 18,8 odsto viši, odlučuje Gradsko veće",
+    "iza": "."
+   }
+  },
   {
    "posle": 5,
    "link": {
