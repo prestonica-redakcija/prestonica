@@ -43,7 +43,7 @@
   "donacije stranaka humanitarne svrhe bariče"
  ],
  "published": "2026-12-30T11:24:28.629407+00:00",
- "updated": "2026-12-30T11:57:30.209463+00:00",
+ "updated": "2026-12-30T12:28:46.865684+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -86,6 +86,18 @@
    "url": "https://informer.rs/politika/vesti/1182815/milenko-jovanov-skupstina-vanredna-sednica",
    "title": "Režim Studentske liste napravio lakrdiju i totalitarizam! Milenko Jovanov zatražio vanrednu sednicu Skupštine - Predlažemo pomoć za Barič",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/jovanov-sns-podneli-smo-zahtev-za-vanrednu-sednicu-skupstine-5-januara",
+   "title": "Jovanov (SNS): Podneli smo zahtev za vanrednu sednicu Skupštine 5. januara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/297937/jovanov-predali-smo-zahtev-za-odrzavanje-vanredne-sednice-skupstine-5-januara/vest",
+   "title": "Jovanov: \"Predali smo zahtev za održavanje vanredne sednice Skupštine 5. januara\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -95,7 +107,9 @@
   "Jovanov (SNS): Podneli smo zahtev za vanrednu sednicu Skupštine 5. januara",
   "Jovanov: Tražimo vanrednu sednicu Skupštine, razrešenje Sare Valentik i članova Saveta REM-a",
   "\"TRAŽIMO SMENU SARE VALENTIK\" Jovanov: SNS podneo zahtev za održavanje sednice Skupštine 5. januara",
-  "Režim Studentske liste napravio lakrdiju i totalitarizam! Milenko Jovanov zatražio vanrednu sednicu Skupštine - Predlažemo pomoć za Barič"
+  "Režim Studentske liste napravio lakrdiju i totalitarizam! Milenko Jovanov zatražio vanrednu sednicu Skupštine - Predlažemo pomoć za Barič",
+  "Jovanov (SNS): Podneli smo zahtev za vanrednu sednicu Skupštine 5. januara",
+  "Jovanov: \"Predali smo zahtev za održavanje vanredne sednice Skupštine 5. januara\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -106,14 +120,24 @@
   "ilustracija": true,
   "local": true,
   "alt": "SNS traži vanrednu sednicu Skupštine Srbije od 5. januara, među tačkama razrešenje Sare Valentik",
-  "osoba": ""
+  "osoba": "",
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 805,
+   "ostrina": 8897.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "qRzSluxShu8",
-  "ceo": "Oat4V4WOgwU",
-  "dodatno": [],
-  "t": "2026-12-30T11:45:35.815240+00:00",
-  "n": 2,
+  "ceo": "8G-P9_i6s74",
+  "dodatno": [
+   "Oat4V4WOgwU"
+  ],
+  "t": "2026-12-30T12:33:33.695392+00:00",
+  "n": 3,
   "info": {
    "qRzSluxShu8": {
     "naslov": "Jovanov: „rulja koja se ovde dovlači sa ulice“ | Skupština",
@@ -126,9 +150,15 @@
     "kanal": "Prestonica",
     "published": "2026-12-30T10:55:14+00:00",
     "zvanicno": false
+   },
+   "8G-P9_i6s74": {
+    "naslov": "Konferencija za novinare narodnog poslanika Milenka Jovanova 30.12.2026.",
+    "kanal": "Narodna skupština Srbije",
+    "published": "2026-12-30T11:30:25+00:00",
+    "zvanicno": true
    }
   }
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }

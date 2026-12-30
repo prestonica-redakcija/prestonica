@@ -44,7 +44,7 @@
   "cene stanova na dan beograd"
  ],
  "published": "2026-12-30T06:15:20.595977+00:00",
- "updated": "2026-12-30T09:06:59.251006+00:00",
+ "updated": "2026-12-30T12:28:46.865684+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -63,12 +63,19 @@
    "url": "https://biznis.telegraf.rs/novcanik/4460646-tri-noci-u-20-kvadrata-mogu-da-kostaju-papreno-praznicne-cene-stanova-na-dan-idu-i-do-1200-evra",
    "title": "Tri noći u 20 kvadrata mogu da koštaju papreno: Praznične cene stanova na dan idu i do 1.200 evra",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/moj-kvadrat/aktuelno/297943/godinu-dana-hiljade-evra-razlike-koliko-su-poskupeli-stanovi-u-beogradu-i-gde-su-cene-najbezobraznije/vest",
+   "title": "Godinu dana, hiljade evra razlike: Koliko su poskupeli stanovi u Beogradu i gde su cene \"najbezobraznije\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Buknule cene izdavanja stanova na dan u Beogradu, tri noći i do 800 evra: Pogledajte cene po lokacijama",
   "Koliko košta iznajmljivanje stana za Novu godinu u Beogradu? Tri noći do 800 evra - ovo su cene po lokacijama",
-  "Tri noći u 20 kvadrata mogu da koštaju papreno: Praznične cene stanova na dan idu i do 1.200 evra"
+  "Tri noći u 20 kvadrata mogu da koštaju papreno: Praznične cene stanova na dan idu i do 1.200 evra",
+  "Godinu dana, hiljade evra razlike: Koliko su poskupeli stanovi u Beogradu i gde su cene \"najbezobraznije\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +103,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
