@@ -37,7 +37,7 @@
   "sekretarijat za javni prevoz praznici"
  ],
  "published": "2026-12-29T14:56:26.414517+00:00",
- "updated": "2026-12-30T14:23:36.834792+00:00",
+ "updated": "2026-12-30T14:54:14.633184+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -62,13 +62,27 @@
    "url": "https://insajder.net/prenosimo/javni-prevoz-u-beogradu-31-decembra-po-redu-voznje-za-radni-dan-u-novogodisnjoj-noci-izmene-na-pojedinim-linijama",
    "title": "Javni prevoz u Beogradu 31. decembra po redu vožnje za radni dan, u novogodišnjoj noći izmene na pojedinim linijama",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/310724/gradski-i-prigradski-prevoz-u-nisu-za-praznike-po-nedeljenom-redu-voznje/vest",
+   "title": "Gradski i prigradski prevoz u Nišu za praznike po nedeljenom redu vožnje",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4460904-gradski-i-prigradski-prevoz-u-nisu-za-praznike-po-nedeljenom-redu-voznje",
+   "title": "Gradski i prigradski prevoz u Nišu za praznike po nedeljenom redu vožnje",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Kako će raditi gradski prevoz u Beogradu za praznike? Pojedine linije menjaju trasu, evo svih detalja",
   "Pojedine linije menjaju trasu, evo svih detalja: Kako će raditi gradski prevoz u Beogradu za praznike?",
   "IZMENE GRADSKOG PREVOZA U BEOGRADU ZA PRAZNIKE: Noćne linije kreću već u 22 časa, menja se režim rada pojedinih dnevnih linija",
-  "Javni prevoz u Beogradu 31. decembra po redu vožnje za radni dan, u novogodišnjoj noći izmene na pojedinim linijama"
+  "Javni prevoz u Beogradu 31. decembra po redu vožnje za radni dan, u novogodišnjoj noći izmene na pojedinim linijama",
+  "Gradski i prigradski prevoz u Nišu za praznike po nedeljenom redu vožnje",
+  "Gradski i prigradski prevoz u Nišu za praznike po nedeljenom redu vožnje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,6 +111,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
