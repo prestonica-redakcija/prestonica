@@ -37,7 +37,7 @@
   "ukrajina vesti 29. decembar"
  ],
  "published": "2026-12-29T07:08:27.333385+00:00",
- "updated": "2026-12-30T07:01:34.291997+00:00",
+ "updated": "2026-12-30T09:22:32.571181+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -68,6 +68,12 @@
    "url": "https://www.tanjug.rs/svet/politika/310561/u-ruskom-napadu-na-kijevsku-oblast-poginula-jedna-osoba-cetvoro-povredenih/vest",
    "title": "U ruskom napadu na Kijevsku oblast poginula jedna osoba, četvoro povređenih",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/novi-napadi-na-kijev/",
+   "title": "Novi napadi na Kijev, ima stradalih",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -75,7 +81,8 @@
   "U ruskim napadima na Sumsku oblast poginule tri osobe, osam povređeno",
   "Dve osobe poginule, sedam povređeno u ruskim napadima na Zaporožje",
   "Broj poginulih u ruskim napadima na Zaporožje povećan na najmanje pet",
-  "U ruskom napadu na Kijevsku oblast poginula jedna osoba, četvoro povređenih"
+  "U ruskom napadu na Kijevsku oblast poginula jedna osoba, četvoro povređenih",
+  "Novi napadi na Kijev, ima stradalih"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +111,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

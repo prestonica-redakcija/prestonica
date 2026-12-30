@@ -44,17 +44,24 @@
   "jovo bakić sns sudovi"
  ],
  "published": "2026-12-29T23:14:26.807363+00:00",
- "updated": "2026-12-29T23:14:26.807363+00:00",
+ "updated": "2026-12-30T09:22:32.571181+00:00",
  "sources": [
   {
    "name": "Radar",
    "url": "https://radar.nova.rs/politika/a-evo-i-predsednika-radomir-saicic/",
    "title": "A evo i predsednika",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/310603/hrvatska-plenkovic-nove-ministre-predstavlja-u-januaru/vest",
+   "title": "Hrvatska: Plenković nove ministre predstavlja u januaru",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "A evo i predsednika"
+  "A evo i predsednika",
+  "Hrvatska: Plenković nove ministre predstavlja u januaru"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,5 +106,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

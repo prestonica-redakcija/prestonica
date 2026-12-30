@@ -42,7 +42,7 @@
   "dragan todorović sindikat"
  ],
  "published": "2026-12-29T14:56:26.414517+00:00",
- "updated": "2026-12-29T17:01:37.439536+00:00",
+ "updated": "2026-12-30T09:22:32.571181+00:00",
  "sources": [
   {
    "name": "B92",
@@ -61,12 +61,19 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4460379-neizvesna-sudbina-radnika-u-baricu-ugrozen-opstanak-fabrike-mei-ta-i-do-900-radnih-mesta",
    "title": "Neizvesna sudbina radnika u Bariču: Ugrožen opstanak fabrike Mei Ta i do 900 radnih mesta",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637540/mei-ta-zatvara-fabriku-u-baricu-i-odlazi-iz-srbije",
+   "title": "\"Mei Ta\" zatvara fabriku u Bariču i odlazi iz Srbije: 900 radnika 1. februara ostaje bez posla",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Kompanija iz Bariča Mei Ta napušta Srbiju: 900 radnika tehnološki višak",
   "Mei Ta najavila odlazak iz Srbije, 900 radnika tehnološki višak",
-  "Neizvesna sudbina radnika u Bariču: Ugrožen opstanak fabrike Mei Ta i do 900 radnih mesta"
+  "Neizvesna sudbina radnika u Bariču: Ugrožen opstanak fabrike Mei Ta i do 900 radnih mesta",
+  "\"Mei Ta\" zatvara fabriku u Bariču i odlazi iz Srbije: 900 radnika 1. februara ostaje bez posla"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +101,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

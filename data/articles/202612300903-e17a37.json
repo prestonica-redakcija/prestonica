@@ -40,7 +40,7 @@
   "ds beograd bg voz"
  ],
  "published": "2026-12-30T08:03:12.976794+00:00",
- "updated": "2026-12-30T08:18:01.207346+00:00",
+ "updated": "2026-12-30T09:22:32.571181+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -59,12 +59,19 @@
    "url": "https://n1info.rs/biznis/ds-zbog-dugova-grada-srbijavoz-upozorava-na-obustavu-saobracaja-bg-voza/",
    "title": "DS: Zbog dugova Grada Srbijavoz upozorava na obustavu saobraćaja BG voza",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258553-ds-zbog-duga-grada-beograda-srbijavozu-preti-obustava-saobracaja",
+   "title": "DS: Zbog duga Grada Beograda Srbijavozu preti obustava saobraćaja",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "DS: Bivša vlast se sveti građanima, od Nove godine opasnost da Beograd ostane bez železničkog saobraćaja",
   "\"Beograd se suočava sa bankrotom i realnom opasnošću da već od 1. januara ostane bez gradske železnice\"",
-  "DS: Zbog dugova Grada Srbijavoz upozorava na obustavu saobraćaja BG voza"
+  "DS: Zbog dugova Grada Srbijavoz upozorava na obustavu saobraćaja BG voza",
+  "DS: Zbog duga Grada Beograda Srbijavozu preti obustava saobraćaja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,6 +100,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
