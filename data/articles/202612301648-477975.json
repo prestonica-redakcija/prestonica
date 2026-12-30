@@ -41,7 +41,7 @@
   "barič danas"
  ],
  "published": "2026-12-30T15:48:41.391781+00:00",
- "updated": "2026-12-30T16:39:41.876013+00:00",
+ "updated": "2026-12-30T18:51:08.544361+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -66,13 +66,27 @@
    "url": "https://insajder.net/prenosimo/upozorenje-crvenog-krsta-srbije-nepoznata-osoba-se-lazno-predstavlja-trazi-500-evra-i-obecava-pomoc",
    "title": "Upozorenje Crvenog krsta Srbije: Nepoznata osoba se lažno predstavlja, traži 500 evra i obećava pomoć",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10207233/crveni-krst-srbije-upozorava-na-prevaru-sa-uplatom-500-evra",
+   "title": "OPASNA PREVARA U SRBIJI! Lažno se predstavlja kao radnik Crvenog krsta i obećava 12.000 evra, ali traži 500 unapred! Odmah zovite policiju!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637650/prevarant-koji-se-lazno-predstavlja-kao-radnik-crvenog-krsta-uzima-ljudima-novac",
+   "title": "Građani Srbije, oprez! Prevarant vreba ljude: Lažno se predstavlja kao radnik Crvenog krsta i obećava...",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Crveni krst upozorava građane da ne nasedaju na prevaru: U Bariču se pojavila osoba koja se lažno predstavlja kao naš radnik",
   "Crveni krst Srbije upozorava građane Bariča; Pojavila se osoba koja na prevaru uzima novac",
   "Upozorenje Crvenog krsta: U Bariču se pojavila osoba koja nudi 12.000 evra ako mu se prethodno uplati 500 evra",
-  "Upozorenje Crvenog krsta Srbije: Nepoznata osoba se lažno predstavlja, traži 500 evra i obećava pomoć"
+  "Upozorenje Crvenog krsta Srbije: Nepoznata osoba se lažno predstavlja, traži 500 evra i obećava pomoć",
+  "OPASNA PREVARA U SRBIJI! Lažno se predstavlja kao radnik Crvenog krsta i obećava 12.000 evra, ali traži 500 unapred! Odmah zovite policiju!",
+  "Građani Srbije, oprez! Prevarant vreba ljude: Lažno se predstavlja kao radnik Crvenog krsta i obećava..."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +113,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

@@ -38,7 +38,7 @@
   "kakvo će biti vreme danas"
  ],
  "published": "2026-12-30T00:01:31.417258+00:00",
- "updated": "2026-12-30T18:01:38.420026+00:00",
+ "updated": "2026-12-30T18:51:08.544361+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -195,6 +195,24 @@
    "url": "https://nova.rs/emisije/medju-nama-cela-emisija-29122026/",
    "title": "Među nama - Cela emisija - 29.12.2026.",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/fudbal/pazarci-krenuli-sa-zvucnim-pojacanjima-vratio-se-rodni-antvi/",
+   "title": "Pazarci krenuli sa zvučnim pojačanjima: Vratio se Rodni Antvi",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298046/antvi-ponovo-u-novom-pazaru/vest",
+   "title": "Novi Pazar vratio poznato lice FOTO",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/najave-emisija/pregled-u-cetvrtak-od-21h-svet-u-2026-godini/",
+   "title": "Pregled u četvrtak od 21h: Svet u 2026. godini",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -223,7 +241,10 @@
   "Proleće usred zime! Temperature sutra u Srbiji idu i do 16 stepeni, poznato kada stiže kiša",
   "Novogodišnje pojačanje Novog Pazara, veliki povratak Antvija!",
   "Velika reforma cele zemlje; Premijer ima 140 dana...",
-  "Među nama - Cela emisija - 29.12.2026."
+  "Među nama - Cela emisija - 29.12.2026.",
+  "Pazarci krenuli sa zvučnim pojačanjima: Vratio se Rodni Antvi",
+  "Novi Pazar vratio poznato lice FOTO",
+  "Pregled u četvrtak od 21h: Svet u 2026. godini"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -259,7 +280,7 @@
    }
   }
  },
- "novo_od_pisanja": 5,
+ "novo_od_pisanja": 8,
  "boost": 1.6,
  "prepisano": "2026-12-30T13:50:23.225842+00:00",
  "verzija": 5
