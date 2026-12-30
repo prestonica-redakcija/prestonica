@@ -33,7 +33,7 @@
   "hitna pomoć beograd 29. decembar"
  ],
  "published": "2026-12-29T05:38:18.332227+00:00",
- "updated": "2026-12-30T05:45:32.781337+00:00",
+ "updated": "2026-12-30T06:15:20.595977+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -70,6 +70,18 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4460550-hitna-pomoc-u-beogradu-imala-je-139-poziva-tokom-noci-24-na-javnom-mestu",
    "title": "Hitna pomoć u Beogradu imala je 139 poziva tokom noći, 24 na javnom mestu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10206457/saobracajne-nesrece-u-beogradu-pet-povredjenih",
+   "title": "ČETIRI SAOBRAĆAJKE U BEOGRADU, U UGRINOVCIMA TEŠKO POVREĐEN MUŠKARAC: Pune ruke posla za Hitnu pomoć tokom noći",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/297811/hitna-pomoc-pet-osoba-povredjeno-u-cetiri-saobracajne-nezgode/vest",
+   "title": "Hitna pomoć: Pet osoba povređeno u četiri saobraćajne nezgode",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -78,7 +90,9 @@
   "Dve saobraćajne nesreće tokom noći u Beogradu, bez teže povređenih",
   "Hitna pomoć u Beogradu: Noćas dve nezgode i 117 intervencija",
   "NOĆ U BEOGRADU: Dve saobraćajke i veliki broj intervencija zbog pijanih na javnom mestu",
-  "Hitna pomoć u Beogradu imala je 139 poziva tokom noći, 24 na javnom mestu"
+  "Hitna pomoć u Beogradu imala je 139 poziva tokom noći, 24 na javnom mestu",
+  "ČETIRI SAOBRAĆAJKE U BEOGRADU, U UGRINOVCIMA TEŠKO POVREĐEN MUŠKARAC: Pune ruke posla za Hitnu pomoć tokom noći",
+  "Hitna pomoć: Pet osoba povređeno u četiri saobraćajne nezgode"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -107,6 +121,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 6,
+ "boost": 1.48
 }
