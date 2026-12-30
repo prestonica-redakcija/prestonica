@@ -946,9 +946,25 @@ def render_isecak_vest(R, sp, isecak, i, n, tmp, out):
     run(["ffmpeg", "-loglevel", "error", "-y"] + ulazi + ["-filter_complex", fc, "-map", "[v]", "-map", "[au]"] + kodek(dur) + [out])
 
 
+def prazan_vrh(video, t):
+    """True kad je iznad zaglavlja prazna teget traka umesto snimka (Daniel 28.12.2026: snimak kreće od same ivice)."""
+    import numpy as np
+    b = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", video, "-frames:v", "1", "-vf",
+                        "scale=1080:1920,crop=1080:180:0:60,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+    if len(b) != 180 * 1080:
+        return False
+    x = np.frombuffer(b, np.uint8).reshape(180, 1080).astype(float)
+    return bool(x.mean() < 30 and x.mean(0).std() < 1.0)
+
+
 def render_isecak(R, sp, isecak, i, n, tmp, out):
     if R.get("stil") == "vest":
-        return render_isecak_vest(R, sp, isecak, i, n, tmp, out)
+        render_isecak_vest(R, sp, isecak, i, n, tmp, out)
+        if prazan_vrh(out, (float(isecak["do"]) - float(isecak["od"])) / 2):
+            print("UPOZORENJE: prazna teget traka na vrhu. Snimak mora od same gornje ivice: uzmi ceo kadar po visini, "
+                  "bez dodatog crnog vrha. Ako natpis tada pada na glavu, naslovna ide sa Adobe pozadinom: "
+                  "instagram-zadatak/odeljci/ziva-izjava.md, NASLOVNA SA ADOBE POZADINOM.", flush=True)
+        return
     return _render_isecak_stari(R, sp, isecak, i, n, tmp, out)
 
 
