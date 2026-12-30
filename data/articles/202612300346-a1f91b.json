@@ -34,7 +34,7 @@
   "narodna banka srbije kurs"
  ],
  "published": "2026-12-30T02:46:05.822380+00:00",
- "updated": "2026-12-30T04:01:43.288100+00:00",
+ "updated": "2026-12-30T04:30:57.888678+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -47,11 +47,18 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/258768/kurs-dinara-danas-1174581-za-evro-objavila-nbs/vest",
    "title": "Koliko danas vrede evro i dolar? Objavljeni najnoviji kursevi NBS",
    "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1637479/kurs-evra-iznosi-1174581-dinar-30-decembar-2026-godine",
+   "title": "Oglasila se Narodna banka Srbije: Evo koliko će danas dinar vredeti u odnosu na evro!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Srednji kurs dinara za evro u sredu 117,4581 dinar",
-  "Koliko danas vrede evro i dolar? Objavljeni najnoviji kursevi NBS"
+  "Koliko danas vrede evro i dolar? Objavljeni najnoviji kursevi NBS",
+  "Oglasila se Narodna banka Srbije: Evo koliko će danas dinar vredeti u odnosu na evro!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,5 +85,7 @@
   "t": "2026-12-30T04:01:49.865891+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
