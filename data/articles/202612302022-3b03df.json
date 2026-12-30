@@ -73,12 +73,24 @@
  "hidden": false,
  "score_at_pub": 3.459,
  "image": {
-  "src": "foto/beograd-ada.jpg",
-  "credit": "Pexels / Boris Hamer",
-  "ilustracija": true,
-  "local": true,
-  "alt": "Đoković izgubio prvi set 2:6 u finalu turnira Šest kraljeva u Rijadu od Musetija",
-  "fokus": null
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Novak_Djokovic_Paris_2024_Olympic_Games.jpg/1280px-Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "credit": "Wikimedia Commons / Andymiah / CC BY-SA 4.0 (arhiva 2024)",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "alt": "Novak Đoković, arhivska fotografija",
+  "fokus": [
+   0.47,
+   0.27
+  ],
+  "osoba": "Novak Đoković",
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 2061.1,
+   "razlog": ""
+  }
  },
  "provera": [
   {

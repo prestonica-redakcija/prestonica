@@ -67,20 +67,24 @@
  "hidden": false,
  "score_at_pub": 2.314,
  "image": {
-  "src": "https://images.unsplash.com/photo-1797698861478-55952b95a7d2?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwZmluYWwlMjBuaWdodCUyMG1hdGNoJTIwUml5YWRofGVufDF8MHx8fDE3OTg2NTU3NjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
-  "credit": "Unsplash / Ibrahim Zada",
-  "ilustracija": true,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Novak_Djokovic_Paris_2024_Olympic_Games.jpg/1280px-Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "credit": "Wikimedia Commons / Andymiah / CC BY-SA 4.0 (arhiva 2024)",
+  "ilustracija": false,
   "local": false,
-  "alt": "A lit street lamp between silhouetted palm trees against a clear evening sky",
-  "link": "https://unsplash.com/@izada",
+  "link": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "alt": "Novak Đoković, arhivska fotografija",
+  "fokus": [
+   0.47,
+   0.27
+  ],
+  "osoba": "Novak Đoković",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 933,
-   "ostrina": 6061.7,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 2061.1,
    "razlog": ""
-  },
-  "fokus": null
+  }
  },
  "provera": [
   {
