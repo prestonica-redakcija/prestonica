@@ -38,7 +38,7 @@
   "industrijska proizvodnja srbija 2026"
  ],
  "published": "2026-12-30T15:48:41.391781+00:00",
- "updated": "2026-12-30T15:48:41.391781+00:00",
+ "updated": "2026-12-30T16:05:04.922526+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -51,11 +51,32 @@
    "url": "https://biznis.telegraf.rs/novcanik/4460929-nbs-prosecna-inflacija-u-2026-iznosila-31-odsto-cene-u-decembru-vise-za-46-odsto-nego-lane",
    "title": "NBS: Prosečna inflacija u 2026. iznosila 3,1 odsto, cene u decembru više za 4,6 odsto nego lane",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/258894/nbs-prosecna-inflacija-u-2026-iznosila-31-odsto/vest",
+   "title": "NBS: Inflacija u Srbiji u 2026. iznosila 3,1 odsto, zarade porasle 7,9 odsto realno",
+   "spektar": "centar"
+  },
+  {
+   "name": "Forbes Srbija",
+   "url": "https://forbes.n1info.rs/vesti/rzs-godisnja-inflacija-u-srbiji-4-6-odsto/",
+   "title": "RZS: Godišnja inflacija u Srbiji 4, 6 odsto",
+   "spektar": "centar"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/rzs-procenjena-godisnja-stopa-inflacije-u-srbiji-46-odsto-u-2026/",
+   "title": "RZS: Procenjena godišnja stopa inflacije u Srbiji 4,6 odsto u 2026.",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "NBS: Prosečna godišnja inflacija u 2026. godini 3,1 odsto, u decembru 4,6 odsto međugodišnje",
-  "NBS: Prosečna inflacija u 2026. iznosila 3,1 odsto, cene u decembru više za 4,6 odsto nego lane"
+  "NBS: Prosečna inflacija u 2026. iznosila 3,1 odsto, cene u decembru više za 4,6 odsto nego lane",
+  "NBS: Inflacija u Srbiji u 2026. iznosila 3,1 odsto, zarade porasle 7,9 odsto realno",
+  "RZS: Godišnja inflacija u Srbiji 4, 6 odsto",
+  "RZS: Procenjena godišnja stopa inflacije u Srbiji 4,6 odsto u 2026."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -66,14 +87,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "NBS: prosečna inflacija u Srbiji u 2026. iznosila 3,1 odsto, u decembru 4,6 odsto međugodišnje",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1200,
+   "ostrina": 144.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-30T15:53:34.505583+00:00",
-  "n": 1,
+  "t": "2026-12-30T16:09:22.810948+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
