@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://nova.rs/sport/evroliga/hapoel-ne-staje-posle-batlera-nova-bomba-stize-iz-denvera-ili-klivlenda/": "2026-12-25T00:08:39.790793+00:00",
-  "https://sportklub.rs/fudbal/premier-league/entoniberi-trener-fudbal-pregovori-ipsvic-decembar-2026-27/": "2026-12-25T00:08:39.790793+00:00",
   "https://www.telegraf.rs/vesti/svet/4457974-broj-poginulih-u-klizistu-na-jugu-perua-porastao-na-najmanje-64": "2026-12-25T00:38:17.154378+00:00",
   "https://www.telegraf.rs/sport/fudbal/4457900-real-madrid-nudi-produzenje-ugovora-engleskom-fudbaleru-dzudu-belingemu": "2026-12-25T01:23:29.699654+00:00",
   "https://www.kurir.rs/sport/fudbal/10202024/rafael-leao-tuzivao-rodjenog-oca": "2026-12-25T01:53:04.744361+00:00",
@@ -8359,7 +8357,14 @@
   "https://nova.rs/magazin/vremenska-prognoza/danas-pretezno-suncano-temperatura-do-14-stepeni/": "2026-12-30T00:01:31.417258+00:00",
   "https://www.danas.rs/vesti/drustvo/vreme-danas-pretezno-suncano-temperatura-do-14-stepeni/": "2026-12-30T00:01:31.417258+00:00",
   "https://www.kurir.rs/zabava/zena/10205608/ovo-je-optimalna-temperatura-za-spavanje-sve-preko-toga-vam-steti": "2026-12-30T00:01:31.417258+00:00",
-  "https://www.euronews.rs/sport/ostali-sportovi/258681/cen-lin-diskvalifikovana-zbog-kabla-na-ultramaratonu/vest": "2026-12-30T00:01:31.417258+00:00"
+  "https://www.euronews.rs/sport/ostali-sportovi/258681/cen-lin-diskvalifikovana-zbog-kabla-na-ultramaratonu/vest": "2026-12-30T00:01:31.417258+00:00",
+  "https://biznis.telegraf.rs/info-biz/4460353-vestacka-inteligencija-guta-radna-mesta-strucnjak-za-zaposljavanje-upozorava-na-sve-vece-posledice": "2026-12-30T00:16:33.356426+00:00",
+  "https://www.tanjug.rs/svet/drustvo/310544/sudar-na-pisti-dva-f-16-u-arizoni-piloti-se-bezbedno-katapultirali/vest": "2026-12-30T00:16:33.356426+00:00",
+  "https://www.kurir.rs/planeta/10206435/sudar-vojnih-aviona-f16-aerodrom-arizona": "2026-12-30T00:16:33.356426+00:00",
+  "https://www.euronews.rs/svet/fokus/258804/sudar-na-pisti-dva-f-16-u-arizoni/vest": "2026-12-30T00:16:33.356426+00:00",
+  "https://www.danas.rs/svet/sudarila-se-dva-americka-vojna-aviona-f-16/": "2026-12-30T00:16:33.356426+00:00",
+  "https://n1info.rs/svet/dva-vojna-aviona-f-16-se-sudarila-na-pisti-na-aerodromu-u-tusonu/": "2026-12-30T00:16:33.356426+00:00",
+  "https://www.kurir.rs/vesti/srbija/10205656/novi-sad-izdvaja-30-miliona-dinara-za-lecenje-dece-i-mladih-u-inostranstvu": "2026-12-30T00:16:33.356426+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8367,12 +8372,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-29T08:18+00:00",
-   "novih": 7,
-   "ukupno": 17921,
-   "sekundi": 662.4
-  },
   {
    "vreme": "2026-12-29T08:34+00:00",
    "novih": 8,
@@ -8726,6 +8725,12 @@
    "novih": 2,
    "ukupno": 18270,
    "sekundi": 508.4
+  },
+  {
+   "vreme": "2026-12-30T00:26+00:00",
+   "novih": 2,
+   "ukupno": 18272,
+   "sekundi": 606.9
   }
  ],
  "licnosti_foto": {
@@ -25099,10 +25104,6 @@
   "t:putevi srbije": {
    "t": 1798525462.5259674,
    "items": []
-  },
-  "medij:https://www.kurir.rs/vesti/beograd/10199679/dobrovoljno-davanje-krvi-danas-spisak-lokacija-u-srbiji": {
-   "t": 1797984480.6356626,
-   "k": null
   },
   "fokus:https://images.unsplash.com/photo-1644175616886-a7644f85fe7c?ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1797986229.101728,
@@ -70408,6 +70409,10 @@
   "fokus:https://images.unsplash.com/photo-1504025468847-0e438279542c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dWx0cmFtYXJhdGhvbiUyMHJ1bm5lciUyMG1vdW50YWluJTIwdHJhaWwlMjBmaW5pc2h8ZW58MXwwfHx8MTc5ODU4ODk1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798588959.280426,
    "f": null
+  },
+  "medij:https://www.kurir.rs/vesti/srbija/10205656/novi-sad-izdvaja-30-miliona-dinara-za-lecenje-dece-i-mladih-u-inostranstvu": {
+   "t": 1798589851.7656376,
+   "k": null
   }
  },
  "x_objave": {
@@ -71381,14 +71386,6 @@
    "video:j8HtrBSq99s"
   ],
   "istorija": [
-   {
-    "t": 1797984537.319482,
-    "id": "202612222222-6df620",
-    "x": "2135528036480991301",
-    "link": true,
-    "stil": "B",
-    "odgovor": "2135528046631252435"
-   },
    {
     "t": 1798003417.6346593,
     "id": "202612230322-d5eb19",
@@ -88303,7 +88300,7 @@
   "yt": "j6JBp2nyxO0",
   "live": "none",
   "naslov": "Zajednička sednica pet skupštinskih odbora 29.12.2026.",
-  "provereno": "2026-12-30T00:03:55.593308+00:00",
+  "provereno": "2026-12-30T00:18:54.238679+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-29T19:36:36+00:00",
