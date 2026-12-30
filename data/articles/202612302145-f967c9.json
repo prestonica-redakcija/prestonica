@@ -37,7 +37,7 @@
   "federalne rezerve kamate"
  ],
  "published": "2026-12-30T20:45:59.853340+00:00",
- "updated": "2026-12-30T21:00:57.045308+00:00",
+ "updated": "2026-12-30T21:16:04.484426+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -56,12 +56,19 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/258931/fed-vecina-zvanicnika-podrzava-nova-povecanja-kamata-u-2027/vest",
    "title": "Većina zvaničnika FED-a smatra da su potrebna nova povećanja kamata u 2027. godini",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/298064/inflacija-ne-popusta-ocekuje-ih-novo-povecanje-kamata/vest",
+   "title": "Inflacija ne popušta: Očekuje ih novo povećanje kamata?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Većina zvaničnika FED-a smatra da su potrebna nova povećanja kamata u 2027. godini",
   "VEĆINA ZVANIČNIKA FED: Smatraju da su potrebna nova povećanja kamata u 2027.",
-  "Većina zvaničnika FED-a smatra da su potrebna nova povećanja kamata u 2027. godini"
+  "Većina zvaničnika FED-a smatra da su potrebna nova povećanja kamata u 2027. godini",
+  "Inflacija ne popušta: Očekuje ih novo povećanje kamata?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +96,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
