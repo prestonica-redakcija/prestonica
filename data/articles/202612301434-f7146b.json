@@ -3,21 +3,21 @@
  "slug": "rgz-omogucio-besplatan-uvid-u-prodajne-cene-nekretnina-preko-portala",
  "kind": "vest",
  "section": "ekonomija",
- "headline": "RGZ omogućio besplatan uvid u prodajne cene nekretnina preko portala GeoSrbija",
- "lead": "Republički geodetski zavod (RGZ) omogućio je građanima Srbije besplatan pristup zvaničnim podacima o cenama po kojima su nekretnine stvarno prodate. Podaci iz Registra cena nepokretnosti dostupni su na portalu GeoSrbija, a mogu pomoći pri kupovini ili prodaji stana, kuće ili garaže.",
+ "headline": "RGZ: cene prodatih nekretnina besplatno na portalu GeoSrbija, sledi jednostavniji prikaz",
+ "lead": "Republički geodetski zavod (RGZ) saopštio je danas da je građanima omogućio besplatan pristup zvaničnim podacima o cenama prodatih nekretnina iz Registra cena nepokretnosti na portalu GeoSrbija. Kako navode iz Zavoda, cilj je veća transparentnost tržišta nepokretnosti u Srbiji, a u narednom periodu planiran je i jednostavniji vizuelni prikaz podataka.",
  "body": [
-  "Kako prenosi Euronews Srbija, do podataka se dolazi unosom adrese ili broja parcele na portalu GeoSrbija. Funkcionalnost „Pametni pregled“ objedinjuje informacije iz više registara RGZ-a.",
-  "Pored podataka o realizovanim kupoprodajama, dostupne su i procenjene vrednosti stambenih objekata i garaža. Te vrednosti se utvrđuju modelom masovne procene vrednosti nepokretnosti koji je razvio RGZ.",
-  "Iz RGZ-a ukazuju na razliku između cena u oglasima i iznosa po kojima se nekretnine zaista prodaju. Oglašene cene, kako navode, predstavljaju očekivanja prodavaca i ne moraju odgovarati konačnoj ceni, dok se Registar cena nepokretnosti zasniva na iznosima iz zaključenih kupoprodajnih ugovora.",
-  "Zainteresovani kupci i prodavci tako mogu da prate kretanje cena kvadrata na određenoj lokaciji i da uporede slične nekretnine pre finansijske odluke.",
-  "RGZ je najavio da će unapređivati način na koji su podaci predstavljeni, kako bi korišćenje Registra cena bilo jednostavnije i brže. Iz RGZ-a poručuju da zvanični i proverljivi podaci doprinose većoj pravnoj i ekonomskoj sigurnosti učesnika na tržištu nepokretnosti."
+  "Do podataka se dolazi unosom adrese ili broja parcele na portalu GeoSrbija. Funkcionalnost „Pametni pregled“ objedinjuje informacije iz više registara RGZ-a, navode B92 i Euronews Srbija, pozivajući se na saopštenje Zavoda.",
+  "Pored podataka o realizovanim kupoprodajama, dostupne su i procenjene vrednosti stambenih objekata i garaža. Utvrđene su modelom masovne procene vrednosti nepokretnosti koji je razvio RGZ.",
+  "Iz RGZ-a ukazuju na razliku između cena u oglasima i stvarnih cena. Oglašeni iznosi, kako navode, odražavaju očekivanja prodavaca, dok se Registar cena nepokretnosti zasniva na cenama iz zaključenih kupoprodajnih ugovora.",
+  "Prema saopštenju, građani tako samostalno mogu da prate kretanje cena kvadrata na određenoj lokaciji, uporede realizovane cene i steknu realniju sliku o vrednosti stana, kuće ili garaže pre odluke o kupovini ili prodaji.",
+  "RGZ najavljuje da će se posvetiti razvoju jednostavnije vizuelne reprezentacije podataka, kako bi korišćenje Registra cena bilo brže i efikasnije. Iz Zavoda poručuju da zvanični i proverljivi podaci doprinose većoj pravnoj i ekonomskoj sigurnosti učesnika na tržištu nepokretnosti."
  ],
  "tags": [
   "RGZ",
   "GeoSrbija",
-  "cene nekretnina",
   "Registar cena nepokretnosti",
-  "tržište nekretnina"
+  "cene nekretnina",
+  "tržište nepokretnosti"
  ],
  "people": [],
  "places": [
@@ -36,7 +36,7 @@
   "procena vrednosti nekretnine besplatno"
  ],
  "published": "2026-12-30T13:34:19.258576+00:00",
- "updated": "2026-12-30T15:26:27.974716+00:00",
+ "updated": "2026-12-30T17:44:54.309861+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -61,13 +61,20 @@
    "url": "https://biznis.telegraf.rs/nekretnine/4460918-gradjani-mogu-besplatno-da-provere-po-kojim-cenama-su-prodati-stanovi-kuce-i-druge-nekretnine",
    "title": "Građani mogu besplatno da provere po kojim cenama su prodati stanovi, kuće i druge nekretnine",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/moj-kvadrat/aktuelno/298012/rgz-gradjanima-besplatan-pristup-cenama-prodatih-nekretnina-na-portalu-geosrbija/vest",
+   "title": "Građanima besplatan pristup cenama prodatih nekretnina na portalu GeoSrbija",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "RGZ omogućio građanima da besplatno provere cene nekretnina: Evo kako da saznate koliko vredi stan ili kuća",
   "RGZ omogućio građanima besplatan uvid u cene nekretnina preko portala GeoSrbija",
   "RGZ: Građanima besplatan pristup cenama prodatih nekretnina na portalu GeoSrbija",
-  "Građani mogu besplatno da provere po kojim cenama su prodati stanovi, kuće i druge nekretnine"
+  "Građani mogu besplatno da provere po kojim cenama su prodati stanovi, kuće i druge nekretnine",
+  "Građanima besplatan pristup cenama prodatih nekretnina na portalu GeoSrbija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +102,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 0,
+ "boost": 1.32,
+ "prepisano": "2026-12-30T17:44:54.309861+00:00",
+ "verzija": 2
 }
