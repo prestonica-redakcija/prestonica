@@ -36,17 +36,31 @@
   "nato misija na kosovu"
  ],
  "published": "2026-12-30T07:47:46.495316+00:00",
- "updated": "2026-12-30T07:47:46.495316+00:00",
+ "updated": "2026-12-30T10:52:57.701847+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
    "url": "https://www.kosovo-online.com/vesti/politika/vergori-nema-konkretne-opasnosti-od-eskalacije-na-kosovu-ali-ne-smemo-da-smanjimo",
    "title": "Vergori: Nema opasnosti od eskalacije na Kosovu, ali ne smanjujemo oprez",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/komandant-kfor-situacija-na-kosovu-stabilna-nema-rizika-od-eskalacije-u-severnim-opstinama/",
+   "title": "Komandant KFOR: Situacija na Kosovu stabilna, nema rizika od eskalacije u severnim opštinama",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/komandant-kfor-vergori-o-situaciji-na-kosovu-nerazumno-bi-bilo-potceniti-opasnost-od-incidenata/",
+   "title": "Komandant KFOR Vergori o situaciji na Kosovu: Nerazumno bi bilo potceniti opasnost od incidenata",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Vergori: Nema opasnosti od eskalacije na Kosovu, ali ne smanjujemo oprez"
+  "Vergori: Nema opasnosti od eskalacije na Kosovu, ali ne smanjujemo oprez",
+  "Komandant KFOR: Situacija na Kosovu stabilna, nema rizika od eskalacije u severnim opštinama",
+  "Komandant KFOR Vergori o situaciji na Kosovu: Nerazumno bi bilo potceniti opasnost od incidenata"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +88,7 @@
   "t": "2026-12-30T08:55:07.498495+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
