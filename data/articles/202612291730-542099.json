@@ -44,7 +44,7 @@
   "barič pregledani objekti"
  ],
  "published": "2026-12-29T16:30:31.409073+00:00",
- "updated": "2026-12-29T16:30:31.409073+00:00",
+ "updated": "2026-12-30T14:39:25.770303+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -69,13 +69,27 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1637443/kvalitet-vode-u-obrenovcu-nakon-eksplozije-je-u-skladu-sa-propisima",
    "title": "Otkriveno da li je voda u Obrenovcu zdrava za piće: Evo kakav je kvalitet vazduha",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/310715/gradski-zavod-za-javno-zdravlje-voda-iz-obrenovackog-vodovoda-je-u-skladu-sa-propisom/vest",
+   "title": "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4460896-gradski-zavod-za-javno-zdravlje-voda-iz-obrenovackog-vodovoda-je-u-skladu-sa-propisom",
+   "title": "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "GO Obrenovac: Kvalitet vode u skladu sa propisima, vazduh u granicama normale",
   "GO Obrenovac: Kvalitet vode iz obrenovačkog vodovoda u skladu sa propisima, vazduh u granicama normale",
   "GO Obrenovac: Kvalitet vode u skladu sa propisima, vazduh u granicama normale",
-  "Otkriveno da li je voda u Obrenovcu zdrava za piće: Evo kakav je kvalitet vazduha"
+  "Otkriveno da li je voda u Obrenovcu zdrava za piće: Evo kakav je kvalitet vazduha",
+  "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom",
+  "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,5 +116,7 @@
   "t": "2026-12-29T17:36:52.374871+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
