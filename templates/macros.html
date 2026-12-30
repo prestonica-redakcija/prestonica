@@ -52,7 +52,7 @@
 
 {% macro yt(id, title, kanal='', time='', live=False, big=False) -%}
 <div class="yt {% if big %}yt-big{% endif %}" data-yt="{{ id }}" role="button" tabindex="0" aria-label="Pusti video: {{ title }}">
-  <img src="https://i.ytimg.com/vi/{{ id }}/{{ 'maxresdefault' if big else 'hqdefault' }}.jpg" onerror="this.src='https://i.ytimg.com/vi/{{ id }}/hqdefault.jpg'" alt="" loading="lazy">
+  <img src="https://i.ytimg.com/vi/{{ id }}/{{ 'maxresdefault' if big else 'hqdefault' }}.jpg"{% if big %} onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/{{ id }}/hqdefault.jpg'"{% endif %} alt="" loading="lazy">
   <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
   {% if live %}<span class="yt-live"><i class="pulse"></i>UŽIVO</span>{% endif %}
   {% if kanal %}<span class="yt-meta"><b>{{ kanal }}</b>{% if time %} · {{ time }}{% endif %}</span>{% endif %}

@@ -1161,10 +1161,17 @@
   place(); setTimeout(place, 700);
 })();
 
-/* Prestiž v5: slika koja ne stigne dobija tipografsku zamenu umesto polomljene ikonice */
-(function(){function x(i){if(i.closest(".hero")){i.classList.add("img-bad");i.removeAttribute("alt");return}var p=i.closest(".card-ph,.row-th,.hero-link,.art-fig,.vp-art-ph,.op-ph,.res-th,.sl-th,.tl-th")||i.parentNode;if(!p)return;if(i.closest(".hero"))i.style.aspectRatio="16/9";p.classList.add("img-x");i.removeAttribute("alt")}
-document.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="IMG")x(t)},true);
-function scan(){var a=document.images;for(var k=0;k<a.length;k++){var i=a[k];if(i.complete&&i.naturalWidth===0&&i.getAttribute("src"))x(i)}}
+/* Prestiž v5: slika koja ne stigne dobija tipografsku zamenu umesto polomljene ikonice.
+   30.12.2026: umanjena slika sa Vikimedije koja ne stigne prvo se jednom traži kao original, a čim neka zamena stigne, slika se i pokaže
+   (ranije je original stizao, ali je ostajao sakriven iza zamene) */
+(function(){function original(i){var m=!i.dataset.pal&&(i.currentSrc||i.src||"").match(/^https:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\/commons\/thumb\/([0-9a-f]\/[0-9a-f]{2}\/[^\/?#]+)\//);
+if(!m)return false;i.dataset.pal="1";i.removeAttribute("srcset");i.src="https://upload.wikimedia.org/wikipedia/commons/"+m[1];return true}
+function stigla(i){var p=i.closest(".img-x");if(p)p.classList.remove("img-x");i.classList.remove("img-bad");
+if(i.dataset.pal==="2"){i.dataset.pal="1";i.style.visibility="";if(i.parentElement)i.parentElement.classList.remove("bez-slike")}}
+function x(i){if(i.closest(".hero")){i.classList.add("img-bad");i.removeAttribute("alt");return}var p=i.closest(".card-ph,.row-th,.hero-link,.art-fig,.vp-art-ph,.op-ph,.res-th,.sl-th,.tl-th")||i.parentNode;if(!p)return;if(i.closest(".hero"))i.style.aspectRatio="16/9";p.classList.add("img-x");i.removeAttribute("alt")}
+document.addEventListener("error",function(e){var t=e.target;if(!t||t.tagName!=="IMG")return;if(original(t))e.stopImmediatePropagation();else x(t)},true);
+document.addEventListener("load",function(e){var t=e.target;if(t&&t.tagName==="IMG"&&t.naturalWidth)stigla(t)},true);
+function scan(){var a=document.images;for(var k=0;k<a.length;k++){var i=a[k];if(i.complete&&i.naturalWidth===0&&i.getAttribute("src")&&!original(i))x(i)}}
 if(document.readyState!=="loading")scan();else document.addEventListener("DOMContentLoaded",scan);addEventListener("load",scan)})();
 
 /* Srbija sada: sat, vreme i kurs uživo u traci na telefonu */
@@ -1674,12 +1681,9 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   setInterval(function () { ucitaj(false); }, 300000);
 })();
 
-/* 8.12.2026: nijedna slika ne sme ostati prazna. Umanjena Wikimedia slika koja ne postoji -> original bez parametara;
-   ako ni to ne prođe, kartica dobija mirnu podlogu u boji rubrike umesto polomljene slike. */
+/* 8.12.2026: nijedna slika ne sme ostati prazna: ako ne stigne ni original, kartica dobija mirnu podlogu u boji rubrike umesto polomljene slike */
 document.addEventListener("error", function (e) {
   var i = e.target; if (!i || i.tagName !== "IMG" || i.dataset.pal === "2") return;
-  var s = i.currentSrc || i.src || "", m = s.match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\/([0-9a-f])\/([0-9a-f]{2})\/([^/]+)\/\d+px-/);
-  if (m && i.dataset.pal !== "1") { i.dataset.pal = "1"; i.removeAttribute("srcset"); i.src = "https://upload.wikimedia.org/wikipedia/commons/" + m[1] + "/" + m[2] + "/" + m[3]; return; }
   i.dataset.pal = "2"; i.removeAttribute("srcset"); i.style.visibility = "hidden";
   var p = i.parentElement; if (p) p.classList.add("bez-slike");
 }, true);
