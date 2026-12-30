@@ -43,7 +43,7 @@
   "izazivanje opšte opasnosti beograd"
  ],
  "published": "2026-12-30T13:01:57.580867+00:00",
- "updated": "2026-12-30T14:39:25.770303+00:00",
+ "updated": "2026-12-30T15:12:18.194337+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -74,6 +74,18 @@
    "url": "https://beta.rs/content/258573-mup-mladic-21-uhapsen-zbog-podstrekavanja-na-podmetanje-pozara-u-rakovici",
    "title": "MUP: Mladić (21) uhapšen zbog podstrekavanja na podmetanje požara u Rakovici",
    "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1637621/pao-nalogodavac-pozara-u-rakovici",
+   "title": "Pao nalogodavac požara u Rakovici: Platio dvojici mladića da zapale prodavnicu tehniku, MUP objavio sve detalje",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10207063/uhapsen-narucilac-paljenja-tehnomanije",
+   "title": "UHAPŠEN NARUČILAC PALJENJA \"TEHNOMANIJE\" Poslao serijske bombaše da spale prodavnicu, lisice mu stavljene u kafiću! (video)",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -81,7 +93,9 @@
   "Uhapšen osumnjičeni da je naručio paljenje Tehnomanije u Rakovici",
   "Pao nalogodavac požara u Rakovici: Mladić dao novac dvojici da zapale prodavnicu tehnike, MUP objavio snimak",
   "Uhapšen mladić (21) zbog sumnje da je podstrekao izazivanje požara u Rakovici: Platio dvojicu da zapale prodavnicu tehnike",
-  "MUP: Mladić (21) uhapšen zbog podstrekavanja na podmetanje požara u Rakovici"
+  "MUP: Mladić (21) uhapšen zbog podstrekavanja na podmetanje požara u Rakovici",
+  "Pao nalogodavac požara u Rakovici: Platio dvojici mladića da zapale prodavnicu tehniku, MUP objavio sve detalje",
+  "UHAPŠEN NARUČILAC PALJENJA \"TEHNOMANIJE\" Poslao serijske bombaše da spale prodavnicu, lisice mu stavljene u kafiću! (video)"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -109,6 +123,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
