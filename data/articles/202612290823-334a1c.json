@@ -36,7 +36,7 @@
   "naplatne rampe zadržavanja danas"
  ],
  "published": "2026-12-29T07:23:23.566949+00:00",
- "updated": "2026-12-30T06:15:20.595977+00:00",
+ "updated": "2026-12-30T06:30:27.489706+00:00",
  "sources": [
   {
    "name": "N1",
@@ -49,11 +49,18 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/310557/amss-dobra-prohodnost-puteva-ocekuje-se-pojacan-saobracaj-uoci-praznika/vest",
    "title": "AMSS: Dobra prohodnost puteva, očekuje se pojačan saobraćaj uoči praznika",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/297812/stanje-na-granicnim-prelazima/vest",
+   "title": "AMSS: Očekuje se pojačan saobraćaj",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "AMSS: Pojačan saobraćaj, tokom dana povoljne vremenske prilike za vožnju",
-  "AMSS: Dobra prohodnost puteva, očekuje se pojačan saobraćaj uoči praznika"
+  "AMSS: Dobra prohodnost puteva, očekuje se pojačan saobraćaj uoči praznika",
+  "AMSS: Očekuje se pojačan saobraćaj"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +88,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
