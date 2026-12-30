@@ -38,7 +38,7 @@
   "kakvo će biti vreme danas"
  ],
  "published": "2026-12-30T00:01:31.417258+00:00",
- "updated": "2026-12-30T07:01:34.291997+00:00",
+ "updated": "2026-12-30T07:16:35.813503+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -93,6 +93,18 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4460566-jutros-i-do-7-vec-danas-do-16c-pravi-obrt-vremena-tek-sledi",
    "title": "Jutros i do -7, već danas do +16°C: Pravi obrt vremena tek sledi",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637411/vremenska-prognoza-za-30-decembar-2026",
+   "title": "30. decembar, a kao da je proleće: Temperatura do 17 stepeni, evo kada stiže nagli preokret",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258545-vremenska-prognoza-za-sredu-30-decembar-pretezno-suncano-temperatura-do-14-stepeni",
+   "title": "Vremenska prognoza za sredu, 30. decembar: Pretežno sunčano, temperatura do 14 stepeni",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -104,7 +116,9 @@
   "Kakvo nas vreme očekuje danas i tokom novogodišnjih praznika: Sunčano i toplo za ovo doba godine, a potom kiša i sneg",
   "Velika vremenska prognoza Nedeljka Todorovića za praznike pred nama: Da li ćemo imati snežni Božić?",
   "Pretežno sunčano, temperatura i do 14 stepeni: Krajem dana pojačan vetar",
-  "Jutros i do -7, već danas do +16°C: Pravi obrt vremena tek sledi"
+  "Jutros i do -7, već danas do +16°C: Pravi obrt vremena tek sledi",
+  "30. decembar, a kao da je proleće: Temperatura do 17 stepeni, evo kada stiže nagli preokret",
+  "Vremenska prognoza za sredu, 30. decembar: Pretežno sunčano, temperatura do 14 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -140,8 +154,8 @@
    }
   }
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 2,
+ "boost": 1.56,
  "prepisano": "2026-12-30T07:01:34.291997+00:00",
  "verzija": 2
 }

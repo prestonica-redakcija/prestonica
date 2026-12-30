@@ -33,7 +33,7 @@
   "hitna pomoć beograd 29. decembar"
  ],
  "published": "2026-12-29T05:38:18.332227+00:00",
- "updated": "2026-12-30T06:30:27.489706+00:00",
+ "updated": "2026-12-30T07:16:35.813503+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -88,6 +88,12 @@
    "url": "https://n1info.rs/vesti/hitna-pomoc-pet-osoba-povredjeno-u-cetiri-saobracajne-nesrece-u-beogradu/",
    "title": "Hitna pomoć: Pet osoba povređeno u četiri saobraćajne nesreće u Beogradu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/pet-osoba-povredjeno-u-cetiri-saobracajne-nezgode-u-beogradu/",
+   "title": "Pet osoba povređeno u četiri saobraćajne nezgode u Beogradu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -99,7 +105,8 @@
   "Hitna pomoć u Beogradu imala je 139 poziva tokom noći, 24 na javnom mestu",
   "ČETIRI SAOBRAĆAJKE U BEOGRADU, U UGRINOVCIMA TEŠKO POVREĐEN MUŠKARAC: Pune ruke posla za Hitnu pomoć tokom noći",
   "Hitna pomoć: Pet osoba povređeno u četiri saobraćajne nezgode",
-  "Hitna pomoć: Pet osoba povređeno u četiri saobraćajne nesreće u Beogradu"
+  "Hitna pomoć: Pet osoba povređeno u četiri saobraćajne nesreće u Beogradu",
+  "Pet osoba povređeno u četiri saobraćajne nezgode u Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -128,6 +135,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 7,
- "boost": 1.56
+ "novo_od_pisanja": 8,
+ "boost": 1.6
 }
