@@ -44,17 +44,24 @@
   "dimitrovgrad dobrovoljno zdravstveno osiguranje"
  ],
  "published": "2026-12-30T21:49:21.639061+00:00",
- "updated": "2026-12-30T21:49:21.639061+00:00",
+ "updated": "2026-12-30T22:39:37.023509+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
    "url": "https://www.euronews.rs/srbija/politika/258937/vucic-vlast-sprovodi-politicki-progon-u-srbiji/vest",
    "title": "Vučić: Novu vlast u Srbiji ne zanima ni Ekspo, ni plate, ni penzije, samo politički progon",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/vucic-nova-vlast-ne-zna-sta-ce-sa-platama-i-sa-penzijama-ni-sa-ekspom-ni-sa-cim/",
+   "title": "Vučić: Nova vlast ne zna šta će sa platama i sa penzijama, ni sa Ekspom, ni sa čim",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Vučić: Novu vlast u Srbiji ne zanima ni Ekspo, ni plate, ni penzije, samo politički progon"
+  "Vučić: Novu vlast u Srbiji ne zanima ni Ekspo, ni plate, ni penzije, samo politički progon",
+  "Vučić: Nova vlast ne zna šta će sa platama i sa penzijama, ni sa Ekspom, ni sa čim"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -103,5 +110,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
