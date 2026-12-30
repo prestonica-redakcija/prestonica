@@ -42,7 +42,7 @@
   "međunarodni biro za izložbe odšteta"
  ],
  "published": "2026-12-30T18:51:08.544361+00:00",
- "updated": "2026-12-30T18:51:08.544361+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -58,19 +58,13 @@
  "hidden": false,
  "score_at_pub": 6.862,
  "image": {
-  "src": "foto/univerzitet.jpg",
-  "credit": "Wikimedia Commons / Matija / CC-BY-SA-3.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Beograd_-_Ministarstvo_finansija_%2843221953300%29.jpg/1920px-Beograd_-_Ministarstvo_finansija_%2843221953300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Fred Romero from Paris, France / CC BY 2.0",
   "ilustracija": true,
-  "local": true,
-  "kvalitet": {
-   "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 3186.4,
-   "razlog": ""
-  },
-  "alt": "Kuzmanović: otkazivanje Ekspa moglo bi da košta državu i do pola milijarde evra",
-  "fokus": null
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Beograd_-_Ministarstvo_finansija_(43221953300).jpg",
+  "alt": "Zgrada Ministarstva finansija u Beogradu",
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -79,5 +73,6 @@
   "t": "2026-12-30T20:14:51.987705+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

@@ -45,7 +45,7 @@
   "kls tabela"
  ],
  "published": "2026-12-30T20:29:12.806017+00:00",
- "updated": "2026-12-30T20:45:59.853340+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -68,19 +68,13 @@
  "hidden": false,
  "score_at_pub": 2.451,
  "image": {
-  "src": "foto/beograd-zgrada.jpg",
-  "credit": "Pexels / Necip Duman",
+  "src": "https://images.unsplash.com/photo-1546519638-68e109498ffc?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMHBsYXllciUyMGR1bmslMjBOQkElMjBnYW1lfGVufDF8MHx8fDE3OTY0NTUwOTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Markus Spiske",
   "ilustracija": true,
-  "local": true,
-  "kvalitet": {
-   "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 6035.0,
-   "razlog": ""
-  },
-  "alt": "OKK Beograd preokretom u Novom Sadu savladao Vojvodinu 97:89",
-  "fokus": null
+  "local": false,
+  "alt": "Lopta ispod koša, ilustracija",
+  "link": "https://unsplash.com/@markusspiske",
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -91,5 +85,6 @@
   "info": {}
  },
  "novo_od_pisanja": 1,
- "boost": 1.08
+ "boost": 1.08,
+ "zakljucano": true
 }

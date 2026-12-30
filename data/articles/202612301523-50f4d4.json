@@ -8,6 +8,7 @@
  "body": [
   "Na 27. sednici kosovske vlade premijer Aljbin Kurti rekao je da program proizlazi iz predizbornih obećanja i da je obaveza prema građanima. Prema njegovim rečima, cilj je izgradnja „razvojne države“ kroz jačanje vladavine prava, proširenje državnog suvereniteta i povećanje socijalnog blagostanja. Program je usvojen bez glasova protiv i uzdržanih.",
   "Kurti je najavio ulaganja u domaću proizvodnju, energetiku, infrastrukturu, obrazovanje i inovacije, kao i širenje kapaciteta vrtića, podršku bakama i dekama koji čuvaju unuke i proširenje celodnevne nastave. Pomenuo je i industrijske parkove, poljoprivredu, brane za akumulaciju vode i nove energetske kapacitete. „Putevi i železnice povezaće proizvođače sa tržištima, a regione Kosova međusobno i sa Albanijom“, rekao je.",
+  "Najavio je i Razvojnu banku, Fond za inovacije, program „Kosovo stvara“, proširenje sistema za navodnjavanje i jačanje porodične medicine (Nova, Al Jazeera Balkans). Rokovi i iznosi za te mere nisu navedeni.",
   "Kurti je predstavio i preraspodelu budžetskih sredstava na kraju fiskalne godine: 21 milion evra za Ministarstvo odbrane, odnosno KBS, 35 miliona evra za subvencionisanje uvoza električne energije, 15 miliona evra za subvencije poljoprivrednicima i 5,7 miliona evra za osnovne lekove u Univerzitetskoj bolničkoj i kliničkoj službi Kosova. Najavljena je i raspodela novca budžetskim organizacijama kojima nedostaju sredstva za decembarske zarade.",
   "Novac za struju je, prema Kurtijevim rečima, potreban da bi se nadoknadio manjak proizvodnje, jer je blok B1 termoelektrane Kosovo B i dalje van funkcije. Kao razlog je naveo kašnjenje radova na postavljanju elektrofiltera, koji se izvode u okviru projekta Evropske unije.",
   "Vlada je usvojila i predlog izmena Zakona o slanju KBS u inostranstvo. Ministar odbrane Ejup Maćedonci rekao je da izmene proširuju pravni osnov za učešće u međunarodnim mirovnim operacijama, preciziraju nadležnosti za druge vojne aktivnosti u inostranstvu i uređuju prava angažovanih pripadnika. Pored ratifikovanih sporazuma, KBS bi mogle da učestvuju i na poziv međunarodnih organizacija ili njihovih članica, odnosno na osnovu rezolucije Saveta bezbednosti UN, uz odluku Skupštine na predlog vlade.",
@@ -43,7 +44,7 @@
   "strategija protiv korupcije kosovo 2027"
  ],
  "published": "2026-12-30T14:23:36.834792+00:00",
- "updated": "2026-12-30T16:39:41.876013+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -56,11 +57,25 @@
    "url": "https://kossev.info/vlada-kosova-za-izmene-zakona-o-slanju-kbs-a-u-medjunarodne-misije-dodatni-21-milion-evra-za-odbranu/",
    "title": "Vlada Kosova za izmene zakona o slanju KBS-a u međunarodne misije, dodatni 21 milion evra za odbranu",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/kurti-predstavio-program-vlade-kosova-do-2030-godine-prioritet-veca-proizvodnja/",
+   "title": "Kurti predstavio program Vlade Kosova do 2030. godine, prioritet veća proizvodnja",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/30/kurti-predstavio-program-vlade-kosova-do-2030-godine-u-fokusu-domaca-proizvodnja?traffic_source=rss",
+   "title": "Kurti predstavio program Vlade Kosova do 2030. godine, u fokusu domaća proizvodnja",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Vlada Kosova usvojila četvorogodišnji program: Dodatnih 21 milion evra za KBS, 35 miliona za uvoz struje",
-  "Vlada Kosova za izmene zakona o slanju KBS-a u međunarodne misije, dodatni 21 milion evra za odbranu"
+  "Vlada Kosova za izmene zakona o slanju KBS-a u međunarodne misije, dodatni 21 milion evra za odbranu",
+  "Kurti predstavio program Vlade Kosova do 2030. godine, prioritet veća proizvodnja",
+  "Kurti predstavio program Vlade Kosova do 2030. godine, u fokusu domaća proizvodnja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,6 +104,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": -1000,
+ "boost": 1.08,
+ "zakljucano": true
 }

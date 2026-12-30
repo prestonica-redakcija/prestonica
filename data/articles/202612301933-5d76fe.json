@@ -45,7 +45,7 @@
   "miloš milenković plivač"
  ],
  "published": "2026-12-30T18:33:51.670147+00:00",
- "updated": "2026-12-30T18:33:51.670147+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -61,19 +61,20 @@
  "hidden": false,
  "score_at_pub": 2.163,
  "image": {
-  "src": "foto/zastave-zgrada.jpg",
-  "credit": "Pexels / Zehra Aynacı",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Water_polo_ball_on_water.jpg/1280px-Water_polo_ball_on_water.jpg",
+  "credit": "Wikimedia Commons / Sean Fornelli / CC BY-SA 2.0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Vaterpolo savez Crne Gore: Vladan Spaić najbolji vaterpolista u 2026. godini",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Water_polo_ball_on_water.jpg",
+  "alt": "Vaterpolo lopta u bazenu, ilustracija",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 1667.4,
+   "w": 1280,
+   "h": 851,
    "razlog": ""
-  }
+  },
+  "osoba": ""
  },
  "provera": [
   {
@@ -89,5 +90,6 @@
   "t": "2026-12-30T19:58:48.257388+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

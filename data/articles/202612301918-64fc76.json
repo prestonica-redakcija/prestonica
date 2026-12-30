@@ -41,7 +41,7 @@
   "mijoska gostun semafor"
  ],
  "published": "2026-12-30T18:18:27.682475+00:00",
- "updated": "2026-12-30T18:18:27.682475+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -64,19 +64,21 @@
  "hidden": false,
  "score_at_pub": 3.713,
  "image": {
-  "src": "foto/autoput.jpg",
-  "credit": "Wikimedia Commons / НИКОЛАВ / CC-BY-SA-4.0",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Zlatibor_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons / Grati / CC0",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Zlatibor_landscape.jpg",
+  "alt": "Pejzaž Zlatibora, arhivska fotografija",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1067,
-   "ostrina": 3179.5,
+   "w": 1280,
+   "h": 1246,
+   "ostrina": 1570.5,
    "razlog": ""
   },
-  "alt": "Klizište na putu Užice–Zlatibor kod Surduka, saobraćaj izmenjen i kod Gostuna",
-  "fokus": null
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -85,5 +87,6 @@
   "t": "2026-12-30T19:10:35.678771+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

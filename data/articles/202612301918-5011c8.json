@@ -36,7 +36,7 @@
   "neispravna voda za piće srbija"
  ],
  "published": "2026-12-30T18:18:27.682475+00:00",
- "updated": "2026-12-30T20:29:12.806017+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -87,19 +87,20 @@
  "hidden": false,
  "score_at_pub": 3.04,
  "image": {
-  "src": "foto/bolnica.jpg",
-  "credit": "Wikimedia Commons / Philozei / CC-BY-SA-3.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Water_well_in_Gamzigradska_Banja.jpg/1920px-Water_well_in_Gamzigradska_Banja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Stadtigel / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Water_well_in_Gamzigradska_Banja.jpg",
+  "alt": "Česma, ilustracija",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 900,
-   "ostrina": 5636.6,
+   "w": 1920,
+   "h": 1080,
+   "ostrina": 9790.4,
    "razlog": ""
   },
-  "alt": "Bajmok: zabranjena upotreba vode za piće iz javnog vodovoda zbog zdravstvene neispravnosti",
-  "fokus": null
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -110,5 +111,6 @@
   "info": {}
  },
  "novo_od_pisanja": 3,
- "boost": 1.24
+ "boost": 1.24,
+ "zakljucano": true
 }

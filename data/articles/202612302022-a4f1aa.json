@@ -40,7 +40,7 @@
   "ekspo skupštinski odbori"
  ],
  "published": "2026-12-30T19:22:40.594399+00:00",
- "updated": "2026-12-30T20:09:54.738891+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "N1",
@@ -63,19 +63,24 @@
  "hidden": false,
  "score_at_pub": 3.023,
  "image": {
-  "src": "foto/zastave-zgrada.jpg",
-  "credit": "Pexels / Zehra Aynacı",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Vladimir_Obradovi%C4%87.png/1280px-Vladimir_Obradovi%C4%87.png",
+  "credit": "Wikimedia Commons / СРБИН.инфо / CC BY 3.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Vladimir_Obradovi%C4%87.png",
+  "osoba": "Vladimir Obradović",
+  "alt": "Vladimir Obradović, arhivska fotografija",
+  "fokus": [
+   0.452,
+   0.311
+  ],
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 1667.4,
+   "w": 1280,
+   "h": 1708,
+   "ostrina": 90.8,
    "razlog": ""
-  },
-  "alt": "Obradović: Praktično je nemoguće otvoriti Ekspo u Beogradu do 15. maja",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "JjFv15pXgNY",
@@ -114,5 +119,6 @@
   }
  },
  "novo_od_pisanja": 1,
- "boost": 1.08
+ "boost": 1.08,
+ "zakljucano": true
 }

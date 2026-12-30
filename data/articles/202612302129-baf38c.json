@@ -41,7 +41,7 @@
   "sportsko srce rade dugalić"
  ],
  "published": "2026-12-30T20:29:12.806017+00:00",
- "updated": "2026-12-30T20:29:12.806017+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "Južne vesti",
@@ -57,19 +57,20 @@
  "hidden": false,
  "score_at_pub": 2.312,
  "image": {
-  "src": "foto/beograd-fasada.jpg",
-  "credit": "Pexels / Zehra Aynacı",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ni%C5%A1%2C_panorama_m%C4%9Bsta.jpg/1280px-Ni%C5%A1%2C_panorama_m%C4%9Bsta.jpg",
+  "credit": "Wikimedia Commons / Aktron / CC BY 3.0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Uroš Gajić proglašen za najboljeg sportistu Niša u 2026. godini",
+  "local": false,
+  "alt": "Panorama Niša",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 1308.5,
+   "w": 1280,
+   "h": 472,
+   "ostrina": 4167.7,
    "razlog": ""
-  }
+  },
+  "osoba": ""
  },
  "provera": [
   {
@@ -85,5 +86,6 @@
   "t": "2026-12-30T21:04:51.649738+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

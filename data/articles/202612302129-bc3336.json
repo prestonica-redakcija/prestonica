@@ -34,7 +34,7 @@
   "kosovo skupština vesti"
  ],
  "published": "2026-12-30T20:29:12.806017+00:00",
- "updated": "2026-12-30T20:29:12.806017+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
@@ -50,20 +50,20 @@
  "hidden": false,
  "score_at_pub": 3.597,
  "image": {
-  "src": "foto/skupstina-noc-2.jpg",
-  "credit": "Wikimedia Commons / Skelanard / CC BY-SA 4.0 (arhiva 2016)",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Parliament_of_the_Republic_of_Kosovo.jpg/1280px-Parliament_of_the_Republic_of_Kosovo.jpg",
+  "credit": "Wikimedia Commons / Arianit / CC BY-SA 4.0 (arhiva 2020)",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Serbia_building_by_night.jpg",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Parliament_of_the_Republic_of_Kosovo.jpg",
+  "alt": "Zgrada Skupštine Kosova u Prištini",
+  "fokus": null,
+  "osoba": "",
   "kvalitet": {
    "ok": true,
    "w": 1280,
-   "h": 853,
-   "ostrina": 2488.6,
+   "h": 798,
    "razlog": ""
-  },
-  "alt": "DSK posle Nove godine osporava Kodeks ponašanja poslanika pred Ustavnim sudom Kosova",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -72,5 +72,6 @@
   "t": "2026-12-30T21:04:51.649738+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

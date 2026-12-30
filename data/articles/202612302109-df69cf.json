@@ -36,7 +36,7 @@
   "žalbe potrošača kosovo"
  ],
  "published": "2026-12-30T20:09:54.738891+00:00",
- "updated": "2026-12-30T20:09:54.738891+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
@@ -52,20 +52,21 @@
  "hidden": false,
  "score_at_pub": 3.677,
  "image": {
-  "src": "foto/most-na-ibru-2.jpg",
-  "credit": "Wikimedia Commons / GentiBehramaj / CC BY 4.0 (arhiva 2025)",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/City_of_Pristina,Kosovo_in_2025.03.jpg/1280px-City_of_Pristina,Kosovo_in_2025.03.jpg",
+  "credit": "Wikimedia Commons / CAPTAIN RAJU / CC0",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Ura_e_Ibrit,_Mitrovica.jpg",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:City_of_Pristina,Kosovo_in_2025.03.jpg",
+  "alt": "Priština",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
    "w": 1280,
-   "h": 853,
-   "ostrina": 5124.4,
+   "h": 960,
+   "ostrina": 0,
    "razlog": ""
   },
-  "alt": "Kosovo: preduzeća kažnjena sa oko 1,2 miliona evra posle žalbi potrošača",
-  "fokus": null
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -74,5 +75,6 @@
   "t": "2026-12-30T21:04:51.649738+00:00",
   "n": 3,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

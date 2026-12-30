@@ -36,7 +36,7 @@
   "umro gitarista seljačke bune"
  ],
  "published": "2026-12-30T16:39:41.876013+00:00",
- "updated": "2026-12-30T16:39:41.876013+00:00",
+ "updated": "2026-12-30T21:29:58+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -66,20 +66,11 @@
  "hidden": false,
  "score_at_pub": 3.196,
  "image": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Selja%C4%8Dka_buna_1573.-_muzejski_pano.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "credit": "Wikimedia Commons / Silverije / CC BY-SA 3.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Selja%C4%8Dka_buna_1573.-_muzejski_pano.JPG",
-  "kvalitet": {
-   "ok": true,
-   "w": 1280,
-   "h": 960,
-   "ostrina": 5089.9,
-   "razlog": ""
-  },
-  "alt": "Preminuo Nebojša Tijanić Bojša, osnivač i gitarista benda Seljačka buna",
-  "fokus": null
+  "src": "foto/studio-mikrofon.jpg",
+  "credit": "Pexels",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Mikrofon u studiju, ilustracija"
  },
  "mediji": {
   "glavni": "",
@@ -88,5 +79,6 @@
   "t": "2026-12-30T17:48:46.389429+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
