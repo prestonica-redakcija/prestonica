@@ -38,7 +38,7 @@
   "sekretarijat za javni prevoz praznici"
  ],
  "published": "2026-12-29T14:56:26.414517+00:00",
- "updated": "2026-12-30T19:36:35.930747+00:00",
+ "updated": "2026-12-30T23:09:25.495417+00:00",
  "sources": [
   {
    "name": "Sekretarijat za javni prevoz",
@@ -81,6 +81,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4460904-gradski-i-prigradski-prevoz-u-nisu-za-praznike-po-nedeljenom-redu-voznje",
    "title": "Gradski i prigradski prevoz u Nišu za praznike po nedeljenom redu vožnje",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/razno/298091/na-danasnji-dan-31-decembar/vest",
+   "title": "Na današnji dan, 31. decembar",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -90,7 +96,8 @@
   "IZMENE GRADSKOG PREVOZA U BEOGRADU ZA PRAZNIKE: Noćne linije kreću već u 22 časa, menja se režim rada pojedinih dnevnih linija",
   "Javni prevoz u Beogradu 31. decembra po redu vožnje za radni dan, u novogodišnjoj noći izmene na pojedinim linijama",
   "Gradski i prigradski prevoz u Nišu za praznike po nedeljenom redu vožnje",
-  "Gradski i prigradski prevoz u Nišu za praznike po nedeljenom redu vožnje"
+  "Gradski i prigradski prevoz u Nišu za praznike po nedeljenom redu vožnje",
+  "Na današnji dan, 31. decembar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -119,7 +126,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": -1000,
- "boost": 1.32,
+ "novo_od_pisanja": -999,
+ "boost": 1.4,
  "zakljucano": true
 }
