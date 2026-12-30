@@ -42,7 +42,7 @@
   "kosovska mitrovica bolnica 2026"
  ],
  "published": "2026-12-30T17:11:10.626527+00:00",
- "updated": "2026-12-30T18:33:51.670147+00:00",
+ "updated": "2026-12-30T19:06:31.913736+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -61,12 +61,19 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/310789/rukovodstvo-opstine-severna-mitrovica-urucilo-kbc-kosovska-mitrovica-vrednu-medicinsku-opremu/vest",
    "title": "Rukovodstvo Opštine Severna Mitrovica uručilo KBC \"Kosovska Mitrovica\" vrednu medicinsku opremu",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4461022-klinicko-bolnicki-centar-u-kosovskoj-mitrovici-dobio-novu-medicinsku-opremu",
+   "title": "Kliničko-bolnički centar u Kosovskoj Mitrovici dobio novu medicinsku opremu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Opština Severna Mitrovica obnovila saradnju sa KBC-om, nabavljena nova medicinska oprema",
   "Radojević uručio vrednu opremu KBC „Kosovska Mitrovica“",
-  "Rukovodstvo Opštine Severna Mitrovica uručilo KBC \"Kosovska Mitrovica\" vrednu medicinsku opremu"
+  "Rukovodstvo Opštine Severna Mitrovica uručilo KBC \"Kosovska Mitrovica\" vrednu medicinsku opremu",
+  "Kliničko-bolnički centar u Kosovskoj Mitrovici dobio novu medicinsku opremu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +102,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
