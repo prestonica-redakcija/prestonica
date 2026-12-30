@@ -36,7 +36,7 @@
   "naplatne rampe zadržavanja danas"
  ],
  "published": "2026-12-29T07:23:23.566949+00:00",
- "updated": "2026-12-30T07:47:46.495316+00:00",
+ "updated": "2026-12-30T11:09:23.611803+00:00",
  "sources": [
   {
    "name": "N1",
@@ -79,6 +79,12 @@
    "url": "https://www.danas.rs/vesti/drustvo/amss-pretpraznicne-guzve-u-gradovima-pojacan-saobracaj-na-auto-putevima/",
    "title": "AMSS: Uobičajene pretpraznične gužve u gradovima, očekuje se pojačan saobraćaj na auto-putevima",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/310632/putevi-srbije-ocekuje-se-pojacan-intenzitet-saobracaja-potreban-oprez-tokom-voznje/vest",
+   "title": "Putevi Srbije: Očekuje se pojačan intenzitet saobraćaja, potreban oprez tokom vožnje",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -88,7 +94,8 @@
   "AMSS: Uobičajene pretpraznične gužve u gradovima, pojačan saobraćaj na auto-putevima",
   "Gužve u gradovima, pojačan saobraćaj na auto-putevima: Oglasio se AMSS, evo šta čeka vozače narednih dana",
   "AMSS: Dobra prohodnost puteva, očekuje se pojačan saobraćaj uoči praznika",
-  "AMSS: Uobičajene pretpraznične gužve u gradovima, očekuje se pojačan saobraćaj na auto-putevima"
+  "AMSS: Uobičajene pretpraznične gužve u gradovima, očekuje se pojačan saobraćaj na auto-putevima",
+  "Putevi Srbije: Očekuje se pojačan intenzitet saobraćaja, potreban oprez tokom vožnje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -116,8 +123,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.48,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-30T07:01:34.291997+00:00",
  "verzija": 2
 }
