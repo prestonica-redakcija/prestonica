@@ -8,11 +8,11 @@
  "body": [
   "Kako do novca: prvo stiže SMS Crvenog krsta Srbije, zatim i poruka Pošte Srbije sa brojem poštanske uputnice. Na šalteru su potrebni važeća lična karta i taj broj. Mirjana Ostojić iz Pošte Srbije savetuje da se u poštu ide tek kad stignu obe poruke, jer isplata ide postepeno (RTS, prenose Tanjug, B92 i Insajder).",
   "Rok za podizanje je 30 dana od poruke Pošte, a prema rečima Ostojić verovatno će biti produžen za još 30. Uslov je da su nadležni organi domaćinstvo već potvrdili kao korisnika pomoći. Iznos odgovara prosečnoj dvomesečnoj potrošnji jednog domaćinstva u beogradskom regionu, a pošta isplatu ne naplaćuje.",
+  "Prvog dana pomoć je isplaćena za 262 domaćinstva, rekao je generalni sekretar Crvenog krsta Srbije Aleksandar Pantelić. Druga faza počinje kad komisije grada završe procenu štete, a iznos će zavisiti od kategorije oštećenja kuće. Na računu za Barič je 2,18 milijardi dinara, a ko se nije prijavio može da se javi korisničkom servisu Crvenog krsta (Tanjug, Kurir).",
   "Stručnjaci su završili terenski pregled 4.200 objekata u Bariču. Prema prvim procenama, oko 25 odsto je neupotrebljivo, rekao je profesor Građevinskog fakulteta Marko Marinković. Struja je vraćena za 1.850 od 2.464 potrošača, a voda je stigla do prvih 150 domaćinstava (RTS, prenosi Kurir).",
   "Gradski sekretar za vanredne situacije Darko Glavaš najavio je sužavanje crvene zone. Porodica Stevanović zbog toga je prvi put od noći eksplozije ušla u svoju kuću, jer je omogućen pristup prvom redu kuća do Obrenovačkog puta (N1).",
   "Vladimir Stevanović rekao je da je u kući zatekao „sve polomljeno“ i da, kako tvrdi, „niko ništa ne objavljuje“. Porodica se prijavila za odštetu, ali šteta još nije procenjena. Saša Stevanović kaže da ih je Crveni krst slao s jednog mesta na drugo (N1).",
-  "Meštanin Mihailo Šošić ostao je bez kuće u kojoj je živelo devetoro ljudi i bez radionice od koje su živeli. Smatra da 230.000 do 240.000 dinara nije dovoljno za kiriju i račune. „Narod je pokazao šta je narod, a politika je pokazala šta je politika“, rekao je za N1.",
-  "Sledeća faza pomoći najavljena je za period posle procene štete. Kada će procena biti gotova, izvori ne navode."
+  "Meštanin Mihailo Šošić ostao je bez kuće u kojoj je živelo devetoro ljudi i bez radionice od koje su živeli. Smatra da 230.000 do 240.000 dinara nije dovoljno za kiriju i račune. „Narod je pokazao šta je narod, a politika je pokazala šta je politika“, rekao je za N1."
  ],
  "tags": [
   "Barič",
@@ -48,7 +48,7 @@
   "mala moštanica mislođin pomoć"
  ],
  "published": "2026-12-29T06:08:17.551502+00:00",
- "updated": "2026-12-30T08:03:12.976794+00:00",
+ "updated": "2026-12-30T09:27:42.999643+00:00",
  "sources": [
   {
    "name": "N1",
@@ -115,6 +115,18 @@
    "url": "https://insajder.net/prenosimo/generalni-sekretar-crvenog-krsta-pomoc-isplacena-za-262-domacinstva-ciji-su-objekti-osteceni-u-eksploziji-u-baricu",
    "title": "Generalni sekretar Crvenog krsta: Pomoć isplaćena za 262 domaćinstva čiji su objekti oštećeni u eksploziji u Bariču",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/310572/pantelic-interventna-humanitarna-novcana-pomoc-isplacena-za-262-domacinstva/vest",
+   "title": "Pantelić: Interventna humanitarna novčana pomoć isplačena za 262 domaćinstva",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10206503/isplata-pomoci-za-ostecena-domacinstva-u-baricu",
+   "title": "Interventna humanitarna novčana pomoć isplaćena za 262 domaćinstva u Bariču: Crveni krst Srbije objavio najnovije informacije",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -128,7 +140,9 @@
   "Stiže 242.840 dinara na adrese građana Srbije: Mnogi još ne znaju da imaju pravo na ovaj novac",
   "VAŽNO OBAVEŠTENJE! Stiže 242.840 dinara na adrese građana Srbije: Mnogi još ne znaju da imaju pravo na ovaj novac",
   "Danas počinje isplata novčane pomoći stanovnicima Bariča, Male Moštanice i Mislođina: Ovo su koraci kako da preuzmete novac",
-  "Generalni sekretar Crvenog krsta: Pomoć isplaćena za 262 domaćinstva čiji su objekti oštećeni u eksploziji u Bariču"
+  "Generalni sekretar Crvenog krsta: Pomoć isplaćena za 262 domaćinstva čiji su objekti oštećeni u eksploziji u Bariču",
+  "Pantelić: Interventna humanitarna novčana pomoć isplačena za 262 domaćinstva",
+  "Interventna humanitarna novčana pomoć isplaćena za 262 domaćinstva u Bariču: Crveni krst Srbije objavio najnovije informacije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -163,6 +177,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
+ "novo_od_pisanja": -1000,
  "boost": 1.24
 }
