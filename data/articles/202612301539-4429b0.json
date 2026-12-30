@@ -36,7 +36,7 @@
   "mimoza kusari ljilja izjava"
  ],
  "published": "2026-12-30T14:39:25.770303+00:00",
- "updated": "2026-12-30T21:29:58+00:00",
+ "updated": "2026-12-30T22:06:30.138242+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
@@ -49,11 +49,18 @@
    "url": "https://www.kosovo-online.com/vesti/politika/cakoli-vlast-preuzima-zasluge-kada-daje-100-evra-izbegava-odgovornost-kada-ih-ne",
    "title": "Cakoli: Vlast preuzima zasluge kada daje 100 evra, a izbegava odgovornost kad ih ne isplati",
    "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/kusari-ljilja-ove-godine-bez-novogodisnjih-100-evra-poziva-privatni-sektor-da-uvede-13-platu/",
+   "title": "Kusari-Ljilja: Ove godine bez novogodišnjih 100 evra, poziva privatni sektor da uvede 13. platu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Kusari Ljilja: Nema dodatnih 100 evra za građane na kraju godine, 13. plata za javni sektor planirana za 2027.",
-  "Cakoli: Vlast preuzima zasluge kada daje 100 evra, a izbegava odgovornost kad ih ne isplati"
+  "Cakoli: Vlast preuzima zasluge kada daje 100 evra, a izbegava odgovornost kad ih ne isplati",
+  "Kusari-Ljilja: Ove godine bez novogodišnjih 100 evra, poziva privatni sektor da uvede 13. platu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,5 +97,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -999,
+ "boost": 1.08
 }

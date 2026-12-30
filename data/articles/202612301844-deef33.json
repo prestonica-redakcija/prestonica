@@ -43,7 +43,7 @@
   "miljenko jergović bora ćosić"
  ],
  "published": "2026-12-30T17:44:54.309861+00:00",
- "updated": "2026-12-30T21:29:58+00:00",
+ "updated": "2026-12-30T22:06:30.138242+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -62,12 +62,33 @@
    "url": "https://www.danas.rs/bbc-news-serbian/preminuo-bora-cosic-knjizevni-gigant-apatrid-i-borac-protiv-nacionalizma/",
    "title": "Preminuo Bora Ćosić, književni gigant, ‘apatrid’ i borac protiv nacionalizma",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/kultura/umro-bora-cosic/",
+   "title": "Preminuo književnik Bora Ćosić",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/balkan/2026/12/30/preminuo-knjizevnik-esejist-i-prevodilac-bora-cosic?traffic_source=rss",
+   "title": "Preminuo književnik, esejist i prevodilac Bora Ćosić",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/preminuo-knjizevnik-esejista-pesnik-i-prevodilac-bora-cosic",
+   "title": "Preminuo književnik, esejista, pesnik i prevodilac Bora Ćosić",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Preminuo Bora Ćosić",
   "Preminuo književnik Bora Ćosić",
-  "Preminuo Bora Ćosić, književni gigant, ‘apatrid’ i borac protiv nacionalizma"
+  "Preminuo Bora Ćosić, književni gigant, ‘apatrid’ i borac protiv nacionalizma",
+  "Preminuo književnik Bora Ćosić",
+  "Preminuo književnik, esejist i prevodilac Bora Ćosić",
+  "Preminuo književnik, esejista, pesnik i prevodilac Bora Ćosić"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,5 +117,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -997,
+ "boost": 1.24
 }

@@ -37,7 +37,7 @@
   "ukc kragujevac povređeni sa kosova"
  ],
  "published": "2026-12-30T19:54:23.139427+00:00",
- "updated": "2026-12-30T21:49:21.639061+00:00",
+ "updated": "2026-12-30T22:06:30.138242+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -68,6 +68,12 @@
    "url": "https://www.kosovo-online.com/vesti/hronika/tezak-udes-na-magistralnom-putu-raska-kosovska-mitrovica-ima-povredjenih-30-12-2026",
    "title": "Težak udes na putu Raška–Severna Mitrovica, ima povređenih",
    "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/tezak-udes-kod-bistrice-sedmoro-povredjenih-ucestvovala-tri-vozila/",
+   "title": "Težak udes kod Bistrice: Sedmoro povređenih, učestvovala tri vozila",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -75,7 +81,8 @@
   "Detalji nesreće na putu Mitrovica-Leposavić: 7 osoba završilo u bolnici!",
   "Teška nesreća na putu Mitrovica–Leposavić; Mnogo povređenih; Jedna osoba u teškom stanju",
   "SEDAM POVREĐENIH U TEŠKOM UDESU U BLIZINI BISTRIČKOG PUNKTA! Sudarila se tri vozila, jedna osoba u teškom stanju prevezena u Kragujevac",
-  "Težak udes na putu Raška–Severna Mitrovica, ima povređenih"
+  "Težak udes na putu Raška–Severna Mitrovica, ima povređenih",
+  "Težak udes kod Bistrice: Sedmoro povređenih, učestvovala tri vozila"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +111,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
