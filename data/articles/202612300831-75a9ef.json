@@ -70,11 +70,18 @@
  "hidden": false,
  "score_at_pub": 1.614,
  "image": {
-  "src": "foto/hala-cair-nis.jpg",
-  "credit": "Wikimedia Commons / Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Beogradska_Arena_Stadium.jpg/1920px-Beogradska_Arena_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Jaimrsilva / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Sportska_hala_%C4%8Cair.JPG",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Beogradska_Arena_Stadium.jpg",
+  "kvalitet": {
+   "ok": true,
+   "w": 1920,
+   "h": 1440,
+   "ostrina": 6208.5,
+   "razlog": ""
+  },
   "alt": "Partizan savladao Žalgiris 88:76 u Evroligi, Karlik Džons sve bliži rekordu kluba",
   "fokus": null
  },
@@ -85,5 +92,6 @@
   "t": "2026-12-30T07:20:55.852169+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 0
 }
