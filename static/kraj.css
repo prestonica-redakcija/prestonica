@@ -152,5 +152,5 @@
  .kg-share{grid-template-columns:380px 1fr;align-items:start}
  .kg-ul ul{columns:2;column-gap:56px}.kg-ul li{break-inside:avoid}
  .kg-vesti ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:8px}.kg-vesti li+li{border-top:0}
- .kg .kg-vesti li a{grid-template-columns:1fr;padding:0}.kg-vs{aspect-ratio:16/9}.kg-vesti b{font-size:21px}
+ .kg .kg-vesti li a{grid-template-columns:1fr;padding:0}.kg-vs{aspect-ratio:3/2}.kg-vesti b{font-size:21px}
 }
