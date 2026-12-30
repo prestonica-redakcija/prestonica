@@ -37,7 +37,7 @@
   "ukrajina vesti 29. decembar"
  ],
  "published": "2026-12-29T07:08:27.333385+00:00",
- "updated": "2026-12-30T09:22:32.571181+00:00",
+ "updated": "2026-12-30T10:07:52.341429+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -74,6 +74,12 @@
    "url": "https://www.danas.rs/svet/novi-napadi-na-kijev/",
    "title": "Novi napadi na Kijev, ima stradalih",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/310610/najmanje-tri-osobe-poginule-11-povredeno-u-ukrajinskom-napadu-na-rusku-kursku-oblast/vest",
+   "title": "Najmanje tri osobe poginule, 11 povređeno u ukrajinskom napadu na rusku Kursku oblast",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -82,7 +88,8 @@
   "Dve osobe poginule, sedam povređeno u ruskim napadima na Zaporožje",
   "Broj poginulih u ruskim napadima na Zaporožje povećan na najmanje pet",
   "U ruskom napadu na Kijevsku oblast poginula jedna osoba, četvoro povređenih",
-  "Novi napadi na Kijev, ima stradalih"
+  "Novi napadi na Kijev, ima stradalih",
+  "Najmanje tri osobe poginule, 11 povređeno u ukrajinskom napadu na rusku Kursku oblast"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -111,6 +118,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
- "boost": 1.32
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
