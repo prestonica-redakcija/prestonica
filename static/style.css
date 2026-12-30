@@ -3630,3 +3630,7 @@ body.page-obecanja .sada{display:none}
 @media (min-width:900px){.kt{grid-template-columns:auto auto minmax(0,1fr) auto;column-gap:22px;padding:10px 14px 10px 22px;margin:16px 0 0}
  .kt-o,.kt-n,.kt-p{grid-column:auto;margin:0}.kt-n{font-size:23px;white-space:nowrap}.kt-p{font-size:15px}.kt-s{grid-column:4;grid-row:1;width:40px;height:40px}}
 @media (prefers-reduced-motion:reduce){.kt-s{transition:none}}
+
+/* 30.12.2026: na strani vesti prvo ide sama vest; blok „Srbija sada“ je ispod nje */
+.sada-dole{margin:28px 0 0}
+@media (min-width:900px){.sada-dole{margin-top:40px}}

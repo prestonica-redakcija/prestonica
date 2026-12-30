@@ -1677,8 +1677,12 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
       primeni(d, prvi, false);
     }, function () { if (prvi) box.remove(); });
   }
-  ucitaj(true);
-  setInterval(function () { ucitaj(false); }, 300000);
+  function kreni() { ucitaj(true); setInterval(function () { ucitaj(false); }, 300000); }
+  // na strani vesti blok stoji ispod teksta: podaci, slike i snimci se učitavaju tek kad mu se čitalac približi
+  if (box.hasAttribute("data-dole") && "IntersectionObserver" in window) {
+    var kadPridje = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { kadPridje.disconnect(); kreni(); } }, { rootMargin: "900px 0px" });
+    kadPridje.observe(box);
+  } else kreni();
 })();
 
 /* 8.12.2026: nijedna slika ne sme ostati prazna: ako ne stigne ni original, kartica dobija mirnu podlogu u boji rubrike umesto polomljene slike */
