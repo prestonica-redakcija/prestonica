@@ -36,7 +36,7 @@
   "naplatne rampe zadržavanja danas"
  ],
  "published": "2026-12-29T07:23:23.566949+00:00",
- "updated": "2026-12-30T18:01:38.420026+00:00",
+ "updated": "2026-12-30T18:18:27.682475+00:00",
  "sources": [
   {
    "name": "N1",
@@ -127,6 +127,12 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4460998-putnicka-vozila-na-izlazu-iz-srbije-cekaju-do-20-minuta",
    "title": "Putnička vozila na izlazu iz Srbije čekaju do 20 minuta",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/310783/amss-putnicka-vozila-na-izlazu-iz-srbije-cekaju-do-20-minuta/vest",
+   "title": "AMSS: Putnička vozila na izlazu iz Srbije čekaju do 20 minuta",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -144,7 +150,8 @@
   "Putevi Srbije: Očekuje se pojačan intenzitet saobraćaja, potreban oprez tokom vožnje",
   "Oglasili se Putevi Srbije: Izdali upozorenje za sve vozače pred praznike",
   "Zadržavanje putničkih vozila na graničnom prelazu Gradina na ulazu u zemlju 40 minuta",
-  "Putnička vozila na izlazu iz Srbije čekaju do 20 minuta"
+  "Putnička vozila na izlazu iz Srbije čekaju do 20 minuta",
+  "AMSS: Putnička vozila na izlazu iz Srbije čekaju do 20 minuta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -172,7 +179,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 10,
+ "novo_od_pisanja": 11,
  "boost": 1.6,
  "prepisano": "2026-12-30T07:01:34.291997+00:00",
  "verzija": 2
