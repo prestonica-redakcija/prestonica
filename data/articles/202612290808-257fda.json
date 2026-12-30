@@ -37,7 +37,7 @@
   "ukrajina vesti 29. decembar"
  ],
  "published": "2026-12-29T07:08:27.333385+00:00",
- "updated": "2026-12-30T11:24:28.629407+00:00",
+ "updated": "2026-12-30T12:45:15.003641+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -92,6 +92,18 @@
    "url": "https://www.tanjug.rs/svet/politika/310644/broj-poginulih-u-ukrajinskom-napadu-na-rusku-kursku-oblast-povecan-na-10/vest",
    "title": "Broj poginulih u ukrajinskom napadu na rusku Kursku oblast povećan na 10",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/zelenski-vise-talasa-ruskih-napada-na-ukrajinu-pred-novo-primirje/",
+   "title": "Zelenski: Više talasa ruskih napada pred novo primirje",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/zelenski-vise-talasa-ruskih-napada-na-ukrajinu-pred-novo-primirje/",
+   "title": "Zelenski: Više talasa ruskih napada na Ukrajinu pred novo primirje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -103,7 +115,9 @@
   "Novi napadi na Kijev, ima stradalih",
   "Najmanje tri osobe poginule, 11 povređeno u ukrajinskom napadu na rusku Kursku oblast",
   "Nastavljeni međusobni napadi Rusije i Ukrajine, u Kijevu povređeno šest osoba",
-  "Broj poginulih u ukrajinskom napadu na rusku Kursku oblast povećan na 10"
+  "Broj poginulih u ukrajinskom napadu na rusku Kursku oblast povećan na 10",
+  "Zelenski: Više talasa ruskih napada pred novo primirje",
+  "Zelenski: Više talasa ruskih napada na Ukrajinu pred novo primirje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -132,6 +146,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 7,
- "boost": 1.56
+ "novo_od_pisanja": 9,
+ "boost": 1.6
 }
