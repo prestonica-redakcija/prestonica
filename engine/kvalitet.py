@@ -91,8 +91,6 @@ def proceni(img: dict, root: Path, kes: dict | None = None) -> dict | None:
                 img["src"] = veca                 # sajt odsad prikazuje veću verziju
             else:
                 im = _preuzmi(_img_url({"image": img}, "", "l"))
-                if im is None and "upload.wikimedia.org/" in src:   # original uži od 1280 px nema tu verziju: meri se on sam, inače sitna slika prolazi
-                    im = _preuzmi(src.split("?", 1)[0])
         if im is None:
             return None
         q = proveri_sliku(im.convert("RGB"))

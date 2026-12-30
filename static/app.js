@@ -1387,7 +1387,7 @@ if("speechSynthesis" in window)speechSynthesis.getVoices()})();
   // sličica u listi uzima malu verziju iste fotografije, ne onu za veliki kadar
   function mala(u) {
     return src(u).replace(/(images\.unsplash\.com\/.*[?&]w=)\d+/, "$1330").replace(/(^|\/)foto\/m\//, "$1foto/s/")
-      .replace(/(upload\.wikimedia\.org\/.*\/)960px-/, "$1330px-");
+      .replace(/(upload\.wikimedia\.org\/.*\/)800px-/, "$1330px-");
   }
   function href(x) { return /^https?:/.test(x.u) ? x.u : ROOT + x.u; }
   var OZNAKA = { vest: "", video: "Naš snimak", x: "Objava na X-u", skupstina: "Uživo" };
