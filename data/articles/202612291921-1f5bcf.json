@@ -41,7 +41,7 @@
   "britanski ambasador evard ferguson"
  ],
  "published": "2026-12-29T18:21:09.304185+00:00",
- "updated": "2026-12-29T21:39:23.179297+00:00",
+ "updated": "2026-12-30T14:06:53.806580+00:00",
  "sources": [
   {
    "name": "N1",
@@ -54,11 +54,25 @@
    "url": "https://n1info.rs/english/news/putin-sends-congratulatory-message-to-president-elect-saicic/",
    "title": "Putin sends congratulatory message to President-elect Saicic",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4460871-predsednik-izraela-isak-hercog-cestitao-saicicu-pobedu-na-predsednickim-izborima",
+   "title": "Predsednik Izraela Isak Hercog čestitao Saičiću pobedu na predsedničkim izborima",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/predsednik-izraela-cestitao-saicicu-pobedu-na-predsednickim-izborima/",
+   "title": "Predsednik Izraela čestitao Saičiću pobedu na predsedničkim izborima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "UK minister for Europe congratulates Saicic on presidential election victory",
-  "Putin sends congratulatory message to President-elect Saicic"
+  "Putin sends congratulatory message to President-elect Saicic",
+  "Predsednik Izraela Isak Hercog čestitao Saičiću pobedu na predsedničkim izborima",
+  "Predsednik Izraela čestitao Saičiću pobedu na predsedničkim izborima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +101,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
