@@ -37,7 +37,7 @@
   "ukrajina vesti 29. decembar"
  ],
  "published": "2026-12-29T07:08:27.333385+00:00",
- "updated": "2026-12-30T07:01:34.291997+00:00",
+ "updated": "2026-12-30T11:24:28.629407+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -68,6 +68,30 @@
    "url": "https://www.tanjug.rs/svet/politika/310561/u-ruskom-napadu-na-kijevsku-oblast-poginula-jedna-osoba-cetvoro-povredenih/vest",
    "title": "U ruskom napadu na Kijevsku oblast poginula jedna osoba, četvoro povređenih",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/novi-napadi-na-kijev/",
+   "title": "Novi napadi na Kijev, ima stradalih",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/310610/najmanje-tri-osobe-poginule-11-povredeno-u-ukrajinskom-napadu-na-rusku-kursku-oblast/vest",
+   "title": "Najmanje tri osobe poginule, 11 povređeno u ukrajinskom napadu na rusku Kursku oblast",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/nastavljeni-medjusobni-napadi-rusije-i-ukrajine-u-kijevu-povredjeno-sest-osoba/",
+   "title": "Nastavljeni međusobni napadi Rusije i Ukrajine, u Kijevu povređeno šest osoba",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/310644/broj-poginulih-u-ukrajinskom-napadu-na-rusku-kursku-oblast-povecan-na-10/vest",
+   "title": "Broj poginulih u ukrajinskom napadu na rusku Kursku oblast povećan na 10",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -75,7 +99,11 @@
   "U ruskim napadima na Sumsku oblast poginule tri osobe, osam povređeno",
   "Dve osobe poginule, sedam povređeno u ruskim napadima na Zaporožje",
   "Broj poginulih u ruskim napadima na Zaporožje povećan na najmanje pet",
-  "U ruskom napadu na Kijevsku oblast poginula jedna osoba, četvoro povređenih"
+  "U ruskom napadu na Kijevsku oblast poginula jedna osoba, četvoro povređenih",
+  "Novi napadi na Kijev, ima stradalih",
+  "Najmanje tri osobe poginule, 11 povređeno u ukrajinskom napadu na rusku Kursku oblast",
+  "Nastavljeni međusobni napadi Rusije i Ukrajine, u Kijevu povređeno šest osoba",
+  "Broj poginulih u ukrajinskom napadu na rusku Kursku oblast povećan na 10"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,6 +132,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 7,
+ "boost": 1.56
 }

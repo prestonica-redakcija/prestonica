@@ -44,17 +44,38 @@
   "jovo bakić sns sudovi"
  ],
  "published": "2026-12-29T23:14:26.807363+00:00",
- "updated": "2026-12-29T23:14:26.807363+00:00",
+ "updated": "2026-12-30T10:52:57.701847+00:00",
  "sources": [
   {
    "name": "Radar",
    "url": "https://radar.nova.rs/politika/a-evo-i-predsednika-radomir-saicic/",
    "title": "A evo i predsednika",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/politika/310603/hrvatska-plenkovic-nove-ministre-predstavlja-u-januaru/vest",
+   "title": "Hrvatska: Plenković nove ministre predstavlja u januaru",
+   "spektar": "centar"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/30/plenkovic-predstavljanje-novih-ministara-u-januaru?traffic_source=rss",
+   "title": "Plenković: Predstavljanje novih ministara u januaru",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/region/297886/plenkovic-nove-ministre-predstavlja-u-januaru/vest",
+   "title": "Poznato kad Plenković predstavlja nove ministre",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "A evo i predsednika"
+  "A evo i predsednika",
+  "Hrvatska: Plenković nove ministre predstavlja u januaru",
+  "Plenković: Predstavljanje novih ministara u januaru",
+  "Poznato kad Plenković predstavlja nove ministre"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,5 +120,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

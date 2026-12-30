@@ -42,26 +42,43 @@
   "beograd danas vračar garaža"
  ],
  "published": "2026-12-30T08:51:00.289933+00:00",
- "updated": "2026-12-30T08:51:00.289933+00:00",
+ "updated": "2026-12-30T09:37:27.388648+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/stanari-skerliceve-strahuju-za-bezbednost-izgradnja-garaze-ispod-narodne-biblioteke-dosla-na-metar-od-kuca/",
    "title": "Stanari Skerlićeve strahuju za bezbednost: Izgradnja garaže ispod Narodne biblioteke došla na metar od kuća",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/stanari-skerliceve-strahuju-za-bezbednost-izgradnja-garaze-ispod-narodne-biblioteke-dosla-na-metar-od-kuca/",
+   "title": "Stanari Skerlićeve strahuju za bezbednost: Izgradnja garaže ispod Narodne biblioteke došla na metar od kuća",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Stanari Skerlićeve strahuju za bezbednost: Izgradnja garaže ispod Narodne biblioteke došla na metar od kuća",
   "Stanari Skerlićeve strahuju za bezbednost: Izgradnja garaže ispod Narodne biblioteke došla na metar od kuća"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 2.506,
  "image": {
-  "src": "foto/beograd-hram.jpg",
-  "credit": "Pexels / Kelly",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://nova.rs/media/images/2026/12/30/1798621788_1798616022_gradiliste_kod_hrama_i.width-1200.webp",
+  "credit": "Foto: N1 / Nova",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://nova.rs/vesti/drustvo/stanari-skerliceve-strahuju-za-bezbednost-izgradnja-garaze-ispod-narodne-biblioteke-dosla-na-metar-od-kuca/",
+  "medij": "Nova",
+  "osoba": "",
+  "kvalitet": {
+   "ok": true,
+   "w": 1200,
+   "h": 675,
+   "ostrina": 1379.9,
+   "razlog": ""
+  },
   "alt": "Stanari Skerlićeve ulice u Beogradu žale se na gradilište garaže kod Narodne biblioteke",
   "fokus": null
  },
@@ -69,8 +86,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-30T09:10:17.616445+00:00",
-  "n": 2,
+  "t": "2026-12-30T09:55:32.820868+00:00",
+  "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

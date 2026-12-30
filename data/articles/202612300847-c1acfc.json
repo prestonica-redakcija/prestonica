@@ -40,17 +40,24 @@
   "ograničena cena hleba do marta 2027"
  ],
  "published": "2026-12-30T07:47:46.495316+00:00",
- "updated": "2026-12-30T07:47:46.495316+00:00",
+ "updated": "2026-12-30T10:37:53.907945+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
    "url": "https://biznis.rs/vesti/srbija/pekarima-porasli-troskovi-trazice-od-nove-vlade-poskupljenje-hleba/",
    "title": "Pekarima porasli troškovi, tražiće od nove vlade poskupljenje hleba",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/297889/hleb-ide-na-120-dinara-pekari-ce-traziti-poskupljenje/vest",
+   "title": "Hleb ide na 120 dinara? Pekari će tražiti poskupljenje",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Pekarima porasli troškovi, tražiće od nove vlade poskupljenje hleba"
+  "Pekarima porasli troškovi, tražiće od nove vlade poskupljenje hleba",
+  "Hleb ide na 120 dinara? Pekari će tražiti poskupljenje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,7 +68,15 @@
   "ilustracija": true,
   "local": false,
   "alt": "Unija pekara Srbije: bez uredbe hleb „sava“ mogao bi da poskupi na 120 dinara",
-  "link": "https://unsplash.com/@blsnki"
+  "link": "https://unsplash.com/@blsnki",
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 935,
+   "ostrina": 1425.4,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -70,5 +85,7 @@
   "t": "2026-12-30T08:55:07.498495+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
