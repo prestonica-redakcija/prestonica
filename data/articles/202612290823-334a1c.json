@@ -36,7 +36,7 @@
   "naplatne rampe zadržavanja danas"
  ],
  "published": "2026-12-29T07:23:23.566949+00:00",
- "updated": "2026-12-30T11:24:28.629407+00:00",
+ "updated": "2026-12-30T11:42:25.947470+00:00",
  "sources": [
   {
    "name": "N1",
@@ -91,6 +91,12 @@
    "url": "https://n1info.rs/vesti/putevi-srbije-uoci-praznika-ocekuje-se-povecan-intenzitet-saobracaja-na-svim-putnim-pravcima/",
    "title": "Putevi Srbije uoči praznika: Očekuje se povećan intenzitet saobraćaja na svim putnim pravcima",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258560-putevi-srbije-ocekuje-se-guzva-na-putevima-tokom-praznika",
+   "title": "Putevi Srbije: Očekuje se gužva na putevima tokom praznika",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -102,7 +108,8 @@
   "AMSS: Dobra prohodnost puteva, očekuje se pojačan saobraćaj uoči praznika",
   "AMSS: Uobičajene pretpraznične gužve u gradovima, očekuje se pojačan saobraćaj na auto-putevima",
   "Putevi Srbije: Očekuje se pojačan intenzitet saobraćaja, potreban oprez tokom vožnje",
-  "Putevi Srbije uoči praznika: Očekuje se povećan intenzitet saobraćaja na svim putnim pravcima"
+  "Putevi Srbije uoči praznika: Očekuje se povećan intenzitet saobraćaja na svim putnim pravcima",
+  "Putevi Srbije: Očekuje se gužva na putevima tokom praznika"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -130,7 +137,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
+ "novo_od_pisanja": 5,
  "boost": 1.6,
  "prepisano": "2026-12-30T07:01:34.291997+00:00",
  "verzija": 2

@@ -43,7 +43,7 @@
   "donacije stranaka humanitarne svrhe bariče"
  ],
  "published": "2026-12-30T11:24:28.629407+00:00",
- "updated": "2026-12-30T11:24:28.629407+00:00",
+ "updated": "2026-12-30T11:42:25.947470+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -62,12 +62,26 @@
    "url": "https://www.novosti.rs/vesti/politika/1685675/jovanov-predali-smo-zahtev-odrzavanje-vanredne-sednice-skupstine-5-januara",
    "title": "JOVANOV: Predali smo zahtev za održavanje vanredne sednice Skupštine 5. januara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/jovanov-sns-podneli-smo-zahtev-za-vanrednu-sednicu-skupstine-5-januara/",
+   "title": "Jovanov (SNS): Podneli smo zahtev za vanrednu sednicu Skupštine 5. januara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/jovanov-trazimo-vanrednu-sednicu-skupstine-razresenje-sare-valentik-i-clanova-saveta-rem-a/",
+   "title": "Jovanov: Tražimo vanrednu sednicu Skupštine, razrešenje Sare Valentik i članova Saveta REM-a",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Jovanov: Predali smo zahtev za održavanje vanredne sednice Skupštine 5. januara",
   "Jovanov: SNS traži vanredno zasedanje Skupštine",
-  "JOVANOV: Predali smo zahtev za održavanje vanredne sednice Skupštine 5. januara"
+  "JOVANOV: Predali smo zahtev za održavanje vanredne sednice Skupštine 5. januara",
+  "Jovanov (SNS): Podneli smo zahtev za vanrednu sednicu Skupštine 5. januara",
+  "Jovanov: Tražimo vanrednu sednicu Skupštine, razrešenje Sare Valentik i članova Saveta REM-a"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,14 +93,21 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Predsednistvoo.jpg",
   "alt": "SNS traži vanrednu sednicu Skupštine Srbije od 5. januara, među tačkama razrešenje Sare Valentik",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 825,
+   "ostrina": 3679.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "qRzSluxShu8",
   "ceo": "Oat4V4WOgwU",
   "dodatno": [],
-  "t": "2026-12-30T11:29:05.765022+00:00",
-  "n": 1,
+  "t": "2026-12-30T11:45:35.815240+00:00",
+  "n": 2,
   "info": {
    "qRzSluxShu8": {
     "naslov": "Jovanov: „rulja koja se ovde dovlači sa ulice“ | Skupština",
@@ -101,5 +122,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
