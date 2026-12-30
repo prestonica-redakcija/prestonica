@@ -37,7 +37,7 @@
   "austrija vesti danas"
  ],
  "published": "2026-12-30T21:16:04.484426+00:00",
- "updated": "2026-12-30T21:16:04.484426+00:00",
+ "updated": "2026-12-30T21:30:48+00:00",
  "sources": [
   {
    "name": "N1",
@@ -60,19 +60,11 @@
  "hidden": false,
  "score_at_pub": 2.885,
  "image": {
-  "src": "foto/penzioner.jpg",
-  "credit": "Pexels",
+  "src": "foto/svet-planeta.jpg",
+  "credit": "NASA / EPIC",
   "ilustracija": true,
   "local": true,
-  "kvalitet": {
-   "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 142.5,
-   "razlog": ""
-  },
-  "alt": "Beč: policija istražuje podmetanje požara na sedište Socijaldemokratske stranke",
-  "fokus": null
+  "alt": "Planeta Zemlja, ilustracija"
  },
  "mediji": {
   "glavni": "",
@@ -81,5 +73,6 @@
   "t": "2026-12-30T21:19:32.185058+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

@@ -40,7 +40,7 @@
   "ministarstvo prosvete univerzitet niš"
  ],
  "published": "2026-12-30T21:16:04.484426+00:00",
- "updated": "2026-12-30T21:16:04.484426+00:00",
+ "updated": "2026-12-30T21:30:48+00:00",
  "sources": [
   {
    "name": "N1",
@@ -56,12 +56,21 @@
  "hidden": false,
  "score_at_pub": 3.928,
  "image": {
-  "src": "foto/beograd-reka.jpg",
-  "credit": "Wikimedia Commons / Bybbisch94, Christian Gebhardt / CC-BY-SA-4.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Univerzitet_u_Ni%C5%A1u.jpg/1920px-Univerzitet_u_Ni%C5%A1u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Tamaris003 / CC BY-SA 4.0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Vlada predlaže da Fakultet srpskih studija u Nišu postane samostalna visoka škola",
-  "fokus": null
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Univerzitet_u_Ni%C5%A1u.jpg",
+  "kvalitet": {
+   "ok": true,
+   "w": 1920,
+   "h": 2201,
+   "ostrina": 4487.6,
+   "razlog": ""
+  },
+  "alt": "Univerzitet u Nišu",
+  "fokus": null,
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -70,5 +79,6 @@
   "t": "2026-12-30T21:19:32.185058+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
