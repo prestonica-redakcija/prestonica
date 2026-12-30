@@ -10,7 +10,8 @@
   "Ozon press, pozivajući se na obaveštenje Puteva Srbije, navodi da je reč o autoputu E-761, deonici Pojate–Preljina. Završetkom ove deonice biće direktno povezani Koridor 10 i auto-put „Miloš Veliki“, a trasa spaja Rasinski, Raški i Moravički okrug.",
   "Između petlji Vrba i Adrani saobraćaj će se odvijati u punom profilu. Međutim, nova denivelisana raskrsnica „Kamidžora“ neće raditi u punom režimu. Glavna trasa u zoni te raskrsnice biće u funkciji, dok uključenje na auto-put i isključenje sa njega neće biti moguće, jer će ulivne i izlivne trake biti fizički zatvorene elementima saobraćajne opreme.",
   "Prema obaveštenju Puteva Srbije, takav režim ostaje na snazi sve dok naplatna stanica „Kamidžora“ ne bude izgrađena i puštena u rad.",
-  "Pored spajanja cele trase, puštanje deonice izmešta teški teretni saobraćaj iz Kraljeva, jer deonica celom dužinom prolazi kroz teritoriju tog grada, navodi se u saopštenju. U dostupnim izvorima nema podataka o vrednosti radova ni o ceni putarine."
+  "Pored spajanja cele trase, puštanje deonice izmešta teški teretni saobraćaj iz Kraljeva, jer deonica celom dužinom prolazi kroz teritoriju tog grada, navodi se u saopštenju. U dostupnim izvorima nema podataka o vrednosti radova ni o ceni putarine.",
+  "Na deonici Vrba-Adrani izgrađeno je osam mostova, četiri nadvožnjaka i tri podvožnjaka, a na celoj trasi 13 denivelisanih raskrsnica. Auto-put je projektovan za brzinu od 130 kilometara na čas. Gradnja je zvanično počela 15. decembra 2019, uz najavu da će trajati četiri godine, odnosno do 2023, navodi Biznis.rs. Posao je dobio konzorcijum Bechtel Enka."
  ],
  "tags": [
   "Moravski koridor",
@@ -77,6 +78,24 @@
    "url": "https://www.ozonpress.net/ekonomija/sutra-u-saobracaju-poslednja-deonica-moravskog-koridora/",
    "title": "Od sutra u saobraćaju poslednja deonica Moravskog koridora",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/ministarstvo-saobracaja-sutra-u-16-casova-bice-pustena-u-saobracaj-poslednja-deonica-moravskog-koridora/",
+   "title": "MInistarstvo saobraćaja: Sutra u 16 časova biće puštena u saobraćaj poslednja deonica Moravskog koridora",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/srbija/potpuni-zavrsetak-moravskog-koridora-poslednjeg-dana-2026-godine/",
+   "title": "Potpuni završetak Moravskog koridora poslednjeg dana 2026. godine",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/zavrsen-moravski-koridor-ministarstvo-za-sutra-u-16-casova-najavilo-pustanje-u-saobracaj-poslednje-deonice/",
+   "title": "Završen Moravski koridor, Ministarstvo za sutra u 16 časova najavilo puštanje u saobraćaj poslednje deonice",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -85,7 +104,10 @@
   "VELIKE VESTI ZA SRBIJU: Sutra se pušta u saobraćaj poslednja deonica Moravskog koridora",
   "Poslednja deonica Moravskog koridora od Vrbe do Adrana sutra se otvara za saobraćaj",
   "Moravski koridor kompletiran: Sutra se za saobraćaj otvara i poslednja deonica auto-puta",
-  "Od sutra u saobraćaju poslednja deonica Moravskog koridora"
+  "Od sutra u saobraćaju poslednja deonica Moravskog koridora",
+  "MInistarstvo saobraćaja: Sutra u 16 časova biće puštena u saobraćaj poslednja deonica Moravskog koridora",
+  "Potpuni završetak Moravskog koridora poslednjeg dana 2026. godine",
+  "Završen Moravski koridor, Ministarstvo za sutra u 16 časova najavilo puštanje u saobraćaj poslednje deonice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -113,8 +135,9 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
+ "novo_od_pisanja": -1000,
  "boost": 1.4,
  "prepisano": "2026-12-30T18:01:38.420026+00:00",
- "verzija": 2
+ "verzija": 2,
+ "zakljucano": true
 }

@@ -8,6 +8,7 @@
  "body": [
   "Kako prenosi Kosovo Online pozivajući se na Kohu, Đini tvrdi da je KEK mogao ranije da dobije ovlašćenje za nabavku električne energije. Reč je o količinama struje koje nedostaju zbog smanjene proizvodnje u termoelektranama.",
   "Đini je u tom kontekstu postavio i pitanje zašto KEK ranije nije bio ovlašćen za takvu nabavku, što je i naslov teksta Kosovo Online-a.",
+  "Đini je na konferenciji za novinare rekao i da Kosovo godinu završava u energetskoj krizi, za šta krivi Vladu Aljbina Kurtija. Zamera joj velike troškove uvoza struje i to što se, kako tvrdi, ne ulaže u nove proizvodne kapacitete, prenosi Kosovo Online.",
   "Optužbe o „energetskoj mafiji“ i bogaćenju kroz uvoz struje iznosi lider Alijanse, dakle politički akter, a u prenetom tekstu nisu navedeni dokazi niti konkretni primeri. Zato ih treba tumačiti kao njegovu izjavu, a ne kao utvrđenu činjenicu.",
   "Kosovo Online, koji je po spektru blizak vlastima u Srbiji, u dostupnom tekstu ne navodi odgovor Vlade Kosova na ove tvrdnje."
  ],
@@ -45,29 +46,36 @@
    "url": "https://www.kosovo-online.com/vesti/politika/djini-kek-je-i-ranije-mogao-da-bude-ovlascen-za-nabavku-struje-30-12-2026",
    "title": "Đini: Zašto KEK ranije nije bio ovlašćen za nabavku struje?",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/vesti/politika/djini-kosovo-se-suocava-sa-energetskom-krizom-zbog-neodgovornosti-kurtijeve-vlade-30",
+   "title": "Đini: Godinu završavamo energetskom krizom, Kosovo kao afrička kolonija iz prošlog veka",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Đini: Zašto KEK ranije nije bio ovlašćen za nabavku struje?"
+  "Đini: Zašto KEK ranije nije bio ovlašćen za nabavku struje?",
+  "Đini: Godinu završavamo energetskom krizom, Kosovo kao afrička kolonija iz prošlog veka"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 7.059,
  "image": {
-  "src": "foto/kosovska-mitrovica.jpg",
-  "credit": "Wikimedia Commons / KushtrimHoti7 / CC BY 4.0 (arhiva 2025)",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kosovo_Obilic_Power_Plant.JPG/1280px-Kosovo_Obilic_Power_Plant.JPG",
+  "credit": "Wikimedia Commons / Julian Nyča / CC BY-SA 3.0",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Qyteti_i_Mitrovic%C3%ABs_01.jpg",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Kosovo_Obilic_Power_Plant.JPG",
+  "alt": "Termoelektrana u Obiliću, arhivska fotografija",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
    "w": 1280,
    "h": 853,
-   "ostrina": 5022.7,
+   "ostrina": 0,
    "razlog": ""
-  },
-  "alt": "Đini optužio Vladu Kosova da je uvozom struje godinama hranila „energetsku mafiju“",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -76,5 +84,7 @@
   "t": "2026-12-30T09:10:17.616445+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }
