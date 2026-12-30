@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4457864-dan-vida-ratnog-vazduhoplovstva-i-prozivvazduhoplovne-odbrane-obelezen-u-vojsci-srbije": "2026-12-25T02:37:53.531402+00:00",
   "https://www.kurir.rs/region/crna-gora/10201377/krivicna-prijava-protiv-maloletnika-zbog-vrsnjackog-nasilja": "2026-12-25T03:08:12.347120+00:00",
   "https://www.kurir.rs/planeta/10202085/napadi-na-tankere-iraku-prouzrokovali-stetu-vec-u-od-700-miliona-dolara": "2026-12-25T03:08:12.347120+00:00",
   "https://www.telegraf.rs/vesti/svet/4457971-napadi-na-tankere-iraku-prouzrokovali-ogromnu-stetu-stotine-miliona-dolara-su-u-pitanju": "2026-12-25T03:08:12.347120+00:00",
@@ -8373,7 +8372,8 @@
   "https://www.kurir.rs/sport/kosarka/10205880/paok-dovodi-dorsija-sprema-se-veliki-transfer": "2026-12-30T02:01:07.116438+00:00",
   "https://www.kurir.rs/crna-hronika/10205920/saobracajne-nezgode-u-subotici-i-zrenjaninu-izvestaj": "2026-12-30T02:16:11.220982+00:00",
   "https://www.kurir.rs/sport/fudbal/10206275/italija-zeli-titulu-na-evropskom-prvenstvu-2028": "2026-12-30T02:31:11.537404+00:00",
-  "https://www.b92.net/info/svet/297745/kandidat-za-predsednika-francuske-zeli-smenu-ursule-fon-der-lajen-i-zaokret-prema-eu/vest": "2026-12-30T02:31:11.537404+00:00"
+  "https://www.b92.net/info/svet/297745/kandidat-za-predsednika-francuske-zeli-smenu-ursule-fon-der-lajen-i-zaokret-prema-eu/vest": "2026-12-30T02:31:11.537404+00:00",
+  "https://biznis.telegraf.rs/info-biz/4460397-srednji-kurs-dinara-za-evro-u-sredu-1174581-dinar": "2026-12-30T02:46:05.822380+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8381,12 +8381,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-29T10:57+00:00",
-   "novih": 0,
-   "ukupno": 17980,
-   "sekundi": 548.9
-  },
   {
    "vreme": "2026-12-29T11:13+00:00",
    "novih": 0,
@@ -8740,6 +8734,12 @@
    "novih": 1,
    "ukupno": 18275,
    "sekundi": 651.4
+  },
+  {
+   "vreme": "2026-12-30T02:54+00:00",
+   "novih": 1,
+   "ukupno": 18276,
+   "sekundi": 531.5
   }
  ],
  "licnosti_foto": {
@@ -10155,26 +10155,6 @@
    "skip": false,
    "viewers": null,
    "slug": "koliko-vredi-olimpijsko-zlato-372-267-dinara-mesecno-od-40-wa26chbhibg"
-  },
-  {
-   "id": "uTk-aLhK91I",
-   "title": "Ko je prijavio Ćacilend: pitanje odbora i Dačićev odgovor | Skupština",
-   "naslov": "Ko je prijavio Ćacilend: pitanje odbora i Dačićev odgovor | Skupština",
-   "kanal": "Prestonica",
-   "published": "2026-12-28T14:37:59+00:00",
-   "thumb": "https://i.ytimg.com/vi/uTk-aLhK91I/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Na javnom slušanju o kampu „Ćacilend“ predsednica Odbora za odbranu i unutrašnje poslove Svetlana Stanarević navela je da su objašnjenja o prijavi skupa protivrečna.",
-   "tekst": [
-    "Na javnom slušanju o kampu „Ćacilend“ predsednica Odbora za odbranu i unutrašnje poslove Svetlana Stanarević navela je da su objašnjenja o prijavi skupa protivrečna. Ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić odgovorio je da je policija 6. marta 2025. primila prijavu od organizatora i da se skupovi samo prijavljuju, a ne odobravaju.",
-    "Izvor: prenos Narodne skupštine Republike Srbije, 28. decembar 2026."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "ko-je-prijavio-cacilend-pitanje-odbora-i-dacicev-odgovor-utk-alhk91i"
   },
   {
    "id": "OMVDg896YK0",
@@ -11698,6 +11678,26 @@
     "temperatura"
    ],
    "slug": "vremenska-prognoza-za-29-decembar-2026-pretezno-suncano-do-xvpsitwzhq0"
+  },
+  {
+   "id": "uTk-aLhK91I",
+   "title": "Ko je prijavio Ćacilend: pitanje odbora i Dačićev odgovor | Skupština",
+   "naslov": "Ko je prijavio Ćacilend: pitanje odbora i Dačićev odgovor | Skupština",
+   "kanal": "Prestonica",
+   "published": "2026-12-28T14:37:59+00:00",
+   "thumb": "https://i.ytimg.com/vi/uTk-aLhK91I/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Na javnom slušanju o kampu „Ćacilend“ predsednica Odbora za odbranu i unutrašnje poslove Svetlana Stanarević navela je da su objašnjenja o prijavi skupa protivrečna.",
+   "tekst": [
+    "Na javnom slušanju o kampu „Ćacilend“ predsednica Odbora za odbranu i unutrašnje poslove Svetlana Stanarević navela je da su objašnjenja o prijavi skupa protivrečna. Ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić odgovorio je da je policija 6. marta 2025. primila prijavu od organizatora i da se skupovi samo prijavljuju, a ne odobravaju.",
+    "Izvor: prenos Narodne skupštine Republike Srbije, 28. decembar 2026."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "ko-je-prijavio-cacilend-pitanje-odbora-i-dacicev-odgovor-utk-alhk91i"
   },
   {
    "id": "4i-AduhKQ8w",
@@ -25082,7 +25082,7 @@
    "platformazasrb": {
     "img": "https://pbs.twimg.com/profile_images/2099986458966724608/VedAOGh8_200x200.jpg",
     "ime_x": "Платформа За Србију 🇷🇸",
-    "t": 1798339159.539671
+    "t": 1798598812.3883607
    },
    "_m_a_r_i_j_a_a_": {
     "img": "https://pbs.twimg.com/profile_images/2136245692565753857/tA7awdmJ_200x200.jpg",
@@ -70284,6 +70284,10 @@
     0.496,
     0.421
    ]
+  },
+  "medij:https://biznis.telegraf.rs/info-biz/4460397-srednji-kurs-dinara-za-evro-u-sredu-1174581-dinar": {
+   "t": 1798598803.6088364,
+   "k": null
   }
  },
  "x_objave": {
@@ -88171,7 +88175,7 @@
   "yt": "j6JBp2nyxO0",
   "live": "none",
   "naslov": "Zajednička sednica pet skupštinskih odbora 29.12.2026.",
-  "provereno": "2026-12-30T02:33:34.225732+00:00",
+  "provereno": "2026-12-30T02:48:00.402552+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-29T19:36:36+00:00",
