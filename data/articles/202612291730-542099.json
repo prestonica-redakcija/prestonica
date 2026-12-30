@@ -44,7 +44,7 @@
   "barič pregledani objekti"
  ],
  "published": "2026-12-29T16:30:31.409073+00:00",
- "updated": "2026-12-30T14:39:25.770303+00:00",
+ "updated": "2026-12-30T15:26:27.974716+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -81,6 +81,12 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4460896-gradski-zavod-za-javno-zdravlje-voda-iz-obrenovackog-vodovoda-je-u-skladu-sa-propisom",
    "title": "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom",
    "spektar": "vlast"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/gzjz-voda-iz-obrenovackog-vodovoda-ispravna-u-delovima-barica-i-male-mostanice-i-dalje-samo-za-tehnicku-upotrebu",
+   "title": "GZJZ: Voda iz obrenovačkog vodovoda ispravna, u delovima Bariča i Male Moštanice i dalje samo za tehničku upotrebu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -89,7 +95,8 @@
   "GO Obrenovac: Kvalitet vode u skladu sa propisima, vazduh u granicama normale",
   "Otkriveno da li je voda u Obrenovcu zdrava za piće: Evo kakav je kvalitet vazduha",
   "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom",
-  "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom"
+  "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom",
+  "GZJZ: Voda iz obrenovačkog vodovoda ispravna, u delovima Bariča i Male Moštanice i dalje samo za tehničku upotrebu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -117,6 +124,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

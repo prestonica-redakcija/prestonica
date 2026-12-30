@@ -36,7 +36,7 @@
   "procena vrednosti nekretnine besplatno"
  ],
  "published": "2026-12-30T13:34:19.258576+00:00",
- "updated": "2026-12-30T15:09:26.205831+00:00",
+ "updated": "2026-12-30T15:26:27.974716+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -49,11 +49,25 @@
    "url": "https://www.danas.rs/vesti/ekonomija/rgz-omogucio-gradjanima-besplatan-uvid-u-cene-nekretnina-preko-portala-geosrbija/",
    "title": "RGZ omogućio građanima besplatan uvid u cene nekretnina preko portala GeoSrbija",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/310735/rgz-gradanima-besplatan-pristup-cenama-prodatih-nekretnina-na-portalu-geosrbija/vest",
+   "title": "RGZ: Građanima besplatan pristup cenama prodatih nekretnina na portalu GeoSrbija",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/nekretnine/4460918-gradjani-mogu-besplatno-da-provere-po-kojim-cenama-su-prodati-stanovi-kuce-i-druge-nekretnine",
+   "title": "Građani mogu besplatno da provere po kojim cenama su prodati stanovi, kuće i druge nekretnine",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "RGZ omogućio građanima da besplatno provere cene nekretnina: Evo kako da saznate koliko vredi stan ili kuća",
-  "RGZ omogućio građanima besplatan uvid u cene nekretnina preko portala GeoSrbija"
+  "RGZ omogućio građanima besplatan uvid u cene nekretnina preko portala GeoSrbija",
+  "RGZ: Građanima besplatan pristup cenama prodatih nekretnina na portalu GeoSrbija",
+  "Građani mogu besplatno da provere po kojim cenama su prodati stanovi, kuće i druge nekretnine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,6 +95,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

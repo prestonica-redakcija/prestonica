@@ -41,7 +41,7 @@
   "slobodna reč vranje"
  ],
  "published": "2026-12-29T15:28:10.860043+00:00",
- "updated": "2026-12-30T14:54:14.633184+00:00",
+ "updated": "2026-12-30T15:26:27.974716+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -84,6 +84,12 @@
    "url": "https://www.danas.rs/vesti/drustvo/anem-nove-pretnje-smrcu-redakciji-portala-vranjenews/",
    "title": "ANEM: Nove pretnje smrću redakciji portala VranjeNews",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/nove-pretnje-smrcu-redakciji-portala-vranjenews/",
+   "title": "Nove pretnje smrću redakciji portala VranjeNews",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -93,7 +99,8 @@
   "ANEM: Pretnje smrću deci novinara portala Vranje Njuz",
   "Pretnje smrću deci novinara portala Vranje News, uznemirujuće poruke upućene redakciji i Dejanu Hristovu",
   "Nove pretnje smrću redakciji portala Vranje News sa iste imejl adrese",
-  "ANEM: Nove pretnje smrću redakciji portala VranjeNews"
+  "ANEM: Nove pretnje smrću redakciji portala VranjeNews",
+  "Nove pretnje smrću redakciji portala VranjeNews"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -121,8 +128,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.4,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2026-12-30T14:39:25.770303+00:00",
  "verzija": 2
 }
