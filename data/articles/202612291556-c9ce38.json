@@ -41,7 +41,7 @@
   "orašje nafta"
  ],
  "published": "2026-12-29T14:56:26.414517+00:00",
- "updated": "2026-12-29T14:56:26.414517+00:00",
+ "updated": "2026-12-30T06:46:16.552492+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -54,11 +54,18 @@
    "url": "https://balkans.aljazeera.net/news/2026/12/29/federacija-bih-pokrece-potragu-za-naftom-potencijal-doseze-208-miliona-barela?traffic_source=rss",
    "title": "Federacija BiH pokreće potragu za naftom, potencijal doseže 208 miliona barela",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4460526-bih-ponovo-krece-u-potragu-za-naftom-mogla-bi-imati-vise-od-200-miliona-barela",
+   "title": "BiH ponovo kreće u potragu za naftom: Mogla bi imati više od 200 miliona barela",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Federacija BiH ponovo traži naftu i gas, procenjeni potencijal do 208 miliona barela",
-  "Federacija BiH pokreće potragu za naftom, potencijal doseže 208 miliona barela"
+  "Federacija BiH pokreće potragu za naftom, potencijal doseže 208 miliona barela",
+  "BiH ponovo kreće u potragu za naftom: Mogla bi imati više od 200 miliona barela"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -86,5 +93,7 @@
   "t": "2026-12-29T16:34:15.488138+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
