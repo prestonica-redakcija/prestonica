@@ -42,17 +42,24 @@
   "nova vlada srbija budžet 2027"
  ],
  "published": "2026-12-30T07:16:35.813503+00:00",
- "updated": "2026-12-30T07:16:35.813503+00:00",
+ "updated": "2026-12-30T08:35:23.740382+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
    "url": "https://biznis.rs/vesti/srbija/javni-sektor-bez-povecanja-plata-bar-do-maja-2027-godine/",
    "title": "Javni sektor bez povećanja plata bar do maja 2027. godine",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4460624-bez-povecanja-zarada-u-javnom-sektoru-do-maja",
+   "title": "Bez povećanja zarada u javnom sektoru do maja?",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Javni sektor bez povećanja plata bar do maja 2027. godine"
+  "Javni sektor bez povećanja plata bar do maja 2027. godine",
+  "Bez povećanja zarada u javnom sektoru do maja?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,5 +86,7 @@
   "t": "2026-12-30T08:21:58.327917+00:00",
   "n": 3,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
