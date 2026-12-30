@@ -105,6 +105,12 @@ class Kraj(unittest.TestCase):
         strana = vest("Klub poslanika dobio novo ime", 4, slika={"src": "https://primer.rs/b.jpg", "kvalitet": {"ok": True}})
         self.assertEqual(kraj.vesti([*pol[:2], strana])[1], [*pol[:2], strana])
 
+    def test_uspravna_slika_pokazuje_celu_glavu(self):
+        """Uspravna fotografija se seče ispod glave, isto kao u ostatku sajta (static/app.js, KADAR)."""
+        app = (ROOT / "static" / "app.js").read_text(encoding="utf-8")
+        self.assertIn(".kg-vs", app.split('var SEL2 = "')[1].split('"')[0].split(","))
+        self.assertIn('class="kg-vs', (ROOT / "templates" / "kraj.html").read_text(encoding="utf-8"))
+
     def test_greska_u_vestima_ne_sklanja_alat(self):
         with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as o:
             dobijeno = {}

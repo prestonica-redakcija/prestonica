@@ -1690,7 +1690,7 @@ document.addEventListener("error", function (e) {
    a obična se seče sa težištem u gornjoj trećini, gde su lica. */
 (function () {
   var SEL = ".sada-ph,.st-ph,.card-ph,.sl-th,.op-ph,.sada-mi,.row-th";
-  var SEL2 = ".hero,.art-fig,.tl-th,.res-th,.vt-th,.vt-feat-ph,.uz-ph,.yt";
+  var SEL2 = ".hero,.art-fig,.tl-th,.res-th,.vt-th,.vt-feat-ph,.uz-ph,.yt,.kg-vs";
   function kadar(i) {
     if (!i || i.tagName !== "IMG" || i.classList.contains("sada-bgi") || i.closest(".sada-fon")) return;
     var k = i.closest(SEL);
