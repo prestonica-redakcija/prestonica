@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.kurir.rs/region/crna-gora/10201377/krivicna-prijava-protiv-maloletnika-zbog-vrsnjackog-nasilja": "2026-12-25T03:08:12.347120+00:00",
-  "https://www.kurir.rs/planeta/10202085/napadi-na-tankere-iraku-prouzrokovali-stetu-vec-u-od-700-miliona-dolara": "2026-12-25T03:08:12.347120+00:00",
-  "https://www.telegraf.rs/vesti/svet/4457971-napadi-na-tankere-iraku-prouzrokovali-ogromnu-stetu-stotine-miliona-dolara-su-u-pitanju": "2026-12-25T03:08:12.347120+00:00",
   "https://www.telegraf.rs/sport/ostali-sportovi/4457899-vlada-donela-resenje-o-dodeli-nacionalnog-sportskog-priznanja-zorani-arunovic": "2026-12-25T03:23:03.795769+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/258121/kurs-evra-danas-kursna-lista-nbs-za-25-decembar/vest": "2026-12-25T04:07:53.978644+00:00",
   "https://www.kurir.rs/planeta/10201492/u-vitlejemu-hiljade-ljudi-slave-bozic": "2026-12-25T04:07:53.978644+00:00",
@@ -8377,7 +8374,10 @@
   "https://www.tanjug.rs/svet/politika/310538/grenland-odbacuje-trampovu-tvrdnju-da-sad-imaju-potpunu-kontrolu-nad-ostrvom/vest": "2026-12-30T03:01:07.395751+00:00",
   "https://www.b92.net/info/svet/297788/grenland-odbacuje-trampovu-tvrdnju-da-sad-imaju-potpunu-kontrolu-nad-ostrvom/vest": "2026-12-30T03:01:07.395751+00:00",
   "https://www.euronews.rs/svet/fokus/258798/grenland-uzvratio-trampu-sad-nemaju-potpunu-kontrolu/vest": "2026-12-30T03:01:07.395751+00:00",
-  "https://www.telegraf.rs/vesti/svet/4460529-grenland-odbacuje-trampovu-tvrdnju-da-sad-imaju-potpunu-kontrolu-nad-ostrvom": "2026-12-30T03:01:07.395751+00:00"
+  "https://www.telegraf.rs/vesti/svet/4460529-grenland-odbacuje-trampovu-tvrdnju-da-sad-imaju-potpunu-kontrolu-nad-ostrvom": "2026-12-30T03:01:07.395751+00:00",
+  "https://www.telegraf.rs/sport/fudbal/4460433-galijani-italija-mora-da-osvoji-evropsko-prvenstvo-2028-godine": "2026-12-30T03:15:59.781127+00:00",
+  "https://novaekonomija.rs/vesti-iz-izdanja/vitalnost-uprkos-svemu": "2026-12-30T03:15:59.781127+00:00",
+  "https://www.kurir.rs/vesti/srbija/10205763/akcija-dobrovoljnog-davanja-krvi-u-trsteniku-za-gradjane-barica": "2026-12-30T03:15:59.781127+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8385,12 +8385,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-29T11:24+00:00",
-   "novih": 0,
-   "ukupno": 17980,
-   "sekundi": 370.1
-  },
   {
    "vreme": "2026-12-29T11:42+00:00",
    "novih": 0,
@@ -8744,6 +8738,12 @@
    "novih": 1,
    "ukupno": 18277,
    "sekundi": 581.4
+  },
+  {
+   "vreme": "2026-12-30T03:26+00:00",
+   "novih": 1,
+   "ukupno": 18278,
+   "sekundi": 649.9
   }
  ],
  "licnosti_foto": {
@@ -24661,7 +24661,7 @@
     "uloga": ""
    }
   ],
-  "pratim_t": 1798513558.2696989,
+  "pratim_t": 1798600614.163359,
   "profil": {
    "markodjuric": {
     "img": "https://pbs.twimg.com/profile_images/1707667706005106688/zQTpxjeE_200x200.jpg",
@@ -70306,11 +70306,15 @@
   "fokus:https://images.unsplash.com/photo-1779295184966-5ebb1d88c923?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8R3JlZW5sYW5kJTIwTnV1ayUyMGZsYWclMjBoYXJib3J8ZW58MXwwfHx8MTc5ODU5OTcyMHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798599722.6490612,
    "f": null
+  },
+  "medij:https://www.kurir.rs/vesti/srbija/10205763/akcija-dobrovoljnog-davanja-krvi-u-trsteniku-za-gradjane-barica": {
+   "t": 1798600605.353504,
+   "k": null
   }
  },
  "x_objave": {
   "nalog": "Prestonicars",
-  "nalog_t": 1798513574.67111,
+  "nalog_t": 1798600636.950148,
   "objavljeno": [
    "202611121347-1c4e1c",
    "202611121900-700450",
@@ -88202,7 +88206,7 @@
   "yt": "j6JBp2nyxO0",
   "live": "none",
   "naslov": "Zajednička sednica pet skupštinskih odbora 29.12.2026.",
-  "provereno": "2026-12-30T03:03:14.271366+00:00",
+  "provereno": "2026-12-30T03:18:03.319592+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-29T19:36:36+00:00",
