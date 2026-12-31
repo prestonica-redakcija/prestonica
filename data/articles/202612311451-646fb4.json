@@ -42,7 +42,7 @@
   "reforma bia"
  ],
  "published": "2026-12-31T13:51:46.324077+00:00",
- "updated": "2026-12-31T15:23:57.748467+00:00",
+ "updated": "2026-12-31T15:48:17.025359+00:00",
  "sources": [
   {
    "name": "N1",
@@ -61,12 +61,26 @@
    "url": "https://www.tanjug.rs/srbija/politika/311020/bia-za-tanjug-rasformiranje-bia-ugrozilo-bi-nacionalnu-bezbednost/vest",
    "title": "BIA za Tanjug: Rasformiranje BIA ugrozilo bi nacionalnu bezbednost",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/branko-ruzic-podrzao-rasformiranje-bia-i-osnivanje-nove-sluzbe/",
+   "title": "Branko Ružić podržao rasformiranje BIA i osnivanje nove službe",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/odgovornost-je-pojedinacna-a-ne-kolektivna-organizacije-srpske-dijaspore-podrzale-predlog-studenata-za-rasformiranje-bia/",
+   "title": "\"Odgovornost je pojedinačna, a ne kolektivna\": Organizacije srpske dijaspore podržale predlog studenata za rasformiranje BIA",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Branko Ružić podržao rasformiranje BIA i osnivanje nove službe",
   "Ružić o predlogu SP da se rasformira BIA: Jedno od najvažnijih pitanja za budućnost Srbije",
-  "BIA za Tanjug: Rasformiranje BIA ugrozilo bi nacionalnu bezbednost"
+  "BIA za Tanjug: Rasformiranje BIA ugrozilo bi nacionalnu bezbednost",
+  "Branko Ružić podržao rasformiranje BIA i osnivanje nove službe",
+  "\"Odgovornost je pojedinačna, a ne kolektivna\": Organizacije srpske dijaspore podržale predlog studenata za rasformiranje BIA"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,5 +114,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -998,
+ "boost": 1.16
 }

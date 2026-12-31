@@ -37,7 +37,7 @@
   "cefta izvoz srbija"
  ],
  "published": "2026-12-30T12:45:15.003641+00:00",
- "updated": "2026-12-31T13:51:46.324077+00:00",
+ "updated": "2026-12-31T15:48:17.025359+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -62,13 +62,34 @@
    "url": "https://www.tanjug.rs/ekonomija/srbija/310997/spoljnotrgovinska-razmena-crne-gore-porasla-38-odsto-a-srbija-najveci-partner/vest",
    "title": "Spoljnotrgovinska razmena Crne Gore porasla 3,8 odsto, a Srbija najveći partner",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/311045/dolar-ojacao-devet-odsto-u-2026-godini-evro-zabelezio-najveci-pad-za-11-godina/vest",
+   "title": "Dolar ojačao devet odsto u 2026 godini, evro zabeležio najveći pad za 11 godina",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/dolar-ojacao-devet-odsto-u-2026-evro-zabelezio-najveci-pad-za-11-godina",
+   "title": "Dolar ojačao devet odsto u 2026, evro zabeležio najveći pad za 11 godina",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/svet/vesti/298284/evro-zabelezio-najveci-pad-za-11-godina/vest",
+   "title": "Evro zabeležio najveći pad za 11 godina",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Spoljnotrgovinska razmena Srbije porasla 8,2 odsto: Izvoz povećan za 10 odsto, deficit manji za 5,8 odsto",
   "Ukupna spoljnotrgovinska robna razmena Srbije za januar-novembar 85,4 milijarde dolara, rast od 10,9 odsto",
   "Spoljnotrgovinska robna razmena Srbije za 11 meseci 2026. godine - 74,09 milijardi evra",
-  "Spoljnotrgovinska razmena Crne Gore porasla 3,8 odsto, a Srbija najveći partner"
+  "Spoljnotrgovinska razmena Crne Gore porasla 3,8 odsto, a Srbija najveći partner",
+  "Dolar ojačao devet odsto u 2026 godini, evro zabeležio najveći pad za 11 godina",
+  "Dolar ojačao devet odsto u 2026, evro zabeležio najveći pad za 11 godina",
+  "Evro zabeležio najveći pad za 11 godina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,6 +118,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
