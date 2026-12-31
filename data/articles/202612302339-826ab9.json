@@ -39,7 +39,7 @@
   "podgorica danas telo pronađeno u kući"
  ],
  "published": "2026-12-30T22:39:37.023509+00:00",
- "updated": "2026-12-31T00:24:04.978388+00:00",
+ "updated": "2026-12-31T07:56:21.568470+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -70,6 +70,12 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4461112-pucnjava-u-podgorici-ima-mrtvih",
    "title": "Pucnjava u Podgorici, ima mrtvih",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4461185-ovo-je-momcilo-bivsi-vojni-policajac-cije-je-telo-nadjeno-u-podgorici-osudjivan-je-za-ubistvo-pripadnika-mup",
+   "title": "Ovo je Momčilo, bivši vojni policajac, čije je telo nađeno u Podgorici: Osuđivan je za ubistvo pripadnika MUP",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -77,7 +83,8 @@
   "Otkriven identitet muškarca čije je telo pronađeno u Podgorici: Policija sumnja na nasilnu smrt",
   "UBISTVO U PODGORICI! Pucnjava u Murtovini, likvidiran muškarac",
   "Pucnjava u Podgorici: Ubijena jedna osoba",
-  "Pucnjava u Podgorici, ima mrtvih"
+  "Pucnjava u Podgorici, ima mrtvih",
+  "Ovo je Momčilo, bivši vojni policajac, čije je telo nađeno u Podgorici: Osuđivan je za ubistvo pripadnika MUP"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -106,7 +113,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": -1000,
- "boost": 1.08,
+ "novo_od_pisanja": -999,
+ "boost": 1.16,
  "zakljucano": true
 }
