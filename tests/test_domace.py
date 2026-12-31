@@ -62,7 +62,7 @@ class Domace(unittest.TestCase):
 
     def test_prva_iskra_nije_tv_prva(self):
         img = self.im.choose(vest("Eksplozija u Bariču: broj žrtava u fabrici Prva iskra porastao na 20", "hronika", ["Barič"]), {})
-        self.assertEqual(img["src"], "foto/vatrogasci-srbija.jpg")
+        self.assertIn(img["src"], ("foto/vatrogasci-srbija.jpg", "foto/baric-ulica.jpg", "foto/baric-vazduh.jpg"))
 
     def test_skupstina_nije_skup(self):
         img = self.im.choose(vest("Skupštinski odbor formirao tri pododbora", "politika", ["Beograd"]), {})

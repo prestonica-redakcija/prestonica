@@ -79,6 +79,9 @@ strane_u_banci:
   - pariz.jpg
   - penzioner.jpg
   - penzioneri-setnja.jpg
+  - fudbal-stadion.jpg
+  - kosarka-lopta.jpg
+  - tenis-teren.jpg
 
 # Kad ništa u banci ne odgovara temi, domaća vest dobija sliku rubrike: uvek onu koja je najređe korišćena u 72 sata.
 rezerva_domace:
@@ -87,11 +90,11 @@ rezerva_domace:
              skupstina-iz-vazduha.jpg, stari-i-novi-dvor.jpg, skupstina-dan.jpg, nemanjina-ulica.jpg, novi-dvor-3.jpg, skupstina-sneg.jpg,
              vlada-srbije-3.jpg, skupstina-ulaz.jpg, novi-dvor-2.jpg, skupstina-noc-2.jpg]
   ekonomija: [narodna-banka.jpg, ministarstvo-finansija.jpg, ministarstvo-finansija-2.jpg, beograd-neboderi.jpg, beograd-dunav.jpg]
-  drustvo: [beograd-fasada.jpg, beograd-zgrada.jpg, tramvaj-beograd.jpg, beograd-reka.jpg, beograd-hram.jpg]
+  drustvo: [beograd-fasada.jpg, beograd-zgrada.jpg, tramvaj-beograd.jpg, beograd-reka.jpg, novi-beograd.jpg]
   hronika: [policija-srbija.jpg, policija-vozila.jpg]
   mediji: [tv-ekrani.jpg, studio-mikrofon.jpg]
   kultura: [beograd-tvrdjava.jpg, filmska-traka.jpg, biblioteka.jpg]
-  sport: [beogradska-arena.jpg, hala-cair-nis.jpg]
+  sport: [beogradska-arena.jpg, beogradska-arena-2.jpg, hala-cair-nis.jpg]
   svet: [zastave-zgrada.jpg, palata-srbija.jpg]
   analiza: [pisaca-masina.jpg, pisaca-masina-2.jpg]
 
@@ -117,3 +120,43 @@ domaca_mesta: [Srbija, Beograd, Novi Beograd, Zemun, Vračar, Savski venac, Star
                Trstenik, Aleksandrovac, Brus, Kuršumlija, Bogatić, Krupanj, Ljubovija, Mali Zvornik, Osečina, Ub, Lajkovac, Ljig,
                Kostolac, Petrovac na Mlavi, Golubac, Veliko Gradište, Kosovo, Kosovo i Metohija, Kosovska Mitrovica, Severna Mitrovica,
                Priština, Gračanica, Zvečan, Zubin Potok, Leposavić, Štrpce]
+
+# Slika rubrike za sport bira se po sportu (31.12.2026). Sport se prepoznaje po početku reči u naslovu, oznakama i uvodu;
+# pobeđuje sport sa najviše pogodaka. "domace" ide uz domaću vest, "strane" uz stranu. Nepoznat sport: rezerva rubrike.
+# "klub": slika ide samo uz vest koja taj klub pominje, ili kad vest ne pominje nijedan klub sa ovog spiska.
+rezerva_sport:
+  kosarka:
+    reci: [košark, evrolig, aba lig, nba, euroleague, kk]
+    domace: [beogradska-arena.jpg, beogradska-arena-2.jpg]
+    strane: [kosarka-lopta.jpg]
+  fudbal:
+    reci: [fudbal, superlig, premijer lig, la lig, bundeslig, serija a, serije a, liga šampiona, lige šampiona, konferencij, uefa, fifa, fss, fk, golman, štoper, mundijal]
+    domace: [stadion-zvezda.jpg, stadion-partizana.jpg, stadion-vojvodine.jpg]
+    strane: [fudbal-stadion.jpg]
+  tenis:
+    reci: [tenis, atp, wta, grend slem, rolan garos, vimbldon, australijan open]
+    strane: [tenis-teren.jpg]
+  odbojka:
+    reci: [odbojk]
+    domace: [odbojka-lopta.jpg]
+    strane: [odbojka-lopta.jpg]
+  rukomet:
+    reci: [rukomet]
+    domace: [rukomet-hala.jpg, hala-cair-nis.jpg]
+    strane: [rukomet-hala.jpg]
+  vaterpolo:
+    reci: [vaterpol]
+    domace: [vaterpolo-lopta.jpg]
+    strane: [vaterpolo-lopta.jpg]
+  hokej:
+    reci: [hokej, nhl]
+    domace: [hokej-led.jpg]
+    strane: [hokej-led.jpg]
+  boks:
+    reci: [boks, bokser]
+    domace: [boks-rukavice.jpg]
+    strane: [boks-rukavice.jpg]
+klub_slike:
+  stadion-zvezda.jpg: [zvezd]
+  stadion-partizana.jpg: [partizan]
+  stadion-vojvodine.jpg: [vojvodin]

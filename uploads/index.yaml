@@ -19,10 +19,8 @@ fotografije:
   autor: Pexels / Kelly
 - fajl: zastave-zgrada.jpg
   kljucne:
-  - beograd
   - zastave
   - ambasada
-  - drzava
   - ministarstvo
   - diplomat
   - konzul
@@ -31,9 +29,6 @@ fotografije:
 - fajl: beograd-sv-marko.jpg
   kljucne:
   - crkva
-  - centar
-  - opstina
-  - gradonacelnik
   autor: Pexels / Kelly
 - fajl: beograd-hram.jpg
   kljucne:
@@ -45,37 +40,38 @@ fotografije:
   autor: Pexels / Kelly
 - fajl: beograd-dunav.jpg
   kljucne:
-  - beograd
   - dunav
-  - grad
-  - gradjevin
   - urbanizam
   - budzet grada
-  - projekat
+  kljucne_naslov:
+  - beograd
   autor: Pexels / Kelly
 - fajl: beograd-ada.jpg
   kljucne:
   - saobracaj
-  - most
   - infrastruktur
   - autoput
-  - aerodrom
-  - let
-  - avio
-  - linij
+  - na mostu
+  - mostovi
+  - novi most
+  - novog mosta
   autor: Pexels / Boris Hamer
 - fajl: beograd-tvrdjava.jpg
   kljucne:
-  - beograd
   - kalemegdan
+  - beogradska tvrdjava
+  - beogradske tvrdjave
+  - beogradskoj tvrdjavi
   - turizam
-  - kultura
-  - istorij
+  kljucne_naslov:
+  - beograd
   autor: Pexels / Boris Hamer
 - fajl: beograd-neboderi.jpg
   kljucne:
   - nekretnin
-  - stan
+  - stanovi
+  - stanova
+  - stambe
   - gradjevin
   - investicij
   - beograd na vodi
@@ -84,18 +80,16 @@ fotografije:
   autor: Pexels / Nikola Kojević
 - fajl: beograd-zgrada.jpg
   kljucne:
-  - beograd
   - institucij
-  - zgrada
-  - uprava
   - agencij
+  kljucne_naslov:
+  - beograd
   autor: Pexels / Necip Duman
 - fajl: beograd-fasada.jpg
   kljucne:
-  - beograd
-  - zgrada
-  - grad
   - stanovanje
+  kljucne_naslov:
+  - beograd
   autor: Pexels / Zehra Aynacı
 - fajl: izjava-mediji.jpg
   kljucne: []      # nepoznata žena: ne bira se automatski (P10, Daniel 23.12.2026), slika ostaje u banci
@@ -456,9 +450,12 @@ fotografije:
   - izgradnj
   - infrastruktur
   - deonic
-  - most
   - rekonstrukcij
   - izvodjac
+  - na mostu
+  - mostovi
+  - novi most
+  - novog mosta
   autor: Wikimedia Commons / Hurolemre / CC-BY-SA-4.0
 - fajl: autoput.jpg
   kljucne:
@@ -530,12 +527,13 @@ fotografije:
 - fajl: beograd-reka.jpg
   kljucne:
   - kalemegdan
-  - tvrdjav
+  - beogradska tvrdjava
+  - beogradske tvrdjave
+  - beogradskoj tvrdjavi
   - usce
   - dunav
-  - sava
+  - na savi
   - setalis
-  - turist
   autor: Wikimedia Commons / Bybbisch94, Christian Gebhardt / CC-BY-SA-4.0
 - fajl: suma.jpg
   kljucne:
@@ -1336,6 +1334,101 @@ fotografije:
   - izborni zapisnik rečice požega
   autor: "Prestonica, zapisnik: RIK"
   samo_domace: true
+- fajl: baric-ulica.jpg
+  kljucne:
+  - baric
+  autor: "Wikimedia Commons / Dungodung / CC BY-SA 3.0 (arhiva 2014)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Bari%C4%8D%2C_Ulica%2C_01.jpg"
+- fajl: baric-vazduh.jpg
+  kljucne:
+  - baric
+  - prva iskra
+  - prvoj iskri
+  - prve iskre
+  autor: "Wikimedia Commons / Bjoertvedt / CC BY-SA 4.0 (arhiva 2015)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg"
+- fajl: niska-tvrdjava.jpg
+  kljucne:
+  - niska tvrdjava
+  - niske tvrdjave
+  - niskoj tvrdjavi
+  - nisku tvrdjavu
+  autor: "Wikimedia Commons / Mickey Mystique / CC BY-SA 3.0"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Ni%C5%A1ka_tvr%C4%91ava,_Ni%C5%A1,_Srbija,_058.JPG"
+- fajl: stadion-partizana.jpg
+  kljucne:
+  - fk partizan
+  - stadion partizana
+  - stadionu partizana
+  autor: "Wikimedia Commons / Mister No / CC BY 3.0"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Stadion_Partizana_-_panoramio.jpg"
+- fajl: stadion-vojvodine.jpg
+  kljucne:
+  - fk vojvodina
+  - stadion karadjordje
+  autor: "Wikimedia Commons / Jeca22 / CC BY-SA 4.0 (arhiva 2024)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Stadion_FK_%22Kara%C4%91or%C4%91e%22_u_Novom_Sadu.jpg"
+- fajl: beogradska-arena-2.jpg
+  kljucne:
+  - beogradska arena
+  - beogradskoj areni
+  - arena u beogradu
+  - evroliga u beogradu
+  - kosarkaski savez srbije
+  autor: "Wikimedia Commons / Jaimrsilva / CC BY-SA 4.0"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Beogradska_Arena_Stadium.jpg"
+- fajl: rukomet-hala.jpg
+  kljucne: []
+  autor: "Wikimedia Commons / Марко Станојевић / CC BY 4.0"
+  ilustracija: true
+  izvor: "https://commons.wikimedia.org/wiki/File:RK_Radni%C4%8Dki_Kragujevac_-_RK_Partizan_(2).jpg"
+- fajl: odbojka-lopta.jpg
+  kljucne: []
+  autor: "Wikimedia Commons / Shixart1985 / CC BY 2.0"
+  ilustracija: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Vibrant_volleyball_resting_on_lush_green_grass.jpg"
+- fajl: vaterpolo-lopta.jpg
+  kljucne: []
+  autor: "Wikimedia Commons / Sean Fornelli / CC BY-SA 2.0"
+  ilustracija: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Water_polo_ball_on_water.jpg"
+- fajl: boks-rukavice.jpg
+  kljucne: []
+  autor: "Wikimedia Commons / Kerelin Molina / javno vlasništvo"
+  ilustracija: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Black_boxing_gloves.jpg"
+- fajl: hokej-led.jpg
+  kljucne: []
+  autor: "Wikimedia Commons / spaceman117 / CC BY 3.0"
+  ilustracija: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Hockey_Game_Spartak-Vojvodina_-_panoramio.jpg"
+- fajl: fudbal-stadion.jpg
+  kljucne: []
+  autor: "Unsplash / Vienna Reyes"
+  ilustracija: true
+  izvor: "https://unsplash.com/@viennachanges"
+- fajl: kosarka-lopta.jpg
+  kljucne: []
+  autor: "Unsplash / Markus Spiske"
+  ilustracija: true
+  izvor: "https://unsplash.com/@markusspiske"
+- fajl: tenis-teren.jpg
+  kljucne: []
+  autor: "Unsplash / Moises Alex"
+  ilustracija: true
+  izvor: "https://unsplash.com/@arnok"
 rezerva:
   politika: skupstina.jpg
   ekonomija: finansije-tim.jpg
@@ -1343,5 +1436,5 @@ rezerva:
   svet: svet-planeta.jpg
   hronika: policija-srbija.jpg
   kultura: beograd-tvrdjava.jpg
-  sport: beograd-ada.jpg
+  sport: svet-planeta.jpg
   analiza: pisaca-masina.jpg
