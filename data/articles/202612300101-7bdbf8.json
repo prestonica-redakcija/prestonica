@@ -38,7 +38,7 @@
   "kakvo će biti vreme danas"
  ],
  "published": "2026-12-30T00:01:31.417258+00:00",
- "updated": "2026-12-30T23:40:18.366316+00:00",
+ "updated": "2026-12-30T23:55:07.294806+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -273,6 +273,12 @@
    "url": "https://nova.rs/magazin/vremenska-prognoza/u-srbiji-danas-oblacno-i-relativno-toplo/",
    "title": "U Srbiji danas oblačno i relativno toplo",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/danas-oblacno-i-relativno-toplo-drustvovestisrbijaprognoza/",
+   "title": "Danas oblačno i relativno toplo DruštvoVestiSrbijaPrognoza",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -314,7 +320,8 @@
   "Global fokus: Kako je svet video Srbiju u 2026. godini (30.12.2026)",
   "Nova bura na RTS-u: Deo zaposlenih udario na rukovodstvo, ovo su svi detalji",
   "Od cene zlata do Odiseje: Šta je svet najviše pretraživao u 2026. godini",
-  "U Srbiji danas oblačno i relativno toplo"
+  "U Srbiji danas oblačno i relativno toplo",
+  "Danas oblačno i relativno toplo DruštvoVestiSrbijaPrognoza"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -350,7 +357,7 @@
    }
   }
  },
- "novo_od_pisanja": 0,
+ "novo_od_pisanja": 1,
  "boost": 1.6,
  "prepisano": "2026-12-30T23:40:18.366316+00:00",
  "verzija": 7

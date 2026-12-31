@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://beta.rs/content/258363-vremenska-prognoza-za-subotu-26-decembar-oblacno-temperatura-do-devet-stepeni": "2026-12-25T23:40:39.576720+00:00",
-  "https://www.kurir.rs/vesti/beograd/10202927/izmene-linija-javnog-prevoza-novi-beograd-radovi": "2026-12-25T23:40:39.576720+00:00",
   "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-temperatura-do-devet-stepeni/": "2026-12-25T23:55:33.006333+00:00",
   "https://www.telegraf.rs/vesti/srbija/4458533-linija-19-menja-trasu-do-30-marta-naredne-godine": "2026-12-25T23:55:33.006333+00:00",
   "https://www.kurir.rs/vesti/beograd/10202887/tender-za-popravku-saobracajnih-povrsina-u-beogradu": "2026-12-26T00:10:53.933624+00:00",
@@ -8336,7 +8334,10 @@
   "https://www.b92.net/sport/kosarka/euroleague/298062/sekulic-posle-debakla-od-efesa/vest": "2026-12-30T23:40:18.366316+00:00",
   "https://www.kurir.rs/vesti/srbija/10207164/produzeno-grejanje-u-loznici-za-novu-godinu-i-bozic-da-li-ce-poskupeti-u-2027": "2026-12-30T23:40:18.366316+00:00",
   "https://www.kurir.rs/vesti/srbija/10207372/cena-igracaka-za-paketice-u-vranju": "2026-12-30T23:40:18.366316+00:00",
-  "https://www.youtube.com/watch?v=1Cc1EGCVEVo": "2026-12-30T23:40:18.366316+00:00"
+  "https://www.youtube.com/watch?v=1Cc1EGCVEVo": "2026-12-30T23:40:18.366316+00:00",
+  "https://www.danas.rs/vesti/drustvo/danas-oblacno-i-relativno-toplo-drustvovestisrbijaprognoza/": "2026-12-30T23:55:07.294806+00:00",
+  "https://www.kurir.rs/zabava/pop-kultura/10206855/mik-dzeger-u-84-godini-trci-i-plese-na-sceni": "2026-12-30T23:55:07.294806+00:00",
+  "https://nova.rs/sport/fudbal/junajted-opet-pobedjuje-i-bezi-sa-dna-arsenal-se-ucvrstio-na-vrhu-mocne-partije-celsija-i-liverpula/": "2026-12-30T23:55:07.294806+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8344,12 +8345,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-30T07:25+00:00",
-   "novih": 9,
-   "ukupno": 18319,
-   "sekundi": 558.1
-  },
   {
    "vreme": "2026-12-30T07:43+00:00",
    "novih": 8,
@@ -8703,6 +8698,12 @@
    "novih": 3,
    "ukupno": 18738,
    "sekundi": 586.9
+  },
+  {
+   "vreme": "2026-12-31T00:02+00:00",
+   "novih": 1,
+   "ukupno": 18739,
+   "sekundi": 476.7
   }
  ],
  "licnosti_foto": {
@@ -9879,26 +9880,6 @@
    "skip": false,
    "viewers": null,
    "slug": "zasto-bakarec-kaze-da-je-na-izborima-pobedio-aleksandar-thhamgkpskg"
-  },
-  {
-   "id": "0a5BGVURuUI",
-   "title": "Milan Ćulibrk o EXPO 2027: „Na uloženi dinar za 14 godina dobijamo taman dinar“",
-   "naslov": "Milan Ćulibrk o EXPO 2027: „Na uloženi dinar za 14 godina dobijamo taman dinar“",
-   "kanal": "Prestonica",
-   "published": "2026-12-29T11:52:04+00:00",
-   "thumb": "https://i.ytimg.com/vi/0a5BGVURuUI/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Urednik ekonomije u nedeljniku Radar Milan Ćulibrk doveo je u pitanje računicu po kojoj je EXPO 2027 isplativ za državu, na zajedničkoj sednici pet skupštinskih odbora.",
-   "tekst": [
-    "Urednik ekonomije u nedeljniku Radar Milan Ćulibrk doveo je u pitanje računicu po kojoj je EXPO 2027 isplativ za državu, na zajedničkoj sednici pet skupštinskih odbora. On tvrdi da pravi troškovi dostižu 3,8 milijardi evra, koliko iznosi i ukupan projektovani prihod. Prema izveštaju o kome se raspravlja, javna ulaganja su oko dve milijarde evra.",
-    "Izvor: prenos Narodne skupštine Republike Srbije, 29. decembar 2026."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "milan-culibrk-o-expo-2027-na-ulozeni-dinar-za-14-godina-0a5bgvuruui"
   },
   {
    "id": "N2RTMEyWdos",
@@ -11590,6 +11571,26 @@
    "skip": true
   },
   {
+   "id": "0a5BGVURuUI",
+   "title": "Milan Ćulibrk o EXPO 2027: „Na uloženi dinar za 14 godina dobijamo taman dinar“",
+   "naslov": "Milan Ćulibrk o EXPO 2027: „Na uloženi dinar za 14 godina dobijamo taman dinar“",
+   "kanal": "Prestonica",
+   "published": "2026-12-29T11:52:04+00:00",
+   "thumb": "https://i.ytimg.com/vi/0a5BGVURuUI/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Urednik ekonomije u nedeljniku Radar Milan Ćulibrk doveo je u pitanje računicu po kojoj je EXPO 2027 isplativ za državu, na zajedničkoj sednici pet skupštinskih odbora.",
+   "tekst": [
+    "Urednik ekonomije u nedeljniku Radar Milan Ćulibrk doveo je u pitanje računicu po kojoj je EXPO 2027 isplativ za državu, na zajedničkoj sednici pet skupštinskih odbora. On tvrdi da pravi troškovi dostižu 3,8 milijardi evra, koliko iznosi i ukupan projektovani prihod. Prema izveštaju o kome se raspravlja, javna ulaganja su oko dve milijarde evra.",
+    "Izvor: prenos Narodne skupštine Republike Srbije, 29. decembar 2026."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "milan-culibrk-o-expo-2027-na-ulozeni-dinar-za-14-godina-0a5bgvuruui"
+  },
+  {
    "id": "p2_JV2B6ebw",
    "title": "Aleksić: Pred nama je uspostavljanje novog sistema i vraćanje države narodu",
    "kanal": "Narodni pokret Srbije",
@@ -12209,7 +12210,7 @@
    },
    "crtars": {
     "since_id": "2137843262925009372",
-    "t": 1798670606.1214473
+    "t": 1798674977.6740096
    },
    "veceivan": {
     "since_id": "2138085064403759615",
@@ -12233,11 +12234,11 @@
    },
    "tvnova_s": {
     "since_id": "2138378669668139211",
-    "t": 1798670606.1214473
+    "t": 1798674977.6740096
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1798670606.1214473
+    "t": 1798674977.6740096
    },
    "srdjan_nogo": {
     "since_id": "2137690950587580718",
@@ -12249,11 +12250,11 @@
    },
    "etfblokada": {
     "since_id": "2137625660525072507",
-    "t": 1798670606.1214473
+    "t": 1798674977.6740096
    },
    "nastraninaroda": {
     "since_id": "2138332297338253435",
-    "t": 1798670606.1214473
+    "t": 1798674977.6740096
    },
    "bcenzure": {
     "since_id": "2138365001387667641",
@@ -25031,270 +25032,6 @@
   "t:putevi srbije": {
    "t": 1798525462.5259674,
    "items": []
-  },
-  "medij:https://kossev.info/nastavljena-akcija-tisina-u-kojoj-je-uhapsen-i-bivsi-ministar-haracija-jos-sedmoro-uhapsenih-zaplenjeni-narkotici-i-novac/": {
-   "t": 1798069239.5265028,
-   "k": null
-  },
-  "t:akcija tisina": {
-   "t": 1798069239.8058822,
-   "items": []
-  },
-  "medij:https://www.b92.net/sport/kosarka/euroleague/296242/cima-moneke-posle-pobede/vest": {
-   "t": 1798069262.0126479,
-   "k": null
-  },
-  "medij:https://sportklub.rs/kosarka/euroleague/makabi-u-beogradu-upisao-petu-pobedu-laso-pod-pritiskom/": {
-   "t": 1798069275.740407,
-   "k": null
-  },
-  "t:anadolu efes": {
-   "t": 1798069276.638043,
-   "items": [
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Anadolu_Efes_Euroleague_20260929_%282%29.JPG/1920px-Anadolu_Efes_Euroleague_20260929_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 7008,
-     "h": 4672,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_Euroleague_20260929_(2).JPG",
-     "naslov": "Anadolu Efes Euroleague 20260929 (2).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Anadolu_Efes_vs_Be%C5%9Fikta%C5%9F_MB_TBSL_20260927_%281%29.JPG/1920px-Anadolu_Efes_vs_Be%C5%9Fikta%C5%9F_MB_TBSL_20260927_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_Be%C5%9Fikta%C5%9F_MB_TBSL_20260927_(1).JPG",
-     "naslov": "Anadolu Efes vs Beşiktaş MB TBSL 20260927 (1).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Anadolu_Efes_vs_KK_Partizan_EuroLeague_20261215_%284%29.JPG/1920px-Anadolu_Efes_vs_KK_Partizan_EuroLeague_20261215_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_KK_Partizan_EuroLeague_20261215_(4).JPG",
-     "naslov": "Anadolu Efes vs KK Partizan EuroLeague 20261215 (4).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Anadolu_Efes_Euroleague_20261113_%283%29.JPG/1920px-Anadolu_Efes_Euroleague_20261113_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 7008,
-     "h": 4672,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_Euroleague_20261113_(3).JPG",
-     "naslov": "Anadolu Efes Euroleague 20261113 (3).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%2814%29.JPG/1920px-Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%2814%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_(14).JPG",
-     "naslov": "Fenerbahçe Basketbol vs Anadolu Efes TBSL 20261115 (14).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%285%29.JPG/1920px-Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_(5).JPG",
-     "naslov": "Fenerbahçe Basketbol vs Anadolu Efes TBSL 20261115 (5).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%2822%29.JPG/1920px-Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%2822%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 7008,
-     "h": 4672,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_(22).JPG",
-     "naslov": "Fenerbahçe Basketbol vs Anadolu Efes TBSL 20261115 (22).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Anadolu_Efes_vs_KK_Partizan_EuroLeague_20261215_%285%29.JPG/1920px-Anadolu_Efes_vs_KK_Partizan_EuroLeague_20261215_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_KK_Partizan_EuroLeague_20261215_(5).JPG",
-     "naslov": "Anadolu Efes vs KK Partizan EuroLeague 20261215 (5).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Anadolu_Efes_vs_Be%C5%9Fikta%C5%9F_MB_TBSL_20260927_%284%29.JPG/1920px-Anadolu_Efes_vs_Be%C5%9Fikta%C5%9F_MB_TBSL_20260927_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_Be%C5%9Fikta%C5%9F_MB_TBSL_20260927_(4).JPG",
-     "naslov": "Anadolu Efes vs Beşiktaş MB TBSL 20260927 (4).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Anadolu_Efes_vs_Denizli_Basket_TBSL_20261011_%289%29.JPG/1920px-Anadolu_Efes_vs_Denizli_Basket_TBSL_20261011_%289%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 7008,
-     "h": 4672,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_Denizli_Basket_TBSL_20261011_(9).JPG",
-     "naslov": "Anadolu Efes vs Denizli Basket TBSL 20261011 (9).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%288%29.JPG/1920px-Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%288%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 7008,
-     "h": 4672,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_(8).JPG",
-     "naslov": "Fenerbahçe Basketbol vs Anadolu Efes TBSL 20261115 (8).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Anadolu_Efes_vs_Denizli_Basket_TBSL_20261011_%282%29.JPG/1920px-Anadolu_Efes_vs_Denizli_Basket_TBSL_20261011_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_Denizli_Basket_TBSL_20261011_(2).JPG",
-     "naslov": "Anadolu Efes vs Denizli Basket TBSL 20261011 (2).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Anadolu_Efes_vs_Virtus_Pallacanestro_Bologna_Euroleague_20261113_%282%29.JPG/1920px-Anadolu_Efes_vs_Virtus_Pallacanestro_Bologna_Euroleague_20261113_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_Virtus_Pallacanestro_Bologna_Euroleague_20261113_(2).JPG",
-     "naslov": "Anadolu Efes vs Virtus Pallacanestro Bologna Euroleague 20261113 (2).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%2827%29.JPG/1920px-Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%2827%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 7008,
-     "h": 4672,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_(27).JPG",
-     "naslov": "Fenerbahçe Basketbol vs Anadolu Efes TBSL 20261115 (27).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Anadolu_Efes_vs_Denizli_Basket_TBSL_20261011_%287%29.JPG/1920px-Anadolu_Efes_vs_Denizli_Basket_TBSL_20261011_%287%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 7008,
-     "h": 4672,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_Denizli_Basket_TBSL_20261011_(7).JPG",
-     "naslov": "Anadolu Efes vs Denizli Basket TBSL 20261011 (7).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Anadolu_Efes_vs_Virtus_Pallacanestro_Bologna_Euroleague_20261113_%2813%29.JPG/1920px-Anadolu_Efes_vs_Virtus_Pallacanestro_Bologna_Euroleague_20261113_%2813%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_Virtus_Pallacanestro_Bologna_Euroleague_20261113_(13).JPG",
-     "naslov": "Anadolu Efes vs Virtus Pallacanestro Bologna Euroleague 20261113 (13).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Anadolu_Efes_Euroleague_20261215_%281%29.JPG/1920px-Anadolu_Efes_Euroleague_20261215_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 7008,
-     "h": 4672,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_Euroleague_20261215_(1).JPG",
-     "naslov": "Anadolu Efes Euroleague 20261215 (1).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%2818%29.JPG/1920px-Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_%2818%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 7008,
-     "h": 4672,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_Basketbol_vs_Anadolu_Efes_TBSL_20261115_(18).JPG",
-     "naslov": "Fenerbahçe Basketbol vs Anadolu Efes TBSL 20261115 (18).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Anadolu_Efes_vs_Virtus_Pallacanestro_Bologna_Euroleague_20261113_%2812%29.JPG/1920px-Anadolu_Efes_vs_Virtus_Pallacanestro_Bologna_Euroleague_20261113_%2812%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_vs_Virtus_Pallacanestro_Bologna_Euroleague_20261113_(12).JPG",
-     "naslov": "Anadolu Efes vs Virtus Pallacanestro Bologna Euroleague 20261113 (12).JPG"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Anadolu_Efes_TBSL_20261011_%283%29.JPG/1920px-Anadolu_Efes_TBSL_20261011_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 4672,
-     "h": 7008,
-     "god": 2026,
-     "credit": "Wikimedia Commons / User:Zafer / CC BY-SA 4.0",
-     "link": "https://commons.wikimedia.org/wiki/File:Anadolu_Efes_TBSL_20261011_(3).JPG",
-     "naslov": "Anadolu Efes TBSL 20261011 (3).JPG"
-    }
-   ]
-  },
-  "fokus:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Anadolu_Efes_Euroleague_20260929_%282%29.JPG/1920px-Anadolu_Efes_Euroleague_20260929_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
-   "t": 1798069277.1721234,
-   "f": [
-    0.557,
-    0.603
-   ]
-  },
-  "kvalitet:https://images.unsplash.com/photo-1794354928434-eb22441c90d9?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8b2lsJTIwdGFua2VyJTIwUGVyc2lhbiUyMEd1bGZ8ZW58MXwwfHx8MTc5ODA2OTI4OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798069288.9871035,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 1004.5,
-    "razlog": ""
-   }
-  },
-  "fokus:https://images.unsplash.com/photo-1794354928434-eb22441c90d9?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8b2lsJTIwdGFua2VyJTIwUGVyc2lhbiUyMEd1bGZ8ZW58MXwwfHx8MTc5ODA2OTI4OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798069289.0887423,
-   "f": null
-  },
-  "medij:https://informer.rs/politika/vesti/1181203/marija-vasic-cedomir-kokanovic": {
-   "t": 1798069310.2934494,
-   "k": null
-  },
-  "medij:https://informer.rs/politika/vesti/1181223/informer-tv-ana-brnabic": {
-   "t": 1798070053.7472286,
-   "k": {
-    "src": "https://informer.rs/data/images/2026-12-24/1491389_ivsc1085_f.JPG",
-    "autor": "Nemanja IvšIć",
-    "opis": "Oni su jadna deca, prevarena, vetirali su Šoškića dva puta, ali...\": Ana Brnabić raskrinkala šta je nova vlast uradila studentima Nemanja IvšIć"
-   }
-  },
-  "medij-oko:202612240039-5d8d7c:https://informer.rs/data/images/2026-12-24/1491389_ivsc1085_f.JPG": {
-   "t": 1798070056.255504,
-   "o": {
-    "prikazuje_dogadjaj": true,
-    "logo_ili_snimak_ekrana": false,
-    "osetljivo": false,
-    "lice_u_prvom_planu": false
-   }
-  },
-  "kvalitet:https://informer.rs/data/images/2026-12-24/1491389_ivsc1085_f.JPG": {
-   "t": 1798070056.989988,
-   "q": {
-    "ok": true,
-    "w": 1200,
-    "h": 600,
-    "ostrina": 262.2,
-    "razlog": ""
-   }
-  },
-  "fokus:https://informer.rs/data/images/2026-12-24/1491389_ivsc1085_f.JPG": {
-   "t": 1798070058.004464,
-   "f": [
-    0.581,
-    0.261
-   ]
-  },
-  "medij:https://www.kurir.rs/region/severna-makedonija/10200940/mickoski-razgovarao-sa-predstavnicima-makedonsko-srpskog-biznis-kluba": {
-   "t": 1798070064.6478984,
-   "k": null
   },
   "medij:https://www.b92.net/sport/kosarka/euroleague/296234/izjave-monekea-dzonsa-navara-i-perasovica-posle-zvezda-baskonija/vest": {
    "t": 1798070951.8143358,
@@ -68664,6 +68401,24 @@
   "medij:https://www.kurir.rs/vesti/srbija/10207164/produzeno-grejanje-u-loznici-za-novu-godinu-i-bozic-da-li-ce-poskupeti-u-2027": {
    "t": 1798674102.1006129,
    "k": null
+  },
+  "medij:https://www.telegraf.rs/vesti/jugosfera/4461134-otkriven-identitet-muskarca-cije-je-telo-pronadjeno-u-podgorici-policija-sumnja-na-nasilnu-smrt": {
+   "t": 1798674893.3839035,
+   "k": null
+  },
+  "kvalitet:https://images.unsplash.com/photo-1486286701208-1d58e9338013?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8UHJlbWllciUyMExlYWd1ZSUyMGZvb3RiYWxsJTIwbWF0Y2h8ZW58MXwwfHx8MTc5ODY3NDk2N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798674968.0953238,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 933,
+    "ostrina": 237.4,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1486286701208-1d58e9338013?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8UHJlbWllciUyMExlYWd1ZSUyMGZvb3RiYWxsJTIwbWF0Y2h8ZW58MXwwfHx8MTc5ODY3NDk2N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798674968.200502,
+   "f": null
   }
  },
  "x_objave": {
@@ -85906,6 +85661,15 @@
    "t": 1798674196.463812,
    "ok": true,
    "foto": null
+  },
+  "Markus Rašford": {
+   "ime": "Markus Rašford",
+   "uloga": "fudbaler Mančester junajteda",
+   "oblast": "sport",
+   "wd": "",
+   "t": 1798675035.350128,
+   "ok": true,
+   "foto": null
   }
  },
  "ankete": [
@@ -86856,7 +86620,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2026-12-30T23:43:17.672801+00:00",
+  "provereno": "2026-12-30T23:57:16.371327+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
