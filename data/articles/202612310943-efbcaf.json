@@ -9,6 +9,7 @@
   "Glavaš je novinarima rekao da je iz preduzeća „Eko – Dunav“, koje se nalazi u „crvenoj zoni“ Bariča, izvučeno oko dva miliona litara naftnih derivata i da će se te aktivnosti nastaviti, navodi Danas.",
   "Prema njegovim rečima, ulaz građanima na područje cele „crvene zone“ ni danas nije dozvoljen, i to po odluci Tužilaštva. Glavaš je dodao da se istražne radnje nastavljaju.",
   "Kako je naveo, radi se i na osposobljavanju vodovodne i elektro mreže, kao i na odnošenju šuta iz Bariča.",
+  "Štetu na imovini prijavilo je 4.600 stanovnika Bariča i okolnih naselja, a komisija za procenu štete do sada je obišla 2.429 objekata, rekao je Glavaš, prenosi N1.",
   "Do eksplozije u fabrici „Prva iskra“ u Bariču došlo je 12. decembra. Prema navodima Danasa, veliki deo mesta je razoren, poginula je 21 osoba, a više od 1700 ljudi zatražilo je medicinsku pomoć."
  ],
  "tags": [
@@ -64,13 +65,20 @@
    "url": "https://beta.rs/content/258606-darko-glavas-nastavlja-se-sanacija-i-izvlacenje-derivata-u-baricu",
    "title": "Darko Glavaš: Nastavlja se sanacija i izvlačenje derivata u Bariču",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/two-million-liters-of-petroleum-products-removed-from-eko-dunav-facility-in-baric/",
+   "title": "Two million liters of petroleum products removed from Eko-Dunav facility in Baric",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Glavaš: Iz Eko – Dunava u Bariču izvučeno dva miliona litara derivata, nastavlja se sanacija mesta",
   "Glavaš: Iz preduzeća \"Eko Dunav\" kod Bariča izvučeno dva miliona litara naftnih derivata",
   "Glavaš: Iz preduzeća \"Eko Dunav\" kod Bariča izvučeno dva miliona litara naftnih derivata",
-  "Darko Glavaš: Nastavlja se sanacija i izvlačenje derivata u Bariču"
+  "Darko Glavaš: Nastavlja se sanacija i izvlačenje derivata u Bariču",
+  "Two million liters of petroleum products removed from Eko-Dunav facility in Baric"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -98,6 +106,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": -1000,
+ "boost": 1.24,
+ "zakljucano": true
 }

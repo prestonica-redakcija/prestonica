@@ -53,20 +53,21 @@
  "hidden": false,
  "score_at_pub": 2.525,
  "image": {
-  "src": "foto/vatrogasci-srbija.jpg",
-  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
+  "src": "https://images.unsplash.com/photo-1615461066159-fea0960485d5?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Ymxvb2QlMjBkb25hdGlvbnxlbnwxfDB8fHwxNzk1OTIyMDE0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Nguyễn Hiệp",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Sektor_za_vanredne_situacije_MUP_Srbije_Zastava_Daily.jpg",
+  "local": false,
+  "alt": "Davanje krvi, ilustracija",
+  "link": "https://unsplash.com/@hieptltb97",
+  "fokus": null,
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1035,
-   "ostrina": 3724.1,
+   "w": 1400,
+   "h": 800,
+   "ostrina": 294.5,
    "razlog": ""
-  },
-  "alt": "Zimska kampanja davanja krvi od 4. januara do 28. februara 2027, otvaraju Požarevac i Smederevo",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -75,5 +76,7 @@
   "t": "2026-12-31T11:32:03.267684+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

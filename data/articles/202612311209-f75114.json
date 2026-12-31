@@ -68,19 +68,21 @@
  "hidden": false,
  "score_at_pub": 4.429,
  "image": {
-  "src": "foto/protest-beograd.jpg",
-  "credit": "Wikimedia Commons / Emilija Knežević / CC BY 4.0",
+  "src": "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8cGhhcm1hY3klMjBtZWRpY2luZXMlMjBwYXRpZW50cyUyMGhvc3BpdGFsfGVufDF8MHx8fDE3OTYxMjkzNjh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Myriam Zilles",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "alt": "Lekovi, ilustracija",
+  "link": "https://unsplash.com/@myriamzilles",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1195,
-   "ostrina": 1998.9,
+   "w": 1400,
+   "h": 865,
+   "ostrina": 533.7,
    "razlog": ""
   },
-  "alt": "Apoteke Beograd: sindikat tvrdi da 100 miliona dinara iz rebalansa još nije stiglo, zaposleni bez pet plata",
-  "fokus": null
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -90,6 +92,7 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": -1000,
+ "boost": 1.16,
+ "zakljucano": true
 }

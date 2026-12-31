@@ -113,20 +113,21 @@
  "hidden": false,
  "score_at_pub": 3.285,
  "image": {
-  "src": "foto/hala-cair-nis.jpg",
-  "credit": "Wikimedia Commons / Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
+  "src": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8dGVubmlzJTIwcGxheWVyJTIwZm9yZWhhbmQlMjBtYXRjaHxlbnwxfDB8fHwxNzk4Njk5MjE0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Moises Alex",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Sportska_hala_%C4%8Cair.JPG",
-  "alt": "Srđan Đoković: članovi porodice koji su privremeno otišli vratiće se u Srbiju",
-  "fokus": null,
+  "local": false,
+  "alt": "Tenis, ilustracija",
+  "link": "https://unsplash.com/@arnok",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 1710.4,
+   "w": 1400,
+   "h": 933,
+   "ostrina": 649.6,
    "razlog": ""
-  }
+  },
+  "fokus": null,
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -136,8 +137,9 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
+ "novo_od_pisanja": -1000,
  "boost": 1.6,
  "prepisano": "2026-12-31T11:09:44.259735+00:00",
- "verzija": 2
+ "verzija": 2,
+ "zakljucano": true
 }

@@ -58,13 +58,24 @@
  "hidden": false,
  "score_at_pub": 2.493,
  "image": {
-  "src": "foto/ministarstvo-finansija-2.jpg",
-  "credit": "Wikimedia Commons / Fred Romero from Paris, France / CC BY 2.0 (arhiva 2018)",
+  "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8c3RhcnR1cCUyMHRlYW0lMjBvZmZpY2UlMjBsYXB0b3AlMjBpbnZlc3RtZW50fGVufDF8MHx8fDE3OTc5NTExMjl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Annie Spratt",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Beograd_-_Zgrada_Ministarstva_Finansija_Srbije_(43221948670).jpg",
-  "alt": "Servisi računara u Srbiji: 480 firmi i prihod od 402 miliona dinara, dobit pala na 28,6 miliona",
-  "fokus": null
+  "local": false,
+  "alt": "Rad na računarima, ilustracija",
+  "link": "https://unsplash.com/@anniespratt",
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 599.1,
+   "razlog": ""
+  },
+  "fokus": [
+   0.595,
+   0.114
+  ],
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -73,5 +84,7 @@
   "t": "2026-12-31T12:04:37.941597+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

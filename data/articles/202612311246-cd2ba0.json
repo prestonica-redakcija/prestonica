@@ -63,18 +63,11 @@
  "hidden": false,
  "score_at_pub": 3.915,
  "image": {
-  "src": "foto/beograd-hram.jpg",
-  "credit": "Pexels / Kelly",
+  "src": "foto/vlada-srbije-2.jpg",
+  "credit": "Wikimedia Commons / Radosław Botev / CC BY 3.0 pl (arhiva 2023)",
   "ilustracija": true,
   "local": true,
-  "fokus": null,
-  "kvalitet": {
-   "ok": true,
-   "w": 1400,
-   "h": 788,
-   "ostrina": 4617.2,
-   "razlog": ""
-  }
+  "alt": "Zgrada Vlade Srbije, arhiva"
  },
  "provera": [
   {
@@ -90,5 +83,7 @@
   "t": "2026-12-31T11:49:48.230915+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }
