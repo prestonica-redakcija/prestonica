@@ -40,7 +40,7 @@
   "kk crvena zvezda odlazak"
  ],
  "published": "2026-12-31T13:35:30.455652+00:00",
- "updated": "2026-12-31T15:48:17.025359+00:00",
+ "updated": "2026-12-31T16:06:04.063621+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -77,6 +77,18 @@
    "url": "https://meridiansport.rs/kosarka/boldvin-napustio-beograd-do-kraja-sezone-u-asvelu/",
    "title": "Boldvin napustio Beograd, do kraja sezone u Asvelu",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1686044/zvezda-oprostila-kosarkasa-posledenjeg-dana-2026",
+   "title": "Zvezda se oprostila od košarkaša posledenjeg dana 2026.",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/10207937/patrik-boldvin-novi-kosarkas-asvela",
+   "title": "SADA JE I ZVANIČNO! CRVENA ZVEZDA OSTALA BEZ IGRAČA! Tim sa Malog Kalemegdana se oglasio i oprostio od košarkaša!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -85,7 +97,9 @@
   "Evroligaš zvanično potvrdio: Doskorašnji košarkaš Crvene zvezde potpisao!",
   "Zvezda potvrdila: Poslali su igrača u evroligaša do kraja sezone",
   "Patrik Boldvin zvanično na pozajmici u Asvelu do kraja sezone",
-  "Boldvin napustio Beograd, do kraja sezone u Asvelu"
+  "Boldvin napustio Beograd, do kraja sezone u Asvelu",
+  "Zvezda se oprostila od košarkaša posledenjeg dana 2026.",
+  "SADA JE I ZVANIČNO! CRVENA ZVEZDA OSTALA BEZ IGRAČA! Tim sa Malog Kalemegdana se oglasio i oprostio od košarkaša!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -115,8 +129,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.4,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-31T14:56:30.812424+00:00",
  "verzija": 2
 }

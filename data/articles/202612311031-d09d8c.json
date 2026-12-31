@@ -40,7 +40,7 @@
   "koridori srbije moravski koridor"
  ],
  "published": "2026-12-31T09:31:58.695234+00:00",
- "updated": "2026-12-31T11:09:44.259735+00:00",
+ "updated": "2026-12-31T16:06:04.063621+00:00",
  "sources": [
   {
    "name": "N1",
@@ -125,6 +125,18 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/310700/danas-se-pusta-u-saobracaj-poslednja-deonica-moravskog-koridora-vrba-adrani/vest",
    "title": "Danas se pušta u saobraćaj poslednja deonica Moravskog koridora Vrba-Adrani",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/310700/pustena-u-saobracaj-i-poslednja-deonica-moravskog-koridora-vrba-adrani/vest",
+   "title": "Puštena u saobraćaj i poslednja deonica Moravskog koridora Vrba - Adrani",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4461491-pustena-u-saobracaj-i-poslednja-deonica-moravskog-koridora-vrba-adrani",
+   "title": "Puštena u saobraćaj i poslednja deonica Moravskog koridora Vrba-Adrani",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -141,7 +153,9 @@
   "MInistarstvo saobraćaja: Sutra u 16 časova biće puštena u saobraćaj poslednja deonica Moravskog koridora",
   "Potpuni završetak Moravskog koridora poslednjeg dana 2026. godine",
   "Završen Moravski koridor, Ministarstvo za sutra u 16 časova najavilo puštanje u saobraćaj poslednje deonice",
-  "Danas se pušta u saobraćaj poslednja deonica Moravskog koridora Vrba-Adrani"
+  "Danas se pušta u saobraćaj poslednja deonica Moravskog koridora Vrba-Adrani",
+  "Puštena u saobraćaj i poslednja deonica Moravskog koridora Vrba - Adrani",
+  "Puštena u saobraćaj i poslednja deonica Moravskog koridora Vrba-Adrani"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -169,7 +183,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": -1000,
- "boost": 1.16,
+ "novo_od_pisanja": -998,
+ "boost": 1.32,
  "zakljucano": true
 }
