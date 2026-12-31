@@ -42,17 +42,24 @@
   "južni liban danas"
  ],
  "published": "2026-12-31T19:25:15.799825+00:00",
- "updated": "2026-12-31T19:25:15.799825+00:00",
+ "updated": "2026-12-31T22:44:25.923668+00:00",
  "sources": [
   {
    "name": "Beta",
    "url": "https://beta.rs/content/258640-okoncan-mandat-mirovnih-snaga-un-u-libanu",
    "title": "Okončan mandat mirovnih snaga UN u Libanu",
    "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/svet/fokus/259081/unifil-se-povlaci-iz-libana-od-1-januara-2027/vest",
+   "title": "UNIFIL završava mandat, povlačenje iz Libana počinje sutra",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Okončan mandat mirovnih snaga UN u Libanu"
+  "Okončan mandat mirovnih snaga UN u Libanu",
+  "UNIFIL završava mandat, povlačenje iz Libana počinje sutra"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,5 +88,7 @@
   "n": 4,
   "info": {}
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
