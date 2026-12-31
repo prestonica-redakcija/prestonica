@@ -36,7 +36,7 @@
   "sajber napad banka podaci klijenata"
  ],
  "published": "2026-12-30T10:23:02.243692+00:00",
- "updated": "2026-12-30T10:52:57.701847+00:00",
+ "updated": "2026-12-31T13:35:30.455652+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -55,12 +55,19 @@
    "url": "https://www.tanjug.rs/ekonomija/svet/310629/belgijske-i-holandske-banke-drugi-dan-bez-pristupa-onlajn-uslugama/vest",
    "title": "Belgijske i holandske banke drugi dan bez pristupa onlajn uslugama",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/310994/holandska-centralna-banka-naglo-povecan-broj-sajberincidenata-u-bankama/vest",
+   "title": "Holandska centralna banka: Naglo povećan broj sajberincidenata u bankama",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "UDAR NA BANKARSKI SISTEM NA MALTI: Najveća banka treći dan u blokadi, oglasila se i Evropska centralna banka sa hitnim upozorenjem",
   "Najveća banka na Malti obustavila onlajn usluge treći dan zaredom zbog sajbernapada",
-  "Belgijske i holandske banke drugi dan bez pristupa onlajn uslugama"
+  "Belgijske i holandske banke drugi dan bez pristupa onlajn uslugama",
+  "Holandska centralna banka: Naglo povećan broj sajberincidenata u bankama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,6 +95,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
