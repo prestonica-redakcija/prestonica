@@ -38,7 +38,7 @@
   "zdravstvene knjižice overa zastava"
  ],
  "published": "2026-12-31T09:01:41.977964+00:00",
- "updated": "2026-12-31T11:09:44.259735+00:00",
+ "updated": "2026-12-31T13:05:29.302400+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -63,13 +63,27 @@
    "url": "https://www.danas.rs/vesti/ekonomija/izvrsni-odbor-zastava-oruzje-ad-ulozen-napor-da-se-stabilizuju-finansijski-tokovi/",
    "title": "Izvršni odbor Zastava oružje AD: Uložen napor da se stabilizuju finansijski tokovi",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/310980/zastava-oruzje-obezbedili-smo-sredstva-za-isplatu-zaostalih-obaveza/vest",
+   "title": "Zastava oružje: Obezbedili smo sredstva za isplatu zaostalih obaveza",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4461402-oglasila-se-zastava-oruzje-obezbedjena-sredstva-za-isplatu-zaostalih-zarada",
+   "title": "Oglasila se Zastava oružje: Obezbeđena sredstva za isplatu zaostalih zarada",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Dalji koraci protesta kragujevačkih oružara u Novoj godini zavisiće od overe zdravstvenih knjižica i dinamike isplate zarada",
   "Zastava oružje: Stekli se uslovi za isplatu zaostalih plata i overu zdravstvenih knjižica",
   "Zastava oružje: Stekli se uslovi za isplatu novembarske plate i overu zdravstvenih knjižica, akontacija 5. januara",
-  "Izvršni odbor Zastava oružje AD: Uložen napor da se stabilizuju finansijski tokovi"
+  "Izvršni odbor Zastava oružje AD: Uložen napor da se stabilizuju finansijski tokovi",
+  "Zastava oružje: Obezbedili smo sredstva za isplatu zaostalih obaveza",
+  "Oglasila se Zastava oružje: Obezbeđena sredstva za isplatu zaostalih zarada"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,7 +111,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": -1000,
- "boost": 1.16,
+ "novo_od_pisanja": -998,
+ "boost": 1.32,
  "zakljucano": true
 }

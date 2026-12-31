@@ -45,7 +45,7 @@
   "sns bojkot izbora"
  ],
  "published": "2026-12-30T21:49:21.639061+00:00",
- "updated": "2026-12-31T06:23:48.264626+00:00",
+ "updated": "2026-12-31T13:05:29.302400+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -64,12 +64,19 @@
    "url": "https://informer.rs/politika/vesti/1182989/aleksandar-vucic-nova-godina-cestitka",
    "title": "Vučić uputio novogodišnju poruku građanima Srbije - Ovo svi morate da vidite",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/vlada-srbije-uputila-gradjanima-novogodisnju-cestitku/",
+   "title": "Vlada Srbije uputila građanima novogodišnju čestitku",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vučić: Kakvu će politiku da vode predstavnici vlasti ne znaju ni građani ni ta vlast",
   "Vučić: Studentska lista se izjasnila protiv plenuma; na delu formiranje novog DOS-a",
-  "Vučić uputio novogodišnju poruku građanima Srbije - Ovo svi morate da vidite"
+  "Vučić uputio novogodišnju poruku građanima Srbije - Ovo svi morate da vidite",
+  "Vlada Srbije uputila građanima novogodišnju čestitku"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -120,5 +127,6 @@
   }
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -999,
+ "boost": 1.08
 }

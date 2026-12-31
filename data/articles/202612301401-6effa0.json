@@ -36,7 +36,7 @@
   "zlatibor vesti danas"
  ],
  "published": "2026-12-30T13:01:57.580867+00:00",
- "updated": "2026-12-31T12:49:07.441427+00:00",
+ "updated": "2026-12-31T13:05:29.302400+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -97,6 +97,24 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4461400-uhapseni-nislije-zbog-paljenja-lokala-na-zlatiboru-sumnja-se-da-su-doputovali-samo-da-bi-izazvali-pozar",
    "title": "Uhapšeni Nišlije zbog paljenja lokala na Zlatiboru: Sumnja se da su doputovali samo da bi izazvali požar",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10207786/uhapseni-osumnjiceni-za-izazivanje-pozara-u-vendomu-na-zlatiboru",
+   "title": "UHAPŠENE NIŠLIJE ZBOG POŽARA U POZNATOM KLUBU NA ZLATIBORU: Ubacili Molotovljev koktel u objekat, pričinjena ogromna šteta",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/uhapsene-nislije-zbog-paljenja-lokala-na-zlatiboru-sumnja-se-da-su-doputovali-samo-da-bi-izazvali-pozar/",
+   "title": "Uhapšene Nišlije zbog paljenja lokala na Zlatiboru: Sumnja se da su doputovali samo da bi izazvali požar",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/uhapsena-dvojica-nislija-zbog-paljenja-ugostiteljskog-objekta-na-zlatiboru/",
+   "title": "Drama u Kikindi: Izgoreo deo poznatog kluba, vlasnik tvrdi da su bačeni Molotovljevi kokteli FOTO",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -109,7 +127,10 @@
   "Dramatična noć u Kikindi: Izgoreo deo poznatog kluba, vlasnik tvrdi da su bačeni Molotovljevi kokteli",
   "Na Novom Zelandu dočekana Nova godina",
   "Na Novom Zelandu uz okupljanja i vatromete dočekana Nova godina",
-  "Uhapšeni Nišlije zbog paljenja lokala na Zlatiboru: Sumnja se da su doputovali samo da bi izazvali požar"
+  "Uhapšeni Nišlije zbog paljenja lokala na Zlatiboru: Sumnja se da su doputovali samo da bi izazvali požar",
+  "UHAPŠENE NIŠLIJE ZBOG POŽARA U POZNATOM KLUBU NA ZLATIBORU: Ubacili Molotovljev koktel u objekat, pričinjena ogromna šteta",
+  "Uhapšene Nišlije zbog paljenja lokala na Zlatiboru: Sumnja se da su doputovali samo da bi izazvali požar",
+  "Drama u Kikindi: Izgoreo deo poznatog kluba, vlasnik tvrdi da su bačeni Molotovljevi kokteli FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -138,6 +159,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -995,
- "boost": 1.4
+ "novo_od_pisanja": -992,
+ "boost": 1.6
 }
