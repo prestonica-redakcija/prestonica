@@ -34,7 +34,7 @@
   "hitna pomoć intervencije noćas"
  ],
  "published": "2026-12-31T05:24:39.622815+00:00",
- "updated": "2026-12-31T06:09:15.238108+00:00",
+ "updated": "2026-12-31T06:24:13.964426+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -47,11 +47,18 @@
    "url": "https://www.b92.net/info/hronika/298096/hitna-pomoc-u-bulevaru-vudroa-vilsona-nocas-lakse-povredjen-motociklista/vest",
    "title": "Hitna pomoć: U Bulevaru Vudroa Vilsona noćas lakše povređen motociklista",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/beograd/10207378/saobracajna-nesreca-u-beogradu-lakse-povredjen-motociklista",
+   "title": "POVREĐEN MOTOCIKLISTA U BULEVARU VUDROA VILSONA: Oglasila se Hitna pomoć",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Motociklista lakše povređen u jedinoj saobraćajnoj nezgodi u Beogradu tokom noći",
-  "Hitna pomoć: U Bulevaru Vudroa Vilsona noćas lakše povređen motociklista"
+  "Hitna pomoć: U Bulevaru Vudroa Vilsona noćas lakše povređen motociklista",
+  "POVREĐEN MOTOCIKLISTA U BULEVARU VUDROA VILSONA: Oglasila se Hitna pomoć"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,6 +90,6 @@
   "n": 1,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

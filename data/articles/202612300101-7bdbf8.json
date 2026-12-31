@@ -38,7 +38,7 @@
   "kakvo će biti vreme danas"
  ],
  "published": "2026-12-30T00:01:31.417258+00:00",
- "updated": "2026-12-31T05:24:39.622815+00:00",
+ "updated": "2026-12-31T06:24:13.964426+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -291,6 +291,30 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4461142-pojacan-saobracaj-u-gradovima-ocekuje-se-vec-od-jutra-zbog-priprema-za-docek-nove-godine",
    "title": "Pojačan saobraćaj u gradovima očekuje se već od jutra zbog priprema za doček Nove godine",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/310855/u-srbiji-umereno-do-potpuno-oblacno-vreme-ocekuje-se-kisovita-novogodisnja-noc/vest",
+   "title": "U Srbiji umereno do potpuno oblačno vreme, očekuje se kišovita novogodišnja noć",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637576/danas-oblacno-ali-toplo-vreme-prognoza-nas-je-pogledala-za-novu-godinu-prolecene-temperature",
+   "title": "DANAS OBLAČNO ALI TOPLO VREME! Prognoza nas je \"pogledala\" za Novu godinu, prolećene temperature",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/zanimljivosti/sudoku/4459733-sudoku-za-cetvrtak-31122026",
+   "title": "Sudoku za četvrtak 31.12.2026.",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/nova-godina-2027-vremenska-prognoza/",
+   "title": "Tokom dana vetrovito i toplo, do 16 stepeni: U novogodišnjoj noći padavine",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -335,7 +359,11 @@
   "U Srbiji danas oblačno i relativno toplo",
   "Danas oblačno i relativno toplo DruštvoVestiSrbijaPrognoza",
   "Toplo za ovo doba godine, ali uz naoblačenje: U novogodišnjoj noći mestimično kiša, najviša dnevna do 16",
-  "Pojačan saobraćaj u gradovima očekuje se već od jutra zbog priprema za doček Nove godine"
+  "Pojačan saobraćaj u gradovima očekuje se već od jutra zbog priprema za doček Nove godine",
+  "U Srbiji umereno do potpuno oblačno vreme, očekuje se kišovita novogodišnja noć",
+  "DANAS OBLAČNO ALI TOPLO VREME! Prognoza nas je \"pogledala\" za Novu godinu, prolećene temperature",
+  "Sudoku za četvrtak 31.12.2026.",
+  "Tokom dana vetrovito i toplo, do 16 stepeni: U novogodišnjoj noći padavine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -371,7 +399,7 @@
    }
   }
  },
- "novo_od_pisanja": 3,
+ "novo_od_pisanja": 7,
  "boost": 1.6,
  "prepisano": "2026-12-30T23:40:18.366316+00:00",
  "verzija": 7
