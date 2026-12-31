@@ -9,9 +9,9 @@
 # Ova cena ima prednost nad nafta.hr dok taj sajt ne objavi istu cenu ili cenu za noviji period. Stari upis ne treba brisati,
 # samo ga zameniti novim. Neispravan upis se preskače i portal prikazuje nafta.hr.
 # Provera pre slanja: python -m engine.widgets
-od: 2026-12-25
-do: 2027-01-01
-izvor: https://www.b92.net/biz/srbija/vesti/296657/cene-goriva-do-1-januara-2027-godine/vest
+od: 2026-12-31
+do: 2027-01-08
+izvor: https://must.gov.rs/vest/23497/obavestenje-o-najvisoj-maloprodajnoj-ceni-derivata-nafte-evro-dizel-i-evro-premijum-bmb-95.php
 cene:
-  Evrodizel: 226
-  BMB 95: 187
+  Evrodizel: 223
+  BMB 95: 184

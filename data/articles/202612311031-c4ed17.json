@@ -3,13 +3,14 @@
  "slug": "gorivo-u-srbiji-pojeftinilo-pet-dinara-evrodizel-223-benzin-184",
  "kind": "vest",
  "section": "ekonomija",
- "headline": "Gorivo u Srbiji pojeftinilo pet dinara: evrodizel 223, benzin 184 dinara za litar",
- "lead": "Gorivo u Srbiji ponovo je pojeftinilo: u narednih sedam dana maksimalna maloprodajna cena evrodizela biće 223 dinara za litar, a benzina 184 dinara. Obe vrste goriva su za pet dinara jeftinije nego prethodne nedelje, javlja B92.",
+ "headline": "Gorivo u Srbiji pojeftinilo tri dinara: evrodizel 223, benzin 184 dinara za litar",
+ "lead": "Od danas u 15 časova litar evrodizela u Srbiji košta najviše 223 dinara, a litar benzina BMB 95 najviše 184 dinara. Obe vrste goriva jeftinije su za tri dinara nego prethodne nedelje, a nove cene važe do 8. januara u 15 časova.",
  "body": [
-  "Kako navodi B92, nove cene goriva važe narednih sedam dana. Maksimalna maloprodajna cena evrodizela iznosi 223 dinara po litru, dok litar benzina može koštati najviše 184 dinara.",
-  "Pojeftinjenje je isto za obe vrste goriva: i dizel i benzin jeftiniji su za pet dinara u odnosu na prethodnu nedelju, prenosi B92.",
+  "Prema obaveštenju Ministarstva unutrašnje i spoljne trgovine od 31. decembra, najviša maloprodajna cena evrodizela iznosi 223 dinara, a benzina evropremijum BMB 95 184 dinara za litar.",
+  "Do danas u 15 časova važe cene od 226 dinara za evrodizel i 187 dinara za benzin, pa je pojeftinjenje isto za obe vrste goriva: tri dinara po litru. Isti podatak objavio je i Tanjug.",
   "B92 u istom pregledu vesti podseća i na analizu portala Nafta.hr, prema kojoj je Srbija među zemljama u regionu imala najskuplji dizel, po ceni od 227 dinara do 25. decembra, što je više od proseka zemalja Evropske unije.",
-  "Izvor ne navodi razloge pojeftinjenja, pa ih ovde ne tumačimo. Vozačima koji planiraju putovanja za novogodišnje i božićne praznike važi da su navedene cene gornja granica, a ne obavezna cena na pumpama."
+  "Izvor ne navodi razloge pojeftinjenja, pa ih ovde ne tumačimo. Vozačima koji planiraju putovanja za novogodišnje i božićne praznike važi da su navedene cene gornja granica, a ne obavezna cena na pumpama.",
+  "Ispravka: U prvoj verziji ovog teksta pisalo je da je gorivo pojeftinilo pet dinara. Tačno je tri dinara."
  ],
  "tags": [
   "cene goriva",
@@ -24,7 +25,7 @@
  ],
  "importance": 6,
  "seo_title": "Cene goriva u Srbiji: evrodizel 223, benzin 184 dinara",
- "meta_desc": "Cene goriva u Srbiji narednih sedam dana: maksimalna cena evrodizela je 223 dinara, a benzina 184 dinara za litar, pet dinara manje nego prošle nedelje.",
+ "meta_desc": "Nove cene goriva u Srbiji do 8. januara: evrodizel najviše 223, benzin 184 dinara za litar, tri dinara manje nego prošle nedelje.",
  "searches": [
   "cena goriva danas",
   "cena benzina srbija",
@@ -35,8 +36,14 @@
   "gorivo pojeftinilo"
  ],
  "published": "2026-12-31T09:31:58.695234+00:00",
- "updated": "2026-12-31T10:03:03.268002+00:00",
+ "updated": "2026-12-31T10:45:21.428531+00:00",
  "sources": [
+  {
+   "name": "Ministarstvo unutrašnje i spoljne trgovine",
+   "url": "https://must.gov.rs/vest/23497/obavestenje-o-najvisoj-maloprodajnoj-ceni-derivata-nafte-evro-dizel-i-evro-premijum-bmb-95.php",
+   "title": "Obaveštenje o najvišoj maloprodajnoj ceni derivata nafte",
+   "spektar": "centar"
+  },
   {
    "name": "B92",
    "url": "https://www.b92.net/biz/srbija/vesti/298164/ponovo-pojeftinilo-gorivo-evo-koliko-ce-kostati-benzin-i-dizel-narednih-sedam-dana/vest",
@@ -51,6 +58,7 @@
   }
  ],
  "source_titles": [
+  "Obaveštenje o najvišoj maloprodajnoj ceni derivata nafte",
   "Ponovo pojeftinilo gorivo: Evo koliko će koštati benzin i dizel narednih sedam dana",
   "Do 8. januara benzin i dizel jeftiniji za tri dinara, benzin - 184, dizel - 223 dinara"
  ],
@@ -58,20 +66,18 @@
  "hidden": false,
  "score_at_pub": 2.197,
  "image": {
-  "src": "foto/narodna-banka.jpg",
-  "credit": "Wikimedia Commons / Fred Romero from Paris, France / CC BY 2.0",
+  "src": "foto/rafinerija.jpg",
+  "credit": "Pexels",
   "ilustracija": true,
   "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Beograd_-_Narodna_banka_Srbije_(45097879341).jpg",
-  "alt": "Gorivo u Srbiji pojeftinilo pet dinara: evrodizel 223, benzin 184 dinara za litar",
-  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1067,
-   "ostrina": 9255.8,
+   "w": 1400,
+   "h": 933,
    "razlog": ""
-  }
+  },
+  "alt": "Rafinerija, ilustracija",
+  "fokus": null
  },
  "mediji": {
   "glavni": "",
@@ -81,6 +87,7 @@
   "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": -1000,
+ "boost": 1.08,
+ "zakljucano": true
 }
