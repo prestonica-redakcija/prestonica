@@ -8346,12 +8346,6 @@
  "fokus": [],
  "runs": [
   {
-   "vreme": "2026-12-30T11:38+00:00",
-   "novih": 9,
-   "ukupno": 18434,
-   "sekundi": 846.2
-  },
-  {
    "vreme": "2026-12-30T11:51+00:00",
    "novih": 4,
    "ukupno": 18438,
@@ -8704,6 +8698,12 @@
    "novih": 1,
    "ukupno": 18745,
    "sekundi": 548.8
+  },
+  {
+   "vreme": "2026-12-31T04:04+00:00",
+   "novih": 0,
+   "ukupno": 18745,
+   "sekundi": 591.3
   }
  ],
  "licnosti_foto": {
@@ -68167,6 +68167,40 @@
   "fokus:https://images.unsplash.com/photo-1665292275574-a9782ee1da0a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8SXJhbiUyMHN0YXRlJTIwdGVsZXZpc2lvbiUyMFRydW1wfGVufDF8MHx8fDE3OTg2ODg0MTd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798688419.4190512,
    "f": null
+  },
+  "medij:https://www.telegraf.rs/sport/fudbal/4461109-macva-ima-novog-trenera-posle-glusice-stize-anicic": {
+   "t": 1798689275.3451073,
+   "k": {
+    "src": "https://xdn.tf.rs/2026/12/30/clipboard12-30-202601-264399-1200x630.webp",
+    "autor": "FK Mačva Šabac",
+    "opis": "FK Mačva Foto: FK Mačva Šabac"
+   }
+  },
+  "medij-oko:202612301720-b69209:https://xdn.tf.rs/2026/12/30/clipboard12-30-202601-264399-1200x630.webp": {
+   "t": 1798689277.4859824,
+   "o": {
+    "prikazuje_dogadjaj": true,
+    "logo_ili_snimak_ekrana": false,
+    "osetljivo": false,
+    "lice_u_prvom_planu": false
+   }
+  },
+  "kvalitet:https://xdn.tf.rs/2026/12/30/clipboard12-30-202601-264399-1200x630.webp": {
+   "t": 1798689277.5197408,
+   "q": {
+    "ok": true,
+    "w": 1200,
+    "h": 630,
+    "ostrina": 260.7,
+    "razlog": ""
+   }
+  },
+  "fokus:https://xdn.tf.rs/2026/12/30/clipboard12-30-202601-264399-1200x630.webp": {
+   "t": 1798689277.5864592,
+   "f": [
+    0.527,
+    0.392
+   ]
   }
  },
  "x_objave": {
@@ -86360,7 +86394,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2026-12-31T03:41:48.984747+00:00",
+  "provereno": "2026-12-31T03:56:19.586029+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
