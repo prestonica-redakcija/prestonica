@@ -8335,18 +8335,16 @@
   "https://biznis.telegraf.rs/info-biz/4461013-srednji-kurs-dinara-za-evro-u-cetvrtak-1174335-dinara": "2026-12-31T02:39:46.059304+00:00",
   "https://www.kurir.rs/sport/fudbal/10206914/alesandro-del-pjero-predlog-promena-pravila-fudbal-10-igraca": "2026-12-31T02:54:45.431301+00:00",
   "https://www.tanjug.rs/svet/politika/310787/estonski-ministar-herem-sukob-sa-rusijom-moguc-vec-2028-moskva-gradi-baze-blizu-granice/vest": "2026-12-31T03:24:46.378307+00:00",
-  "https://www.telegraf.rs/vesti/svet/4461048-sukob-sa-rusijom-moguc-vec-2028-godine-estonija-upozorava-da-moskva-gradi-baze-blizu-granice": "2026-12-31T03:24:46.378307+00:00"
+  "https://www.telegraf.rs/vesti/svet/4461048-sukob-sa-rusijom-moguc-vec-2028-godine-estonija-upozorava-da-moskva-gradi-baze-blizu-granice": "2026-12-31T03:24:46.378307+00:00",
+  "https://www.tanjug.rs/svet/politika/310796/ukrajinska-mornarica-pogodila-jos-jedan-ruski-suhoj/vest": "2026-12-31T03:39:35.719204+00:00",
+  "https://www.telegraf.rs/sport/fudbal/4461109-macva-ima-novog-trenera-posle-glusice-stize-anicic": "2026-12-31T03:39:35.719204+00:00",
+  "https://www.tanjug.rs/svet/politika/310841/iranski-drzavni-mediji-objavili-snimak-koji-prikazuje-atentat-na-trampa/vest": "2026-12-31T03:39:35.719204+00:00",
+  "https://www.b92.net/info/svet/298094/sok-iranski-mediji-objavili-snimak-atentata-na-trampa-upucan-je-u-kupatilu/vest": "2026-12-31T03:39:35.719204+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-30T11:19+00:00",
-   "novih": 7,
-   "ukupno": 18425,
-   "sekundi": 624.2
-  },
   {
    "vreme": "2026-12-30T11:38+00:00",
    "novih": 9,
@@ -8700,6 +8698,12 @@
    "novih": 1,
    "ukupno": 18744,
    "sekundi": 611.5
+  },
+  {
+   "vreme": "2026-12-31T03:48+00:00",
+   "novih": 1,
+   "ukupno": 18745,
+   "sekundi": 548.8
   }
  ],
  "licnosti_foto": {
@@ -8853,6 +8857,25 @@
   }
  },
  "videos": [
+  {
+   "id": "Za2k2NgDr5k",
+   "title": "SNIMAK – ODBOR ZA DIJASPORU 2026: Četvrta sednica Odbora za… | Narodna skupština, 30. 12. 2026.",
+   "naslov": "SNIMAK – ODBOR ZA DIJASPORU 2026: Četvrta sednica Odbora za… | Narodna skupština, 30. 12. 2026.",
+   "kanal": "Prestonica",
+   "published": "2026-12-31T03:11:03+00:00",
+   "thumb": "https://i.ytimg.com/vi/Za2k2NgDr5k/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Uživo: Narodna skupština, 30. 12. 2026. u 13:00. Četvrta sednica Odbora za dijasporu i Srbe u regionu, 30.12.2026. u 13.00.",
+   "tekst": [
+    "Uživo: Narodna skupština, 30. 12. 2026. u 13:00. Četvrta sednica Odbora za dijasporu i Srbe u regionu, 30.12.2026. u 13.00."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "uzivo-odbor-za-dijasporu-2026-cetvrta-sednica-odbora-za-za2k2ngdr5k"
+  },
   {
    "id": "Oat4V4WOgwU",
    "title": "SNIMAK – KONFERENCIJA MILENKA JOVANOVA: Narodni poslanik… | Narodna skupština, 30. 12. 2026.",
@@ -9138,25 +9161,6 @@
    "skip": false,
    "viewers": null,
    "slug": "vladimir-obradovic-o-expo-kako-ste-stavili-u-budzet-bez-toga-jjfv15pxgny"
-  },
-  {
-   "id": "Za2k2NgDr5k",
-   "title": "SNIMAK – ODBOR ZA DIJASPORU 2026: Četvrta sednica Odbora za… | Narodna skupština, 30. 12. 2026.",
-   "naslov": "SNIMAK – ODBOR ZA DIJASPORU 2026: Četvrta sednica Odbora za… | Narodna skupština, 30. 12. 2026.",
-   "kanal": "Prestonica",
-   "published": "2026-12-30T11:59:44+00:00",
-   "thumb": "https://i.ytimg.com/vi/Za2k2NgDr5k/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Uživo: Narodna skupština, 30. 12. 2026. u 13:00. Četvrta sednica Odbora za dijasporu i Srbe u regionu, 30.12.2026. u 13.00.",
-   "tekst": [
-    "Uživo: Narodna skupština, 30. 12. 2026. u 13:00. Četvrta sednica Odbora za dijasporu i Srbe u regionu, 30.12.2026. u 13.00."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "uzivo-odbor-za-dijasporu-2026-cetvrta-sednica-odbora-za-za2k2ngdr5k"
   },
   {
    "id": "wqf6rg93-MM",
@@ -12013,15 +12017,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2137190049179693105",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "parandilovicnls": {
     "since_id": "2138371127038644522",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -12029,15 +12033,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2137295044822642984",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "dragandjilas": {
     "since_id": "2137849629941092390",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "marinikatepic": {
     "since_id": "2138243028686942584",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "radomirlazovic": {
     "since_id": null,
@@ -12061,15 +12065,15 @@
    },
    "avucic": {
     "since_id": "2138381890948157908",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "anabrnabic": {
     "since_id": "2138218440934515151",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "milos_vucevic": {
     "since_id": "2134704519498129441",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "sns_srbija": {
     "since_id": "2138384911471943744",
@@ -12077,11 +12081,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "studentblokade": {
     "since_id": "2138251012326490444",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -12117,19 +12121,19 @@
    },
    "markodjuric": {
     "since_id": "2137880863819845730",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "nstarovic": {
     "since_id": "2138178281773957595",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "milenkojovanov": {
     "since_id": "2138251560824041786",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "vladimir_orlic": {
     "since_id": null,
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "acasapic": {
     "since_id": "2137143602153132268",
@@ -12137,11 +12141,11 @@
    },
    "borkostef": {
     "since_id": "2138037712729108973",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "dobrinacelnik": {
     "since_id": "2138387087145533521",
@@ -12153,7 +12157,7 @@
    },
    "boristadic58": {
     "since_id": "2137278007916012012",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "srdjanmil037": {
     "since_id": "2137560349679251599",
@@ -12169,7 +12173,7 @@
    },
    "n_zelenovic": {
     "since_id": "2138409772684603895",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "boskoobradovic": {
     "since_id": "2137988586804818347",
@@ -12205,7 +12209,7 @@
    },
    "borakonj": {
     "since_id": "2138381238813557156",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "narodnipokrets": {
     "since_id": "2138001074418311572",
@@ -12221,23 +12225,23 @@
    },
    "veceivan": {
     "since_id": "2138085064403759615",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "repjoewilson": {
     "since_id": "2137584501089812655",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "jugoslavcosic": {
     "since_id": "2135778113749500332",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "tvnova_s": {
     "since_id": "2138378669668139211",
@@ -12277,55 +12281,55 @@
    },
    "nedeljniknin": {
     "since_id": "2138409808940372376",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "trajkovic_rada": {
     "since_id": "2137999096715645432",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "stateinl": {
     "since_id": "2135424289104908370",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "tvbalkaninfo": {
     "since_id": "2137677041952825793",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "1152justice": {
     "since_id": "2130670531410043134",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "zatrijebacki": {
     "since_id": "2138321766418358289",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "srbininfo": {
     "since_id": "2138440249177206848",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "mfaserbia": {
     "since_id": "2136352923902750975",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "izlaz_dot_com": {
     "since_id": "2138404502378021125",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "tihinavezi": {
     "since_id": "2135516887580819647",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "relativizacija": {
     "since_id": "2137987013072793881",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "seanmilanovic": {
     "since_id": "2138315237409325162",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "masinars": {
     "since_id": "2138356204703207571",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
@@ -12341,11 +12345,11 @@
    },
    "pavewayiv": {
     "since_id": null,
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "denbvk": {
     "since_id": "2131781167368278118",
-    "t": 1798684828.080408
+    "t": 1798688434.7336888
    },
    "tahirtblo": {
     "since_id": "2138321444614398285",
@@ -25036,46 +25040,6 @@
   "t:putevi srbije": {
    "t": 1798525462.5259674,
    "items": []
-  },
-  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Pop_Markova_ku%C4%87a_u_Aleksandrovcu.jpg/1280px-Pop_Markova_ku%C4%87a_u_Aleksandrovcu.jpg": {
-   "t": 1798083548.1558924,
-   "q": {
-    "ok": true,
-    "w": 1280,
-    "h": 857,
-    "ostrina": 4785.5,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Jared_Isaacman_Senate_Confirmation_Hearing_%28NHQ202504090011%29.jpg/1280px-Jared_Isaacman_Senate_Confirmation_Hearing_%28NHQ202504090011%29.jpg": {
-   "t": 1798083548.3206306,
-   "q": {
-    "ok": true,
-    "w": 1280,
-    "h": 821,
-    "ostrina": 417.4,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/FK_Partizan_-_1966_European_Cup_Final_mural.jpg/1920px-FK_Partizan_-_1966_European_Cup_Final_mural.jpg": {
-   "t": 1798083548.5624545,
-   "q": {
-    "ok": true,
-    "w": 1920,
-    "h": 1440,
-    "ostrina": 7990.3,
-    "razlog": ""
-   }
-  },
-  "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/FIS_Sommer_Grand_Prix_2014_-_20140809_-_Simon_Amman.jpg/1280px-FIS_Sommer_Grand_Prix_2014_-_20140809_-_Simon_Amman.jpg": {
-   "t": 1798083548.766759,
-   "q": {
-    "ok": true,
-    "w": 1280,
-    "h": 1280,
-    "ostrina": 941.2,
-    "razlog": ""
-   }
   },
   "medij:https://nova.rs/sport/kosarka/video-nezaustavljiva-masinerija-sase-obradovica-gazi-i-bez-najboljeg-igraca/": {
    "t": 1798084502.1029286,
@@ -68189,6 +68153,20 @@
   "fokus:https://images.unsplash.com/photo-1694013248932-64a3dccbb553?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8RXN0b25pYSUyMG1pbGl0YXJ5JTIwYm9yZGVyJTIwTkFUT3xlbnwxfDB8fHwxNzk4Njg3NTMxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798687532.3247354,
    "f": null
+  },
+  "kvalitet:https://images.unsplash.com/photo-1665292275574-a9782ee1da0a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8SXJhbiUyMHN0YXRlJTIwdGVsZXZpc2lvbiUyMFRydW1wfGVufDF8MHx8fDE3OTg2ODg0MTd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798688418.7837713,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 933,
+    "ostrina": 759.2,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1665292275574-a9782ee1da0a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8SXJhbiUyMHN0YXRlJTIwdGVsZXZpc2lvbiUyMFRydW1wfGVufDF8MHx8fDE3OTg2ODg0MTd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798688419.4190512,
+   "f": null
   }
  },
  "x_objave": {
@@ -86382,7 +86360,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2026-12-31T03:26:55.530755+00:00",
+  "provereno": "2026-12-31T03:41:48.984747+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
@@ -145885,7 +145863,7 @@
    "id": "Za2k2NgDr5k",
    "title": "SNIMAK – ODBOR ZA DIJASPORU 2026: Četvrta sednica Odbora za… | Narodna skupština, 30. 12. 2026.",
    "kanal": "Prestonica",
-   "published": "2026-12-30T11:59:44+00:00",
+   "published": "2026-12-31T03:11:03+00:00",
    "naslov": "SNIMAK – ODBOR ZA DIJASPORU 2026: Četvrta sednica Odbora za… | Narodna skupština, 30. 12. 2026.",
    "opis": "Uživo: Narodna skupština, 30. 12. 2026. u 13:00. Četvrta sednica Odbora za dijasporu i Srbe u regionu, 30.12.2026. u 13.00.",
    "tekst": [
