@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/sport/ostali-sportovi/4458407-u-nedelju-druga-usce-novogodisnja-trka-deo-prihoda-za-baric": "2026-12-26T01:10:17.391461+00:00",
-  "https://biznis.telegraf.rs/info-biz/4458428-americke-akcije-u-porastu-uoci-bozica-dok-se-ocekuje-nastavak-relija-deda-mraza": "2026-12-26T01:10:17.391461+00:00",
-  "https://mondo.rs/Sport/Fudbal/a2332036/treneri-vojvodine-posetili-ofk-dif-razvoj-mladih-fudbalera.html": "2026-12-26T01:10:17.391461+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/258140/americki-fond-ulaze-100-miliona-dolara-u-ukrajinu-is-this-co/vest": "2026-12-26T01:25:27.135614+00:00",
   "https://www.kurir.rs/region/hrvatska/10202117/preporucena-gotovina-100-evra-po-osobi-u-hrvatskoj": "2026-12-26T01:25:27.135614+00:00",
   "https://www.telegraf.rs/4458476-sud-u-pristini-produzio-pritvor-devetorici-srba-iz-opstine-zubin-potok": "2026-12-26T02:10:15.945170+00:00",
@@ -8333,7 +8330,8 @@
   "https://www.kurir.rs/sport/fudbal/10207025/ronaldo-i-roberto-karlos-investiraju-u-brazilskog-drugoligasa": "2026-12-31T00:40:11.247628+00:00",
   "https://www.tanjug.rs/svet/politika/310831/rusija-uvela-prekid-vatre-za-novu-godinu-u-zoni-sukoba-u-ukrajini/vest": "2026-12-31T00:40:11.247628+00:00",
   "https://insajder.net/prenosimo/rusija-uvela-prekid-vatre-za-novu-godinu-u-zoni-sukoba-u-ukrajini": "2026-12-31T00:40:11.247628+00:00",
-  "https://mondo.rs/Sport/Kosarka/a2334449/nemanja-nedovic-reseta-u-unikahi.html": "2026-12-31T01:09:53.124612+00:00"
+  "https://mondo.rs/Sport/Kosarka/a2334449/nemanja-nedovic-reseta-u-unikahi.html": "2026-12-31T01:09:53.124612+00:00",
+  "https://www.telegraf.rs/sport/fudbal/4461106-djoan-garsija-neizvestan-za-gradski-derbi-protiv-espanjola": "2026-12-31T01:25:00.342613+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8341,12 +8339,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-30T09:03+00:00",
-   "novih": 7,
-   "ukupno": 18363,
-   "sekundi": 740.3
-  },
   {
    "vreme": "2026-12-30T09:18+00:00",
    "novih": 7,
@@ -8700,6 +8692,12 @@
    "novih": 0,
    "ukupno": 18741,
    "sekundi": 316.5
+  },
+  {
+   "vreme": "2026-12-31T01:34+00:00",
+   "novih": 0,
+   "ukupno": 18741,
+   "sekundi": 575.6
   }
  ],
  "licnosti_foto": {
@@ -9758,26 +9756,6 @@
    "slug": "sindikat-biosensa-navodi-direktor-odbio-da-posalje-s5zfbcsek2m"
   },
   {
-   "id": "jbcj6FRhsNM",
-   "title": "Mihailo Jovanović: Kancelarija za IT predložila vanrednu reviziju nabavki za EXPO | Skupština",
-   "naslov": "Mihailo Jovanović: Kancelarija za IT predložila vanrednu reviziju nabavki za EXPO | Skupština",
-   "kanal": "Prestonica",
-   "published": "2026-12-29T13:17:13+00:00",
-   "thumb": "https://i.ytimg.com/vi/jbcj6FRhsNM/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "Mihailo Jovanović, direktor Kancelarije za IT i eUpravu, rekao je na zajedničkoj sednici pet skupštinskih odbora da je Kancelarija sama, dopisom od 18.",
-   "tekst": [
-    "Mihailo Jovanović, direktor Kancelarije za IT i eUpravu, rekao je na zajedničkoj sednici pet skupštinskih odbora da je Kancelarija sama, dopisom od 18. decembra, predložila Državnoj revizorskoj instituciji vanrednu reviziju nabavki informacionih sistema za EXPO 2027. Dokumentacija je označena kao strogo poverljiva, a Kancelarija kaže da je nadležnim organima dostupna po zakonu. Tajnost ovih ugovora kritikovana je na javnom slušanju o projektu 17. decembra.",
-    "Izvor: prenos Narodne skupštine Republike Srbije, 29. decembar 2026."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "mihailo-jovanovic-kancelarija-za-it-predlozila-vanrednu-jbcj6frhsnm"
-  },
-  {
    "id": "N2RTMEyWdos",
    "title": "Gostovanje na TV Pink - 30.12.2026.",
    "kanal": "Srpska napredna stranka",
@@ -9897,7 +9875,8 @@
     "Kurir televizija",
     "svetski lideri"
    ],
-   "slug": "klisaric-pasce-jedan-od-najvecih-svetskih-lidera-cp0vqzlkgn4"
+   "slug": "klisaric-pasce-jedan-od-najvecih-svetskih-lidera-cp0vqzlkgn4",
+   "viewers": null
   },
   {
    "id": "llzU21sdzVY",
@@ -11469,6 +11448,26 @@
    "desc": "In a former life, Westminster Insider host Patrick Baker (@patrickxrbaker) was a producer for Laura Kuenssberg (@bbcLauraK) at the BBC. In the latest Pubcast interview, he confesses to having once completely ruined her day…\n\nWatch the full chat here: https://www.youtube.com/watch?v=tcPuAmQJsU8\n\n-------- Social Media --------\nFollow us on Twitter: https://twitter.com/POLITICOEurope | https://twitter.com/LivePOLITICO\nFollow us on Facebook: https://www.facebook.com/POLITICOeu\nFollow us on LinkedIn: https://linkedin.com/company/politico-europe/",
    "spektar": "centar",
    "skip": true
+  },
+  {
+   "id": "jbcj6FRhsNM",
+   "title": "Mihailo Jovanović: Kancelarija za IT predložila vanrednu reviziju nabavki za EXPO | Skupština",
+   "naslov": "Mihailo Jovanović: Kancelarija za IT predložila vanrednu reviziju nabavki za EXPO | Skupština",
+   "kanal": "Prestonica",
+   "published": "2026-12-29T13:17:13+00:00",
+   "thumb": "https://i.ytimg.com/vi/jbcj6FRhsNM/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "Mihailo Jovanović, direktor Kancelarije za IT i eUpravu, rekao je na zajedničkoj sednici pet skupštinskih odbora da je Kancelarija sama, dopisom od 18.",
+   "tekst": [
+    "Mihailo Jovanović, direktor Kancelarije za IT i eUpravu, rekao je na zajedničkoj sednici pet skupštinskih odbora da je Kancelarija sama, dopisom od 18. decembra, predložila Državnoj revizorskoj instituciji vanrednu reviziju nabavki informacionih sistema za EXPO 2027. Dokumentacija je označena kao strogo poverljiva, a Kancelarija kaže da je nadležnim organima dostupna po zakonu. Tajnost ovih ugovora kritikovana je na javnom slušanju o projektu 17. decembra.",
+    "Izvor: prenos Narodne skupštine Republike Srbije, 29. decembar 2026."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "mihailo-jovanovic-kancelarija-za-it-predlozila-vanrednu-jbcj6frhsnm"
   },
   {
    "id": "bwjMh6TsSLM",
@@ -25032,44 +25031,6 @@
   "t:putevi srbije": {
    "t": 1798525462.5259674,
    "items": []
-  },
-  "medij:https://www.kurir.rs/vesti/srbija/10200211/koncert-zajedno-za-baric-u-aleksandrovcu": {
-   "t": 1798074619.29256,
-   "k": null
-  },
-  "t:kud zupa": {
-   "t": 1798074619.598818,
-   "items": []
-  },
-  "t:svemirske snage sad": {
-   "t": 1798074632.156562,
-   "items": []
-  },
-  "kvalitet:https://images.unsplash.com/photo-1761133041280-2357690c378e?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YXN0cm9uYXV0JTIwbW9vbiUyMHNwYWNlJTIwZm9yY2V8ZW58MXwwfHx8MTc5ODA3NDYzMnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798074633.4856935,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 173.6,
-    "razlog": ""
-   }
-  },
-  "fokus:https://images.unsplash.com/photo-1761133041280-2357690c378e?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YXN0cm9uYXV0JTIwbW9vbiUyMHNwYWNlJTIwZm9yY2V8ZW58MXwwfHx8MTc5ODA3NDYzMnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798074633.610514,
-   "f": null
-  },
-  "medij:https://sportske.net/vest/kosarka/rebec-treci-put-u-zelezniku-591034": {
-   "t": 1798075471.061649,
-   "k": {
-    "src": "https://sportske.net/images/Rebec.jfif?s=0f6a2fa63b6ab3331f454377c5511b7b&w=1200&h=800",
-    "autor": "SC Derby/Filip Roganovic",
-    "opis": "SC Derby/Filip Roganovic SC Derby/Filip Roganovic"
-   }
-  },
-  "medij-oko:202612232154-fe06b2:https://sportske.net/images/Rebec.jfif?s=0f6a2fa63b6ab3331f454377c5511b7b&w=1200&h=800": {
-   "t": 1798075471.866465,
-   "o": null
   },
   "medij:https://www.kurir.rs/sport/kosarka/10200873/matic-rebec-se-vraca-u-fmp-po-treci-put": {
    "t": 1798076350.7932868,
@@ -86591,7 +86552,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2026-12-31T01:11:04.007204+00:00",
+  "provereno": "2026-12-31T01:26:50.401229+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
