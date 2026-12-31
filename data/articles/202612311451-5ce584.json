@@ -10,7 +10,8 @@
   "Telegraf navodi detalje iz navoda tužilaštva: S. G. je, kako se sumnja, došao maskiran, sa maramom preko lica i kapuljačom preko glave. Prišao je dvojici radnika obezbeđenja i upitao ih da li je reč o određenom lokalu. Kad su potvrdili, ispalio je najmanje dva projektila prema B. C. i pobegao. B. C. je, prema Telegrafu, zadobio tešku telesnu povredu.",
   "M. Đ. se sumnjiči da je po prethodnom dogovoru dovezao S. G. blizu objekta, znajući da on namerava da liši života jednog ili više pripadnika obezbeđenja. Nakon pucnjave ga je, prema navodima, sačekao u automobilu marke „mercedes“, kojim su se zajedno udaljili.",
   "Naredbom o sprovođenju istrage S. G. se tereti za teško ubistvo u pokušaju i nedozvoljenu proizvodnju, držanje, nošenje i promet oružja i eksplozivnih materija. M. Đ. se tereti za teško ubistvo u pokušaju u pomaganju.",
-  "Tužilaštvo je sudiji za prethodni postupak Višeg suda u Beogradu predložilo pritvor zbog opasnosti da bi u kratkom roku mogli da ponove krivično delo. Navodi i da je za delo propisana kazna preko 10 godina zatvora, kao i da su način izvršenja ili težina posledice uznemirili javnost, što može ugroziti vođenje postupka. Za S. G. pritvor je predložen i zbog opasnosti od bekstva. Odluka suda u izvorima nije navedena."
+  "Tužilaštvo je sudiji za prethodni postupak Višeg suda u Beogradu predložilo pritvor zbog opasnosti da bi u kratkom roku mogli da ponove krivično delo. Navodi i da je za delo propisana kazna preko 10 godina zatvora, kao i da su način izvršenja ili težina posledice uznemirili javnost, što može ugroziti vođenje postupka. Za S. G. pritvor je predložen i zbog opasnosti od bekstva. Odluka suda u izvorima nije navedena.",
+  "S. G. (29) i M. Đ. (47) uhapšeni su dan ranije, a pucnjava se, prema saopštenju MUP-a, dogodila u Crnogorskoj ulici. Povređeni muškarac ima 25 godina. Za obojicu važi pretpostavka nevinosti dok se krivica ne utvrdi pred sudom."
  ],
  "tags": [
   "pucnjava u Beogradu",
@@ -35,7 +36,7 @@
   "beograd hronika danas"
  ],
  "published": "2026-12-31T13:51:46.324077+00:00",
- "updated": "2026-12-31T13:51:46.324077+00:00",
+ "updated": "2026-12-31T15:23:57.748467+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -48,11 +49,39 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4461428-saslusani-osumnjiceni-za-pucnjavu-ispred-kluba-u-beogradu-jedan-ranio-radnika-obezbedjenja-drugi-mu-pomagao",
    "title": "Saslušani osumnjičeni za pucnjavu ispred kluba u Beogradu: Jedan ranio radnika obezbeđenja, drugi mu pomagao",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/uhapsena-dvojica-zbog-pokusaja-teskog-ubistva-u-crnogorskoj-ulici/",
+   "title": "Uhapšena dvojica zbog pokušaja teškog ubistva u Crnogorskoj ulici, napadač pucao u muškarca (25)",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4461083-uhapsena-dvojica-zbog-teskog-ubistva-u-pokusaju-izresetan-covek-u-crnogorskoj-ulici-u-beogradu",
+   "title": "Uhapšena dvojica zbog teškog ubistva u pokušaju! Izrešetan čovek u Crnogorskoj ulici u Beogradu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10207321/hapsenje-zbog-pucnjave-u-crnogorskoj-ulici-u-beogradu-tesko-ubistvo-u-pokusaju",
+   "title": "IZREŠETAO MLADIĆA (25) U CENTRU BEOGRADA! Hapšenje zbog teškog pokušaja ubistva, priveden i njegov pomagač: Pogledajte kako su PALI! (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/298085/uhapsena-dvojica-zbog-pucnjave-u-crnogorskoj-ulici/vest",
+   "title": "Pucnjava u Crnogorskoj ulici; Dvojica muškaraca osumnjičena za pokušaj teškog ubistva",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Tužilaštvo traži pritvor za osumnjičene da su pokušali da ubiju radnika obezbeđenja",
-  "Saslušani osumnjičeni za pucnjavu ispred kluba u Beogradu: Jedan ranio radnika obezbeđenja, drugi mu pomagao"
+  "Saslušani osumnjičeni za pucnjavu ispred kluba u Beogradu: Jedan ranio radnika obezbeđenja, drugi mu pomagao",
+  "Uhapšena dvojica zbog pokušaja teškog ubistva u Crnogorskoj ulici, napadač pucao u muškarca (25)",
+  "Uhapšena dvojica zbog teškog ubistva u pokušaju! Izrešetan čovek u Crnogorskoj ulici u Beogradu",
+  "IZREŠETAO MLADIĆA (25) U CENTRU BEOGRADA! Hapšenje zbog teškog pokušaja ubistva, priveden i njegov pomagač: Pogledajte kako su PALI! (VIDEO)",
+  "Pucnjava u Crnogorskoj ulici; Dvojica muškaraca osumnjičena za pokušaj teškog ubistva"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +109,7 @@
   "t": "2026-12-31T14:45:43.467243+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

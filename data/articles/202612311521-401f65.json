@@ -41,7 +41,7 @@
   "partizan vesti danas"
  ],
  "published": "2026-12-31T14:21:41.797013+00:00",
- "updated": "2026-12-31T14:21:41.797013+00:00",
+ "updated": "2026-12-31T15:23:57.748467+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -71,19 +71,20 @@
  "hidden": false,
  "score_at_pub": 2.046,
  "image": {
-  "src": "foto/beograd-tvrdjava.jpg",
-  "credit": "Pexels / Boris Hamer",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Stadion_Partizana.jpg/1280px-Stadion_Partizana.jpg",
+  "credit": "Wikimedia Commons / David Holt / CC BY-SA 2.0 (arhiva 2011)",
   "ilustracija": true,
-  "local": true,
-  "alt": "Partizan odbio ponudu Hetafea od oko četiri miliona evra za Dembu Seka",
+  "local": false,
+  "alt": "Stadion Partizana u Beogradu, arhiva 2011",
+  "link": "https://commons.wikimedia.org/wiki/File:Stadion_Partizana.jpg",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2505.8,
+   "w": 1280,
+   "h": 960,
    "razlog": ""
-  }
+  },
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",

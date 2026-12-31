@@ -40,7 +40,7 @@
   "kk crvena zvezda odlazak"
  ],
  "published": "2026-12-31T13:35:30.455652+00:00",
- "updated": "2026-12-31T14:56:30.812424+00:00",
+ "updated": "2026-12-31T15:23:57.748467+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -84,19 +84,21 @@
  "hidden": false,
  "score_at_pub": 2.412,
  "image": {
-  "src": "foto/beograd-sv-marko.jpg",
-  "credit": "Pexels / Kelly",
+  "src": "https://images.unsplash.com/photo-1546519638-68e109498ffc?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMHBsYXllciUyMGR1bmslMjBOQkElMjBnYW1lfGVufDF8MHx8fDE3OTY0NTUwOTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Markus Spiske",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "alt": "Košarkaška lopta ispod koša, ilustracija",
+  "link": "https://unsplash.com/@markusspiske",
+  "osoba": "",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
    "w": 1400,
-   "h": 788,
-   "ostrina": 1628.9,
+   "h": 913,
+   "ostrina": 1166.3,
    "razlog": ""
-  },
-  "alt": "Crvena zvezda ostala bez Patrika Boldvina, američki krilni centar prelazi u ASVEL",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
