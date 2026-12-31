@@ -36,7 +36,7 @@
   "kučevo vesti danas"
  ],
  "published": "2026-12-31T14:06:27.939677+00:00",
- "updated": "2026-12-31T14:06:27.939677+00:00",
+ "updated": "2026-12-31T14:21:41.797013+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -49,11 +49,39 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4461445-ubistvo-u-porodicnoj-kuci-kod-kuceva-uzeo-sekiru-pa-presudio-sinu",
    "title": "Ubistvo u porodičnoj kući kod Kučeva: Uzeo sekiru, pa presudio sinu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/311017/otac-osumnjicen-da-je-sekirom-ubio-sina-u-okolini-kuceva/vest",
+   "title": "Otac osumnjičen da je sekirom ubio sina u okolini Kučeva",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1637761/kod-kuceva-otac-sekirom-usmrtio-sina",
+   "title": "Otac sekriom usmrtio sina: Stravično ubistvo kod Kučeva",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10207876/otac-osumnjicen-da-je-sekirom-ubio-sina-kod-kuceva",
+   "title": "HOROR KOD KUČEVA - OTAC OSUMNJIČEN DA JE SEKIROM UBIO SINA: Zadao mu više udaraca u glavu, određeno mu zadržavanje do 48 sati",
+   "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/hronika/298268/otac-zadao-sinu-smrtonosne-povrede-kod-kuceva/vest",
+   "title": "Ubistvo kod Kučeva: Otac presudio sinu?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Ubistvo u porodičnoj kući kod Kučeva: Uzeo sekiru, pa ubio sina",
-  "Ubistvo u porodičnoj kući kod Kučeva: Uzeo sekiru, pa presudio sinu"
+  "Ubistvo u porodičnoj kući kod Kučeva: Uzeo sekiru, pa presudio sinu",
+  "Otac osumnjičen da je sekirom ubio sina u okolini Kučeva",
+  "Otac sekriom usmrtio sina: Stravično ubistvo kod Kučeva",
+  "HOROR KOD KUČEVA - OTAC OSUMNJIČEN DA JE SEKIROM UBIO SINA: Zadao mu više udaraca u glavu, određeno mu zadržavanje do 48 sati",
+  "Ubistvo kod Kučeva: Otac presudio sinu?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -64,14 +92,23 @@
   "ilustracija": true,
   "local": true,
   "alt": "Kučevo: uhapšen muškarac (60) osumnjičen da je sekirom ubio sina",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1200,
+   "ostrina": 1550.1,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2026-12-31T14:09:21.825097+00:00",
-  "n": 1,
+  "t": "2026-12-31T14:25:12.711123+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
