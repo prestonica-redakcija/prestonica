@@ -45,7 +45,7 @@
   "jovo bakić sns sudovi"
  ],
  "published": "2026-12-29T23:14:26.807363+00:00",
- "updated": "2026-12-30T22:36:40+00:00",
+ "updated": "2026-12-31T11:09:44.259735+00:00",
  "sources": [
   {
    "name": "Radar",
@@ -58,11 +58,25 @@
    "url": "https://www.kosovo-online.com/vesti/izbori/rik-obradjena-gotovo-sva-biracka-mesta-saicic-pobedio-na-izbore-izasla-svega-trecina",
    "title": "RIK: Obrađena gotovo sva biračka mesta – Saičić pobedio, na izbore izašla svega trećina glasača",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/rik-na-11-birackih-mesta-ponavljanje-predsednickih-izbora-10-januara/",
+   "title": "RIK: Na 11 biračkih mesta ponavljanje predsedničkih izbora 10. januara",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/ponovljanje-glasanje-na-predsednickim-izborima-10-januara-na-11-birackih-mesta/",
+   "title": "Ponovljanje glasanje na predsedničkim izborima 10. januara, na 11 biračkih mesta",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "A evo i predsednika",
-  "RIK: Obrađena gotovo sva biračka mesta – Saičić pobedio, na izbore izašla svega trećina glasača"
+  "RIK: Obrađena gotovo sva biračka mesta – Saičić pobedio, na izbore izašla svega trećina glasača",
+  "RIK: Na 11 biračkih mesta ponavljanje predsedničkih izbora 10. januara",
+  "Ponovljanje glasanje na predsedničkim izborima 10. januara, na 11 biračkih mesta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -117,7 +131,7 @@
    }
   }
  },
- "novo_od_pisanja": -1000,
- "boost": 1.24,
+ "novo_od_pisanja": -998,
+ "boost": 1.4,
  "zakljucano": true
 }
