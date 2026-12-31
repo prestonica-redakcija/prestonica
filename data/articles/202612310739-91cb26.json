@@ -43,17 +43,24 @@
   "goran radovanović novi film"
  ],
  "published": "2026-12-31T06:39:17.494567+00:00",
- "updated": "2026-12-31T06:39:17.494567+00:00",
+ "updated": "2026-12-31T09:01:41.977964+00:00",
  "sources": [
   {
    "name": "Telegraf",
    "url": "https://www.telegraf.rs/pop-i-kultura/film-tv/4461151-glume-anica-dobra-vojin-cetkovic-lubarda-na-kucu-ti-gavran-pao-na-drugom-beograd-film-festivalu",
    "title": "Glume Anica Dobra, Vojin Ćetković: „Lubarda, na kuću ti gavran pao“ na drugom Beograd Film Festivalu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/kultura/lubarda-na-kucu-ti-gavran-pao-bff/",
+   "title": "Domaća premijera filma „Lubarda, na kuću ti gavran pao“ Gorana Radovanovića na drugom Beograd Film Festivalu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Glume Anica Dobra, Vojin Ćetković: „Lubarda, na kuću ti gavran pao“ na drugom Beograd Film Festivalu"
+  "Glume Anica Dobra, Vojin Ćetković: „Lubarda, na kuću ti gavran pao“ na drugom Beograd Film Festivalu",
+  "Domaća premijera filma „Lubarda, na kuću ti gavran pao“ Gorana Radovanovića na drugom Beograd Film Festivalu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +87,7 @@
   "t": "2026-12-31T07:59:28.275884+00:00",
   "n": 3,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
