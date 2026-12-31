@@ -8,6 +8,7 @@
  "body": [
   "Prema navodima N1, za decu iz Bariča bio je organizovan prevoz do centra Beograda, a pre podele poklona obišla su Skupštinu i zavirila u sale u kojima se održavaju sednice. Paketići su podeljeni i deci koja borave u prihvatilištima. Barič su, kako navodi Informer, nedavno pogodile eksplozije u fabrici „Prva iskra“.",
   "Čupić se deci obratio rečima da su danas oni najvažniji u zgradi u kojoj se donose važni zakoni. „Budite dobri, slušajte mame, tate, bake i deke“, poručio je, a potom sa mališanima otpevao dečju pesmu „Deca su ukras sveta“, navodi N1.",
+  "Među gostima je bio i vatrogasac Semir Šabić iz Konjica, koji je došao na lični poziv predsednika Skupštine, piše Telegraf, a prenosi Nova.",
   "Predsednik SNS-a i šef poslaničke grupe „Aleksandar Vučić – Srbija pobeđuje“ Aleksandar Vučić prisustvovao je podeli, javlja Tanjug. Na Instagramu je objavio snimak i napisao da su sa poslanicima vlasti obradovali decu skromnim poklonima. „Srećan što je osmeh dece bio jedini doživljaj u Narodnoj skupštini“, naveo je. Tanjug i Informer navode da su se mnoga deca pozdravljala, fotografisala i razgovarala sa Vučićem.",
   "Prema podacima koje prenosi N1, u humanitarnoj akciji prikupljeno je ukupno 3.828 paketića. Njih 300 podeljeno je u Skupštini, 1.300 prosleđeno je opštini Obrenovac na dalju podelu, a preostali će biti donirani onkološkim bolnicama u Srbiji. Akciju su, na Čupićev poziv, podržali svi poslanici, brojne kompanije i građani.",
   "Izveštavanje se razlikuje po naglasku. Informer u prvi plan stavlja Vučića i druženje sa decom, dok N1 ističe Čupićev govor i pesmu, kao i da su poziv za učešće dobili svi poslanici i da su ga prihvatili i poslanici opozicije."
@@ -42,7 +43,7 @@
   "humanitarna akcija barič"
  ],
  "published": "2026-12-31T11:09:44.259735+00:00",
- "updated": "2026-12-31T11:28:24.022133+00:00",
+ "updated": "2026-12-31T11:49:29.735046+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -79,6 +80,12 @@
    "url": "https://www.danas.rs/vesti/politika/cupic-pevao-malisanima-iz-barica-u-holu-skupstine/",
    "title": "Čupić pevao mališanima iz Bariča u holu Skupštine",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/politika/cupic-zapevao-najlepse-stihove-sa-decom-iz-barica-dirljiv-snimak-iz-skupstine-srbije-orio-se-decji-smeh-video/",
+   "title": "Čupić zapevao najlepše stihove s decom iz Bariča: Dirljiv snimak iz Skupštine Srbije, orio se dečji smeh VIDEO",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -87,24 +94,25 @@
   "Najlepša slika iz Skupštine! Vučić i poslanici opozicije sa predstavnicima vlasti obradovali mališane iz Bariča (VIDEO)",
   "Redsi, stigao vam je najlepši novogodišnji poklon!",
   "MALIŠANI IZ BARIČA DOBILI PAKETIĆE: Vučić podelio emotivan video (VIDEO)",
-  "Čupić pevao mališanima iz Bariča u holu Skupštine"
+  "Čupić pevao mališanima iz Bariča u holu Skupštine",
+  "Čupić zapevao najlepše stihove s decom iz Bariča: Dirljiv snimak iz Skupštine Srbije, orio se dečji smeh VIDEO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 9.486,
  "image": {
-  "src": "foto/zastave-zgrada.jpg",
-  "credit": "Pexels / Zehra Aynacı",
+  "src": "foto/skupstina.jpg",
+  "credit": "Pexels / Esma Nur Büyükgüçlü",
   "ilustracija": true,
   "local": true,
   "kvalitet": {
    "ok": true,
    "w": 1400,
-   "h": 2100,
-   "ostrina": 1667.4,
+   "h": 1050,
+   "ostrina": 2139.8,
    "razlog": ""
   },
-  "alt": "Beograd: deci iz Bariča u Skupštini Srbije podeljeni novogodišnji paketići",
+  "alt": "Zgrada Narodne skupštine u Beogradu",
   "fokus": null
  },
  "mediji": {
@@ -115,6 +123,7 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": -1000,
+ "boost": 1.24,
+ "zakljucano": true
 }
