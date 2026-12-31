@@ -44,7 +44,7 @@
   "masimo morati srbija"
  ],
  "published": "2026-12-31T06:09:15.238108+00:00",
- "updated": "2026-12-31T06:09:15.238108+00:00",
+ "updated": "2026-12-31T06:23:48.264626+00:00",
  "sources": [
   {
    "name": "N1",
@@ -60,12 +60,20 @@
  "hidden": false,
  "score_at_pub": 3.281,
  "image": {
-  "src": "foto/zastava.jpg",
-  "credit": "Pexels / Kelly",
+  "src": "foto/vlada-srbije-2.jpg",
+  "credit": "Wikimedia Commons / Radosław Botev / CC BY 3.0 pl (arhiva 2023)",
   "ilustracija": true,
   "local": true,
-  "alt": "Morati: Najveći izazov nove vlade Srbije je da energiju studenata pretvori u rezultate",
-  "fokus": null
+  "link": "https://commons.wikimedia.org/wiki/File:Government_Building_(Belgrade).jpg",
+  "alt": "Zgrada Vlade Srbije u Beogradu",
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 11138.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -74,5 +82,7 @@
   "t": "2026-12-31T06:13:23.017353+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

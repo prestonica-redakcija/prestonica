@@ -38,7 +38,7 @@
   "akcija davanja krvi 31. decembar"
  ],
  "published": "2026-12-31T04:39:55.248680+00:00",
- "updated": "2026-12-31T04:39:55.248680+00:00",
+ "updated": "2026-12-31T06:23:48.264626+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -61,19 +61,19 @@
  "hidden": false,
  "score_at_pub": 3.823,
  "image": {
-  "src": "foto/zastave-zgrada.jpg",
-  "credit": "Pexels / Zehra Aynacı",
+  "src": "foto/bolnica.jpg",
+  "credit": "Wikimedia Commons / Philozei / CC-BY-SA-3.0",
   "ilustracija": true,
   "local": true,
+  "alt": "Zgrada bolnice, ilustracija",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 1667.4,
+   "w": 1600,
+   "h": 900,
+   "ostrina": 5636.6,
    "razlog": ""
-  },
-  "alt": "Davanje krvi danas: akcije na Ušću u Beogradu i u Smederevu",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -82,5 +82,7 @@
   "t": "2026-12-31T04:40:42.595967+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

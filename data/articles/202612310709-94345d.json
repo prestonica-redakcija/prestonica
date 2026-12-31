@@ -41,7 +41,7 @@
   "neuručene pošiljke barič"
  ],
  "published": "2026-12-31T06:09:15.238108+00:00",
- "updated": "2026-12-31T06:09:15.238108+00:00",
+ "updated": "2026-12-31T06:23:48.264626+00:00",
  "sources": [
   {
    "name": "Forbes Srbija",
@@ -57,20 +57,19 @@
  "hidden": false,
  "score_at_pub": 2.184,
  "image": {
-  "src": "foto/vatrogasci-srbija.jpg",
-  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
+  "src": "foto/baric-eksplozija-cuckovic.jpg",
+  "credit": "Foto: Miroslav Čučković (@Cuckovicm) na X",
   "ilustracija": true,
   "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Sektor_za_vanredne_situacije_MUP_Srbije_Zastava_Daily.jpg",
+  "alt": "Eksplozija u Bariču, 12. decembar",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1035,
-   "ostrina": 3724.1,
+   "w": 1200,
+   "h": 1600,
+   "ostrina": 696.2,
    "razlog": ""
-  },
-  "alt": "Pošta Srbije odbija nadoknadu poštarine za pošiljke neuručene posle eksplozije u Bariču",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -79,5 +78,7 @@
   "t": "2026-12-31T06:13:23.017353+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

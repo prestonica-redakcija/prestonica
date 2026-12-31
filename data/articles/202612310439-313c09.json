@@ -44,7 +44,7 @@
   "tajna služba tramp video"
  ],
  "published": "2026-12-31T03:39:35.719204+00:00",
- "updated": "2026-12-31T03:39:35.719204+00:00",
+ "updated": "2026-12-31T06:23:48.264626+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -67,20 +67,20 @@
  "hidden": false,
  "score_at_pub": 1.711,
  "image": {
-  "src": "https://images.unsplash.com/photo-1665292275574-a9782ee1da0a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8SXJhbiUyMHN0YXRlJTIwdGVsZXZpc2lvbiUyMFRydW1wfGVufDF8MHx8fDE3OTg2ODg0MTd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
-  "credit": "Unsplash / Craig Melville",
+  "src": "foto/svet-planeta.jpg",
+  "credit": "NASA / EPIC",
   "ilustracija": true,
-  "local": false,
-  "alt": "a large sign with a message",
-  "link": "https://unsplash.com/@craigmelville",
+  "local": true,
+  "fokus": null,
+  "alt": "Planeta Zemlja, ilustracija",
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 933,
-   "ostrina": 759.2,
+   "w": 1800,
+   "h": 1125,
+   "ostrina": 613.0,
    "razlog": ""
-  },
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -89,5 +89,7 @@
   "t": "2026-12-31T04:10:29.943135+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }
