@@ -3,12 +3,13 @@
  "slug": "beograd-deo-mirijeva-bez-struje-uoci-doceka-nove-godine-edb-radi-na",
  "kind": "vest",
  "section": "drustvo",
- "headline": "Beograd: deo Mirijeva bez struje uoči dočeka Nove godine, EDB radi na otklanjanju kvara",
- "lead": "Deo beogradskog naselja Mirijevo ostao je 31. decembra oko 18 časova bez struje, nekoliko sati pre dočeka Nove godine. Elektrodistribucija Beograd navodi da je reč o kvaru na srednjenaponskoj mreži.",
+ "headline": "Beograd uoči dočeka: deo Mirijeva bez struje, deo Dorćola bez grejanja",
+ "lead": "Deo Mirijeva ostao je 31. decembra oko 18 časova bez struje zbog kvara na srednjenaponskoj mreži, navodi Elektrodistribucija Beograd. Deo Dorćola je po podne ostao bez grejanja zbog kvara na toplovodu.",
  "body": [
   "Prema informacijama sa terena koje prenosi Telegraf, bez električne energije je najveći deo Mirijevskog venca na Zvezdari. Kvar se dogodio u času kada su pripreme za novogodišnju noć uveliko u toku.",
   "Iz Elektrodistribucije Beograd (EDB) saopšteno je da je došlo do kvara na srednjenaponskoj mreži na teritoriji opštine Zvezdara, u naseljima Mali Mokri Lug i Mirijevo.",
   "Kako navodi EDB, ekipe su na terenu i rade na sanaciji kvara, a uskoro se očekuje normalizacija snabdevanja strujom. Tačno vreme ponovnog uključenja nije navedeno.",
+  "Bez grejanja su delovi ulica Cara Dušana, Francuske, Gospodar Jovanove, Dositejeve, Strahinjića bana i Kneginje Ljubice na Dorćolu, preneo je Espreso u 15.47. Uzrok je kvar na toplovodu u Strahinjića bana. Beogradske elektrane navode da su ekipe na terenu, a rok za popravku nisu saopštile.",
   "Telegraf piše da stanari ovog dela Mirijeva čekaju dalji razvoj situacije i da se nadaju brzom rešenju pre dočeka 2027. godine."
  ],
  "tags": [
@@ -26,8 +27,8 @@
   "Mali Mokri Lug"
  ],
  "importance": 5,
- "seo_title": "Mirijevo bez struje uoči Nove godine: kvar u Beogradu, EDB na terenu",
- "meta_desc": "Veći deo Mirijevskog venca u Beogradu ostao je oko 18 časova bez struje. EDB navodi da je kvar na srednjenaponskoj mreži i da ekipe rade na sanaciji.",
+ "seo_title": "Mirijevo bez struje, deo Dorćola bez grejanja 31. decembra",
+ "meta_desc": "Kvar na mreži ostavio je deo Mirijeva i Malog Mokrog Luga bez struje, a kvar na toplovodu deo Dorćola bez grejanja. Spisak ulica.",
  "searches": [
   "mirijevo bez struje",
   "nestanak struje beograd danas",
@@ -38,7 +39,7 @@
   "elektrodistribucija beograd kvar"
  ],
  "published": "2026-12-31T17:39:28.034339+00:00",
- "updated": "2026-12-31T17:54:28.367113+00:00",
+ "updated": "2026-12-31T18:24:57.768741+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -61,22 +62,12 @@
  "hidden": false,
  "score_at_pub": 2.985,
  "image": {
-  "src": "https://xdn.tf.rs/2026/12/31/mirijevo-02-262918-1200x630.webp",
-  "credit": "Foto: Telegraf.rs",
-  "ilustracija": false,
+  "src": "https://images.unsplash.com/photo-1644567103258-6da3857faab4?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWNpdHklMjBweWxvbnMlMjBwb3dlciUyMHBsYW50fGVufDF8MHx8fDE3OTY4MTA3OTd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Evgeniy Alyoshin",
+  "ilustracija": true,
   "local": false,
-  "link": "https://www.telegraf.rs/vesti/beograd/4461536-mrak-u-mirijevu-uoci-doceka-najveci-deo-mirijevskog-venca-ostao-bez-struje-stanari-u-neizvesnosti-pred-2027",
-  "medij": "Telegraf",
-  "osoba": "",
-  "kvalitet": {
-   "ok": true,
-   "w": 1200,
-   "h": 630,
-   "ostrina": 6304.1,
-   "razlog": ""
-  },
-  "alt": "Beograd: deo Mirijeva bez struje uoči dočeka Nove godine, EDB radi na otklanjanju kvara",
-  "fokus": null
+  "alt": "a couple of power lines sitting next to each other",
+  "link": "https://unsplash.com/@oqtave"
  },
  "mediji": {
   "glavni": "",
@@ -87,5 +78,6 @@
   "info": {}
  },
  "novo_od_pisanja": 1,
- "boost": 1.08
+ "boost": 1.08,
+ "zakljucano": true
 }
