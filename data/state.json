@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/sport/fudbal/4458442-otvoren-prvi-muzej-kosarke-u-srbiji-i-regionu": "2026-12-26T03:10:00.272402+00:00",
-  "https://www.telegraf.rs/sport/fudbal/4458392-buendija-nece-nigde-ostaje-u-birmingemu": "2026-12-26T03:10:00.272402+00:00",
-  "https://www.kurir.rs/sport/fudbal/10202545/emilijano-buendija-produzio-ugovor-sa-aston-vilom": "2026-12-26T03:10:00.272402+00:00",
   "https://www.euronews.rs/svet/fokus/258220/arakci-iran-protiv-prisustva-sad-na-kavkazu/vest": "2026-12-26T03:54:43.862181+00:00",
   "https://www.telegraf.rs/vesti/svet/4458469-arakci-iran-se-protivi-prisustvu-sad-u-centralnoj-aziji-i-na-kavkazu": "2026-12-26T03:54:43.862181+00:00",
   "https://www.tanjug.rs/svet/drustvo/309560/zemljotres-jacine-55-stepeni-pogodio-indonezanski-region-sulavesi/vest": "2026-12-26T03:54:43.862181+00:00",
@@ -8336,18 +8333,14 @@
   "https://www.kurir.rs/sport/fudbal/10207216/celsi-zabranio-igracima-i-clanovima-strucnog-staba-da-igraju-fantazi-premijer-ligu": "2026-12-31T02:24:56.029760+00:00",
   "https://sportske.net/vest/kosarka/sastavi-ovo-je-tim-ibona-navara-za-veceras-591596": "2026-12-31T02:24:56.029760+00:00",
   "https://biznis.telegraf.rs/info-biz/4461013-srednji-kurs-dinara-za-evro-u-cetvrtak-1174335-dinara": "2026-12-31T02:39:46.059304+00:00",
-  "https://www.kurir.rs/sport/fudbal/10206914/alesandro-del-pjero-predlog-promena-pravila-fudbal-10-igraca": "2026-12-31T02:54:45.431301+00:00"
+  "https://www.kurir.rs/sport/fudbal/10206914/alesandro-del-pjero-predlog-promena-pravila-fudbal-10-igraca": "2026-12-31T02:54:45.431301+00:00",
+  "https://www.tanjug.rs/svet/politika/310787/estonski-ministar-herem-sukob-sa-rusijom-moguc-vec-2028-moskva-gradi-baze-blizu-granice/vest": "2026-12-31T03:24:46.378307+00:00",
+  "https://www.telegraf.rs/vesti/svet/4461048-sukob-sa-rusijom-moguc-vec-2028-godine-estonija-upozorava-da-moskva-gradi-baze-blizu-granice": "2026-12-31T03:24:46.378307+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-30T11:05+00:00",
-   "novih": 7,
-   "ukupno": 18418,
-   "sekundi": 756.5
-  },
   {
    "vreme": "2026-12-30T11:19+00:00",
    "novih": 7,
@@ -8701,6 +8694,12 @@
    "novih": 0,
    "ukupno": 18743,
    "sekundi": 551.6
+  },
+  {
+   "vreme": "2026-12-31T03:34+00:00",
+   "novih": 1,
+   "ukupno": 18744,
+   "sekundi": 611.5
   }
  ],
  "licnosti_foto": {
@@ -12218,7 +12217,7 @@
    },
    "crtars": {
     "since_id": "2137843262925009372",
-    "t": 1798683029.0980966
+    "t": 1798687543.9780848
    },
    "veceivan": {
     "since_id": "2138085064403759615",
@@ -12242,11 +12241,11 @@
    },
    "tvnova_s": {
     "since_id": "2138378669668139211",
-    "t": 1798683029.0980966
+    "t": 1798687543.9780848
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1798683029.0980966
+    "t": 1798687543.9780848
    },
    "srdjan_nogo": {
     "since_id": "2137690950587580718",
@@ -12258,11 +12257,11 @@
    },
    "etfblokada": {
     "since_id": "2137625660525072507",
-    "t": 1798683029.0980966
+    "t": 1798687543.9780848
    },
    "nastraninaroda": {
     "since_id": "2138332297338253435",
-    "t": 1798683029.0980966
+    "t": 1798687543.9780848
    },
    "bcenzure": {
     "since_id": "2138365001387667641",
@@ -24589,7 +24588,7 @@
     "uloga": ""
    }
   ],
-  "pratim_t": 1798600614.163359,
+  "pratim_t": 1798687543.949641,
   "profil": {
    "markodjuric": {
     "img": "https://pbs.twimg.com/profile_images/1707667706005106688/zQTpxjeE_200x200.jpg",
@@ -25037,20 +25036,6 @@
   "t:putevi srbije": {
    "t": 1798525462.5259674,
    "items": []
-  },
-  "kvalitet:https://images.unsplash.com/photo-1624388621606-9f837720c14c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8UGFyaXMlMjBzdWJ1cmIlMjBhcGFydG1lbnQlMjBidWlsZGluZyUyMHBvbGljZXxlbnwxfDB8fHwxNzk4MDgxODQzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798081844.3144073,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 2928.5,
-    "razlog": ""
-   }
-  },
-  "fokus:https://images.unsplash.com/photo-1624388621606-9f837720c14c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8UGFyaXMlMjBzdWJ1cmIlMjBhcGFydG1lbnQlMjBidWlsZGluZyUyMHBvbGljZXxlbnwxfDB8fHwxNzk4MDgxODQzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798081844.4707282,
-   "f": null
   },
   "kvalitet:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Pop_Markova_ku%C4%87a_u_Aleksandrovcu.jpg/1280px-Pop_Markova_ku%C4%87a_u_Aleksandrovcu.jpg": {
    "t": 1798083548.1558924,
@@ -68190,11 +68175,25 @@
   "fokus:https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBtYXRjaCUyMHBsYXllcnMlMjBwaXRjaHxlbnwxfDB8fHwxNzk4Njg1NzIyfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798685722.6669714,
    "f": null
+  },
+  "kvalitet:https://images.unsplash.com/photo-1694013248932-64a3dccbb553?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8RXN0b25pYSUyMG1pbGl0YXJ5JTIwYm9yZGVyJTIwTkFUT3xlbnwxfDB8fHwxNzk4Njg3NTMxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798687531.8671901,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 788,
+    "ostrina": 2515.9,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1694013248932-64a3dccbb553?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8RXN0b25pYSUyMG1pbGl0YXJ5JTIwYm9yZGVyJTIwTkFUT3xlbnwxfDB8fHwxNzk4Njg3NTMxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798687532.3247354,
+   "f": null
   }
  },
  "x_objave": {
   "nalog": "Prestonicars",
-  "nalog_t": 1798600636.950148,
+  "nalog_t": 1798687568.2535899,
   "objavljeno": [
    "202611121347-1c4e1c",
    "202611121900-700450",
@@ -86383,7 +86382,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2026-12-31T03:11:23.077016+00:00",
+  "provereno": "2026-12-31T03:26:55.530755+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
