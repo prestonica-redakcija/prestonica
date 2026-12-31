@@ -41,7 +41,7 @@
   "dežurne pošte beograd praznici"
  ],
  "published": "2026-12-30T06:30:27.489706+00:00",
- "updated": "2026-12-31T07:56:21.568470+00:00",
+ "updated": "2026-12-31T08:12:18.155716+00:00",
  "sources": [
   {
    "name": "Sekretarijat za javni prevoz",
@@ -144,6 +144,24 @@
    "url": "https://biznis.telegraf.rs/info-biz/4461184-ne-krecite-u-kupovinu-dok-ne-proverite-ovaj-spisak-praznicno-radno-vreme-prodavnica-i-pijaca",
    "title": "Ne krećite u kupovinu dok ne proverite ovaj spisak: Praznično radno vreme prodavnica i pijaca",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258601-radno-vreme-prodavnica-za-novu-godinu-i-bozic-u-srbiji",
+   "title": "Radno vreme prodavnica za Novu godinu i Božić u Srbiji",
+   "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258602-beogradski-gradski-saobracaj-od-danas-vazi-praznicni-red-voznje",
+   "title": "Beogradski gradski saobraćaj: Od danas važi praznični red vožnje",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4461198-u-beogradu-ce-tokom-praznika-vaziti-red-voznje-za-subotu-i-nedelju-detaljan-spisak-izmena",
+   "title": "U Beogradu će tokom praznika važiti red vožnje za subotu i nedelju: Detaljan spisak izmena",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -163,7 +181,10 @@
   "Od danas praznični red vožnje gradskog saobraćaja u Beogradu",
   "Radno vreme prodavnica i tržnih centara za Novu godinu i Božić",
   "Od danas pa do petka 8. januara praznični red vožnje gradskog saobraćaja u Beogradu",
-  "Ne krećite u kupovinu dok ne proverite ovaj spisak: Praznično radno vreme prodavnica i pijaca"
+  "Ne krećite u kupovinu dok ne proverite ovaj spisak: Praznično radno vreme prodavnica i pijaca",
+  "Radno vreme prodavnica za Novu godinu i Božić u Srbiji",
+  "Beogradski gradski saobraćaj: Od danas važi praznični red vožnje",
+  "U Beogradu će tokom praznika važiti red vožnje za subotu i nedelju: Detaljan spisak izmena"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -192,7 +213,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": -995,
+ "novo_od_pisanja": -992,
  "boost": 1.6,
  "umetci": [
   {
