@@ -36,17 +36,24 @@
   "čelsi vesti danas"
  ],
  "published": "2026-12-31T16:24:19.517250+00:00",
- "updated": "2026-12-31T16:24:19.517250+00:00",
+ "updated": "2026-12-31T22:59:06.656353+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/sport/fudbal/311055/celsi-nema-nameru-da-proda-denija-velbeka/vest",
    "title": "Čelsi nema nameru da proda Denija Velbeka",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/fudbal/4461667-celsi-nema-nameru-da-proda-danija-velbeka",
+   "title": "Čelsi nema nameru da proda Danija Velbeka",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Čelsi nema nameru da proda Denija Velbeka"
+  "Čelsi nema nameru da proda Denija Velbeka",
+  "Čelsi nema nameru da proda Danija Velbeka"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -74,5 +81,7 @@
   "t": "2026-12-31T17:12:55.937040+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
