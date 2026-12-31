@@ -32,6 +32,7 @@ spec = {
      "titl": [{"a": 12.0, "b": 18.2, "t": "..."}, ...],   # vremena u fajlu; ili "tekst": "..." (raspodela po rečima)
      "naslov": "Gde je otišlo 379 miliona?",   # 9:16 vest: kratak citat govornika kao naslov (njegove reči)
      "kratko": "NPS",                         # 9:16 vest: stranka/funkcija kratko uz ime (inače funkcija)
+     "video_lice": "a-lice.mp4",              # opciono, DVA UGLA: čist isečak lica za uvodnu i završnu karticu; ISTA vremena kao "video"
      "ocisti_zvuk": true,                     # opciono: false kad su skandiranje, aplauz ili buka deo vesti
      "dno": 765, "fokus": [0.65, 0.29]}       # opciono: traka kanala od y px u izvoru; ručno lice (0..1)
   ]
@@ -481,7 +482,7 @@ def kartica_kraj(R, sp):
 
 
 # ---------- DVA UGLA (Daniel 19.12.2026) ----------
-def _kadar_sa_lica(video, t, w, h, fokus_y=0.42, lice_max=0.32):
+def _kadar_sa_lica(video, t, w, h, fokus_y=0.42, lice_max=0.5):
     """(ulaz, izlaz) -> ffmpeg lanac koji daje w x h sa licem govornika celim (glava + gornji deo tela).
     Kad bi lice pri popunjavanju bilo preveliko (tesan snimak telefonom), snimak se umanji tako da lice bude
     oko lice_max visine, a ivice popuni isti snimak zamućen (ništa se ne seče, Daniel 17.12.)."""
@@ -595,6 +596,7 @@ def sloj_dva_otvaranje(R, sp, a, b):
 def render_dva_otvaranje(R, sp, a, b, tmp, out, dur=2.2):
     W, H = R["W"], R["H"]
     vert = R["kod"] == "9x16"
+    a, b = dict(a, video=a.get("video_lice") or a["video"]), dict(b, video=b.get("video_lice") or b["video"])
     hw, hh = (W, H // 2) if vert else (W // 2, H)
     # 9:16: gornje lice niže (iznad je logotip), donje niže od ploče sa imenom koja stoji odmah ispod crte
     ka = _kadar_sa_lica(a["video"], a["od"] + 1.0, hw, hh, 0.56 if vert else 0.40)
@@ -630,7 +632,7 @@ def kartica_dva_kraj(R, sp, a, b, tmp):
         cx_tekst, y_pit = x0 + 2 * tw + gap + (W - MX - (x0 + 2 * tw + gap)) / 2, H // 2 - 120
     fq = B.SEMI(30 if vert else 28)
     for k, x in enumerate((a, b)):
-        st = _still(x["video"], x["od"] + 1.0, tw, th, tmp, f"{R['kod']}_{k}")
+        st = _still(x.get("video_lice") or x["video"], x["od"] + 1.0, tw, th, tmp, f"{R['kod']}_{k}")
         m = Image.new("L", (tw, th), 0)
         ImageDraw.Draw(m).rounded_rectangle([0, 0, tw - 1, th - 1], 28, fill=255)
         xx = x0 + k * (tw + gap)
