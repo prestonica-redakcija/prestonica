@@ -35,7 +35,7 @@
   "narodna banka srbije kurs"
  ],
  "published": "2026-12-30T02:46:05.822380+00:00",
- "updated": "2026-12-31T04:09:47.279290+00:00",
+ "updated": "2026-12-31T06:39:17.494567+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -84,6 +84,12 @@
    "url": "https://www.espreso.co.rs/vesti/ekonomija/1637667/evro-vredi-1174335-dinara-u-cetvrtak-31-decembar-2026-godine",
    "title": "Narodna banka Srbije donela najnoviju odluku: Evo koliko će danas vredeti evro!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1685923/srednji-kurs-dinar-nbs-31-decembar-2026-srbija-najnovije-vesti",
+   "title": "NBS SAOPŠTILA NOVE BROJKE: Ovo je današnja vrednost srednjeg kursa dinara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -94,7 +100,8 @@
   "ZVANIČNI KURS DINARA: Ovo su vrednosti prema evru i dolaru",
   "Srednji kurs dinara za evro u četvrtak 117,4335 dinara",
   "NBS objavila kurs dinara za evro i dolar: Koliko danas vrede strane valute",
-  "Narodna banka Srbije donela najnoviju odluku: Evo koliko će danas vredeti evro!"
+  "Narodna banka Srbije donela najnoviju odluku: Evo koliko će danas vredeti evro!",
+  "NBS SAOPŠTILA NOVE BROJKE: Ovo je današnja vrednost srednjeg kursa dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -122,8 +129,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.48,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2026-12-31T02:39:46.059304+00:00",
  "verzija": 2
 }
