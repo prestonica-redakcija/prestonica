@@ -40,7 +40,7 @@
   "aleksandar jovanović partizan golman"
  ],
  "published": "2026-12-31T08:27:23.874892+00:00",
- "updated": "2026-12-31T08:27:23.874892+00:00",
+ "updated": "2026-12-31T08:43:54.678538+00:00",
  "sources": [
   {
    "name": "B92",
@@ -53,11 +53,18 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4461192-saznajemo-partizan-dogovorio-drugo-pojacanje-esanov-jaca-konkurenciju-u-veznom-redu-crno-belih",
    "title": "Saznajemo! Partizan dogovorio drugo pojačanje: Esanov jača konkurenciju u veznom redu crno-belih",
    "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/transferi/partizan-zavrsio-drugo-pojacanje-uzbekistanac-stize-u-humsku-591627",
+   "title": "Partizan završio drugo pojačanje, Uzbekistanac stiže u Humsku?!",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Partizan dogovorio drugo pojačanje – Uzbekistanac dolazi u Humsku VIDEO",
-  "Saznajemo! Partizan dogovorio drugo pojačanje: Esanov jača konkurenciju u veznom redu crno-belih"
+  "Saznajemo! Partizan dogovorio drugo pojačanje: Esanov jača konkurenciju u veznom redu crno-belih",
+  "Partizan završio drugo pojačanje, Uzbekistanac stiže u Humsku?!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,7 +75,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Partizan prema navodima medija dovodi uzbekistanskog vezistu Šerzoda Esanova",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 2100,
+   "ostrina": 1667.4,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -77,5 +91,7 @@
   "t": "2026-12-31T08:29:45.854875+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
