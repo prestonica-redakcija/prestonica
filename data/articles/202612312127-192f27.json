@@ -39,17 +39,38 @@
   "minimalac srbija 2027"
  ],
  "published": "2026-12-31T20:27:31.365146+00:00",
- "updated": "2026-12-31T20:27:31.365146+00:00",
+ "updated": "2026-12-31T20:43:38.570337+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/vesti/politika/1686074/vucic-cestitao-novu-godinu-zelim-mir-stabilnost-jer-nam-biti-vaznije-svega-dobro-zdravlje-vise-radosti-veselja",
    "title": "VUČIĆ ČESTITAO NOVU GODINU: Želim mir i stabilnost, jer će nam to biti važnije od svega, dobro zdravlje, više radosti i veselja",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/multimedija/video/video-gradjani-severne-mitrovice-u-novoj-godini-najvise-zelimo-mir-i-stabilnost",
+   "title": "(Video) Građani Severne Mitrovice: U novoj godini najviše želimo mir i stabilnost",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Informer",
+   "url": "https://informer.rs/politika/vesti/1183193/aleksandar-vucic-cestitka-nova-godina",
+   "title": "Vučić čestitao Novu godinu građanima! Želim vam mir i stabilnost, jer će nam to biti važnije od svega (VIDEO)",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/politika/10208061/vucic-cestitao-novu-godinu-gradjanima-srbije",
+   "title": "VUČIĆ ČESTITAO NOVU GODINU GRAĐANIMA SRBIJE: Želim vam mir i stabilnost, jer će nam to biti važnije od svega, dobro zdravlje, više radosti i veselja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "VUČIĆ ČESTITAO NOVU GODINU: Želim mir i stabilnost, jer će nam to biti važnije od svega, dobro zdravlje, više radosti i veselja"
+  "VUČIĆ ČESTITAO NOVU GODINU: Želim mir i stabilnost, jer će nam to biti važnije od svega, dobro zdravlje, više radosti i veselja",
+  "(Video) Građani Severne Mitrovice: U novoj godini najviše želimo mir i stabilnost",
+  "Vučić čestitao Novu godinu građanima! Želim vam mir i stabilnost, jer će nam to biti važnije od svega (VIDEO)",
+  "VUČIĆ ČESTITAO NOVU GODINU GRAĐANIMA SRBIJE: Želim vam mir i stabilnost, jer će nam to biti važnije od svega, dobro zdravlje, više radosti i veselja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,5 +112,7 @@
   "t": "2026-12-31T20:30:07.995293+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
