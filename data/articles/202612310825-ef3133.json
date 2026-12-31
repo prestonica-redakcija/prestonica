@@ -37,7 +37,7 @@
   "eksplozija beograd jutros"
  ],
  "published": "2026-12-31T07:25:25.723182+00:00",
- "updated": "2026-12-31T07:41:20.993088+00:00",
+ "updated": "2026-12-31T08:27:23.874892+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -62,13 +62,20 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4461171-prve-fotografije-sa-mesta-gde-je-bacena-bomba-u-rakovici-policijska-traka-oko-kafica-popucala-stakla-foto",
    "title": "Prve fotografije sa mesta gde je bačena bomba u Rakovici: Policijska traka oko kafića, popucala stakla (FOTO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/310870/bacena-bomba-na-kafic-u-rakovici/vest",
+   "title": "Bačena bomba na kafić u Rakovici",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "BOMBAŠKI NAPAD U RAKOVICI! Bačena eksplozivna naprava na kafić, policija blokirala ulicu",
   "SAZNAJEMO: Bačena bomba na kafić u Rakovici oko 4 ujutru: Policija blokirala ulicu, kamere snimile napadače",
   "Bačena bomba na kafić u Rakovici u cik zore: Policija blokirala ulicu, kamere snimile napadače",
-  "Prve fotografije sa mesta gde je bačena bomba u Rakovici: Policijska traka oko kafića, popucala stakla (FOTO)"
+  "Prve fotografije sa mesta gde je bačena bomba u Rakovici: Policijska traka oko kafića, popucala stakla (FOTO)",
+  "Bačena bomba na kafić u Rakovici"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +106,6 @@
   "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
