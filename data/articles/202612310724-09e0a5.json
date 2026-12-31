@@ -40,7 +40,7 @@
   "saobraćaj beograd danas"
  ],
  "published": "2026-12-31T06:24:13.964426+00:00",
- "updated": "2026-12-31T06:24:13.964426+00:00",
+ "updated": "2026-12-31T06:54:00.145824+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,11 +53,18 @@
    "url": "https://www.b92.net/info/drustvo/298097/stanje-na-granicnim-prelazima/vest",
    "title": "AMSS: Bez zadržavanja na terminalima graničnih prelaza, očekuje se pojačan saobraćaj",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/amss-suvi-kolovozi-nema-zadrzavanja-na-granicama/",
+   "title": "AMSS: Suvi kolovozi, nema zadržavanja na granicama",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "AMSS: Bez zadržavanja na terminalima graničnih prelaza, očekuje se pojačan saobraćaj",
-  "AMSS: Bez zadržavanja na terminalima graničnih prelaza, očekuje se pojačan saobraćaj"
+  "AMSS: Bez zadržavanja na terminalima graničnih prelaza, očekuje se pojačan saobraćaj",
+  "AMSS: Suvi kolovozi, nema zadržavanja na granicama"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,5 +91,7 @@
   "t": "2026-12-31T06:26:35.987706+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
