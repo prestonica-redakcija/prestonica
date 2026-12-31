@@ -45,7 +45,7 @@
   "elek banjaluka aerodrom hapšenje"
  ],
  "published": "2026-12-30T14:54:14.633184+00:00",
- "updated": "2026-12-31T12:01:15.171705+00:00",
+ "updated": "2026-12-31T12:16:11.731940+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -82,6 +82,18 @@
    "url": "https://www.b92.net/info/region/298222/nedeljku-eleku-odredjen-jednomesecni-pritvor/vest",
    "title": "Nedeljku Eleku određen jednomesečni pritvor",
    "spektar": "centar"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/31/nedeljku-eleku-jednomjesecni-pritvor-bjeloruske-diplomate-dolaze-na-pale?traffic_source=rss",
+   "title": "Nedeljku Eleku jednomjesečni pritvor, bjeloruske diplomate dolaze na Pale",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/nedeljku-eleku-odredjen-jednomesecni-pritvor/",
+   "title": "Nedeljku Eleku određen jednomesečni pritvor",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -90,6 +102,8 @@
   "Nedeljku Eleku određen jednomesečni pritvor",
   "Nedeljku Eleku određen jednomesečni pritvor",
   "Dodik: Sud i Tužilaštvo BiH nemaju nikakvu nadležnost da postupaju u slučaju Nedeljka Eleka",
+  "Nedeljku Eleku određen jednomesečni pritvor",
+  "Nedeljku Eleku jednomjesečni pritvor, bjeloruske diplomate dolaze na Pale",
   "Nedeljku Eleku određen jednomesečni pritvor"
  ],
  "author": "Redakcija Prestonice",
@@ -119,8 +133,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 2,
+ "boost": 1.56,
  "prepisano": "2026-12-31T12:01:15.171705+00:00",
  "verzija": 2
 }

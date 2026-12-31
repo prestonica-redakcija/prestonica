@@ -36,7 +36,7 @@
   "zlatibor vesti danas"
  ],
  "published": "2026-12-30T13:01:57.580867+00:00",
- "updated": "2026-12-31T09:17:11.308816+00:00",
+ "updated": "2026-12-31T12:16:11.731940+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -73,6 +73,12 @@
    "url": "https://nova.rs/vesti/hronika/izgoreo-poznati-lokal-na-zlatiboru/",
    "title": "Izgoreo poznati lokal na Zlatiboru",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4461375-dramaticna-noc-u-kikindi-izgoreo-deo-poznatog-kluba-vlasnik-tvrdi-da-su-baceni-molotovljevi-kokteli",
+   "title": "Dramatična noć u Kikindi: Izgoreo deo poznatog kluba, vlasnik tvrdi da su bačeni Molotovljevi kokteli",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -81,7 +87,8 @@
   "Gori poznati kafić u centru Zlatibora: Spremali se za novogodišnju žurku, pa buknula vatra",
   "OBRT NA ZLATIBORU! POŽAR U POZNATOM KLUBU IPAK PODMETNUT: Mladić ubacio Molotovljev koktel u objekat, potraga za njim u toku!",
   "Obrt na Zlatiboru! Sumnja se da je mladić bacio Molotovljev koktel i izazvao požar u poznatom klubu",
-  "Izgoreo poznati lokal na Zlatiboru"
+  "Izgoreo poznati lokal na Zlatiboru",
+  "Dramatična noć u Kikindi: Izgoreo deo poznatog kluba, vlasnik tvrdi da su bačeni Molotovljevi kokteli"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -110,6 +117,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -999,
- "boost": 1.08
+ "novo_od_pisanja": -998,
+ "boost": 1.16
 }
