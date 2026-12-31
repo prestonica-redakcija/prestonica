@@ -42,7 +42,7 @@
   "evroliga tabela crvena zvezda"
  ],
  "published": "2026-12-23T05:22:18.582298+00:00",
- "updated": "2026-12-24T00:24:43.421197+00:00",
+ "updated": "2026-12-31T15:49:02.070887+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -289,6 +289,12 @@
    "url": "https://www.b92.net/sport/kosarka/euroleague/296234/izjave-monekea-dzonsa-navara-i-perasovica-posle-zvezda-baskonija/vest",
    "title": "Džons i Navaro otkrili tajnu Zvezdine pobede – Perasović ukazao na glavni problem",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/video/pick-and-roll-sa-micom-bericem-partizan-mora-u-rudnik-zvezda-gazi-za-istoriju/",
+   "title": "Pick and roll sa Mićom Berićem: Partizan mora u rudnik, Zvezda gazi za istoriju",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -309,7 +315,8 @@
   "Đoković došao da gleda meč Zvezda - Baskonija, ali nema Novaka",
   "Zvezda je sila: Crveno-beli nastavili niz, pala i zahuktala Baskonija!",
   "Košarkaši Crvene zvezde pobedili Baskoniju u 19. kolu Evrolige",
-  "Košarkaši Crvene zvezde pobedili Baskoniju i zabeležili četvrti uzastopni trijumf u Evroligi"
+  "Košarkaši Crvene zvezde pobedili Baskoniju i zabeležili četvrti uzastopni trijumf u Evroligi",
+  "Pick and roll sa Mićom Berićem: Partizan mora u rudnik, Zvezda gazi za istoriju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -338,8 +345,9 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
+ "novo_od_pisanja": -1000,
  "boost": 1.6,
  "prepisano": "2026-12-23T21:10:21.595744+00:00",
- "verzija": 4
+ "verzija": 4,
+ "zakljucano": true
 }
