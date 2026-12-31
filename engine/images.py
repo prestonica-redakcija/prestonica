@@ -377,6 +377,9 @@ class Images:
                     s += 2.0
                 elif any(w.startswith(k) for w in words):
                     s += 1.0
+            # opšte reči ("beograd") vrede samo u naslovu: usputna "beogradska" u uvodu nije tema vesti
+            if any(w.startswith(fold(k)) for k in f.get("kljucne_naslov", []) for w in hwords):
+                s += 1.0
             if s <= 0:
                 continue
             # Raznovrsnost: ista fotografija iz arhive gubi prednost, ali kazna je
@@ -400,12 +403,18 @@ class Images:
         spisak = (r.get("analiza") if a.get("kind") == "analiza" else None) or r.get(a.get("section", "")) or r.get("politika") or []
         u_banci = {x["fajl"] for x in self.lib}
         spisak = [f for f in spisak if f in u_banci and not self.pravila.zabranjena({"src": "foto/" + f})]
+        if a.get("section") == "sport" and a.get("kind") != "analiza":
+            spisak = [f for f in self.pravila.sport_rezerva(a, True) if f in u_banci] or spisak
         return min(spisak, key=lambda f: ("foto/" + f in avoid, self.used.get("foto/" + f, 0)), default="")
 
     def rezerva(self, a: dict, avoid: set[str] = frozenset()) -> dict:
         """Slika rubrike kad nijedan kandidat ne odgovara."""
         rubrika = "analiza" if a.get("kind") == "analiza" else a.get("section", "")
-        return self._fallback(rubrika, self._rezerva_domaca(a, avoid) if self.pravila.samo_nase(a) else "")
+        if self.pravila.samo_nase(a):
+            return self._fallback(rubrika, self._rezerva_domaca(a, avoid))
+        u_banci = {x["fajl"] for x in self.lib}
+        strane = [f for f in self.pravila.sport_rezerva(a, False) if f in u_banci] if rubrika == "sport" else []
+        return self._fallback(rubrika, min(strane, key=lambda f: self.used.get("foto/" + f, 0), default=""))
 
     def _fallback(self, section: str, fajl: str = "") -> dict:
         f = fajl or self.fallback.get(section) or self.fallback.get("politika") or self.lib[0]["fajl"]
@@ -594,7 +603,13 @@ class Images:
         if img is None:
             # slab pogodak (jedna usputna reč) vredi samo dok ta slika nije češća od slike rubrike
             img = self.rezerva(a, avoid)
-            if lib and not kandidati and self._puta(lib["src"]) <= self._puta(img["src"]):
+            tacna, tacna_s = self._library(text, a.get("headline", ""), kazna=False, domaca=samo_nase)
+            if tacna and tacna_s >= 2 and lib_s < 2:
+                # sve slike koje jako odgovaraju već nose srodne vesti: bolje ponoviti najređu od njih nego nevezanu zgradu
+                img = tacna
+            elif a.get("section") == "sport" and lib_s < 2 and self.pravila.sport_rezerva(a, samo_nase):
+                pass    # sport je prepoznat: njegova slika je tačnija od jedne usputne reči
+            elif lib and not kandidati and self._puta(lib["src"]) <= self._puta(img["src"]):
                 img = lib
             # sve fotografije glavne osobe već nose srodne vesti: najređa od njih je i dalje tačnija od zgrade,
             # ali samo dok nije češća od nje

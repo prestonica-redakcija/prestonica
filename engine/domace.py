@@ -5,6 +5,7 @@ u Bariču kuću iz Nju Orleansa posle uragana Katrina. Pravila i spiskovi su u c
 """
 from __future__ import annotations
 
+import re
 from urllib.parse import unquote
 
 from .util import fold
@@ -20,6 +21,8 @@ class PravilaSlika:
         self.uvek = set(p.get("uvek_domace") or [])
         self.bez_mesta = set(p.get("domace_bez_mesta") or [])
         self.pojmovi = [fold(str(x)) for x in p.get("domaci_pojmovi") or []]
+        self.rezerva_sport = p.get("rezerva_sport") or {}
+        self.klub_slike = {f: [fold(str(k)) for k in v] for f, v in (p.get("klub_slike") or {}).items()}
         self.mesta = {fold(str(x)) for x in p.get("domaca_mesta") or []}
 
     def zabranjena(self, img: dict | None) -> bool:
@@ -30,10 +33,24 @@ class PravilaSlika:
         ref = (ref + " " + unquote(ref)).lower()
         return any(z in ref for z in self.zabranjene)
 
+    def sport_rezerva(self, a: dict, domaca: bool) -> list[str]:
+        """Slike rubrike za sport o kom vest govori. Prazno kad se sport ne prepozna ili za njega nema slike."""
+        t = " " + " ".join(re.findall(r"\w+", fold(" ".join([a.get("headline", ""), *map(str, a.get("tags") or []), a.get("lead", "")])))) + " "
+        def pogodaka(reci: list) -> int:
+            return sum(t.count(f" {k} " if len(k) <= 3 else f" {k}") for k in (fold(str(r)) for r in reci))
+        ime, n = max(((k, pogodaka(v.get("reci") or [])) for k, v in self.rezerva_sport.items()), key=lambda x: x[1], default=("", 0))
+        if not n:
+            return []
+        slike = list(self.rezerva_sport[ime].get("domace" if domaca else "strane") or [])
+        svoje = [f for f in slike if any(f" {k}" in t for k in self.klub_slike.get(f, []))]
+        return svoje or slike
+
     def _domaci_pojam(self, a: dict) -> bool:
-        for t in [a.get("headline", "")] + list(a.get("tags") or []):
+        # oznaka "srpski fudbaleri" ne čini domaćom vest o klubu iz inostranstva; naslov čini
+        strani_sport = a.get("section") == "sport" and bool(a.get("places"))
+        for n, t in enumerate([a.get("headline", "")] + list(a.get("tags") or [])):
             f = fold(str(t))
-            if any(w.startswith(("srbij", "srpsk")) for w in f.split()):
+            if not (n and strani_sport) and any(w.startswith(("srbij", "srpsk")) for w in f.split()):
                 return True
             if any(f" {p} " in f" {f} " for p in self.pojmovi):
                 return True
