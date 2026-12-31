@@ -43,7 +43,7 @@
   "prva iskra barič vesti"
  ],
  "published": "2026-12-30T22:39:37.023509+00:00",
- "updated": "2026-12-30T22:39:37.023509+00:00",
+ "updated": "2026-12-31T00:24:04.978388+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -59,18 +59,13 @@
  "hidden": false,
  "score_at_pub": 1.875,
  "image": {
-  "src": "foto/beograd-reka.jpg",
-  "credit": "Wikimedia Commons / Bybbisch94, Christian Gebhardt / CC-BY-SA-4.0",
+  "src": "foto/vatrogasci-srbija.jpg",
+  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
   "ilustracija": true,
   "local": true,
   "fokus": null,
-  "kvalitet": {
-   "ok": true,
-   "w": 1600,
-   "h": 1030,
-   "ostrina": 2288.6,
-   "razlog": ""
-  }
+  "alt": "Vatrogasna vozila u Srbiji",
+  "osoba": ""
  },
  "provera": [
   {
@@ -86,5 +81,7 @@
   "t": "2026-12-30T23:27:44.267328+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

@@ -48,7 +48,7 @@
   "evroliga mvp meseca"
  ],
  "published": "2026-12-30T23:09:25.495417+00:00",
- "updated": "2026-12-30T23:09:25.495417+00:00",
+ "updated": "2026-12-31T00:24:04.978388+00:00",
  "sources": [
   {
    "name": "Meridian sport",
@@ -64,20 +64,21 @@
  "hidden": false,
  "score_at_pub": 2.029,
  "image": {
-  "src": "foto/hala-cair-nis.jpg",
-  "credit": "Wikimedia Commons / Intermedichbo at Serbian Wikipedia / CC BY 3.0 rs",
+  "src": "https://images.unsplash.com/photo-1504450758481-7338eba7524a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGdhbWUlMjBhcmVuYXxlbnwxfDB8fHwxNzk4NDk0MjExfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / JC Gellidon",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Sportska_hala_%C4%8Cair.JPG",
-  "alt": "Rajt vodi u trci za MVP Evrolige za decembar, Džons iz Zvezde mu je najbliži rival",
-  "fokus": null,
+  "local": false,
+  "alt": "Košarkaška arena",
+  "link": "https://unsplash.com/@jcgellidon",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 1710.4,
+   "w": 1400,
+   "h": 935,
+   "ostrina": 4722.8,
    "razlog": ""
-  }
+  },
+  "fokus": null,
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -86,5 +87,7 @@
   "t": "2026-12-30T23:27:44.267328+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

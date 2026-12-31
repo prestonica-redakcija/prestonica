@@ -43,7 +43,7 @@
   "kosovo strane investicije uredbe"
  ],
  "published": "2026-12-30T22:06:30.138242+00:00",
- "updated": "2026-12-30T22:06:30.138242+00:00",
+ "updated": "2026-12-31T00:24:04.978388+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -59,19 +59,21 @@
  "hidden": false,
  "score_at_pub": 6.757,
  "image": {
-  "src": "foto/beograd-neboderi.jpg",
-  "credit": "Pexels / Nikola Kojević",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/City_of_Pristina,Kosovo_in_2025.03.jpg/1280px-City_of_Pristina,Kosovo_in_2025.03.jpg",
+  "credit": "Wikimedia Commons / CAPTAIN RAJU / CC0",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:City_of_Pristina,Kosovo_in_2025.03.jpg",
+  "alt": "Priština",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 3998.4,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 0,
    "razlog": ""
   },
-  "alt": "Kusari-Ljilja odbacuje tvrdnje da je Lidlova investicija na Kosovu propala",
-  "fokus": null
+  "osoba": ""
  },
  "provera": [
   {
@@ -87,5 +89,7 @@
   "t": "2026-12-30T23:27:44.267328+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

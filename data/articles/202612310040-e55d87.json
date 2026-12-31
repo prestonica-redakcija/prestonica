@@ -37,7 +37,7 @@
   "cena gasa toplane"
  ],
  "published": "2026-12-30T23:40:18.366316+00:00",
- "updated": "2026-12-30T23:40:18.366316+00:00",
+ "updated": "2026-12-31T00:24:04.978388+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -53,19 +53,21 @@
  "hidden": false,
  "score_at_pub": 1.928,
  "image": {
-  "src": "foto/vatromet.jpg",
-  "credit": "Pexels / thatguycraig000",
+  "src": "https://images.unsplash.com/photo-1599028274511-e02a767949a3?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWNpdHklMjBiaWxsJTIwaGVhdGluZyUyMHdpbnRlcnxlbnwxfDB8fHwxNzk2NzE5NDQ5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Julian Hochgesang",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "alt": "Radijator",
+  "link": "https://unsplash.com/@julianhochgesang",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
    "w": 1400,
-   "h": 879,
-   "ostrina": 5937.0,
+   "h": 933,
+   "ostrina": 184.7,
    "razlog": ""
   },
-  "alt": "Loznica: Toplana produžava grejanje za novogodišnje i božićne praznike",
-  "fokus": null
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -74,5 +76,7 @@
   "t": "2026-12-30T23:42:18.768656+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

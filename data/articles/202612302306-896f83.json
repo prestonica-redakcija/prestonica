@@ -8,6 +8,7 @@
  "body": [
   "Dačić, koji je i potpredsednik Vlade Srbije, saopštio je da je smrt potvrđena posle obavljene obdukcije. Prema njegovim rečima, osoba inicijala M. M. preminula je u bolnici, gde je bila hospitalizovana nakon požara i eksplozije u fabričkom pogonu, prenose Nova i Telegraf.",
   "Tragedija se dogodila 12. decembra 2026. godine, oko 3.14 časova, u fabrici „Prva iskra – namenska proizvodnja“ u Bariču. Kako navodi Nova, posle požara i snažne eksplozije usledila je evakuacija stanovništva zbog opasnosti od novih detonacija i širenja požara.",
+  "Zbog požara i eksplozija više od 1.700 ljudi tražilo je medicinsku pomoć, a stotine kuća i drugih objekata su oštećene ili uništene, navodi N1.",
   "„U toku je postupak utvrđivanja svih relevantnih činjenica i okolnosti pod kojima je došlo do ove nesreće“, izjavio je Dačić. Kako je dodao, uviđaj i druge dokazne radnje sprovodi Javno tužilaštvo za organizovani kriminal u saradnji sa pripadnicima Ministarstva unutrašnjih poslova i nadležnim stručnim službama.",
   "U izvorima nema podataka o uzrocima eksplozije niti o tome da li je neko osumnjičen. Dačićevo saopštenje odnosi se samo na potvrdu nove žrtve i na tok istrage."
  ],
@@ -39,7 +40,7 @@
   "barič fabrika eksplozija istraga"
  ],
  "published": "2026-12-30T22:06:30.138242+00:00",
- "updated": "2026-12-30T22:54:27.933775+00:00",
+ "updated": "2026-12-31T00:24:04.978388+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -94,6 +95,12 @@
    "url": "https://www.kosovo-online.com/vesti/hronika/dacic-potvrdjena-21-zrtva-tragedije-u-baricu-30-12-2026",
    "title": "Dačić: Potvrđena 21. žrtva tragedije u Bariču",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/dacic-death-toll-from-baric-defense-plant-blast-rises-to-21/",
+   "title": "Dacic: Death toll from Baric defense plant blast rises to 21",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -105,7 +112,8 @@
   "Potvrđena 21. žrtva eksplozije u Bariču",
   "Dačić: Potvrđena 21. žrtva tragedije u Bariču",
   "Potvrđena 21. žrtva tragedije u fabrici „Prva iskra“ u Bariču",
-  "Dačić: Potvrđena 21. žrtva tragedije u Bariču"
+  "Dačić: Potvrđena 21. žrtva tragedije u Bariču",
+  "Dacic: Death toll from Baric defense plant blast rises to 21"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -138,6 +146,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 7,
- "boost": 1.56
+ "novo_od_pisanja": -1000,
+ "boost": 1.56,
+ "zakljucano": true
 }

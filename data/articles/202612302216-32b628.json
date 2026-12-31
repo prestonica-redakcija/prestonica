@@ -11,7 +11,8 @@
   "Informer, medij bliži vlasti u Srbiji, naslovio je vest tako da je Kurtiju „smeta“ znak na ćirilici i da ga je uklonio dan pred Novu godinu. U tekstu se ne navodi izjava ili dokument koji bi potvrdio Kurtijevu ličnu ulogu u uklanjanju, a njegov komentar ne spominje se ni u jednom od izvora.",
   "Znak je postavljen 23. decembra na platou u blizini nekadašnje Pošte, u okviru ukrašavanja grada za praznike. Policija je već sutradan zatražila od rukovodstva Opštine da ga ukloni, navodi Telegraf.",
   "Gradonačelnik Dragiša Milović odbio je taj zahtev. Na sednici Skupštine opštine 24. decembra rekao je odbornicima da su ga ispred opštine sačekali šef policijske stanice u Zvečanu i još jedan policajac. Prema Milovićevim rečima, tražili su po nalogu regionalnog šefa policije da ukloni znak, jer je to zatražilo ministarstvo za prostorno planiranje u Prištini.",
-  "Milović je dodao da policajci nisu imali pisani zahtev ni drugi dokument, da Opština neće ukloniti znak i da ga policija može ukloniti silom. U izvorima nema odgovora Opštine Zvečan na uklanjanje znaka."
+  "Milović je dodao da policajci nisu imali pisani zahtev ni drugi dokument, da Opština neće ukloniti znak i da ga policija može ukloniti silom.",
+  "Posle uklanjanja Milović je ocenio da je reč o „demonstraciji sile i bezakonja“ i pitao da li je problem ćirilično pismo, prenosi Kosovo onlajn. Najavio je da će tražiti da se znak vrati, jer je, kako kaže, opštinska imovina."
  ],
  "tags": [
   "Zvečan",
@@ -42,7 +43,7 @@
   "zvečan vesti danas"
  ],
  "published": "2026-12-30T21:16:04.484426+00:00",
- "updated": "2026-12-30T22:21:28.927312+00:00",
+ "updated": "2026-12-31T00:24:04.978388+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
@@ -85,6 +86,18 @@
    "url": "https://informer.rs/politika/vesti/1182986/aljbin-kurti-zvecan-uklanjanje",
    "title": "Kurtiju smeta i znak ''Volim Zvečan'' - Ovako ga je uklonio (FOTO)",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/en/news/politics/i-love-zvecan-sign-removed-town-centre-assistance-kosovo-police-30-12-2026",
+   "title": "“I Love Zvečan” Sign Removed from Town Centre with Assistance from Kosovo Police",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/en/news/politics/milovic-removal-i-love-zvecan-sign-display-force-and-lawlessness-cyrillic-script",
+   "title": "Milović on Removal of “I Love Zvečan” Sign: “A Display of Force and Lawlessness – Is the Cyrillic Script a Problem?”",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -94,25 +107,21 @@
   "NOVI VARVARIZAM KURTIJEVE \"POLICIJE\" Uklonjen znak \"Volim Zvečan\"",
   "Uklonjen svetleći znak „Volim Zvečan“ u centru Zvečana, uz asistenciju policije",
   "Milović o uklanjanju znaka „Volim Zvečan“: Demonstriranje sile i bezakonja",
-  "Kurtiju smeta i znak ''Volim Zvečan'' - Ovako ga je uklonio (FOTO)"
+  "Kurtiju smeta i znak ''Volim Zvečan'' - Ovako ga je uklonio (FOTO)",
+  "“I Love Zvečan” Sign Removed from Town Centre with Assistance from Kosovo Police",
+  "Milović on Removal of “I Love Zvečan” Sign: “A Display of Force and Lawlessness – Is the Cyrillic Script a Problem?”"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 3.739,
  "image": {
-  "src": "foto/uprava-zgrada.jpg",
-  "credit": "Wikimedia Commons / Artemco / CC-BY-SA-4.0",
+  "src": "foto/kosovska-mitrovica.jpg",
+  "credit": "Wikimedia Commons / KushtrimHoti7 / CC BY 4.0 (arhiva 2025)",
   "ilustracija": true,
   "local": true,
-  "kvalitet": {
-   "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 1154.0,
-   "razlog": ""
-  },
-  "alt": "Zvečan: uklonjen znak „Volim Zvečan“ iz centra opštine uz asistenciju Kosovske policije",
-  "fokus": null
+  "fokus": null,
+  "alt": "Kosovska Mitrovica, susedna opština",
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -122,8 +131,9 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
+ "novo_od_pisanja": -1000,
  "boost": 1.4,
  "prepisano": "2026-12-30T22:21:28.927312+00:00",
- "verzija": 2
+ "verzija": 2,
+ "zakljucano": true
 }
