@@ -47,7 +47,7 @@
   "sonamarg turisti evakuisani"
  ],
  "published": "2026-12-31T09:47:06.592968+00:00",
- "updated": "2026-12-31T11:28:24.022133+00:00",
+ "updated": "2026-12-31T12:01:15.171705+00:00",
  "sources": [
   {
    "name": "N1",
@@ -90,6 +90,18 @@
    "url": "https://nova.rs/vesti/svet/lavina-zatrpala-selo-u-kasmiru-strahuje-se-da-ima-na-desetine-mrtvih/",
    "title": "Lavina zatrpala selo u Kašmiru, strahuje se da ima na desetine mrtvih",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/hronika/310956/broj-poginulih-u-lavini-koja-je-zatrpala-selo-u-kasmiru-povecan-na-65/vest",
+   "title": "Broj poginulih u lavini koja je zatrpala selo u Kašmiru povećan na 65",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4461364-broj-poginulih-u-lavini-u-kasmiru-porastao-na-65-potraga-otezana",
+   "title": "Raste broj poginulih u Kašmiru: Lavina \"progutala\" celo selo, situacija je teška",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -99,7 +111,9 @@
   "Strahuje se da je najmanje 60 ljudi poginulo u lavini u indijskom delu Kašmira",
   "\"UŽASNE VESTI\" SA GRANICE DVE NUKLEARNE SILE! Premijer objavio da se strahuje da je najmanje 60 ljudi poginulo u lavini u indijskom delu Kašmira (VIDEO)",
   "Strahuje se da je u snežnoj lavini stradalo oko 60 ljudi",
-  "Lavina zatrpala selo u Kašmiru, strahuje se da ima na desetine mrtvih"
+  "Lavina zatrpala selo u Kašmiru, strahuje se da ima na desetine mrtvih",
+  "Broj poginulih u lavini koja je zatrpala selo u Kašmiru povećan na 65",
+  "Raste broj poginulih u Kašmiru: Lavina \"progutala\" celo selo, situacija je teška"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -128,8 +142,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2026-12-31T11:28:24.022133+00:00",
  "verzija": 2
 }
