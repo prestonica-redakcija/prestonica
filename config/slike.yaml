@@ -25,6 +25,7 @@ medijske:
 # Zabranjene slike: nikad više, ni na domaćoj ni na stranoj vesti. Dovoljan je deo adrese ili naziva fajla.
 # Vesti iz poslednjih 30 dana koje nose zabranjenu sliku dobijaju drugu pri sledećem osvežavanju.
 zabranjene:
+  - photo-1730544218899         # olupina na stenovitoj obali, stajala uz vest o autobuskoj nesreći u Turskoj (N121, 31.12.2026)
   - 0/01/Radomir_Sai             # portret Radomira Saičića od samo 144 x 192 piksela, ispod praga kvaliteta (30.12.2026)
   - 9608712                     # KFOR i vatrogasci Zubinog Potoka, stajala uz vest o uhapšenima za ratne zločine (N117, 30.12.2026)
   - Mihailo_Jovanovi%C4%87.JPG   # bista mitropolita iz 19. veka, stajala uz direktora Kancelarije za IT (N111, 29.12.2026)

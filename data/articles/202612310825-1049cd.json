@@ -39,7 +39,7 @@
   "novak đoković vesti"
  ],
  "published": "2026-12-31T07:25:25.723182+00:00",
- "updated": "2026-12-31T07:25:25.723182+00:00",
+ "updated": "2026-12-31T09:28:36.109412+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -55,19 +55,24 @@
  "hidden": false,
  "score_at_pub": 1.877,
  "image": {
-  "src": "foto/pisaca-masina-2.jpg",
-  "credit": "Pexels",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Novak_Djokovic_Paris_2024_Olympic_Games.jpg/1280px-Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "credit": "Wikimedia Commons / Andymiah / CC BY-SA 4.0 (arhiva 2024)",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games.jpg",
+  "alt": "Novak Đoković, arhiva",
+  "fokus": [
+   0.47,
+   0.27
+  ],
+  "osoba": "Novak Đoković",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 896,
-   "ostrina": 1178.9,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 2061.1,
    "razlog": ""
-  },
-  "alt": "Đoković poražen od Muzetija u Rijadu, komentar španskog novinara izazvao polemiku",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",

@@ -36,7 +36,7 @@
   "tekstilna fabrika kraljevo ugašena"
  ],
  "published": "2026-12-31T07:09:16.132715+00:00",
- "updated": "2026-12-31T08:43:54.678538+00:00",
+ "updated": "2026-12-31T09:28:36.109412+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -108,19 +108,20 @@
  "hidden": false,
  "score_at_pub": 2.558,
  "image": {
-  "src": "foto/silosi.jpg",
-  "credit": "Wikimedia Commons / Sima90 at Serbian Wikipedia / PD-user",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Kraljevo%2C_centar_01.jpg/1280px-Kraljevo%2C_centar_01.jpg",
+  "credit": "Wikimedia Commons / BrankaVV / CC BY-SA 4.0 (arhiva 2023)",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Kraljevo%2C_centar_01.jpg",
+  "alt": "Centar Kraljeva, arhiva",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1200,
-   "ostrina": 144.9,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 6648.5,
    "razlog": ""
-  },
-  "alt": "Fabrika Eurotaj u Adranima kod Kraljeva ugasila proizvodnju, više od 400 radnika bez posla",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",

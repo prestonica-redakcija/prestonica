@@ -9,7 +9,7 @@
   "Prema pisanju portala Nova, Zverev je do prvog mesta stigao u godini u kojoj su povrede ometale Sinera i Alkaraza. Isti izvor navodi da je Nemac u 2026. protiv trojice najvećih rivala odigrao deset mečeva i sve ih izgubio.",
   "Pet poraza je došlo od Sinera, tri od Alkaraza i dva od Đokovića. Nova navodi da su po jedan meč sa Alkarazom i Đokovićem bili egzibicioni, na turniru Slem šest kraljeva u Saudijskoj Arabiji, dok su ostali bili zvanični mečevi.",
   "Od tih deset susreta, tri su bila u finalima, četiri u polufinalima i jedan u četvrtfinalu. U Rijadu je Zverev izgubio od Đokovića u polufinalu egzibicionog turnira, a Alkaraz ga je pobedio u meču za treće mesto.",
-  "Nova podseća da Zverev Sinera nije pobedio od 2023. godine i da ima negativan međusobni skor sa sve trojicom. Đoković vodi 10:5, Sinер 11:4, a Alkaraz 8:6, pri čemu se mečevi iz Saudijske Arabije ne računaju.",
+  "Nova podseća da Zverev Sinera nije pobedio od 2023. godine i da ima negativan međusobni skor sa sve trojicom. Đoković vodi 10:5, Siner 11:4, a Alkaraz 8:6, pri čemu se mečevi iz Saudijske Arabije ne računaju.",
   "Đoković je posle pobede nad Zverevom u Rijadu branio njegovo mesto na vrhu. Rekao je da je Zverev prvi sa razlogom i da je „uzeo dva grend slema“, pa je pozvao da se rasprava o tome završi. Nova ocenjuje da se ipak postavlja pitanje koliko dugo Nemac sa takvim skorom može da ostane na prvom mestu."
  ],
  "tags": [
@@ -42,7 +42,7 @@
   "slem šest kraljeva 2026"
  ],
  "published": "2026-12-30T23:09:25.495417+00:00",
- "updated": "2026-12-31T09:17:11.308816+00:00",
+ "updated": "2026-12-31T09:28:36.109412+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -88,6 +88,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": -1000,
+ "boost": 1.08,
+ "zakljucano": true
 }

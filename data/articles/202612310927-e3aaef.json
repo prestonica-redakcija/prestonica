@@ -39,7 +39,7 @@
   "snabdevanje strujom srbija"
  ],
  "published": "2026-12-31T08:27:23.874892+00:00",
- "updated": "2026-12-31T09:01:41.977964+00:00",
+ "updated": "2026-12-31T09:28:36.109412+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -62,20 +62,13 @@
  "hidden": false,
  "score_at_pub": 4.019,
  "image": {
-  "src": "foto/narodna-banka.jpg",
-  "credit": "Wikimedia Commons / Fred Romero from Paris, France / CC BY 2.0",
+  "src": "foto/termoelektrana-kostolac.jpg",
+  "credit": "Wikimedia Commons / Mickey Mystique / CC BY-SA 4.0",
   "ilustracija": true,
   "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Beograd_-_Narodna_banka_Srbije_(45097879341).jpg",
-  "alt": "Živković: EPS će obezbediti dovoljno struje do kraja grejne sezone",
+  "alt": "Termoelektrana Kostolac, arhiva",
   "fokus": null,
-  "kvalitet": {
-   "ok": true,
-   "w": 1600,
-   "h": 1067,
-   "ostrina": 9255.8,
-   "razlog": ""
-  }
+  "osoba": ""
  },
  "mediji": {
   "glavni": "xJa3Tgcu7pI",
@@ -92,6 +85,18 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": -1000,
+ "boost": 1.08,
+ "umetci": [
+  {
+   "posle": 3,
+   "link": {
+    "pre": "Zašto EPS traži višu cenu: ",
+    "adresa": "vesti/direktor-eps-a-zivkovic-brani-zahtev-za-poskupljenje-struje-od-21-8.html",
+    "tekst": "zahtev za poskupljenje od 21,8 odsto",
+    "iza": "."
+   }
+  }
+ ],
+ "zakljucano": true
 }

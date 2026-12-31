@@ -4,13 +4,14 @@
  "kind": "vest",
  "section": "hronika",
  "headline": "Bomba bačena na kafić u Rakovici u Beogradu, popucala stakla i oštećeni automobili",
- "lead": "Nepoznati napadači bacili su bombu na kafić u beogradskoj opštini Rakovica oko četiri sata ujutru, javljaju Telegraf, Espreso i Kurir. Policija je blokirala ulicu i obavlja uviđaj, a o napadu je obavešteno tužilaštvo.",
+ "lead": "Nepoznati napadači bacili su bombu na kafić u beogradskoj opštini Rakovica rano jutros, u naselju Resnik, javljaju Telegraf, Espreso i Kurir. Policija je blokirala ulicu i obavlja uviđaj, a o napadu je obavešteno tužilaštvo.",
  "body": [
-  "Prema navodima Telegrafa, Espresa i Kurira, napad se dogodio rano jutros, oko četiri sata. Od detonacije su na lokalu popucala stakla, a oštećeno je i nekoliko automobila parkiranih u blizini.",
+  "Prema navodima Telegrafa, Espresa i Kurira, napad se dogodio rano jutros, oko četiri sata, a u kasnijem tekstu Kurir navodi oko pet. Od detonacije su na lokalu popucala stakla, a oštećeno je i nekoliko automobila parkiranih u blizini.",
   "Prema prvim informacijama koje prenose ti mediji, sigurnosne kamere zabeležile su napad. To bi, kako se navodi, trebalo da pomogne policiji da brzo identifikuje i pronađe počinioce. Zvanične potvrde o tome nema u objavljenim izvorima.",
   "Pripadnici MUP-a blokirali su prolaz ulicom i prilaz kafiću kako bi se obavio uviđaj i prikupili tragovi. Reporter Telegrafa nalazi se na licu mesta i navodi da je prisustvo policije pojačano.",
   "Telegraf i Espreso navode da zvanične informacije od vlasnika lokala za sada nije moguće dobiti, jer razgovara sa policijom. O slučaju je obavešteno nadležno tužilaštvo, koje će rukovoditi istragom o motivu i okolnostima napada.",
-  "Telegraf je tekst najavio kao nepotpun, uz napomenu da sledi opširnije. Kurir u svom tekstu prenosi Telegraf. Podaci o povređenima, osumnjičenima i motivu napada nisu navedeni u izvorima."
+  "Telegraf je tekst najavio kao nepotpun, uz napomenu da sledi opširnije. Kurir u svom tekstu prenosi Telegraf. Podaci o povređenima, osumnjičenima i motivu napada nisu navedeni u izvorima.",
+  "Kurir je kasnije, pozivajući se na nezvanične informacije, objavio da je vlasniku ranije prećeno i traženo pola miliona evra i da je bomba nedavno bačena i na kuću pored njegove. Zvanične potvrde tih navoda nema."
  ],
  "tags": [
   "Rakovica",
@@ -37,7 +38,7 @@
   "eksplozija beograd jutros"
  ],
  "published": "2026-12-31T07:25:25.723182+00:00",
- "updated": "2026-12-31T09:17:11.308816+00:00",
+ "updated": "2026-12-31T09:28:36.109412+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -74,6 +75,12 @@
    "url": "https://nova.rs/vesti/hronika/eksplozija-probudila-stanovnike-rakovice-bacena-bomba-na-kafic/",
    "title": "Eksplozija probudila stanovnike Rakovice: Bačena bomba na kafić",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10207472/bomba-bacena-na-kafic-u-resniku-vlasniku-navodno-pretili-i-trazili-500-000-evra",
+   "title": "\"SPREMI POLA MILIONA EVRA, U POTPISU - DRUGOVI SA VRAČARA\" Novi detalji eksplozije u Resniku, vlasnik kafića navodno dobijao preteće poruke",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -82,7 +89,8 @@
   "Bačena bomba na kafić u Rakovici u cik zore: Policija blokirala ulicu, kamere snimile napadače",
   "Prve fotografije sa mesta gde je bačena bomba u Rakovici: Policijska traka oko kafića, popucala stakla (FOTO)",
   "Bačena bomba na kafić u Rakovici",
-  "Eksplozija probudila stanovnike Rakovice: Bačena bomba na kafić"
+  "Eksplozija probudila stanovnike Rakovice: Bačena bomba na kafić",
+  "\"SPREMI POLA MILIONA EVRA, U POTPISU - DRUGOVI SA VRAČARA\" Novi detalji eksplozije u Resniku, vlasnik kafića navodno dobijao preteće poruke"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -113,6 +121,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": -1000,
+ "boost": 1.24,
+ "zakljucano": true
 }
