@@ -36,7 +36,7 @@
   "narodni front porodilište vest"
  ],
  "published": "2026-12-31T12:49:07.441427+00:00",
- "updated": "2026-12-31T13:05:29.302400+00:00",
+ "updated": "2026-12-31T13:20:28.300118+00:00",
  "sources": [
   {
    "name": "N1",
@@ -61,13 +61,27 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4461401-bebe-zamenjene-prilikom-otpusta-iz-gak-narodni-front-mame-uvece-shvatile-sta-se-desilo-prica-ima-srecan-kraj",
    "title": "Bebe zamenjene prilikom otpusta iz GAK Narodni front: Mame uveče shvatile šta se desilo, priča ima srećan kraj",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10207777/zamena-beba-u-narodnom-frontu-majke-tek-kod-kuce-shvatile-da-su-odvele-tudju-decu",
+   "title": "Dve bebe zamenjene u porodilištu u Beogradu! Majke tek kod kuće primetile da deca nisu njihova",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637749/dve-bebe-iz-dva-razlicita-grada-zamenjene-u-gak-narodni-front-majke-tek-uvece-primetile-da-nisu-njihova-deca",
+   "title": "Dve bebe iz dva različita grada zamenjene u GAK \"Narodni front\": Majke tek uveče primetile da nisu njihova deca",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Zamenjene bebe prilikom otpusta iz GAK Narodni front, mame tek uveče shvatile šta se desilo",
   "U Narodnom frontu zamenili bebe: Oglasilo se porodilište",
   "Dve bebe iz dva različita grada zamenjene u GAK \"Narodni front\" prilikom otpusta",
-  "Bebe zamenjene prilikom otpusta iz GAK Narodni front: Mame uveče shvatile šta se desilo, priča ima srećan kraj"
+  "Bebe zamenjene prilikom otpusta iz GAK Narodni front: Mame uveče shvatile šta se desilo, priča ima srećan kraj",
+  "Dve bebe zamenjene u porodilištu u Beogradu! Majke tek kod kuće primetile da deca nisu njihova",
+  "Dve bebe iz dva različita grada zamenjene u GAK \"Narodni front\": Majke tek uveče primetile da nisu njihova deca"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,6 +109,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
