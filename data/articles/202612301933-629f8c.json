@@ -42,7 +42,7 @@
   "zimska služba putevi srbije"
  ],
  "published": "2026-12-30T18:33:51.670147+00:00",
- "updated": "2026-12-30T18:33:51.670147+00:00",
+ "updated": "2026-12-31T05:09:43.278336+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -55,11 +55,18 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1637642/putevi-srbije-o-snegu-na-jugu-i-zapadu-srbije",
    "title": "Hitno se oglasili Putevi Srbije zbog snega!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4461140-glavni-putni-pravci-u-srbiji-su-prohodni-a-do-pet-centimetara-snega-ima-kod-ivanjice-i-vranja",
+   "title": "Glavni putni pravci u Srbiji su prohodni, a do pet centimetara snega ima kod Ivanjice i Vranja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Putevi u Srbiji prohodni, raskvašenog snega na kolovozima ima kod Ivanjice i Vranja",
-  "Hitno se oglasili Putevi Srbije zbog snega!"
+  "Hitno se oglasili Putevi Srbije zbog snega!",
+  "Glavni putni pravci u Srbiji su prohodni, a do pet centimetara snega ima kod Ivanjice i Vranja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -82,5 +89,7 @@
   "t": "2026-12-30T19:58:48.257388+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
