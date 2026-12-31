@@ -38,7 +38,7 @@
   "kakvo će biti vreme danas"
  ],
  "published": "2026-12-30T00:01:31.417258+00:00",
- "updated": "2026-12-30T23:55:07.294806+00:00",
+ "updated": "2026-12-31T04:24:34.718422+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -279,6 +279,12 @@
    "url": "https://www.danas.rs/vesti/drustvo/danas-oblacno-i-relativno-toplo-drustvovestisrbijaprognoza/",
    "title": "Danas oblačno i relativno toplo DruštvoVestiSrbijaPrognoza",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4461019-toplo-za-ovo-doba-godine-ali-uz-naoblacenje-u-novogodisnjoj-noci-mestimicno-kisa-najvisa-dnevna-do-16",
+   "title": "Toplo za ovo doba godine, ali uz naoblačenje: U novogodišnjoj noći mestimično kiša, najviša dnevna do 16",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -321,7 +327,8 @@
   "Nova bura na RTS-u: Deo zaposlenih udario na rukovodstvo, ovo su svi detalji",
   "Od cene zlata do Odiseje: Šta je svet najviše pretraživao u 2026. godini",
   "U Srbiji danas oblačno i relativno toplo",
-  "Danas oblačno i relativno toplo DruštvoVestiSrbijaPrognoza"
+  "Danas oblačno i relativno toplo DruštvoVestiSrbijaPrognoza",
+  "Toplo za ovo doba godine, ali uz naoblačenje: U novogodišnjoj noći mestimično kiša, najviša dnevna do 16"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -357,7 +364,7 @@
    }
   }
  },
- "novo_od_pisanja": 1,
+ "novo_od_pisanja": 2,
  "boost": 1.6,
  "prepisano": "2026-12-30T23:40:18.366316+00:00",
  "verzija": 7
