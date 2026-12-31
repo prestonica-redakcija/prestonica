@@ -52,7 +52,7 @@
   "ponovljeni izbori novi pazar šabac loznica"
  ],
  "published": "2026-12-31T11:28:24.022133+00:00",
- "updated": "2026-12-31T11:28:24.022133+00:00",
+ "updated": "2026-12-31T11:46:41.995999+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -83,6 +83,24 @@
    "url": "https://www.telegraf.rs/4461341-rik-glasanje-na-predsednickim-izborima-ponavlja-se-10-januara-na-11-birackih-mesta",
    "title": "RIK: Glasanje na predsedničkim izborima ponavlja se 10. januara na 11 biračkih mesta",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/31/predsjednicki-izbori-u-srbiji-se-ponavljaju-na-nekim-mjestima-10-januara?traffic_source=rss",
+   "title": "Predsjednički izbori u Srbiji se ponavljaju na nekim mjestima 10. januara",
+   "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/ponovno-glasanje-na-predsednickim-izborima-rik-odredio-datum-ponovnog-glasanja-na-11-birackih-mesta",
+   "title": "Ponavljanje glasanje na predsedničkim izborima: RIK odredio datum ponovnog glasanja na 11 biračkih mesta",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258616-predsednicki-izbori-rik-odlucio-da-se-glasanje-ponovi-10-januara-na-11-mesta",
+   "title": "Predsednički izbori: RIK odlučio da se glasanje ponovi 10. januara na 11 mesta",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -90,7 +108,10 @@
   "Ponavlja se glasanje za predsednika Srbije: Evo na kojim biračkim mestima",
   "RIK: Na 11 biračkih mesta ponavljanje predsedničkih izbora 10. januara",
   "RIK: Glasanje na predsedničkim izborima ponavlja se 10. januara na 11 biračkih mesta",
-  "RIK: Glasanje na predsedničkim izborima ponavlja se 10. januara na 11 biračkih mesta"
+  "RIK: Glasanje na predsedničkim izborima ponavlja se 10. januara na 11 biračkih mesta",
+  "Predsjednički izbori u Srbiji se ponavljaju na nekim mjestima 10. januara",
+  "Ponavljanje glasanje na predsedničkim izborima: RIK odredio datum ponovnog glasanja na 11 biračkih mesta",
+  "Predsednički izbori: RIK odlučio da se glasanje ponovi 10. januara na 11 mesta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,7 +123,14 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Slika1536_Vlada_Srbije.jpg",
   "alt": "RIK: Ponovljeno glasanje na predsedničkim izborima 10. januara na 11 biračkih mesta",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 1441.3,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -111,5 +139,7 @@
   "t": "2026-12-31T11:32:03.267684+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

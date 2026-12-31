@@ -45,7 +45,7 @@
   "elek banjaluka aerodrom hapšenje"
  ],
  "published": "2026-12-30T14:54:14.633184+00:00",
- "updated": "2026-12-31T11:28:24.022133+00:00",
+ "updated": "2026-12-31T11:46:41.995999+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -64,10 +64,17 @@
    "url": "https://www.danas.rs/svet/nedeljku-eleku-odredjen-jednomesecni-pritvor/",
    "title": "Nedeljku Eleku određen jednomesečni pritvor",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/region/nedeljku-eleku-odredjen-jednomesecni-pritvor/",
+   "title": "Nedeljku Eleku određen jednomesečni pritvor",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Tužilaštvo Bosne i Hercegovine odredilo pritvor za Nedeljka Eleka",
+  "Nedeljku Eleku određen jednomesečni pritvor",
   "Nedeljku Eleku određen jednomesečni pritvor",
   "Nedeljku Eleku određen jednomesečni pritvor"
  ],
@@ -98,6 +105,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
