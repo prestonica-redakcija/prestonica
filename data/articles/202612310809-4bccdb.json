@@ -36,17 +36,31 @@
   "tekstilna fabrika kraljevo ugašena"
  ],
  "published": "2026-12-31T07:09:16.132715+00:00",
- "updated": "2026-12-31T07:09:16.132715+00:00",
+ "updated": "2026-12-31T07:25:25.723182+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/kompanije/310862/ugasena-tekstilna-fabrika-eurotaj-u-kraljevu/vest",
    "title": "Ugašena tekstilna fabrika Eurotaj u Kraljevu",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/prestala-sa-radom-tekstilna-fabrika-eurotaj-u-adranima-otpusteno-vise-od-400-radnika",
+   "title": "Prestala sa radom tekstilna fabrika Eurotaj u Adranima, otpušteno više od 400 radnika",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1685931/ugasena-fabrika-eurotaj-kraljevu-vise-400-radnika-ostalo-bez-posla",
+   "title": "UGAŠENA FABRIKA \"EUROTAJ\" U KRALjEVU: Više od 400 radnika ostalo bez posla",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Ugašena tekstilna fabrika Eurotaj u Kraljevu"
+  "Ugašena tekstilna fabrika Eurotaj u Kraljevu",
+  "Prestala sa radom tekstilna fabrika Eurotaj u Adranima, otpušteno više od 400 radnika",
+  "UGAŠENA FABRIKA \"EUROTAJ\" U KRALjEVU: Više od 400 radnika ostalo bez posla"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -73,5 +87,7 @@
   "t": "2026-12-31T07:12:09.657705+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

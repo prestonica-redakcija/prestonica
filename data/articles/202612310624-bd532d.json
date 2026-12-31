@@ -34,7 +34,7 @@
   "hitna pomoć intervencije noćas"
  ],
  "published": "2026-12-31T05:24:39.622815+00:00",
- "updated": "2026-12-31T06:54:00.145824+00:00",
+ "updated": "2026-12-31T07:25:25.723182+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -65,6 +65,12 @@
    "url": "https://insajder.net/prenosimo/hitna-pomoc-tokom-noci-u-beogradu-imala-120-intervencija-od-kojih-23-na-javnim-mestima",
    "title": "Hitna pomoć tokom noći u Beogradu imala 120 intervencija od kojih 23 na javnim mestima",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/hitna-pomoc-tokom-noci-u-beogradu-intervenisala-120-puta/",
+   "title": "Hitna pomoć tokom noći u Beogradu intervenisala 120 puta",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -72,7 +78,8 @@
   "Hitna pomoć: U Bulevaru Vudroa Vilsona noćas lakše povređen motociklista",
   "POVREĐEN MOTOCIKLISTA U BULEVARU VUDROA VILSONA: Oglasila se Hitna pomoć",
   "Hitna pomoć tokom noći u Beogradu imala 120 intervencija",
-  "Hitna pomoć tokom noći u Beogradu imala 120 intervencija od kojih 23 na javnim mestima"
+  "Hitna pomoć tokom noći u Beogradu imala 120 intervencija od kojih 23 na javnim mestima",
+  "Hitna pomoć tokom noći u Beogradu intervenisala 120 puta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,8 +111,8 @@
   "n": 1,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2026-12-31T06:54:00.145824+00:00",
  "verzija": 2
 }
