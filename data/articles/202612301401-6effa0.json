@@ -36,7 +36,7 @@
   "zlatibor vesti danas"
  ],
  "published": "2026-12-30T13:01:57.580867+00:00",
- "updated": "2026-12-31T12:16:11.731940+00:00",
+ "updated": "2026-12-31T12:49:07.441427+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -79,6 +79,24 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4461375-dramaticna-noc-u-kikindi-izgoreo-deo-poznatog-kluba-vlasnik-tvrdi-da-su-baceni-molotovljevi-kokteli",
    "title": "Dramatična noć u Kikindi: Izgoreo deo poznatog kluba, vlasnik tvrdi da su bačeni Molotovljevi kokteli",
    "spektar": "vlast"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2026/12/31/na-novom-zelandu-docekana-nova-godina?traffic_source=rss",
+   "title": "Na Novom Zelandu dočekana Nova godina",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/svet/drustvo/310961/na-novom-zelandu-uz-okupljanja-i-vatromete-docekana-nova-godina/vest",
+   "title": "Na Novom Zelandu uz okupljanja i vatromete dočekana Nova godina",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4461400-uhapseni-nislije-zbog-paljenja-lokala-na-zlatiboru-sumnja-se-da-su-doputovali-samo-da-bi-izazvali-pozar",
+   "title": "Uhapšeni Nišlije zbog paljenja lokala na Zlatiboru: Sumnja se da su doputovali samo da bi izazvali požar",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -88,7 +106,10 @@
   "OBRT NA ZLATIBORU! POŽAR U POZNATOM KLUBU IPAK PODMETNUT: Mladić ubacio Molotovljev koktel u objekat, potraga za njim u toku!",
   "Obrt na Zlatiboru! Sumnja se da je mladić bacio Molotovljev koktel i izazvao požar u poznatom klubu",
   "Izgoreo poznati lokal na Zlatiboru",
-  "Dramatična noć u Kikindi: Izgoreo deo poznatog kluba, vlasnik tvrdi da su bačeni Molotovljevi kokteli"
+  "Dramatična noć u Kikindi: Izgoreo deo poznatog kluba, vlasnik tvrdi da su bačeni Molotovljevi kokteli",
+  "Na Novom Zelandu dočekana Nova godina",
+  "Na Novom Zelandu uz okupljanja i vatromete dočekana Nova godina",
+  "Uhapšeni Nišlije zbog paljenja lokala na Zlatiboru: Sumnja se da su doputovali samo da bi izazvali požar"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -117,6 +138,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -998,
- "boost": 1.16
+ "novo_od_pisanja": -995,
+ "boost": 1.4
 }
