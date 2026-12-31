@@ -108,7 +108,9 @@
   </nav>
 </header>
 {% if kraj_traka and page_path in ('index.html', '404.html') %}<div class="wrap">{% include "_kraj_traka.html" %}</div>{% endif %}
-<section class="sada sada--c" data-sada{% if not active or active == 'naslovna' %} data-ekran{% endif %} data-src="{{ root }}sada.json" data-rub="{{ active or '' }}" aria-label="Srbija sada">
+{% set sada_dole = page_path.startswith("vesti/") %}{# na strani vesti prvo ide sama vest, a "Srbija sada" je ispod nje #}
+{% set sada_blok %}
+<section class="sada sada--c{% if sada_dole %} sada-dole{% endif %}" data-sada{% if sada_dole %} data-dole{% endif %}{% if not active or active == 'naslovna' %} data-ekran{% endif %} data-src="{{ root }}sada.json" data-rub="{{ active or '' }}" aria-label="Srbija sada">
   <div class="sada-aur" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap sada-in">
     <div class="sada-h">
@@ -128,6 +130,8 @@
     {% if not active or active == 'naslovna' %}<div class="sada-teme" data-sada-teme hidden><p class="st-h">Po temama, sada</p><ol class="st-row"></ol></div>{% endif %}
   </div>
 </section>
+{% endset %}
+{% if not sada_dole %}{{ sada_blok }}{% endif %}
 {% block podnav %}{% endblock %}
 {% if ticker %}
 <div class="wrap">
@@ -144,6 +148,7 @@
 <main id="sadrzaj" class="wrap main">
 {% block main %}{% endblock %}
 </main>
+{% if sada_dole %}{{ sada_blok }}{% endif %}
 
 
 

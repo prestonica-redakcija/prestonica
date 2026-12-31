@@ -31,7 +31,7 @@ def _otvori(img: dict, root: Path):
     if "upload.wikimedia.org/wikipedia/commons/" in url and "/thumb/" not in url:
         parts = url.split("?")[0].split("/commons/", 1)[1].split("/")
         if len(parts) == 3 and not parts[2].lower().endswith((".svg", ".tif", ".tiff", ".gif")):
-            url = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{parts[0]}/{parts[1]}/{parts[2]}/800px-{parts[2]}"
+            url = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{parts[0]}/{parts[1]}/{parts[2]}/960px-{parts[2]}"
     r = requests.get(url, headers=UA, timeout=12)
     if r.status_code != 200 or len(r.content) < 2000:
         r = requests.get(src, headers=UA, timeout=12)
