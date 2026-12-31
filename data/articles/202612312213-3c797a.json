@@ -42,7 +42,7 @@
   "petarde beograd nova godina"
  ],
  "published": "2026-12-31T21:13:16.231055+00:00",
- "updated": "2026-12-31T21:43:13.865186+00:00",
+ "updated": "2026-12-31T23:44:14.266780+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -55,11 +55,25 @@
    "url": "https://insajder.net/prenosimo/veliki-broj-beogradana-u-centru-grada-druga-godina-bez-zvanicne-proslave-nove-godine",
    "title": "Veliki broj Beograđana u centru grada, druga godina bez zvanične proslave Nove godine",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258657-veliki-broj-beogradana-docekao-novu-godinu-na-trgu-republike-i-u-knez-mihailovoj",
+   "title": "Veliki broj Beograđana dočekao Novu godinu na Trgu republike i u Knez Mihailovoj",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/beogradjani-i-strani-turisti-docekali-novu-godinu-na-trgu-republike-i-u-knez-mihailovoj-bez-zvanicne-proslave/",
+   "title": "Beograđani i strani turisti dočekali Novu godinu na Trgu republike i u Knez Mihailovoj, bez zvanične proslave",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Veliki broj Beograđana u centru grada, druga godina bez zvanične proslave Nove godine",
-  "Veliki broj Beograđana u centru grada, druga godina bez zvanične proslave Nove godine"
+  "Veliki broj Beograđana u centru grada, druga godina bez zvanične proslave Nove godine",
+  "Veliki broj Beograđana dočekao Novu godinu na Trgu republike i u Knez Mihailovoj",
+  "Beograđani i strani turisti dočekali Novu godinu na Trgu republike i u Knez Mihailovoj, bez zvanične proslave"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,6 +116,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

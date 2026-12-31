@@ -33,7 +33,7 @@
   "porodilište narodni front"
  ],
  "published": "2026-12-31T23:29:19.888359+00:00",
- "updated": "2026-12-31T23:29:19.888359+00:00",
+ "updated": "2026-12-31T23:44:14.266780+00:00",
  "sources": [
   {
    "name": "B92",
@@ -52,12 +52,26 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4461675-prva-beba-u-gak-narodni-front-rodjena-30-sekundi-nakon-ponoci",
    "title": "Prva beba u GAK Narodni front: Rođena 30 sekundi nakon ponoći",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/311124/u-gak-narodni-front-prva-beba-u-2027-godini-stigla-trideset-sekundi-nakon-ponoci/vest",
+   "title": "U GAK Narodni front prva beba u 2027. godini stigla trideset sekundi nakon ponoći",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/298344/u-gak-narodni-front-rodjena-prva-beba-u-2027-godini-stigla-trideset-sekundi-nakon-ponoci/vest",
+   "title": "U GAK Narodni front rođena prva beba u 2027. godini; Stigla trideset sekundi nakon ponoći",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U GAK Narodni front prva beba u 2027. godini stigla trideset sekundi nakon ponoći",
   "STIGLA PRVA BEBA U 2027. GODINI! Devojčica od 3.550 grama rođena u GAK \"Narodni front\" samo pola minuta posle ponoći!",
-  "Prva beba u GAK Narodni front: Rođena 30 sekundi nakon ponoći"
+  "Prva beba u GAK Narodni front: Rođena 30 sekundi nakon ponoći",
+  "U GAK Narodni front prva beba u 2027. godini stigla trideset sekundi nakon ponoći",
+  "U GAK Narodni front rođena prva beba u 2027. godini; Stigla trideset sekundi nakon ponoći"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -68,7 +82,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Beograd: prva beba u 2027. rođena u GAK Narodni front 30 sekundi posle ponoći",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1030,
+   "ostrina": 2288.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -77,5 +98,7 @@
   "t": "2026-12-31T23:31:11.128420+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
