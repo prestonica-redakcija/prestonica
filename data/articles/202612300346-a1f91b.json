@@ -35,7 +35,7 @@
   "narodna banka srbije kurs"
  ],
  "published": "2026-12-30T02:46:05.822380+00:00",
- "updated": "2026-12-31T02:39:46.059304+00:00",
+ "updated": "2026-12-31T04:09:47.279290+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -72,6 +72,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4461013-srednji-kurs-dinara-za-evro-u-cetvrtak-1174335-dinara",
    "title": "Srednji kurs dinara za evro u četvrtak 117,4335 dinara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/258909/kurs-dinara-danas-evro-vredi-1174335-dolar-1106610/vest",
+   "title": "NBS objavila kurs dinara za evro i dolar: Koliko danas vrede strane valute",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1637667/evro-vredi-1174335-dinara-u-cetvrtak-31-decembar-2026-godine",
+   "title": "Narodna banka Srbije donela najnoviju odluku: Evo koliko će danas vredeti evro!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -80,7 +92,9 @@
   "Oglasila se Narodna banka Srbije: Evo koliko će danas dinar vredeti u odnosu na evro!",
   "Srednji kurs dinara za evro danas 117,4581 dinara, za dolar 110,5072",
   "ZVANIČNI KURS DINARA: Ovo su vrednosti prema evru i dolaru",
-  "Srednji kurs dinara za evro u četvrtak 117,4335 dinara"
+  "Srednji kurs dinara za evro u četvrtak 117,4335 dinara",
+  "NBS objavila kurs dinara za evro i dolar: Koliko danas vrede strane valute",
+  "Narodna banka Srbije donela najnoviju odluku: Evo koliko će danas vredeti evro!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -108,8 +122,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2026-12-31T02:39:46.059304+00:00",
  "verzija": 2
 }
