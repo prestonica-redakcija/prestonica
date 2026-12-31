@@ -42,7 +42,7 @@
   "studentska lista tužilaštvo beograd"
  ],
  "published": "2026-12-31T09:17:11.308816+00:00",
- "updated": "2026-12-31T09:31:58.695234+00:00",
+ "updated": "2026-12-31T21:28:13.952989+00:00",
  "sources": [
   {
    "name": "Informer",
@@ -65,19 +65,24 @@
  "hidden": false,
  "score_at_pub": 1.954,
  "image": {
-  "src": "foto/skola.jpg",
-  "credit": "Wikimedia Commons / BrankaVV / CC-BY-SA-4.0",
-  "ilustracija": true,
-  "local": true,
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Jovo_Baki%C4%87_%282015%29.jpg/1280px-Jovo_Baki%C4%87_%282015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Wikimedia Commons / Medija centar Beograd / CC BY-SA 3.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Jovo_Baki%C4%87_(2015).jpg",
+  "osoba": "Jovo Bakić",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1067,
-   "ostrina": 3465.1,
+   "w": 1280,
+   "h": 1708,
+   "ostrina": 622.1,
    "razlog": ""
   },
   "alt": "Jovo Bakić o navodnim sastancima sa Zagorkom Dolovac: nespretan pokušaj, bez nastavka",
-  "fokus": null
+  "fokus": [
+   0.499,
+   0.382
+  ]
  },
  "mediji": {
   "glavni": "",
@@ -87,6 +92,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": -1000,
+ "boost": 1.08,
+ "zakljucano": true
 }

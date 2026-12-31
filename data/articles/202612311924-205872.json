@@ -37,7 +37,7 @@
   "zabrana petardi nova godina"
  ],
  "published": "2026-12-31T18:24:21.009036+00:00",
- "updated": "2026-12-31T18:55:12.983685+00:00",
+ "updated": "2026-12-31T21:28:13.952989+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -56,6 +56,18 @@
    "url": "https://insajder.net/prenosimo/studentski-pokret-pozvao-gradane-da-se-uzdrze-od-bacanja-petardi-i-koriscenja-vatrometa",
    "title": "Studentski pokret pozvao građane da se uzdrže od bacanja petardi i korišćenja vatrometa",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4461511-apel-studentskog-pokreta-za-novogodisnju-noc-svaki-iznenadni-prasak-moze-izazvati-dodatnu-traumu",
+   "title": "Apel Studentskog pokreta za Novogodišnju noć: Svaki iznenadni prasak može izazvati dodatnu traumu",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1637803/apel-studenata-za-novogodisnju-noc",
+   "title": "Apel studenata za novogodišnju noć: \"Pokažimo solidarnost, empatiju i odgovornost\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -90,6 +102,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": -1000,
+ "boost": 1.08,
+ "zakljucano": true
 }

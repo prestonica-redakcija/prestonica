@@ -42,7 +42,7 @@
   "miroslav ilić ivana stamenković pritvor"
  ],
  "published": "2026-12-31T13:51:46.324077+00:00",
- "updated": "2026-12-31T16:54:31.392454+00:00",
+ "updated": "2026-12-31T21:28:13.952989+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -114,20 +114,11 @@
  "hidden": false,
  "score_at_pub": 3.22,
  "image": {
-  "src": "foto/palata-pravde-2.jpg",
-  "credit": "Wikimedia Commons / Pisanija / CC BY-SA 4.0 (arhiva 2026)",
-  "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Palata_pravde_Beograd.jpg",
-  "kvalitet": {
-   "ok": true,
-   "w": 1280,
-   "h": 960,
-   "ostrina": 5081.8,
-   "razlog": ""
-  },
-  "alt": "Smederevo: bivšoj gradonačelnici Jasmini Vojinović ukinut pritvor, određen kućni pritvor",
-  "fokus": null
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/20._2025_May_21_Smederevo_%285%29_Laslovarga.jpg/1280px-20._2025_May_21_Smederevo_%285%29_Laslovarga.jpg",
+  "credit": "Wikimedia Commons / Laslovarga / CC BY-SA 4.0 (arhiva 2025)",
+  "link": "https://commons.wikimedia.org/wiki/File:20._2025_May_21_Smederevo_(5)_Laslovarga.jpg",
+  "alt": "Smederevo: Jasmini Vojinović ukinut pritvor, uhapšena zbog deponije u Radincu",
+  "ilustracija": true
  },
  "mediji": {
   "glavni": "",
@@ -137,8 +128,9 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
+ "novo_od_pisanja": -1000,
  "boost": 1.56,
  "prepisano": "2026-12-31T16:06:04.063621+00:00",
- "verzija": 2
+ "verzija": 2,
+ "zakljucano": true
 }

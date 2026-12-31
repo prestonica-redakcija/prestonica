@@ -36,7 +36,7 @@
   "narodni front porodilište vest"
  ],
  "published": "2026-12-31T12:49:07.441427+00:00",
- "updated": "2026-12-31T14:56:30.812424+00:00",
+ "updated": "2026-12-31T21:28:13.952989+00:00",
  "sources": [
   {
    "name": "N1",
@@ -122,19 +122,11 @@
  "hidden": false,
  "score_at_pub": 3.222,
  "image": {
-  "src": "foto/beograd-reka.jpg",
-  "credit": "Wikimedia Commons / Bybbisch94, Christian Gebhardt / CC-BY-SA-4.0",
-  "ilustracija": true,
+  "src": "foto/bolnica.jpg",
+  "credit": "Wikimedia Commons / Philozei / CC-BY-SA-3.0",
   "local": true,
-  "alt": "GAK Narodni front: zamenjene dve bebe prilikom otpusta, slučaj rešen bez posledica",
-  "fokus": null,
-  "kvalitet": {
-   "ok": true,
-   "w": 1600,
-   "h": 1030,
-   "ostrina": 2288.6,
-   "razlog": ""
-  }
+  "ilustracija": true,
+  "alt": "Zamena beba u GAK Narodni front: jedna porodilja je iz Čačka, navodi Ozon press"
  },
  "mediji": {
   "glavni": "",
@@ -144,8 +136,9 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
+ "novo_od_pisanja": -1000,
  "boost": 1.6,
  "prepisano": "2026-12-31T13:51:46.324077+00:00",
- "verzija": 2
+ "verzija": 2,
+ "zakljucano": true
 }

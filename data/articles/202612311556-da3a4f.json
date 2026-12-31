@@ -35,7 +35,7 @@
   "kosovo specijalni sud zakon 91 glas"
  ],
  "published": "2026-12-31T14:56:30.812424+00:00",
- "updated": "2026-12-31T14:56:30.812424+00:00",
+ "updated": "2026-12-31T21:28:13.952989+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
@@ -51,19 +51,20 @@
  "hidden": false,
  "score_at_pub": 2.686,
  "image": {
-  "src": "foto/skupstina.jpg",
-  "credit": "Pexels / Esma Nur Büyükgüçlü",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Parliament_of_the_Republic_of_Kosovo.jpg/1280px-Parliament_of_the_Republic_of_Kosovo.jpg",
+  "credit": "Wikimedia Commons / Arianit / CC BY-SA 4.0 (arhiva 2020)",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Parliament_of_the_Republic_of_Kosovo.jpg",
+  "alt": "Kadri Krieziju: vraćanje Zakona o Specijalizovanim većima parlamentu bilo je greška",
+  "fokus": null,
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2139.8,
+   "w": 1280,
+   "h": 798,
    "razlog": ""
-  },
-  "alt": "Kadri Krieziju: vraćanje Zakona o Specijalizovanim većima parlamentu bilo je greška",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -72,5 +73,7 @@
   "t": "2026-12-31T16:10:34.919389+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }

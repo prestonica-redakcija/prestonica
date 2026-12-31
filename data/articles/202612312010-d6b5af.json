@@ -4,7 +4,7 @@
  "kind": "vest",
  "section": "drustvo",
  "headline": "Policijski inspektorat Kosova primio 2.882 žalbe, uhapšeno 19 pripadnika Kosovske policije",
- "lead": "Policijski inspektorat Kosova (PIK) primio je u 2026. godini 2.882 žalbe, što je 13,5 odsto više nego godinu ranije, i uhapsio 21 osumnjičenog, među kojima 19 zaposlenih u Kosovskoj policiji. Podatke je iznео u godišnjem pregledu rada zaključno sa 30. decembrom, javlja KoSSev.",
+ "lead": "Policijski inspektorat Kosova (PIK) primio je u 2026. godini 2.882 žalbe, što je 13,5 odsto više nego godinu ranije, i uhapsio 21 osumnjičenog, među kojima 19 zaposlenih u Kosovskoj policiji. Podatke je izneo u godišnjem pregledu rada zaključno sa 30. decembrom, javlja KoSSev.",
  "body": [
   "Prema pregledu koji prenosi KoSSev, od 2.882 žalbe njih 2.138 vođeno je kao disciplinski prekršaji i prosleđeno Direkciji za unutrašnje istrage Kosovske policije. Još 712 žalbi upućeno je Odeljenju za istrage PIK-a zbog sumnje na krivična dela, a ostale drugim institucijama i Odeljenju za inspekcijski nadzor. Godinu ranije PIK je primio 2.539 žalbi. Kosovo Online, pozivajući se na Reportere, takođe navodi da je broj žalbi veći nego u 2025.",
   "PIK je od januara do 30. decembra uhapsio 21 osumnjičenog, od čega 19 zaposlenih u Kosovskoj policiji i dva građanina. Izdato je 100 preporuka za suspenziju i šest preporuka za premeštaj. Tužilaštvima je podneto 82 krivične prijave, 37 posebnih i 84 informativna izveštaja.",
@@ -37,7 +37,7 @@
   "kosovo online pik"
  ],
  "published": "2026-12-31T19:10:20.713245+00:00",
- "updated": "2026-12-31T19:10:20.713245+00:00",
+ "updated": "2026-12-31T21:28:13.952989+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -60,19 +60,20 @@
  "hidden": false,
  "score_at_pub": 2.249,
  "image": {
-  "src": "foto/policija-vozila.jpg",
-  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Bora_dhe_Qyteti_nga_larg.jpg/1280px-Bora_dhe_Qyteti_nga_larg.jpg",
+  "credit": "Wikimedia Commons / Fisnik Ramadani 01 / CC BY-SA 4.0 (arhiva 2017)",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Bora_dhe_Qyteti_nga_larg.jpg",
+  "alt": "Policijski inspektorat Kosova primio 2.882 žalbe, uhapšeno 19 pripadnika Kosovske policije",
+  "fokus": null,
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 732,
-   "ostrina": 3815.2,
+   "w": 1280,
+   "h": 720,
    "razlog": ""
-  },
-  "alt": "Policijski inspektorat Kosova primio 2.882 žalbe, uhapšeno 19 pripadnika Kosovske policije",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -81,5 +82,7 @@
   "t": "2026-12-31T20:15:56.381386+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true,
+ "novo_od_pisanja": -1000
 }
