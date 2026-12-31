@@ -22,6 +22,7 @@
 <section class="kg-rez" id="kg-rez" aria-label="Rezultat"></section>
 {% if kraj_vesti %}<section class="kg-sec kg-vesti" aria-labelledby="kg-vn"><div class="kg-hd"><h2 id="kg-vn">{{ kraj_vesti_naslov }}</h2><a href="{{ root }}politika.html">Sve iz politike</a></div>
  <ul>{% for a in kraj_vesti %}<li><a href="{{ root }}{{ a._url }}"><span class="kg-vs"><img src="{{ a|img(root, 'm') }}"{{ a|fokus }} alt="" loading="lazy" decoding="async"></span><span><b>{{ a.headline }}</b><time datetime="{{ a.prepisano or a.published }}" data-t="{{ a.prepisano or a.published }}">{{ a._time }}</time></span></a></li>{% endfor %}</ul></section>{% endif %}
+<section class="kg-sec" id="kg-ponovo" aria-label="Ponovno glasanje" hidden></section>
 <section class="kg-sec" id="kg-lista" aria-label="Spisak"></section>
 <section class="kg-sec"><div class="kg-hd"><h2>Mapa Srbije</h2><div class="kg-seg" id="kg-zum"><button type="button" data-v="sr">Srbija</button><button type="button" data-v="bg">Beograd</button></div></div>
  <div class="kg-seg kg-mera" id="kg-mera" style="margin-bottom:18px"><button type="button" data-v="iz">Izlaznost</button><button type="button" data-v="ok">Naspram oktobra</button><button type="button" data-v="s">Saičić</button><button type="button" data-v="d">Dačić</button><button type="button" data-v="k">Karić</button></div>
@@ -36,6 +37,7 @@
 <details class="kg-how"><summary>Kako smo računali i odakle su podaci</summary>
 <ul>
 <li><b>Glasovi.</b> Tabela Republičke izborne komisije po biračkim mestima, <span id="kg-kad"></span>. Rezultat nije konačan. Obrada je Prestonice.</li>
+<li><b>Ponovno glasanje.</b> RIK je 31. decembra odlučio da se 10. januara 2027. glasa ponovo na 11 biračkih mesta, jer rezultat od 27. decembra tamo nije mogao da se utvrdi ili je glasanje poništeno. <a target="_blank" rel="noopener" href="https://www.rik.parlament.gov.rs/vest/927368/103-sednica-republicke-izborne-komisije.php">Odluka na sajtu RIK-a</a></li>
 <li><b>Izlaznost.</b> Broj glasalih podeljen brojem upisanih, samo na mestima koja je RIK obradio. Tako računa i RIK.{% if kraj_video %} U našem videu piše 32,9 odsto, jer se tamo deli sa svim upisanim biračima, i na mestima koja RIK još nije obradio.{% endif %}</li>
 <li><b>Naspram oktobra.</b> Isto biračko mesto na parlamentarnim izborima 25. oktobra, i kad je u međuvremenu promenilo broj. Gde je mesto spojeno ili podeljeno, kao i u inostranstvu, poređenja nema. Poredimo broj glasalih, ne iste ljude. Za opštine uzimamo samo mesta gde se broj upisanih nije promenio više od pet odsto.</li>
 <li><b>Tajnost glasa.</b> Gde je glasalo manje od deset ljudi, ili su svi glasali za istog kandidata, ne pišemo za koga. Isto važi za još poneko mesto, da se tuđi glas ne bi dobio oduzimanjem.</li>

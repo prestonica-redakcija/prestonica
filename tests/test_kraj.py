@@ -71,6 +71,16 @@ class Kraj(unittest.TestCase):
             self.assertEqual(len(list((baza / "o").glob("*.json"))), len(json.loads((baza / "zbir.json").read_text(encoding="utf-8"))["j"]))
             self.assertTrue((Path(o) / dobijeno["kraj_css"]).exists() and (Path(o) / dobijeno["kraj_js"]).exists())
 
+    def test_ponovno_glasanje(self):
+        """Na spisku su samo mesta za koja RIK nema rezultat. Kad ga objavi, spisak mora da nestane iz podataka."""
+        z = json.loads((ROOT / "data" / "kraj" / "zbir.json").read_text(encoding="utf-8"))
+        for op, broj, mesto in z.get("pon", {}).get("m", []):
+            o = json.loads((ROOT / "data" / "kraj" / "o" / f"{op}.json").read_text(encoding="utf-8"))
+            b = next(b for b in o["b"] if b[0] == broj)
+            self.assertIsNone(b[5], f"{op} {broj} ima rezultat")
+            self.assertIn(mesto, b[2:4])
+        self.assertIn('id="kg-ponovo"', (ROOT / "templates" / "kraj.html").read_text(encoding="utf-8"))
+
     def test_traka_se_sama_sklanja(self):
         self.assertTrue(kraj.traka("2026-12-30") and kraj.traka(kraj.TRAKA_DO))
         self.assertFalse(kraj.traka("2027-01-11"))
