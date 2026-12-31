@@ -40,7 +40,7 @@
   "subvencije poljoprivrednicima 2027"
  ],
  "published": "2026-12-29T22:26:21.959923+00:00",
- "updated": "2026-12-29T22:26:21.959923+00:00",
+ "updated": "2026-12-31T09:17:11.308816+00:00",
  "sources": [
   {
    "name": "N1",
@@ -77,6 +77,18 @@
    "url": "https://biznis.rs/vesti/srbija/vlada-u-tehnickom-mandatu-usvojila-uredbu-o-privremenom-finansiranju-srbije/",
    "title": "Vlada u tehničkom mandatu usvojila Uredbu o privremenom finansiranju Srbije",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/u-srbiji-od-1-januara-pocinje-privremeno-budzetsko-finansiranje-trajace-do-marta",
+   "title": "U Srbiji od 1. januara počinje privremeno budžetsko finansiranje, trajaće do marta",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258610-privremeno-finansiranje-u-srbiji-od-sutra-zbog-neusvajanja-budzeta",
+   "title": "Privremeno finansiranje u Srbiji od sutra zbog neusvajanja budžeta",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -85,7 +97,9 @@
   "Vlada donela odluku o privremenom finansiranju do marta",
   "Vlada donela odluku o privremenom finansiranju do marta",
   "Vlada Srbije usvojila Uredbu o privremenom finansiranju; Poznati planirani prihodi i rashodi",
-  "Vlada u tehničkom mandatu usvojila Uredbu o privremenom finansiranju Srbije"
+  "Vlada u tehničkom mandatu usvojila Uredbu o privremenom finansiranju Srbije",
+  "U Srbiji od 1. januara počinje privremeno budžetsko finansiranje, trajaće do marta",
+  "Privremeno finansiranje u Srbiji od sutra zbog neusvajanja budžeta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -121,5 +135,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
