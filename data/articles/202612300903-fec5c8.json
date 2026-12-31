@@ -39,7 +39,7 @@
   "alijansa đini"
  ],
  "published": "2026-12-30T08:03:12.976794+00:00",
- "updated": "2026-12-30T08:03:12.976794+00:00",
+ "updated": "2026-12-31T10:03:03.268002+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
@@ -52,11 +52,18 @@
    "url": "https://www.kosovo-online.com/vesti/politika/djini-kosovo-se-suocava-sa-energetskom-krizom-zbog-neodgovornosti-kurtijeve-vlade-30",
    "title": "Đini: Godinu završavamo energetskom krizom, Kosovo kao afrička kolonija iz prošlog veka",
    "spektar": "vlast"
+  },
+  {
+   "name": "Biznis.rs",
+   "url": "https://biznis.rs/vesti/eu/evropa-zavrsava-godinu-sa-najskupljom-strujom-od-energetske-krize-2022/",
+   "title": "Evropa završava godinu sa najskupljom strujom od energetske krize 2022.",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Đini: Zašto KEK ranije nije bio ovlašćen za nabavku struje?",
-  "Đini: Godinu završavamo energetskom krizom, Kosovo kao afrička kolonija iz prošlog veka"
+  "Đini: Godinu završavamo energetskom krizom, Kosovo kao afrička kolonija iz prošlog veka",
+  "Evropa završava godinu sa najskupljom strujom od energetske krize 2022."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -86,5 +93,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -999,
+ "boost": 1.08
 }

@@ -41,7 +41,7 @@
   "turska nesreća autobusa danas"
  ],
  "published": "2026-12-31T06:39:17.494567+00:00",
- "updated": "2026-12-31T09:47:06.592968+00:00",
+ "updated": "2026-12-31T10:03:03.268002+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -72,6 +72,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4461224-objavljeni-snimci-mesta-nesrece-autobusa-u-turskoj",
    "title": "Objavljeni prvi snimci sa mesta strašne nesreće: U Turskoj poginule 23 osobe, autobus se survao u provaliju",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/298166/strahuje-se-da-je-najmanje-60-ljudi-poginulo-u-lavini-u-indijskom-delu-kasmira/vest",
+   "title": "\"Stižu strašne vesti\" FOTO/VIDEO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -79,7 +85,8 @@
   "AUTOBUS PUN TURISTA SE SURVAO NIZ LITICU, POGINULE 23 OSOBE! Horor u Turskoj: Vozilo padalo 50 metara, stižu jezive slike sa mesta nesreće (FOTO)",
   "Autobus pun turista pao niz liticu duboku 50 m u Turskoj: Poginule 23 osobe, više njih povređeno",
   "U saobraćajnoj nesreći turističkog autobusa na istoku Turske poginule 23 osobe",
-  "Objavljeni prvi snimci sa mesta strašne nesreće: U Turskoj poginule 23 osobe, autobus se survao u provaliju"
+  "Objavljeni prvi snimci sa mesta strašne nesreće: U Turskoj poginule 23 osobe, autobus se survao u provaliju",
+  "\"Stižu strašne vesti\" FOTO/VIDEO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -108,6 +115,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
