@@ -40,7 +40,7 @@
   "ograničena cena hleba do marta 2027"
  ],
  "published": "2026-12-30T07:47:46.495316+00:00",
- "updated": "2026-12-30T19:06:31.913736+00:00",
+ "updated": "2026-12-31T05:39:35.105437+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
@@ -59,12 +59,19 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/258919/pekari-traze-da-hleb-sava-poskupi-sa-65-na-80-dinara/vest",
    "title": "Pekari traže poskupljenje hleba \"Sava\": Umesto 65, predlažu cenu od 80 dinara",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1685912/poskupljenja-hleb-zivotne-namirnice",
+   "title": "\"SAVA\" I ZA 120 DINARA? Limit na cenu osnovne vrste hleba važi do marta",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Pekarima porasli troškovi, tražiće od nove vlade poskupljenje hleba",
   "Hleb ide na 120 dinara? Pekari će tražiti poskupljenje",
-  "Pekari traže poskupljenje hleba \"Sava\": Umesto 65, predlažu cenu od 80 dinara"
+  "Pekari traže poskupljenje hleba \"Sava\": Umesto 65, predlažu cenu od 80 dinara",
+  "\"SAVA\" I ZA 120 DINARA? Limit na cenu osnovne vrste hleba važi do marta"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -93,6 +100,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
