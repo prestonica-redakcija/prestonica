@@ -42,17 +42,24 @@
   "brnabić penzije povećanje 7,5 odsto"
  ],
  "published": "2026-12-31T09:31:58.695234+00:00",
- "updated": "2026-12-31T09:31:58.695234+00:00",
+ "updated": "2026-12-31T14:41:40.078581+00:00",
  "sources": [
   {
    "name": "Informer",
    "url": "https://informer.rs/politika/vesti/1183046/ana-brnabic-informer-tv-studentska-lista",
    "title": "\"Njima je sve dozvoljeno, od zloupotrebe dece do političkog obračuna!\" Brnabić raskrinkala licemerje Studentske liste",
    "spektar": "vlast"
+  },
+  {
+   "name": "Srpska napredna stranka",
+   "url": "https://www.youtube.com/watch?v=QIPZSnJe5qs",
+   "title": "Brnabić: Njima je sve dozvoljeno, od zloupotrebe dece do političkog obračuna",
+   "spektar": "stranka"
   }
  ],
  "source_titles": [
-  "\"Njima je sve dozvoljeno, od zloupotrebe dece do političkog obračuna!\" Brnabić raskrinkala licemerje Studentske liste"
+  "\"Njima je sve dozvoljeno, od zloupotrebe dece do političkog obračuna!\" Brnabić raskrinkala licemerje Studentske liste",
+  "Brnabić: Njima je sve dozvoljeno, od zloupotrebe dece do političkog obračuna"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -98,5 +105,6 @@
   }
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -999,
+ "boost": 1.08
 }

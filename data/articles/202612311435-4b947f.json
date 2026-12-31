@@ -39,7 +39,7 @@
   "kk crvena zvezda odlazak"
  ],
  "published": "2026-12-31T13:35:30.455652+00:00",
- "updated": "2026-12-31T14:21:41.797013+00:00",
+ "updated": "2026-12-31T14:41:40.078581+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -58,12 +58,19 @@
    "url": "https://www.novosti.rs/sport/kosarka/1686026/evroligas-zvanicno-potvrdio-doskorasnji-kosarkas-crvene-zvezde-potpisao",
    "title": "Evroligaš zvanično potvrdio: Doskorašnji košarkaš Crvene zvezde potpisao!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/veciti/4461463-patrik-boldvin-otisao-na-pozajmicu-u-asvel",
+   "title": "Zvezda potvrdila: Poslali su igrača u evroligaša do kraja sezone",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Zvezda i zvanično ostala bez košarkaša dan pred Novu godinu, \"promašaj\" napustio Mali Kalemegdan",
   "Asvel zadovoljan poslom sa Zvezdom",
-  "Evroligaš zvanično potvrdio: Doskorašnji košarkaš Crvene zvezde potpisao!"
+  "Evroligaš zvanično potvrdio: Doskorašnji košarkaš Crvene zvezde potpisao!",
+  "Zvezda potvrdila: Poslali su igrača u evroligaša do kraja sezone"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
