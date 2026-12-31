@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.telegraf.rs/vesti/srbija/4458513-danas-u-srbiji-oblacno-i-hladno-na-jugu-kisa-na-planinama-sneg-na-severu-i-istoku-suncani-intervali": "2026-12-26T04:24:43.619137+00:00",
   "https://www.kurir.rs/zabava/zena/10202624/ovo-je-najzdraviji-dorucak-na-svetu-i-ne-nije-ovsena-kasa": "2026-12-26T04:54:36.522147+00:00",
   "https://www.kurir.rs/vesti/srbija/10202563/od-trga-u-bajinoj-basti-do-ladjevca-kroz-30-audio-prica-za-svih-30-slova-azbuke": "2026-12-26T04:54:36.522147+00:00",
   "https://www.kurir.rs/vesti/srbija/10202436/novogodisnji-bazar-pacijenata-iz-loznice": "2026-12-26T04:54:36.522147+00:00",
@@ -8337,18 +8336,14 @@
   "https://www.b92.net/info/svet/298094/sok-iranski-mediji-objavili-snimak-atentata-na-trampa-upucan-je-u-kupatilu/vest": "2026-12-31T03:39:35.719204+00:00",
   "https://www.euronews.rs/biznis/biznis-vesti/258909/kurs-dinara-danas-evro-vredi-1174335-dolar-1106610/vest": "2026-12-31T04:09:47.279290+00:00",
   "https://www.espreso.co.rs/vesti/ekonomija/1637667/evro-vredi-1174335-dinara-u-cetvrtak-31-decembar-2026-godine": "2026-12-31T04:09:47.279290+00:00",
-  "https://www.telegraf.rs/vesti/srbija/4461019-toplo-za-ovo-doba-godine-ali-uz-naoblacenje-u-novogodisnjoj-noci-mestimicno-kisa-najvisa-dnevna-do-16": "2026-12-31T04:24:34.718422+00:00"
+  "https://www.telegraf.rs/vesti/srbija/4461019-toplo-za-ovo-doba-godine-ali-uz-naoblacenje-u-novogodisnjoj-noci-mestimicno-kisa-najvisa-dnevna-do-16": "2026-12-31T04:24:34.718422+00:00",
+  "https://www.telegraf.rs/vesti/srbija/4461017-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": "2026-12-31T04:39:55.248680+00:00",
+  "https://www.kurir.rs/vesti/beograd/10207145/gde-dati-krv-danas-lokacije-za-dobrovoljno-davanje-krvi-u-beogradu-i-smederevu": "2026-12-31T04:39:55.248680+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-30T12:41+00:00",
-   "novih": 10,
-   "ukupno": 18455,
-   "sekundi": 765.0
-  },
   {
    "vreme": "2026-12-30T12:57+00:00",
    "novih": 9,
@@ -8702,6 +8697,12 @@
    "novih": 0,
    "ukupno": 18745,
    "sekundi": 359.8
+  },
+  {
+   "vreme": "2026-12-31T04:46+00:00",
+   "novih": 1,
+   "ukupno": 18746,
+   "sekundi": 389.6
   }
  ],
  "licnosti_foto": {
@@ -12018,15 +12019,15 @@
   "poslednji": {
    "miikialeksic": {
     "since_id": "2137190049179693105",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "parandilovicnls": {
     "since_id": "2138371127038644522",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "ininic": {
     "since_id": "2126765798324576692",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "onlinedanas": {
     "since_id": "2120879124327878845",
@@ -12034,15 +12035,15 @@
    },
    "sviublokade_fdu": {
     "since_id": "2137295044822642984",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "dragandjilas": {
     "since_id": "2137849629941092390",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "marinikatepic": {
     "since_id": "2138243028686942584",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "radomirlazovic": {
     "since_id": null,
@@ -12066,15 +12067,15 @@
    },
    "avucic": {
     "since_id": "2138381890948157908",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "anabrnabic": {
     "since_id": "2138218440934515151",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "milos_vucevic": {
     "since_id": "2134704519498129441",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "sns_srbija": {
     "since_id": "2138384911471943744",
@@ -12082,11 +12083,11 @@
    },
    "vlada_srbije": {
     "since_id": null,
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "studentblokade": {
     "since_id": "2138251012326490444",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "n1srbija": {
     "since_id": "2120879552847302844",
@@ -12122,19 +12123,19 @@
    },
    "markodjuric": {
     "since_id": "2137880863819845730",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "nstarovic": {
     "since_id": "2138178281773957595",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "milenkojovanov": {
     "since_id": "2138251560824041786",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "vladimir_orlic": {
     "since_id": null,
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "acasapic": {
     "since_id": "2137143602153132268",
@@ -12142,11 +12143,11 @@
    },
    "borkostef": {
     "since_id": "2138037712729108973",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "dusannikezic": {
     "since_id": null,
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "dobrinacelnik": {
     "since_id": "2138387087145533521",
@@ -12158,7 +12159,7 @@
    },
    "boristadic58": {
     "since_id": "2137278007916012012",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "srdjanmil037": {
     "since_id": "2137560349679251599",
@@ -12174,7 +12175,7 @@
    },
    "n_zelenovic": {
     "since_id": "2138409772684603895",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "boskoobradovic": {
     "since_id": "2137988586804818347",
@@ -12210,7 +12211,7 @@
    },
    "borakonj": {
     "since_id": "2138381238813557156",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "narodnipokrets": {
     "since_id": "2138001074418311572",
@@ -12222,7 +12223,7 @@
    },
    "crtars": {
     "since_id": "2137843262925009372",
-    "t": 1798687543.9780848
+    "t": 1798692042.616594
    },
    "veceivan": {
     "since_id": "2138085064403759615",
@@ -12246,11 +12247,11 @@
    },
    "tvnova_s": {
     "since_id": "2138378669668139211",
-    "t": 1798687543.9780848
+    "t": 1798692042.616594
    },
    "oljautisak": {
     "since_id": "2128938206058139974",
-    "t": 1798687543.9780848
+    "t": 1798692042.616594
    },
    "srdjan_nogo": {
     "since_id": "2137690950587580718",
@@ -12262,11 +12263,11 @@
    },
    "etfblokada": {
     "since_id": "2137625660525072507",
-    "t": 1798687543.9780848
+    "t": 1798692042.616594
    },
    "nastraninaroda": {
     "since_id": "2138332297338253435",
-    "t": 1798687543.9780848
+    "t": 1798692042.616594
    },
    "bcenzure": {
     "since_id": "2138365001387667641",
@@ -12282,55 +12283,55 @@
    },
    "nedeljniknin": {
     "since_id": "2138409808940372376",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "trajkovic_rada": {
     "since_id": "2137999096715645432",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "stateinl": {
     "since_id": "2135424289104908370",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "tvbalkaninfo": {
     "since_id": "2137677041952825793",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "1152justice": {
     "since_id": "2130670531410043134",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "zatrijebacki": {
     "since_id": "2138321766418358289",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "srbininfo": {
     "since_id": "2138440249177206848",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "mfaserbia": {
     "since_id": "2136352923902750975",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "izlaz_dot_com": {
     "since_id": "2138404502378021125",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "tihinavezi": {
     "since_id": "2135516887580819647",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "relativizacija": {
     "since_id": "2137987013072793881",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "seanmilanovic": {
     "since_id": "2138315237409325162",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "masinars": {
     "since_id": "2138356204703207571",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
@@ -12346,11 +12347,11 @@
    },
    "pavewayiv": {
     "since_id": null,
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "denbvk": {
     "since_id": "2131781167368278118",
-    "t": 1798688434.7336888
+    "t": 1798692042.616594
    },
    "tahirtblo": {
     "since_id": "2138321444614398285",
@@ -68159,6 +68160,14 @@
     0.527,
     0.392
    ]
+  },
+  "medij:https://www.kurir.rs/vesti/beograd/10207145/gde-dati-krv-danas-lokacije-za-dobrovoljno-davanje-krvi-u-beogradu-i-smederevu": {
+   "t": 1798692031.699003,
+   "k": null
+  },
+  "medij:https://www.telegraf.rs/vesti/srbija/4461017-vase-malo-nekome-znaci-mnogo-evo-gde-danas-mozete-dati-krv": {
+   "t": 1798692031.8591313,
+   "k": null
   }
  },
  "x_objave": {
@@ -86352,7 +86361,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2026-12-31T04:25:41.083202+00:00",
+  "provereno": "2026-12-31T04:41:36.289192+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
