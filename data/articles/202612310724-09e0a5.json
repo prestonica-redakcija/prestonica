@@ -40,7 +40,7 @@
   "saobraćaj beograd danas"
  ],
  "published": "2026-12-31T06:24:13.964426+00:00",
- "updated": "2026-12-31T17:09:08.677392+00:00",
+ "updated": "2026-12-31T17:24:03.860831+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -65,13 +65,20 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4461530-amss-bez-zadrzavanja-na-naplatnim-stanicama-autoputeva-i-granicnim-prelazima",
    "title": "AMSS: Bez zadržavanja na naplatnim stanicama autoputeva i graničnim prelazima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/311075/amss-bez-zadrzavanja-na-naplatnim-stanicama-auto-puteva-i-granicnim-prelazima/vest",
+   "title": "AMSS: Bez zadržavanja na naplatnim stanicama auto-puteva i graničnim prelazima",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "AMSS: Bez zadržavanja na terminalima graničnih prelaza, očekuje se pojačan saobraćaj",
   "AMSS: Bez zadržavanja na terminalima graničnih prelaza, očekuje se pojačan saobraćaj",
   "AMSS: Suvi kolovozi, nema zadržavanja na granicama",
-  "AMSS: Bez zadržavanja na naplatnim stanicama autoputeva i graničnim prelazima"
+  "AMSS: Bez zadržavanja na naplatnim stanicama autoputeva i graničnim prelazima",
+  "AMSS: Bez zadržavanja na naplatnim stanicama auto-puteva i graničnim prelazima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -99,6 +106,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
