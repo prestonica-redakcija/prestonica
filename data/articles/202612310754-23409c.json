@@ -7,10 +7,11 @@
  "lead": "Košarkaš Crvene zvezde Tajson Karter bio je junak pobede nad Parizom u Evroligi, a u razgovoru za Meridian sport istakao je da je odbrana ključ trenutne serije crveno-belih. Zvezda posle 20 kola ima 13 pobeda.",
  "body": [
   "Kako navodi Meridian sport, Karter je u završnici utakmice u Bersiju bio odlučujući i svojim poenima je odlučio meč u korist Zvezde. Trener Ibon Navaro u klubu stalno ponavlja da je zajedništvo osnova uspeha, a svako veče drugi igrač postaje junak.",
-  "Zvezda je domaćina spustila na svega 72 poena, što je, prema Karteru, bilo presudno. „Samo je bilo potrebno da ostanemo dosledni u odbrani“, rekao je za Meridian sport i dodao da je to razlog pet uzastopnih pobeda crveno-belih.",
+  "Zvezda je domaćina spustila na 73 poena, što je, prema Karteru, bilo presudno. „Samo je bilo potrebno da ostanemo dosledni u odbrani“, rekao je za Meridian sport i dodao da je to razlog pet uzastopnih pobeda crveno-belih.",
   "Američki bek je naglasio da tim mora da zna da pobeđuje na različite načine. Kao primer je naveo poslednju utakmicu u ABA ligi, koju je ocenio kao lošu u napadu, ali je, kako kaže, važno da protivnik postigne manje poena.",
   "Karteru je ovo druga sezona u Evroligi. Govoreći o povratku posle zdravstvenih problema, rekao je da se nakon situacije s krvnim ugruškom nije osećao na 100 odsto, ali da sada igra isto kao ranije. Smatra da je on najbolji igrač na terenu, ali i da to važi za Krisa Džonsa, Čimu Monekea i ostale saigrače.",
-  "Na pitanje o mestu među najboljim bekovima Evrolige odgovorio je da ne prati previše druge ekipe i igrače. Sezonu je ocenio kao dobru, ali je poručio da klub još nije zadovoljan i da ga čeka mnogo posla."
+  "Na pitanje o mestu među najboljim bekovima Evrolige odgovorio je da ne prati previše druge ekipe i igrače. Sezonu je ocenio kao dobru, ali je poručio da klub još nije zadovoljan i da ga čeka mnogo posla.",
+  "Ispravka: u prvoj verziji teksta pisalo je da je Pariz postigao 72 poena. Utakmica je završena 80:73."
  ],
  "tags": [
   "Crvena zvezda",
@@ -39,7 +40,7 @@
   "evroliga tabela zvezda"
  ],
  "published": "2026-12-31T06:54:00.145824+00:00",
- "updated": "2026-12-31T07:09:16.132715+00:00",
+ "updated": "2026-12-31T07:52:17.111720+00:00",
  "sources": [
   {
    "name": "Meridian sport",
@@ -62,18 +63,17 @@
  "hidden": false,
  "score_at_pub": 1.723,
  "image": {
-  "src": "foto/palata-pravde-2.jpg",
-  "credit": "Wikimedia Commons / Pisanija / CC BY-SA 4.0 (arhiva 2026)",
+  "src": "https://images.unsplash.com/photo-1504450758481-7338eba7524a?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8YmFza2V0YmFsbCUyMGFyZW5hJTIwRXVyb2xlYWd1ZSUyMGRlcmJ5fGVufDF8MHx8fDE3OTY5OTk4MDV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / JC Gellidon",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Palata_pravde_Beograd.jpg",
-  "alt": "Tajson Karter posle pobede Crvene zvezde u Parizu: Verujem u svakog saigrača",
-  "fokus": null,
+  "local": false,
+  "alt": "Košarkaški teren, ilustracija",
+  "link": "https://unsplash.com/@jcgellidon",
   "kvalitet": {
    "ok": true,
-   "w": 1280,
-   "h": 960,
-   "ostrina": 5081.8,
+   "w": 1600,
+   "h": 1069,
+   "ostrina": 4747.1,
    "razlog": ""
   }
  },
@@ -85,6 +85,7 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": -1000,
+ "boost": 1.08,
+ "zakljucano": true
 }
