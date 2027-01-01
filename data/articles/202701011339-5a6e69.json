@@ -3,15 +3,15 @@
  "slug": "novi-sad-fabrika-vode-strand-bez-struje-obustavljena-prerada-i",
  "kind": "vest",
  "section": "drustvo",
- "headline": "Novi Sad: fabrika vode Štrand posle dva i po sata ponovo dobila struju, isporuka vode se vraća",
- "lead": "Fabrika vode \"Štrand\" u Novom Sadu ponovo ima struju nakon dva i po sata, pa je počela isporuka vode potrošačima, saopštilo je JKP Vodovod i kanalizacija Novi Sad. Vodosnabdevanje u celom gradu trebalo bi da se normalizuje u narednih 45 minuta.",
+ "headline": "Novi Sad: struja vraćena većini korisnika, ponovo radi i fabrika vode Štrand",
+ "lead": "Struja je u Novom Sadu vraćena većini korisnika posle kvarova u dve trafostanice, saopštila je 1. januara uveče Elektrodistribucija Srbije (EDS). Fabrika vode „Štrand“ ponovo radi posle dva i po sata bez struje, pa je nastavljena i isporuka vode.",
  "body": [
-  "Javno komunalno preduzeće Vodovod i kanalizacija Novi Sad saopštilo je danas da je fabrika vode \"Štrand\" nakon dva i po sata dobila električnu energiju i da se sistem postepeno vraća u redovan režim rada, prenosi Beta u tekstu koji objavljuje Nova.",
-  "\"Očekujemo da će se vodosnabdevanje na teritoriji celog grada normalizovati u narednih 45 minuta\", navedeno je u saopštenju JKP-a.",
-  "Ranije tokom dana JKP je objavio da je zbog nestanka struje u delu grada u kojem se nalazi i fabrika vode privremeno obustavljena prerada vode i njena isporuka u gradsku vodovodnu mrežu, što je ranije preneo i Tanjug.",
-  "Gradonačelnik Žarko Mićin rekao je da su se pokvarile trafostanice 3 i 4 i da je bez struje ostala i fabrika vode. Na mreži X je odgovorio građanima da ni on nije imao vodu i odbacio je tvrdnje o osveti Novosađanima. Naveo je i da je Grad ove godine obezbedio novac Vodovodu za sistem rezervnog napajanja, prenosi Nova.",
-  "Tada je saopšteno da fabrika ne dobija struju ni iz jednog od četiri pravca napajanja i da ekipe Elektrodistribucije rade na otklanjanju problema.",
-  "Šta je izazvalo kvar i koliko je potrošača ostalo bez struje, nije objavljeno."
+  "EDS navodi da je do prekida došlo zbog kvarova u trafostanicama Novi Sad 7 (110/35/20 kV) i Novi Sad 4 (110/35 kV). Preostali manji deo korisnika trebalo je da dobije struju u roku od pola sata, napajanjem iz drugog pravca, prenosi Tanjug.",
+  "Zbog većeg obima kvara radovi u trafostanici Novi Sad 4 tada su još trajali.",
+  "JKP Vodovod i kanalizacija Novi Sad saopštio je ranije tog dana da je fabrika vode „Štrand“ posle dva i po sata dobila struju i da se sistem postepeno vraća u redovan rad. Očekivali su da se vodosnabdevanje u celom gradu normalizuje za 45 minuta, prenosi Beta.",
+  "Zbog nestanka struje fabrika je privremeno obustavila preradu vode i isporuku u gradsku mrežu. Prema tom saopštenju, nije dobijala struju ni iz jednog od četiri pravca napajanja.",
+  "Gradonačelnik Žarko Mićin rekao je da su se pokvarile trafostanice 3 i 4, što se razlikuje od podatka EDS-a. Na mreži X je odgovorio građanima da ni on nije imao vodu i odbacio je tvrdnje o osveti Novosađanima. Naveo je i da je Grad ove godine obezbedio novac Vodovodu za sistem rezervnog napajanja, prenosi Nova.",
+  "Koliko je potrošača ostalo bez struje i šta je izazvalo kvarove, nije objavljeno."
  ],
  "tags": [
   "Novi Sad",
@@ -25,8 +25,8 @@
   "Novi Sad"
  ],
  "importance": 6,
- "seo_title": "Novi Sad bez struje: Štrand obustavio preradu i isporuku vode",
- "meta_desc": "JKP Vodovod i kanalizacija Novi Sad saopštilo je da zbog nestanka struje Fabrika vode Štrand privremeno ne prerađuje niti isporučuje vodu u gradsku mrežu.",
+ "seo_title": "Novi Sad struja i voda: kvar na dve trafostanice, Štrand ponovo radi",
+ "meta_desc": "Posle kvarova u dve trafostanice u Novom Sadu struja je vraćena većini korisnika, saopštio je EDS. Fabrika vode Štrand ponovo radi posle dva i po sata.",
  "searches": [
   "novi sad nestanak struje",
   "novi sad voda danas",
@@ -36,7 +36,7 @@
   "elektrodistribucija novi sad kvar"
  ],
  "published": "2027-01-01T12:39:39.695146+00:00",
- "updated": "2027-01-01T15:24:40.152793+00:00",
+ "updated": "2027-01-01T21:25:01.212651+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -85,6 +85,18 @@
    "url": "https://nova.rs/vesti/politika/zarko-micin-novosadjanima-znam-da-nije-za-utehu-ali-nemam-ni-ja-vode/",
    "title": "Žarko Mićin Novosađanima: \"Znam da nije za utehu, ali nemam ni ja vode\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/311259/eds-normalizovano-napajanje-strujom-za-vecinu-korisnika-pogodenih-kvarovima-u-novom-sadu/vest",
+   "title": "EDS: Normalizovano napajanje strujom za većinu korisnika pogođenih kvarovima u Novom Sadu",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4462068-stigla-struja-u-vecem-delu-novog-sada-eds-normalizovao-napajanje-posle-kvarova-na-dve-trafostanice",
+   "title": "Stigla struja u većem delu Novog Sada: EDS normalizovao napajanje posle kvarova na dve trafostanice",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -95,7 +107,9 @@
   "Fabrika vode Štrand nakon dva i po sata dobila struju i ponovo isporučuje vodu potrošačima",
   "Fabrika vode Štrand nakon dva i po sata dobila struju i ponovo isporučuje vodu potrošačima",
   "Mićin za Insajder: Kvar na dve trafostanice ostavio delove Novog Sada bez struje i vode",
-  "Žarko Mićin Novosađanima: \"Znam da nije za utehu, ali nemam ni ja vode\""
+  "Žarko Mićin Novosađanima: \"Znam da nije za utehu, ali nemam ni ja vode\"",
+  "EDS: Normalizovano napajanje strujom za većinu korisnika pogođenih kvarovima u Novom Sadu",
+  "Stigla struja u većem delu Novog Sada: EDS normalizovao napajanje posle kvarova na dve trafostanice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,

@@ -53,19 +53,19 @@
  "hidden": false,
  "score_at_pub": 2.683,
  "image": {
-  "src": "foto/policija-srbija.jpg",
-  "credit": "Wikimedia Commons / Dickelbers / CC BY-SA 4.0",
+  "src": "foto/banka-ulica.jpg",
+  "credit": "Pexels",
   "ilustracija": true,
   "local": true,
+  "alt": "Ulaz u banku, ilustracija",
+  "fokus": null,
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 933,
-   "ostrina": 2647.9,
+   "w": 1400,
+   "h": 2100,
    "razlog": ""
-  },
-  "alt": "AIK banka demantuje navode o zaključanom digitalnom bankarstvu i sajber napadu",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -74,5 +74,6 @@
   "t": "2027-01-01T21:09:46.081974+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
