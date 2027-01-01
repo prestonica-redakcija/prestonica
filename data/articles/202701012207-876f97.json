@@ -39,17 +39,24 @@
   "kutlaj fransisko"
  ],
  "published": "2027-01-01T21:07:35.485920+00:00",
- "updated": "2027-01-01T21:07:35.485920+00:00",
+ "updated": "2027-01-01T21:23:16.433881+00:00",
  "sources": [
   {
    "name": "Nova",
    "url": "https://nova.rs/sport/evroliga/haosu-u-panatinaikosu-nema-kraja-zeljko-se-zalio-tokom-celog-meca/",
    "title": "Haosu u Panatinaikosu nema kraja: Željko se žalio tokom celog meča\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4462107-zeljko-se-zalio-tokom-celog-meca-na-kraju-dosao-i-do-mene-bivsi-as-zelenih-o-ocajnom-izdanju-fransiska",
+   "title": "\"Željko se žalio tokom celog meča, na kraju došao i do mene\": Bivši as \"zelenih\" o očajnom izdanju Fransiska",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Haosu u Panatinaikosu nema kraja: Željko se žalio tokom celog meča\""
+  "Haosu u Panatinaikosu nema kraja: Željko se žalio tokom celog meča\"",
+  "\"Željko se žalio tokom celog meča, na kraju došao i do mene\": Bivši as \"zelenih\" o očajnom izdanju Fransiska"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,5 +84,7 @@
   "t": "2027-01-01T21:09:46.081974+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
