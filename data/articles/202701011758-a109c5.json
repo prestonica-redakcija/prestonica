@@ -35,7 +35,7 @@
   "gužva resnik"
  ],
  "published": "2027-01-01T16:58:25.273066+00:00",
- "updated": "2027-01-01T17:13:24.049330+00:00",
+ "updated": "2027-01-01T17:30:13.719262+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -60,13 +60,34 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4462028-detalji-teske-saobracajne-nezgode-u-beogradu-u-vozilu-bilo-i-dvoje-dece-vatrogasci-ih-izvlacili",
    "title": "Detalji teške saobraćajne nezgode u Beogradu: U vozilu bilo i dvoje dece, vatrogasci ih izvlačili",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1637907/cetiri-osobe-povredjene-u-nesreci-u-resniku",
+   "title": "Četiri osobe povređene, među njima i dvoje dece: Detalji stravične nesreće u Resniku, vatrogasci ih izvlačili",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/cetiri-osobe-medju-kojima-i-dvoje-dece-povredjene-su-u-saobracajnoj-nesreci-u-resniku/",
+   "title": "Četiri osobe, među kojima i dvoje dece, povređene su u saobraćajnoj nesreći u Resniku",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/crna-hronika/10208666/detalji-saobracajke-u-resniku",
+   "title": "POVREĐENO I DVOJE DECE! Detalji saobraćajke u Resniku: Autom sleteli s puta, svo četvoro prevezeni u bolnicu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "TEŠKA SAOBRAĆAJKA U BEOGRADU: Kolima sleteo s puta, vatrogasci sekli vozilo da izvuku vozača",
   "Teška saobraćajna nezgoda u Beogradu: Vatrogasci seku vozilo kako bi došli do čoveka",
   "Strašna nesreća u Resniku: Vatrogasci seku vozilo da bi došli do čoveka",
-  "Detalji teške saobraćajne nezgode u Beogradu: U vozilu bilo i dvoje dece, vatrogasci ih izvlačili"
+  "Detalji teške saobraćajne nezgode u Beogradu: U vozilu bilo i dvoje dece, vatrogasci ih izvlačili",
+  "Četiri osobe povređene, među njima i dvoje dece: Detalji stravične nesreće u Resniku, vatrogasci ih izvlačili",
+  "Četiri osobe, među kojima i dvoje dece, povređene su u saobraćajnoj nesreći u Resniku",
+  "POVREĐENO I DVOJE DECE! Detalji saobraćajke u Resniku: Autom sleteli s puta, svo četvoro prevezeni u bolnicu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,6 +115,6 @@
   "n": 1,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

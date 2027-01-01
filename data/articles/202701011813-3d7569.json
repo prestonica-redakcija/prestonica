@@ -38,17 +38,45 @@
   "magla niš"
  ],
  "published": "2027-01-01T17:13:24.049330+00:00",
- "updated": "2027-01-01T17:13:24.049330+00:00",
+ "updated": "2027-01-01T17:30:13.719262+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/putevi-srbije-na-auto-putu-milos-veliki-smanjena-vidljivost-zbog-magle-kao-i-u-zoni-tunela-bancarevo-kod-nisa/",
    "title": "Putevi Srbije: Na auto-putu Miloš veliki smanjena vidljivost zbog magle, kao i u zoni tunela Bancarevo kod Niša",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637894/putevi-srbije-izdali-upozorenje-na-maglu",
+   "title": "Oglasili se Putevi Srbije: Izdali važno upozorenje za vozače",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10208664/putevi-srbije-upozoravaju-na-maglu-kod-tunela-munjino-brdo",
+   "title": "VOZAČI, MAKSIMALAN OPREZ! Hitno upozorenje \"Puteva Srbije\": Gusta magla u zonama ova tri tunela drastično smanjuje vidljivost!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-smanjena-vidljivost-zbog-magle-u-zonama-tunela-munjino-brdo-laz-i-bancarevo/",
+   "title": "Putevi Srbije: Smanjena vidljivost zbog magle u zonama tunela Munjino Brdo, Laz i Bancarevo",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/putevi-srbije-smanjena-vidljivost-zbog-magle-u-zemlji/",
+   "title": "Putevi Srbije: Smanjena vidljivost zbog magle u zemlji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Putevi Srbije: Na auto-putu Miloš veliki smanjena vidljivost zbog magle, kao i u zoni tunela Bancarevo kod Niša"
+  "Putevi Srbije: Na auto-putu Miloš veliki smanjena vidljivost zbog magle, kao i u zoni tunela Bancarevo kod Niša",
+  "Oglasili se Putevi Srbije: Izdali važno upozorenje za vozače",
+  "VOZAČI, MAKSIMALAN OPREZ! Hitno upozorenje \"Puteva Srbije\": Gusta magla u zonama ova tri tunela drastično smanjuje vidljivost!",
+  "Putevi Srbije: Smanjena vidljivost zbog magle u zonama tunela Munjino Brdo, Laz i Bancarevo",
+  "Putevi Srbije: Smanjena vidljivost zbog magle u zemlji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -59,7 +87,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Magla smanjila vidljivost na auto-putu Miloš Veliki i kod tunela Bancarevo kod Niša",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 3179.5,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -68,5 +103,7 @@
   "t": "2027-01-01T17:17:19.698200+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
