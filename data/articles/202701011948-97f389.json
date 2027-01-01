@@ -36,17 +36,24 @@
   "fabrika vode štrand novi sad"
  ],
  "published": "2027-01-01T18:48:40.989548+00:00",
- "updated": "2027-01-01T18:48:40.989548+00:00",
+ "updated": "2027-01-01T19:03:43.819800+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/311259/eds-normalizovano-napajanje-strujom-za-vecinu-korisnika-pogodenih-kvarovima-u-novom-sadu/vest",
    "title": "EDS: Normalizovano napajanje strujom za većinu korisnika pogođenih kvarovima u Novom Sadu",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4462068-stigla-struja-u-vecem-delu-novog-sada-eds-normalizovao-napajanje-posle-kvarova-na-dve-trafostanice",
+   "title": "Stigla struja u većem delu Novog Sada: EDS normalizovao napajanje posle kvarova na dve trafostanice",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "EDS: Normalizovano napajanje strujom za većinu korisnika pogođenih kvarovima u Novom Sadu"
+  "EDS: Normalizovano napajanje strujom za većinu korisnika pogođenih kvarovima u Novom Sadu",
+  "Stigla struja u većem delu Novog Sada: EDS normalizovao napajanje posle kvarova na dve trafostanice"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -58,14 +65,23 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Dunavska_street_in_Novi_Sad.jpg",
   "alt": "Novi Sad: struja vraćena većini korisnika posle kvarova na dve trafostanice",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 900,
+   "ostrina": 3886.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2027-01-01T18:52:20.807186+00:00",
-  "n": 1,
+  "t": "2027-01-01T19:05:41.002452+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
