@@ -39,7 +39,7 @@
   "merošina vesti danas"
  ],
  "published": "2027-01-01T14:41:04.910766+00:00",
- "updated": "2027-01-01T14:56:00.396281+00:00",
+ "updated": "2027-01-01T15:11:01.017954+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -64,13 +64,27 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4461976-pokusaj-ubistva-kod-merosine-izboli-trojicu-mladica-u-novogodisnjoj-noci",
    "title": "Pokušaj ubistva kod Merošine: Izboli trojicu mladića u novogodišnjoj noći",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1637880/izboli-trojicu-mladica-u-novogodisnjoj-noci-pokusaj-ubistva-kod-merosine",
+   "title": "Izboli trojicu mladića u novogodišnjoj noći! Pokušaj ubistva kod Merošine",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/hronika/311225/mup-uhapsene-dve-osobe-zbog-nanosenja-povreda-mladicima-u-okolini-merosine/vest",
+   "title": "MUP: Uhapšene dve osobe zbog nanošenja povreda mladićima u okolini Merošine",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Nožem izboli trojicu mladića tokom dočeka, pa pobegli kolima: Krvavi obračun ispred kafića kod Merošine, dve osobe uhapšene",
   "KRVAVI OBRAČUN ISPRED KAFANE KOD MEROŠINE! Nožem izboli trojicu mladića, pa pobegli automobilom: Osumnjičeni za pokušaj ubistva",
   "Hapšenja zbog ubistva u pokušaju kod Merošine: Nožem naneli povrede trojici mladića ispred lokala",
-  "Pokušaj ubistva kod Merošine: Izboli trojicu mladića u novogodišnjoj noći"
+  "Pokušaj ubistva kod Merošine: Izboli trojicu mladića u novogodišnjoj noći",
+  "Izboli trojicu mladića u novogodišnjoj noći! Pokušaj ubistva kod Merošine",
+  "MUP: Uhapšene dve osobe zbog nanošenja povreda mladićima u okolini Merošine"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -98,6 +112,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }

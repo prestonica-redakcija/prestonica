@@ -34,17 +34,24 @@
   "koliko novca u bankomatima"
  ],
  "published": "2027-01-01T14:56:00.396281+00:00",
- "updated": "2027-01-01T14:56:00.396281+00:00",
+ "updated": "2027-01-01T15:13:37.365681+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/ekonomija/banka-postanska-stedionica-objavila-sa-koliko-novca-raspolaze-na-bankomatima/",
    "title": "Banka Poštanska štedionica objavila sa koliko novca raspolaže na bankomatima",
    "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/postanska-stedionica-svi-nasi-bankomati-raspolazu-gotovinom-samo-dva-nisu-u-funkciji/",
+   "title": "Poštanska štedionica: Svi naši bankomati raspolažu gotovinom, samo dva nisu u funkciji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Banka Poštanska štedionica objavila sa koliko novca raspolaže na bankomatima"
+  "Banka Poštanska štedionica objavila sa koliko novca raspolaže na bankomatima",
+  "Poštanska štedionica: Svi naši bankomati raspolažu gotovinom, samo dva nisu u funkciji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -55,7 +62,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Poštanska štedionica: u bankomatima 3,1 milijarde dinara prvog dana 2027. godine",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 788,
+   "ostrina": 3267.0,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
