@@ -44,7 +44,7 @@
   "putarina obilaznica oko beograda"
  ],
  "published": "2026-12-31T10:03:03.268002+00:00",
- "updated": "2027-01-01T07:26:19.993735+00:00",
+ "updated": "2027-01-01T07:41:52.188160+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -63,12 +63,33 @@
    "url": "https://www.danas.rs/vesti/ekonomija/kolika-ce-biti-minimalna-cena-rada-u-2027-godini/",
    "title": "Kolika će biti minimalna cena rada u 2027. godini?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/311141/u-srbiji-od-danas-minimalna-zarada-veca-za-92-odsto/vest",
+   "title": "U Srbiji od danas minimalna zarada veća za 9,2 odsto",
+   "spektar": "centar"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258667-minimalna-cena-rada-u-srbiji-od-danas-9-2-odsto-veca-nego-2026",
+   "title": "Minimalna cena rada u Srbiji od danas 9,2 odsto veća nego 2026.",
+   "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1686106/poskupela-putarina-srbiji-vozace-danas-cekaju-veci-iznosi-placanje",
+   "title": "POSKUPELA PUTARINA U SRBIJI: Vozače od danas čekaju veći iznosi za plaćanje",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "NOVE CENE PUTARINA OD 1. JANUARA: Vozače od sutra čekaju veći iznosi za plaćanje, doneta zvanična odluka",
   "UDAR PO DžEPU VOZAČA OD PONOĆI: Poskupljuju putarine u Srbiji za oko 4 odsto – evo koliko ćete od sutra plaćati do Novog Sada, Subotice i Šida",
-  "Kolika će biti minimalna cena rada u 2027. godini?"
+  "Kolika će biti minimalna cena rada u 2027. godini?",
+  "U Srbiji od danas minimalna zarada veća za 9,2 odsto",
+  "Minimalna cena rada u Srbiji od danas 9,2 odsto veća nego 2026.",
+  "POSKUPELA PUTARINA U SRBIJI: Vozače od danas čekaju veći iznosi za plaćanje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,6 +118,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -999,
- "boost": 1.08
+ "novo_od_pisanja": -996,
+ "boost": 1.32
 }

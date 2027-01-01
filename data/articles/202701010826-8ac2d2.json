@@ -39,17 +39,24 @@
   "cbam sertifikati srbija"
  ],
  "published": "2027-01-01T07:26:19.993735+00:00",
- "updated": "2027-01-01T07:26:19.993735+00:00",
+ "updated": "2027-01-01T07:41:52.188160+00:00",
  "sources": [
   {
    "name": "B92",
    "url": "https://www.b92.net/biz/srbija/vesti/298369/velike-promene-u-srbiji-od-januara-ko-dobija-vise-novca-ko-mora-duze-da-radi-i-sta-se-menja-za-privredu/vest",
    "title": "Velike promene u Srbiji od januara: Ko dobija više novca, ko mora duže da radi i šta se menja za privredu...",
    "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1637818/od-danas-nova-pravila-za-penzije-za-zene",
+   "title": "Od danas nova pravila za penzije u Srbiji: Ko će morati da radi duže?",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Velike promene u Srbiji od januara: Ko dobija više novca, ko mora duže da radi i šta se menja za privredu..."
+  "Velike promene u Srbiji od januara: Ko dobija više novca, ko mora duže da radi i šta se menja za privredu...",
+  "Od danas nova pravila za penzije u Srbiji: Ko će morati da radi duže?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -61,7 +68,14 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Beograd_-_Ministarstvo_finansija_(43221953300).jpg",
   "alt": "Penzije u Srbiji od januara veće 7,5 odsto, minimalac raste 9,2 odsto, žene duže do penzije",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 4227.6,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "SIND04ymHWk",
@@ -69,8 +83,8 @@
   "dodatno": [
    "YeGSxE8M-88"
   ],
-  "t": "2027-01-01T07:28:30.996683+00:00",
-  "n": 1,
+  "t": "2027-01-01T07:45:11.370286+00:00",
+  "n": 2,
   "info": {
    "SIND04ymHWk": {
     "naslov": "Kada stižu penzije u januaru? Datumi isplate, veće za 7,5%",
@@ -85,5 +99,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
