@@ -35,7 +35,7 @@
   "gužva resnik"
  ],
  "published": "2027-01-01T16:58:25.273066+00:00",
- "updated": "2027-01-01T16:58:25.273066+00:00",
+ "updated": "2027-01-01T17:13:24.049330+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -54,12 +54,19 @@
    "url": "https://www.espreso.co.rs/vesti/hronika/1637902/u-resniku-vatrogasci-seku-vozilo-da-bi-dosli-do-coveka",
    "title": "Strašna nesreća u Resniku: Vatrogasci seku vozilo da bi došli do čoveka",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4462028-detalji-teske-saobracajne-nezgode-u-beogradu-u-vozilu-bilo-i-dvoje-dece-vatrogasci-ih-izvlacili",
+   "title": "Detalji teške saobraćajne nezgode u Beogradu: U vozilu bilo i dvoje dece, vatrogasci ih izvlačili",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "TEŠKA SAOBRAĆAJKA U BEOGRADU: Kolima sleteo s puta, vatrogasci sekli vozilo da izvuku vozača",
   "Teška saobraćajna nezgoda u Beogradu: Vatrogasci seku vozilo kako bi došli do čoveka",
-  "Strašna nesreća u Resniku: Vatrogasci seku vozilo da bi došli do čoveka"
+  "Strašna nesreća u Resniku: Vatrogasci seku vozilo da bi došli do čoveka",
+  "Detalji teške saobraćajne nezgode u Beogradu: U vozilu bilo i dvoje dece, vatrogasci ih izvlačili"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -86,5 +93,7 @@
   "t": "2027-01-01T17:01:40.174215+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
