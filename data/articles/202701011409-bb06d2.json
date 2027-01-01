@@ -61,23 +61,13 @@
  "hidden": false,
  "score_at_pub": 3.008,
  "image": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/KFOR_RC-East_commander_conducts_key_leader_engagement_in_Zubin_Potok_%289943597%29.jpg/1920px-KFOR_RC-East_commander_conducts_key_leader_engagement_in_Zubin_Potok_%289943597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "credit": "Wikimedia Commons / U.S. Army photo by Staff Sgt. Seth LaCount / Public domain",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:KFOR_RC-East_commander_conducts_key_leader_engagement_in_Zubin_Potok_(9943597).jpg",
-  "kvalitet": {
-   "ok": true,
-   "w": 1920,
-   "h": 1280,
-   "ostrina": 361.5,
-   "razlog": ""
-  },
-  "alt": "Kosovski savez traži podatke o Srbima u novoj policijskoj stanici u Zubinom Potoku",
-  "fokus": [
-   0.392,
-   0.219
-  ]
+  "src": "foto/kosovska-mitrovica.jpg",
+  "credit": "Wikimedia Commons / KushtrimHoti7 / CC BY 4.0 (arhiva 2025)",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Kosovska Mitrovica",
+  "osoba": "",
+  "fokus": null
  },
  "mediji": {
   "glavni": "",
@@ -86,5 +76,6 @@
   "t": "2027-01-01T14:58:20.216439+00:00",
   "n": 3,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

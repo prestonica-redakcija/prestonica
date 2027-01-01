@@ -6,7 +6,7 @@
  "headline": "Beograd za praznike: prevoz po nedeljnom redu, parking bez naplate",
  "lead": "Gradski prevoz u Beogradu 1, 2. i 7. januara saobraćaće po redu vožnje za nedelju, najavio je Gradski sekretarijat za saobraćaj. Tokom novogodišnjih i božićnih praznika neće se naplaćivati ni parkiranje u zoniranim delovima grada.",
  "body": [
-  "Prema navodima Danasa i Insajdera, red vožnje za radni dan vratiće se u utorak, 5. januara, dok će 6. januara, na Badnji dan, važiti red vožnje za subotu. Na Božić, 7. januara, gradski prevoz ponovo radi po nedeljnom redu. Danas u svom tekstu navodi i ponedeljak 3. januara kao dan sa radnim redom vožnje, dok Insajder navodi ponedeljak 4. januara, što odgovara kalendaru za 2027. godinu.",
+  "Prema rasporedu Sekretarijata za javni prevoz, nedeljni red vožnje važi od petka, 1. januara, do nedelje, 3. januara. U ponedeljak i utorak, 4. i 5. januara, prevoz radi po redu za radni dan. Na Badnji dan, u sredu 6. januara, važi red vožnje za subotu, a na Božić, 7. januara, ponovo za nedelju.",
   "Neradni dani u Srbiji su 1. i 2. januar, Nova godina, kao i 7. januar, prvi dan Božića. Kako prenosi Insajder, Vlada Srbije usvojila je zaključak kojim preporučuje poslodavcima da zaposlenima omoguće da ne rade ni na Badnji dan, 6. januara.",
   "JKP Parking servis saopštilo je da 1, 2. i 7. januara neće kontrolisati ni naplaćivati parkiranje u zoniranim delovima Beograda. Šalteri za rad sa strankama u ulicama Takovska 31, Mileševska 51 i Milutina Milankovića 134g biće zatvoreni. Javne garaže, posebna parkirališta, kompleks „Međunarodni terminal” i Služba za eksploataciju vozila rade neprekidno, uz uobičajenu naplatu.",
   "Naplata i kontrola parkiranja vraćaju se od nedelje, 3. januara, u ljubičastoj, crvenoj i beloj zoni, a u ostalim zonama od ponedeljka, 4. januara.",
@@ -39,7 +39,7 @@
   "da li se naplaćuje parking 1. januara"
  ],
  "published": "2027-01-01T11:51:09.769038+00:00",
- "updated": "2027-01-01T11:51:09.769038+00:00",
+ "updated": "2027-01-01T15:24:40.152793+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -52,6 +52,12 @@
    "url": "https://insajder.net/prenosimo/beograd-u-praznicnom-rezimu-besplatno-parkiranje-nedeljni-red-voznje-i-dezurne-poste-do-bozica",
    "title": "Beograd u prazničnom režimu: Besplatno parkiranje, nedeljni red vožnje i dežurne pošte do Božića",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Sekretarijat za javni prevoz",
+   "url": "https://www.bgprevoz.rs/vesti/informacija-o-redovima-voznje-koji-ce-biti-primenjeni-za-vreme-novogodisnjix-i-bozicnix-praznika",
+   "title": "Informacija o redovima vožnje koji će biti primenjeni za vreme novogodišnjih i božićnih praznika",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -92,5 +98,16 @@
    }
   }
  },
- "zakljucano": true
+ "zakljucano": true,
+ "umetci": [
+  {
+   "posle": 4,
+   "link": {
+    "pre": "Koje prodavnice i pošte rade: ",
+    "adresa": "vesti/radno-vreme-prodavnica-i-posta-za-praznike-31-decembra-do-18-casova.html",
+    "tekst": "radno vreme 2. januara",
+    "iza": "."
+   }
+  }
+ ]
 }
