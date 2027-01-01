@@ -36,7 +36,7 @@
   "temperatura beograd 1. januar 2027"
  ],
  "published": "2026-12-31T23:29:19.888359+00:00",
- "updated": "2027-01-01T06:57:38.047539+00:00",
+ "updated": "2027-01-01T07:59:28.216110+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -55,12 +55,26 @@
    "url": "https://www.danas.rs/vesti/drustvo/vreme-2027/",
    "title": "Kakvo će vreme biti prvog dana 2027?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/prvi-dan-nove-godine-oblacan-i-kisovit-najvisa-temperatura-do-13-stepeni",
+   "title": "Prvi dan nove godine oblačan i kišovit, najviša temperatura do 13 stepeni",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/nova-godina-u-srbiji-pocela-je-kisom-a-evo-kada-stizu-pad-temperature-od-10-stepeni-i-sneg/",
+   "title": "Nova godina u Srbiji počela je kišom, a evo kada stižu pad temperature od 10 stepeni i sneg",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vremenska prognoza za petak, 1. januar: Prolazno naoblačenje sa kišom, temperatura do 13 stepeni",
   "U Srbiji danas naoblačenje s kišom, najviša temperatura do 13 stepeni",
-  "Kakvo će vreme biti prvog dana 2027?"
+  "Kakvo će vreme biti prvog dana 2027?",
+  "Prvi dan nove godine oblačan i kišovit, najviša temperatura do 13 stepeni",
+  "Nova godina u Srbiji počela je kišom, a evo kada stižu pad temperature od 10 stepeni i sneg"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -86,8 +100,8 @@
   "dodatno": [
    "9Eayz_I7n9g"
   ],
-  "t": "2027-01-01T04:13:25.255856+00:00",
-  "n": 3,
+  "t": "2027-01-01T08:01:59.903922+00:00",
+  "n": 4,
   "info": {
    "0kZBBPPM7qY": {
     "naslov": "Vremenska prognoza za 1. januar 2027: kiša, pa postepeni prestanak padavina",
@@ -103,6 +117,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
