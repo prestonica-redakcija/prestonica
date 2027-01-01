@@ -11,7 +11,8 @@
   "Kao i prethodnih nedelja, najizloženija su deca. Kod uzrasta do četiri godine stopa oboljenja sličnih gripu iznosi 542,11 na 100.000 stanovnika, a kod školske dece 324,39. Kod akutnih respiratornih infekcija najviša stopa je opet kod najmlađih, 4.356,00 na 100.000.",
   "U testiranim uzorcima tokom 52. nedelje najčešće su otkriveni rinovirusi (18 odsto), virusi gripa (17,35 odsto), SARS-CoV-2 (12,6 odsto) i respiratorni sincicijalni virus, RSV (1,94 odsto).",
   "Laboratorijski potvrđeni slučajevi gripa tipova A(H1)pdm09, A(N3), netipizirani A i tipa B prijavljeni su u Beogradu, kao i u Braničevskom, Južnobačkom, Južnobanatskom, Mačvanskom, Nišavskom, Pčinjskom, Rasinskom, Šumadijskom i Zaječarskom okrugu.",
-  "Od početka sezone nadzora 2026/2027, koja je počela 28. septembra 2026, virus gripa laboratorijski je potvrđen u ukupno 18 okruga u Srbiji. Oba medija prenose iste podatke Batuta, ali Kurir u naslovu koristi formulaciju da \"opasan virus hara Srbijom\", dok Telegraf piše da je grip \"u zaletu\". U samom izveštaju Batuta stoji da je intenzitet aktivnosti nizak."
+  "Od početka sezone nadzora 2026/2027, koja je počela 28. septembra 2026, virus gripa laboratorijski je potvrđen u ukupno 18 okruga u Srbiji. Oba medija prenose iste podatke Batuta, ali Kurir u naslovu koristi formulaciju da \"opasan virus hara Srbijom\", dok Telegraf piše da je grip \"u zaletu\". U samom izveštaju Batuta stoji da je intenzitet aktivnosti nizak.",
+  "Nedelju dana ranije, od 14. do 20. decembra, zabeleženo je 9.168 slučajeva oboljenja sličnih gripu."
  ],
  "tags": [
   "grip",
@@ -38,7 +39,7 @@
   "koliko ljudi ima grip u srbiji"
  ],
  "published": "2027-01-01T09:49:15.127160+00:00",
- "updated": "2027-01-01T09:49:15.127160+00:00",
+ "updated": "2027-01-01T12:24:58.125487+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -51,30 +52,37 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4461808-grip-u-srbiji-u-zaletu-oglasio-se-batut-sa-najnovijim-brojkama-deca-do-4-godine-najugrozenija",
    "title": "Grip u Srbiji u zaletu: Oglasio se Batut sa najnovijim brojkama, deca do 4 godine najugroženija",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4460030-visoka-temperatura-uporni-kasalj-iscrpljenost-korona-ponovo-hvata-zalet-ovo-su-najnoviji-simptomi",
+   "title": "Visoka temperatura, uporni kašalj, iscrpljenost: Korona ponovo hvata zalet, ovo su najnoviji simptomi",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637474/institut-batutu-o-simptomima-korone",
+   "title": "Podaci Batuta o respiratornim infekcijama: Korona ponovo hvata zalet, na ove simptome obratite pažnju!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Opasan virus hara Srbijom! Batut objavio najnovije podatke, ova deca su najugroženija",
-  "Grip u Srbiji u zaletu: Oglasio se Batut sa najnovijim brojkama, deca do 4 godine najugroženija"
+  "Grip u Srbiji u zaletu: Oglasio se Batut sa najnovijim brojkama, deca do 4 godine najugroženija",
+  "Visoka temperatura, uporni kašalj, iscrpljenost: Korona ponovo hvata zalet, ovo su najnoviji simptomi",
+  "Podaci Batuta o respiratornim infekcijama: Korona ponovo hvata zalet, na ove simptome obratite pažnju!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 2.709,
  "image": {
-  "src": "foto/novi-beograd.jpg",
-  "credit": "Wikimedia Commons / Petar Milošević / CC BY 4.0",
+  "src": "foto/bolnica.jpg",
+  "credit": "Wikimedia Commons / Philozei / CC-BY-SA-3.0",
   "ilustracija": true,
   "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Novi_Beograd_(Blok_45,_44,_70,_71).jpg",
   "alt": "Batut: u Srbiji porastao broj oboleljih od gripa, najugroženija deca do četiri godine",
   "fokus": null,
-  "kvalitet": {
-   "ok": true,
-   "w": 1600,
-   "h": 828,
-   "ostrina": 4293.6,
-   "razlog": ""
-  }
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -83,5 +91,6 @@
   "t": "2027-01-01T11:08:06.097690+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
