@@ -10,7 +10,7 @@
   "Prema objavljenom spisku i tabeli RIK-a, glasanje se ponavlja na biračkom mestu 10 u Novom Pazaru, 19 u Beloj Palanci, 25 u Despotovcu i 30 u Žablju. Na spisku su i mesto 7 u Kniću, 51 u Loznici, 27 u Malom Zvorniku, 73 u Pirotu, 19 u Rači, 17 u Ćićevcu i 97 u Šapcu.",
   "Navodeći izjavu predsednika RIK-a Vladimira Dimitrijevića, Nova piše da je ovo najmanji broj biračkih mesta na kojima se izbori ponavljaju. Pravo glasa na ponovljenom glasanju ima 4.617 građana.",
   "Glasački listići biće štampani u tri jezičke varijante, na papiru plave boje, dok će kontrolni listić biti na papiru sive boje, navodi Nova.",
-  "Na izborima učestvuju tri kandidata: Bogoljub Karić iz Pokreta Snaga Srbije, Ivica Dačić iz Socijalističke partije Srbije i Radomir Saičić, kandidat grupe građana „Studenti ponovo pobeđuju“. Prema preliminarnim rezultatima koje RIK je saopštio nakon glasanja, a prenosi B92, Saičić je osvojio 84,82 odsto obrađenih glasova.",
+  "Na izborima učestvuju tri kandidata: Bogoljub Karić iz Pokreta Snaga Srbije, Ivica Dačić iz Socijalističke partije Srbije i Radomir Saičić, kandidat grupe građana „Studenti ponovo pobeđuju“. Prema tabeli RIK-a, u preseku od 30. decembra u 13.21, Saičić ima 84,93 odsto glasova, na 8.296 od 8.307 obrađenih biračkih mesta. Rezultat nije konačan.",
   "Ispravka: U prvoj verziji ovog teksta pisalo je, prema navodima medija, da se glasanje ponavlja na biračkom mestu 19 u Bačkoj Palanci. Prema tabeli RIK-a, reč je o biračkom mestu 19 u Beloj Palanci."
  ],
  "tags": [
@@ -53,7 +53,7 @@
   "ponovljeni izbori novi pazar šabac loznica"
  ],
  "published": "2026-12-31T11:28:24.022133+00:00",
- "updated": "2026-12-31T15:23:57.748467+00:00",
+ "updated": "2027-01-01T01:50:51.110140+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -126,6 +126,18 @@
    "url": "https://www.kosovo-online.com/vesti/izbori/ponavljanje-glasanja-na-predsednickim-izborima-10-januara-na-11-birackih-mesta-31-12",
    "title": "Ponavljanje glasanja na izborima za predsednika Srbije 10. januara na 11 biračkih mesta",
    "spektar": "vlast"
+  },
+  {
+   "name": "RIK",
+   "url": "https://www.rik.parlament.gov.rs/vest/927368/103-sednica-republicke-izborne-komisije.php",
+   "title": "103. sednica Republičke izborne komisije",
+   "spektar": "centar"
+  },
+  {
+   "name": "RIK",
+   "url": "https://www.rik.parlament.gov.rs/542645/rezultati/824732/",
+   "title": "Rezultati izbora za predsednika Republike po biračkim mestima",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -140,7 +152,9 @@
   "RIK odlučio: Izbori za predsednika ponavljaju se na 11 biračkih mesta, glasanje 10. januara",
   "Oglasio se RIK: Ko je pobedio i koliko glasova dobio u inostranstvu na predsedničkim izborima u Srbiji",
   "RIK orders repeat vote at 11 polling stations on January 10",
-  "Ponavljanje glasanja na izborima za predsednika Srbije 10. januara na 11 biračkih mesta"
+  "Ponavljanje glasanja na izborima za predsednika Srbije 10. januara na 11 biračkih mesta",
+  "103. sednica Republičke izborne komisije",
+  "Rezultati izbora za predsednika Republike po biračkim mestima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -170,5 +184,16 @@
  },
  "novo_od_pisanja": -997,
  "boost": 0.34,
- "zakljucano": true
+ "zakljucano": true,
+ "umetci": [
+  {
+   "posle": 2,
+   "link": {
+    "pre": "Gde je svako od 11 mesta, kada se glasa i koje mu ulice i sela pripadaju možete da pronađete u alatu ",
+    "adresa": "kraj.html",
+    "tekst": "Kako je glasao tvoj kraj",
+    "iza": "."
+   }
+  }
+ ]
 }
