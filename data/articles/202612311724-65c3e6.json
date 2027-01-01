@@ -44,7 +44,7 @@
   "analiza vode iz bunara obrenovac"
  ],
  "published": "2026-12-31T16:24:19.517250+00:00",
- "updated": "2026-12-31T18:24:57.768741+00:00",
+ "updated": "2027-01-01T06:26:45.431937+00:00",
  "sources": [
   {
    "name": "N1",
@@ -117,6 +117,12 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1637779/stab-u-obrenovcu-o-kvalitetu-vode-za-pice",
    "title": "Poznato kada voda sme da se koristi za piće: Oglasio se štab u Obrenovcu sa novim informacijama",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4461725-voda-iz-obrenovackog-vodovoda-u-skladu-sa-propisom-uzorkovanje-uradjeno-3112",
+   "title": "Voda iz obrenovačkog vodovoda u skladu sa propisom, uzorkovanje urađeno 31.12.",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -130,7 +136,8 @@
   "Otkriveno da li je voda u Obrenovcu zdrava za piće: Evo kakav je kvalitet vazduha",
   "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom",
   "Gradski zavod za javno zdravlje: Voda iz obrenovačkog vodovoda je u skladu sa propisom",
-  "GZJZ: Voda iz obrenovačkog vodovoda ispravna, u delovima Bariča i Male Moštanice i dalje samo za tehničku upotrebu"
+  "GZJZ: Voda iz obrenovačkog vodovoda ispravna, u delovima Bariča i Male Moštanice i dalje samo za tehničku upotrebu",
+  "Voda iz obrenovačkog vodovoda u skladu sa propisom, uzorkovanje urađeno 31.12."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -158,7 +165,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08,
+ "novo_od_pisanja": 2,
+ "boost": 1.16,
  "zakljucano": true
 }
