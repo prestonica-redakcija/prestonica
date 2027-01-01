@@ -34,7 +34,7 @@
   "koliko novca u bankomatima"
  ],
  "published": "2027-01-01T14:56:00.396281+00:00",
- "updated": "2027-01-01T15:13:37.365681+00:00",
+ "updated": "2027-01-01T18:02:34.037116+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -47,11 +47,18 @@
    "url": "https://n1info.rs/biznis/postanska-stedionica-svi-nasi-bankomati-raspolazu-gotovinom-samo-dva-nisu-u-funkciji/",
    "title": "Poštanska štedionica: Svi naši bankomati raspolažu gotovinom, samo dva nisu u funkciji",
    "spektar": "opozicija"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/postanska-stedionica-u-bankomatima-prvog-dana-nove-godine-31-milijarda-dinara/",
+   "title": "Poštanska štedionica: U bankomatima prvog dana nove godine 3,1 milijarda dinara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Banka Poštanska štedionica objavila sa koliko novca raspolaže na bankomatima",
-  "Poštanska štedionica: Svi naši bankomati raspolažu gotovinom, samo dva nisu u funkciji"
+  "Poštanska štedionica: Svi naši bankomati raspolažu gotovinom, samo dva nisu u funkciji",
+  "Poštanska štedionica: U bankomatima prvog dana nove godine 3,1 milijarda dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +87,7 @@
   "n": 4,
   "info": {}
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
