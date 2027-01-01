@@ -41,7 +41,7 @@
   "đoković adelejd doha"
  ],
  "published": "2026-12-31T20:43:38.570337+00:00",
- "updated": "2026-12-31T23:14:12.607356+00:00",
+ "updated": "2027-01-01T06:56:42.626589+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -72,6 +72,12 @@
    "url": "https://www.telegraf.rs/4461669-studenti-se-oglasili-u-ponoc-i-cestitali-novu-godinu",
    "title": "Studenti se oglasili u ponoć i čestitali Novu godinu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/studenti-nova-godina/",
+   "title": "Studenti čestitali Novu godinu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -79,7 +85,8 @@
   "ĐOKOVIĆ URNEBESNOM FOTOGRAFIJOM ČESTITAO NOVU GODINU: Novak se oglasio uoči dočeka neobičnom porukom",
   "Oglasio se Novak Đoković pred doček Nove godine, objavio je urnebesnu fotografiju",
   "Novak Đoković se oglasio pred Novu godinu",
-  "Studenti se oglasili u ponoć i čestitali Novu godinu"
+  "Studenti se oglasili u ponoć i čestitali Novu godinu",
+  "Studenti čestitali Novu godinu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -112,6 +119,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
