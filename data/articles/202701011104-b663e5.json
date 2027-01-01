@@ -39,7 +39,7 @@
   "dušanovac policija uviđaj"
  ],
  "published": "2027-01-01T10:04:08.772971+00:00",
- "updated": "2027-01-01T10:04:08.772971+00:00",
+ "updated": "2027-01-01T10:19:02.999003+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -52,11 +52,32 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4461801-jos-jedan-mladic-21-izboden-na-dusanovcu-novi-detalji-krvave-tuce-ispred-lokala-svemu-prethodila-rasprava",
    "title": "Još jedan mladić (21) izboden na Dušanovcu: Novi detalji tuče ispred lokala, svemu prethodila rasprava",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/tuca-ispred-lokala-na-dusanovcu-mladic-28-povredjen-ostrim-predmetom/",
+   "title": "Tuča ispred lokala na Dušanovcu: Mladić (28) povređen oštrim predmetom",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/hronika/1637833/tuca-ispred-lokala-na-dusanovcu",
+   "title": "Tuča ispred lokala na Dušanovcu: Mladić (28) povređen oštrim predmetom",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/hronika/4461806-misteriozni-muskarac-se-umesao-u-tucu-izbo-mladice-pa-nestao-novi-detalji-krvavog-obracuna-na-dusanovcu",
+   "title": "Misteriozni muškarac se umešao u tuču, izbo mladiće, pa nestao: Novi detalji krvavog obračuna na Dušanovcu",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "IZBODEN JOŠ JEDAN MLADIĆ! NOVI DETALJI MASOVNE TUČE NA DUŠANOVCU: Svađa prerasla u fizički obračun, ispred lokala pronađeni tragovi krvi",
-  "Još jedan mladić (21) izboden na Dušanovcu: Novi detalji tuče ispred lokala, svemu prethodila rasprava"
+  "Još jedan mladić (21) izboden na Dušanovcu: Novi detalji tuče ispred lokala, svemu prethodila rasprava",
+  "Tuča ispred lokala na Dušanovcu: Mladić (28) povređen oštrim predmetom",
+  "Tuča ispred lokala na Dušanovcu: Mladić (28) povređen oštrim predmetom",
+  "Misteriozni muškarac se umešao u tuču, izbo mladiće, pa nestao: Novi detalji krvavog obračuna na Dušanovcu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,5 +104,7 @@
   "t": "2027-01-01T10:07:29.457104+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

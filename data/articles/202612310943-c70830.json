@@ -37,7 +37,7 @@
   "penzijsko osiguranje domaćice studenti nezaposleni"
  ],
  "published": "2026-12-31T08:43:54.678538+00:00",
- "updated": "2027-01-01T09:34:02.311832+00:00",
+ "updated": "2027-01-01T10:19:02.999003+00:00",
  "sources": [
   {
    "name": "KoSSev",
@@ -62,12 +62,26 @@
    "url": "https://nova.rs/vesti/biznis/pio-fond-od-danas-nove-osnovice-osiguranja/",
    "title": "PIO fond: Od danas nove osnovice osiguranja",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1637835/od-danas-novi-iznosi-osnovica-za-penziju",
+   "title": "Danas stupa na snagu još jedna izmena za penzije: Oglasili su se iz PIO fonda",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/biznis/pio-fond-od-danas-nove-osnovice-osiguranja/",
+   "title": "PIO fond: Od danas nove osnovice osiguranja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "PIO fond: Od januara 2027. nove osnovice osiguranja",
   "PIO fond: Od danas nove osnovice osiguranja",
   "PIO fond: Od danas nove osnovice osiguranja",
+  "PIO fond: Od danas nove osnovice osiguranja",
+  "Danas stupa na snagu još jedna izmena za penzije: Oglasili su se iz PIO fonda",
   "PIO fond: Od danas nove osnovice osiguranja"
  ],
  "author": "Redakcija Prestonice",
@@ -97,6 +111,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
