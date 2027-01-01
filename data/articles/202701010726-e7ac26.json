@@ -45,7 +45,7 @@
   "bariča šteta komisija"
  ],
  "published": "2027-01-01T06:26:45.431937+00:00",
- "updated": "2027-01-01T09:26:29.522043+00:00",
+ "updated": "2027-01-01T09:34:02.311832+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -82,6 +82,12 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4461784-dacic-gradjanima-pozeleo-sto-manje-posla-sa-policijom-obisao-dezurne-u-baricu-i-obrenovcu",
    "title": "Dačić građanima poželeo \"što manje posla sa policijom\": Obišao dežurne u Bariču i Obrenovcu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/259114/dacic-u-novogodisnjoj-noci-obisao-policiju-u-baricu/vest",
+   "title": "Dačić u novogodišnjoj noći obišao policiju i vatrogasce: \"Hvala vam što brinete o građanima\"",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -90,7 +96,8 @@
   "Dačić u Bariču posetio pripadnike MUP: Javni red i mir u novogodišnjoj noći obezbeđivalo oko 400 policajaca",
   "Dačić: Javni red i mir u novogodišnjoj noći obezbeđivalo oko 400 policajaca",
   "Dačić sa pripadnicima MUP-a u Bariču: Novogodišnja noć protekla mirno",
-  "Dačić građanima poželeo \"što manje posla sa policijom\": Obišao dežurne u Bariču i Obrenovcu"
+  "Dačić građanima poželeo \"što manje posla sa policijom\": Obišao dežurne u Bariču i Obrenovcu",
+  "Dačić u novogodišnjoj noći obišao policiju i vatrogasce: \"Hvala vam što brinete o građanima\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -123,7 +130,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16,
+ "novo_od_pisanja": 3,
+ "boost": 1.24,
  "zakljucano": true
 }
