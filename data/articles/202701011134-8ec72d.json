@@ -36,7 +36,7 @@
   "jahorina crveni meteoalarm"
  ],
  "published": "2027-01-01T10:34:52.841592+00:00",
- "updated": "2027-01-01T12:54:45.127365+00:00",
+ "updated": "2027-01-01T13:39:15.721627+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -97,6 +97,12 @@
    "url": "https://www.b92.net/info/region/298465/jahorina-decak-koji-je-preminuo-na-skijanju-je-hrvatski-drzavljanin/vest",
    "title": "Novi detalji tragediije na Jahorini: U toku je istraga",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/region/decak-koji-je-preminuo-na-jahorini-hrvatski-drzavljanin/",
+   "title": "Dečak koji je preminuo na Jahorini hrvatski državljanin",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -109,7 +115,8 @@
   "Dečak (15) umro tokom skijanja na Jahorini: Imao srčani udar",
   "DEČAKU (15) STALO SRCE TOKOM NOĆNOG SKIJANJA NA JAHORINI: Novi detalji tragedije, otkriveno odakle je tinejdžer koji je preminuo",
   "Dečak iz Hrvatske umro na noćnom skijanju na Jahorini: Doživeo srčani udar",
-  "Novi detalji tragediije na Jahorini: U toku je istraga"
+  "Novi detalji tragediije na Jahorini: U toku je istraga",
+  "Dečak koji je preminuo na Jahorini hrvatski državljanin"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -137,8 +144,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 1,
+ "boost": 1.4,
  "prepisano": "2027-01-01T12:54:45.127365+00:00",
  "verzija": 2
 }

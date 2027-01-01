@@ -41,17 +41,31 @@
   "crveni krst barič"
  ],
  "published": "2026-12-31T19:25:15.799825+00:00",
- "updated": "2026-12-31T21:28:13.952989+00:00",
+ "updated": "2027-01-01T13:39:15.721627+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/nova-godina-pomoc-baric/",
    "title": "Nova godina stiže - a kada će pomoć za Barič? \"Znamo da su hangari i računi puni, država mora da se uključi\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/saicic-pomoc-drzave-za-mestane-barica-mora-da-bude-intenzivnija-i-efikasnija/",
+   "title": "Saičić: Pomoć države za meštane Bariča mora da bude intenzivnija i efikasnija",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258686-radomir-saicic-pomoc-drzave-za-mestane-barica-mora-biti-efikasnija",
+   "title": "Radomir Saičić: Pomoć države za meštane Bariča mora biti efikasnija",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Nova godina stiže - a kada će pomoć za Barič? \"Znamo da su hangari i računi puni, država mora da se uključi\""
+  "Nova godina stiže - a kada će pomoć za Barič? \"Znamo da su hangari i računi puni, država mora da se uključi\"",
+  "Saičić: Pomoć države za meštane Bariča mora da bude intenzivnija i efikasnija",
+  "Radomir Saičić: Pomoć države za meštane Bariča mora biti efikasnija"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,5 +104,6 @@
   }
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -998,
+ "boost": 1.16
 }
