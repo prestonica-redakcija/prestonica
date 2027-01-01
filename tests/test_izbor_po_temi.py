@@ -61,6 +61,32 @@ class IzborPoTemi(unittest.TestCase):
             self.im.recent = list(ranije)
         self.assertEqual(vidjene, baric)
 
+    def test_igrac_iz_srbije_u_stranom_klubu(self):
+        for naslov, mesta in (("Mihajlo Cvetković: razmišljam samo o Anderlehtu", ["Brisel", "Grimbergen", "Niš"]),
+                              ("Dejan Stanković i Čorum: ponuda bolja od Pize", ["Čorum", "Beograd"])):
+            self.assertEqual(self.slika(vest(naslov, mesta=mesta, oznake=["fudbal", "Superliga Srbije"])), "fudbal-stadion.jpg")
+        # naš klub u gostima i reprezentacija ostaju domaća vest
+        self.assertEqual(self.slika(vest("Partizan u Klužu traži pobedu", mesta=["Kluž"], oznake=["fudbal"])), "stadion-partizana.jpg")
+        self.assertTrue(self.slika(vest("Košarkaši Srbije u Atini", mesta=["Atina"], oznake=["košarka"])).startswith("beogradska-arena"))
+
+    def test_strani_sud_nije_palata_pravde(self):
+        beograd = {"sud-palata-pravde.jpg", "palata-pravde-2.jpg", "prvi-osnovni-sud.jpg"}
+        self.assertEqual(self.slika(vest("Slaven Radunović ostaje u pritvoru, viši sud u Podgorici odbio žalbu", "svet", ["Podgorica"])), "pravda-vaga.jpg")
+        self.assertIn(self.slika(vest("Viši sud u Beogradu odredio pritvor osumnjičenom", "hronika", ["Beograd"])), beograd)
+
+    def test_baric_samo_kad_je_dogadjaj_tamo(self):
+        baric = {"baric-ulica.jpg", "baric-vazduh.jpg", "vatrogasci-srbija.jpg"}
+        ulica = vest("Ulica otvorenog srca u Beogradu danas: izlagači donacije uplaćuju za Barič", "drustvo", ["Beograd", "Stari grad", "Barič"], ["Barič"])
+        self.assertNotIn(self.slika(ulica), baric)
+        self.assertIn(self.slika(vest("Barič: meštani traže vodu", "drustvo", ["Barič", "Beograd"])), baric)
+        self.assertIn(self.slika(vest("Barič u Beogradu: meštani traže vodu", "drustvo", ["Beograd", "Barič"])), baric)
+
+    def test_cene_dobijaju_pijacu_ili_prodavnicu(self):
+        a = vest("Cene u Srbiji u 2026: povrće skuplje 12,1 odsto", "ekonomija", ["Srbija"], ["inflacija", "cene hrane", "potrošačka korpa"])
+        self.assertIn(self.slika(a), {"pijaca-beograd.jpg", "prodavnica-beograd.jpg"})
+        # "pijaća voda" nije pijaca
+        self.assertNotEqual(self.slika(vest("Mala Moštanica bez pijaće vode", "drustvo", ["Mala Moštanica"])), "pijaca-beograd.jpg")
+
     def test_slike_iz_podesavanja_postoje(self):
         u_banci = {f["fajl"] for f in self.im.lib}
         p = self.im.pravila

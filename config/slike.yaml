@@ -119,7 +119,7 @@ domaca_mesta: [Srbija, Beograd, Novi Beograd, Zemun, Vračar, Savski venac, Star
                Požega, Arilje, Ivanjica, Prijepolje, Priboj, Nova Varoš, Sjenica, Tutin, Raška, Kopaonik, Zlatibor, Tara, Vrnjačka Banja,
                Trstenik, Aleksandrovac, Brus, Kuršumlija, Bogatić, Krupanj, Ljubovija, Mali Zvornik, Osečina, Ub, Lajkovac, Ljig,
                Kostolac, Petrovac na Mlavi, Golubac, Veliko Gradište, Kosovo, Kosovo i Metohija, Kosovska Mitrovica, Severna Mitrovica,
-               Priština, Gračanica, Zvečan, Zubin Potok, Leposavić, Štrpce]
+               Priština, Gračanica, Svilajnac, Futog, Kosjerić, Banjica, Zvečan, Zubin Potok, Leposavić, Štrpce]
 
 # Slika rubrike za sport bira se po sportu (31.12.2026). Sport se prepoznaje po početku reči u naslovu, oznakama i uvodu;
 # pobeđuje sport sa najviše pogodaka. "domace" ide uz domaću vest, "strane" uz stranu. Nepoznat sport: rezerva rubrike.
@@ -160,3 +160,7 @@ klub_slike:
   stadion-zvezda.jpg: [zvezd]
   stadion-partizana.jpg: [partizan]
   stadion-vojvodine.jpg: [vojvodin]
+# Ime mesta u naslovu ne bira sliku kad se događaj održava drugde: "izlagači uplaćuju za Barič" je događaj u centru Beograda.
+# Ključna reč (levo) ne vredi uz vest čije je prvo navedeno mesto sa spiska (desno), osim kad naslov njome počinje.
+mesto_nije_dogadjaj:
+  baric: [Beograd, Stari grad, Novi Beograd, Zemun, Vračar, Savski venac, Zvezdara, Palilula, Voždovac]

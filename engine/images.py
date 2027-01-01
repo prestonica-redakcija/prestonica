@@ -334,7 +334,7 @@ class Images:
     RASPON = 1.0      # koliko pogodak sme da bude slabiji od najboljeg da bi slika ušla u smenu
 
     def _library(self, text: str, naslov: str = "", kazna: bool = True, domaca: bool = False,
-                 avoid: set[str] = frozenset()) -> tuple[dict | None, float]:
+                 avoid: set[str] = frozenset(), bez: set[str] = frozenset()) -> tuple[dict | None, float]:
         """Fotografija iz arhive po ključnim rečima.
 
         Pogodak u naslovu vredi dvostruko: naslov kaže o čemu je tekst, dok se u
@@ -358,8 +358,10 @@ class Images:
             if self.pravila.zabranjena({"src": "foto/" + f["fajl"]}):
                 continue
             s = 0.0
-            for k in f.get("kljucne", []):
+            for k in f.get("kljucne", []) + ([] if domaca else f.get("kljucne_strane", [])):
                 k = fold(k)
+                if k in bez:
+                    continue
                 if " " in k:
                     if f" {k}" in h:
                         s += 3.0
@@ -404,7 +406,7 @@ class Images:
         u_banci = {x["fajl"] for x in self.lib}
         spisak = [f for f in spisak if f in u_banci and not self.pravila.zabranjena({"src": "foto/" + f})]
         if a.get("section") == "sport" and a.get("kind") != "analiza":
-            spisak = [f for f in self.pravila.sport_rezerva(a, True) if f in u_banci] or spisak
+            spisak = [f for f in self.pravila.sport_rezerva(a, not self.pravila.strani_dogadjaj(a)) if f in u_banci] or spisak
         return min(spisak, key=lambda f: ("foto/" + f in avoid, self.used.get("foto/" + f, 0)), default="")
 
     def rezerva(self, a: dict, avoid: set[str] = frozenset()) -> dict:
@@ -536,6 +538,7 @@ class Images:
         toga bi Unsplash demo kvota od 50 zahteva na sat pukla u dva ciklusa."""
         text = " ".join([a["headline"], a["lead"], " ".join(a.get("tags", [])), " ".join(a.get("people", []))])
         avoid = self._siblings_used(a)
+        bez = self.pravila.samo_pomenuto(a)       # mesto koje se samo pominje ne bira sliku
         samo_nase = self.pravila.samo_nase(a)     # P9: domaća vest, bez stranog stoka
         kandidati: list[tuple[float, int, dict]] = []
 
@@ -562,7 +565,7 @@ class Images:
         # inace cesto koriscena a tacna fotografija ispadne iz igre, pa tekst o
         # izborima dobije nasumicnu stok sliku stranog parlamenta. Kazna se posle
         # oduzima od ocene, da bira izmedju arhivskih, ali ne moze da izbaci arhivu.
-        lib, lib_s = self._library(text, a.get("headline", ""), kazna=False, domaca=samo_nase, avoid=avoid)
+        lib, lib_s = self._library(text, a.get("headline", ""), kazna=False, domaca=samo_nase, avoid=avoid, bez=bez)
         if lib and lib_s >= 2:
             kazna = min(1.0, 0.5 * self.used.get(lib["src"], 0))
             dodaj(lib, min(7.0, 2.0 + 0.6 * lib_s) - kazna)
@@ -603,7 +606,7 @@ class Images:
         if img is None:
             # slab pogodak (jedna usputna reč) vredi samo dok ta slika nije češća od slike rubrike
             img = self.rezerva(a, avoid)
-            tacna, tacna_s = self._library(text, a.get("headline", ""), kazna=False, domaca=samo_nase)
+            tacna, tacna_s = self._library(text, a.get("headline", ""), kazna=False, domaca=samo_nase, bez=bez)
             if tacna and tacna_s >= 2 and lib_s < 2:
                 # sve slike koje jako odgovaraju već nose srodne vesti: bolje ponoviti najređu od njih nego nevezanu zgradu
                 img = tacna
