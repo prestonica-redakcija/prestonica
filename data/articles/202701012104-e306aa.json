@@ -43,16 +43,23 @@
   "toplotni talasi srbija"
  ],
  "published": "2027-01-01T20:04:27.667484+00:00",
- "updated": "2027-01-01T20:04:27.667484+00:00",
+ "updated": "2027-01-01T20:21:31.660104+00:00",
  "sources": [
   {
    "name": "Danas",
    "url": "https://www.danas.rs/vesti/drustvo/kakva-klimatska-buducnost-ocekuje-srbiju-i-balkan-do-sredine-veka/",
    "title": "Kakva klimatska budućnost očekuje Srbiju i Balkan do sredine veka?",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/klimatske-promene/kakva-klimatska-buducnost-ocekuje-srbiju-i-balkan-do-sredine-veka/",
+   "title": "Kakva klimatska budućnost očekuje Srbiju i Balkan do sredine veka?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
+  "Kakva klimatska budućnost očekuje Srbiju i Balkan do sredine veka?",
   "Kakva klimatska budućnost očekuje Srbiju i Balkan do sredine veka?"
  ],
  "author": "Redakcija Prestonice",
@@ -64,7 +71,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Klimatske projekcije do 2050: Srbija i Balkan zagrevaju se brže od globalnog proseka",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 899,
+   "ostrina": 3262.6,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -77,8 +91,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2027-01-01T20:08:16.149629+00:00",
-  "n": 1,
+  "t": "2027-01-01T20:24:15.858011+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
