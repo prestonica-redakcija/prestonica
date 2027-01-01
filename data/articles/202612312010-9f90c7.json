@@ -36,17 +36,24 @@
   "srbija 2027 očekivanja"
  ],
  "published": "2026-12-31T19:10:20.713245+00:00",
- "updated": "2026-12-31T21:28:13.952989+00:00",
+ "updated": "2027-01-01T08:48:36.073172+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/sta-gradjani-srbije-ocekuju-od-2027-godine-svasta-je-bilo-ruzno-samo-da-konacno-zivimo-normalan-zivot/",
    "title": "Šta građani Srbije očekuju od 2027. godine: \"Svašta je bilo ružno, samo da konačno živimo normalan život\"",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/politika/izbori-u-2027/",
+   "title": "Koji izbori i gde nas očekuju u 2027?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Šta građani Srbije očekuju od 2027. godine: \"Svašta je bilo ružno, samo da konačno živimo normalan život\""
+  "Šta građani Srbije očekuju od 2027. godine: \"Svašta je bilo ružno, samo da konačno živimo normalan život\"",
+  "Koji izbori i gde nas očekuju u 2027?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -76,5 +83,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -999,
+ "boost": 1.08
 }

@@ -41,7 +41,7 @@
   "minimalac srbija 2027 neto"
  ],
  "published": "2026-12-30T21:16:04.484426+00:00",
- "updated": "2027-01-01T08:15:35.317248+00:00",
+ "updated": "2027-01-01T08:48:36.073172+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -108,6 +108,18 @@
    "url": "https://balkans.aljazeera.net/news/2027/1/1/od-danas-skuplja-putarina-u-srbiji?traffic_source=rss",
    "title": "Od danas skuplja putarina u Srbiji",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/od-danas-novi-obracuni-i-pravila-minimalac-600-evra-vece-penzije-i-poreske-izmene-pomerena-granica-za-penzionisanje-zena",
+   "title": "Od danas novi obračuni i pravila: Minimalac 600 evra, veće penzije, skuplja putarina i poreske izmene",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/259106/putarina-u-srbiji-od-1-januara-skuplja-za-cetiri-odsto/vest",
+   "title": "Od danas skuplja putarina u Srbiji: Pogledajte šta se menja",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -121,7 +133,9 @@
   "Mali: Minimalna zarada u Srbiji će od sutra prvi put u istoriji dostići 600 evra",
   "Minimalna zarada u Srbiji od sutra dostiže 600 eura",
   "Putarina u Srbiji od danas skuplja za oko četiri odsto",
-  "Od danas skuplja putarina u Srbiji"
+  "Od danas skuplja putarina u Srbiji",
+  "Od danas novi obračuni i pravila: Minimalac 600 evra, veće penzije, skuplja putarina i poreske izmene",
+  "Od danas skuplja putarina u Srbiji: Pogledajte šta se menja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -151,6 +165,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -998,
- "boost": 1.24
+ "novo_od_pisanja": -996,
+ "boost": 1.4
 }
