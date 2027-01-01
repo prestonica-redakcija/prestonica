@@ -40,17 +40,24 @@
  "meta_desc": "Pregled godine u Srbiji prema N1 i Beti: Studentska lista osvojila 140 mandata, a eksplozija u Bariču kod Beograda odnela je najmanje 20 života.",
  "searches": [],
  "published": "2027-01-01T09:03:24.078042+00:00",
- "updated": "2027-01-01T09:26:29.522043+00:00",
+ "updated": "2027-01-01T15:41:16.639630+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/sta-je-obelezilo-2026-godinu-u-srbiji/",
    "title": "Šta je obeležilo 2026. godinu u Srbiji: Promena vlasti, masovna hapšenja, buđenje institucija...",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/teme/izbori-koji-su-obelezili-2026-pobeda-studenata-u-srbiji-odlazak-orbana-i-netanjahua-i-plavi-talas-u-sad",
+   "title": "Izbori koji su obeležili 2026: Pobeda studenata u Srbiji, odlazak Orbana i Netanjahua i „plavi talas“ u SAD",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Šta je obeležilo 2026. godinu u Srbiji: Promena vlasti, masovna hapšenja, buđenje institucija..."
+  "Šta je obeležilo 2026. godinu u Srbiji: Promena vlasti, masovna hapšenja, buđenje institucija...",
+  "Izbori koji su obeležili 2026: Pobeda studenata u Srbiji, odlazak Orbana i Netanjahua i „plavi talas“ u SAD"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,5 +86,7 @@
   "n": 4,
   "info": {}
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
