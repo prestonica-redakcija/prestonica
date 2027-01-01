@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://balkans.aljazeera.net/news/liveblog/2026/12/27/srbija-bira-novog-predsjednika?traffic_source=rss": "2026-12-27T05:23:36.936585+00:00",
-  "https://www.telegraf.rs/sport/kosarka/4458839-gde-mozete-gledati-utakmicu-slovan-bratislava-crvena-zvezda-u-aba-ligi": "2026-12-27T05:23:36.936585+00:00",
   "https://www.euronews.rs/srbija/politika/258305/u-srbiji-se-danas-odrzavaju-vanredni-predsednicki-izbori/vest": "2026-12-27T05:38:34.639297+00:00",
   "https://www.telegraf.rs/vesti/svet/4458845-ukrajina-strahuje-od-novih-masovnih-ruskih-napada-pred-novu-godinu": "2026-12-27T05:38:34.639297+00:00",
   "https://www.kurir.rs/sport/kosarka/10203501/gde-gledati-utakmicu-slovan-crvena-zvezda": "2026-12-27T05:53:29.338299+00:00",
@@ -8574,18 +8572,13 @@
   "https://beta.rs/content/258651-muskarac-ubio-devetogodisnju-romkinju-u-madarskoj-posle-rasistickih-pretnji": "2027-01-01T04:27:19.671088+00:00",
   "https://www.tanjug.rs/srbija/drustvo/311125/u-srbiji-danas-naoblacenje-s-kisom-najvisa-temperatura-do-13-stepeni/vest": "2027-01-01T05:12:17.244411+00:00",
   "https://www.danas.rs/kolumna/dragoljub-petrovic/kako-smo-pogodili-hororskop-aleksandra-vucica-za-2026-i-sta-mu-zvezde-predvidjaju-za-2027/": "2027-01-01T05:12:17.244411+00:00",
-  "https://www.euronews.rs/biznis/biznis-vesti/258996/cena-nafte-skocila-vise-od-cetiri-odsto/vest": "2027-01-01T05:12:17.244411+00:00"
+  "https://www.euronews.rs/biznis/biznis-vesti/258996/cena-nafte-skocila-vise-od-cetiri-odsto/vest": "2027-01-01T05:12:17.244411+00:00",
+  "https://sportklub.rs/fudbal/srbija-super-liga/badjo-dolazak-zvezda-sparta-prag-obestecenje/": "2027-01-01T05:27:00.297306+00:00"
  },
  "telegram_offset": 0,
  "pins": {},
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-31T14:02+00:00",
-   "novih": 8,
-   "ukupno": 18948,
-   "sekundi": 653.9
-  },
   {
    "vreme": "2026-12-31T14:15+00:00",
    "novih": 6,
@@ -8939,6 +8932,12 @@
    "novih": 1,
    "ukupno": 19116,
    "sekundi": 484.3
+  },
+  {
+   "vreme": "2027-01-01T05:35+00:00",
+   "novih": 1,
+   "ukupno": 19117,
+   "sekundi": 518.9
   }
  ],
  "licnosti_foto": {
@@ -25394,14 +25393,6 @@
   "t:putevi srbije": {
    "t": 1798525462.5259674,
    "items": []
-  },
-  "medij:https://informer.rs/politika/vesti/1181529/donald-tramp-baric-eksplozija-rusija": {
-   "t": 1798176176.4934397,
-   "k": {
-    "src": "https://informer.rs/data/images/2025-11-04/1261893_1068832-najnovija-vest-2-kf_f.jpg",
-    "autor": "infromer",
-    "opis": "(VIDEO) Tramp se ponovo oglasio o eksploziji u Bariču! \"U naredna 24 sata...\" Predsednik SAD odgovorio na tvrdnje zapadnih medija infromer"
-   }
   },
   "kvalitet:https://images.unsplash.com/photo-1621280336935-ed7cae618aac?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZXVybyUyMGJhbmtub3RlcyUyMGNhc2glMjB3YWxsZXR8ZW58MXwwfHx8MTc5ODE3NzA2N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798177067.6158662,
@@ -66775,6 +66766,40 @@
   "fokus:https://images.unsplash.com/photo-1558617867-659c667b6809?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8b2lsJTIwYmFycmVscyUyMHByaWNlJTIwbWFya2V0fGVufDF8MHx8fDE3OTg3ODAzNzF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798780372.264244,
    "f": null
+  },
+  "medij:https://sportklub.rs/fudbal/srbija-super-liga/badjo-dolazak-zvezda-sparta-prag-obestecenje/": {
+   "t": 1798781257.669358,
+   "k": {
+    "src": "https://sportklub.rs/wp-content/uploads/2027/01/01/1798779914-PS_Bajo_Mahmudu-010-1200x800.webp",
+    "autor": "AC Sparta Prag",
+    "opis": "AC Sparta Prag"
+   }
+  },
+  "medij-oko:202701010627-860cd4:https://sportklub.rs/wp-content/uploads/2027/01/01/1798779914-PS_Bajo_Mahmudu-010-1200x800.webp": {
+   "t": 1798781259.257377,
+   "o": {
+    "prikazuje_dogadjaj": true,
+    "logo_ili_snimak_ekrana": false,
+    "osetljivo": false,
+    "lice_u_prvom_planu": false
+   }
+  },
+  "kvalitet:https://sportklub.rs/wp-content/uploads/2027/01/01/1798779914-PS_Bajo_Mahmudu-010-1200x800.webp": {
+   "t": 1798781259.3254526,
+   "q": {
+    "ok": true,
+    "w": 1200,
+    "h": 800,
+    "ostrina": 1166.9,
+    "razlog": ""
+   }
+  },
+  "fokus:https://sportklub.rs/wp-content/uploads/2027/01/01/1798779914-PS_Bajo_Mahmudu-010-1200x800.webp": {
+   "t": 1798781259.4158502,
+   "f": [
+    0.53,
+    0.383
+   ]
   }
  },
  "x_objave": {
@@ -84218,6 +84243,15 @@
    "t": 1798762614.664568,
    "ok": true,
    "foto": null
+  },
+  "Mahmudu Bađo": {
+   "ime": "Mahmudu Bađo",
+   "uloga": "fudbaler Crvene zvezde",
+   "oblast": "sport",
+   "wd": "",
+   "t": 1798781312.6644542,
+   "ok": true,
+   "foto": null
   }
  },
  "ankete": [
@@ -85189,7 +85223,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2027-01-01T05:14:01.847133+00:00",
+  "provereno": "2027-01-01T05:28:33.877351+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
