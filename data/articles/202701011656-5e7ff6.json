@@ -37,7 +37,7 @@
   "izazivanje opšte opasnosti ub"
  ],
  "published": "2027-01-01T15:56:20.201222+00:00",
- "updated": "2027-01-01T16:43:14.448498+00:00",
+ "updated": "2027-01-01T17:45:30.192812+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -80,6 +80,18 @@
    "url": "https://www.danas.rs/vesti/drustvo/policija-u-valjevu-uhapsila-dvadesetogodisnjaka-zbog-sumnje-da-je-bacio-eksplozivnu-napravu-ispred-ugostiteljskog-objekta/",
    "title": "Policija u Valjevu uhapsila dvadesetogodišnjaka zbog sumnje da je bacio eksplozivnu napravu ispred ugostiteljskog objekta",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/policija-uhapsila-osobu-koja-se-sumnjici-da-je-bacila-bombu-na-hotel-u-ubu",
+   "title": "Policija uhapsila osobu koja se sumnjiči da je bacila bombu na hotel u Ubu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/uhapsen-mladic-u-valjevu-zbog-sumnje-da-je-bacio-eksploziv-ispred-hotela-u-ubu/",
+   "title": "Uhapšen mladić u Valjevu zbog sumnje da je bacio eksploziv ispred hotela u Ubu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -89,7 +101,9 @@
   "Uhapšen osumnjičeni za bacanje bombe na restoran u Ubu",
   "Novo hapšenje zbog bombe na restoranu u Ubu: Pao mladić (20)",
   "Uhapšen mladić (20) zbog bacanja eksplozivne naprave na hotel u Ubu, traži se još jedan osumnjičeni",
-  "Policija u Valjevu uhapsila dvadesetogodišnjaka zbog sumnje da je bacio eksplozivnu napravu ispred ugostiteljskog objekta"
+  "Policija u Valjevu uhapsila dvadesetogodišnjaka zbog sumnje da je bacio eksplozivnu napravu ispred ugostiteljskog objekta",
+  "Policija uhapsila osobu koja se sumnjiči da je bacila bombu na hotel u Ubu",
+  "Uhapšen mladić u Valjevu zbog sumnje da je bacio eksploziv ispred hotela u Ubu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -117,6 +131,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
