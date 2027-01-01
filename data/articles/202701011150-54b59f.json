@@ -41,17 +41,24 @@
   "tramp tarife kanada najnovije vesti"
  ],
  "published": "2027-01-01T10:50:52.351407+00:00",
- "updated": "2027-01-01T10:50:52.351407+00:00",
+ "updated": "2027-01-01T11:05:50.769132+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
    "url": "https://www.novosti.rs/ekonomija/vesti/1686138/donald-tramp-carine-kanda-automobili-trgovisnki-rat-mark-karni-najnovije-vesti",
    "title": "DA LI JE NOVI TRGOVINSKI RAT NA POMOLU? Tramp udario i na Kanadu, oglasio se Karni",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/svet/311131/mark-karni-nove-americke-carine-na-kanadske-automobile-potpuno-neopravdane/vest",
+   "title": "Mark Karni: Nove američke carine na kanadske automobile potpuno neopravdane",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "DA LI JE NOVI TRGOVINSKI RAT NA POMOLU? Tramp udario i na Kanadu, oglasio se Karni"
+  "DA LI JE NOVI TRGOVINSKI RAT NA POMOLU? Tramp udario i na Kanadu, oglasio se Karni",
+  "Mark Karni: Nove američke carine na kanadske automobile potpuno neopravdane"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -60,7 +67,15 @@
   "src": "foto/finansije-tim.jpg",
   "credit": "Pexels",
   "ilustracija": true,
-  "local": true
+  "local": true,
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1400,
+   "h": 933,
+   "ostrina": 856.8,
+   "razlog": ""
+  }
  },
  "provera": [
   {
@@ -73,8 +88,10 @@
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2027-01-01T10:54:08.061456+00:00",
-  "n": 1,
+  "t": "2027-01-01T11:08:06.097690+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
