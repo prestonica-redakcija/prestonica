@@ -36,17 +36,24 @@
   "temperatura beograd 1. januar 2027"
  ],
  "published": "2026-12-31T23:29:19.888359+00:00",
- "updated": "2026-12-31T23:29:19.888359+00:00",
+ "updated": "2027-01-01T05:12:17.244411+00:00",
  "sources": [
   {
    "name": "Beta",
    "url": "https://beta.rs/content/258656-vremenska-prognoza-za-petak-1-januar-prolazno-naoblacenje-sa-kisom-temperatura-do-13-stepeni",
    "title": "Vremenska prognoza za petak, 1. januar: Prolazno naoblačenje sa kišom, temperatura do 13 stepeni",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/311125/u-srbiji-danas-naoblacenje-s-kisom-najvisa-temperatura-do-13-stepeni/vest",
+   "title": "U Srbiji danas naoblačenje s kišom, najviša temperatura do 13 stepeni",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Vremenska prognoza za petak, 1. januar: Prolazno naoblačenje sa kišom, temperatura do 13 stepeni"
+  "Vremenska prognoza za petak, 1. januar: Prolazno naoblačenje sa kišom, temperatura do 13 stepeni",
+  "U Srbiji danas naoblačenje s kišom, najviša temperatura do 13 stepeni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,5 +95,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
