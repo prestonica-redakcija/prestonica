@@ -46,7 +46,7 @@
   "arakči odgovor sad"
  ],
  "published": "2027-01-01T07:41:52.188160+00:00",
- "updated": "2027-01-01T07:41:52.188160+00:00",
+ "updated": "2027-01-01T22:55:52.572775+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -77,6 +77,12 @@
    "url": "https://www.telegraf.rs/vesti/svet/4461746-tramp-nisam-odlucio-da-li-cu-ponovo-pokrenuti-velike-napade-na-iran",
    "title": "Tramp: Nisam odlučio da li ću ponovo pokrenuti velike napade na Iran",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/svet/4462138-eksplozije-u-iranu-na-meti-i-teheran-da-li-je-tramp-pokrenuo-novi-talas-napada",
+   "title": "Eksplozije u Iranu, na meti i Teheran: Da li je Tramp pokrenuo novi talas napada?",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -84,7 +90,8 @@
   "Više eksplozija u Iranu!; Da li je Tramp ponovo pokrenuo napade? VIDEO",
   "Tramp: \"Nisam još odlučio\"",
   "TRAMP: Nisam odlučio da li ću ponovo pokrenuti velike napade na Iran",
-  "Tramp: Nisam odlučio da li ću ponovo pokrenuti velike napade na Iran"
+  "Tramp: Nisam odlučio da li ću ponovo pokrenuti velike napade na Iran",
+  "Eksplozije u Iranu, na meti i Teheran: Da li je Tramp pokrenuo novi talas napada?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -123,5 +130,7 @@
   "t": "2027-01-01T09:07:06.132681+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

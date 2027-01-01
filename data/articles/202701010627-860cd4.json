@@ -42,7 +42,7 @@
   "crvena zvezda vesti danas"
  ],
  "published": "2027-01-01T05:27:00.297306+00:00",
- "updated": "2027-01-01T21:38:06.041604+00:00",
+ "updated": "2027-01-01T22:55:52.572775+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -229,6 +229,24 @@
    "url": "https://www.tanjug.rs/sport/kosarka/311283/mitar-bosnjakovic-potpisao-za-vojvodinu/vest",
    "title": "Mitar Bošnjaković potpisao za Vojvodinu",
    "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/jetset/vesti-jetset/4462119-donela-sam-prvu-i-jedinu-odluku-marija-serifovic-prvog-dana-nove-godine-uvela-veliku-promenu-cekam",
+   "title": "“Donela sam prvu i jedinu odluku”: Marija Šerifović prvog dana Nove godine uvela veliku promenu: “Čekam”",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/stars/10208799/marija-serifovic-najavila-promene-za-2027-godinu",
+   "title": "\"DONELA SAM MOŽDA I JEDINU ODLUKU ZA 2027.GODINU\" Marija Šerifović prelomila pa sve objavila javno: Nema više...",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/10208793/kosarkas-zalgirisa-do-kraja-sezone-na-pozajmici-u-huventudu",
+   "title": "SADA JE ZVANIČNO! Žalgiris doneo odluku posle utakmice sa Partizanom, jedan igrač je napustio klub!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -262,7 +280,10 @@
   "Novogodišnja bomba u KLS, potpisao Mitar Bošnjaković!",
   "Prva srpska \"bomba\" u 2027. godini: Mitar Bošnjaković potpisao za Vojvodinu!",
   "Zvezdi stiže ponuda od 1.500.000 evra za Abu Fanija?",
-  "Mitar Bošnjaković potpisao za Vojvodinu"
+  "Mitar Bošnjaković potpisao za Vojvodinu",
+  "“Donela sam prvu i jedinu odluku”: Marija Šerifović prvog dana Nove godine uvela veliku promenu: “Čekam”",
+  "\"DONELA SAM MOŽDA I JEDINU ODLUKU ZA 2027.GODINU\" Marija Šerifović prelomila pa sve objavila javno: Nema više...",
+  "SADA JE ZVANIČNO! Žalgiris doneo odluku posle utakmice sa Partizanom, jedan igrač je napustio klub!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -297,6 +318,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": 29,
+ "novo_od_pisanja": 33,
  "boost": 1.6
 }
