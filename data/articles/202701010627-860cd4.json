@@ -42,7 +42,7 @@
   "crvena zvezda vesti danas"
  ],
  "published": "2027-01-01T05:27:00.297306+00:00",
- "updated": "2027-01-01T10:19:02.999003+00:00",
+ "updated": "2027-01-01T10:34:52.841592+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -109,6 +109,18 @@
    "url": "https://sportske.net/vest/kosarka/misko-predstavio-svoju-novu-zvezdu-po-prvi-put-predstavljam-igraca-iz-kine-591678",
    "title": "Miško predstavio svoju novu zvezdu: \"Po prvi put predstavljam igrača iz Kine!\"",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298421/ismail-maiga-presao-iz-cukarickog-u-ostin/vest",
+   "title": "Čuka završila milionski transfer",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/sport/fudbal/mahmudu-badjo-crvena-zvezda-milioni-fudbalski-transferi/",
+   "title": "Zvezda za Novu godinu dobila dobila 3,5 miliona evra: Otišao igrač koji se najavljivao kao veliko pojačanje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -122,7 +134,9 @@
   "Zvezda završila posao od 3.500.000 evra, Badžo predstavljen u novom klubu",
   "Milionski transfer Čukaričkog uoči Nove godine",
   "ZVANIČNO - ZVEZDA OSTALA BEZ FUDBALERA: Prvog dana 2027. godine predstavljen je u novom klubu!",
-  "Miško predstavio svoju novu zvezdu: \"Po prvi put predstavljam igrača iz Kine!\""
+  "Miško predstavio svoju novu zvezdu: \"Po prvi put predstavljam igrača iz Kine!\"",
+  "Čuka završila milionski transfer",
+  "Zvezda za Novu godinu dobila dobila 3,5 miliona evra: Otišao igrač koji se najavljivao kao veliko pojačanje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -157,6 +171,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": 7,
- "boost": 1.56
+ "novo_od_pisanja": 9,
+ "boost": 1.6
 }

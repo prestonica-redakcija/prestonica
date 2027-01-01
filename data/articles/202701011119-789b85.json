@@ -41,7 +41,7 @@
   "subvencije privatni vrtići novi sad"
  ],
  "published": "2027-01-01T10:19:02.999003+00:00",
- "updated": "2027-01-01T10:19:02.999003+00:00",
+ "updated": "2027-01-01T10:34:52.841592+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -66,13 +66,20 @@
    "url": "https://www.telegraf.rs/vesti/srbija/4461837-decak-ignjat-prva-beba-u-novom-sadu-rodjen-5-minuta-posle-ponoci-od-grada-ce-dobiti-300000-dinara",
    "title": "Dečak Ignjat prva beba u Novom Sadu: Rođen 5 minuta posle ponoći, od Grada će dobiti 300.000 dinara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4461830-u-srpskom-gradu-2026-godine-rodjeno-cak-995-beba-novogodisnja-noc-ipak-protekla-bez-porodjaja",
+   "title": "U srpskom gradu 2026. godine rođeno čak 995 beba! Novogodišnja noć ipak protekla bez porođaja",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Prva beba u Novom Sadu rođena pet minuta posle ponoći, od Grada dobila 300.000 dinara",
   "Prva beba u Novom Sadu rođena pet minuta posle ponoći, porodici dečaka 300.000 dinara od Grada",
   "Mali Ignjat prva beba Novog Sada u novoj godini! Rođen 5 minuta posle ponoći, Grad porodici daje 300.000 dinara",
-  "Dečak Ignjat prva beba u Novom Sadu: Rođen 5 minuta posle ponoći, od Grada će dobiti 300.000 dinara"
+  "Dečak Ignjat prva beba u Novom Sadu: Rođen 5 minuta posle ponoći, od Grada će dobiti 300.000 dinara",
+  "U srpskom gradu 2026. godine rođeno čak 995 beba! Novogodišnja noć ipak protekla bez porođaja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,7 +91,14 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Dunavska_street_in_Novi_Sad.jpg",
   "alt": "Novi Sad: dečak Ignjat prva beba u 2027, Grad porodici daje 300.000 dinara",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 900,
+   "ostrina": 3886.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -93,5 +107,7 @@
   "t": "2027-01-01T10:21:31.800032+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
