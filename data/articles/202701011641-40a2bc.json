@@ -34,7 +34,7 @@
   "studentska lista poslanici"
  ],
  "published": "2027-01-01T15:41:16.639630+00:00",
- "updated": "2027-01-01T15:56:20.201222+00:00",
+ "updated": "2027-01-01T16:43:14.448498+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -47,11 +47,25 @@
    "url": "https://www.telegraf.rs/4461997-studentska-lista-studenti-izlozeni-pretnjama-zloupotrebljavaju-se-njihova-imena-i-fotografije",
    "title": "Studentska lista: Studenti izloženi pretnjama, zloupotrebljavaju se njihova imena i fotografije",
    "spektar": "vlast"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/politika/311241/studentska-lista-studenti-izlozeni-pretnjama-zloupotrebljavaju-se-njihove-fotografije/vest",
+   "title": "Studentska lista: Studenti izloženi pretnjama, zloupotrebljavaju se njihove fotografije",
+   "spektar": "centar"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/srbija/politika/259165/studentska-lista-studenti-izlozeni-pretnjama/vest",
+   "title": "Studentska lista: Studenti izloženi targetiranju, pretnjama i pokušajima diskreditacije",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Oglasila se Studentska lista: Studenti izloženi pretnjama, njihova imena i fotografije se zloupotrebljavaju u medijima",
-  "Studentska lista: Studenti izloženi pretnjama, zloupotrebljavaju se njihova imena i fotografije"
+  "Studentska lista: Studenti izloženi pretnjama, zloupotrebljavaju se njihova imena i fotografije",
+  "Studentska lista: Studenti izloženi pretnjama, zloupotrebljavaju se njihove fotografije",
+  "Studentska lista: Studenti izloženi targetiranju, pretnjama i pokušajima diskreditacije"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -79,6 +93,6 @@
   "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

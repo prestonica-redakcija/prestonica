@@ -38,7 +38,7 @@
   "aberdin shopping plaza"
  ],
  "published": "2027-01-01T16:13:46.033983+00:00",
- "updated": "2027-01-01T16:13:46.033983+00:00",
+ "updated": "2027-01-01T16:43:14.448498+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -63,13 +63,20 @@
    "url": "https://nova.rs/vesti/svet/jedna-osoba-poginula-vise-povredjenih-u-pucnjavi-u-trznom-centru-u-sad/",
    "title": "Jedna osoba poginula, više povređenih u pucnjavi u tržnom centru u SAD",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/svet/298506/u-pucnjavi-u-trznom-centru-u-merilendu/vest",
+   "title": "Pucnjava u tržnom centru: Ima mrtvih i povređenih FOTO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U pucnjavi u tržnom centru u Merilendu jedna osoba poginula, više povređenih",
   "Jedna osoba poginula, više povređenih u pucnjavi u tržnom centru u SAD",
   "Pucnjava u tržnom centru u SAD: Jedna osoba stradala, više povređenih",
-  "Jedna osoba poginula, više povređenih u pucnjavi u tržnom centru u SAD"
+  "Jedna osoba poginula, više povređenih u pucnjavi u tržnom centru u SAD",
+  "Pucnjava u tržnom centru: Ima mrtvih i povređenih FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -97,5 +104,7 @@
   "t": "2027-01-01T16:30:43.366613+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
