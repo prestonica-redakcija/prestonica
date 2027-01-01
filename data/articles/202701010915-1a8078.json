@@ -38,18 +38,12 @@
   "novogodišnja noć kosovo povređeni"
  ],
  "published": "2027-01-01T08:15:35.317248+00:00",
- "updated": "2027-01-01T08:48:36.073172+00:00",
+ "updated": "2027-01-01T09:26:29.522043+00:00",
  "sources": [
   {
    "name": "Kosovo Online",
    "url": "https://www.kosovo-online.com/vesti/drustvo/ukck-o-novogodisnjoj-noci-devet-povredjenih-pirotehnikom-i-jedan-zalutalim-metkom-1-1",
    "title": "Priština u novogodišnjoj noći: Devet povređenih pirotehnikom, jedan zalutalim metkom",
-   "spektar": "vlast"
-  },
-  {
-   "name": "Kurir",
-   "url": "https://www.kurir.rs/planeta/10208202/najmanje-116-ljudi-povredjeno-tokom-novogodisnjih-proslava-u-izraelu",
-   "title": "JEDNA OSOBA POGINULA, VIŠE OD 100 POVREĐENIH: Krvava novogodišnja noć u Izraelu - Bolnice bile pune pijanih tinejdžera",
    "spektar": "vlast"
   },
   {
@@ -61,27 +55,27 @@
  ],
  "source_titles": [
   "Priština u novogodišnjoj noći: Devet povređenih pirotehnikom, jedan zalutalim metkom",
-  "JEDNA OSOBA POGINULA, VIŠE OD 100 POVREĐENIH: Krvava novogodišnja noć u Izraelu - Bolnice bile pune pijanih tinejdžera",
   "(Video) Priština u novogodišnjoj noći: Devet povređenih pirotehnikom, jedan zalutalim metkom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 1.792,
  "image": {
-  "src": "foto/tramvaj-beograd.jpg",
-  "credit": "Wikimedia Commons / Sharon Hahn Darlin / CC BY 2.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/City_of_Pristina,Kosovo_in_2025.03.jpg/1280px-City_of_Pristina,Kosovo_in_2025.03.jpg",
+  "credit": "Wikimedia Commons / CAPTAIN RAJU / CC0",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Beograd_(%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4),_Serbia_-_Tatra_Tram.jpg",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:City_of_Pristina,Kosovo_in_2025.03.jpg",
   "alt": "Priština: u novogodišnjoj noći devet osoba povređeno pirotehnikom, jedna zalutalim metkom",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 1205,
-   "ostrina": 3446.7,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 0,
    "razlog": ""
-  }
+  },
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -92,5 +86,6 @@
   "info": {}
  },
  "novo_od_pisanja": 2,
- "boost": 1.16
+ "boost": 1.16,
+ "zakljucano": true
 }

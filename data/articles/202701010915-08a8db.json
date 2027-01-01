@@ -42,19 +42,13 @@
   "koridor 10 i 11 moravski koridor"
  ],
  "published": "2027-01-01T08:15:35.317248+00:00",
- "updated": "2027-01-01T09:06:24.403267+00:00",
+ "updated": "2027-01-01T09:26:29.522043+00:00",
  "sources": [
   {
    "name": "Informer",
    "url": "https://informer.rs/politika/vesti/1183238/lider-sns-aleksandar-vucic-moravski-koridor",
    "title": "Vučić poranio prvog jutra u 2027. - Ovde je morao da ode: Evo šta je poručio građanima Srbije (VIDEO)",
    "spektar": "vlast"
-  },
-  {
-   "name": "N1",
-   "url": "https://n1info.rs/magazin/lifestyle/jutro-posle-kako-stati-na-put-mamurluku/",
-   "title": "Jutro posle - kako stati na put mamurluku?",
-   "spektar": "opozicija"
   },
   {
    "name": "Kurir",
@@ -65,7 +59,6 @@
  ],
  "source_titles": [
   "Vučić poranio prvog jutra u 2027. - Ovde je morao da ode: Evo šta je poručio građanima Srbije (VIDEO)",
-  "Jutro posle - kako stati na put mamurluku?",
   "VUČIĆ SE OGLASIO SA MORAVSKOG KORIDORA Objavio snimak sa novootvorenog autoputa: \"Ponosan sam na dela, na Srbiju koja radi i gradi\""
  ],
  "author": "Redakcija Prestonice",
@@ -82,19 +75,13 @@
   "objavljeno": "2026-12-31T20:07:04.000+00:00"
  },
  "image": {
-  "src": "foto/beograd-ada.jpg",
-  "credit": "Pexels / Boris Hamer",
+  "src": "foto/petlja.jpg",
+  "credit": "Wikimedia Commons / НИКОЛАВ / CC-BY-SA-4.0",
   "ilustracija": true,
   "local": true,
-  "kvalitet": {
-   "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2603.0,
-   "razlog": ""
-  },
   "alt": "Vučić na Moravskom koridoru kod Kraljeva: završeno 112,4 kilometra puta",
-  "fokus": null
+  "fokus": null,
+  "osoba": ""
  },
  "mediji": {
   "glavni": "",
@@ -105,5 +92,6 @@
   "info": {}
  },
  "novo_od_pisanja": 1,
- "boost": 1.08
+ "boost": 1.08,
+ "zakljucano": true
 }

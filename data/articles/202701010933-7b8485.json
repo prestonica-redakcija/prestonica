@@ -58,19 +58,21 @@
  "hidden": false,
  "score_at_pub": 4.222,
  "image": {
-  "src": "foto/beograd-ada.jpg",
-  "credit": "Pexels / Boris Hamer",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Generala_Drap%C5%A1ina.jpg/1280px-Generala_Drap%C5%A1ina.jpg",
+  "credit": "Wikimedia Commons / Thunderbolt / CC BY-SA 4.0 (arhiva 2019)",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Generala_Drap%C5%A1ina.jpg",
+  "alt": "Saobraćajna nesreća u Kikindi u novogodišnjoj noći: automobil udario u banderu, jedna osoba teže povređena",
+  "fokus": null,
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2603.0,
+   "w": 1280,
+   "h": 960,
+   "ostrina": 0,
    "razlog": ""
-  },
-  "alt": "Saobraćajna nesreća u Kikindi u novogodišnjoj noći: automobil udario u banderu, jedna osoba teže povređena",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -79,5 +81,6 @@
   "t": "2027-01-01T09:07:06.132681+00:00",
   "n": 3,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

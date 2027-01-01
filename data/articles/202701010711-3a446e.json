@@ -10,7 +10,8 @@
   "U narednim satima na severu i zapadu zemlje biće pretežno sunčano. U ostalim predelima biće oblačno sa kišom, koja bi do večeri trebalo da slabi i postepeno prestane. Krajem dana razvedravanje se očekuje u svim predelima, a vetar će biti slab, južni.",
   "Najviša dnevna temperatura kretaće se od osam do 14 stepeni.",
   "Za vikend se prognozira promenljivo oblačno vreme uz pojačanje južnog vetra. Biće kišovito, ali i dalje toplo za ovo doba godine.",
-  "Osetnije zahlađenje najavljeno je od ponedeljka. Kiša će tada preći u sneg, a prema navodima N1 snežni pokrivač se može formirati ponegde i u nižim predelima."
+  "Osetnije zahlađenje najavljeno je od ponedeljka. Kiša će tada preći u sneg, a prema navodima N1 snežni pokrivač se može formirati ponegde i u nižim predelima.",
+  "U Beogradu je za 1. januar najavljena slaba kiša pre podne, prestanak padavina sredinom dana i razvedravanje posle podne, uz 10 do 12 stepeni, prenosi Beta prognozu RHMZ-a. Jutarnja temperatura u Srbiji je od jednog do 11 stepeni. Vetar uveče skreće na južni i tokom noći jača."
  ],
  "tags": [
   "vremenska prognoza",
@@ -36,17 +37,52 @@
   "vreme sneg januar 2027"
  ],
  "published": "2027-01-01T06:11:38.871269+00:00",
- "updated": "2027-01-01T06:11:38.871269+00:00",
+ "updated": "2027-01-01T09:26:29.522043+00:00",
  "sources": [
   {
    "name": "N1",
    "url": "https://n1info.rs/vesti/vremenska-prognoza-1-januar-2027/",
    "title": "Nova godina počinje toplim, ali promenljivim vremenom: Zahlađenje od ponedeljka",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258656-vremenska-prognoza-za-petak-1-januar-prolazno-naoblacenje-sa-kisom-temperatura-do-13-stepeni",
+   "title": "Vremenska prognoza za petak, 1. januar: Prolazno naoblačenje sa kišom, temperatura do 13 stepeni",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/311125/u-srbiji-danas-naoblacenje-s-kisom-najvisa-temperatura-do-13-stepeni/vest",
+   "title": "U Srbiji danas naoblačenje s kišom, najviša temperatura do 13 stepeni",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/vreme-2027/",
+   "title": "Kakvo će vreme biti prvog dana 2027?",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/prvi-dan-nove-godine-oblacan-i-kisovit-najvisa-temperatura-do-13-stepeni",
+   "title": "Prvi dan nove godine oblačan i kišovit, najviša temperatura do 13 stepeni",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/magazin/vremenska-prognoza/nova-godina-u-srbiji-pocela-je-kisom-a-evo-kada-stizu-pad-temperature-od-10-stepeni-i-sneg/",
+   "title": "Nova godina u Srbiji počela je kišom, a evo kada stižu pad temperature od 10 stepeni i sneg",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Nova godina počinje toplim, ali promenljivim vremenom: Zahlađenje od ponedeljka"
+  "Nova godina počinje toplim, ali promenljivim vremenom: Zahlađenje od ponedeljka",
+  "Vremenska prognoza za petak, 1. januar: Prolazno naoblačenje sa kišom, temperatura do 13 stepeni",
+  "U Srbiji danas naoblačenje s kišom, najviša temperatura do 13 stepeni",
+  "Kakvo će vreme biti prvog dana 2027?",
+  "Prvi dan nove godine oblačan i kišovit, najviša temperatura do 13 stepeni",
+  "Nova godina u Srbiji počela je kišom, a evo kada stižu pad temperature od 10 stepeni i sneg"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,5 +131,6 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "zakljucano": true
 }

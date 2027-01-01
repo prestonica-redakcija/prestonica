@@ -59,19 +59,21 @@
  "hidden": false,
  "score_at_pub": 1.889,
  "image": {
-  "src": "foto/gradiliste-most.jpg",
-  "credit": "Wikimedia Commons / Hurolemre / CC-BY-SA-4.0",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Royal_city_of_Cetinje.jpg/1280px-Royal_city_of_Cetinje.jpg",
+  "credit": "Wikimedia Commons / cheran / CC BY-SA 2.0 (arhiva 2008)",
   "ilustracija": true,
-  "local": true,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Royal_city_of_Cetinje.jpg",
+  "alt": "Dve godine od masakra na Cetinju: rekonstrukcija zločina u kojem je ubijeno 13 osoba",
+  "fokus": null,
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1600,
-   "h": 899,
-   "ostrina": 3262.6,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 0,
    "razlog": ""
-  },
-  "alt": "Dve godine od masakra na Cetinju: rekonstrukcija zločina u kojem je ubijeno 13 osoba",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -80,5 +82,6 @@
   "t": "2027-01-01T09:07:06.132681+00:00",
   "n": 3,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
