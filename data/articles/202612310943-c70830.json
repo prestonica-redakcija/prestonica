@@ -37,17 +37,24 @@
   "penzijsko osiguranje domaćice studenti nezaposleni"
  ],
  "published": "2026-12-31T08:43:54.678538+00:00",
- "updated": "2026-12-31T09:28:36.109412+00:00",
+ "updated": "2027-01-01T09:03:24.078042+00:00",
  "sources": [
   {
    "name": "KoSSev",
    "url": "https://kossev.info/pio-fond-od-januara-2027-nove-osnovice-osiguranja/",
    "title": "PIO fond: Od januara 2027. nove osnovice osiguranja",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/pio-fond-od-danas-nove-osnovice-osiguranja/",
+   "title": "PIO fond: Od danas nove osnovice osiguranja",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "PIO fond: Od januara 2027. nove osnovice osiguranja"
+  "PIO fond: Od januara 2027. nove osnovice osiguranja",
+  "PIO fond: Od danas nove osnovice osiguranja"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -75,5 +82,7 @@
   "t": "2026-12-31T09:35:40.357128+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
