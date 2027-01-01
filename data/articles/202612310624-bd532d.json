@@ -34,7 +34,7 @@
   "hitna pomoć intervencije noćas"
  ],
  "published": "2026-12-31T05:24:39.622815+00:00",
- "updated": "2026-12-31T08:12:18.155716+00:00",
+ "updated": "2027-01-01T07:11:25.315053+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -77,6 +77,18 @@
    "url": "https://beta.rs/content/258599-hitna-pomoc-tokom-noci-u-beogradu-imala-120-intervencija-od-kojih-23-na-javnim-mestima",
    "title": "Hitna pomoć u Beogradu: 120 intervencija tokom noći",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/hitna-pomoc-nekoliko-teskih-povreda-i-veliki-broj-intervencija-nocas-u-beogradu/",
+   "title": "Hitna pomoć: Nekoliko teških povreda i veliki broj intervencija noćas u Beogradu",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/hitna-pomoc-nekoliko-teskih-povreda-i-veliki-broj-intervencija-nocas-u-beogradu/",
+   "title": "Hitna pomoć: Nekoliko teških povreda i veliki broj intervencija noćas u Beogradu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -86,7 +98,9 @@
   "Hitna pomoć tokom noći u Beogradu imala 120 intervencija",
   "Hitna pomoć tokom noći u Beogradu imala 120 intervencija od kojih 23 na javnim mestima",
   "Hitna pomoć tokom noći u Beogradu intervenisala 120 puta",
-  "Hitna pomoć u Beogradu: 120 intervencija tokom noći"
+  "Hitna pomoć u Beogradu: 120 intervencija tokom noći",
+  "Hitna pomoć: Nekoliko teških povreda i veliki broj intervencija noćas u Beogradu",
+  "Hitna pomoć: Nekoliko teških povreda i veliki broj intervencija noćas u Beogradu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -118,8 +132,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.48,
+ "novo_od_pisanja": 4,
+ "boost": 1.6,
  "prepisano": "2026-12-31T06:54:00.145824+00:00",
  "verzija": 2
 }
