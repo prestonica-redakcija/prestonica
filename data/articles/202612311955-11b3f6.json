@@ -42,7 +42,7 @@
   "putevi beograda radovi"
  ],
  "published": "2026-12-31T18:55:12.983685+00:00",
- "updated": "2026-12-31T19:25:15.799825+00:00",
+ "updated": "2027-01-01T06:41:39.210157+00:00",
  "sources": [
   {
    "name": "N1",
@@ -55,11 +55,18 @@
    "url": "https://www.danas.rs/vesti/drustvo/radovi-na-uredjenju-pesacke-zone-u-pariskoj-ulici-u-beogradu-pocinju-3-januara/",
    "title": "Radovi na uređenju pešačke zone u Pariskoj ulici u Beogradu počinju 3. januara",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4461738-beograd-u-novu-godinu-ulazi-s-novim-radovima-od-nedelje-vise-nema-kola-u-pariskoj-ulica-postaje-pesacka-zona",
+   "title": "Beograd u novu godinu ulazi s novim radovima: Od nedelje više nema kola u Pariskoj, ulica postaje pešačka zona",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Radovi na uređenju pešačke zone u Pariskoj ulici u Beogradu počinju 3. januara",
-  "Radovi na uređenju pešačke zone u Pariskoj ulici u Beogradu počinju 3. januara"
+  "Radovi na uređenju pešačke zone u Pariskoj ulici u Beogradu počinju 3. januara",
+  "Beograd u novu godinu ulazi s novim radovima: Od nedelje više nema kola u Pariskoj, ulica postaje pešačka zona"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +94,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
