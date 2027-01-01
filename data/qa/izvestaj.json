@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T05:58:06Z",
+ "vreme": "2027-01-01T05:56:52Z",
  "stranica": 6,
  "kvar": 0,
  "upozorenje": 7,
@@ -12,7 +12,7 @@
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/light",
-   "opis": "8 premalih dugmadi/linkova za prst",
+   "opis": "9 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "button.on 71x30",
@@ -20,8 +20,8 @@
     "button 114x30",
     "button 99x30",
     "a 113x26",
-    "a 67x20",
-    "a 30x40"
+    "a 123x12",
+    "a 67x20"
    ],
    "novo": false,
    "prvi_put": "2026-12-28T05:57:30Z"
@@ -62,15 +62,16 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/baric-pocela-isplata-od-242-840-dinara-a-deo-mestana-sam-krpi-kuce.html",
+   "stranica": "vesti/crvena-zvezda-prodala-badja-sparti-iz-praga-za-tri-miliona-evra.html",
    "uredjaj": "telefon/light",
-   "opis": "6 premalih dugmadi/linkova za prst",
+   "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
-    "a 113x26",
     "a 77x29",
-    "a 68x29",
+    "a 53x29",
     "button.pa-ask 221x29",
+    "a 184x20",
+    "a 113x26",
     "a 30x40"
    ],
    "novo": false,
@@ -80,15 +81,16 @@
    "id": "26432b5bd5",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/beograd-danas-bez-struje-iskljucenja-u-paliluli-vozdovcu-mladenovcu.html",
+   "stranica": "vesti/cena-nafte-porasla-vise-od-cetiri-odsto-zbog-moguce-nove-americke.html",
    "uredjaj": "telefon/light",
-   "opis": "6 premalih dugmadi/linkova za prst",
+   "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
-    "a 113x26",
     "a 77x29",
-    "a 68x29",
+    "a 83x29",
     "button.pa-ask 221x29",
+    "a 144x20",
+    "a 113x26",
     "a 30x40"
    ],
    "novo": false,
@@ -100,7 +102,7 @@
    "vrsta": "dodir",
    "stranica": "index.html",
    "uredjaj": "telefon/dark",
-   "opis": "8 premalih dugmadi/linkova za prst",
+   "opis": "9 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
     "button.on 71x30",
@@ -108,8 +110,8 @@
     "button 114x30",
     "button 99x30",
     "a 113x26",
-    "a 67x20",
-    "a 30x40"
+    "a 123x12",
+    "a 67x20"
    ],
    "novo": false,
    "prvi_put": "2026-12-28T05:57:30Z"
@@ -118,15 +120,16 @@
    "id": "794d889bf1",
    "tezina": "upozorenje",
    "vrsta": "dodir",
-   "stranica": "vesti/beograd-danas-bez-struje-iskljucenja-u-paliluli-vozdovcu-mladenovcu.html",
+   "stranica": "vesti/cena-nafte-porasla-vise-od-cetiri-odsto-zbog-moguce-nove-americke.html",
    "uredjaj": "telefon/dark",
-   "opis": "6 premalih dugmadi/linkova za prst",
+   "opis": "7 premalih dugmadi/linkova za prst",
    "detalji": [
     "button.tb-tema 26x26",
-    "a 113x26",
     "a 77x29",
-    "a 68x29",
+    "a 83x29",
     "button.pa-ask 221x29",
+    "a 144x20",
+    "a 113x26",
     "a 30x40"
    ],
    "novo": false,
@@ -135,41 +138,47 @@
  ],
  "brzina": {
   "index.html": {
-   "telefon/light": 1.48,
-   "telefon/dark": 1.25,
-   "tablet/light": 1.27,
-   "tablet/dark": 1.69,
-   "racunar/light": 0.85
+   "telefon/light": 1.38,
+   "telefon/dark": 1.28,
+   "tablet/light": 0.71,
+   "tablet/dark": 0.81,
+   "racunar/light": 0.76
   },
   "najnovije.html": {
-   "telefon/light": 0.23,
+   "telefon/light": 0.36,
    "tablet/light": 0.32,
-   "racunar/light": 0.35
+   "racunar/light": 0.21
   },
   "beograd.html": {
-   "telefon/light": 0.28,
-   "tablet/light": 0.31,
-   "racunar/light": 0.32
+   "telefon/light": 0.31,
+   "tablet/light": 0.33,
+   "racunar/light": 0.39
   },
   "politika.html": {
-   "telefon/light": 0.35,
-   "tablet/light": 0.35,
-   "racunar/light": 0.31
+   "telefon/light": 0.37,
+   "tablet/light": 0.28,
+   "racunar/light": 0.44
   },
-  "vesti/baric-pocela-isplata-od-242-840-dinara-a-deo-mestana-sam-krpi-kuce.html": {
-   "telefon/light": 0.43,
-   "tablet/light": 0.44,
-   "racunar/light": 0.35
+  "vesti/crvena-zvezda-prodala-badja-sparti-iz-praga-za-tri-miliona-evra.html": {
+   "telefon/light": 0.24,
+   "tablet/light": 0.28,
+   "racunar/light": 0.22
   },
-  "vesti/beograd-danas-bez-struje-iskljucenja-u-paliluli-vozdovcu-mladenovcu.html": {
-   "telefon/light": 0.28,
-   "telefon/dark": 0.19,
-   "tablet/light": 0.44,
-   "tablet/dark": 0.25,
-   "racunar/light": 0.4
+  "vesti/cena-nafte-porasla-vise-od-cetiri-odsto-zbog-moguce-nove-americke.html": {
+   "telefon/light": 0.31,
+   "telefon/dark": 0.36,
+   "tablet/light": 0.21,
+   "tablet/dark": 0.2,
+   "racunar/light": 0.6
   }
  },
  "istorija": [
+  {
+   "vreme": "2027-01-01T05:56:52Z",
+   "kvar": 0,
+   "upozorenje": 7,
+   "novih": 0
+  },
   {
    "vreme": "2026-12-30T05:58:06Z",
    "kvar": 0,
