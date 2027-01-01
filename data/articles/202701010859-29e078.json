@@ -36,17 +36,31 @@
   "privremeno finansiranje do 31. marta"
  ],
  "published": "2027-01-01T07:59:28.216110+00:00",
- "updated": "2027-01-01T07:59:28.216110+00:00",
+ "updated": "2027-01-01T08:15:35.317248+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/311143/danas-pocelo-privremeno-finansiranje-rashodi-do-72579-milijardi-dinara/vest",
    "title": "Danas počelo privremeno finansiranje, rashodi do 725,79 milijardi dinara",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1686112/privremeno-finansiranje-vlada-srbije-najnovije-vesti",
+   "title": "DANAS POČELO PRIVREMENO FINANSIRANjE: Prihodi i primanja budžeta utvrđeni na 564.434.500.000 dinara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Euronews Srbija",
+   "url": "https://www.euronews.rs/biznis/biznis-vesti/259104/privremeno-finansiranje-u-srbiji/vest",
+   "title": "Počelo privremeno finansiranje: Za prvi kvartal planirani prihodi od 564 milijarde, a rashodi od 725 milijardi dinara",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Danas počelo privremeno finansiranje, rashodi do 725,79 milijardi dinara"
+  "Danas počelo privremeno finansiranje, rashodi do 725,79 milijardi dinara",
+  "DANAS POČELO PRIVREMENO FINANSIRANjE: Prihodi i primanja budžeta utvrđeni na 564.434.500.000 dinara",
+  "Počelo privremeno finansiranje: Za prvi kvartal planirani prihodi od 564 milijarde, a rashodi od 725 milijardi dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,5 +102,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
