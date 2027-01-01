@@ -36,7 +36,7 @@
   "porodilište narodni front"
  ],
  "published": "2026-12-31T23:29:19.888359+00:00",
- "updated": "2027-01-01T12:39:39.695146+00:00",
+ "updated": "2027-01-01T12:54:45.127365+00:00",
  "sources": [
   {
    "name": "B92",
@@ -145,6 +145,36 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/311196/prva-beba-u-uzicu-u-2027-devojcica-rodena-sat-vremena-nakon-ponoci/vest",
    "title": "Prva beba u Užicu u 2027. devojčica, rođena sat vremena nakon ponoći",
    "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/srbija/10208469/prva-beba-u-novoj-2027-godini-u-vranju",
+   "title": "Minut nakon ponoći rođena prva beba u Vranju: Lidija rodila dečaka, od grada dobija 100.000 dinara",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4461930-prva-beba-u-vranju-decak-rodjen-minut-nakon-ponoci",
+   "title": "Prva beba u Vranju dečak, rođen minut nakon ponoći",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/srbija/10208474/prva-beba-rodjena-u-kragujevcu-u-2027-godini-je-devojcica-iskra",
+   "title": "Prva beba u Kragujevcu u 2027. je devojčica Iskra: Rođena 11 minuta posle ponoći, a u porodici Šćekić je četvrto dete",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/iskra-je-prva-beba-rodjena-u-kragujevcu-u-2027-godini/",
+   "title": "Iskra je prva beba rođena u Kragujevcu u 2027. godini",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/prva-novosadska-beba-u-2027-godini-dobila-poklon-cestitku-vrednu-300-000-dinara/",
+   "title": "Prva novosadska beba u 2027. godini dobila poklon-čestitku vrednu 300.000 dinara",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -165,7 +195,12 @@
   "Devojčica prva beba rođena na severu Kosova u 2027. godini",
   "Majci Biljani svaka čast! Ovo je prva beba rođena u Zemunskoj bolnici, a peta u porodici: Nikodijević uručio poklon Grada Beograda",
   "Nikodijević obišao prvorođenu bebu, uručio vaučer od 300.000 dinara majci Biljani Ilić",
-  "Prva beba u Užicu u 2027. devojčica, rođena sat vremena nakon ponoći"
+  "Prva beba u Užicu u 2027. devojčica, rođena sat vremena nakon ponoći",
+  "Minut nakon ponoći rođena prva beba u Vranju: Lidija rodila dečaka, od grada dobija 100.000 dinara",
+  "Prva beba u Vranju dečak, rođen minut nakon ponoći",
+  "Prva beba u Kragujevcu u 2027. je devojčica Iskra: Rođena 11 minuta posle ponoći, a u porodici Šćekić je četvrto dete",
+  "Iskra je prva beba rođena u Kragujevcu u 2027. godini",
+  "Prva novosadska beba u 2027. godini dobila poklon-čestitku vrednu 300.000 dinara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -193,7 +228,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 4,
+ "novo_od_pisanja": 9,
  "boost": 1.6,
  "prepisano": "2027-01-01T08:33:37.720379+00:00",
  "verzija": 3,

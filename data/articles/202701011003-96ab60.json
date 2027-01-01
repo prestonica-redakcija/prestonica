@@ -36,7 +36,7 @@
   "hronika beograd danas"
  ],
  "published": "2027-01-01T09:03:24.078042+00:00",
- "updated": "2027-01-01T09:26:29.522043+00:00",
+ "updated": "2027-01-01T12:54:45.127365+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -55,12 +55,19 @@
    "url": "https://www.espreso.co.rs/vesti/hronika/1637823/bugari-dosli-u-srbiju-na-docek-pa-ostali-bez-zuba-i-skupocenog-sata-jezivi-detalji-tuce-u-poznatom-klubu",
    "title": "BUGARI DOŠLI U SRBIJU NA DOČEK, PA OSTALI BEZ ZUBA I SKUPOCENOG SATA! Jezivi detalji tuče u poznatom klubu",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/novi-detalji-haosa-u-poznatom-beogradskom-klubu-sedmorica-napala-trojicu-bugara-jedan-zadobio-povredu-zuba-i-usne/",
+   "title": "Novi detalji haosa u poznatom beogradskom klubu: Sedmorica napala trojicu Bugara, jedan zadobio povredu zuba i usne",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Došli u Srbiju, pa doživeli horor: Pretučeni Bugari u poznatom klubu, nestao skupoceni sat",
   "JEZIV NAPAD U POZNATOM KLUBU U BEOGRADU: Grupa siledžija pretukla Bugare, jednom mladiću izbili zube - u sred haosa nestao skupocen sat",
-  "BUGARI DOŠLI U SRBIJU NA DOČEK, PA OSTALI BEZ ZUBA I SKUPOCENOG SATA! Jezivi detalji tuče u poznatom klubu"
+  "BUGARI DOŠLI U SRBIJU NA DOČEK, PA OSTALI BEZ ZUBA I SKUPOCENOG SATA! Jezivi detalji tuče u poznatom klubu",
+  "Novi detalji haosa u poznatom beogradskom klubu: Sedmorica napala trojicu Bugara, jedan zadobio povredu zuba i usne"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,5 +96,7 @@
   "n": 4,
   "info": {}
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
