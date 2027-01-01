@@ -41,17 +41,24 @@
   "ulaganja u biotehnologiju 2026"
  ],
  "published": "2026-12-31T06:09:15.238108+00:00",
- "updated": "2026-12-31T06:23:48.264626+00:00",
+ "updated": "2027-01-01T10:50:52.351407+00:00",
  "sources": [
   {
    "name": "Forbes Srbija",
    "url": "https://forbes.n1info.rs/lifestyle/bogati-su-ove-godine-izdvajili-rekordnu-svotu-novca-kako-bi-ziveli-duze/",
    "title": "Bogati su ove godine izdvajili rekordnu svotu novca kako bi živeli duže",
    "spektar": "centar"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/kosarka/1686147/najnovije-sportske-vesti-kosarka-prodaja-los-andjeles-lejkers-rekord-12-5-milijardi-dolara",
+   "title": "Gotovo je! Legendarna franšiza se prodaje za rekordnu svotu!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Bogati su ove godine izdvajili rekordnu svotu novca kako bi živeli duže"
+  "Bogati su ove godine izdvajili rekordnu svotu novca kako bi živeli duže",
+  "Gotovo je! Legendarna franšiza se prodaje za rekordnu svotu!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +87,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -999,
+ "boost": 1.08
 }
