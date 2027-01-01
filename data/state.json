@@ -8581,7 +8581,9 @@
   "https://n1info.rs/svet/tanker-pomorska-mina-ormuski-moreuz/": "2027-01-01T03:12:35.393923+00:00",
   "https://nova.rs/vesti/svet/zapalilo-se-sedam-tankera-istono-od-ormuskog-moreuza/": "2027-01-01T03:12:35.393923+00:00",
   "https://www.kurir.rs/planeta/10207434/naftni-rat-sedam-tankera-zapaljeno-u-ormuskom-moreuzu": "2027-01-01T03:12:35.393923+00:00",
-  "https://www.telegraf.rs/sport/fudbal/4461411-maler-poslednjeg-dana-2026-godine-tibo-kurtoa-se-povredio-na-treningu": "2027-01-01T03:42:39.688533+00:00"
+  "https://www.telegraf.rs/sport/fudbal/4461411-maler-poslednjeg-dana-2026-godine-tibo-kurtoa-se-povredio-na-treningu": "2027-01-01T03:42:39.688533+00:00",
+  "https://www.tanjug.rs/svet/politika/311112/nigerija-povukla-ambasadora-pri-un-zbog-izjava-o-americkim-napadima-na-kubu/vest": "2027-01-01T03:57:36.917618+00:00",
+  "https://www.b92.net/info/svet/298341/nigerija-povukla-ambasadora-pri-un-zbog-izjava-o-americkim-napadima-na-kubu/vest": "2027-01-01T03:57:36.917618+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8589,12 +8591,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-31T12:29+00:00",
-   "novih": 6,
-   "ukupno": 18905,
-   "sekundi": 819.3
-  },
   {
    "vreme": "2026-12-31T12:43+00:00",
    "novih": 7,
@@ -8948,6 +8944,12 @@
    "novih": 0,
    "ukupno": 19113,
    "sekundi": 544.2
+  },
+  {
+   "vreme": "2027-01-01T04:04+00:00",
+   "novih": 1,
+   "ukupno": 19114,
+   "sekundi": 430.3
   }
  ],
  "licnosti_foto": {
@@ -12633,7 +12635,7 @@
    },
    "nastraninaroda": {
     "since_id": "2138674840538329494",
-    "t": 1798771391.989553
+    "t": 1798775905.1715927
    },
    "bcenzure": {
     "since_id": "2138754229346996610",
@@ -66754,6 +66756,20 @@
   "fokus:https://images.unsplash.com/photo-1687788292176-4b6535c74ac7?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8b2lsJTIwdGFua2VyJTIwZmlyZSUyMHNlYXxlbnwxfDB8fHwxNzk4NzczMjAyfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798773203.2553146,
    "f": null
+  },
+  "kvalitet:https://images.unsplash.com/photo-1689859438394-2b59a858e31c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8VW5pdGVkJTIwTmF0aW9ucyUyMGhlYWRxdWFydGVycyUyMGZsYWdzfGVufDF8MHx8fDE3OTg3NzU4OTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798775891.3210669,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 933,
+    "ostrina": 4565.4,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1689859438394-2b59a858e31c?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8VW5pdGVkJTIwTmF0aW9ucyUyMGhlYWRxdWFydGVycyUyMGZsYWdzfGVufDF8MHx8fDE3OTg3NzU4OTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798775891.5141323,
+   "f": null
   }
  },
  "x_objave": {
@@ -85167,7 +85183,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2027-01-01T03:44:10.291503+00:00",
+  "provereno": "2027-01-01T03:59:25.706908+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
