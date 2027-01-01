@@ -39,17 +39,24 @@
   "kontrolni panel premijer liga"
  ],
  "published": "2027-01-01T12:23:00.654557+00:00",
- "updated": "2027-01-01T12:23:00.654557+00:00",
+ "updated": "2027-01-01T14:25:36.424016+00:00",
  "sources": [
   {
    "name": "Sport Klub",
    "url": "https://sportklub.rs/fudbal/premier-league/panel-sudija-pogresio-kada-je-dosudio-penal-junajtedu/",
    "title": "Panel: Sudija pogrešio kada je dosudio penal Junajtedu",
    "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/lige-petice/298464/arsenal-ostecen-protiv-junajteda/vest",
+   "title": "Arsenal oštećen protiv Junajteda",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Panel: Sudija pogrešio kada je dosudio penal Junajtedu"
+  "Panel: Sudija pogrešio kada je dosudio penal Junajtedu",
+  "Arsenal oštećen protiv Junajteda"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,5 +91,7 @@
   "t": "2027-01-01T13:57:05.566654+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

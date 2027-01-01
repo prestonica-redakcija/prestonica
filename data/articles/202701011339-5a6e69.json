@@ -34,7 +34,7 @@
   "elektrodistribucija novi sad kvar"
  ],
  "published": "2027-01-01T12:39:39.695146+00:00",
- "updated": "2027-01-01T13:09:31.626059+00:00",
+ "updated": "2027-01-01T14:25:36.424016+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -47,11 +47,18 @@
    "url": "https://www.euronews.rs/biznis/biznis-vesti/259147/obustavljen-rad-fabrike-vode-strand-u-novom-sadu/vest",
    "title": "Novi Sad bez vode? Obustavljen rad Fabrike vode „Štrand“ zbog nestanka struje",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/311193/posle-dva-i-po-sata-bez-struje-fabrika-vode-strand-u-novom-sadu-ponovo-u-funkciji/vest",
+   "title": "Posle dva i po sata bez struje, fabrika vode \"Štrand\" u Novom Sadu ponovo u funkciji",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "U fabrici Štrand privremeno obustavljena prerada i isporuka vode zbog nestanka struje",
-  "Novi Sad bez vode? Obustavljen rad Fabrike vode „Štrand“ zbog nestanka struje"
+  "Novi Sad bez vode? Obustavljen rad Fabrike vode „Štrand“ zbog nestanka struje",
+  "Posle dva i po sata bez struje, fabrika vode \"Štrand\" u Novom Sadu ponovo u funkciji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,6 +87,6 @@
   "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
