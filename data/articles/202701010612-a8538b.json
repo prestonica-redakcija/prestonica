@@ -43,7 +43,7 @@
   "cena goriva srbija"
  ],
  "published": "2027-01-01T05:12:17.244411+00:00",
- "updated": "2027-01-01T11:24:39.411066+00:00",
+ "updated": "2027-01-01T13:24:26.591036+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -56,11 +56,18 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1686156/tramp-igra-trziste-pretnje-iranu-opet-daju-gas-cenama-nafte",
    "title": "TRAMP SE IGRA, TRŽIŠTE NE: Pretnje Iranu opet daju \"gas\" cenama nafte",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/tramp-novi-napad-na-iran-nuklearno-postrojenje/",
+   "title": "Rat je ušao u fazu neizvesnog zastoja: Zašto Tramp razmatra nove udare na Iran?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Cena nafte skočila više od četiri odsto: Tramp razmatra nove udare na Iran, strahuje se od poremećaja u snabdevanju",
-  "TRAMP SE IGRA, TRŽIŠTE NE: Pretnje Iranu opet daju \"gas\" cenama nafte"
+  "TRAMP SE IGRA, TRŽIŠTE NE: Pretnje Iranu opet daju \"gas\" cenama nafte",
+  "Rat je ušao u fazu neizvesnog zastoja: Zašto Tramp razmatra nove udare na Iran?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,5 +95,7 @@
   "t": "2027-01-01T10:07:29.457104+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

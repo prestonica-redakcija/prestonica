@@ -41,7 +41,7 @@
   "račun za struju januar 2027"
  ],
  "published": "2027-01-01T11:51:09.769038+00:00",
- "updated": "2027-01-01T12:06:32.415816+00:00",
+ "updated": "2027-01-01T13:24:26.591036+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -78,6 +78,12 @@
    "url": "https://biznis.telegraf.rs/info-biz/4461910-elektrodistribucija-srbije-prijava-stanja-brojila-pocinje-1-januara",
    "title": "Elektrodistribucija Srbije: Prijava stanja brojila počinje 1. januara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1637873/evo-kako-da-dobijete-popust-na-januarski-racun-vazno-obaavestenje-za-gradjane-srbije-rok-za-prijavu-brojila",
+   "title": "EVO KAKO DA DOBIJETE POPUST NA JANUARSKI RAČUN! Važno obaaveštenje za građane Srbije, rok za prijavu brojila...",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -86,7 +92,8 @@
   "PRIJAVA STANjA BROJILA POČINjE 1. JANUARA: EDS objavio sve važne detalje, evo kako izgleda procedura",
   "Počela prijava stanja brojila za struju: Kako ostvariti popust od šest odsto",
   "Počela prijava stanja brojila za struju: Kako možete da ostvarite popust od šest odsto i na šta treba da obratite pažnju",
-  "Elektrodistribucija Srbije: Prijava stanja brojila počinje 1. januara"
+  "Elektrodistribucija Srbije: Prijava stanja brojila počinje 1. januara",
+  "EVO KAKO DA DOBIJETE POPUST NA JANUARSKI RAČUN! Važno obaaveštenje za građane Srbije, rok za prijavu brojila..."
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -115,6 +122,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
