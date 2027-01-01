@@ -54,17 +54,31 @@
   "pokrajinski izbori 2027 vojvodina"
  ],
  "published": "2027-01-01T09:34:02.311832+00:00",
- "updated": "2027-01-01T09:34:02.311832+00:00",
+ "updated": "2027-01-01T11:21:21.450596+00:00",
  "sources": [
   {
    "name": "Beta",
    "url": "https://beta.rs/content/258672-lokalni-izbori-u-srbiji-2027-redovno-glasanje-u-65-gradova-i-opstina",
    "title": "Lokalni izbori u Srbiji 2027: Redovno glasanje u 65 gradova i opština",
    "spektar": "centar"
+  },
+  {
+   "name": "Al Jazeera Balkans",
+   "url": "https://balkans.aljazeera.net/news/2027/1/1/u-2027-godini-redovni-pokrajinski-i-lokalni-izbori-u-65-gradova-i-opcina-u-srbiji?traffic_source=rss",
+   "title": "U 2027. godini redovni pokrajinski i lokalni izbori u 65 gradova i općina u Srbiji",
+   "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/u-2027-godini-redovni-pokrajinski-i-lokalni-izbori-u-65-gradova-i-opstina-u-srbiji/",
+   "title": "U 2027. godini redovni pokrajinski i lokalni izbori u 65 gradova i opština u Srbiji",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
-  "Lokalni izbori u Srbiji 2027: Redovno glasanje u 65 gradova i opština"
+  "Lokalni izbori u Srbiji 2027: Redovno glasanje u 65 gradova i opština",
+  "U 2027. godini redovni pokrajinski i lokalni izbori u 65 gradova i općina u Srbiji",
+  "U 2027. godini redovni pokrajinski i lokalni izbori u 65 gradova i opština u Srbiji"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,5 +105,7 @@
   "t": "2027-01-01T10:54:08.061456+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

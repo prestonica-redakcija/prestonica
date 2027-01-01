@@ -42,17 +42,24 @@
   "prognoza vremena beograd"
  ],
  "published": "2026-12-31T21:13:16.231055+00:00",
- "updated": "2026-12-31T21:13:16.231055+00:00",
+ "updated": "2027-01-01T11:21:21.450596+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/vesti/drustvo/10208076/vremenska-prognoza-za-januar-sneg-mrazevi-i-ledeni-dani",
    "title": "SPREMITE SE, STIŽE NAGLA PROMENA VREMENA! Otvaraju se \"bečka vrata\", sneg će u Beogradu padati skoro dva dana: Uskoro i ledeni dani do -15 stepeni!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4461819-sneg-stize-i-u-gradove-posle-prolecnih-18-stepeni-sledi-nagli-obrt",
+   "title": "Sneg stiže i u gradove: Posle prolećnih 18 stepeni sledi nagli obrt",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "SPREMITE SE, STIŽE NAGLA PROMENA VREMENA! Otvaraju se \"bečka vrata\", sneg će u Beogradu padati skoro dva dana: Uskoro i ledeni dani do -15 stepeni!"
+  "SPREMITE SE, STIŽE NAGLA PROMENA VREMENA! Otvaraju se \"bečka vrata\", sneg će u Beogradu padati skoro dva dana: Uskoro i ledeni dani do -15 stepeni!",
+  "Sneg stiže i u gradove: Posle prolećnih 18 stepeni sledi nagli obrt"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,5 +101,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
