@@ -37,7 +37,7 @@
   "vreme sneg januar 2027"
  ],
  "published": "2027-01-01T06:11:38.871269+00:00",
- "updated": "2027-01-01T09:26:29.522043+00:00",
+ "updated": "2027-01-01T10:04:08.772971+00:00",
  "sources": [
   {
    "name": "N1",
@@ -74,6 +74,12 @@
    "url": "https://nova.rs/magazin/vremenska-prognoza/nova-godina-u-srbiji-pocela-je-kisom-a-evo-kada-stizu-pad-temperature-od-10-stepeni-i-sneg/",
    "title": "Nova godina u Srbiji počela je kišom, a evo kada stižu pad temperature od 10 stepeni i sneg",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/ekonomija/srbija/311164/od-danas-pocinje-primena-nove-klasifikacije-delatnosti-30-dana-za-besplatnu-promenu/vest",
+   "title": "Od danas počinje primena nove klasifikacije delatnosti, 30 dana za besplatnu promenu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -82,7 +88,8 @@
   "U Srbiji danas naoblačenje s kišom, najviša temperatura do 13 stepeni",
   "Kakvo će vreme biti prvog dana 2027?",
   "Prvi dan nove godine oblačan i kišovit, najviša temperatura do 13 stepeni",
-  "Nova godina u Srbiji počela je kišom, a evo kada stižu pad temperature od 10 stepeni i sneg"
+  "Nova godina u Srbiji počela je kišom, a evo kada stižu pad temperature od 10 stepeni i sneg",
+  "Od danas počinje primena nove klasifikacije delatnosti, 30 dana za besplatnu promenu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -132,5 +139,7 @@
    }
   }
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
