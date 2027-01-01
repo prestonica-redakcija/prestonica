@@ -1,0 +1,68 @@
+{
+ "id": "202701011509-5caf72",
+ "slug": "privatnost-u-razgovoru-sa-vestackom-inteligencijom-sta-ne-treba-slati",
+ "kind": "vest",
+ "section": "drustvo",
+ "headline": "Privatnost u razgovoru sa veštačkom inteligencijom: šta ne treba slati ChatGPT-u",
+ "lead": "Magazin WIRED upozorava da se rizik po privatnost sve više pomera na same razgovore koje korisnici vode sa AI četbotovima poput ChatGPT-a, prenosi Kurir. Savet je da se osetljivi podaci ne šalju bez razmišljanja i da se prethodno provere podešavanja servisa.",
+ "body": [
+  "Kako navodi Kurir pozivajući se na WIRED, to ne znači da svaki AI servis automatski „krade“ podatke. Problem je, prema tom tekstu, što korisnik često ne zna dovoljno jasno šta se prikuplja, koliko dugo se čuva, ko ima pristup i da li se sadržaj koristi za unapređivanje modela.",
+  "Osnovno pravilo je da se četbotu ne šalje ono što se ne bi objavilo javno. Na listi su broj lične karte ili pasoša, JMBG, broj bankovnog računa, podaci sa platne kartice, lozinke, poslovni ugovori, interni finansijski podaci i medicinska dokumentacija. Kada je potrebno da AI sažme ili analizira dokument, preporuka je da se stvarni podaci zamene oznakama, na primer [KLIJENT] i [KOMPANIJA].",
+  "Preporučuje se i provera podešavanja privatnosti odmah posle otvaranja naloga. Neki servisi dozvoljavaju isključivanje korišćenja razgovora za unapređivanje modela, brisanje istorije ili privremene razgovore. ChatGPT, na primer, može da čuva informacije između razgovora, pa brisanje jednog razgovora nije dovoljno ako je podatak već sačuvan kao memorija, a korisnik tim sačuvanim stavkama može da upravlja.",
+  "Posebno se upozoravaju zaposleni. Pre slanja ugovora, tabele ili finansijskog izveštaja treba proveriti da li kompanija to dozvoljava, a ako nema jasnu AI politiku, ne treba pretpostavljati da je sve dozvoljeno. WIRED navodi da pojedini poslovni AI servisi nude politike nulte retencije podataka (Zero Data Retention), kao i da postoje rešenja koja podatke obrađuju lokalno.",
+  "Tekst podseća i da treba razlikovati obećanje o privatnosti od tehničke garancije, jer zavisi od infrastrukture, čuvanja podataka i enkripcije. Upozorava se i na fotografije: slika dokumenta može sadržati ime, adresu, broj dokumenta ili potpis, pa je bolje izrezati nepotrebne delove. Za najosetljivije zadatke kao primere privatnijeg pristupa WIRED navodi lokalni AI, poput Ollame, i Appleov Private Cloud Compute."
+ ],
+ "tags": [
+  "veštačka inteligencija",
+  "ChatGPT",
+  "privatnost podataka",
+  "zaštita podataka",
+  "WIRED"
+ ],
+ "people": [],
+ "places": [],
+ "importance": 3,
+ "seo_title": "ChatGPT i privatnost: koje podatke ne treba slati četbotu",
+ "meta_desc": "Američki magazin WIRED upozorava korisnike ChatGPT-a i drugih AI četbotova: JMBG, lozinke, ugovore i medicinsku dokumentaciju ne treba slati bez provere podešavanja.",
+ "searches": [
+  "chatgpt privatnost",
+  "šta ne slati chatgpt-u",
+  "zaštita privatnosti veštačka inteligencija",
+  "chatgpt podešavanja privatnosti",
+  "chatgpt memorija brisanje",
+  "ai četbot bezbednost podataka",
+  "lokalni ai ollama"
+ ],
+ "published": "2027-01-01T14:09:09.490904+00:00",
+ "updated": "2027-01-01T14:09:09.490904+00:00",
+ "sources": [
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/techvision/ai/10112013/kako-zastititi-privatnost-pri-koriscenju-ai",
+   "title": "Ne šaljite ChatGPT-u ovih 7 stvari: Ovo može ugroziti vašu privatnost",
+   "spektar": "vlast"
+  }
+ ],
+ "source_titles": [
+  "Ne šaljite ChatGPT-u ovih 7 stvari: Ovo može ugroziti vašu privatnost"
+ ],
+ "author": "Redakcija Prestonice",
+ "hidden": false,
+ "score_at_pub": 1.931,
+ "image": {
+  "src": "foto/beograd-reka.jpg",
+  "credit": "Wikimedia Commons / Bybbisch94, Christian Gebhardt / CC-BY-SA-4.0",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Privatnost u razgovoru sa veštačkom inteligencijom: šta ne treba slati ChatGPT-u",
+  "fokus": null
+ },
+ "mediji": {
+  "glavni": "",
+  "ceo": "",
+  "dodatno": [],
+  "t": "2027-01-01T14:12:37.320056+00:00",
+  "n": 1,
+  "info": {}
+ }
+}
