@@ -43,7 +43,7 @@
   "davanje krvi beograd 1. januar"
  ],
  "published": "2027-01-01T06:41:39.210157+00:00",
- "updated": "2027-01-01T06:41:39.210157+00:00",
+ "updated": "2027-01-01T07:26:19.993735+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -56,11 +56,32 @@
    "url": "https://www.telegraf.rs/vesti/beograd/4461715-ulica-otvorenog-srca-u-makedonskoj-ulici-ali-i-u-drugim-opstinama-ove-godine-u-znaku-pomoci-za-baric",
    "title": "Ulica otvorenog srca u Makedonskoj ulici, ali i u drugim opštinama: Ove godine u znaku pomoći za Barič",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258665-ulica-otvorenog-srca-danas-u-beogradu-humanitarni-karakter-za-baric",
+   "title": "Ulica otvorenog srca danas u Beogradu: Humanitarni karakter za Barič",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/ulica-otvorenog-srca-baric/",
+   "title": "Ulica otvorenog srca danas tradicionalno u centru Beograda, humanitarno za Barič",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/ulica-otvorenog-srca-danas-tradicionalno-u-centru-beograda-humanitarno-za-baric/",
+   "title": "Ulica otvorenog srca danas tradicionalno u centru Beograda, humanitarno za Barič",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "ULICA OTVORENOG SRCA DANAS U BEOGRADU: Humanost i podrška sugrađanima iz Bariča, objavljen i tačan program",
-  "Ulica otvorenog srca u Makedonskoj ulici, ali i u drugim opštinama: Ove godine u znaku pomoći za Barič"
+  "Ulica otvorenog srca u Makedonskoj ulici, ali i u drugim opštinama: Ove godine u znaku pomoći za Barič",
+  "Ulica otvorenog srca danas u Beogradu: Humanitarni karakter za Barič",
+  "Ulica otvorenog srca danas tradicionalno u centru Beograda, humanitarno za Barič",
+  "Ulica otvorenog srca danas tradicionalno u centru Beograda, humanitarno za Barič"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -88,5 +109,7 @@
   "t": "2027-01-01T06:43:32.038250+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

@@ -41,7 +41,7 @@
   "neoporezivi deo zarade 2027"
  ],
  "published": "2027-01-01T07:11:25.315053+00:00",
- "updated": "2027-01-01T07:11:25.315053+00:00",
+ "updated": "2027-01-01T07:26:19.993735+00:00",
  "sources": [
   {
    "name": "Euronews Srbija",
@@ -54,11 +54,32 @@
    "url": "https://www.danas.rs/vesti/ekonomija/uslovi-za-odlazak-u-penziju-2/",
    "title": "U Srbiji od danas na snazi novi uslovi za odlazak u penziju",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258664-uslovi-za-penziju-u-srbiji-od-danas-promenjeni-za-zene",
+   "title": "Uslovi za penziju u Srbiji od danas promenjeni za žene",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/od-danas-na-snazi-novi-uslovi-za-odlazak-u-penziju-u-srbiji/",
+   "title": "Od danas na snazi novi uslovi za odlazak u penziju u Srbiji",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1686101/srbiji-danas-minimalna-zarada-veca-9-2-odsto-ebolovanje-uslov-penziju-sta-sve-jos-promenilo",
+   "title": "U SRBIJI OD DANAS MINIMALNA ZARADA VEĆA ZA 9,2 ODSTO: eBolovanje, uslov za penziju... Šta se sve još promenilo?",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Šta se menja u Srbiji od 1. januara 2027. godine: Veći minimalac, nove poreske olakšice i drugačiji uslovi za penzije",
-  "U Srbiji od danas na snazi novi uslovi za odlazak u penziju"
+  "U Srbiji od danas na snazi novi uslovi za odlazak u penziju",
+  "Uslovi za penziju u Srbiji od danas promenjeni za žene",
+  "Od danas na snazi novi uslovi za odlazak u penziju u Srbiji",
+  "U SRBIJI OD DANAS MINIMALNA ZARADA VEĆA ZA 9,2 ODSTO: eBolovanje, uslov za penziju... Šta se sve još promenilo?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -70,7 +91,14 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Beograd_-_Zgrada_Ministarstva_Finansija_Srbije_(43221948670).jpg",
   "alt": "Od 1. januara 2027. u Srbiji veći minimalac od 405 dinara po satu i novi uslovi za penziju žena",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 853,
+   "ostrina": 2855.5,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "YeGSxE8M-88",
@@ -86,5 +114,7 @@
     "zvanicno": false
    }
   }
- }
+ },
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

@@ -44,7 +44,7 @@
   "putarina obilaznica oko beograda"
  ],
  "published": "2026-12-31T10:03:03.268002+00:00",
- "updated": "2026-12-31T21:15:49.671804+00:00",
+ "updated": "2027-01-01T07:26:19.993735+00:00",
  "sources": [
   {
    "name": "Večernje novosti",
@@ -57,11 +57,18 @@
    "url": "https://www.novosti.rs/ekonomija/vesti/1686079/udar-dzepu-vozaca-ponoci-poskupljuju-putarine-srbiji-oko-4-odsto-evo-koliko-cete-sutra-placati-novog-sada-subotice-sida",
    "title": "UDAR PO DžEPU VOZAČA OD PONOĆI: Poskupljuju putarine u Srbiji za oko 4 odsto – evo koliko ćete od sutra plaćati do Novog Sada, Subotice i Šida",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/ekonomija/kolika-ce-biti-minimalna-cena-rada-u-2027-godini/",
+   "title": "Kolika će biti minimalna cena rada u 2027. godini?",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "NOVE CENE PUTARINA OD 1. JANUARA: Vozače od sutra čekaju veći iznosi za plaćanje, doneta zvanična odluka",
-  "UDAR PO DžEPU VOZAČA OD PONOĆI: Poskupljuju putarine u Srbiji za oko 4 odsto – evo koliko ćete od sutra plaćati do Novog Sada, Subotice i Šida"
+  "UDAR PO DžEPU VOZAČA OD PONOĆI: Poskupljuju putarine u Srbiji za oko 4 odsto – evo koliko ćete od sutra plaćati do Novog Sada, Subotice i Šida",
+  "Kolika će biti minimalna cena rada u 2027. godini?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -90,5 +97,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -999,
+ "boost": 1.08
 }

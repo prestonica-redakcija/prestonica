@@ -37,7 +37,7 @@
   "dugovi rfzo"
  ],
  "published": "2026-12-31T12:16:11.731940+00:00",
- "updated": "2026-12-31T15:23:57.748467+00:00",
+ "updated": "2027-01-01T07:26:19.993735+00:00",
  "sources": [
   {
    "name": "Biznis.rs",
@@ -68,6 +68,18 @@
    "url": "https://www.danas.rs/vesti/ekonomija/u-srbiji-od-sutra-privremeno-budzetsko-finansiranje-2/",
    "title": "U Srbiji od sutra privremeno budžetsko finansiranje",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258662-privremeno-finansiranje-u-srbiji-od-danas-na-snazi",
+   "title": "Privremeno finansiranje u Srbiji od danas na snazi",
+   "spektar": "centar"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/u-srbiji-od-danas-privremeno-budzetsko-finansiranje/",
+   "title": "U Srbiji od danas privremeno budžetsko finansiranje",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -75,7 +87,9 @@
   "Fiskalni savet: Privremeno finansiranje što pre zameniti redovnim budžetom - Vladi dotad vezane ruke i za opravdane potrebe",
   "Fiskalni savet: Privremeno finansiranje ne ugrožava stabilnost javnih finansija",
   "U Srbiji od sutra privremeno budžetsko finansiranje",
-  "U Srbiji od sutra privremeno budžetsko finansiranje"
+  "U Srbiji od sutra privremeno budžetsko finansiranje",
+  "Privremeno finansiranje u Srbiji od danas na snazi",
+  "U Srbiji od danas privremeno budžetsko finansiranje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -104,5 +118,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -998,
+ "boost": 1.16
 }
