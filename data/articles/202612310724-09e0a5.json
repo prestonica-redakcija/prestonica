@@ -38,7 +38,7 @@
   "saobraćaj beograd danas"
  ],
  "published": "2026-12-31T06:24:13.964426+00:00",
- "updated": "2027-01-01T06:26:45.431937+00:00",
+ "updated": "2027-01-01T18:17:53.751108+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -93,6 +93,12 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/311127/nema-zadrzavanja-na-granicnim-prelazima/vest",
    "title": "Nema zadržavanja na graničnim prelazima",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-na-granicnim-prelazima-nema-duzih-zadrzavanja-za-sve-kategorije-vozila/",
+   "title": "Putevi Srbije: Na graničnim prelazima nema dužih zadržavanja za sve kategorije vozila",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -104,7 +110,8 @@
   "AMSS: Pojačan intenzitet saobraćaja na putevima ka turističkim destinacijama",
   "AMSS: Očekuje se mirniji saobraćaj tokom večeri, nema zadržavanja na granicama",
   "AMSS: Očekuje se mirniji saobraćaj tokom večeri, nema zadržavanja na granicama",
-  "Nema zadržavanja na graničnim prelazima"
+  "Nema zadržavanja na graničnim prelazima",
+  "Putevi Srbije: Na graničnim prelazima nema dužih zadržavanja za sve kategorije vozila"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -132,8 +139,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.56,
+ "novo_od_pisanja": 3,
+ "boost": 1.6,
  "prepisano": "2026-12-31T17:39:28.034339+00:00",
  "verzija": 2
 }
