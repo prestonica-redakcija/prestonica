@@ -267,12 +267,12 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
     # Obećanja pod lupom (Daniel 28.12.2026): obećanja predsednika i veliki projekti, podaci u config/obecanja.yaml
     from . import obecanja as _ob
     ob = _ob.ucitaj()
-    base_ctx["has_obecanja"] = bool(ob)
+    base_ctx["has_obecanja"] = bool(ob) and not tisina.aktivna()     # obećanja kandidata: u izbornoj tišini ni u meniju ni u podnožju
     from . import pretraga_skupstine as _ps
     base_ctx["has_sk_pretraga"] = bool(_ps.ucitaj(root)[0])
     from . import kraj as _kraj
     base_ctx["has_kraj"] = _kraj.ispravno(root)
-    base_ctx["kraj_traka"] = base_ctx["has_kraj"] and _kraj.traka(now.date().isoformat())
+    base_ctx["kraj_traka"] = base_ctx["has_kraj"] and _kraj.traka(now.date().isoformat()) and not tisina.aktivna()
 
     def render(tpl: str, path: str, **ctx):
         depth = path.count("/")
@@ -396,7 +396,8 @@ def build(cfg: Config, articles: list[dict], state: dict, live_widgets: bool = T
         render("skupstina-videoteka.html", "skupstina-videoteka.html", vt=_vt.strana(_vtk), active="skupstina", title="Videoteka Skupštine")
     if ob:
         shutil.copyfile(root / "static" / _ob.FOTO, out / "static" / _ob.FOTO)
-        render("obecanja.html", "obecanja.html", ob=ob, ob_foto=_ob.FOTO, active="obecanja", title="Obećanja pod lupom")
+        render("obecanja.html", "obecanja.html", ob=ob, ob_foto=_ob.FOTO, active="obecanja", title="Obećanja pod lupom",
+               tisina=tisina.aktivna())
     # Pretraga izgovorenog u Skupštini: greška u njoj ne sme da obori izgradnju portala
     try:
         _ps.napravi(render, out, root)

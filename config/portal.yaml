@@ -155,10 +155,11 @@ ankete:
   od_sata: 7
 
 # Izborna tišina (Daniel, 23.12.2026): portal, X i TV kanal bez stranačkih izjava, poziva na glasanje i procena rezultata
-# (engine/tisina.py, tv/tisina.py). Vreme je po Beogradu. Posle "do" sve se samo vraća; za sledeće izbore promeni datume i kandidate.
+# (engine/tisina.py, tv/tisina.py). Vreme je po Beogradu. Posle "do" sve se samo vraća; za sledeće izbore promeni datume i kandidate,
+# pa pokreni Actions > Prestonica TV (server čita svoju kopiju ovog fajla, a izmena ovde je ne osvežava sama).
 izborna_tisina:
-  od: "2026-12-25T00:00"
-  do: "2026-12-27T20:00"
+  od: "2027-01-10T00:00"       # ponovno glasanje za predsednika na 11 biračkih mesta (Daniel, 1.1.2027)
+  do: "2027-01-10T20:00"
   priprema_minuta: 40          # portal počinje toliko ranije: osvežavanje je na 15 minuta i ume da kasni
   kandidati: [Bogoljub Karić, Ivica Dačić, Radomir Saičić]     # ne pominju se ni u vestima koje nisu o izborima
   stranke: [SNS, SPS, SSP, NPS, NLS, DS, PSG, ZLF, DSS, SRS, naprednjaci, naprednjaka, naprednjacima, socijalisti, radikali, srpska napredna stranka,
