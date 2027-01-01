@@ -40,17 +40,31 @@
   "embargo ruski gas evropska unija"
  ],
  "published": "2027-01-01T14:09:09.490904+00:00",
- "updated": "2027-01-01T14:09:09.490904+00:00",
+ "updated": "2027-01-01T16:13:46.033983+00:00",
  "sources": [
   {
    "name": "Tanjug",
    "url": "https://www.tanjug.rs/ekonomija/srbija/311209/gligo-vukovic-zabrana-isporuka-ruskog-lng-gasovodom-u-eu-pocinje-30-septembra/vest",
    "title": "Gligo Vuković: Zabrana isporuka ruskog LNG gasovodom u EU počinje 30. septembra",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/programski-menadzer-za-energetiku-u-misiji-eu-u-srbiji-zabrana-isporuka-ruskog-gasa-gasovodima-od-jeseni-2027-godine",
+   "title": "Programski menadžer za energetiku u Misiji EU u Srbiji: Zabrana isporuka ruskog gasa gasovodima od jeseni 2027. godine",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/srbija/vesti/298486/odzvonilo-ruskom-gasu-u-eu-kakva-je-pozicija-srbije/vest",
+   "title": "Odzvonilo ruskom gasu u EU: Kakva je pozicija Srbije?",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
-  "Gligo Vuković: Zabrana isporuka ruskog LNG gasovodom u EU počinje 30. septembra"
+  "Gligo Vuković: Zabrana isporuka ruskog LNG gasovodom u EU počinje 30. septembra",
+  "Programski menadžer za energetiku u Misiji EU u Srbiji: Zabrana isporuka ruskog gasa gasovodima od jeseni 2027. godine",
+  "Odzvonilo ruskom gasu u EU: Kakva je pozicija Srbije?"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -80,5 +94,7 @@
   "n": 3,
   "info": {}
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
