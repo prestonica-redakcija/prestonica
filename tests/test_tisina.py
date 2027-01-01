@@ -5,7 +5,7 @@
 import sys
 import tempfile
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from unittest import mock
 from zoneinfo import ZoneInfo
@@ -16,26 +16,34 @@ sys.path.insert(0, str(ROOT))
 from engine import ankete, tisina  # noqa: E402
 
 BG = ZoneInfo("Europe/Belgrade")
-U_TISINI = datetime(2026, 12, 26, 12, 0, tzinfo=BG)
+# Period se čita iz config/portal.yaml: kad se za sledeće izbore promene datumi, ovaj test se ne menja
+OD, DO = tisina._vreme("od"), tisina._vreme("do")
+MIN = timedelta(minutes=1)
+U_TISINI = OD + timedelta(hours=12)
 
 
 def sat(t):
     return mock.patch.object(tisina, "now_utc", return_value=t)
 
 
-def vest(naslov, uvod="", telo=(), rubrika="politika", kad="2026-12-26T09:00:00+01:00"):
+def vest(naslov, uvod="", telo=(), rubrika="politika", kad=(OD + timedelta(hours=9)).isoformat()):
     return {"headline": naslov, "lead": uvod, "body": list(telo), "section": rubrika, "published": kad}
 
 
 class Period(unittest.TestCase):
     def test_granice(self):
-        self.assertFalse(tisina.aktivna(datetime(2026, 12, 24, 23, 0, tzinfo=BG)))
-        self.assertTrue(tisina.aktivna(datetime(2026, 12, 25, 0, 0, tzinfo=BG)))
-        self.assertTrue(tisina.aktivna(datetime(2026, 12, 27, 19, 59, tzinfo=BG)))
-        self.assertFalse(tisina.aktivna(datetime(2026, 12, 27, 20, 0, tzinfo=BG)))
+        self.assertFalse(tisina.aktivna(OD - timedelta(hours=1)))
+        self.assertTrue(tisina.aktivna(OD))
+        self.assertTrue(tisina.aktivna(DO - MIN))
+        self.assertFalse(tisina.aktivna(DO))
+
+    def test_ponovno_glasanje_10_januar(self):
+        # Daniel, 1.1.2027: ponovno glasanje na 11 mesta, biračka mesta se zatvaraju 10.1. u 20:00
+        self.assertEqual(DO, datetime(2027, 1, 10, 20, 0, tzinfo=BG))
+        self.assertTrue(tisina.aktivna(datetime(2027, 1, 10, 0, 0, tzinfo=BG)))
 
     def test_van_perioda_nista_ne_blokira(self):
-        with sat(datetime(2026, 12, 23, 12, 0, tzinfo=BG)):
+        with sat(OD - timedelta(days=1, hours=12)):
             self.assertFalse(tisina.zabranjeno(vest("Dačić pozvao građane da glasaju za njega")))
             self.assertFalse(tisina.izvor_zabranjen({"title": "x", "spektar": "stranka"}))
             self.assertFalse(tisina.objava_zabranjena({"grupa": "vlast", "text": "Glasajte"}))
@@ -81,12 +89,21 @@ class Sadrzaj(unittest.TestCase):
         self.assertEqual(tisina.skupstina_prikaz(dict(snimak, live="live"))["live"], "none")
         sednica = {"yt": "x", "live": "live", "naslov": "Peta sednica Narodne skupštine"}
         self.assertEqual(tisina.skupstina_prikaz(sednica), sednica)
-        with sat(datetime(2026, 12, 27, 20, 0, tzinfo=BG)):
+        with sat(DO):
             self.assertEqual(tisina.skupstina_prikaz(snimak), snimak)
 
     def test_stara_vest_se_sklanja(self):
-        self.assertTrue(tisina.skloni_sa_naslovne(vest("Karić u Vranju", kad="2026-12-24T18:00:00+01:00")))
-        self.assertFalse(tisina.skloni_sa_naslovne(vest("Karić u Vranju", kad="2026-12-01T18:00:00+01:00")))
+        self.assertTrue(tisina.skloni_sa_naslovne(vest("Karić u Vranju", kad=(OD - timedelta(hours=6)).isoformat())))
+        self.assertFalse(tisina.skloni_sa_naslovne(vest("Karić u Vranju", kad=(OD - timedelta(days=24)).isoformat())))
+
+    def test_obecanja_kandidata_su_sklonjena(self):
+        from jinja2 import DictLoader, Environment
+        from engine import obecanja
+        baza = "{% block desc %}{% endblock %}{% block podnav %}{% endblock %}{% block main %}{% endblock %}"
+        t = Environment(loader=DictLoader({"base.html": baza, "o": (ROOT / "templates" / "obecanja.html").read_text(encoding="utf-8")}))
+        ob = obecanja.ucitaj()
+        self.assertNotIn("Saičić", t.get_template("o").render(ob=ob, root="", tisina=True))
+        self.assertIn("Saičić", t.get_template("o").render(ob=ob, root="", tisina=False))
 
     def test_anketa_redakcije_ceka(self):
         cfg = mock.Mock(portal={"ankete": {"ukljuceno": True, "api_url": "/api"}})
@@ -105,7 +122,7 @@ class Televizija(unittest.TestCase):
         with mock.patch.object(tv, "FAJL", ROOT / "config" / "portal.yaml"):
             tv._kes.update(t=0.0, p=None)
             self.assertTrue(tv.aktivna(U_TISINI))
-            self.assertFalse(tv.aktivna(datetime(2026, 12, 27, 20, 0, tzinfo=BG)))
+            self.assertFalse(tv.aktivna(DO))
         with mock.patch.object(tv, "FAJL", Path(tempfile.gettempdir()) / "nema.yaml"):
             tv._kes.update(t=0.0, p=None)
             self.assertFalse(tv.aktivna(U_TISINI))

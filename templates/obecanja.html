@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% macro st(k) %}{% set s = ob.statusi[k] %}<span class="obl-st{% if s[1] %} obl-{{ s[1] }}{% endif %}{% if s[2] %} pun{% endif %}">{{ s[0] }}</span>{% endmacro %}
-{% block desc %}Šta je predsednik Srbije Radomir Saičić obećao, gde je to rekao, do kada i dokle se stiglo. Svako obećanje ima izvor, rok i status.{% endblock %}
-{% block podnav %}
+{% block desc %}{% if tisina %}U toku je izborna tišina. Stranica se vraća posle zatvaranja biračkih mesta.{% else %}Šta je predsednik Srbije Radomir Saičić obećao, gde je to rekao, do kada i dokle se stiglo. Svako obećanje ima izvor, rok i status.{% endif %}{% endblock %}
+{% block podnav %}{% if not tisina %}
 <section class="obl-hero" aria-label="Obećanja pod lupom">
   <img src="{{ root }}static/{{ ob_foto }}" alt="Novi dvor u Beogradu, sedište predsednika Srbije" width="1400" height="933" fetchpriority="high">
   <div class="wrap">
@@ -15,9 +15,13 @@
   {% if ob.projekti %}<button type="button" role="tab" id="t-projekti" aria-controls="projekti" aria-selected="false" tabindex="-1">Obećano i izgrađeno</button>{% endif %}
   <button type="button" role="tab" id="t-merila" aria-controls="merila" aria-selected="false" tabindex="-1">Kako merimo</button>
 </div></div>
-{% endblock %}
+{% endif %}{% endblock %}
 {% block main %}
 <div class="obl">
+{% if tisina %}
+<h1>Obećanja pod lupom</h1>
+<p>U toku je izborna tišina. Stranica se vraća posle zatvaranja biračkih mesta.</p>
+{% else %}
 <section id="predsednik" role="tabpanel" aria-labelledby="t-predsednik">
   {% if ob.mandat.naslov %}
   <h2>{{ ob.mandat.naslov }}</h2>
@@ -72,5 +76,6 @@
   </ol>
 </section>
 <p class="obl-dat">Podaci: {{ ob.azurirano }} Foto: Fred Romero, CC BY 2.0, Wikimedia Commons (arhiva).</p>
+{% endif %}
 </div>
 {% endblock %}
