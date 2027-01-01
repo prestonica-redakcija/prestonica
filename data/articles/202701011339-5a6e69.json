@@ -34,7 +34,7 @@
   "elektrodistribucija novi sad kvar"
  ],
  "published": "2027-01-01T12:39:39.695146+00:00",
- "updated": "2027-01-01T14:25:36.424016+00:00",
+ "updated": "2027-01-01T14:41:04.910766+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,12 +53,26 @@
    "url": "https://www.tanjug.rs/ekonomija/srbija/311193/posle-dva-i-po-sata-bez-struje-fabrika-vode-strand-u-novom-sadu-ponovo-u-funkciji/vest",
    "title": "Posle dva i po sata bez struje, fabrika vode \"Štrand\" u Novom Sadu ponovo u funkciji",
    "spektar": "centar"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/posle-dva-i-po-sata-bez-struje-fabrika-vode-strand-u-novom-sadu-ponovo-u-funkciji",
+   "title": "Posle dva i po sata bez struje, Fabrika vode „Štrand“ u Novom Sadu ponovo u funkciji",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/fabrika-vode-strand-nakon-dva-i-po-sata-dobila-struju-i-ponovo-isporucuje-vodu-potrosacima/",
+   "title": "Fabrika vode Štrand nakon dva i po sata dobila struju i ponovo isporučuje vodu potrošačima",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "U fabrici Štrand privremeno obustavljena prerada i isporuka vode zbog nestanka struje",
   "Novi Sad bez vode? Obustavljen rad Fabrike vode „Štrand“ zbog nestanka struje",
-  "Posle dva i po sata bez struje, fabrika vode \"Štrand\" u Novom Sadu ponovo u funkciji"
+  "Posle dva i po sata bez struje, fabrika vode \"Štrand\" u Novom Sadu ponovo u funkciji",
+  "Posle dva i po sata bez struje, Fabrika vode „Štrand“ u Novom Sadu ponovo u funkciji",
+  "Fabrika vode Štrand nakon dva i po sata dobila struju i ponovo isporučuje vodu potrošačima"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +101,6 @@
   "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
