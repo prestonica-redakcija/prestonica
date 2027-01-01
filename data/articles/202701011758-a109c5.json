@@ -93,19 +93,19 @@
  "hidden": false,
  "score_at_pub": 1.88,
  "image": {
-  "src": "foto/beograd-ada.jpg",
-  "credit": "Pexels / Boris Hamer",
+  "src": "foto/vatrogasci-srbija.jpg",
+  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
   "ilustracija": true,
   "local": true,
+  "alt": "Vatrogasno vozilo, ilustracija",
+  "fokus": null,
+  "osoba": "",
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 1050,
-   "ostrina": 2603.0,
+   "w": 1600,
+   "h": 1035,
    "razlog": ""
-  },
-  "alt": "Saobraćajna nezgoda u Resniku u Beogradu: vozilo sletelo s puta, vatrogasci seku automobil",
-  "fokus": null
+  }
  },
  "mediji": {
   "glavni": "",
@@ -116,5 +116,6 @@
   "info": {}
  },
  "novo_od_pisanja": 4,
- "boost": 1.32
+ "boost": 1.32,
+ "zakljucano": true
 }

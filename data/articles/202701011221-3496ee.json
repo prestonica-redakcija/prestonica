@@ -10,6 +10,7 @@
   "Saičić se, kako navodi B92, fotografisao sa decom i poručio da će država raditi na tome da se ljudima što pre pruži neophodna pomoć. Prema istom izvoru, najavio je i da će se sa nekima od meštana provozati do njihovih domova da bi se lično uverio u situaciju.",
   "B92 navodi da je posetu pratilo kišovito i hladno vreme. Telegraf, koji je u Bariču bio prisutan sa svojom ekipom, u istom tekstu navodi da su razgovori sa meštanima vođeni tokom obilaska naselja.",
   "Podelu paketića organizovao je Studentski pokret, a na ulicama naselja, prema navodima B92, bili su i poslanici sa studentske liste.",
+  "Saičić je istog dana prisustvovao i sednici Štaba za vanredne situacije Opštine Obrenovac.",
   "Barič se oporavlja od eksplozije u fabrici „Prva iskra“ 12. decembra. Gradski sekretar za vanredne situacije Beograda Darko Glavaš izjavio je istog dana da je u delovima šuta u „crvenoj zoni“ u Bariču pronađen azbest. Kako je ranije navedeno, prihvatni punkt na Beogradskom sajmu zatvara se od sutra."
  ],
  "tags": [
@@ -41,7 +42,7 @@
   "prva iskra barič 12. decembar"
  ],
  "published": "2027-01-01T11:21:21.450596+00:00",
- "updated": "2027-01-01T12:24:58.125487+00:00",
+ "updated": "2027-01-01T18:23:14+00:00",
  "sources": [
   {
    "name": "B92",
@@ -60,12 +61,26 @@
    "url": "https://www.kurir.rs/vesti/politika/10208398/radomir-saicic-posetio-baric-i-razgovarao-sa-mestanima",
    "title": "SAIČIĆ STIGAO U BARIČ I RAZGOVARAO SA MEŠTANIMA: Saslušao svačiji problem i zahtev, sve zapisivao - Pogledajte kako je izabrani predsednik započeo godinu",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/politika/298503/saicic-u-baricu-razgovarao-sa-mestanima/vest",
+   "title": "Saičić u Bariču razgovarao sa meštanima",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/beograd/4461967-cica-je-heroj-prezivela-je-onu-strasnu-situaciju-mestani-barica-i-praznike-provode-obnavljajuci-domove",
+   "title": "\"Cica je heroj, preživela je onu strašnu situaciju\": Meštani Bariča i praznike provode obnavljajući domove",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Saičić u Bariču od ranog jutra 1. januara: Ljudi mu govorili o problemima",
   "Saičić ušao u Barič ranog jutra 1. januara: Ljudi mu govorili o problemima, on zapisivao i najavio dolazak",
-  "SAIČIĆ STIGAO U BARIČ I RAZGOVARAO SA MEŠTANIMA: Saslušao svačiji problem i zahtev, sve zapisivao - Pogledajte kako je izabrani predsednik započeo godinu"
+  "SAIČIĆ STIGAO U BARIČ I RAZGOVARAO SA MEŠTANIMA: Saslušao svačiji problem i zahtev, sve zapisivao - Pogledajte kako je izabrani predsednik započeo godinu",
+  "Saičić u Bariču razgovarao sa meštanima",
+  "\"Cica je heroj, preživela je onu strašnu situaciju\": Meštani Bariča i praznike provode obnavljajući domove"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -94,5 +109,16 @@
   "n": 4,
   "info": {}
  },
- "zakljucano": true
+ "zakljucano": true,
+ "umetci": [
+  {
+   "posle": 5,
+   "link": {
+    "pre": "Sa sednice štaba: ",
+    "adresa": "vesti/saicic-na-sednici-staba-za-vanredne-situacije-u-obrenovcu-nakon.html",
+    "tekst": "šta je Saičić rekao u Obrenovcu",
+    "iza": "."
+   }
+  }
+ ]
 }
