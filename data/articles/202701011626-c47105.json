@@ -58,20 +58,13 @@
  "hidden": false,
  "score_at_pub": 1.93,
  "image": {
-  "src": "foto/tramvaj-beograd.jpg",
-  "credit": "Wikimedia Commons / Sharon Hahn Darlin / CC BY 2.0",
+  "src": "https://images.unsplash.com/photo-1561212856-44e9bae482aa?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y2FuZGxlJTIwam91cm5hbGlzdCUyMG5ld3Nyb29tJTIwbW91cm5pbmd8ZW58MXwwfHx8MTc5NjM4ODA3NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / David Tomaseti",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Beograd_(%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4),_Serbia_-_Tatra_Tram.jpg",
-  "alt": "Majka Andrije Čikića uputila poruku sinu u novogodišnjoj noći",
-  "fokus": null,
-  "kvalitet": {
-   "ok": true,
-   "w": 1600,
-   "h": 1205,
-   "ostrina": 3446.7,
-   "razlog": ""
-  }
+  "local": false,
+  "alt": "Upaljena sveća, ilustracija",
+  "link": "https://unsplash.com/@dtomaseti",
+  "fokus": null
  },
  "mediji": {
   "glavni": "",
@@ -80,5 +73,6 @@
   "t": "2027-01-01T16:30:43.366613+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }

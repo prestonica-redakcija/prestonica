@@ -50,19 +50,20 @@
  "hidden": false,
  "score_at_pub": 1.931,
  "image": {
-  "src": "foto/beograd-reka.jpg",
-  "credit": "Wikimedia Commons / Bybbisch94, Christian Gebhardt / CC-BY-SA-4.0",
+  "src": "https://images.unsplash.com/photo-1675865254433-6ba341f0f00b?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Y2hhdGdwdCUyMHBob25lJTIwc2NyZWVuJTIwYXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZXxlbnwxfDB8fHwxNzk2NzYzNDA2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Levart_Photographer",
   "ilustracija": true,
-  "local": true,
-  "alt": "Privatnost u razgovoru sa veštačkom inteligencijom: šta ne treba slati ChatGPT-u",
-  "fokus": null,
+  "local": false,
+  "alt": "Ekran sa servisom ChatGPT, ilustracija",
+  "link": "https://unsplash.com/@siva_photography",
   "kvalitet": {
    "ok": true,
    "w": 1600,
-   "h": 1030,
-   "ostrina": 2288.6,
+   "h": 1067,
+   "ostrina": 870.1,
    "razlog": ""
-  }
+  },
+  "fokus": null
  },
  "mediji": {
   "glavni": "",
@@ -71,5 +72,6 @@
   "t": "2027-01-01T16:46:54.894560+00:00",
   "n": 4,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
