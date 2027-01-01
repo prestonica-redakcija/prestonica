@@ -35,7 +35,7 @@
   "babičkog odreda niš udes"
  ],
  "published": "2026-12-31T21:28:19.088799+00:00",
- "updated": "2027-01-01T13:39:15.721627+00:00",
+ "updated": "2027-01-01T13:54:08.624581+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -54,12 +54,19 @@
    "url": "https://www.telegraf.rs/vesti/hronika/4461939-teska-saobracajna-nezgoda-kod-sapca-povredjene-cetiri-osobe",
    "title": "Teška saobraćajna nezgoda kod Šapca: Povređene četiri osobe",
    "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/teska-saobracajna-nezgoda-kod-sapca-direktan-sudar-cetvoro-povredjenih/",
+   "title": "Teška saobraćajna nezgoda kod Šapca: Direktan sudar, četvoro povređenih",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "TEŠKA SAOBRAĆAJKA U NIŠU! Pod dejstvom alkohola vozio suprotnom trakom i zakucao se u automobil: Žena hitno prevezena u bolnicu! (VIDEO)",
   "Saobraćajna nezgoda u Nišu: Ima povređenih, jedna osoba navodno bila pod dejstvom alkohola",
-  "Teška saobraćajna nezgoda kod Šapca: Povređene četiri osobe"
+  "Teška saobraćajna nezgoda kod Šapca: Povređene četiri osobe",
+  "Teška saobraćajna nezgoda kod Šapca: Direktan sudar, četvoro povređenih"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -87,6 +94,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
