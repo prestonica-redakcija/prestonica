@@ -4,11 +4,11 @@
  "kind": "vest",
  "section": "hronika",
  "headline": "Dečak (10) iz Bora povređen pirotehnikom, zbrinut u Kliničkom centru Niš",
- "lead": "Desetogodišnji dečak iz Bora zadobio je povrede leve šake i svih prstiju zbog korišćenja pirotehničkih sredstava i zbrinut je u Kliničkom centru Niš. Slučaj je prvog dana nove godine prijavio Telegraf.",
+ "lead": "Desetogodišnji dečak iz Bora primljen je u Klinički centar Niš sa povredama leve šake i svih prstiju, pošto mu je petarda eksplodirala u ruci, prenose mediji.",
  "body": [
-  "Kako navodi Telegraf.rs, dečak iz Bora povredio je levu šaku i sve prste. Zbrinut je u Kliničkom centru Niš, a prema navodima tog portala, povreda zahteva hitnu hiruršku intervenciju.",
-  "Isti izvor navodi da je dečak povrede zadobio zbog korišćenja pirotehničkih sredstava. Informaciju je preneo i Espreso, pozivajući se na Telegraf.",
-  "U objavljenim tekstovima nema podataka o tome kako je tačno došlo do povređivanja, niti o dečakovom trenutnom zdravstvenom stanju. Nema ni zvanične potvrde iz zdravstvene ustanove."
+  "Kako navodi Telegraf, dečak je povredio levu šaku i sve prste. Kurir i Nova pišu da mu je petarda eksplodirala u ruci i da će, prema prvim informacijama, hitno biti operisan.",
+  "U objavljenim tekstovima nema podataka o njegovom trenutnom zdravstvenom stanju, ni zvanične potvrde iz zdravstvene ustanove.",
+  "U istu ustanovu prethodno je primljen i dečak iz Leskovca, takođe povređen petardom."
  ],
  "tags": [
   "pirotehnika",
@@ -34,7 +34,7 @@
   "petarde povređeni nova godina 2027"
  ],
  "published": "2027-01-01T18:32:30.247731+00:00",
- "updated": "2027-01-01T18:48:40.989548+00:00",
+ "updated": "2027-01-01T19:49:23.163239+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -71,23 +71,19 @@
  "hidden": false,
  "score_at_pub": 2.568,
  "image": {
-  "src": "https://pbs.twimg.com/amplify_video_thumb/2139021176718417920/img/4H84PFwXKZfRn5lG.jpg",
-  "credit": "Foto: @BoraKonj / X",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://x.com/BoraKonj/status/2139021199506108730",
+  "src": "foto/hitna-pomoc.jpg",
+  "credit": "Wikimedia Commons / Srđan Popović / CC BY-SA 4.0",
+  "ilustracija": true,
+  "local": true,
+  "alt": "Vozilo Hitne pomoći, ilustracija",
+  "fokus": null,
   "osoba": "",
-  "izvor_x": true,
-  "objavljeno": "2027-01-01T15:29:29.000+00:00",
   "kvalitet": {
    "ok": true,
-   "w": 675,
-   "h": 1200,
-   "ostrina": 89.0,
+   "w": 1600,
+   "h": 1006,
    "razlog": ""
-  },
-  "alt": "Dečak (10) iz Bora povređen pirotehnikom, zbrinut u Kliničkom centru Niš",
-  "fokus": null
+  }
  },
  "provera": [
   {
@@ -105,5 +101,17 @@
   "info": {}
  },
  "novo_od_pisanja": 2,
- "boost": 1.16
+ "boost": 1.16,
+ "zakljucano": true,
+ "umetci": [
+  {
+   "posle": 3,
+   "link": {
+    "pre": "Više o tom slučaju: ",
+    "adresa": "vesti/leskovac-decak-14-tesko-povredjen-u-eksploziji-petarde-operisan-u-ukc.html",
+    "tekst": "dečak iz Leskovca operisan u Nišu",
+    "iza": "."
+   }
+  }
+ ]
 }

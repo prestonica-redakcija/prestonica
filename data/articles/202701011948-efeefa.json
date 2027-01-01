@@ -9,7 +9,7 @@
   "Jedini gol na utakmici postigao je Sultan Mandaš u 29. minutu, prema navodima Sportskih.net i Sport Kluba, posle asistencije Holanđanina Krisensija Samervila. Kako piše Sportske.net, Samervil je prošao pored čuvara po levoj strani i loptu prosledio na drugu stativu, gde je Mandaš bio sam. Mandaš je, navodi isti medij, u igru ušao umesto povređenog Martinelija.",
   "Al Nasr, aktuelni prvak, imao je dve dobre prilike za izjednačenje, a obe je imao Kristijano Ronaldo. Prema pisanju Sportskih.net, Portugalac je u 44. minutu posle centaršuta Žoaa Feliksa volej udarcem levom nogom pogodio prečku. U 62. minutu našao se sam ispred golmana Al Hilala Bonoa, koji je odbranio njegov udarac.",
   "Sport Klub navodi da je Milinković-Savić u 71. minutu dobio žuti karton zbog udarca Mohameda Simakana u skoku. Sudije su posle provere VAR-a ocenile da nema osnova da se igra prekine isključenjem.",
-  "Prema Sport Klubu, Al Hilal je posle 17 kola prvi sa 46 bodova, a Al Nasr je drugi sa 37. Al Nasr je ovim porazom prekinuo niz od osam uzastopnih pobeda u svim takmičenjima. Al Kadisija ima utakmicu manje i šest bodova manje od lidera. Sportske.net, s druge strane, navodi da je prednost Al Hilala nad drugoplasiranim Al Nasrom porasla na šest bodova, pa se brojke u dva medija razlikuju.",
+  "Al Hilal je posle 17 kola prvi na tabeli. Tanjug, B92 i Sportske.net navode da ima šest bodova više od drugoplasiranog Al Nasra, dok Sport Klub piše da je odnos 46 prema 37. Al Nasr je, prema Sport Klubu, ovim porazom prekinuo niz od osam uzastopnih pobeda u svim takmičenjima.",
   "Al Hilal predvodi trener Simone Inzagi."
  ],
  "tags": [
@@ -43,7 +43,7 @@
   "sergej milinković savić danas"
  ],
  "published": "2027-01-01T18:48:40.989548+00:00",
- "updated": "2027-01-01T19:21:36.615386+00:00",
+ "updated": "2027-01-01T19:49:23.163239+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -80,6 +80,12 @@
    "url": "https://www.kurir.rs/sport/fudbal/10208718/sergej-slavio-protiv-ronalda",
    "title": "SERGEJ MATIRAO RONALDA: Milinković-Savić slavio u derbiju i napravio veliki korak ka tituli",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/vesti/298526/sms-slavi-sultana-frustracija-ronalda-video/vest",
+   "title": "SMS slavi Sultana – frustracija Ronalda VIDEO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -94,23 +100,20 @@
  "hidden": false,
  "score_at_pub": 3.047,
  "image": {
-  "src": "https://images.unsplash.com/photo-1625236466493-72842ceec47b?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBtYXRjaCUyMFNhdWRpJTIwQXJhYmlhJTIwZGVyYnl8ZW58MXwwfHx8MTc5ODgyOTM5MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
-  "credit": "Unsplash / Afif Ramdhasuma",
+  "src": "foto/fudbal-stadion.jpg",
+  "credit": "Unsplash / Vienna Reyes",
   "ilustracija": true,
-  "local": false,
-  "alt": "man in white thobe standing on green grass field during daytime",
-  "link": "https://unsplash.com/@javaistan",
+  "local": true,
+  "link": "https://unsplash.com/@viennachanges",
+  "alt": "Fudbalski stadion, ilustracija",
+  "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 788,
-   "ostrina": 627.6,
+   "w": 1600,
+   "h": 1068,
+   "ostrina": 1099.5,
    "razlog": ""
-  },
-  "fokus": [
-   0.468,
-   0.36
-  ]
+  }
  },
  "mediji": {
   "glavni": "",
@@ -121,5 +124,6 @@
   "info": {}
  },
  "novo_od_pisanja": 1,
- "boost": 1.08
+ "boost": 1.08,
+ "zakljucano": true
 }
