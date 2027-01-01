@@ -42,7 +42,7 @@
   "prognoza vremena beograd"
  ],
  "published": "2026-12-31T21:13:16.231055+00:00",
- "updated": "2027-01-01T13:54:08.624581+00:00",
+ "updated": "2027-01-01T15:56:20.201222+00:00",
  "sources": [
   {
    "name": "Kurir",
@@ -61,12 +61,19 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1637877/sneg-ce-okovati-srbiju-na-puna-3-dana-rhmz-najavio-i-vise-od-20-centimetara-snega-sledi-ledeni-talas",
    "title": "SNEG ĆE OKOVATI SRBIJU NA PUNA 3 DANA! RHMZ najavio i više od 20 centimetara snega, sledi LEDENI TALAS!",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637891/rhmz-najavljuje-snezne-padavine-u-ponedeljak-i-utorak",
+   "title": "RHMZ izdao upozorenje na sneg: Zapišite ova dva dana, pašće čak do 20 cm, sprema se haos",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "SPREMITE SE, STIŽE NAGLA PROMENA VREMENA! Otvaraju se \"bečka vrata\", sneg će u Beogradu padati skoro dva dana: Uskoro i ledeni dani do -15 stepeni!",
   "Sneg stiže i u gradove: Posle prolećnih 18 stepeni sledi nagli obrt",
-  "SNEG ĆE OKOVATI SRBIJU NA PUNA 3 DANA! RHMZ najavio i više od 20 centimetara snega, sledi LEDENI TALAS!"
+  "SNEG ĆE OKOVATI SRBIJU NA PUNA 3 DANA! RHMZ najavio i više od 20 centimetara snega, sledi LEDENI TALAS!",
+  "RHMZ izdao upozorenje na sneg: Zapišite ova dva dana, pašće čak do 20 cm, sprema se haos"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -109,6 +116,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

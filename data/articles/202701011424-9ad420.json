@@ -43,7 +43,7 @@
   "koliko snega će pasti u beogradu"
  ],
  "published": "2027-01-01T13:24:26.591036+00:00",
- "updated": "2027-01-01T13:24:26.591036+00:00",
+ "updated": "2027-01-01T15:56:20.201222+00:00",
  "sources": [
   {
    "name": "N1",
@@ -68,13 +68,20 @@
    "url": "https://www.danas.rs/vesti/drustvo/rhmz-sneg-prognoza/",
    "title": "RHMZ najavljuje snežne padavine u ponedeljak i utorak",
    "spektar": "opozicija"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/info/drustvo/298480/rhmz-je-upalio-meteorolosko-upozorenje/vest",
+   "title": "I to je to – RHMZ je upalio meteorološko upozorenje FOTO",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "RHMZ najavio sneg širom Srbije od nedelje uveče",
   "DRAMATIČNA PROMENA VREMENA OD NEDELJE, ZIMA KONAČNO POKAZUJE ZUBE! Meteorolog Todorović najavio nagli pad temperature i sneg",
   "RHMZ: U noći između nedelje i ponedeljka oblačno sa snegom",
-  "RHMZ najavljuje snežne padavine u ponedeljak i utorak"
+  "RHMZ najavljuje snežne padavine u ponedeljak i utorak",
+  "I to je to – RHMZ je upalio meteorološko upozorenje FOTO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -95,11 +102,20 @@
   }
  },
  "mediji": {
-  "glavni": "",
+  "glavni": "NPrcndbX1Rc",
   "ceo": "",
   "dodatno": [],
-  "t": "2027-01-01T14:58:20.216439+00:00",
-  "n": 3,
-  "info": {}
- }
+  "t": "2027-01-01T15:59:03.336000+00:00",
+  "n": 4,
+  "info": {
+   "NPrcndbX1Rc": {
+    "naslov": "Kakvo nas vreme čeka u januaru? Od 16 stepeni do snega",
+    "kanal": "Prestonica",
+    "published": "2027-01-01T06:00:28+00:00",
+    "zvanicno": false
+   }
+  }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

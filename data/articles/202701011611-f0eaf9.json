@@ -43,7 +43,7 @@
   "da li je voda u obrenovcu ispravna"
  ],
  "published": "2027-01-01T15:11:01.017954+00:00",
- "updated": "2027-01-01T15:41:16.639630+00:00",
+ "updated": "2027-01-01T15:56:20.201222+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -74,6 +74,18 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/311233/na-sednici-staba-za-vanredne-situacije-obrenovac-o-daljim-aktivnostima-prisustvovao-i-saicic/vest",
    "title": "Na sednici Štaba za vanredne situacije Obrenovac o daljim aktivnostima, prisustvovao i Saičić",
    "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/politika/1637887/saicic-na-sednici-staba-za-vanredne-situacije-u-obrenovcu",
+   "title": "Saičić na sednici Štaba za vanredne situacije u Obrenovcu: Najnovije informacije o stanju vode posle eksplozije",
+   "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/saicic-prisustvovao-sednici-kriznog-staba-u-obrenovcu/",
+   "title": "Saičić prisustvovao sednici kriznog štaba u Obrenovcu",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -81,7 +93,9 @@
   "Saičić prisustvovao sednici kriznog štaba u Obrenovcu",
   "SAIČIĆ NA SEDNICI ŠTABA ZA VANREDNE SITUACIJE U OBRENOVCU: Evo kakvo je stanje sa vodom posle eksplozije u Bariču - Apel građanima da učine ovo",
   "Radomir Saičić prisustvovao sednici Štaba za vanredne situacije opštine Obrenovac",
-  "Na sednici Štaba za vanredne situacije Obrenovac o daljim aktivnostima, prisustvovao i Saičić"
+  "Na sednici Štaba za vanredne situacije Obrenovac o daljim aktivnostima, prisustvovao i Saičić",
+  "Saičić na sednici Štaba za vanredne situacije u Obrenovcu: Najnovije informacije o stanju vode posle eksplozije",
+  "Saičić prisustvovao sednici kriznog štaba u Obrenovcu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -127,6 +141,6 @@
   }
  ],
  "zakljucano": true,
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 5,
+ "boost": 1.4
 }
