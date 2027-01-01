@@ -20,6 +20,8 @@ const saberi=(id,ime,L)=>{const z={id,n:ime,grupa:L.map(j=>j.id)};for(const k of
  const V=L.filter(j=>j.s!==null),W=L.filter(j=>j.st!==null);z.osn=V.reduce((a,j)=>a+j.gl,0);z.oosn=W.reduce((a,j)=>a+j.og,0);
  for(const k of['s','d','k','nv'])z[k]=V.length?V.reduce((a,j)=>a+j[k],0):null;for(const k of['st','sn'])z[k]=W.length?W.reduce((a,j)=>a+j[k],0):null;return z};
 const jed=id=>JED[id||''];
+// biračka mesta na kojima se glasa ponovo (Z.pon). Spisak je u podacima samo dok RIK za njih nema rezultat; posle glasanja se menja vreme u rečenici
+const ponovo=(op,bm)=>Z.pon?.m.find(m=>m[0]===op&&(!bm||m[1]===bm)),glasa=()=>Date.now()>Date.parse(Z.pon.kraj)?'glasalo':'glasa';
 // ono što kartica prikazuje, bez obzira na to da li je mesto, opština ili Srbija
 function podatak(){
  const j=jed(st.op);if(st.bm){const b=O[st.op]?.b.find(b=>b[0]===st.bm);if(b){const[broj,naziv,mesto,adresa,u,gl,nv,s,d,k,ou,og,ost,osn,fl,nap,zap]=b;
@@ -40,7 +42,8 @@ function tabela(x){const R=[[x.vrsta==='bm'?'Ovo mesto':x.ime,x]];if(x.vrsta==='
 const zaj=j=>({u:j.id?j.uo:j.u,gl:j.gl,s:j.s,d:j.d,k:j.k,osn:j.osn??j.gl,odnos:j.po>=10?pc(j.pd,j.po):null});
 function kartica(){
  const x=podatak(),v=izl(x),D=sto({...x,gl:x.gl??0}),put=x.vrsta==='sr'?'':`<p class="kg-put"><button type="button" data-op="">Srbija</button>${x.vrsta==='bm'||x.j.g?`<span>/</span>`:''}${x.j.g?`<button type="button" data-op="${x.j.g}">${e(jed(x.j.g).n)}</button>`:''}${x.vrsta==='bm'?`${x.j.g?'<span>/</span>':''}<button type="button" data-op="${x.j.id}">${e(x.j.n)}</button>`:''}</p>`;
- const naz=x.vrsta==='bm'?`<h2>${e(x.ime)}</h2><p class="kg-adr">${e(x.naziv)}${x.adresa?', '+e(x.adresa):''}</p>`:`<h2>${e(x.ime)}</h2><p class="kg-adr">${x.vrsta==='sr'?`Obrađeno ${n(x.j.mo)} od ${mesta(x.j.m)}`:x.j.mo<x.j.m?`Obrađeno ${n(x.j.mo)} od ${mesta(x.j.m)}`:mesta(x.j.m)}</p>`;
+ const po=x.vrsta==='sr'?null:ponovo(x.j.id,x.broj),naz=x.vrsta==='bm'?`<h2>${e(x.ime)}</h2><p class="kg-adr">${e(x.naziv)}${x.adresa?', '+e(x.adresa):''}</p>`:`<h2>${e(x.ime)}</h2><p class="kg-adr">${x.vrsta==='sr'?`Obrađeno ${n(x.j.mo)} od ${mesta(x.j.m)}`:x.j.mo<x.j.m?`Obrađeno ${n(x.j.mo)} od ${mesta(x.j.m)}`:mesta(x.j.m)}${po&&x.vrsta==='op'?`. Na mestu ${po[1]} ${glasa()} se ponovo ${Z.pon.dan}.`:''}</p>`;
+ if(po&&x.vrsta==='bm'){$('rez').innerHTML=`${put}${naz}<div class="kg-tot"><b>${Z.pon.kratko}</b><span><span>ovde se ${glasa()}</span> <span>ponovo</span></span></div><p class="kg-sum">${Z.pon.kad}. Glasanje od 27. decembra na ovom mestu se ne računa.${x.ou?` U oktobru je ovde glasalo ${n(x.og)} od ${n(x.ou)} upisanih.`:''}</p>${ulice(x.broj)}`;return x}
  if(x.fl===1){$('rez').innerHTML=`${put}${naz}<p class="kg-nap" style="margin-top:16px">RIK još nije obradio ${x.vrsta==='bm'?'ovo biračko mesto':'nijedno mesto ovde'}. ${x.u?`Upisano je ${n(x.u)} birača.`:''}</p>`;return x}
  const q=vise(v),rang=x.vrsta==='sr'?'':x.vrsta==='bm'?q>=99.5?x.j.id==='inostranstvo'?'To je više nego na skoro svim biračkim mestima u Srbiji.':'To je jedna od najvećih izlaznosti u Srbiji.':q<=.5?'To je jedna od najmanjih izlaznosti u Srbiji.':`To je više nego na ${n(Math.max(1,q))} odsto biračkih mesta u Srbiji.`:'';
  const leg=[...(x.s===null?[['g','Glasalo','var(--ink)']]:[...KAND.map(([c,,i])=>[c,i,`var(--kg-${c})`]),['n','Nevažeći','']]),['0','Nije glasalo','var(--kg-0)']].map(([c,i,b])=>[i,b,D.find(d=>d.c===c).k,c]);
@@ -63,11 +66,15 @@ const VAN=['inostranstvo','zatvori'];
 // ---- spisak: mesta u opštini, ili opštine u zemlji
 function spisak(){
  const x=jed(st.op),bm=x&&st.op&&!x.grupa;let L,nas;
- if(bm){const o=O[st.op];if(!o){$('lista').innerHTML='';return}L=o.b.map(b=>({k:b[0],n:b[1],d:[b[3],b[2]&&svedi(b[2])!==svedi(x.n)?b[2]:''].filter(Boolean).join(', '),v:b[5]===null?null:pc(b[5],b[4]),br:b[0]}));nas=`Sva biračka mesta: ${x.n}`}
+ if(bm){const o=O[st.op];if(!o){$('lista').innerHTML='';return}L=o.b.map(b=>({k:b[0],n:b[1],d:[b[3],b[2]&&svedi(b[2])!==svedi(x.n)?b[2]:'',ponovo(x.id,b[0])?`ponovo se ${glasa()} ${Z.pon.dan}`:''].filter(Boolean).join(', '),v:b[5]===null?null:pc(b[5],b[4]),br:b[0]}));nas=`Sva biračka mesta: ${x.n}`}
  else{L=(x.grupa||Z.j.map(j=>j.id)).map(i=>jed(i)).filter(j=>j.uo&&!VAN.includes(j.id)).map(j=>({op:j.id,n:j.n,d:mesta(j.m),v:pc(j.gl,j.uo)}));nas=x.grupa?x.id==='beograd'?'Opštine u Beogradu':`${x.n}, po delovima`:'Opštine po izlaznosti'}
  const red=bm?st.red:st.red==='niz'?'niz':'vis';L.sort((a,b)=>red==='broj'?a.br-b.br:(b.v??-1)-(a.v??-1));if(red==='niz')L=L.filter(q=>q.v!==null).reverse();
  const kr=st.sve?L.length:12,T=[...(bm?[['broj','Po broju']]:[]),['vis','Najviša'],['niz','Najniža']];
  $('lista').innerHTML=`<div class="kg-hd"><h2>${e(nas)}</h2><div class="kg-seg">${T.map(([v,i])=>`<button type="button" data-red="${v}" aria-pressed="${v===red}">${i}</button>`).join('')}</div></div><ul class="kg-red${bm?'':' bez'}">${L.slice(0,kr).map(q=>`<li><button type="button" ${q.op?`data-op="${q.op}"`:`data-bm="${q.k}"`}>${bm?`<em>${q.k}</em>`:''}<span>${e(q.n)}<small>${e(q.d)}</small></span><b>${q.v===null?'nema':p1(q.v)+' %'}</b><u><i style="width:${Math.min(100,q.v??0).toFixed(1)}%"></i></u></button></li>`).join('')}</ul>${L.length>kr?`<button type="button" class="kg-jos">Prikaži svih ${L.length}</button>`:''}${bm||x.grupa?'':`<p class="kg-tih" style="margin-top:16px">Posebno se vode ${VAN.map(i=>jed(i)).filter(j=>j&&j.uo).map(j=>`<button type="button" class="kg-veza" data-op="${j.id}">${e(j.n).toLowerCase()}</button> (${p1(pc(j.gl,j.uo))} %)`).join(' i ')}.</p>`}`}
+
+// ---- spisak mesta na kojima se glasa ponovo
+function ponovno(){const P=Z.pon;if(!P)return;$('ponovo').hidden=false;
+ $('ponovo').innerHTML=`<h2>Ponovo se ${glasa()} na ${mesta(P.m.length)}</h2><p class="kg-tih">${P.kad}. Glasanje od 27. decembra na tim mestima se ne računa.</p><ul class="kg-pon">${P.m.map(([o,b,m])=>`<li><button type="button" data-op="${o}" data-bm="${b}"><b>${e(jed(o).n)}</b><span>mesto ${b}, ${e(m)}</span></button></li>`).join('')}</ul>`}
 
 // ---- mapa
 const MERE={iz:['Izlaznost',j=>j.uo?pc(j.gl,j.uo):null,v=>p1(v)+' %','var(--kg-m)','izašlo'],ok:['Naspram oktobra',j=>j.po>=10?pc(j.pd,j.po):null,v=>n(v),'var(--kg-m)','glasača na 100 oktobarskih'],s:['Saičić',j=>j.s===null?null:pc(j.s,j.osn??j.gl),v=>p1(v)+' %','var(--kg-s)','za Saičića'],d:['Dačić',j=>j.s===null?null:pc(j.d,j.osn??j.gl),v=>p1(v)+' %','var(--kg-d)','za Dačića'],k:['Karić',j=>j.s===null?null:pc(j.k,j.osn??j.gl),v=>p1(v)+' %','var(--kg-k)','za Karića']};
@@ -133,7 +140,7 @@ async function idi(op,bm,mesto,ostani){
  // selo iz prvog koraka je već i odgovor na drugi
  if(mesto&&o&&!bm){const m=ULI.find(u=>u.u[2]&&svedi(u.u[0])===svedi(mesto));if(m){ulica(m);if(m.u[3].length===1)return}}
  crtaj();try{history.replaceState(null,'',op?`#${op}${st.bm?'-'+st.bm:''}`:location.pathname+location.search)}catch(g){}
- const x=podatak();$('stanje').textContent=`${x.vrsta==='bm'?x.j.n+', ':''}${x.ime}. ${x.gl===null?'':`Glasalo ${Math.round(izl(x)??0)} od 100 upisanih.`}`;
+ const x=podatak();$('stanje').textContent=`${x.vrsta==='bm'?x.j.n+', ':''}${x.ime}. ${x.gl!==null?`Glasalo ${Math.round(izl(x)??0)} od 100 upisanih.`:x.vrsta==='bm'&&ponovo(x.j.id,x.broj)?`Ovde se ${glasa()} ponovo ${Z.pon.dan}.`:''}`;
  if(krenulo&&(st.bm||nova)&&!ostani){const uli=!st.bm&&!$('f2').hidden,c=uli?$('f2'):$('rez'),r=c.getBoundingClientRect(),v=vrh();K.style.setProperty('--vrh',v+'px');if(uli||r.top<v||r.top>innerHeight*.55)c.scrollIntoView({block:'start',behavior:mirno.matches?'auto':'smooth'})}}
 // visina zaglavlja koje na portalu ostaje zalepljeno pri vrhu
 const vrh=()=>Math.max(0,...['.mbar','.mast','.mast .nav'].map(q=>{const x=document.querySelector(q);if(!x)return 0;const c=getComputedStyle(x);return c.display==='none'||!/fixed|sticky/.test(c.position)?0:(parseFloat(c.top)||0)+x.offsetHeight}));
@@ -141,7 +148,7 @@ let krenulo=false;
 function crtaj(){kartica();spisak();mapa();dugmad();clearTimeout(crtaj.t);crtaj.t=setTimeout(slika,150)}
 function dugmad(){for(const g of['mera','zum','fmt','boja'])$(g).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st[g]))}
 K.addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;
- if(b.dataset.op!==undefined)idi(b.dataset.op,0);else if(b.dataset.bm)idi(st.op,+b.dataset.bm);
+ if(b.dataset.op!==undefined)idi(b.dataset.op,+b.dataset.bm||0);else if(b.dataset.bm)idi(st.op,+b.dataset.bm);
  else if(b.dataset.red){st.red=b.dataset.red;st.sve=false;spisak()}else if(b.classList.contains('kg-jos')){st.sve=true;spisak()}});
 for(const g of['mera','zum','fmt','boja'])$(g).addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;st[g]=b.dataset.v;if(g==='boja')ruka=true;dugmad();if(g==='mera'||g==='zum')mapa();else slika()});
 $('svg').addEventListener('pointerover',v=>{if(v.pointerType==='mouse'&&v.target.dataset.op)natpisMape(v.target.dataset.op)});
@@ -158,7 +165,8 @@ function slika(){
  c.fillStyle=P.poz;c.fillRect(0,0,W,H);let y=pr?300:116;const lw=T('PRESTONICA',L,y,'800 46px "Playfair Display",Georgia,serif',P.tekst);T('.',L+lw,y,'800 46px "Playfair Display",Georgia,serif',P.crv);
  const nas=x.vrsta==='bm'?`${x.j.n}, mesto ${x.broj}`:x.ime,v=izl(x);y+=pr?120:104;let f=uklopi(nas,D-L,76,q=>`700 ${q}px ${S}`);T(nas,L,y,`700 ${f}px ${S}`,P.tekst);
  if(x.vrsta==='bm'){y+=52;f=uklopi(x.naziv,D-L,34,q=>`500 ${q}px ${I}`);T(x.naziv,L,y,`500 ${f}px ${I}`,P.tih)}
- if(v===null){T('RIK još nije obradio ovo mesto.',L,y+120,`500 40px ${I}`,P.tekst)}else{
+ if(v===null&&x.vrsta==='bm'&&ponovo(x.j.id,x.broj)){y+=pr?250:206;const w=T(Z.pon.kratko,L-6,y,`700 ${pr?250:216}px ${S}`,P.tekst);T(`ovde se ${glasa()}`,L+w+22,y-62,`500 42px ${I}`,P.tih);T('ponovo',L+w+22,y-8,`500 42px ${I}`,P.tih);T(Z.pon.kad,L,y+(pr?110:92),`600 38px ${I}`,P.tekst)}
+ else if(v===null){T('RIK još nije obradio ovo mesto.',L,y+120,`500 40px ${I}`,P.tekst)}else{
  y+=pr?250:206;const w=T(String(Math.round(v)),L-6,y,`700 ${pr?250:216}px ${S}`,P.tekst);T('od 100 upisanih',L+w+22,y-62,`500 42px ${I}`,P.tih);T('je glasalo',L+w+22,y-8,`500 42px ${I}`,P.tih);
  const A=sto({...x,gl:x.gl}),r=pr?17:16,kx=(D-L-2*r)/24;y+=pr?92:70;let i=0;for(const q of A)for(let z=0;z<q.k;z++,i++){const X=L+r+(i%25)*kx,Y=y+Math.floor(i/25)*(2*r+(pr?14:9));c.beginPath();c.arc(X,Y,q.c==='n'?r-2:r,0,7);if(q.c==='n'){c.strokeStyle=P.tih;c.lineWidth=4;c.stroke()}else{c.fillStyle=q.c==='0'?P.prazno:q.c==='g'?P.tekst:P[q.c];c.fill()}}
  y+=4*(2*r+(pr?14:9))+(pr?76:50);
@@ -166,7 +174,7 @@ function slika(){
  else for(const[k,ime]of KAND){const o=pc(x[k],x.osn);T(ime,L,y,`600 36px ${I}`,P.tekst);T(p1(o)+' %',D,y,`700 46px ${S}`,P.tekst,'right');y+=22;c.fillStyle=P.lin;c.fillRect(L,y,D-L,14);c.fillStyle=P[k];c.fillRect(L,y,Math.max(4,(D-L)*o/100),14);y+=pr?88:74}}
  const fy=pr?1610:H-92;T('Podaci: RIK, '+Z.presek+', nije konačno',L,fy-50,`500 26px ${I}`,P.tih);T('Pogledaj svoj kraj',L,fy,`600 32px ${I}`,P.tih);T('prestonica.rs/kraj',D,fy,`700 34px ${I}`,P.tekst,'right');
  // data: adresa, jer se blob: slika u nekim pregledačima ne može sačuvati dodirom
- const u=cv.toDataURL('image/png');$('slika').src=$('velika').src=u;$('slika').height=H;$('slika').alt=$('velika').alt=`Slika za deljenje: ${nas}, glasalo ${v===null?'':Math.round(v)} od 100 upisanih`;cv.toBlob(b=>{cv.b=b},'image/png')}
+ const u=cv.toDataURL('image/png');$('slika').src=$('velika').src=u;$('slika').height=H;$('slika').alt=$('velika').alt=`Slika za deljenje: ${nas}${v===null?'':`, glasalo ${Math.round(v)} od 100 upisanih`}`;cv.toBlob(b=>{cv.b=b},'image/png')}
 const dodir=navigator.maxTouchPoints>0&&matchMedia('(any-pointer:coarse)').matches,cela=$('cela'),otvoriSliku=()=>{cela.showModal?cela.showModal():cela.setAttribute('open','')};
 if(PREGLED)$('cuvaj').textContent='Otvori celu sliku';else if(dodir)$('cuvaj').textContent='Podeli ili sačuvaj sliku';
 $('zatvori').onclick=()=>{cela.close?cela.close():cela.removeAttribute('open')};
@@ -181,7 +189,7 @@ async function kreni(h){
  try{Z=await uzmi('zbir.json')}catch(g){$('rez').innerHTML='<p class="kg-nap">Podaci se nisu učitali. Osveži stranicu.</p>';return}
  for(const j of Z.j)JED[j.id]=j;for(const g of Z.g)JED[g.id]=saberi(g.id,g.n,g.d.map(i=>JED[i]));JED['']={...saberi('','Srbija',Z.j),...Z.srb,grupa:null};
  SVA=[...Z.g.map(g=>({n:g.n,o:g.id==='beograd'?'ceo grad':'celina',op:g.id,p:-.5,k:svedi(g.n)})),...Z.j.map(j=>({n:j.n,o:j.g==='beograd'?'opština, Beograd':j.id==='inostranstvo'?'mesta van zemlje':j.id==='zatvori'?'mesta u zatvorima':'opština ili grad',op:j.id,p:0,k:svedi(j.n)}))];
- $('presek').textContent=`Podaci RIK-a, ${Z.presek}. Obrađeno ${n(Z.mo)} od ${mesta(Z.m)}. Rezultat nije konačan.`;$('kad').textContent=`presek ${Z.presek}`;
+ $('presek').textContent=`Podaci RIK-a, ${Z.presek}. Obrađeno ${n(Z.mo)} od ${mesta(Z.m)}. Rezultat nije konačan${Z.pon?`: na ${Z.pon.m.length} mesta ${glasa()} se ponovo ${Z.pon.dan}`:''}.`;ponovno();$('kad').textContent=`presek ${Z.presek}`;
  $('brzo').innerHTML=['beograd','novi-sad','nis','kragujevac','subotica','novi-beograd'].filter(i=>JED[i]).map(i=>`<button type="button" class="kg-chip" data-op="${i}">${e(jed(i).n)}</button>`).join('');
  st.boja=(koren.dataset.theme||(sistem.matches?'dark':'light'))==='dark'?'tamna':'svetla';let a='';try{a=location.hash}catch(g){}st.op='~';const[o,b]=izAdrese(h||a);await idi(o,b);krenulo=true;document.fonts?.ready.then(slika);
  (self.requestIdleCallback||setTimeout)(ucitajMesta);addEventListener('hashchange',()=>{const[o,b]=izAdrese(location.hash);if(o!==st.op||b!==st.bm)idi(o,b)})}
