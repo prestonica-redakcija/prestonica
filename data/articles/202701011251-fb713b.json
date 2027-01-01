@@ -41,7 +41,7 @@
   "račun za struju januar 2027"
  ],
  "published": "2027-01-01T11:51:09.769038+00:00",
- "updated": "2027-01-01T11:54:37.505966+00:00",
+ "updated": "2027-01-01T12:06:32.415816+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -66,13 +66,27 @@
    "url": "https://n1info.rs/biznis/pocela-prijava-stanja-brojila-za-struju-kako-ostvariti-popust-od-sest-odsto/",
    "title": "Počela prijava stanja brojila za struju: Kako ostvariti popust od šest odsto",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/biznis/pocela-prijava-stanja-brojila-za-struju-kako-mozete-da-ostvarite-popust-od-sest-odsto-i-na-sta-treba-da-obratite-paznju/",
+   "title": "Počela prijava stanja brojila za struju: Kako možete da ostvarite popust od šest odsto i na šta treba da obratite pažnju",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4461910-elektrodistribucija-srbije-prijava-stanja-brojila-pocinje-1-januara",
+   "title": "Elektrodistribucija Srbije: Prijava stanja brojila počinje 1. januara",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Elektrodistribucija Srbije: Prijava stanja brojila počinje 1. januara",
   "EDS: Prijava stanja brojila počinje 1. januara",
   "PRIJAVA STANjA BROJILA POČINjE 1. JANUARA: EDS objavio sve važne detalje, evo kako izgleda procedura",
-  "Počela prijava stanja brojila za struju: Kako ostvariti popust od šest odsto"
+  "Počela prijava stanja brojila za struju: Kako ostvariti popust od šest odsto",
+  "Počela prijava stanja brojila za struju: Kako možete da ostvarite popust od šest odsto i na šta treba da obratite pažnju",
+  "Elektrodistribucija Srbije: Prijava stanja brojila počinje 1. januara"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,14 +98,23 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Termoelektrana_Kostolac_B,_2018.jpg",
   "alt": "EDS: prijava stanja brojila za struju od 1. do 6. januara, popust šest odsto",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1200,
+   "ostrina": 2414.5,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2027-01-01T11:54:50.042816+00:00",
-  "n": 1,
+  "t": "2027-01-01T12:09:47.593635+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }

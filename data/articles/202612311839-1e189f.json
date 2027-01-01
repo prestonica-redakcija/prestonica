@@ -39,7 +39,7 @@
   "elektrodistribucija beograd kvar"
  ],
  "published": "2026-12-31T17:39:28.034339+00:00",
- "updated": "2026-12-31T18:24:57.768741+00:00",
+ "updated": "2027-01-01T12:06:32.415816+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -52,11 +52,18 @@
    "url": "https://www.espreso.co.rs/vesti/beograd/1637774/deo-dorcola-bez-grejanj",
    "title": "Ovaj deo Beograda bez grejanja uoči dočeka Nove godine: Oglasile se Beogradske elektrane",
    "spektar": "vlast"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/deo-novog-sada-ostao-bez-struje-i-vode/",
+   "title": "Deo Novog Sada ostao bez struje i vode",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Mrak u Mirijevu uoči dočeka: Najveći deo Mirijevskog venca ostao bez struje, stanari u neizvesnosti pred 2027.",
-  "Ovaj deo Beograda bez grejanja uoči dočeka Nove godine: Oglasile se Beogradske elektrane"
+  "Ovaj deo Beograda bez grejanja uoči dočeka Nove godine: Oglasile se Beogradske elektrane",
+  "Deo Novog Sada ostao bez struje i vode"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,7 +92,7 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08,
+ "novo_od_pisanja": 2,
+ "boost": 1.16,
  "zakljucano": true
 }
