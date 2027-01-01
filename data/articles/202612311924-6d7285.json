@@ -42,7 +42,7 @@
   "hal sanderlend"
  ],
  "published": "2026-12-31T18:24:21.009036+00:00",
- "updated": "2027-01-01T11:21:21.450596+00:00",
+ "updated": "2027-01-01T11:51:09.769038+00:00",
  "sources": [
   {
    "name": "Meridian sport",
@@ -67,36 +67,45 @@
    "url": "https://www.telegraf.rs/sport/fudbal/4461883-jakirovic-duze-od-10-dana-ne-zna-gde-mu-je-igrac-policija-ispitivala-fudbalera-pre-nego-sto-je-nestao",
    "title": "Jakirović duže od 10 dana ne zna gde mu je igrač: Policija ispitivala fudbalera pre nego što je \"nestao\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/medjunarodni-fudbal/pa-sta-moze-svakome-da-se-desi-halu-nestao-igrac-niko-ne-zna-gde-je-vec-deset-dana-591674",
+   "title": "Pa šta, može svakome da se desi! Halu nestao igrač, niko ne zna gde je, već deset dana!",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/fudbal/srpski-fudbal/298073/sta-ocekuje-fudbalski-klub-partizan-na-pocetku-2027-godine/vest",
+   "title": "Deset dana do sudbine Partizana",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Hrvat pravi čuda u Premijer ligi, a ne zna gde mu je napadač: Nisam ga video 12 dana, ako me pitate gde je – nemam pojma",
   "Jakirović \"izgubio\" fudbalera: \"Nisam ga video od 19. decembra\"",
   "BIZARNO - NESTAO FUDBALER KLUBA IZ PREMIJER LIGE: Niko ne zna gde se nalazi već deset dana!",
-  "Jakirović duže od 10 dana ne zna gde mu je igrač: Policija ispitivala fudbalera pre nego što je \"nestao\""
+  "Jakirović duže od 10 dana ne zna gde mu je igrač: Policija ispitivala fudbalera pre nego što je \"nestao\"",
+  "Pa šta, može svakome da se desi! Halu nestao igrač, niko ne zna gde je, već deset dana!",
+  "Deset dana do sudbine Partizana"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
  "score_at_pub": 1.863,
  "image": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sergej_Jakirovi%C4%87_2024_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "credit": "Wikimedia Commons / Slavko Midžor/PIXSELL / CC BY 3.0",
-  "ilustracija": false,
-  "local": false,
-  "link": "https://commons.wikimedia.org/wiki/File:Sergej_Jakirovi%C4%87_2024_(cropped).png",
-  "osoba": "Sergej Jakirović",
+  "src": "foto/policija-srbija.jpg",
+  "credit": "Wikimedia Commons / Dickelbers / CC BY-SA 4.0",
+  "ilustracija": true,
+  "local": true,
   "kvalitet": {
    "ok": true,
-   "w": 1280,
-   "h": 1527,
-   "ostrina": 35.5,
+   "w": 1600,
+   "h": 933,
+   "ostrina": 2647.9,
    "razlog": ""
   },
-  "alt": "Jakirović ne zna gde je napadač Hala Robinio Vaz, nije ga video od 19. decembra",
-  "fokus": [
-   0.463,
-   0.343
-  ]
+  "alt": "Hal i dalje ne zna gde je Robinio Vaz, napadača nema već oko deset dana",
+  "fokus": null
  },
  "mediji": {
   "glavni": "",
@@ -106,8 +115,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.32,
+ "novo_od_pisanja": 2,
+ "boost": 1.48,
  "prepisano": "2027-01-01T11:21:21.450596+00:00",
  "verzija": 2
 }

@@ -44,7 +44,7 @@
   "evroliga barselona kriza"
  ],
  "published": "2026-12-31T10:38:32.473639+00:00",
- "updated": "2027-01-01T11:21:21.450596+00:00",
+ "updated": "2027-01-01T11:51:09.769038+00:00",
  "sources": [
   {
    "name": "Danas",
@@ -93,6 +93,18 @@
    "url": "https://www.b92.net/sport/kosarka/euroleague/298428/paolo-galbijati-novo-ime-za-trenera-barselone/vest",
    "title": "Barselona pronašla novo ime za trenera – ništa od Sferopulosa",
    "spektar": "centar"
+  },
+  {
+   "name": "Meridian sport",
+   "url": "https://meridiansport.rs/kosarka/novogodisnji-rez-u-barseloni-sekulic-dobija-otkaz-italijan-preuzima-katalonskog-velikana/",
+   "title": "Novogodišnji rez u Barseloni: Sekulić zvanično otišao, Italijan preuzima katalonskog velikana",
+   "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/sport/nista-od-sferopulosa-barselona-dovodi-italijana-na-klupu/",
+   "title": "Ništa od Sferopulosa: Barselona dovodi Italijana umesto Sekulića",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -103,7 +115,9 @@
   "Povratak Janisa Sferopulosa?",
   "Ništa od Sferopulosa, Barsa dogovorila trenera?!",
   "Ništa od Janisa Sferopulosa: Barselona našla zamenu za Sekulića",
-  "Barselona pronašla novo ime za trenera – ništa od Sferopulosa"
+  "Barselona pronašla novo ime za trenera – ništa od Sferopulosa",
+  "Novogodišnji rez u Barseloni: Sekulić zvanično otišao, Italijan preuzima katalonskog velikana",
+  "Ništa od Sferopulosa: Barselona dovodi Italijana umesto Sekulića"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -132,8 +146,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.4,
+ "novo_od_pisanja": 3,
+ "boost": 1.56,
  "prepisano": "2027-01-01T10:19:02.999003+00:00",
  "verzija": 2
 }
