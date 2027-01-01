@@ -56,13 +56,24 @@
  "hidden": false,
  "score_at_pub": 2.044,
  "image": {
-  "src": "foto/stadion-vojvodine.jpg",
-  "credit": "Wikimedia Commons / Jeca22 / CC BY-SA 4.0 (arhiva 2024)",
-  "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Stadion_FK_%22Kara%C4%91or%C4%91e%22_u_Novom_Sadu.jpg",
-  "alt": "Mihajlo Cvetković: razmišljam samo o Anderlehtu, glasine o transferu ne utiču na mene",
-  "fokus": null
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Cvetkovic_1312_AnderlechtSTVV.jpg/1280px-Cvetkovic_1312_AnderlechtSTVV.jpg",
+  "credit": "Wikimedia Commons / KALMPSPAZ / CC BY-SA 4.0",
+  "ilustracija": false,
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Cvetkovic_1312_AnderlechtSTVV.jpg",
+  "osoba": "Mihajlo Cvetković",
+  "kvalitet": {
+   "ok": true,
+   "w": 1280,
+   "h": 1707,
+   "ostrina": 1430.8,
+   "razlog": ""
+  },
+  "alt": "Mihajlo Cvetković u dresu Anderlehta",
+  "fokus": [
+   0.523,
+   0.317
+  ]
  },
  "mediji": {
   "glavni": "",
@@ -71,5 +82,6 @@
   "t": "2027-01-01T07:28:30.996683+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
