@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://biznis.telegraf.rs/agro-biz/4458781-subvencije-za-poljoprivredu-u-2027-prvo-bi-trebalo-da-dobiju-proizvodjaci-mleka": "2026-12-27T01:08:35.228295+00:00",
-  "https://www.telegraf.rs/sport/fudbal/4458787-fejenord-ima-novog-trenera": "2026-12-27T01:08:35.228295+00:00",
-  "https://www.euronews.rs/svet/fokus/258364/demonstracije-protiv-vlade-u-izraelu-blokada-u-tel-avivu-i/vest": "2026-12-27T01:08:35.228295+00:00",
-  "https://insajder.net/prenosimo/izraelska-policija-upotrebila-sok-bombe-na-demonstracijama-desnicara-u-tel-avivu": "2026-12-27T01:08:35.228295+00:00",
   "https://www.telegraf.rs/vesti/srbija/4458803-drzavni-organi-prate-situaciju-u-baricu-i-razmenjuju-informacije": "2026-12-27T02:09:04.313657+00:00",
   "https://www.kurir.rs/sport/kosarka/evroliga/10203700/partizan-zalgiris-evroliga": "2026-12-27T02:38:53.109705+00:00",
   "https://www.telegraf.rs/sport/ostali-sportovi/4458789-slovenacki-biciklista-tadej-pogacar-najbolji-sportista-evrope-za-2026-godinu": "2026-12-27T03:09:02.005831+00:00",
@@ -8576,7 +8572,11 @@
   "https://beta.rs/content/258660-znatno-povecana-gledanost-premijer-lige-u-sad-najpopularniji-mancester-siti": "2027-01-01T00:29:10.125295+00:00",
   "https://www.kurir.rs/stars/rijaliti/10208140/kako-su-ucesnici-elite-docekali-novu-godinu": "2027-01-01T00:29:10.125295+00:00",
   "https://www.tanjug.rs/ekonomija/svet/311074/indija-produzila-bescarinski-uvoz-pamuka-do-juna-2027-godine/vest": "2027-01-01T00:58:33.048379+00:00",
-  "https://biznis.telegraf.rs/info-biz/4461582-indija-produzila-bescarinski-uvoz-pamuka-do-juna-2027-godine": "2027-01-01T00:58:33.048379+00:00"
+  "https://biznis.telegraf.rs/info-biz/4461582-indija-produzila-bescarinski-uvoz-pamuka-do-juna-2027-godine": "2027-01-01T00:58:33.048379+00:00",
+  "https://www.tanjug.rs/svet/politika/311102/dijaz-kanel-kuba-spremna-za-ozbiljan-i-odgovoran-dijalog-sa-sad/vest": "2027-01-01T01:13:50.911529+00:00",
+  "https://insajder.net/prenosimo/dijaz-kanel-kuba-spremna-za-ozbiljan-i-odgovoran-dijalog-sa-sad": "2027-01-01T01:13:50.911529+00:00",
+  "https://www.telegraf.rs/vesti/svet/4461646-predsednik-migel-dijaz-kanel-kuba-spremna-za-ozbiljan-i-odgovoran-dijalog-sa-sad": "2027-01-01T01:13:50.911529+00:00",
+  "https://www.kurir.rs/stars/10208144/jelena-radanovic-otkriva-razloge-za-odlazak-sa-nastupa": "2027-01-01T01:13:50.911529+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8584,12 +8584,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2026-12-31T09:27+00:00",
-   "novih": 6,
-   "ukupno": 18827,
-   "sekundi": 621.5
-  },
   {
    "vreme": "2026-12-31T09:43+00:00",
    "novih": 8,
@@ -8943,6 +8937,12 @@
    "novih": 1,
    "ukupno": 19110,
    "sekundi": 613.3
+  },
+  {
+   "vreme": "2027-01-01T01:20+00:00",
+   "novih": 1,
+   "ukupno": 19111,
+   "sekundi": 412.1
   }
  ],
  "licnosti_foto": {
@@ -12407,23 +12407,23 @@
    },
    "radomirlazovic": {
     "since_id": null,
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "bibislav": {
     "since_id": "2138742620927193302",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "savomanojlovic": {
     "since_id": "2138005371516010820",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "zdravkoponos": {
     "since_id": "2138358595112611879",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "pavlegrbovic": {
     "since_id": "2138379821897957626",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "avucic": {
     "since_id": "2138728666288865441",
@@ -12439,7 +12439,7 @@
    },
    "sns_srbija": {
     "since_id": "2138731491442221212",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "vlada_srbije": {
     "since_id": null,
@@ -12499,7 +12499,7 @@
    },
    "acasapic": {
     "since_id": "2137143602153132268",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "borkostef": {
     "since_id": "2138647948053385473",
@@ -12511,11 +12511,11 @@
    },
    "dobrinacelnik": {
     "since_id": "2138655563613450418",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "jeremic_vuk": {
     "since_id": "2131399786850848847",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "boristadic58": {
     "since_id": "2137278007916012012",
@@ -12523,15 +12523,15 @@
    },
    "srdjanmil037": {
     "since_id": "2137560349679251599",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "zoranlutovac": {
     "since_id": "2138738405320388955",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "pajticbojan": {
     "since_id": "2135031117182894304",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "n_zelenovic": {
     "since_id": "2138538299044073922",
@@ -12539,35 +12539,35 @@
    },
    "boskoobradovic": {
     "since_id": "2137988586804818347",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "sasaradulovich": {
     "since_id": "2138620327059935699",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "ceda_jovanovic": {
     "since_id": null,
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "zaklina_prva": {
     "since_id": "2138014175540445274",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "stevanoccrp": {
     "since_id": "2138660265436631135",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "dinkogruhonjic": {
     "since_id": null,
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "igorbrakus": {
     "since_id": "2137217899374739916",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "radoholicar": {
     "since_id": "2138306265654730920",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "borakonj": {
     "since_id": "2138777356152291543",
@@ -12575,11 +12575,11 @@
    },
    "narodnipokrets": {
     "since_id": "2138726157726187745",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "direktnors": {
     "since_id": "2138726889577754845",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "crtars": {
     "since_id": "2138652826330923408",
@@ -12615,11 +12615,11 @@
    },
    "srdjan_nogo": {
     "since_id": "2137690950587580718",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "agrifblokira": {
     "since_id": "2138772222995022178",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "etfblokada": {
     "since_id": "2138778610190499898",
@@ -12631,7 +12631,7 @@
    },
    "bcenzure": {
     "since_id": "2138754229346996610",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "bezstraha26279": {
     "since_id": "2132032212749226213",
@@ -12639,7 +12639,7 @@
    },
    "lazidetektor": {
     "since_id": "2138730823998140796",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "nedeljniknin": {
     "since_id": "2138772210253000998",
@@ -12695,7 +12695,7 @@
    },
    "claudedevs": {
     "since_id": "2135828464267915491",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "svimasamdavala": {
     "since_id": "2131665065170358707",
@@ -12715,55 +12715,55 @@
    },
    "tahirtblo": {
     "since_id": "2138321444614398285",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "brandonbutch": {
     "since_id": "2135562399868489860",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "gefublokadi": {
     "since_id": null,
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "blokadahf": {
     "since_id": "2137492602412769393",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "blokada_mfub": {
     "since_id": "2137232294393926106",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "blokadamatf": {
     "since_id": "2137278891173544427",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "fasperublokadi": {
     "since_id": null,
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "blokadaraf": {
     "since_id": "2138627395980599665",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "mz_novog_sada": {
     "since_id": "2138681104219410521",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "platformazasrb": {
     "since_id": "2138673187525169556",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "_m_a_r_i_j_a_a_": {
     "since_id": "2138568533454008613",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "0xlooopy": {
     "since_id": "2138677685127696553",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    },
    "nismoisti_x": {
     "since_id": "2138757046417662379",
-    "t": 1798761622.0026948
+    "t": 1798766088.3622003
    }
   },
   "posts": [
@@ -25188,27 +25188,27 @@
    "nedeljniknin": {
     "img": "https://pbs.twimg.com/profile_images/1244288102975393794/0Y7KzTMq_200x200.jpg",
     "ime_x": "NIN",
-    "t": 1798506414.4809752
+    "t": 1798766088.361483
    },
    "trajkovic_rada": {
     "img": "https://pbs.twimg.com/profile_images/988529556213641216/aeIAT3BL_200x200.jpg",
     "ime_x": "Rada Trajkovic",
-    "t": 1798506414.4809766
+    "t": 1798766088.3614845
    },
    "stateinl": {
     "img": "https://pbs.twimg.com/profile_images/1940484769629732864/DTX23aie_200x200.jpg",
     "ime_x": "US Dept of State INL",
-    "t": 1798506414.4809773
+    "t": 1798766088.3614862
    },
    "tvbalkaninfo": {
     "img": "https://pbs.twimg.com/profile_images/918418162034540544/Bdqosspf_200x200.jpg",
     "ime_x": "Balkan INFO",
-    "t": 1798506414.4809783
+    "t": 1798766088.3614872
    },
    "1152justice": {
     "img": "https://pbs.twimg.com/profile_images/2119934149360250880/CvP6SEbb_200x200.jpg",
     "ime_x": "11 52 Justice Foundation",
-    "t": 1798506414.4809794
+    "t": 1798766088.3614883
    },
    "zatrijebacki": {
     "img": "https://pbs.twimg.com/profile_images/1877128327649009664/_yMATd6Z_200x200.jpg",
@@ -25223,12 +25223,12 @@
    "mfaserbia": {
     "img": "https://pbs.twimg.com/profile_images/1796245444369981440/aILEn5YG_200x200.jpg",
     "ime_x": "MFA Serbia",
-    "t": 1798506414.4809692
+    "t": 1798766088.3614566
    },
    "izlaz_dot_com": {
     "img": "https://pbs.twimg.com/profile_images/1968223567926980608/SaroulL2_200x200.png",
     "ime_x": "IZLAZ.com",
-    "t": 1798506414.4809716
+    "t": 1798766088.3614776
    },
    "tihinavezi": {
     "img": "https://pbs.twimg.com/profile_images/2133700102921375744/Qqct1vsL_200x200.jpg",
@@ -25238,12 +25238,12 @@
    "relativizacija": {
     "img": "https://pbs.twimg.com/profile_images/2040031273226240000/64INmqHM_200x200.jpg",
     "ime_x": "Relativizacija",
-    "t": 1798506414.4809728
+    "t": 1798766088.3614798
    },
    "seanmilanovic": {
     "img": "https://pbs.twimg.com/profile_images/1555348695448576000/yBB0Rpal_200x200.jpg",
     "ime_x": "Nenad Milanović",
-    "t": 1798506414.4809742
+    "t": 1798766088.3614812
    },
    "masinars": {
     "img": "https://pbs.twimg.com/profile_images/2000930981046362113/mH6yO5Nb_200x200.jpg",
@@ -25253,7 +25253,7 @@
    "claudedevs": {
     "img": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png",
     "ime_x": "ClaudeDevs",
-    "t": 1798506414.4809635
+    "t": 1798766088.3614507
    },
    "svimasamdavala": {
     "img": "https://pbs.twimg.com/profile_images/2123395097089740800/-7OVCyge_200x200.jpg",
@@ -66716,6 +66716,23 @@
     0.513,
     0.162
    ]
+  },
+  "kvalitet:https://images.unsplash.com/photo-1583586507353-61a65fa3d56d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8SGF2YW5hJTIwQ3ViYSUyMHN0cmVldHxlbnwxfDB8fHwxNzk4NzY2MDcyfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798766073.5844455,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 1002,
+    "ostrina": 2232.7,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1583586507353-61a65fa3d56d?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8SGF2YW5hJTIwQ3ViYSUyMHN0cmVldHxlbnwxfDB8fHwxNzk4NzY2MDcyfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798766073.764895,
+   "f": [
+    0.363,
+    0.591
+   ]
   }
  },
  "x_objave": {
@@ -85129,7 +85146,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2027-01-01T01:00:30.599887+00:00",
+  "provereno": "2027-01-01T01:15:44.246172+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
