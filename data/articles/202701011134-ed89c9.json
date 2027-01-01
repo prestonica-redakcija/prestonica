@@ -39,7 +39,7 @@
   "nezaposlenost srbija 7,7 odsto"
  ],
  "published": "2027-01-01T10:34:52.841592+00:00",
- "updated": "2027-01-01T12:06:32.415816+00:00",
+ "updated": "2027-01-01T18:48:40.989548+00:00",
  "sources": [
   {
    "name": "B92",
@@ -82,6 +82,12 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4461848-stize-zestoko-nevreme-u-region-i-crnu-goru-prete-grmljavinske-oluje-jaki-pljuskovi-mecave-poplave-i-bujice",
    "title": "Stiže žestoko nevreme u region i Crnu Goru! Prete grmljavinske oluje, jaki pljuskovi, mećave, poplave i bujice",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/jugosfera/4462042-jako-nevreme-stize-u-crnu-goru-od-pljuskova-gromova-i-olujnog-vetra-do-mecave-i-snega",
+   "title": "Jako nevreme stiže u Crnu Goru: Od pljuskova, gromova i olujnog vetra do mećave i snega",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -91,7 +97,8 @@
   "Siniša Mali: Na računu budžeta Srbije poslednjeg dana 2026. bilo 352,3 milijardi dinara",
   "Mali: Na računu budžeta Srbije poslednjeg dana 2026. bilo 352,3 milijardi dinara",
   "Crna Gora: Zastave na pola koplja",
-  "Stiže žestoko nevreme u region i Crnu Goru! Prete grmljavinske oluje, jaki pljuskovi, mećave, poplave i bujice"
+  "Stiže žestoko nevreme u region i Crnu Goru! Prete grmljavinske oluje, jaki pljuskovi, mećave, poplave i bujice",
+  "Jako nevreme stiže u Crnu Goru: Od pljuskova, gromova i olujnog vetra do mećave i snega"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -124,6 +131,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }

@@ -34,7 +34,7 @@
   "petarde povređeni nova godina 2027"
  ],
  "published": "2027-01-01T18:32:30.247731+00:00",
- "updated": "2027-01-01T18:32:30.247731+00:00",
+ "updated": "2027-01-01T18:48:40.989548+00:00",
  "sources": [
   {
    "name": "Telegraf",
@@ -47,11 +47,25 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1637929/decak-10-iz-bora-primljen-u-kc-nis-sa-povredama-leve-sake-i-prstiju",
    "title": "Dečak (10) iz Bora primljen u KC Niš: Ima povrede leve šake i svih prstiju",
    "spektar": "vlast"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/vesti/drustvo/10208706/decaku-10-iz-bora-petarda-eksplodirala-u-ruci-povredjeni-leva-saka-i-svi-prsti",
+   "title": "JOŠ JEDNO DETE (10) POVREĐENO ZBOG PETARDI! Dečaku iz Bora teško povređena šaka, čeka hitnu operaciju u UKC Niš!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/hronika/decak-10-iz-bora-petarda-eksplodirala-u-ruci/",
+   "title": "Dečak (10) iz Bora petarda eksplodirala u ruci: Ima povrede leve šake i svih prstiju",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Dečak (10) iz Bora primljen u KC Niš sa povredama leve šake i prstiju",
-  "Dečak (10) iz Bora primljen u KC Niš: Ima povrede leve šake i svih prstiju"
+  "Dečak (10) iz Bora primljen u KC Niš: Ima povrede leve šake i svih prstiju",
+  "JOŠ JEDNO DETE (10) POVREĐENO ZBOG PETARDI! Dečaku iz Bora teško povređena šaka, čeka hitnu operaciju u UKC Niš!",
+  "Dečak (10) iz Bora petarda eksplodirala u ruci: Ima povrede leve šake i svih prstiju"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -89,5 +103,7 @@
   "t": "2027-01-01T18:36:04.492110+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
