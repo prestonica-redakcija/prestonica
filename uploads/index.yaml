@@ -259,6 +259,15 @@ fotografije:
   - tuzilast
   - pomilovanj
   - anketna komisija
+  kljucne_strane:       # samo uz strane vesti; domaće imaju svoje zgrade suda
+  - sud
+  - sudjenj
+  - presud
+  - pritvor
+  - optuznic
+  - sudij
+  - tuzila
+  - apelacion
   autor: Pexels
 - fajl: penzioner.jpg
   kljucne:
@@ -385,6 +394,7 @@ fotografije:
   - visi sud
   - apelacion
   autor: Wikimedia Commons / Pisanija / CC BY-SA 4.0
+  samo_domace: true      # zgrada u Beogradu: sud u Podgorici dobio je ovu sliku 1.1.2027
 - fajl: protest-beograd.jpg
   kljucne:
   - protest
@@ -767,10 +777,30 @@ fotografije:
   kljucne:
   - radno vreme prodavnica
   - supermarket
+  - cene hrane
+  - potrosack
+  - namirnic
   autor: "Wikimedia Commons / Delhaize Serbia / CC BY-SA 4.0 (arhiva 2022)"
   ilustracija: true
   samo_domace: true
   izvor: "https://commons.wikimedia.org/wiki/File:MAXI_Konjarnik_Pijaca.jpg"
+- fajl: pijaca-beograd.jpg
+  kljucne:
+  - cene hrane
+  - cena hrane
+  - potrosack
+  - inflacija u srbiji
+  - inflacije u srbiji
+  - povrce
+  - povrca
+  - na pijacama
+  - zelena pijaca
+  kljucne_naslov:
+  - inflacij
+  autor: "Wikimedia Commons / Jorge Franganillo / CC BY 4.0 (arhiva 2026)"
+  ilustracija: true
+  samo_domace: true
+  izvor: "https://commons.wikimedia.org/wiki/File:Belgrade_-_fruit_and_vegetable_market_(55724702889).jpg"
 # P13 (Daniel, 28.12.2026): slike za domaću politiku. "osoba" = portret, ide samo uz vest čija je glavna osoba ona, nikad po ključnim rečima.
 - fajl: portret-vucic-1.jpg
   osoba: Aleksandar Vučić

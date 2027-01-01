@@ -23,6 +23,7 @@ class PravilaSlika:
         self.pojmovi = [fold(str(x)) for x in p.get("domaci_pojmovi") or []]
         self.rezerva_sport = p.get("rezerva_sport") or {}
         self.klub_slike = {f: [fold(str(k)) for k in v] for f, v in (p.get("klub_slike") or {}).items()}
+        self.nije_dogadjaj = {fold(str(k)): {fold(str(m)) for m in v} for k, v in (p.get("mesto_nije_dogadjaj") or {}).items()}
         self.mesta = {fold(str(x)) for x in p.get("domaca_mesta") or []}
 
     def zabranjena(self, img: dict | None) -> bool:
@@ -44,6 +45,22 @@ class PravilaSlika:
         slike = list(self.rezerva_sport[ime].get("domace" if domaca else "strane") or [])
         svoje = [f for f in slike if any(f" {k}" in t for k in self.klub_slike.get(f, []))]
         return svoje or slike
+
+    def strani_dogadjaj(self, a: dict) -> bool:
+        """Sportska vest o stranom klubu ili takmičenju, i kad je igrač iz Srbije: prvo navedeno mesto je u inostranstvu,
+        a naslov ne pominje ni Srbiju, ni domaće mesto, ni naš klub. Takva vest ne dobija domaći stadion."""
+        mesta = [fold(str(m)) for m in a.get("places") or [] if str(m).strip()]
+        if a.get("section") != "sport" or not mesta or mesta[0] in self.mesta:
+            return False
+        h = " " + " ".join(re.findall(r"\w+", fold(a.get("headline", "")))) + " "
+        nase = [k for v in self.klub_slike.values() for k in v] + ["srbij", "srpsk"]
+        return not (any(f" {k}" in h for k in nase) or any(f" {p} " in h for p in [*self.pojmovi, *self.mesta]))
+
+    def samo_pomenuto(self, a: dict) -> set[str]:
+        """Ključne reči mesta koje vest samo pominje (pomoć za Barič), dok se događaj održava na drugom mestu."""
+        mesto = fold(str((a.get("places") or [""])[0]))     # prvo navedeno mesto je mesto događaja
+        h = fold(a.get("headline", ""))
+        return {k for k, m in self.nije_dogadjaj.items() if mesto in m and not h.startswith(k)}
 
     def _domaci_pojam(self, a: dict) -> bool:
         # oznaka "srpski fudbaleri" ne čini domaćom vest o klubu iz inostranstva; naslov čini
