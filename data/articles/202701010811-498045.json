@@ -42,7 +42,7 @@
   "pucnjava voždovac dragice končar"
  ],
  "published": "2027-01-01T07:11:25.315053+00:00",
- "updated": "2027-01-02T05:38:11.640939+00:00",
+ "updated": "2027-01-02T08:36:51.339804+00:00",
  "sources": [
   {
    "name": "B92",
@@ -91,6 +91,12 @@
    "url": "https://www.kosovo-online.com/vesti/hronika/desetogodisnja-devojcica-u-prizrenu-povredjena-iz-vatrenog-oruzja-tokom-proslave-nove",
    "title": "Desetogodišnja devojčica u Prizrenu povređena iz vatrenog oružja tokom proslave Nove godine",
    "spektar": "vlast"
+  },
+  {
+   "name": "KoSSev",
+   "url": "https://kossev.info/nove-pucnjave-povredjivanja-zaplene-oruzja-kosovo/",
+   "title": "Nove prijave pucnjave i povređivanja na Kosovu, u više opština zaplenjeno oružje",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -101,7 +107,8 @@
   "Na Kosovu 42 osobe povređene pirotehničkim sredstvima tokom novogodišnje noći, petoro teško",
   "Petarde povrijedile desetke ljudi u regiji tokom novogodišnje noći, među njima i djeca",
   "Maloletnik povređen vatrenim oružjem u Južnoj Mitrovici",
-  "Desetogodišnja devojčica u Prizrenu povređena iz vatrenog oružja tokom proslave Nove godine"
+  "Desetogodišnja devojčica u Prizrenu povređena iz vatrenog oružja tokom proslave Nove godine",
+  "Nove prijave pucnjave i povređivanja na Kosovu, u više opština zaplenjeno oružje"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -130,8 +137,9 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": -1000,
+ "novo_od_pisanja": -999,
  "prepisano": "2027-01-01T21:56:19.064423+00:00",
  "verzija": 5,
- "zakljucano": true
+ "zakljucano": true,
+ "boost": 1.08
 }
