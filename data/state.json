@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/sport/kosarka/258496/novi-poenterski-rekord-nikole-topica-u-nba/vest": "2026-12-28T05:05:07.471602+00:00",
-  "https://www.telegraf.rs/sport/tenis/4459340-gde-gledati-prenos-meca-novak-djokovic-aleksander-zverev-na-otvaranju-sezone": "2026-12-28T05:05:07.471602+00:00",
-  "https://www.kurir.rs/vesti/beograd/10204020/planirana-iskljucenja-struje-u-beogradu-28-decembra": "2026-12-28T05:05:07.471602+00:00",
-  "https://www.espreso.co.rs/vesti/beograd/1637002/iskljucenje-struje-za-28-decembar-2026": "2026-12-28T05:05:07.471602+00:00",
   "https://sportske.net/vest/tenis/gledate-li-na-netfliksu-novak-dobio-najtezeg-moguceg-protivnika-u-rijadu-591370": "2026-12-28T05:19:53.554080+00:00",
   "https://www.telegraf.rs/vesti/srbija/4459342-uprava-granicne-policije-putnicka-vozila-bez-zadrzavanja-na-granicnim-prelazima-srbije": "2026-12-28T05:19:53.554080+00:00",
   "https://www.novosti.rs/sport/kosarka/1684837/sta-uradi-srbin-nestvarna-partija-nikole-topica-ali-jednom-potezu-bruji-ceo-svet-video": "2026-12-28T05:19:53.554080+00:00",
@@ -8298,7 +8294,10 @@
   "https://nova.rs/vesti/svet/predsednik-tajvana-pozvao-na-ocuvanje-statusa-kvo-sa-kinom/": "2027-01-02T04:38:50.616920+00:00",
   "https://insajder.net/prenosimo/predsednik-tajvana-pozvao-na-ocuvanje-statusa-kvo-u-odnosima-sa-kinom": "2027-01-02T04:38:50.616920+00:00",
   "https://n1info.rs/svet/predsednik-tajvana-pozvao-na-ocuvanje-statusa-kvo-sa-kinom-i-mir-sa-njom/": "2027-01-02T04:38:50.616920+00:00",
-  "https://www.kurir.rs/zabava/zena/10163274/caciki-salata-je-idealna-za-slavu": "2027-01-02T04:53:32.644653+00:00"
+  "https://www.kurir.rs/zabava/zena/10163274/caciki-salata-je-idealna-za-slavu": "2027-01-02T04:53:32.644653+00:00",
+  "https://www.telegraf.rs/vesti/svet/4462168-ubijen-said-dzalili-jedan-od-najvaznijih-ljudi-rezima-u-teheranu": "2027-01-02T05:08:37.784061+00:00",
+  "https://mondo.rs/Sport/Fudbal/a2335158/zasto-je-gatuzo-proveo-samo-23-dana-u-fiorentini.html": "2027-01-02T05:08:37.784061+00:00",
+  "https://www.euronews.rs/biznis/biznis-vesti/259112/kina-uzvraca-sad-zbog-zabrane-kineskih-automobila/vest": "2027-01-02T05:08:37.784061+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8306,12 +8305,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2027-01-01T14:05+00:00",
-   "novih": 4,
-   "ukupno": 19298,
-   "sekundi": 668.0
-  },
   {
    "vreme": "2027-01-01T14:21+00:00",
    "novih": 6,
@@ -8665,6 +8658,12 @@
    "novih": 0,
    "ukupno": 19474,
    "sekundi": 461.5
+  },
+  {
+   "vreme": "2027-01-02T05:18+00:00",
+   "novih": 1,
+   "ukupno": 19475,
+   "sekundi": 581.4
   }
  ],
  "licnosti_foto": {
@@ -24971,14 +24970,6 @@
  "foto_cache": {
   "t:putevi srbije": {
    "t": 1798525462.5259674,
-   "items": []
-  },
-  "medij:https://www.kurir.rs/vesti/srbija/10202563/od-trga-u-bajinoj-basti-do-ladjevca-kroz-30-audio-prica-za-svih-30-slova-azbuke": {
-   "t": 1798260910.7813187,
-   "k": null
-  },
-  "t:bajina basta": {
-   "t": 1798260911.2265096,
    "items": []
   },
   "medij:https://www.kurir.rs/stars/10202464/jelena-radanovic-o-vakcinama-kontroverzne-tvrdnje": {
@@ -64526,6 +64517,20 @@
   "fokus:https://images.unsplash.com/photo-1670737916856-0a756fff3a15?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8VGFpd2FuJTIwcHJlc2lkZW50JTIwc3BlZWNoJTIwZmxhZ3xlbnwxfDB8fHwxNzk4ODY0NzY0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798864765.4554646,
    "f": null
+  },
+  "kvalitet:https://images.unsplash.com/photo-1605745341112-85968b19335b?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWMlMjBjYXJzJTIwcG9ydCUyMGNvbnRhaW5lciUyMHNoaXBzfGVufDF8MHx8fDE3OTg4NjY1NDl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798866550.0029297,
+   "q": {
+    "ok": true,
+    "w": 1400,
+    "h": 933,
+    "ostrina": 2806.2,
+    "razlog": ""
+   }
+  },
+  "fokus:https://images.unsplash.com/photo-1605745341112-85968b19335b?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWMlMjBjYXJzJTIwcG9ydCUyMGNvbnRhaW5lciUyMHNoaXBzfGVufDF8MHx8fDE3OTg4NjY1NDl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
+   "t": 1798866550.8539524,
+   "f": null
   }
  },
  "x_objave": {
@@ -83225,7 +83230,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2027-01-02T04:54:44.005148+00:00",
+  "provereno": "2027-01-02T05:10:33.922187+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
