@@ -43,7 +43,7 @@
   "istraživačko novinarstvo srbija pritisci"
  ],
  "published": "2027-01-02T12:38:08.440460+00:00",
- "updated": "2027-01-02T14:10:24.989134+00:00",
+ "updated": "2027-01-02T14:43:36.404740+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -68,13 +68,20 @@
    "url": "https://kossev.info/bezbednost-istrazivackih-novinara-srbija-anem-izvestaj/",
    "title": "Bezbednost istraživačkih novinara u Srbiji na dnu lestvice, izloženi pretnjama, nadzoru i SLAPP tužbama",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/anem-istrazivacki-novinari-u-srbiji-svoju-bezbednost-ocenili-dvojkom/",
+   "title": "ANEM: Istraživački novinari u Srbiji svoju bezbednost ocenili dvojkom",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Analiza: Bezbednost istraživačkih novinara u Srbiji na dnu lestvice",
   "Analiza: Bezbednost istraživačkih novinara u Srbiji na dnu lestvice",
   "ANEM: Bezbednost istraživačkih novinara u Srbiji na dnu lestvice",
-  "Bezbednost istraživačkih novinara u Srbiji na dnu lestvice, izloženi pretnjama, nadzoru i SLAPP tužbama"
+  "Bezbednost istraživačkih novinara u Srbiji na dnu lestvice, izloženi pretnjama, nadzoru i SLAPP tužbama",
+  "ANEM: Istraživački novinari u Srbiji svoju bezbednost ocenili dvojkom"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -102,6 +109,6 @@
   "n": 3,
   "info": {}
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
