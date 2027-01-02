@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.euronews.rs/biznis/novac/258402/kurs-evra-i-dolara-za-ponedeljak-28-decembar/vest": "2026-12-28T04:04:54.130205+00:00",
   "https://biznis.telegraf.rs/info-biz/4459130-srednji-kurs-dinara-za-evro-u-ponedeljak-1176486-dinara": "2026-12-28T04:20:06.872441+00:00",
   "https://www.kurir.rs/sport/fudbal/10204258/slavko-vincic-proglasen-za-najboljeg-sudiju-sveta": "2026-12-28T04:49:49.501339+00:00",
   "https://www.kurir.rs/vesti/srbija/10204419/saveti-za-vozace-u-maglovitim-uslovima": "2026-12-28T04:49:49.501339+00:00",
@@ -8294,7 +8293,8 @@
   "https://www.kurir.rs/planeta/10208345/fontana-di-trevi-novac-od-kovanica-finansira-narodne-kuhinje-i-pomoc-beskucnicima": "2027-01-02T03:38:57.406640+00:00",
   "https://www.espreso.co.rs/svet/planeta/1637937/tramp-potvrdio-napad-na-iran-ovo-je-trebalo-da-uradimo-ranije": "2027-01-02T03:53:51.168658+00:00",
   "https://nova.rs/vesti/svet/predsednik-sad-donald-tramp-potvrdio-napad-na-iran/": "2027-01-02T03:53:51.168658+00:00",
-  "https://www.kurir.rs/planeta/10208805/tramp-potvrdio-napad-na-iran": "2027-01-02T03:53:51.168658+00:00"
+  "https://www.kurir.rs/planeta/10208805/tramp-potvrdio-napad-na-iran": "2027-01-02T03:53:51.168658+00:00",
+  "https://aero.telegraf.rs/aerodromi/4462093-ryanair-siri-mrezu-sa-180-novih-linija-koji-aerodromi-u-regionu-su-na-spisku": "2027-01-02T04:08:47.458009+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8302,12 +8302,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2027-01-01T13:04+00:00",
-   "novih": 9,
-   "ukupno": 19280,
-   "sekundi": 603.6
-  },
   {
    "vreme": "2027-01-01T13:19+00:00",
    "novih": 5,
@@ -8661,6 +8655,12 @@
    "novih": 1,
    "ukupno": 19471,
    "sekundi": 551.7
+  },
+  {
+   "vreme": "2027-01-02T04:19+00:00",
+   "novih": 1,
+   "ukupno": 19472,
+   "sekundi": 638.5
   }
  ],
  "licnosti_foto": {
@@ -9282,26 +9282,6 @@
    "skip": false,
    "viewers": null,
    "slug": "dacic-o-traktorima-oko-cacilenda-ne-postoji-zabrana--4rjtlufpny"
-  },
-  {
-   "id": "un7I3RSJi_Y",
-   "title": "Vozom pola sata, oni su išli 2 dana peške: Beograd – Novi Sad",
-   "naslov": "Vozom pola sata, oni su išli 2 dana peške: Beograd – Novi Sad",
-   "kanal": "Prestonica",
-   "published": "2026-12-31T16:00:36+00:00",
-   "thumb": "https://i.ytimg.com/vi/un7I3RSJi_Y/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "30. januara 2025. studenti kreću iz Beograda ka Novom Sadu, osamdeset kilometara peške. Ljudi ih čekaju ispred kapija, sa hranom i čajem. U Inđiji noć provode na fudbalskom stadionu, pod vedrim nebom.",
-   "tekst": [
-    "30. januara 2025. studenti kreću iz Beograda ka Novom Sadu, osamdeset kilometara peške. Ljudi ih čekaju ispred kapija, sa hranom i čajem. U Inđiji noć provode na fudbalskom stadionu, pod vedrim nebom.",
-    "Ko je od vas čekao ispred kapije? Napišite mesto."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "vozom-pola-sata-oni-su-isli-2-dana-peske-beograd-novi-sad-un7i3rsji-y"
   },
   {
    "id": "gJkV9RaZ4fs",
@@ -10623,6 +10603,26 @@
     "deportacija"
    ],
    "slug": "italijanski-pijanista-ponovo-u-srbiji-nakon-deportacije-wplestppg3q"
+  },
+  {
+   "id": "un7I3RSJi_Y",
+   "title": "Vozom pola sata, oni su išli 2 dana peške: Beograd – Novi Sad",
+   "naslov": "Vozom pola sata, oni su išli 2 dana peške: Beograd – Novi Sad",
+   "kanal": "Prestonica",
+   "published": "2026-12-31T16:00:36+00:00",
+   "thumb": "https://i.ytimg.com/vi/un7I3RSJi_Y/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "30. januara 2025. studenti kreću iz Beograda ka Novom Sadu, osamdeset kilometara peške. Ljudi ih čekaju ispred kapija, sa hranom i čajem. U Inđiji noć provode na fudbalskom stadionu, pod vedrim nebom.",
+   "tekst": [
+    "30. januara 2025. studenti kreću iz Beograda ka Novom Sadu, osamdeset kilometara peške. Ljudi ih čekaju ispred kapija, sa hranom i čajem. U Inđiji noć provode na fudbalskom stadionu, pod vedrim nebom.",
+    "Ko je od vas čekao ispred kapije? Napišite mesto."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "vozom-pola-sata-oni-su-isli-2-dana-peske-beograd-novi-sad-un7i3rsji-y"
   },
   {
    "id": "iR1Avt5AgGg",
@@ -24964,38 +24964,6 @@
   "t:putevi srbije": {
    "t": 1798525462.5259674,
    "items": []
-  },
-  "t:centralna azija": {
-   "t": 1798257317.5883832,
-   "items": []
-  },
-  "kvalitet:https://images.unsplash.com/photo-1577701122197-c9607038bd90?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Q2F1Y2FzdXMlMjBtb3VudGFpbnMlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5ODI1NzMxN3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798257318.6597898,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 1377.8,
-    "razlog": ""
-   }
-  },
-  "fokus:https://images.unsplash.com/photo-1577701122197-c9607038bd90?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8Q2F1Y2FzdXMlMjBtb3VudGFpbnMlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5ODI1NzMxN3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798257318.7991831,
-   "f": null
-  },
-  "kvalitet:https://images.unsplash.com/photo-1664896362010-3aaed5340512?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZWFydGhxdWFrZSUyMEluZG9uZXNpYSUyMFN1bGF3ZXNpfGVufDF8MHx8fDE3OTgyNTczMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798257334.1482732,
-   "q": {
-    "ok": true,
-    "w": 1600,
-    "h": 1067,
-    "ostrina": 2002.1,
-    "razlog": ""
-   }
-  },
-  "fokus:https://images.unsplash.com/photo-1664896362010-3aaed5340512?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8ZWFydGhxdWFrZSUyMEluZG9uZXNpYSUyMFN1bGF3ZXNpfGVufDF8MHx8fDE3OTgyNTczMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
-   "t": 1798257334.250784,
-   "f": null
   },
   "medij:https://www.euronews.rs/biznis/biznis-vesti/258249/srednji-kurs-dinara-za-evro/vest": {
    "t": 1798259082.567038,
@@ -64520,6 +64488,14 @@
   "fokus:https://images.unsplash.com/photo-1693219457875-9b0b16892d51?ixid=M3wxMTQwNDIwfDB8MXxzZWFyY2h8MXx8TmV3JTIwWW9yayUyMHBvbGljZSUyMGVtZXJnZW5jeSUyMHN0cmVldHxlbnwxfDB8fHwxNzk4ODU2NzEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
    "t": 1798856715.1001995,
    "f": null
+  },
+  "medij:https://aero.telegraf.rs/aerodromi/4462093-ryanair-siri-mrezu-sa-180-novih-linija-koji-aerodromi-u-regionu-su-na-spisku": {
+   "t": 1798862960.1555843,
+   "k": {
+    "src": "https://cdn.tf.rs/2025/09/04/5-1-1536x864-1200x630.webp",
+    "autor": "Ryanair",
+    "opis": "Foto: Ryanair"
+   }
   }
  },
  "x_objave": {
@@ -83219,7 +83195,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2027-01-02T03:55:31.481812+00:00",
+  "provereno": "2027-01-02T04:10:45.443521+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
