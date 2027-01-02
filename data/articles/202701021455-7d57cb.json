@@ -41,7 +41,7 @@
   "aqi srbija danas"
  ],
  "published": "2027-01-02T13:55:26.182390+00:00",
- "updated": "2027-01-02T13:55:26.182390+00:00",
+ "updated": "2027-01-02T14:58:36.220353+00:00",
  "sources": [
   {
    "name": "N1",
@@ -54,11 +54,18 @@
    "url": "https://www.danas.rs/vesti/drustvo/vazduh-danas-bio-zagazen-u-cetiri-grada-u-pozegi-veoma-zagadjen/",
    "title": "Vazduh danas bio zagažen u četiri grada, u Požegi – veoma zagađen",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/agencija-za-zastitu-zivotne-sredine-vazduh-bio-zagaden-u-cetiri-grada-a-u-pozegi-veoma-zagaden",
+   "title": "Agencija za zaštitu životne sredine: Vazduh danas zagađen u četiri grada, a u Požegi veoma zagađen",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Vazduh bio zagađen u četiri grada, a u Požegi - veoma zagađen",
-  "Vazduh danas bio zagažen u četiri grada, u Požegi – veoma zagađen"
+  "Vazduh danas bio zagažen u četiri grada, u Požegi – veoma zagađen",
+  "Agencija za zaštitu životne sredine: Vazduh danas zagađen u četiri grada, a u Požegi veoma zagađen"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,5 +92,7 @@
   "t": "2027-01-02T14:13:58.386528+00:00",
   "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

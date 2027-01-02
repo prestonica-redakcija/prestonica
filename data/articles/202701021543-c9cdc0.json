@@ -41,7 +41,7 @@
   "aba liga tabela grupa b"
  ],
  "published": "2027-01-02T14:43:36.404740+00:00",
- "updated": "2027-01-02T14:43:36.404740+00:00",
+ "updated": "2027-01-02T14:58:36.220353+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -60,12 +60,19 @@
    "url": "https://www.telegraf.rs/sport/kosarka/4462411-djoan-penjaroja-moramo-da-pazimo-na-vreme-kosarkasa-na-terenu-zbog-toga",
    "title": "Đoan Penjaroja: \"Moramo da pazimo na vreme košarkaša na terenu, zbog toga...\"",
    "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1686352/partizan-gostovanje-studentski-centar-aba-liga-izjava-djoan-penjaroja-najnovije-kosarkaske-vesti",
+   "title": "Partizan polaže ispit u Podgorici: Penjaroja upozorava na ovo!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
   "Penjaroja: Studentski centar je dobar tim, moramo da budemo fokusirani",
   "Đoan Penjaroja: Studentski centar je dobar tim, moramo da budemo fokusirani",
-  "Đoan Penjaroja: \"Moramo da pazimo na vreme košarkaša na terenu, zbog toga...\""
+  "Đoan Penjaroja: \"Moramo da pazimo na vreme košarkaša na terenu, zbog toga...\"",
+  "Partizan polaže ispit u Podgorici: Penjaroja upozorava na ovo!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -77,7 +84,14 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Beogradska_arena_-_panoramio_(1).jpg",
   "alt": "Partizan u nedelju gostuje Studentskom centru u Podgorici, Penjaroja traži fokus",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1200,
+   "ostrina": 4010.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -86,5 +100,7 @@
   "t": "2027-01-02T14:44:36.937778+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
