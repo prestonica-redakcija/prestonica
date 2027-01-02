@@ -36,7 +36,7 @@
   "elektrodistribucija novi sad kvar"
  ],
  "published": "2027-01-01T12:39:39.695146+00:00",
- "updated": "2027-01-01T21:25:01.212651+00:00",
+ "updated": "2027-01-02T11:51:02.495707+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -97,6 +97,12 @@
    "url": "https://biznis.telegraf.rs/info-biz/4462068-stigla-struja-u-vecem-delu-novog-sada-eds-normalizovao-napajanje-posle-kvarova-na-dve-trafostanice",
    "title": "Stigla struja u većem delu Novog Sada: EDS normalizovao napajanje posle kvarova na dve trafostanice",
    "spektar": "vlast"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/pokret-bravo-micin-i-vodovod-da-odgovore-zasto-novi-sad-i-dalje-nema-rezervno-napajanje-fabrike-vode/",
+   "title": "Pokret Bravo: Mićin i „Vodovod” da odgovore zašto Novi Sad i dalje nema rezervno napajanje Fabrike vode",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
@@ -109,7 +115,8 @@
   "Mićin za Insajder: Kvar na dve trafostanice ostavio delove Novog Sada bez struje i vode",
   "Žarko Mićin Novosađanima: \"Znam da nije za utehu, ali nemam ni ja vode\"",
   "EDS: Normalizovano napajanje strujom za većinu korisnika pogođenih kvarovima u Novom Sadu",
-  "Stigla struja u većem delu Novog Sada: EDS normalizovao napajanje posle kvarova na dve trafostanice"
+  "Stigla struja u većem delu Novog Sada: EDS normalizovao napajanje posle kvarova na dve trafostanice",
+  "Pokret Bravo: Mićin i „Vodovod” da odgovore zašto Novi Sad i dalje nema rezervno napajanje Fabrike vode"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -138,8 +145,8 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 0,
- "boost": 1.4,
+ "novo_od_pisanja": 1,
+ "boost": 1.48,
  "prepisano": "2027-01-01T14:56:00.396281+00:00",
  "verzija": 2,
  "zakljucano": true

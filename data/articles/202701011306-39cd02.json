@@ -42,7 +42,7 @@
   "evroliga barselona trener"
  ],
  "published": "2027-01-01T12:06:32.415816+00:00",
- "updated": "2027-01-02T11:36:20.294715+00:00",
+ "updated": "2027-01-02T11:51:02.495707+00:00",
  "sources": [
   {
    "name": "B92",
@@ -277,6 +277,36 @@
    "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4462317-kosarkasi-hapoela-evakuisani-nakon-novih-sukoba-izraela-i-irana",
    "title": "Košarkaši Hapoela evakuisani nakon novih sukoba Izraela i Irana",
    "spektar": "vlast"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/kosarka/euroleague/hapoel-usred-noci-evakuisao-igrace-zbog-rata-sa-iranom/",
+   "title": "Hapoel usred noći evakuisao igrače zbog rata sa Iranom",
+   "spektar": "centar"
+  },
+  {
+   "name": "Kurir",
+   "url": "https://www.kurir.rs/sport/kosarka/evroliga/10208983/evroliga-ponovo-u-problemu-posle",
+   "title": "EVROLIGA PONOVO U VELIKOM PROBLEMU: Novi sukobi na Bliskom istoku mogu da naprave haos i u elitnom evropskom takmičenju! Čeka se zvanično saopštenje!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Sportske.net",
+   "url": "https://sportske.net/vest/kosarka/micic-i-saigraci-evakuisani-usred-noci-sta-ce-biti-sa-hapoelom-591744",
+   "title": "Micić i saigrači evakuisani usred noći, šta će biti sa Hapoelom?",
+   "spektar": "centar"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/sport/kosarka/euroleague/298610/zbog-nastavka-rata-hapoel-tel-aviv-prebacio-igrace-u-hotel/vest",
+   "title": "Nova noćna mora za Micića i ekipu – usred noći dobili hitnu naredbu FOTO",
+   "spektar": "centar"
+  },
+  {
+   "name": "Sport Klub",
+   "url": "https://sportklub.rs/fudbal/serie-a/dejan-stankovic-povratak-u-italiju-serie-b-pisa-novi-trener/",
+   "title": "Saga okončana, Stanković i zvanično trener Pize",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -318,7 +348,12 @@
   "Dejan Stanković novi trener fudbalera Pize",
   "Dejan Stanković zvanično preuzeo Pizu: Čeka ga sin legende Italije i jedan iskusni lisac",
   "Stanković se (ipak) vraća u Italiju!",
-  "Košarkaši Hapoela evakuisani nakon novih sukoba Izraela i Irana"
+  "Košarkaši Hapoela evakuisani nakon novih sukoba Izraela i Irana",
+  "Hapoel usred noći evakuisao igrače zbog rata sa Iranom",
+  "EVROLIGA PONOVO U VELIKOM PROBLEMU: Novi sukobi na Bliskom istoku mogu da naprave haos i u elitnom evropskom takmičenju! Čeka se zvanično saopštenje!",
+  "Micić i saigrači evakuisani usred noći, šta će biti sa Hapoelom?",
+  "Nova noćna mora za Micića i ekipu – usred noći dobili hitnu naredbu FOTO",
+  "Saga okončana, Stanković i zvanično trener Pize"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -354,6 +389,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": 27,
+ "novo_od_pisanja": 33,
  "boost": 1.6
 }

@@ -43,7 +43,7 @@
   "brent cena"
  ],
  "published": "2027-01-02T09:29:19.990919+00:00",
- "updated": "2027-01-02T09:29:19.990919+00:00",
+ "updated": "2027-01-02T11:51:02.495707+00:00",
  "sources": [
   {
    "name": "Ministarstvo unutrašnje i spoljne trgovine",
@@ -74,6 +74,12 @@
    "url": "https://insajder.net/prenosimo/iran-zabranio-tankerima-pristajanje-na-naftne-terminale-u-persijskom-i-omanskom-zalivu",
    "title": "Iran zabranio tankerima pristajanje na naftne terminale u Persijskom i Omanskom zalivu",
    "spektar": "centar"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-sveta/iran-zabranio-tankerima-pristajanje-u-persijskom-i-omanskom-zalivu",
+   "title": "Iran zabranio tankerima pristajanje u Persijskom i Omanskom zalivu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -81,7 +87,8 @@
   "Brent Crude Oil Last Day Financial Futures (BZ=F)",
   "Cene dizela i benzina i dalje pod kontrolom države: Uredba produžena do kraja januara",
   "Vlada Srbije produžila privremeno smanjenje akciza na derivate nafte do 17. januara",
-  "Iran zabranio tankerima pristajanje na naftne terminale u Persijskom i Omanskom zalivu"
+  "Iran zabranio tankerima pristajanje na naftne terminale u Persijskom i Omanskom zalivu",
+  "Iran zabranio tankerima pristajanje u Persijskom i Omanskom zalivu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -130,6 +137,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": -1000,
- "boost": 1.1
+ "novo_od_pisanja": -999,
+ "boost": 1.18
 }
