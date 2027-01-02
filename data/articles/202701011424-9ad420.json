@@ -44,7 +44,7 @@
   "koliko snega će pasti u beogradu"
  ],
  "published": "2027-01-01T13:24:26.591036+00:00",
- "updated": "2027-01-01T21:25:01.212651+00:00",
+ "updated": "2027-01-02T06:22:39.969685+00:00",
  "sources": [
   {
    "name": "N1",
@@ -87,6 +87,12 @@
    "url": "https://www.espreso.co.rs/vesti/drustvo/1637921/30-cm-snega-ce-pasti-u-brdsko-planinskim-predelima-srbije",
    "title": "Stiže jaka vejavica, u ovom delu Srbije pasti do 30 cm snega: Zima pokazuje zube, biće prava ledara",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/drustvo/1637870/u-srbiji-danas-oblacno-i-vetrovito-ali-temperatura-ide-i-do-18-stepeni-od-nedelje-se-sve-menja",
+   "title": "U SRBIJI DANAS OBLAČNO I VETROVITO, ALI TEMPERATURA IDE I DO 18 STEPENI\": Od nedelje se sve menja!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -96,7 +102,8 @@
   "RHMZ najavljuje snežne padavine u ponedeljak i utorak",
   "I to je to – RHMZ je upalio meteorološko upozorenje FOTO",
   "Od 18 stepeni do snega: Stiže vejavica, Srbiju čeka desetak, lokalno i 30 cm pokrivača",
-  "Stiže jaka vejavica, u ovom delu Srbije pasti do 30 cm snega: Zima pokazuje zube, biće prava ledara"
+  "Stiže jaka vejavica, u ovom delu Srbije pasti do 30 cm snega: Zima pokazuje zube, biće prava ledara",
+  "U SRBIJI DANAS OBLAČNO I VETROVITO, ALI TEMPERATURA IDE I DO 18 STEPENI\": Od nedelje se sve menja!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -131,6 +138,6 @@
    }
   }
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
