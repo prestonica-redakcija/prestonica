@@ -35,7 +35,7 @@
   "nove cene cigareta"
  ],
  "published": "2027-01-01T20:04:27.667484+00:00",
- "updated": "2027-01-02T00:10:18.993604+00:00",
+ "updated": "2027-01-02T09:36:46.094482+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -48,11 +48,18 @@
    "url": "https://biznis.telegraf.rs/info-biz/4462090-crna-gora-od-danas-vece-akcize-na-cigarete-minimalna-11265-evra-za-1000-komada",
    "title": "Crna Gora: Od danas veće akcize na cigarete, minimalna 112,65 evra za 1.000 komada",
    "spektar": "vlast"
+  },
+  {
+   "name": "B92",
+   "url": "https://www.b92.net/biz/region/vesti/298542/od-danas-vece-akcize-na-cigarete-u-crnoj-gori/vest",
+   "title": "Povećane akcize na cigarete: Minimalno 112,65 evra za 1.000 komada",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Crna Gora: Od danas veće akcize na cigarete, minimalna 112,65 evra za 1.000 komada",
-  "Crna Gora: Od danas veće akcize na cigarete, minimalna 112,65 evra za 1.000 komada"
+  "Crna Gora: Od danas veće akcize na cigarete, minimalna 112,65 evra za 1.000 komada",
+  "Povećane akcize na cigarete: Minimalno 112,65 evra za 1.000 komada"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
