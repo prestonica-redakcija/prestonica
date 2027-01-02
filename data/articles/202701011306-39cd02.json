@@ -42,7 +42,7 @@
   "evroliga barselona trener"
  ],
  "published": "2027-01-01T12:06:32.415816+00:00",
- "updated": "2027-01-02T11:21:21.563075+00:00",
+ "updated": "2027-01-02T11:36:20.294715+00:00",
  "sources": [
   {
    "name": "B92",
@@ -253,6 +253,30 @@
    "url": "https://www.b92.net/sport/fudbal/vesti/298620/dejan-stankovic-potpisao-za-pizu/vest",
    "title": "Zvanično: Dejan Stanković ima novi klub",
    "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/sport/fudbal/311373/dejan-stankovic-novi-trener-fudbalera-pize/vest",
+   "title": "Dejan Stanković novi trener fudbalera Pize",
+   "spektar": "centar"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/sport/fudbal/1637964/dejan-stankovic-zvanicno-preuzeo-pizu-ceka-ga-sin-legende-italije-i-jedan-iskusni-lisac",
+   "title": "Dejan Stanković zvanično preuzeo Pizu: Čeka ga sin legende Italije i jedan iskusni lisac",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Večernje novosti",
+   "url": "https://www.novosti.rs/sport/fudbal/1686313/stankovic-ipak-vraca-italiju",
+   "title": "Stanković se (ipak) vraća u Italiju!",
+   "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/evroliga-kosarka/vesti-evroliga/4462317-kosarkasi-hapoela-evakuisani-nakon-novih-sukoba-izraela-i-irana",
+   "title": "Košarkaši Hapoela evakuisani nakon novih sukoba Izraela i Irana",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -290,7 +314,11 @@
   "Italija kao sudbina, Stanković zvanično u Pizi",
   "VELEOBRT: Dejan Stanković ima novi klub!",
   "Saga je konačno završena: Dejan Stanković se vratio u Italiju",
-  "Zvanično: Dejan Stanković ima novi klub"
+  "Zvanično: Dejan Stanković ima novi klub",
+  "Dejan Stanković novi trener fudbalera Pize",
+  "Dejan Stanković zvanično preuzeo Pizu: Čeka ga sin legende Italije i jedan iskusni lisac",
+  "Stanković se (ipak) vraća u Italiju!",
+  "Košarkaši Hapoela evakuisani nakon novih sukoba Izraela i Irana"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -326,6 +354,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": 23,
+ "novo_od_pisanja": 27,
  "boost": 1.6
 }
