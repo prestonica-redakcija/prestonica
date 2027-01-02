@@ -39,7 +39,7 @@
   "nezaposlenost srbija 7,7 odsto"
  ],
  "published": "2027-01-01T10:34:52.841592+00:00",
- "updated": "2027-01-01T18:48:40.989548+00:00",
+ "updated": "2027-01-02T01:09:57.002754+00:00",
  "sources": [
   {
    "name": "B92",
@@ -88,6 +88,12 @@
    "url": "https://www.telegraf.rs/vesti/jugosfera/4462042-jako-nevreme-stize-u-crnu-goru-od-pljuskova-gromova-i-olujnog-vetra-do-mecave-i-snega",
    "title": "Jako nevreme stiže u Crnu Goru: Od pljuskova, gromova i olujnog vetra do mećave i snega",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://biznis.telegraf.rs/info-biz/4462128-sinisa-mali-na-racunu-budzeta-srbije-poslednjeg-dana-2026-bilo-3523-milijardi-dinara",
+   "title": "Siniša Mali: \"Na računu budžeta Srbije poslednjeg dana 2026. bilo 352,3 milijardi dinara\"",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -98,7 +104,8 @@
   "Mali: Na računu budžeta Srbije poslednjeg dana 2026. bilo 352,3 milijardi dinara",
   "Crna Gora: Zastave na pola koplja",
   "Stiže žestoko nevreme u region i Crnu Goru! Prete grmljavinske oluje, jaki pljuskovi, mećave, poplave i bujice",
-  "Jako nevreme stiže u Crnu Goru: Od pljuskova, gromova i olujnog vetra do mećave i snega"
+  "Jako nevreme stiže u Crnu Goru: Od pljuskova, gromova i olujnog vetra do mećave i snega",
+  "Siniša Mali: \"Na računu budžeta Srbije poslednjeg dana 2026. bilo 352,3 milijardi dinara\""
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -131,6 +138,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 3,
- "boost": 1.24
+ "novo_od_pisanja": 4,
+ "boost": 1.32
 }
