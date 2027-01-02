@@ -55,17 +55,18 @@
  "hidden": false,
  "score_at_pub": 1.927,
  "image": {
-  "src": "foto/beograd-neboderi.jpg",
-  "credit": "Pexels / Nikola Kojević",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Zlatibor_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons / Grati / CC0",
   "ilustracija": true,
-  "local": true,
-  "alt": "Zlatibor do kraja novembra premašio ukupan broj noćenja iz cele 2025. godine",
+  "local": false,
+  "link": "https://commons.wikimedia.org/wiki/File:Zlatibor_landscape.jpg",
+  "alt": "Pejzaž Zlatibora",
   "fokus": null,
   "kvalitet": {
    "ok": true,
-   "w": 1400,
-   "h": 2100,
-   "ostrina": 3998.4,
+   "w": 1280,
+   "h": 1246,
+   "ostrina": 1570.5,
    "razlog": ""
   }
  },
@@ -76,5 +77,6 @@
   "t": "2027-01-02T02:10:46.728229+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
