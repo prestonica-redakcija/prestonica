@@ -39,7 +39,7 @@
   "nova uredba o klasifikaciji delatnosti"
  ],
  "published": "2027-01-01T11:51:09.769038+00:00",
- "updated": "2027-01-01T21:07:35.485920+00:00",
+ "updated": "2027-01-02T14:10:24.989134+00:00",
  "sources": [
   {
    "name": "Insajder",
@@ -58,12 +58,19 @@
    "url": "https://www.danas.rs/vesti/ekonomija/apr-od-danas-u-srbiji-svi-privredni-subjekti-moraju-da-primenjuju-nove-sifre-delatnosti/",
    "title": "APR: Od danas u Srbiji svi privredni subjekti moraju da primenjuju nove šifre delatnosti",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/apr-od-petka-svi-privredni-subjekti-u-srbiji-moraju-da-primenjuju-nove-sifre-delatnosti",
+   "title": "APR: Od petka svi privredni subjekti u Srbiji moraju da primenjuju nove šifre delatnosti",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Nova klasifikacija i promena šifre delatnosti od 1. januara: Šta privrednici moraju da provere na sajtu APR-a i do kada je moguća besplatna izmena",
   "APR: Od danas u Srbiji svi privredni subjekti moraju da primenjuju nove šifre delatnosti",
-  "APR: Od danas u Srbiji svi privredni subjekti moraju da primenjuju nove šifre delatnosti"
+  "APR: Od danas u Srbiji svi privredni subjekti moraju da primenjuju nove šifre delatnosti",
+  "APR: Od petka svi privredni subjekti u Srbiji moraju da primenjuju nove šifre delatnosti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -91,6 +98,6 @@
   "n": 4,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
