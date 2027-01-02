@@ -8286,7 +8286,9 @@
   "https://www.telegraf.rs/sport/fudbal/4462055-ismail-maiga-otisao-u-mls-iz-cukarickog": "2027-01-02T01:24:45.553893+00:00",
   "https://www.tanjug.rs/svet/politika/311287/ministarstvo-odbrane-isteklo-novogodisnje-primirje-izmedu-ukrajine-i-rusije-sledece-za-bozic/vest": "2027-01-02T01:24:45.553893+00:00",
   "https://insajder.net/prenosimo/isteklo-novogodisnje-primirje-izmedu-rusije-i-ukrajine": "2027-01-02T01:24:45.553893+00:00",
-  "https://www.espreso.co.rs/svet/planeta/1637941/projektili-uleteli-u-prostor-jos-jedne-bliskoistocno-zemlje": "2027-01-02T01:39:40.352532+00:00"
+  "https://www.espreso.co.rs/svet/planeta/1637941/projektili-uleteli-u-prostor-jos-jedne-bliskoistocno-zemlje": "2027-01-02T01:39:40.352532+00:00",
+  "https://www.b92.net/info/svet/298535/napadi-na-dva-tankera-kod-omana-prijavljena-eksplozija-i-projektil-u-moru/vest": "2027-01-02T01:54:47.429237+00:00",
+  "https://www.telegraf.rs/vesti/svet/4462165-novo-oglasavanje-trampa-veoma-uspesan-napad-na-iran": "2027-01-02T01:54:47.429237+00:00"
  },
  "telegram_offset": 0,
  "pins": {
@@ -8294,12 +8296,6 @@
  },
  "fokus": [],
  "runs": [
-  {
-   "vreme": "2027-01-01T10:30+00:00",
-   "novih": 5,
-   "ukupno": 19210,
-   "sekundi": 717.3
-  },
   {
    "vreme": "2027-01-01T10:46+00:00",
    "novih": 9,
@@ -8653,6 +8649,12 @@
    "novih": 0,
    "ukupno": 19467,
    "sekundi": 567.5
+  },
+  {
+   "vreme": "2027-01-02T02:01+00:00",
+   "novih": 0,
+   "ukupno": 19467,
+   "sekundi": 392.7
   }
  ],
  "licnosti_foto": {
@@ -9294,27 +9296,6 @@
    "skip": false,
    "viewers": null,
    "slug": "vozom-pola-sata-oni-su-isli-2-dana-peske-beograd-novi-sad-un7i3rsji-y"
-  },
-  {
-   "id": "p4C-idLVBMs",
-   "title": "Ko kontroliše zaštitu od požara na EXPO? Pitanje i odgovor",
-   "naslov": "Ko kontroliše zaštitu od požara na EXPO? Pitanje i odgovor",
-   "kanal": "Prestonica",
-   "published": "2026-12-31T13:49:23+00:00",
-   "thumb": "https://i.ytimg.com/vi/p4C-idLVBMs/maxresdefault.jpg",
-   "live": "none",
-   "nas": true,
-   "rubrika": "politika",
-   "opis": "EXPO i zaštita od požara: „Bilo je par negativnih rešenja“",
-   "tekst": [
-    "EXPO i zaštita od požara: „Bilo je par negativnih rešenja“",
-    "Građevinski inženjer Nikola Gažo pitao je da li je za svaki objekat na EXPO sprovedena kontrola izvedenih radova. Milan Vasović, načelnik Uprave za vanredne situacije u Beogradu, odgovara: saglasnosti na projekte date su za sedam objekata, tek kada su primedbe ispravljene. Za tehnički nadzor i prijem kaže da Uprava po zakonu nije nadležna.",
-    "Izvor: Narodna skupština RS, zvaničan prenos, 29. decembar 2026."
-   ],
-   "spektar": "centar",
-   "skip": false,
-   "viewers": null,
-   "slug": "ko-kontrolise-zastitu-od-pozara-na-expo-pitanje-i-odgovor-p4c-idlvbms"
   },
   {
    "id": "gJkV9RaZ4fs",
@@ -10780,6 +10761,27 @@
     "studentska borba"
    ],
    "slug": "radomir-saicic-studentska-borba-nas-je-dovela-dovde-bz-1wcactqw"
+  },
+  {
+   "id": "p4C-idLVBMs",
+   "title": "Ko kontroliše zaštitu od požara na EXPO? Pitanje i odgovor",
+   "naslov": "Ko kontroliše zaštitu od požara na EXPO? Pitanje i odgovor",
+   "kanal": "Prestonica",
+   "published": "2026-12-31T13:49:23+00:00",
+   "thumb": "https://i.ytimg.com/vi/p4C-idLVBMs/maxresdefault.jpg",
+   "live": "none",
+   "nas": true,
+   "rubrika": "politika",
+   "opis": "EXPO i zaštita od požara: „Bilo je par negativnih rešenja“",
+   "tekst": [
+    "EXPO i zaštita od požara: „Bilo je par negativnih rešenja“",
+    "Građevinski inženjer Nikola Gažo pitao je da li je za svaki objekat na EXPO sprovedena kontrola izvedenih radova. Milan Vasović, načelnik Uprave za vanredne situacije u Beogradu, odgovara: saglasnosti na projekte date su za sedam objekata, tek kada su primedbe ispravljene. Za tehnički nadzor i prijem kaže da Uprava po zakonu nije nadležna.",
+    "Izvor: Narodna skupština RS, zvaničan prenos, 29. decembar 2026."
+   ],
+   "spektar": "centar",
+   "skip": false,
+   "viewers": null,
+   "slug": "ko-kontrolise-zastitu-od-pozara-na-expo-pitanje-i-odgovor-p4c-idlvbms"
   },
   {
    "id": "qe9MVyvBBAg",
@@ -12283,23 +12285,23 @@
    },
    "veceivan": {
     "since_id": "2138588680872993248",
-    "t": 1798850444.6315713
+    "t": 1798854912.643632
    },
    "rnsaicic": {
     "since_id": null,
-    "t": 1798850444.6315713
+    "t": 1798854912.643632
    },
    "brankoruzicsps": {
     "since_id": null,
-    "t": 1798850444.6315713
+    "t": 1798854912.643632
    },
    "repjoewilson": {
-    "since_id": "2139026836285792389",
-    "t": 1798850444.6315713
+    "since_id": "2139162599560241503",
+    "t": 1798854912.643632
    },
    "jugoslavcosic": {
     "since_id": "2135778113749500332",
-    "t": 1798850444.6315713
+    "t": 1798854912.643632
    },
    "tvnova_s": {
     "since_id": "2139059911086469369",
@@ -12323,7 +12325,7 @@
    },
    "nastraninaroda": {
     "since_id": "2139127103144505390",
-    "t": 1798850444.6315713
+    "t": 1798854912.643632
    },
    "bcenzure": {
     "since_id": "2139029879223959731",
@@ -12480,6 +12482,19 @@
     "rubrika": "svet",
     "tema": "SAD i Izrael napali Iran, Teheran uzvraća raketama",
     "vest": "202701012104-ed1d33"
+   },
+   {
+    "id": "2139162599560241503",
+    "x": "RepJoeWilson",
+    "ime": "Joe Wilson",
+    "grupa": "",
+    "uloga": "",
+    "text": "For 48 years the Iranian dictatorship has been at war with America, murdering Americans and outwardly proclaiming Death to America and the West. The regime continues testing and launching ballistic missiles used to attack American and ally bases, proliferating terrorism, and",
+    "published": "2027-01-02T00:51:22.000+00:00",
+    "lajk": 1029,
+    "prikazi": true,
+    "rubrika": "svet",
+    "tema": "Joe Wilson o iranskom režimu, raketama i terorizmu"
    },
    {
     "id": "2139157227361448166",
@@ -24066,22 +24081,6 @@
     "rubrika": "svet",
     "tema": "Ironičan komentar napada SAD na Havanu i domaćih nabavki dronova",
     "vest": "202612282241-e413aa"
-   },
-   {
-    "id": "2137686315802173765",
-    "x": "LaziDetektor",
-    "ime": "DETEKTOR LAŽI",
-    "grupa": "",
-    "uloga": "",
-    "text": "Podržavalac 'Studentske liste' i lobista za nezavisno Kosovo, najavljuje GRAĐANSKI RAT U SRBIJI! https://t.co/ETrBU4hA0P",
-    "published": "2026-12-28T23:05:08.000+00:00",
-    "lajk": 1,
-    "slike": [
-     "https://pbs.twimg.com/media/HaqWXw-W0AAsfua.jpg"
-    ],
-    "prikazi": true,
-    "rubrika": "politika",
-    "tema": "Najava građanskog rata u Srbiji, napad na podržavaoca Studentske liste"
    }
   ],
   "pratim": [
@@ -83406,7 +83405,7 @@
   "yt": "_qclbaqfwQ8",
   "live": "none",
   "naslov": "Četvrta sednica Odbora za dijasporu i Srbe u regionu 30.12.2026.",
-  "provereno": "2027-01-02T01:41:09.491093+00:00",
+  "provereno": "2027-01-02T01:56:09.793381+00:00",
   "uzivo_t": "2026-11-25T10:55:24.531039+00:00",
   "nedostupan": false,
   "objavljen": "2026-12-30T15:21:13+00:00",
