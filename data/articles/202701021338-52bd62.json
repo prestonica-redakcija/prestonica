@@ -36,7 +36,7 @@
   "apel vozačima sneg"
  ],
  "published": "2027-01-02T12:38:08.440460+00:00",
- "updated": "2027-01-02T12:38:08.440460+00:00",
+ "updated": "2027-01-02T12:55:20.712633+00:00",
  "sources": [
   {
    "name": "N1",
@@ -61,13 +61,20 @@
    "url": "https://nova.rs/vesti/drustvo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina/",
    "title": "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/311370/putevi-srbije-apel-na-oprez-u-saobracaju-zbog-najavljenih-obilnih-padavina/vest",
+   "title": "Putevi Srbije: Apel na oprez u saobraćaju zbog najavljenih obilnih padavina",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
   "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
   "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
-  "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina"
+  "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+  "Putevi Srbije: Apel na oprez u saobraćaju zbog najavljenih obilnih padavina"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -78,7 +85,14 @@
   "ilustracija": true,
   "local": true,
   "alt": "Putevi Srbije apeluju na vozače na oprez zbog snega i obilnih padavina u nedelju i ponedeljak",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1067,
+   "ostrina": 3179.5,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
@@ -87,5 +101,7 @@
   "t": "2027-01-02T12:41:59.360754+00:00",
   "n": 1,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

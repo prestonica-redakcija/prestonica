@@ -37,17 +37,24 @@
   "registracija hibridnih i električnih vozila porez"
  ],
  "published": "2027-01-01T12:23:00.654557+00:00",
- "updated": "2027-01-01T12:23:00.654557+00:00",
+ "updated": "2027-01-02T12:55:20.712633+00:00",
  "sources": [
   {
    "name": "Kurir",
    "url": "https://www.kurir.rs/zabava/auto/10208445/registracija-automobila-2027-godine-ko-placa-manji-porez-od-1-januara",
    "title": "Od danas važe nove cene poreza pri registraciji, a ove 4 grupe plaćaće manje nego prošle godine",
    "spektar": "vlast"
+  },
+  {
+   "name": "Espreso",
+   "url": "https://www.espreso.co.rs/vesti/ekonomija/1637972/stigle-nove-cene-registracije-automobila-2027",
+   "title": "NOVE CENE POREZA ZA REGISTRACIJU: 4 grupe vozača ove godine prolaze jeftinije – proverite da li ste među njima!",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Od danas važe nove cene poreza pri registraciji, a ove 4 grupe plaćaće manje nego prošle godine"
+  "Od danas važe nove cene poreza pri registraciji, a ove 4 grupe plaćaće manje nego prošle godine",
+  "NOVE CENE POREZA ZA REGISTRACIJU: 4 grupe vozača ove godine prolaze jeftinije – proverite da li ste među njima!"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -83,5 +90,7 @@
    }
   }
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
