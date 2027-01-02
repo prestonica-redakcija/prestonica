@@ -9,7 +9,7 @@
   "Najjače padavine očekuju se od nedelje uveče do ponedeljka posle podne: od Kosova i Metohije i Raškog okruga, preko Topličkog i Rasinskog okruga, Šumadije i Pomoravlja, do Banata, Braničevskog i Borskog okruga. Za 24 sata može da padne od 20 do 50 milimetara, lokalno i više.",
   "Beograd: kiša prelazi u sneg u noći između nedelje i ponedeljka. U Lazarevcu, Barajevu, Sopotu, Mladenovcu i Grockoj očekuje se od 10 do 20 centimetara, naročito oko Avale i Kosmaja. U ostalim gradskim opštinama biće ga manje.",
   "Na zapadu i jugozapadu Srbije kiša prelazi u vlažan sneg već u nedelju uveče, a u ostalim krajevima tokom noći. Van najugroženijeg pojasa očekuje se manji snežni pokrivač.",
-  "Putevi Srbije pozvali su vozače na oprez zbog najavljenih padavina, a RHMZ savetuje dodatnu pažnju u saobraćaju. Ko u ponedeljak ujutru kreće na posao ili na put, treba da računa na sneg na kolovozu.",
+  "Putevi Srbije pozvali su vozače da prilagode brzinu i da bez zimske opreme ne kreću na put, a RHMZ savetuje dodatnu pažnju u saobraćaju. Ko u ponedeljak ujutru kreće na posao ili na put, treba da računa na sneg na kolovozu.",
   "Ovo upozorenje je strože od najave koju je RHMZ dao ranije: tada je za Beograd najavljivao pet do 10 centimetara, a za centralnu Srbiju do pet.",
   "Meteorolog Ivan Ristić daje više brojke od RHMZ-a: prema njegovom modelu, u većem delu Srbije moglo bi da padne od 10 do 25 centimetara, a na zapadu, jugozapadu i na planinama od 25 do 40. To je prognoza jednog modela, a ne zvanična najava, prenosi Espreso.",
   "Sreda, Badnji dan, biće uglavnom suva. U četvrtak, na Božić, kratkotrajno će otopliti, a uveče se na severu očekuje kiša, prema ranijoj najavi RHMZ-a.",
@@ -43,7 +43,7 @@
   "prognoza za badnji dan"
  ],
  "published": "2027-01-02T09:29:19.990919+00:00",
- "updated": "2027-01-02T13:55:26.182390+00:00",
+ "updated": "2027-01-02T15:25:16.957202+00:00",
  "sources": [
   {
    "name": "Nova",
@@ -110,6 +110,48 @@
    "url": "https://sportklub.rs/fudbal/serie-a/kaljari-preokretom-do-pobede-za-pocetak-godine/",
    "title": "Kaljari preokretom do pobede za početak godine",
    "spektar": "centar"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/vesti/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina/",
+   "title": "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina/",
+   "title": "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Insajder",
+   "url": "https://insajder.net/prenosimo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina",
+   "title": "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Nova",
+   "url": "https://nova.rs/vesti/drustvo/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina/",
+   "title": "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/311370/putevi-srbije-apel-na-oprez-u-saobracaju-zbog-najavljenih-obilnih-padavina/vest",
+   "title": "Putevi Srbije: Apel na oprez u saobraćaju zbog najavljenih obilnih padavina",
+   "spektar": "centar"
+  },
+  {
+   "name": "Tanjug",
+   "url": "https://www.tanjug.rs/srbija/drustvo/311414/putevi-srbije-oprez-zbog-obilnih-padavina-u-noci-izmedu-nedelje-i-ponedeljka/vest",
+   "title": "Putevi Srbije: Oprez zbog obilnih padavina u noći između nedelje i ponedeljka",
+   "spektar": "centar"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/vesti/srbija/4462419-putevi-srbije-apeluju-na-vozace-stizu-obilne-padavine-i-sneg-na-snazi-treci-stepen-pripravnosti",
+   "title": "Putevi Srbije apeluju na vozače: Stižu obilne padavine i sneg, na snazi treći stepen pripravnosti",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -123,7 +165,14 @@
   "RHMZ izdao upozorenje na obilne padavine sutra i u ponedeljak",
   "RHMZ izdao upozorenje na obilne padavine sutra i u ponedeljak",
   "RHMZ IZDAO TRI HITNA UPOZORENJA: Stižu obilne padavine i sneg, na udaru i Beograd! Evo šta nas čeka narednih dana",
-  "Kaljari preokretom do pobede za početak godine"
+  "Kaljari preokretom do pobede za početak godine",
+  "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+  "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+  "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+  "Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina",
+  "Putevi Srbije: Apel na oprez u saobraćaju zbog najavljenih obilnih padavina",
+  "Putevi Srbije: Oprez zbog obilnih padavina u noći između nedelje i ponedeljka",
+  "Putevi Srbije apeluju na vozače: Stižu obilne padavine i sneg, na snazi treći stepen pripravnosti"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -156,5 +205,5 @@
  },
  "novo_od_pisanja": -997,
  "boost": 1.34,
- "prepisano": "2027-01-02T12:30:02.512607+00:00"
+ "prepisano": "2027-01-02T15:25:16.957202+00:00"
 }
