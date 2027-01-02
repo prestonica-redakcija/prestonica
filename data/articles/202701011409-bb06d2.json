@@ -45,17 +45,24 @@
   "kosovo srbi vesti danas"
  ],
  "published": "2027-01-01T13:09:31.626059+00:00",
- "updated": "2027-01-01T13:09:31.626059+00:00",
+ "updated": "2027-01-02T11:06:23.558732+00:00",
  "sources": [
   {
    "name": "KoSSev",
    "url": "https://kossev.info/kosovski-savez-institucije-moraju-da-sluze-gradjanima-a-ne-da-budu-sredstvo-demonstracije-politicke-moci/",
    "title": "Kosovski savez: Institucije moraju da služe građanima, a ne da budu sredstvo demonstracije političke moći",
    "spektar": "centar"
+  },
+  {
+   "name": "Kosovo Online",
+   "url": "https://www.kosovo-online.com/multimedija/foto/foto-kurti-otvorio-policijsku-stanicu-u-zubinom-potoku-policija-radi-za-sve",
+   "title": "(Foto) Kurti otvorio policijsku stanicu u Zubinom Potoku: Policija radi za sve građane",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
-  "Kosovski savez: Institucije moraju da služe građanima, a ne da budu sredstvo demonstracije političke moći"
+  "Kosovski savez: Institucije moraju da služe građanima, a ne da budu sredstvo demonstracije političke moći",
+  "(Foto) Kurti otvorio policijsku stanicu u Zubinom Potoku: Policija radi za sve građane"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -84,5 +91,7 @@
   "n": 4,
   "info": {}
  },
- "zakljucano": true
+ "zakljucano": true,
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }
