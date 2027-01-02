@@ -45,7 +45,7 @@
   "partizan zdravstveni bilten"
  ],
  "published": "2027-01-02T14:58:36.220353+00:00",
- "updated": "2027-01-02T14:58:36.220353+00:00",
+ "updated": "2027-01-02T15:15:33.596580+00:00",
  "sources": [
   {
    "name": "B92",
@@ -64,12 +64,19 @@
    "url": "https://www.telegraf.rs/sport/kosarka/4462416-partizan-objavio-lose-vesti-za-pocetak-godine-povredio-se-olmen-6-kosarkasa-van-tima",
    "title": "Partizan objavio loše vesti za početak godine, povredio se Olmen, čak 6 košarkaša van tima",
    "spektar": "vlast"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258711-kosarkas-partizana-kajl-olmen-doziveo-povredu-zadnje-loze",
+   "title": "Košarkaš Partizana Kajl Olmen doživeo povredu zadnje lože",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Problem za Partizan – povredio se Olmen",
   "Olmen se povredio, Partizan bez šestorice u Podgorici",
-  "Partizan objavio loše vesti za početak godine, povredio se Olmen, čak 6 košarkaša van tima"
+  "Partizan objavio loše vesti za početak godine, povredio se Olmen, čak 6 košarkaša van tima",
+  "Košarkaš Partizana Kajl Olmen doživeo povredu zadnje lože"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -81,14 +88,23 @@
   "local": true,
   "link": "https://commons.wikimedia.org/wiki/File:Beogradska_arena_-_panoramio_(1).jpg",
   "alt": "Partizan bez šestorice košarkaša u Podgorici, povredio se Kajl Olmen",
-  "fokus": null
+  "fokus": null,
+  "kvalitet": {
+   "ok": true,
+   "w": 1600,
+   "h": 1200,
+   "ostrina": 4010.9,
+   "razlog": ""
+  }
  },
  "mediji": {
   "glavni": "",
   "ceo": "",
   "dodatno": [],
-  "t": "2027-01-02T15:02:19.346578+00:00",
-  "n": 1,
+  "t": "2027-01-02T15:18:43.387503+00:00",
+  "n": 2,
   "info": {}
- }
+ },
+ "novo_od_pisanja": 1,
+ "boost": 1.08
 }

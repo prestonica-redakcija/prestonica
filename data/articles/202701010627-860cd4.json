@@ -42,7 +42,7 @@
   "crvena zvezda vesti danas"
  ],
  "published": "2027-01-01T05:27:00.297306+00:00",
- "updated": "2027-01-02T05:38:11.640939+00:00",
+ "updated": "2027-01-02T15:15:33.596580+00:00",
  "sources": [
   {
    "name": "Sport Klub",
@@ -115,6 +115,12 @@
    "url": "https://www.novosti.rs/sport/fudbal/1686207/sparta-predstavila-badja-igrac-odmah-vratio-beograd",
    "title": "Sparta predstavila Bađa: Igrač se odmah vratio u Beograd",
    "spektar": "vlast"
+  },
+  {
+   "name": "Telegraf",
+   "url": "https://www.telegraf.rs/sport/kosarka/4462427-zvezda-ostala-bez-monekea-i-nvore",
+   "title": "Zvezda ostala bez Monekea i Nvore",
+   "spektar": "vlast"
   }
  ],
  "source_titles": [
@@ -129,7 +135,8 @@
   "Zvezda za Novu godinu dobila dobila 3,5 miliona evra: Otišao igrač koji se najavljivao kao veliko pojačanje",
   "\"Srećna Nova godina, Mahmudu Bađo je potpisao\": Česi u ponoć objavili transfer sa Crvenom zvezdom",
   "Bađo potpisao za Spartu pa se vratio u Beograd",
-  "Sparta predstavila Bađa: Igrač se odmah vratio u Beograd"
+  "Sparta predstavila Bađa: Igrač se odmah vratio u Beograd",
+  "Zvezda ostala bez Monekea i Nvore"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -164,5 +171,6 @@
   "info": {}
  },
  "zakljucano": true,
- "novo_od_pisanja": -1000
+ "novo_od_pisanja": -999,
+ "boost": 1.08
 }
