@@ -34,7 +34,7 @@
   "barič krovovi najlon"
  ],
  "published": "2027-01-01T14:25:36.424016+00:00",
- "updated": "2027-01-01T16:28:22.466532+00:00",
+ "updated": "2027-01-02T09:21:57.134045+00:00",
  "sources": [
   {
    "name": "Tanjug",
@@ -53,12 +53,19 @@
    "url": "https://www.tanjug.rs/srbija/drustvo/311212/gradani-barica-nastavljaju-obnovu-svojih-domova-tokom-prvog-dana-nove-godine/vest",
    "title": "Građani Bariča nastavljaju obnovu svojih domova tokom prvog dana nove godine",
    "spektar": "centar"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/vesti/drustvo/u-baricu-se-nastavlja-popravka-kuca/",
+   "title": "U Bariču se nastavlja popravka kuća",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "Građani Bariča nastavljaju obnovu svojih domova tokom prvog dana nove godine",
   "Nema predaha u Bariču! Vredni građani nastavljaju obnovu svojih domova tokom prvog dana nove godine",
-  "Građani Bariča nastavljaju obnovu svojih domova tokom prvog dana nove godine"
+  "Građani Bariča nastavljaju obnovu svojih domova tokom prvog dana nove godine",
+  "U Bariču se nastavlja popravka kuća"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -96,6 +103,6 @@
    }
   }
  },
- "novo_od_pisanja": 2,
- "boost": 1.16
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
