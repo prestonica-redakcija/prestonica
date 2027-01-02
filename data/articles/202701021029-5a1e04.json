@@ -42,7 +42,7 @@
   "kada su izbori u beogradu"
  ],
  "published": "2027-01-02T09:29:19.990919+00:00",
- "updated": "2027-01-02T09:29:19.990919+00:00",
+ "updated": "2027-01-02T10:06:52.390289+00:00",
  "sources": [
   {
    "name": "N1",
@@ -73,6 +73,12 @@
    "url": "https://www.danas.rs/vesti/politika/milenko-jovanov-hapsenje-sapica-sns-izbori/",
    "title": "Milenko Jovanov (SNS): Šapić uhapšen zato što se Studentska lista priprema za izbore u aprilu",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Beta",
+   "url": "https://beta.rs/content/258694-nestorovic-ekoloski-ustanak-vanredni-izbori-u-beogradu-su-potrebni",
+   "title": "Nestorović (Ekološki ustanak): Vanredni izbori u Beogradu su potrebni",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
@@ -80,7 +86,8 @@
   "Nestorović (Ekološki ustanak): Vanredni izbori u Beogradu su potrebni",
   "Milivojević: Sve lokalne izbore održati istovremeno, uključujući i u Beogradu",
   "Milivojević (DS): Sve lokalne izbore održati istovremeno, uključujući i u Beogradu",
-  "Milenko Jovanov (SNS): Šapić uhapšen zato što se Studentska lista priprema za izbore u aprilu"
+  "Milenko Jovanov (SNS): Šapić uhapšen zato što se Studentska lista priprema za izbore u aprilu",
+  "Nestorović (Ekološki ustanak): Vanredni izbori u Beogradu su potrebni"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -130,6 +137,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": -1000,
- "boost": 1.1
+ "novo_od_pisanja": -999,
+ "boost": 1.18
 }

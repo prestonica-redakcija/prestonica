@@ -44,7 +44,7 @@
   "penzije povećanje 7,5 odsto"
  ],
  "published": "2027-01-01T06:41:39.210157+00:00",
- "updated": "2027-01-01T10:04:08.772971+00:00",
+ "updated": "2027-01-02T10:06:52.390289+00:00",
  "sources": [
   {
    "name": "N1",
@@ -57,11 +57,18 @@
    "url": "https://www.danas.rs/bbc-news-serbian/srbija-od-1-januara-na-privremenom-finansiranju/",
    "title": "Srbija od 1. januara na privremenom finansiranju",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Nova ekonomija",
+   "url": "https://novaekonomija.rs/vesti-iz-zemlje/od-spora-oko-marzi-do-pada-alta-banke-ekonomski-dogadjaji-koji-su-obelezili-2026-godinu",
+   "title": "Od spora oko marži do pada Alta banke: Ekonomski događaji koji su obeležili 2026. godinu",
+   "spektar": "centar"
   }
  ],
  "source_titles": [
   "Najvažniji ekonomski događaji u Srbiji u 2026. godini: Stečaj Alta banke, NIS i dalje pod sankcijama SAD...",
-  "Srbija od 1. januara na privremenom finansiranju"
+  "Srbija od 1. januara na privremenom finansiranju",
+  "Od spora oko marži do pada Alta banke: Ekonomski događaji koji su obeležili 2026. godinu"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -100,6 +107,6 @@
   }
  },
  "zakljucano": true,
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 2,
+ "boost": 1.16
 }
