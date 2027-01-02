@@ -40,7 +40,7 @@
   "amerika napustila unesco"
  ],
  "published": "2027-01-02T13:55:26.182390+00:00",
- "updated": "2027-01-02T14:10:24.989134+00:00",
+ "updated": "2027-01-02T14:27:08.031736+00:00",
  "sources": [
   {
    "name": "Beta",
@@ -53,11 +53,25 @@
    "url": "https://nova.rs/vesti/svet/sjedinjene-americke-drzave-zvanicno-izasle-iz-unesco/",
    "title": "Sjedinjene Američke Države zvanično izašle iz UNESCO",
    "spektar": "opozicija"
+  },
+  {
+   "name": "Danas",
+   "url": "https://www.danas.rs/svet/sad-zvanicno-izasle-iz-unesco/",
+   "title": "SAD zvanično izašle iz UNESCO",
+   "spektar": "opozicija"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/svet/sad-zvanicno-izasle-iz-unesco/",
+   "title": "SAD zvanično izašle iz UNESCO",
+   "spektar": "opozicija"
   }
  ],
  "source_titles": [
   "SAD zvanično izašle iz UNESCO",
-  "Sjedinjene Američke Države zvanično izašle iz UNESCO"
+  "Sjedinjene Američke Države zvanično izašle iz UNESCO",
+  "SAD zvanično izašle iz UNESCO",
+  "SAD zvanično izašle iz UNESCO"
  ],
  "author": "Redakcija Prestonice",
  "hidden": false,
@@ -85,6 +99,6 @@
   "n": 2,
   "info": {}
  },
- "novo_od_pisanja": 1,
- "boost": 1.08
+ "novo_od_pisanja": 3,
+ "boost": 1.24
 }
