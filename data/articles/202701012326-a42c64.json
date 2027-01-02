@@ -74,20 +74,12 @@
  "hidden": false,
  "score_at_pub": 3.567,
  "image": {
-  "src": "foto/skupstina-iz-vazduha.jpg",
-  "credit": "Wikimedia Commons / Nikola9993 / CC BY-SA 4.0 (arhiva 2026)",
+  "src": "https://images.unsplash.com/photo-1572455044327-7348c1be7267?ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max",
+  "credit": "Unsplash / Maja Vujic",
   "ilustracija": true,
-  "local": true,
-  "link": "https://commons.wikimedia.org/wiki/File:Dom_Narodne_skup%C5%A1tine,_pogled_sa_Beogra%C4%91anke.jpg",
-  "alt": "Hrvatska ulazi u predizbornu godinu s tankom većinom, odnose sa Beogradom opterećuju nestali",
-  "fokus": null,
-  "kvalitet": {
-   "ok": true,
-   "w": 1280,
-   "h": 805,
-   "ostrina": 8897.9,
-   "razlog": ""
-  }
+  "local": false,
+  "alt": "Zagreb, ilustracija",
+  "fokus": null
  },
  "mediji": {
   "glavni": "",
@@ -96,5 +88,6 @@
   "t": "2027-01-01T23:12:23.625253+00:00",
   "n": 3,
   "info": {}
- }
+ },
+ "zakljucano": true
 }
